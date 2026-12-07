@@ -1,0 +1,59 @@
+name: IX-44 cumulative-cost generic admission
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'research/dyadic_observables/ix44_cumulative_admission/**'
+      - '.github/workflows/ix44-cumulative-admission.yml'
+permissions:
+  contents: read
+jobs:
+  admission-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Native dependencies
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libboost-dev time coreutils
+      - name: Build, calibrate construction quotes and confirm
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=research/dyadic_observables/ix44_cumulative_admission
+          out="$RUNNER_TEMP/ix44"
+          mkdir -p "$out"
+          g++ --version > "$out/compiler.txt"
+          lscpu > "$out/cpu.txt"
+          python --version > "$out/python.txt"
+          cpu=$(python -c 'import os;print(min(os.sched_getaffinity(0)))')
+          echo "$cpu" > "$out/pinned_cpu.txt"
+          ulimit -v 6291456
+          python "$p/prepare.py"
+          g++ -std=c++17 -O3 -DNDEBUG "$p/worker.cpp" -o "$out/native"
+          sha256sum "$p/worker.cpp" "$p/benchmark.py" "$p/prepare.py" > "$out/source.sha256"
+          taskset -c "$cpu" "$out/native" controls | tee "$out/controls.txt"
+          taskset -c "$cpu" python "$p/benchmark.py" cal "$out/native" "$out/cal" "$out/policy.json"
+          sha256sum "$out/policy.json" > "$out/policy.sha256"
+          chmod a-w "$out/policy.json"
+          taskset -c "$cpu" python "$p/benchmark.py" confirm "$out/native" "$out/confirm" "$out/policy.json"
+          sha256sum -c "$out/policy.sha256"
+          python - "$out/confirm/summary.json" <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1]))
+          assert r["interval_checks"]==108288 and r["timed_workers"]==240
+          assert r["reference_workers"]==40 and r["paired_trials"]==40
+          assert r["quote_checks"]==72
+          assert r["lifecycle"]["rent"]["rent_builds"]>0
+          print(json.dumps({"ix44_gate":r["advancement_gate"],"gate_components":r["gate_components"]},sort_keys=True))
+          PY
+          rm "$out/native"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ix44-native-receipts
+          path: ${{ runner.temp }}/ix44/
