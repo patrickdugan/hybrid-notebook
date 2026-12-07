@@ -1,0 +1,107 @@
+{
+  "experiment": "SHOR-01",
+  "source_commit": "b42565dc2113c7835e7594047defd176866fe8aa",
+  "frozen_group": {
+    "job": 2,
+    "order": [
+      "j2_structured_exact",
+      "j2_generic_exact",
+      "j2_readout_0",
+      "j2_readout_1"
+    ],
+    "pubs": 4,
+    "shots_per_pub": 1024,
+    "total_shots": 4096,
+    "file": "job2.qpy",
+    "sha256": "0ac3a157e36c1191169c6cbd676b83aad8b923e77c77a8f7c36e17af611d7f6a",
+    "conditional_qpu_cap_s": 10
+  },
+  "observed_utc": "2026-12-07T12:08:18.068123+00:00",
+  "remaining_qpu_seconds": 95,
+  "minimum_balance_seconds": 82,
+  "reserve_seconds": 72,
+  "calibration_sha256": "a4ebad3b235af0cfb740eea58af0d61edefb67a56f99bb2eced2ba9759a8e998",
+  "estimate": {
+    "dependency_seconds": 3.0832977919999998,
+    "serial_seconds": 3.128923136000001,
+    "conservative_seconds": 3.9336,
+    "maximum_serial_shot_seconds": 0.00030961600000000057,
+    "floor_seconds": 0.00035,
+    "modeled_subjobs": 1,
+    "subjob_overhead_seconds": 2,
+    "contingency_seconds": 0.5,
+    "source": "https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute/estimate-job-run-time"
+  },
+  "circuits": [
+    {
+      "pub": "j2_structured_exact",
+      "depth": 348,
+      "native_counts": {
+        "cz": 143,
+        "sx": 257,
+        "rz": 140,
+        "x": 8,
+        "measure": 4
+      },
+      "ordered_native_sha256": "2de00cc7a8f87d686fe5efb14447bf5ca709be3a16dc6282f11aa7e43e965671",
+      "zero_angle_rz_count": 0,
+      "dependency_schedule_seconds": 1.302e-05,
+      "serial_schedule_seconds": 2.4372000000000084e-05,
+      "max_active_reset_seconds": 1.684e-06,
+      "dependency_shot_seconds": 0.000264704,
+      "conservative_shot_seconds_before_floor": 0.0002760560000000001
+    },
+    {
+      "pub": "j2_generic_exact",
+      "depth": 1223,
+      "native_counts": {
+        "cz": 340,
+        "sx": 947,
+        "rz": 777,
+        "x": 10,
+        "measure": 4
+      },
+      "ordered_native_sha256": "35eeb4361f35064c6397e9c46d39688eb45a8d83f65de8187882531dd46c5225",
+      "zero_angle_rz_count": 0,
+      "dependency_schedule_seconds": 3.4808e-05,
+      "serial_schedule_seconds": 5.793200000000054e-05,
+      "max_active_reset_seconds": 1.684e-06,
+      "dependency_shot_seconds": 0.000286492,
+      "conservative_shot_seconds_before_floor": 0.00030961600000000057
+    },
+    {
+      "pub": "j2_readout_0",
+      "depth": 1,
+      "native_counts": {
+        "measure": 4
+      },
+      "ordered_native_sha256": "dfca21a3e40a4eb7faa2017086d9a0c5db10b7d50baee199c0e822c9d3ffd4f6",
+      "zero_angle_rz_count": 0,
+      "dependency_schedule_seconds": 1.66e-06,
+      "serial_schedule_seconds": 6.656e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "dependency_shot_seconds": 0.000253344,
+      "conservative_shot_seconds_before_floor": 0.00025834
+    },
+    {
+      "pub": "j2_readout_1",
+      "depth": 2,
+      "native_counts": {
+        "x": 4,
+        "measure": 4
+      },
+      "ordered_native_sha256": "a7d928f4f83da1e9c07d3a3bc0b1ee8079e01ccd4d80ba5bb71fe94453a6d056",
+      "zero_angle_rz_count": 0,
+      "dependency_schedule_seconds": 1.6839999999999999e-06,
+      "serial_schedule_seconds": 6.768e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "dependency_shot_seconds": 0.000253368,
+      "conservative_shot_seconds_before_floor": 0.000258452
+    }
+  ],
+  "software": {
+    "python": "3.12.10",
+    "qiskit": "2.6.2",
+    "qiskit_ibm_runtime": "0.52.0"
+  }
+}

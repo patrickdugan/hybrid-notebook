@@ -1,0 +1,83 @@
+{
+  "scope": "finite toy order recovery, fixed success bins, raw independent bounded shot model; no general Shor or factoring scaling claim",
+  "total_shots": 8192,
+  "success_bins": [
+    5,
+    6,
+    10,
+    11
+  ],
+  "primary_pair": [
+    "generic_exact",
+    "structured_exact"
+  ],
+  "success": {
+    "generic_exact": {
+      "estimate": 0.1943359375,
+      "interval": [
+        0.16014790997185577,
+        0.22852396502814423
+      ]
+    },
+    "structured_exact": {
+      "estimate": 0.33740234375,
+      "interval": [
+        0.3032143162218558,
+        0.3715903712781442
+      ]
+    }
+  },
+  "differences": {
+    "structured_exact_minus_generic_exact": {
+      "estimate": 0.14306640625,
+      "interval": [
+        0.0947172340489137,
+        0.1914155784510863
+      ],
+      "improved": true
+    }
+  },
+  "per_job": {
+    "j1_generic_exact": 0.1953125,
+    "j1_structured_exact": 0.310546875,
+    "j1_readout_0": 0,
+    "j1_readout_1": 0.0068359375,
+    "j2_structured_exact": 0.3642578125,
+    "j2_generic_exact": 0.193359375,
+    "j2_readout_0": 0,
+    "j2_readout_1": 0.0078125
+  },
+  "family_size": 3,
+  "alpha": 0.05,
+  "readout_descriptive": {
+    "j1_readout_0": {
+      "1000": 16,
+      "0000": 999,
+      "0100": 4,
+      "0001": 3,
+      "0010": 2
+    },
+    "j1_readout_1": {
+      "1011": 7,
+      "1101": 8,
+      "1110": 3,
+      "1111": 998,
+      "0111": 8
+    },
+    "j2_readout_0": {
+      "1000": 12,
+      "0000": 1000,
+      "0010": 9,
+      "0001": 2,
+      "0100": 1
+    },
+    "j2_readout_1": {
+      "1011": 8,
+      "1101": 10,
+      "1110": 7,
+      "1111": 985,
+      "0111": 13,
+      "0011": 1
+    }
+  }
+}
