@@ -65,4 +65,28 @@ taskset -c "$cpu" python "$p/benchmark.py" confirm /tmp/ix44 /tmp/ix44-confirm /
 sha256sum -c /tmp/ix44-policy.sha256
 ```
 
-Status at registration: source and frozen experimental plan, native execution pending. No paid inference or QPU use. No cryptographic-scale, complexity-class, or hardware-advantage claim.
+Status: hosted execution completed; arithmetic verified, primary all-in performance gate failed. No paid inference or QPU use. No cryptographic-scale, complexity-class, or hardware-advantage claim.
+
+
+
+## Hosted confirmation
+
+[Run 47786591097](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47786591097) and the public smoke run 47786590950 both succeeded. The primary performance gate failed on its all-in component. The structured source records are archived in [hosted_summary.json](hosted_summary.json); original worker artifacts remain in the Actions run.
+
+- 108,288/108,288 directed interval checks, 81,758/81,758 integer center checks, 72/72 quote checks; all eight rejection/admission controls passed.
+- Hybrid rent: 4.096734x cold-miss acceleration over hit-first, 1.034814x eager aggregate worker cost, 1.185757x eager aggregate all-in cost.
+- Incremental construction quote calibration: 170.615799 ms.
+- Repeat2 is a pre-existing comparison arm. Its observed worker ratio to eager is 1.019491, and its cold-miss speedup over hit-first is 4.321335. This is a descriptive result, not a registered advancement verdict for Repeat2.
+
+| Arm | Aggregate worker wall (s) | Aggregate all-in wall (s) |
+|---|---:|---:|
+| batch | 3.583898 | 3.583898 |
+| eager | 1.130335 | 1.130335 |
+| hit | 2.280293 | 2.280293 |
+| rent | 1.169687 | 1.340303 |
+| rent_only | 1.165563 | 1.336179 |
+| repeat2 | 1.152367 | 1.152367 |
+
+Hybrid rent builds 359 fields, including 95 cost-triggered builds, and executes 580 fallback epochs. Repeat2 builds 387 fields, including 123 repeat-triggered builds, and executes 434 fallback epochs. Eager builds 698 fields. The finite roster indicates that avoiding the quote-calibration bill is worth examining on a fresh local validation.
+
+A separately registered local-agent handoff will use Repeat2 as the primary candidate without altering the original IX-44 outcome. See [AGENT_HANDOFF.md](AGENT_HANDOFF.md). No new hardware or complexity claim.
