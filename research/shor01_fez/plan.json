@@ -1,0 +1,69 @@
+{
+  "id": "SHOR-01",
+  "status": "CPU prep only",
+  "modulus": 63,
+  "base": 2,
+  "work_qubits": 6,
+  "arms": [
+    {
+      "id": "q17_exact",
+      "t": 11,
+      "band": 10
+    },
+    {
+      "id": "q17_band3",
+      "t": 11,
+      "band": 3
+    },
+    {
+      "id": "q14_exact",
+      "t": 8,
+      "band": 7
+    },
+    {
+      "id": "q14_band3",
+      "t": 8,
+      "band": 3
+    }
+  ],
+  "shots_per_pub": 2048,
+  "groups": [
+    {
+      "job": 1,
+      "order": [
+        "q17_exact",
+        "q14_band3",
+        "q17_band3",
+        "q14_exact"
+      ]
+    },
+    {
+      "job": 2,
+      "order": [
+        "q14_exact",
+        "q17_band3",
+        "q14_band3",
+        "q17_exact"
+      ]
+    }
+  ],
+  "alpha": 0.05,
+  "noninferiority_margin": 0.05,
+  "native_two_qubit_ratio_max": 0.9,
+  "modeled_time_ratio_max": 0.9,
+  "expected_balance_s": 72,
+  "max_jobs": 2,
+  "max_estimated_s_per_job": 12,
+  "total_proposed_cap_s": 24,
+  "min_reserve_s": 48,
+  "primary": "q17_band3 versus q17_exact",
+  "secondary": [
+    "q14_exact",
+    "q14_band3"
+  ],
+  "seed_transpiler": 431217,
+  "optimization_level": 3,
+  "shot_floor_s": 0.00035,
+  "overhead_s": 2,
+  "contingency_s": 0.5
+}
