@@ -1,0 +1,42 @@
+name: TG-SHOR-04 posthoc diagnostic replay
+on:
+  pull_request:
+    paths:
+      - 'research/shor_toy_efficiency/tensor_stage04/diagnostics/**'
+      - '.github/workflows/tg-shor04-diagnostics.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify original archived hardware result
+        run: python 'research/shor_toy_efficiency/tensor_stage04/verify_results.py'
+      - name: Replay posthoc diagnostics
+        run: |
+          node 'research/shor_toy_efficiency/tensor_stage04/diagnostics/diagnose.mjs' > "$RUNNER_TEMP/tg04-diagnostic.json"
+          python - 'research/shor_toy_efficiency/tensor_stage04/diagnostics/receipt.json' "$RUNNER_TEMP/tg04-diagnostic.json" <<'PY'
+          import json,sys,math
+          a,b=[json.load(open(x)) for x in sys.argv[1:]]
+          for k in ("input_commit","counts_blob","hosted_summary_blob","registered_analysis_blob"):
+              a.pop(k)
+          def eq(a,b):
+              if isinstance(a,bool) or isinstance(b,bool):return a==b
+              if isinstance(a,(int,float)) and isinstance(b,(int,float)):return math.isclose(a,b,rel_tol=1e-11,abs_tol=1e-12)
+              if isinstance(a,dict) and isinstance(b,dict):return a.keys()==b.keys() and all(eq(a[k],b[k]) for k in a)
+              if isinstance(a,list) and isinstance(b,list):return len(a)==len(b) and all(eq(x,y) for x,y in zip(a,b))
+              return a==b
+          assert eq(a,b), "diagnostic receipt differs"
+          print(json.dumps({"diagnostic_replay":True,"wrong_feedback_shots":b["feedback_totals"]["wrong"],"suffix_run_wrong":b["feedback_totals"]["suffix_run_wrong"],"mass_effect":b["coherent_to_block2"]["mass_effect"],"conditional_effect":b["coherent_to_block2"]["conditional_effect"]}))
+          PY
