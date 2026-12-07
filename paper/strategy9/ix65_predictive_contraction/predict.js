@@ -26,7 +26,8 @@ function compile(gates,n,labels,budget,fee=1,opt={}){
  const den=check(gates,n,labels),m=meter(budget,fee),layers=new Array(gates.length);
  let typed=0,peakBytes=0,peakMeta=0,rows=0,edges=0,peakWidth=labels.length,depth=gates.length-1,done=false,leaf=null;
  let current=labels.slice(),next=null,index=null;
- const mode=opt.mode??'none',stateUpper=opt.stateUpper??Number.MAX_SAFE_INTEGER,widths=[labels.length],branchRatios=[];
+ const mode=opt.mode??'none',stateUpper=opt.stateUpper??Number.MAX_SAFE_INTEGER,widths=[labels.length];
+ let ratioSum=0,ratioCount=0;
  assert(['none','lower','lower-lite','forecast'].includes(mode),'predictor mode');
  let reason='budget',checkpoints=0,checkpointWork=0,lastLower=null,lastUpper=null,lastForecast=null;
  function memory(){peakBytes=Math.max(peakBytes,typed);peakMeta=Math.max(peakMeta,current.length+(next?.length??0)+(index?.size??0))}
@@ -43,7 +44,7 @@ function compile(gates,n,labels,budget,fee=1,opt={}){
    checkpoints++;checkpointWork+=fee*cost;
    const R=depth+1,L=4**n,lowerRows=R*k;
    let upperRows=0,upperWidth=k,forecastRows=0,forecastWidth=k;
-   const rho=branchRatios.length?branchRatios.reduce((a,b)=>a+b,0)/branchRatios.length:1;
+   const rho=ratioCount?ratioSum/ratioCount:1;
    if(mode!=='lower-lite')for(let j=depth;j>=0;j--){
     upperRows+=upperWidth;forecastRows+=forecastWidth;
     if(gates[j].c&&gates[j].s){upperWidth=Math.min(L,2*upperWidth);forecastWidth=Math.min(L,Math.ceil(forecastWidth*rho))}
@@ -56,7 +57,7 @@ function compile(gates,n,labels,budget,fee=1,opt={}){
    lastLower={discovery:minDiscovery,evaluation:minEval};lastUpper=mode==='lower-lite'?null:{discovery:maxDiscovery,rows:upperRows,leaf:upperWidth};lastForecast=mode==='lower-lite'?null:estDiscovery;
    if(minDiscovery>budget-m.spent){reason="lower-probe";return result()}
    if(minEval>stateUpper){reason="lower-eval";return result()}
-   if(mode==="forecast"&&branchRatios.length>=2&&estDiscovery>budget-m.spent){reason="forecast";return result()}
+   if(mode==="forecast"&&ratioCount>=2&&estDiscovery>budget-m.spent){reason="forecast";return result()}
   }
   if(!m.take(0,3*k+1))return result();
   const a={left:new Uint32Array(k),right:new Uint32Array(k),kind:new Int8Array(k)};layers[depth]=a;typed+=9*k;next=[];index=new Map();memory();
@@ -69,7 +70,7 @@ function compile(gates,n,labels,budget,fee=1,opt={}){
    a.left[j]=l?id(p):NONE;a.right[j]=h?id(r):NONE;a.kind[j]=comm?0:ph===1?-1:1;rows++;edges+=children;
   }
   if(!m.take(0,1))return result();
-  current=next;next=null;index=null;assert(current.length>=k,'nondecreasing reachable width');widths.push(current.length);if(g.c&&g.s)branchRatios.push(current.length/k);peakWidth=Math.max(peakWidth,current.length);memory();
+  current=next;next=null;index=null;assert(current.length>=k,'nondecreasing reachable width');widths.push(current.length);if((mode==='lower'||mode==='forecast')&&g.c&&g.s){ratioSum+=current.length/k;ratioCount++}peakWidth=Math.max(peakWidth,current.length);memory();
  }
  leaf=current;done=true;reason='complete';return result()
 }

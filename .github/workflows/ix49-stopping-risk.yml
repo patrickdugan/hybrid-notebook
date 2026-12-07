@@ -168,3 +168,19 @@ jobs:
           cmp /tmp/ix64-scale.json "$p/scale.json"
           node "$p/verify.js" > /tmp/ix64-summary.json
           cmp /tmp/ix64-summary.json "$p/summary.json"
+  ix65:
+    name: IX-65 predictive contraction and incremental arrivals
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay all IX-65 receipts
+        run: |
+          p=paper/strategy9/ix65_predictive_contraction
+          for arm in audit matched fresh arrivals-matched arrivals-fresh; do
+            node "$p/study.js" "$arm" > "/tmp/ix65-$arm.json"
+            cmp "/tmp/ix65-$arm.json" "$p/$arm.json"
+          done
