@@ -245,7 +245,7 @@ function structuralReplay(cases,solve,parentReplay,kscore){
   const old=parentReplay.aggregates.find(x=>x.mode==="fresh"&&x.w===width&&x.quality==="exact");
   for(const k of ["paid","forward","base","opt","buys","probes","probeCost","width"]){assert(stationary.reduce((s,v)=>s+v[i][k],0)===old[k],"stationary parent control drift");stationaryParentChecks++}
  }
- const aggregates=arms.map((a,i)=>({...a,...Object.fromEntries(fields.map(k=>[k,rows.reduce((s,x)=>s+x.results[i][k],0)])),peakEntries:Math.max(...rows.map(x=>x.results[i].peakEntries))}));
+ const aggregates=arms.map((a,i)=>({...a,quoteWidth:a.width,...Object.fromEntries(fields.map(k=>[k,rows.reduce((s,x)=>s+x.results[i][k],0)])),peakEntries:Math.max(...rows.map(x=>x.results[i].peakEntries))}));
  return {schema:"ix53-variable-support-replay-v1",cases:rows.length,epochs,batches,arms:arms.length,stationaryParentChecks,structuralChecks,aggregates,rows};
 }
 
@@ -264,7 +264,7 @@ function latentReplay(){
   const results=arms.map(a=>{const z=seq.map(x=>fixture(F[x],G[x],[x],a.width,Math.ceil(F[x]/100),Math.ceil(F[x]*a.fee/1000)));const v=score(B,quote(B,B,a.width).slice(0,2),z,cfg,{...a,M,capacity:64}).v;return Object.fromEntries(fields.map(k=>[k,v[k]]))});
   rows.push({root,B,results});
  }
- return {schema:"ix53-latent-replay-v1",roots:rows.length,batches:rows.length*64,arms:arms.length,aggregates:arms.map((a,i)=>({...a,...Object.fromEntries(fields.map(k=>[k,rows.reduce((s,x)=>s+x.results[i][k],0)]))})),rows};
+ return {schema:"ix53-latent-replay-v1",roots:rows.length,batches:rows.length*64,arms:arms.length,aggregates:arms.map((a,i)=>({...a,quoteWidth:a.width,...Object.fromEntries(fields.map(k=>[k,rows.reduce((s,x)=>s+x.results[i][k],0)]))})),rows};
 }
 module.exports={run,score,audit,structuralReplay,latentReplay,metric,lift,contract};
 if(require.main===module){const cmd=process.argv[2];if(cmd==="structural"){const {cases,solve}=require("../ix48_lifetime_admission/lifetime");const {kscore}=require("../ix48_lifetime_admission/kernel");console.log(JSON.stringify(structuralReplay(cases,solve,require("../ix52_information_notebook/replay.json"),kscore)))}else if(cmd==="latent")console.log(JSON.stringify(latentReplay()));else console.log(JSON.stringify(audit(require("../ix52_information_notebook/notebook").score)))}
