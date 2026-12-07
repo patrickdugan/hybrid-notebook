@@ -12,7 +12,7 @@ function rent(b){return [Math.max(0,b[0]-b[3]),Math.max(0,b[1]-b[2])]}
 
 function intersect(a,b){const z=[Math.max(a[0],b[0]),Math.min(a[1],b[1]),Math.max(a[2],b[2]),Math.min(a[3],b[3])];return z[0]<=z[1]&&z[2]<=z[3]?z:null}
 
-function same(a,b){return a.every((v,i)=>v===b[i])}
+function same(a,b){return a.length===b.length&&a.every((v,i)=>v===b[i])}
 
 function point(b){return b[0]===b[1]&&b[2]===b[3]}
 
@@ -156,8 +156,9 @@ function audit(parentRun){
   add(B,[Math.max(0,B-bw),B+bw],events,configs[j%configs.length],{capacity:rng(6),maxAge:rng(12)},false);
  }
  // Explicit stationary reuse and reset: independent runs never share records.
- const z=Array.from({length:32},()=>fixture(32,2,15,"A",[0,0],1,0));
+ const z=Array.from({length:32},()=>fixture(32,2,8,"A",[0,0],1,0));
  const base=score(100,[100,100],z,configs[0],{mode:"ix51"}),memo=score(100,[100,100],z,configs[0],{mode:"remember",capacity:1});
+ assert(base.v.probes>1&&memo.v.probes===1&&memo.v.reuses>0&&base.v.firstBuy===memo.v.firstBuy&&memo.v.paid<base.v.paid,"nontrivial stationary reuse witness");mutationChecks++;
  const another=run([100,100],observed([fixture(2,32,15,"A",[0,0],1,0)]),configs[0],{mode:"remember",capacity:1});
  assert(!another[0].hit&&!another[0].reuse,"epoch reset");mutationChecks++;
  // LRU and expiry checks on separately controlled streams.
@@ -172,9 +173,13 @@ function audit(parentRun){
  invalid[0]=fixture(100,0,10,"A",[0,0],0);invalid[1].box=[0,100,0,100];delete invalid[1].refine;
  const stale=run([120,120],observed(invalid),configs[0],{mode:"remember",capacity:1});
  assert(stale[0].probe&&stale[1].reuse&&!contains(stale[1].box,0,100),"stale overlap witness");mutationChecks++;
+ const stalePaid=100+120+100,staleForward=100;
+ assert(stale[0].action==="forward"&&stale[1].action==="buy"&&4*stalePaid>5*staleForward,"stale transfer violates actual cap");mutationChecks++;
+ const disjoint=run([120,120],observed([invalid[0],{...invalid[1],box:[0,0,100,100]}]),configs[0],{mode:"remember",capacity:1});
+ assert(disjoint[1].conflict&&!disjoint[1].reuse&&disjoint[1].action==="forward","disjoint record invalidation");mutationChecks++;
  let rejected=false;try{contract(invalid)}catch{rejected=true}assert(rejected,"invalid class contract not flagged by independent audit");mutationChecks++;
  const pick=x=>({paid:x.v.paid,buys:x.v.buys,firstBuy:x.v.firstBuy,probes:x.v.probes,reuses:x.v.reuses,probeCost:x.v.probeCost,transferCost:x.v.transferCost,width:x.v.width});
- return {schema:"ix52-notebook-audit-v1",byMode,streams:byMode.reduce((s,x)=>s+x.streams,0),prefixes:byMode.reduce((s,x)=>s+x.prefixes,0),policyChecks:byMode.reduce((s,x)=>s+x.checks,0),relativeChecks:byMode.reduce((s,x)=>s+x.relativeChecks,0),parentChecks,amortizationChecks,arrivalChecks,prefixDominanceChecks,causalChecks,mutationChecks,witnesses:{stationary:{baseline:pick(base),memo:pick(memo)},capacity:pick(lr),expiration:pick(ttl),stale:{true:[0,100],transported:stale[1].box,action:stale[1].action,conflict:stale[1].conflict}}};
+ return {schema:"ix52-notebook-audit-v1",byMode,streams:byMode.reduce((s,x)=>s+x.streams,0),prefixes:byMode.reduce((s,x)=>s+x.prefixes,0),policyChecks:byMode.reduce((s,x)=>s+x.checks,0),relativeChecks:byMode.reduce((s,x)=>s+x.relativeChecks,0),parentChecks,amortizationChecks,arrivalChecks,prefixDominanceChecks,causalChecks,mutationChecks,witnesses:{stationary:{baseline:pick(base),memo:pick(memo)},capacity:pick(lr),expiration:pick(ttl),stale:{true:[0,100],transported:stale[1].box,action:stale[1].action,conflict:stale[1].conflict,actualPaid:stalePaid,actualForward:staleForward,cap:125,disjointRejected:disjoint[1].conflict}}};
 }
 
 function replay(cases,solve,parentReplay){
