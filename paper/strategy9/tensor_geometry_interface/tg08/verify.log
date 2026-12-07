@@ -1,0 +1,9 @@
+timed.csv runs 864 receiver records 138240 ACKs 8640 expected exact audit checks 0
+audit.csv runs 288 receiver records 46080 ACKs 2880 expected exact audit checks 2211840
+ubsan.csv runs 288 receiver records 46080 ACKs 2880 expected exact audit checks 2211840
+raw.csv runs 48 receiver records 7680 ACKs 480 expected exact audit checks 0
+schedule 0 wall sums ns {'full': 29554130, 'basis': 29379438, 'adaptive': 30568010} adaptive/full 1.0343058652039494
+schedule 1 wall sums ns {'full': 453575226, 'basis': 353739897, 'adaptive': 353629555} adaptive/full 0.7796491843670492
+schedule 2 wall sums ns {'full': 256947069, 'basis': 205030516, 'adaptive': 205829830} adaptive/full 0.8010592640774586
+aggregate {'full': 740076425, 'basis': 588149851, 'adaptive': 590027395} adaptive/full 0.7972519797533072 adaptive/strongest fixed 1.0031922884904378
+PASS: hashes, complete ledgers, matching digests, codec controls, prospective gates [True, True, True]
