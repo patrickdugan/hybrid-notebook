@@ -1,0 +1,12 @@
+{
+  "attempts": [
+    {"distribution": "Ubuntu-24.04", "outcome": "failed before benchmark", "error": "Wsl/Service/E_UNEXPECTED"},
+    {"distribution": "Ubuntu-24.04", "outcome": "failed before benchmark when launched directly from / and as root", "error": "Wsl/Service/CreateInstance/E_FAIL", "error_code": 6, "failure_step": 2},
+    {"distribution": "WSL system distribution", "outcome": "failed before benchmark", "error": "Wsl/Service/CreateInstance/E_FAIL", "error_code": 6, "failure_step": 2},
+    {"distribution": "IX44b-Benchmark", "outcome": "booted and completed all three benchmark commands"}
+  ],
+  "wsl_version": "3.0.5.0",
+  "recovery": "Imported an isolated Ubuntu Base image and installed only the build and timing dependencies there.",
+  "ubuntu_base_sha256": "e77b6f10c2590cef872b33ee9f635a0e3fd1f57fb074c0e52b5c7f56147a0c86",
+  "benchmark_source": "0177c8a4b8ecb4732bec5f3c0072473ebd928463"
+}

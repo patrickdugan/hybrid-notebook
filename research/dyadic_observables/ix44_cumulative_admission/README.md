@@ -90,3 +90,5 @@ Status: hosted execution completed; arithmetic verified, primary all-in performa
 Hybrid rent builds 359 fields, including 95 cost-triggered builds, and executes 580 fallback epochs. Repeat2 builds 387 fields, including 123 repeat-triggered builds, and executes 434 fallback epochs. Eager builds 698 fields. The finite roster indicates that avoiding the quote-calibration bill is worth examining on a fresh local validation.
 
 A separately registered local-agent handoff will use Repeat2 as the primary candidate without altering the original IX-44 outcome. See [AGENT_HANDOFF.md](AGENT_HANDOFF.md). No new hardware or complexity claim.
+
+The [IX-44b local validation](results/local/README.md) completed both the historical replay and the independent fresh run. Repeat2 passed all fresh gates. The original quote-dependent policy again failed its all-in gate. The local report links both complete raw archives.
