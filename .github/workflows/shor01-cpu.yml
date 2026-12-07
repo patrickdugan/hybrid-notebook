@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: node research/shor01_fez/reference.mjs
+      - run: node research/shor01_fez/power.mjs
+      - run: node --check research/shor01_fez/decision.mjs
       - run: python -m pip install 'qiskit==2.6.2'
       - run: python -m py_compile research/shor01_fez/native_prepare.py
       - run: python research/shor01_fez/build.py --out /tmp/shor01-logical

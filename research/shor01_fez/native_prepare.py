@@ -40,8 +40,14 @@ def prepare(logical,out,layout):
         rows[c.name]={"initial_layout":initial,"active_physical":sorted(used),"native_ops":dict(nc.count_ops()),"two_qubit_count":twoq,"depth":nc.depth(),"serial_instruction_duration_s":serial,"modeled_shot_s":max(plan["shot_floor_s"],serial+rep),"ideal_distribution_max_error":err,"ordered_native":records}
         compiled[c.name]=nc
     estimate=plan["shots_per_pub"]*sum(r["modeled_shot_s"] for r in rows.values())+plan["overhead_s"]+plan["contingency_s"]
+    baseline=rows[plan["arms"][0]["id"]]
+    ratios={a["id"]:{"two_qubit":rows[a["id"]]["two_qubit_count"]/baseline["two_qubit_count"],"modeled_time":rows[a["id"]]["modeled_shot_s"]/baseline["modeled_shot_s"]} for a in plan["arms"][1:]}
+    admissible=any(r["two_qubit"]<=plan["native_two_qubit_ratio_max"] and r["modeled_time"]<=plan["resource_admission_time_ratio_max"] for r in ratios.values())
+    out.mkdir(parents=True,exist_ok=False)
+    (out/"compile-screen.json").write_text(json.dumps({"estimate_s_assuming_one_chunk":estimate,"ratios":ratios,"resource_admissible":admissible,"rows":rows,"qpu_seconds":0},indent=2)+"\n")
     assert estimate<=plan["max_estimated_s_per_job"],("cost gate",estimate)
-    out.mkdir(parents=True,exist_ok=False);groups=[]
+    assert admissible,("no resource-admissible candidate",ratios)
+    groups=[]
     for g in plan["groups"]:
         path=out/f'job{g["job"]}.qpy';payload=[compiled[a] for a in g["order"]]
         with path.open("xb") as f:qpy.dump(payload,f)
