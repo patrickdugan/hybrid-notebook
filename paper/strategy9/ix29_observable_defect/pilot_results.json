@@ -1,0 +1,920 @@
+{
+  "scope": "BINARY64_EXPLORATORY_PINNED_INPUT_RECONSTRUCTION",
+  "parent": "2939ef3c3392ba5db078f71aa1833b4d3dad0b28",
+  "upstream": "14e902728a77fe5fdb6a8292664e415a1d042151",
+  "qpu_seconds": 0,
+  "events": 32,
+  "intermediate": 13,
+  "passes": {
+    "old_radius": 22,
+    "signed_radius": 32,
+    "projected_radius": 32,
+    "combined_radius": 32
+  },
+  "intermediate_passes": {
+    "old_radius": 3,
+    "signed_radius": 13,
+    "projected_radius": 13,
+    "combined_radius": 13
+  },
+  "all_frozen_inherited_combined_passes": 144,
+  "all_frozen_inherited_intermediate_passes": 13,
+  "rows": [
+    {
+      "case": "admitted255",
+      "event": "digit-zero",
+      "intermediate": false,
+      "old_radius": 0.000020928183405988232,
+      "signed_radius": 0.000020928183405988232,
+      "projected_radius": 8.371333293233363e-9,
+      "combined_radius": 8.371333293233363e-9,
+      "signed_box": [
+        0.999958143633188,
+        1
+      ],
+      "projected_box": [
+        0.9999999832573334,
+        1
+      ],
+      "combined_box": [
+        0.9999999832573334,
+        1
+      ],
+      "initial_correction": 0.00007646917557424526,
+      "commutator_budget": 0.02,
+      "split_norm": 0.006469672815647667,
+      "ideal_split_to_endpoint_error": 1.4951844606205986e-15,
+      "projected_split_norm": 0.006469672815647667,
+      "additional_projection_calls": 52,
+      "additional_gram_diagonal_pairs": 614
+    },
+    {
+      "case": "admitted255",
+      "event": "digit-nonzero",
+      "intermediate": false,
+      "old_radius": 0.0000209281834059878,
+      "signed_radius": 0.0000209281834059878,
+      "projected_radius": 8.371333268474287e-9,
+      "combined_radius": 8.371333268474287e-9,
+      "signed_box": [
+        0,
+        0.0000418563668119756
+      ],
+      "projected_box": [
+        0,
+        1.6742666536948574e-8
+      ],
+      "combined_box": [
+        0,
+        1.6742666536948574e-8
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.02,
+      "split_norm": 0.006469672815647667,
+      "ideal_split_to_endpoint_error": 1.4951844606205986e-15,
+      "projected_split_norm": 0,
+      "additional_projection_calls": 52,
+      "additional_gram_diagonal_pairs": 0
+    },
+    {
+      "case": "admitted255",
+      "event": "three-level-union",
+      "intermediate": true,
+      "old_radius": 0.005694392683224081,
+      "signed_radius": 0.0002567522714184145,
+      "projected_radius": 0.00013159096381909485,
+      "combined_radius": 0.00013159096381909485,
+      "signed_box": [
+        0.7370753843399114,
+        0.7375888888827482
+      ],
+      "projected_box": [
+        0.7372005291664487,
+        0.7374637110940869
+      ],
+      "combined_box": [
+        0.7372005291664487,
+        0.7374637110940869
+      ],
+      "initial_correction": 0.0000764691755739122,
+      "commutator_budget": 0.01984313483298443,
+      "split_norm": 0.006469672815647667,
+      "ideal_split_to_endpoint_error": 1.4951844606205986e-15,
+      "projected_split_norm": 0.00646967281565527,
+      "additional_projection_calls": 156,
+      "additional_gram_diagonal_pairs": 411
+    },
+    {
+      "case": "admitted255",
+      "event": "coarse-odd-branches",
+      "intermediate": false,
+      "old_radius": 0.0000209281834059878,
+      "signed_radius": 0.0000209281834059878,
+      "projected_radius": 7.848124939201185e-9,
+      "combined_radius": 7.848124939201185e-9,
+      "signed_box": [
+        0,
+        0.0000418563668119756
+      ],
+      "projected_box": [
+        0,
+        1.569624987840237e-8
+      ],
+      "combined_box": [
+        0,
+        1.569624987840237e-8
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.019364916731037084,
+      "split_norm": 0.006469672815647667,
+      "ideal_split_to_endpoint_error": 1.4951844606205986e-15,
+      "projected_split_norm": 0,
+      "additional_projection_calls": 156,
+      "additional_gram_diagonal_pairs": 0
+    },
+    {
+      "case": "admitted255",
+      "event": "seeded-minority",
+      "intermediate": false,
+      "old_radius": 0.00259984195116008,
+      "signed_radius": 0.00013889769423511278,
+      "projected_radius": 0.000028515642017789417,
+      "combined_radius": 0.000028515642017789417,
+      "signed_box": [
+        0.042007419351118507,
+        0.04228521473958873
+      ],
+      "projected_box": [
+        0.04211780622666259,
+        0.04217483751069817
+      ],
+      "combined_box": [
+        0.04211780622666259,
+        0.04217483751069817
+      ],
+      "initial_correction": 2.0816681711721685e-17,
+      "commutator_budget": 0.01073472752332354,
+      "split_norm": 0.006469672815647667,
+      "ideal_split_to_endpoint_error": 1.4951844606205986e-15,
+      "projected_split_norm": 4.1633363423443376e-17,
+      "additional_projection_calls": 260,
+      "additional_gram_diagonal_pairs": 9
+    },
+    {
+      "case": "admitted255",
+      "event": "seeded-half",
+      "intermediate": true,
+      "old_radius": 0.006277554009025216,
+      "signed_radius": 0.0002587819652281609,
+      "projected_radius": 0.00015933285237201833,
+      "combined_radius": 0.00015933285237201833,
+      "signed_box": [
+        0.3788170030797192,
+        0.37933456701017554
+      ],
+      "projected_box": [
+        0.3789164689352418,
+        0.3792351346399858
+      ],
+      "combined_box": [
+        0.3789164689352418,
+        0.3792351346399858
+      ],
+      "initial_correction": 1.1102230246251565e-16,
+      "commutator_budget": 0.02,
+      "split_norm": 0.006469672815647667,
+      "ideal_split_to_endpoint_error": 1.4951844606205986e-15,
+      "projected_split_norm": 1.0121037442727703e-16,
+      "additional_projection_calls": 832,
+      "additional_gram_diagonal_pairs": 35
+    },
+    {
+      "case": "admitted255",
+      "event": "seeded-mixed-depth",
+      "intermediate": true,
+      "old_radius": 0.005162673737514098,
+      "signed_radius": 0.00021396022618247468,
+      "projected_radius": 0.00009536575184616869,
+      "combined_radius": 0.00009536575184616869,
+      "signed_box": [
+        0.1984422617504729,
+        0.19887018220283784
+      ],
+      "projected_box": [
+        0.19856086766999134,
+        0.19875159917368368
+      ],
+      "combined_box": [
+        0.19856086766999134,
+        0.19875159917368368
+      ],
+      "initial_correction": 8.326672684688674e-17,
+      "commutator_budget": 0.016535945694153693,
+      "split_norm": 0.006469672815647667,
+      "ideal_split_to_endpoint_error": 1.4951844606205986e-15,
+      "projected_split_norm": 6.331146576060244e-17,
+      "additional_projection_calls": 468,
+      "additional_gram_diagonal_pairs": 19
+    },
+    {
+      "case": "admitted255",
+      "event": "deep-two-point",
+      "intermediate": false,
+      "old_radius": 0.0000209281834059878,
+      "signed_radius": 1.4951272917661464e-15,
+      "projected_radius": 1.3510538912524165e-30,
+      "combined_radius": 1.3510538912524165e-30,
+      "signed_box": [
+        0,
+        2.9902545835322927e-15
+      ],
+      "projected_box": [
+        0,
+        2.702107782504833e-30
+      ],
+      "combined_box": [
+        0,
+        2.702107782504833e-30
+      ],
+      "initial_correction": -3.835229269763849e-93,
+      "commutator_budget": 2.350988701644575e-40,
+      "split_norm": 0.006469672815647667,
+      "ideal_split_to_endpoint_error": 1.4951844606205986e-15,
+      "projected_split_norm": 1.1419282818997418e-54,
+      "additional_projection_calls": 104,
+      "additional_gram_diagonal_pairs": 3
+    },
+    {
+      "case": "admitted511",
+      "event": "digit-zero",
+      "intermediate": false,
+      "old_radius": 0.000019589136493247672,
+      "signed_radius": 0.000019589136493247672,
+      "projected_radius": 1.2537151317104644e-9,
+      "combined_radius": 1.2537151317104644e-9,
+      "signed_box": [
+        0.9999608217270135,
+        1
+      ],
+      "projected_box": [
+        0.9999999974925697,
+        1
+      ],
+      "combined_box": [
+        0.9999999974925697,
+        1
+      ],
+      "initial_correction": 0.0000752137838448963,
+      "commutator_budget": 0.008,
+      "split_norm": 0.006259280920765521,
+      "ideal_split_to_endpoint_error": 2.6805596820042624e-15,
+      "projected_split_norm": 0.006259280920765521,
+      "additional_projection_calls": 52,
+      "additional_gram_diagonal_pairs": 614
+    },
+    {
+      "case": "admitted511",
+      "event": "digit-nonzero",
+      "intermediate": false,
+      "old_radius": 0.000019589136493246262,
+      "signed_radius": 0.000019589136493246262,
+      "projected_radius": 1.2537151247600214e-9,
+      "combined_radius": 1.2537151247600214e-9,
+      "signed_box": [
+        0,
+        0.000039178272986492525
+      ],
+      "projected_box": [
+        0,
+        2.507430249520043e-9
+      ],
+      "combined_box": [
+        0,
+        2.507430249520043e-9
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.008,
+      "split_norm": 0.006259280920765521,
+      "ideal_split_to_endpoint_error": 2.6805596820042624e-15,
+      "projected_split_norm": 0,
+      "additional_projection_calls": 52,
+      "additional_gram_diagonal_pairs": 0
+    },
+    {
+      "case": "admitted511",
+      "event": "three-level-union",
+      "intermediate": true,
+      "old_radius": 0.004959846898067888,
+      "signed_radius": 0.00009936113581732187,
+      "projected_radius": 0.000043877050142693275,
+      "combined_radius": 0.000043877050142693275,
+      "signed_box": [
+        0.8049047672153956,
+        0.8051034894870303
+      ],
+      "projected_box": [
+        0.8049602488328167,
+        0.8050480029331021
+      ],
+      "combined_box": [
+        0.8049602488328167,
+        0.8050480029331021
+      ],
+      "initial_correction": 0.00007521378384478528,
+      "commutator_budget": 0.007937253933193772,
+      "split_norm": 0.006259280920765521,
+      "ideal_split_to_endpoint_error": 2.6805596820042624e-15,
+      "projected_split_norm": 0.006259280920765497,
+      "additional_projection_calls": 156,
+      "additional_gram_diagonal_pairs": 410
+    },
+    {
+      "case": "admitted511",
+      "event": "coarse-odd-branches",
+      "intermediate": false,
+      "old_radius": 0.000019589136493246262,
+      "signed_radius": 0.000019589136493246262,
+      "projected_radius": 1.1753579294666644e-9,
+      "combined_radius": 1.1753579294666644e-9,
+      "signed_box": [
+        0,
+        0.000039178272986492525
+      ],
+      "projected_box": [
+        0,
+        2.3507158589333288e-9
+      ],
+      "combined_box": [
+        0,
+        2.3507158589333288e-9
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.007745966692414835,
+      "split_norm": 0.006259280920765521,
+      "ideal_split_to_endpoint_error": 2.6805596820042624e-15,
+      "projected_split_norm": 0,
+      "additional_projection_calls": 156,
+      "additional_gram_diagonal_pairs": 0
+    },
+    {
+      "case": "admitted511",
+      "event": "seeded-minority",
+      "intermediate": true,
+      "old_radius": 0.0048621207301611374,
+      "signed_radius": 0.00005375232937904206,
+      "projected_radius": 0.000023127371824416265,
+      "combined_radius": 0.000023127371824416265,
+      "signed_box": [
+        0.18506126577238352,
+        0.1851687704311416
+      ],
+      "projected_box": [
+        0.18509189145229352,
+        0.18513814619594235
+      ],
+      "combined_box": [
+        0.18509189145229352,
+        0.18513814619594235
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.004293891009329417,
+      "split_norm": 0.006259280920765521,
+      "ideal_split_to_endpoint_error": 2.6805596820042624e-15,
+      "projected_split_norm": 2.9895683046506926e-17,
+      "additional_projection_calls": 260,
+      "additional_gram_diagonal_pairs": 11
+    },
+    {
+      "case": "admitted511",
+      "event": "seeded-half",
+      "intermediate": true,
+      "old_radius": 0.005504701328359007,
+      "signed_radius": 0.00010014661156476645,
+      "projected_radius": 0.000051261992901174835,
+      "combined_radius": 0.000051261992901174835,
+      "signed_box": [
+        0.7378993534040893,
+        0.7380996466272188
+      ],
+      "projected_box": [
+        0.7379482355153208,
+        0.7380507595011232
+      ],
+      "combined_box": [
+        0.7379482355153208,
+        0.7380507595011232
+      ],
+      "initial_correction": 0.00007521378384467425,
+      "commutator_budget": 0.008,
+      "split_norm": 0.006259280920765521,
+      "ideal_split_to_endpoint_error": 2.6805596820042624e-15,
+      "projected_split_norm": 0.0062592809207309376,
+      "additional_projection_calls": 832,
+      "additional_gram_diagonal_pairs": 272
+    },
+    {
+      "case": "admitted511",
+      "event": "seeded-mixed-depth",
+      "intermediate": false,
+      "old_radius": 0.003025249549145865,
+      "signed_radius": 0.00008058292836909259,
+      "projected_radius": 0.000020110172787052294,
+      "combined_radius": 0.000020110172787052294,
+      "signed_box": [
+        0.0621966316772223,
+        0.062357797533960486
+      ],
+      "projected_box": [
+        0.06225710605626749,
+        0.062297326401841595
+      ],
+      "combined_box": [
+        0.06225710605626749,
+        0.062297326401841595
+      ],
+      "initial_correction": -1.3877787807814457e-17,
+      "commutator_budget": 0.006437196594791867,
+      "split_norm": 0.006259280920765521,
+      "ideal_split_to_endpoint_error": 2.6805596820042624e-15,
+      "projected_split_norm": 4.079367405091255e-17,
+      "additional_projection_calls": 468,
+      "additional_gram_diagonal_pairs": 12
+    },
+    {
+      "case": "admitted511",
+      "event": "deep-two-point",
+      "intermediate": false,
+      "old_radius": 0.000019589136493246262,
+      "signed_radius": 2.680458872590411e-15,
+      "projected_radius": 3.6225776389039076e-30,
+      "combined_radius": 3.6225776389039076e-30,
+      "signed_box": [
+        0,
+        5.360917745180822e-15
+      ],
+      "projected_box": [
+        0,
+        7.245155277807815e-30
+      ],
+      "combined_box": [
+        0,
+        7.245155277807815e-30
+      ],
+      "initial_correction": -3.312168642111238e-170,
+      "commutator_budget": 2.7635739376302223e-79,
+      "split_norm": 0.006259280920765521,
+      "ideal_split_to_endpoint_error": 2.6805596820042624e-15,
+      "projected_split_norm": 2.3970182936024055e-93,
+      "additional_projection_calls": 104,
+      "additional_gram_diagonal_pairs": 3
+    },
+    {
+      "case": "fresh255",
+      "event": "digit-zero",
+      "intermediate": false,
+      "old_radius": 0.000021357851785697157,
+      "signed_radius": 0.000021357851785697157,
+      "projected_radius": 8.543210916478472e-9,
+      "combined_radius": 8.543210916478472e-9,
+      "signed_box": [
+        0.9999572842964286,
+        1
+      ],
+      "projected_box": [
+        0.9999999829135782,
+        1
+      ],
+      "combined_box": [
+        0.9999999829135782,
+        1
+      ],
+      "initial_correction": 0.00008019135712178382,
+      "commutator_budget": 0.02,
+      "split_norm": 0.006535752037795547,
+      "ideal_split_to_endpoint_error": 1.591166512868161e-15,
+      "projected_split_norm": 0.006535752037795547,
+      "additional_projection_calls": 52,
+      "additional_gram_diagonal_pairs": 614
+    },
+    {
+      "case": "fresh255",
+      "event": "digit-nonzero",
+      "intermediate": false,
+      "old_radius": 0.00002135785178570108,
+      "signed_radius": 0.00002135785178570108,
+      "projected_radius": 8.543210940034971e-9,
+      "combined_radius": 8.543210940034971e-9,
+      "signed_box": [
+        0,
+        0.00004271570357140216
+      ],
+      "projected_box": [
+        0,
+        1.7086421880069942e-8
+      ],
+      "combined_box": [
+        0,
+        1.7086421880069942e-8
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.02,
+      "split_norm": 0.006535752037795547,
+      "ideal_split_to_endpoint_error": 1.591166512868161e-15,
+      "projected_split_norm": 0,
+      "additional_projection_calls": 52,
+      "additional_gram_diagonal_pairs": 0
+    },
+    {
+      "case": "fresh255",
+      "event": "three-level-union",
+      "intermediate": true,
+      "old_radius": 0.006026950863858405,
+      "signed_radius": 0.00025937441773860037,
+      "projected_radius": 0.00014361961184305994,
+      "combined_radius": 0.00014361961184305994,
+      "signed_box": [
+        0.6931521647327109,
+        0.6936709135681881
+      ],
+      "projected_box": [
+        0.6932679027191602,
+        0.6935551419428463
+      ],
+      "combined_box": [
+        0.6932679027191602,
+        0.6935551419428463
+      ],
+      "initial_correction": 0.00008019135712189485,
+      "commutator_budget": 0.01984313483298443,
+      "split_norm": 0.006535752037795547,
+      "ideal_split_to_endpoint_error": 1.591166512868161e-15,
+      "projected_split_norm": 0.006535752037780676,
+      "additional_projection_calls": 156,
+      "additional_gram_diagonal_pairs": 410
+    },
+    {
+      "case": "fresh255",
+      "event": "coarse-odd-branches",
+      "intermediate": false,
+      "old_radius": 0.00002135785178570108,
+      "signed_radius": 0.00002135785178570108,
+      "projected_radius": 8.009260256289326e-9,
+      "combined_radius": 8.009260256289326e-9,
+      "signed_box": [
+        0,
+        0.00004271570357140216
+      ],
+      "projected_box": [
+        0,
+        1.601852051257865e-8
+      ],
+      "combined_box": [
+        0,
+        1.601852051257865e-8
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.019364916731037084,
+      "split_norm": 0.006535752037795547,
+      "ideal_split_to_endpoint_error": 1.591166512868161e-15,
+      "projected_split_norm": 0,
+      "additional_projection_calls": 156,
+      "additional_gram_diagonal_pairs": 0
+    },
+    {
+      "case": "fresh255",
+      "event": "seeded-minority",
+      "intermediate": true,
+      "old_radius": 0.005632902063481493,
+      "signed_radius": 0.00014031622142410272,
+      "projected_radius": 0.00012180259679200889,
+      "combined_radius": 0.00012180259679200889,
+      "signed_box": [
+        0.2463654748403069,
+        0.2466461072831551
+      ],
+      "projected_box": [
+        0.24638398354258195,
+        0.24662758873616597
+      ],
+      "combined_box": [
+        0.24638398354258195,
+        0.24662758873616597
+      ],
+      "initial_correction": 0.00008019135712147851,
+      "commutator_budget": 0.01073472752332354,
+      "split_norm": 0.006535752037795547,
+      "ideal_split_to_endpoint_error": 1.591166512868161e-15,
+      "projected_split_norm": 0.006535752037765305,
+      "additional_projection_calls": 260,
+      "additional_gram_diagonal_pairs": 199
+    },
+    {
+      "case": "fresh255",
+      "event": "seeded-half",
+      "intermediate": true,
+      "old_radius": 0.006533031326730082,
+      "signed_radius": 0.0002614248403003394,
+      "projected_radius": 0.00018741754379580922,
+      "combined_radius": 0.00018741754379580922,
+      "signed_box": [
+        0.4858021879953397,
+        0.4863250376759404
+      ],
+      "projected_box": [
+        0.48587617820542295,
+        0.48625101329301457
+      ],
+      "combined_box": [
+        0.48587617820542295,
+        0.48625101329301457
+      ],
+      "initial_correction": 0.00008019135712156178,
+      "commutator_budget": 0.02,
+      "split_norm": 0.006535752037795547,
+      "ideal_split_to_endpoint_error": 1.591166512868161e-15,
+      "projected_split_norm": 0.006535752037771491,
+      "additional_projection_calls": 832,
+      "additional_gram_diagonal_pairs": 268
+    },
+    {
+      "case": "fresh255",
+      "event": "seeded-mixed-depth",
+      "intermediate": true,
+      "old_radius": 0.006394689036394285,
+      "signed_radius": 0.00021035538647251606,
+      "projected_radius": 0.00013249422764069485,
+      "combined_radius": 0.00013249422764069485,
+      "signed_box": [
+        0.39649606318426506,
+        0.3969167739572101
+      ],
+      "projected_box": [
+        0.39657393540588753,
+        0.3968389238611689
+      ],
+      "combined_box": [
+        0.39657393540588753,
+        0.3968389238611689
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.016092991486979666,
+      "split_norm": 0.006535752037795547,
+      "ideal_split_to_endpoint_error": 1.591166512868161e-15,
+      "projected_split_norm": 6.659084658940696e-17,
+      "additional_projection_calls": 468,
+      "additional_gram_diagonal_pairs": 21
+    },
+    {
+      "case": "fresh255",
+      "event": "deep-two-point",
+      "intermediate": false,
+      "old_radius": 0.00002135785178570108,
+      "signed_radius": 1.5911027126880426e-15,
+      "projected_radius": 1.3242129234879394e-30,
+      "combined_radius": 1.3242129234879394e-30,
+      "signed_box": [
+        0,
+        3.1822054253760852e-15
+      ],
+      "projected_box": [
+        0,
+        2.6484258469758787e-30
+      ],
+      "combined_box": [
+        0,
+        2.6484258469758787e-30
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 2.350988701644575e-40,
+      "split_norm": 0.006535752037795547,
+      "ideal_split_to_endpoint_error": 1.591166512868161e-15,
+      "projected_split_norm": 9.228174077257268e-55,
+      "additional_projection_calls": 104,
+      "additional_gram_diagonal_pairs": 3
+    },
+    {
+      "case": "fresh511",
+      "event": "digit-zero",
+      "intermediate": false,
+      "old_radius": 0.000019840526425007887,
+      "signed_radius": 0.000019840526425007887,
+      "projected_radius": 5.079209774994098e-9,
+      "combined_radius": 5.079209774994098e-9,
+      "signed_box": [
+        0.99996031894715,
+        1
+      ],
+      "projected_box": [
+        0.9999999898415805,
+        1
+      ],
+      "combined_box": [
+        0.9999999898415805,
+        1
+      ],
+      "initial_correction": 0.00007276961985458463,
+      "commutator_budget": 0.016,
+      "split_norm": 0.00629931159565821,
+      "ideal_split_to_endpoint_error": 2.5388337561771197e-15,
+      "projected_split_norm": 0.00629931159565821,
+      "additional_projection_calls": 52,
+      "additional_gram_diagonal_pairs": 614
+    },
+    {
+      "case": "fresh511",
+      "event": "digit-nonzero",
+      "intermediate": false,
+      "old_radius": 0.00001984052642498539,
+      "signed_radius": 0.00001984052642498539,
+      "projected_radius": 5.07920980232318e-9,
+      "combined_radius": 5.07920980232318e-9,
+      "signed_box": [
+        0,
+        0.00003968105284997078
+      ],
+      "projected_box": [
+        0,
+        1.015841960464636e-8
+      ],
+      "combined_box": [
+        0,
+        1.015841960464636e-8
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.016,
+      "split_norm": 0.00629931159565821,
+      "ideal_split_to_endpoint_error": 2.5388337561771197e-15,
+      "projected_split_norm": 0,
+      "additional_projection_calls": 52,
+      "additional_gram_diagonal_pairs": 0
+    },
+    {
+      "case": "fresh511",
+      "event": "three-level-union",
+      "intermediate": true,
+      "old_radius": 0.005264017986800873,
+      "signed_radius": 0.00019999330446829333,
+      "projected_radius": 0.00009494422627309707,
+      "combined_radius": 0.00009494422627309707,
+      "signed_box": [
+        0.7744329646222632,
+        0.7748329512311998
+      ],
+      "projected_box": [
+        0.7745380037007605,
+        0.7747278921533067
+      ],
+      "combined_box": [
+        0.7745380037007605,
+        0.7747278921533067
+      ],
+      "initial_correction": 0.00007276961985469566,
+      "commutator_budget": 0.015874507866387545,
+      "split_norm": 0.00629931159565821,
+      "ideal_split_to_endpoint_error": 2.5388337561771197e-15,
+      "projected_split_norm": 0.006299311595636482,
+      "additional_projection_calls": 156,
+      "additional_gram_diagonal_pairs": 410
+    },
+    {
+      "case": "fresh511",
+      "event": "coarse-odd-branches",
+      "intermediate": false,
+      "old_radius": 0.00001984052642498539,
+      "signed_radius": 0.00001984052642498539,
+      "projected_radius": 4.7617591896858685e-9,
+      "combined_radius": 4.7617591896858685e-9,
+      "signed_box": [
+        0,
+        0.00003968105284997078
+      ],
+      "projected_box": [
+        0,
+        9.523518379371737e-9
+      ],
+      "combined_box": [
+        0,
+        9.523518379371737e-9
+      ],
+      "initial_correction": 0,
+      "commutator_budget": 0.01549193338482967,
+      "split_norm": 0.00629931159565821,
+      "ideal_split_to_endpoint_error": 2.5388337561771197e-15,
+      "projected_split_norm": 0,
+      "additional_projection_calls": 156,
+      "additional_gram_diagonal_pairs": 0
+    },
+    {
+      "case": "fresh511",
+      "event": "seeded-minority",
+      "intermediate": true,
+      "old_radius": 0.00481234380506583,
+      "signed_radius": 0.00010819226135752591,
+      "projected_radius": 0.000045564862349425916,
+      "combined_radius": 0.000045564862349425916,
+      "signed_box": [
+        0.17725027489434858,
+        0.17746665941706363
+      ],
+      "projected_box": [
+        0.17731290521985454,
+        0.1774040349445534
+      ],
+      "combined_box": [
+        0.17731290521985454,
+        0.1774040349445534
+      ],
+      "initial_correction": -2.7755575615628914e-17,
+      "commutator_budget": 0.008587782018658834,
+      "split_norm": 0.00629931159565821,
+      "ideal_split_to_endpoint_error": 2.5388337561771197e-15,
+      "projected_split_norm": 4.602741507868935e-17,
+      "additional_projection_calls": 260,
+      "additional_gram_diagonal_pairs": 12
+    },
+    {
+      "case": "fresh511",
+      "event": "seeded-half",
+      "intermediate": true,
+      "old_radius": 0.006215584289627041,
+      "signed_radius": 0.00020157430380995933,
+      "projected_radius": 0.00013044901379166696,
+      "combined_radius": 0.00013044901379166696,
+      "signed_box": [
+        0.5810092374778826,
+        0.5814123860855025
+      ],
+      "projected_box": [
+        0.5810803526094781,
+        0.5813412506370614
+      ],
+      "combined_box": [
+        0.5810803526094781,
+        0.5813412506370614
+      ],
+      "initial_correction": 0.00007276961985425157,
+      "commutator_budget": 0.016,
+      "split_norm": 0.00629931159565821,
+      "ideal_split_to_endpoint_error": 2.5388337561771197e-15,
+      "projected_split_norm": 0.0062993115956255325,
+      "additional_projection_calls": 832,
+      "additional_gram_diagonal_pairs": 268
+    },
+    {
+      "case": "fresh511",
+      "event": "seeded-mixed-depth",
+      "intermediate": false,
+      "old_radius": 0.00155556761956105,
+      "signed_radius": 0.00016666108705778743,
+      "projected_radius": 0.00002073916222084058,
+      "combined_radius": 0.00002073916222084058,
+      "signed_box": [
+        0.015317874864033442,
+        0.015651197038149017
+      ],
+      "projected_box": [
+        0.015463803733102533,
+        0.015505282057544215
+      ],
+      "combined_box": [
+        0.015463803733102533,
+        0.015505282057544215
+      ],
+      "initial_correction": 5.204170427930421e-18,
+      "commutator_budget": 0.013228756555322952,
+      "split_norm": 0.00629931159565821,
+      "ideal_split_to_endpoint_error": 2.5388337561771197e-15,
+      "projected_split_norm": 2.501853776554201e-17,
+      "additional_projection_calls": 468,
+      "additional_gram_diagonal_pairs": 9
+    },
+    {
+      "case": "fresh511",
+      "event": "deep-two-point",
+      "intermediate": false,
+      "old_radius": 0.00001984052642498539,
+      "signed_radius": 2.5387413795128824e-15,
+      "projected_radius": 3.2388464040012414e-30,
+      "combined_radius": 3.2388464040012414e-30,
+      "signed_box": [
+        0,
+        5.077482759025765e-15
+      ],
+      "projected_box": [
+        0,
+        6.477692808002483e-30
+      ],
+      "combined_box": [
+        0,
+        6.477692808002483e-30
+      ],
+      "initial_correction": -1.656084321055619e-170,
+      "commutator_budget": 5.527147875260445e-79,
+      "split_norm": 0.00629931159565821,
+      "ideal_split_to_endpoint_error": 2.5388337561771197e-15,
+      "projected_split_norm": 2.581667711353055e-93,
+      "additional_projection_calls": 104,
+      "additional_gram_diagonal_pairs": 3
+    }
+  ]
+}

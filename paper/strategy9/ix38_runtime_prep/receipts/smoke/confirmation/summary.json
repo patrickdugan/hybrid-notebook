@@ -1,0 +1,142 @@
+{
+  "expected": 6,
+  "completed": 6,
+  "failures": [],
+  "checks": 72,
+  "pairedCapChecks": 24,
+  "pairedCapViolations": 0,
+  "byMode": {
+    "forward_audit": {
+      "completeCases": 1,
+      "wins": 0,
+      "medianRatio": 1.0564038324812945,
+      "aggregateRatio": 1.0564038324812945,
+      "perCase": [
+        {
+          "id": "32-sparse-dense:confirmation:0",
+          "medianWallNs": 3120300,
+          "forwardMedianNs": 2953700,
+          "ratio": 1.0564038324812945,
+          "minWallNs": 3120300,
+          "maxWallNs": 3120300,
+          "medianCpuUs": 0,
+          "medianProcessWallNs": 58492200,
+          "maxPeakRssKiB": 43400,
+          "quoteViolations": 0,
+          "empiricalCapViolations": 0,
+          "controllerNs": 0
+        }
+      ]
+    },
+    "forward": {
+      "completeCases": 1,
+      "wins": 0,
+      "medianRatio": 1,
+      "aggregateRatio": 1,
+      "perCase": [
+        {
+          "id": "32-sparse-dense:confirmation:0",
+          "medianWallNs": 2953700,
+          "forwardMedianNs": 2953700,
+          "ratio": 1,
+          "minWallNs": 2953700,
+          "maxWallNs": 2953700,
+          "medianCpuUs": 0,
+          "medianProcessWallNs": 57042700,
+          "maxPeakRssKiB": 43296,
+          "quoteViolations": 0,
+          "empiricalCapViolations": 0,
+          "controllerNs": 0
+        }
+      ]
+    },
+    "eager": {
+      "completeCases": 1,
+      "wins": 1,
+      "medianRatio": 0.8975522226360159,
+      "aggregateRatio": 0.8975522226360159,
+      "perCase": [
+        {
+          "id": "32-sparse-dense:confirmation:0",
+          "medianWallNs": 2651100,
+          "forwardMedianNs": 2953700,
+          "ratio": 0.8975522226360159,
+          "minWallNs": 2651100,
+          "maxWallNs": 2651100,
+          "medianCpuUs": 0,
+          "medianProcessWallNs": 58773700,
+          "maxPeakRssKiB": 43244,
+          "quoteViolations": 0,
+          "empiricalCapViolations": 0,
+          "controllerNs": 0
+        }
+      ]
+    },
+    "lazy": {
+      "completeCases": 1,
+      "wins": 1,
+      "medianRatio": 0.8615296069336764,
+      "aggregateRatio": 0.8615296069336764,
+      "perCase": [
+        {
+          "id": "32-sparse-dense:confirmation:0",
+          "medianWallNs": 2544700,
+          "forwardMedianNs": 2953700,
+          "ratio": 0.8615296069336764,
+          "minWallNs": 2544700,
+          "maxWallNs": 2544700,
+          "medianCpuUs": 16000,
+          "medianProcessWallNs": 65562800,
+          "maxPeakRssKiB": 43256,
+          "quoteViolations": 0,
+          "empiricalCapViolations": 0,
+          "controllerNs": 0
+        }
+      ]
+    },
+    "capped_opportunistic": {
+      "completeCases": 1,
+      "wins": 0,
+      "medianRatio": 1.0333480041981244,
+      "aggregateRatio": 1.0333480041981244,
+      "perCase": [
+        {
+          "id": "32-sparse-dense:confirmation:0",
+          "medianWallNs": 3052200,
+          "forwardMedianNs": 2953700,
+          "ratio": 1.0333480041981244,
+          "minWallNs": 3052200,
+          "maxWallNs": 3052200,
+          "medianCpuUs": 16000,
+          "medianProcessWallNs": 57623400,
+          "maxPeakRssKiB": 43428,
+          "quoteViolations": 1,
+          "empiricalCapViolations": 0,
+          "controllerNs": 19500
+        }
+      ]
+    },
+    "capped_patient": {
+      "completeCases": 1,
+      "wins": 1,
+      "medianRatio": 0.9550394420557267,
+      "aggregateRatio": 0.9550394420557267,
+      "perCase": [
+        {
+          "id": "32-sparse-dense:confirmation:0",
+          "medianWallNs": 2820900,
+          "forwardMedianNs": 2953700,
+          "ratio": 0.9550394420557267,
+          "minWallNs": 2820900,
+          "maxWallNs": 2820900,
+          "medianCpuUs": 0,
+          "medianProcessWallNs": 54974800,
+          "maxPeakRssKiB": 43300,
+          "quoteViolations": 1,
+          "empiricalCapViolations": 0,
+          "controllerNs": 18600
+        }
+      ]
+    }
+  }
+}

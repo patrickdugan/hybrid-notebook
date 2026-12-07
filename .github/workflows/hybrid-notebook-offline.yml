@@ -1,0 +1,48 @@
+name: Hybrid notebook offline replay
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - 'research/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify source hashes and deterministic integer pilot
+        run: |
+          python provenance/verify_spectral_blob_import.py
+          p=paper/strategy9/ix40a_fused_adjoint_pilot
+          node "$p/pilot.mjs" > "$RUNNER_TEMP/ix40a.json"
+          diff -u "$p/receipt.json" "$RUNNER_TEMP/ix40a.json"
+  quantum-offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CPU-only Qiskit core
+        run: python -m pip install 'qiskit==2.6.2'
+      - name: Replay archived counts and validate next native circuits
+        run: |
+          p=paper/strategy9
+          python "$p/ix41q_fez_observable/verify_results.py" "$p/ix41q_fez_observable/results"
+          python "$p/ix42q_matched_phase/verify_results.py" "$p/ix42q_matched_phase/results"
+          python "$p/ix43q_phase_depth/run.py" build --out "$RUNNER_TEMP/ix43q-frozen"

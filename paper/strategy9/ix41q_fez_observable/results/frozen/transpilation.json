@@ -1,0 +1,1146 @@
+{
+  "backend": "ibm_fez",
+  "backend_version": "1.3.37",
+  "calibration_last_update": "2026-12-07T12:20:48+08:00",
+  "calibration_read_utc": "2026-12-07T05:13:16.428298+00:00",
+  "device_operational_at_compile": true,
+  "shots_per_circuit": 512,
+  "circuits": 15,
+  "job_limit": 1,
+  "max_execution_time_seconds": 6,
+  "init_qubits": true,
+  "rep_delay_seconds": 0.00025,
+  "dynamical_decoupling": false,
+  "gate_twirling": false,
+  "measurement_twirling": false,
+  "tag": "ix41q-4969ef703d246a7a",
+  "remaining_seconds_at_compile": 138,
+  "backend_max_circuits": null,
+  "usage_estimate": {
+    "scheduled_seconds": 3.954381824,
+    "conservative_seconds": 5.188000000000001,
+    "modeled_subjobs": 1,
+    "approx_overhead_seconds": 2,
+    "estimate_contingency_seconds": 0.5,
+    "conservative_shot_floor_seconds": 0.00035,
+    "source": "https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute/estimate-job-run-time"
+  },
+  "local_estimate_scope": "One small 15-PUB job on the Open plan. No extra calibration, dry-run, or mitigation executions.",
+  "matched_initial_layout": [
+    136,
+    145,
+    123,
+    142,
+    144,
+    146,
+    143
+  ],
+  "candidate_connected_subgraphs": 1591,
+  "candidates": [
+    {
+      "layout": [
+        123,
+        145,
+        124,
+        136,
+        144,
+        146,
+        143
+      ],
+      "score": [
+        0.815351641532541,
+        0.0030835048390495945,
+        279,
+        690
+      ],
+      "num_readout_restoration_swaps": 18
+    },
+    {
+      "layout": [
+        136,
+        146,
+        123,
+        143,
+        145,
+        124,
+        144
+      ],
+      "score": [
+        0.9173953940187566,
+        0.0030835048390495945,
+        321,
+        685
+      ],
+      "num_readout_restoration_swaps": 24
+    },
+    {
+      "layout": [
+        136,
+        145,
+        123,
+        142,
+        144,
+        146,
+        143
+      ],
+      "score": [
+        0.6632456675986876,
+        0.0030835048390495945,
+        207,
+        501
+      ],
+      "num_readout_restoration_swaps": 10
+    },
+    {
+      "layout": [
+        136,
+        146,
+        123,
+        143,
+        145,
+        142,
+        144
+      ],
+      "score": [
+        0.7746174583809031,
+        0.0030835048390495945,
+        255,
+        544
+      ],
+      "num_readout_restoration_swaps": 12
+    },
+    {
+      "layout": [
+        136,
+        146,
+        142,
+        143,
+        145,
+        147,
+        144
+      ],
+      "score": [
+        0.7518570313466209,
+        0.004166866015876292,
+        255,
+        619
+      ],
+      "num_readout_restoration_swaps": 18
+    },
+    {
+      "layout": [
+        136,
+        145,
+        146,
+        142,
+        144,
+        147,
+        143
+      ],
+      "score": [
+        0.7846337438894893,
+        0.004166866015876292,
+        247,
+        637
+      ],
+      "num_readout_restoration_swaps": 14
+    },
+    {
+      "layout": [
+        143,
+        147,
+        137,
+        144,
+        146,
+        142,
+        145
+      ],
+      "score": [
+        0.8628199895597952,
+        0.004166866015876292,
+        271,
+        607
+      ],
+      "num_readout_restoration_swaps": 12
+    },
+    {
+      "layout": [
+        142,
+        146,
+        137,
+        143,
+        145,
+        147,
+        144
+      ],
+      "score": [
+        0.9080497247951056,
+        0.004166866015876292,
+        295,
+        626
+      ],
+      "num_readout_restoration_swaps": 12
+    },
+    {
+      "layout": [
+        122,
+        142,
+        124,
+        123,
+        143,
+        144,
+        136
+      ],
+      "score": [
+        0.7544262092234572,
+        0.0030835048390495945,
+        231,
+        548
+      ],
+      "num_readout_restoration_swaps": 12
+    },
+    {
+      "layout": [
+        142,
+        123,
+        122,
+        144,
+        136,
+        124,
+        143
+      ],
+      "score": [
+        0.682337635429818,
+        0.0030835048390495945,
+        211,
+        524
+      ],
+      "num_readout_restoration_swaps": 8
+    }
+  ],
+  "selection": "Shortlist five calibrated subgraphs by CZ sum plus half readout sum and worst link. Shortlist two logical mappings per graph by weighted interaction distance. Minimize actual total CZ plus readout error proxy, worst CZ error, CZ count, depth, then layout, with readout restoration included.",
+  "seed_transpiler": 4107,
+  "routing_optimization_level": 3,
+  "restoration_translation_level": 0,
+  "software": {
+    "python": "3.12.10",
+    "qiskit": "2.6.2",
+    "qiskit_ibm_runtime": "0.52.0",
+    "numpy": "2.5.4"
+  },
+  "source_commit": "e390eff8a47e6de670e1bb44e5aba5b768907969",
+  "source_sha256": {
+    "manifest.json": "0e9858f7cfb634fb3b06ec7445305b967362c830e11373697de6de4cdbac5c77",
+    "verify_cpu.py": "f178fbf47f1c4e0219761b778c3d350f686d1ef6dfa18990a450d3a760ba327a",
+    "run.py": "94545347a528b090031a636769862f81818b9911dfb22e2ff17f77a49742cc22",
+    "fez.py": "10431f11f00b65fd11ffe2af112ffe2669fb47db115aa61ed99558a522f90785"
+  },
+  "logical_qpy_sha256": "14dd16568cfbf32ea6706e419806954e57bc78238eedd1a35dd1dec50510f2c1",
+  "registry_sha256": "6cb7323ce7e2eb22b18628c17ba000be8fc9d34ad82d5c5a63cfaaae5938a835",
+  "stage_c_zip_sha256": "b14a82b470ad0c6d08db9a5cee7a06baeab74296d5ed38c37feecaa6e521fccb",
+  "selected_sha256": "4969ef703d246a7aff867d46f3d4ab55940e71774df4262b253cbff5b80d603c",
+  "ordered_names": [
+    "product__basis",
+    "product__char0",
+    "product__char1",
+    "product__char2",
+    "product__char3",
+    "correlated__basis",
+    "correlated__char0",
+    "correlated__char1",
+    "correlated__char2",
+    "correlated__char3",
+    "singleton__basis",
+    "singleton__char0",
+    "singleton__char1",
+    "singleton__char2",
+    "singleton__char3"
+  ],
+  "circuit_details": [
+    {
+      "name": "product__basis",
+      "native_gate_counts": {
+        "measure": 6,
+        "rz": 4,
+        "sx": 2,
+        "x": 2
+      },
+      "cz_links": {},
+      "depth": 4,
+      "readout_before_restoration": [
+        136,
+        145,
+        123,
+        142,
+        144,
+        146
+      ],
+      "readout_physical_by_cbit": [
+        136,
+        145,
+        123,
+        142,
+        144,
+        146
+      ],
+      "restoration_swaps": [],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 1.684e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2500000000000001,
+        0.2500000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2500000000000001,
+        0.2500000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ideal_max_abs_error": 2.220446049250313e-16,
+      "total_cz_and_readout_error_proxy": 0.044677734375,
+      "worst_cz_error": 0.0,
+      "qpy_sha256": "3a2f5cd738727586e0208e8b39c3e310fc704099aeba5b684d885a4fa93f9243"
+    },
+    {
+      "name": "product__char0",
+      "native_gate_counts": {
+        "sx": 45,
+        "cz": 25,
+        "rz": 22,
+        "x": 2,
+        "measure": 1
+      },
+      "cz_links": {
+        "144,145": 6,
+        "136,143": 3,
+        "123,136": 3,
+        "143,144": 8,
+        "142,143": 2,
+        "145,146": 3
+      },
+      "depth": 54,
+      "readout_before_restoration": [
+        144
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [
+        [
+          144,
+          143
+        ]
+      ],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 3.5720000000000007e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.6250000000000007,
+        0.37500000000000033
+      ],
+      "ideal_max_abs_error": 1.1102230246251565e-15,
+      "total_cz_and_readout_error_proxy": 0.06272678090923922,
+      "worst_cz_error": 0.0030835048390495945,
+      "qpy_sha256": "2aa24c28c5f3d878251ed770263bc2ebfe6a38ed23d1d35cdf4b274de2063d44"
+    },
+    {
+      "name": "product__char1",
+      "native_gate_counts": {
+        "sx": 45,
+        "cz": 25,
+        "rz": 23,
+        "x": 2,
+        "measure": 1
+      },
+      "cz_links": {
+        "144,145": 6,
+        "136,143": 3,
+        "123,136": 3,
+        "143,144": 8,
+        "142,143": 2,
+        "145,146": 3
+      },
+      "depth": 56,
+      "readout_before_restoration": [
+        144
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [
+        [
+          144,
+          143
+        ]
+      ],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 3.5720000000000007e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.6250000000000007,
+        0.37500000000000056
+      ],
+      "ideal_max_abs_error": 1.1102230246251565e-15,
+      "total_cz_and_readout_error_proxy": 0.06272678090923922,
+      "worst_cz_error": 0.0030835048390495945,
+      "qpy_sha256": "d1f63da0356815884ae07f99eae1fb28a27c2e4ace4f35ac82af88011e929870"
+    },
+    {
+      "name": "product__char2",
+      "native_gate_counts": {
+        "rz": 13,
+        "sx": 8,
+        "cz": 4,
+        "x": 3,
+        "measure": 1
+      },
+      "cz_links": {
+        "136,143": 1,
+        "142,143": 2,
+        "143,144": 1
+      },
+      "depth": 15,
+      "readout_before_restoration": [
+        143
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        143,
+        144
+      ],
+      "scheduled_alap_seconds": 2.0520000000000004e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.5000000000000002,
+        0.5000000000000002
+      ],
+      "ideal_max_abs_error": 5.551115123125783e-16,
+      "total_cz_and_readout_error_proxy": 0.014467123321719011,
+      "worst_cz_error": 0.0030835048390495945,
+      "qpy_sha256": "c1350cb286238e651f8daa771d99f231c98fe224d9bd385e236ee9e94e01f445"
+    },
+    {
+      "name": "product__char3",
+      "native_gate_counts": {
+        "rz": 8,
+        "sx": 4,
+        "x": 3,
+        "cz": 2,
+        "measure": 1
+      },
+      "cz_links": {
+        "136,143": 1,
+        "142,143": 1
+      },
+      "depth": 8,
+      "readout_before_restoration": [
+        143
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        143,
+        144
+      ],
+      "scheduled_alap_seconds": 1.844e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.5000000000000004,
+        0.5000000000000004
+      ],
+      "ideal_max_abs_error": 7.771561172376096e-16,
+      "total_cz_and_readout_error_proxy": 0.009198432111956395,
+      "worst_cz_error": 0.0021851863707130215,
+      "qpy_sha256": "51e6c6109eaec06731f1c4237e1d633d1c3c54e4ab2452c70c497702d8cce694"
+    },
+    {
+      "name": "correlated__basis",
+      "native_gate_counts": {
+        "sx": 17,
+        "rz": 13,
+        "cz": 8,
+        "measure": 6,
+        "x": 1
+      },
+      "cz_links": {
+        "144,145": 1,
+        "142,143": 6,
+        "136,143": 1
+      },
+      "depth": 19,
+      "readout_before_restoration": [
+        136,
+        145,
+        123,
+        143,
+        144,
+        146
+      ],
+      "readout_physical_by_cbit": [
+        136,
+        145,
+        123,
+        142,
+        144,
+        146
+      ],
+      "restoration_swaps": [
+        [
+          142,
+          143
+        ]
+      ],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 2.3040000000000003e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2500000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2500000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2500000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2500000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ideal_max_abs_error": 2.220446049250313e-16,
+      "total_cz_and_readout_error_proxy": 0.061627857367054256,
+      "worst_cz_error": 0.0021851863707130215,
+      "qpy_sha256": "454bf2adf6bc85cab0363f883c4cc0837e19f0fa5e66fed0b834b0f62bcb5606"
+    },
+    {
+      "name": "correlated__char0",
+      "native_gate_counts": {
+        "sx": 58,
+        "cz": 32,
+        "rz": 30,
+        "x": 2,
+        "measure": 1
+      },
+      "cz_links": {
+        "144,145": 8,
+        "136,143": 10,
+        "142,143": 3,
+        "143,144": 9,
+        "123,136": 1,
+        "145,146": 1
+      },
+      "depth": 81,
+      "readout_before_restoration": [
+        145
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          143
+        ]
+      ],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 4.468000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.5000000000000004,
+        0.5000000000000004
+      ],
+      "ideal_max_abs_error": 7.216449660063518e-16,
+      "total_cz_and_readout_error_proxy": 0.07793226508327777,
+      "worst_cz_error": 0.0030835048390495945,
+      "qpy_sha256": "6c1ab6c416edebf96474fa2fe681b477b3bb4b7173b9216bcd1e5ed8c1895b74"
+    },
+    {
+      "name": "correlated__char1",
+      "native_gate_counts": {
+        "sx": 58,
+        "cz": 32,
+        "rz": 25,
+        "x": 1,
+        "measure": 1
+      },
+      "cz_links": {
+        "144,145": 8,
+        "136,143": 10,
+        "142,143": 3,
+        "143,144": 9,
+        "123,136": 1,
+        "145,146": 1
+      },
+      "depth": 79,
+      "readout_before_restoration": [
+        145
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          143
+        ]
+      ],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 4.444000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.5000000000000006,
+        0.5000000000000003
+      ],
+      "ideal_max_abs_error": 8.881784197001252e-16,
+      "total_cz_and_readout_error_proxy": 0.07793226508327777,
+      "worst_cz_error": 0.0030835048390495945,
+      "qpy_sha256": "b9040c238a4c3b9e4b0f5c73d189c9e62de6d431cb9893ed3f0d383401dac546"
+    },
+    {
+      "name": "correlated__char2",
+      "native_gate_counts": {
+        "sx": 19,
+        "rz": 15,
+        "cz": 10,
+        "x": 2,
+        "measure": 1
+      },
+      "cz_links": {
+        "144,145": 1,
+        "136,143": 5,
+        "142,143": 3,
+        "143,144": 1
+      },
+      "depth": 25,
+      "readout_before_restoration": [
+        143
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [],
+      "active_physical_qubits": [
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 2.4880000000000006e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.5000000000000002,
+        0.5000000000000004
+      ],
+      "ideal_max_abs_error": 7.771561172376096e-16,
+      "total_cz_and_readout_error_proxy": 0.02651640324643828,
+      "worst_cz_error": 0.0030835048390495945,
+      "qpy_sha256": "bed06df598e1dd16b95308e66ca92c7a3259da6b0c650e20fa49a172e110ccc1"
+    },
+    {
+      "name": "correlated__char3",
+      "native_gate_counts": {
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "x": 3,
+        "measure": 1
+      },
+      "cz_links": {
+        "144,145": 1,
+        "136,143": 8,
+        "142,143": 4
+      },
+      "depth": 29,
+      "readout_before_restoration": [
+        136
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [
+        [
+          136,
+          143
+        ]
+      ],
+      "active_physical_qubits": [
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 2.7640000000000006e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ],
+      "ideal_max_abs_error": 6.661338147750939e-16,
+      "total_cz_and_readout_error_proxy": 0.03164317356433183,
+      "worst_cz_error": 0.0021851863707130215,
+      "qpy_sha256": "a61e13faa5d9dd84b8adce570aa21ac2be668e609e11371abac37b68e6f7dd4c"
+    },
+    {
+      "name": "singleton__basis",
+      "native_gate_counts": {
+        "measure": 6,
+        "x": 1
+      },
+      "cz_links": {},
+      "depth": 2,
+      "readout_before_restoration": [
+        136,
+        145,
+        123,
+        142,
+        144,
+        146
+      ],
+      "readout_physical_by_cbit": [
+        136,
+        145,
+        123,
+        142,
+        144,
+        146
+      ],
+      "restoration_swaps": [],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 1.684e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ideal_max_abs_error": 0.0,
+      "total_cz_and_readout_error_proxy": 0.044677734375,
+      "worst_cz_error": 0.0,
+      "qpy_sha256": "b6d3ba6c33bf0a569350224ab5c636e524147c271d2ec4eaa14bc42ae19512b3"
+    },
+    {
+      "name": "singleton__char0",
+      "native_gate_counts": {
+        "sx": 47,
+        "cz": 25,
+        "rz": 21,
+        "x": 2,
+        "measure": 1
+      },
+      "cz_links": {
+        "144,145": 6,
+        "136,143": 3,
+        "123,136": 3,
+        "143,144": 8,
+        "142,143": 2,
+        "145,146": 3
+      },
+      "depth": 54,
+      "readout_before_restoration": [
+        144
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [
+        [
+          144,
+          143
+        ]
+      ],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 3.5720000000000007e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.8535533905932747,
+        0.14644660940672624
+      ],
+      "ideal_max_abs_error": 1.2212453270876722e-15,
+      "total_cz_and_readout_error_proxy": 0.06272678090923922,
+      "worst_cz_error": 0.0030835048390495945,
+      "qpy_sha256": "a1fd99bbb9f3aabcd4c89f2675c14b42777274d951669ac71272d9734318b3b0"
+    },
+    {
+      "name": "singleton__char1",
+      "native_gate_counts": {
+        "sx": 47,
+        "cz": 25,
+        "rz": 22,
+        "x": 2,
+        "measure": 1
+      },
+      "cz_links": {
+        "144,145": 6,
+        "136,143": 3,
+        "123,136": 3,
+        "143,144": 8,
+        "142,143": 2,
+        "145,146": 3
+      },
+      "depth": 55,
+      "readout_before_restoration": [
+        144
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [
+        [
+          144,
+          143
+        ]
+      ],
+      "active_physical_qubits": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "scheduled_alap_seconds": 3.5720000000000007e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.14644660940672613,
+        0.8535533905932742
+      ],
+      "ideal_max_abs_error": 8.881784197001252e-16,
+      "total_cz_and_readout_error_proxy": 0.06272678090923922,
+      "worst_cz_error": 0.0030835048390495945,
+      "qpy_sha256": "dcf34610882757d4dcb1d90cc9e4908487802e97f737203e0aa84bb21756529e"
+    },
+    {
+      "name": "singleton__char2",
+      "native_gate_counts": {
+        "rz": 6,
+        "sx": 6,
+        "cz": 4,
+        "x": 1,
+        "measure": 1
+      },
+      "cz_links": {
+        "136,143": 1,
+        "142,143": 2,
+        "143,144": 1
+      },
+      "depth": 13,
+      "readout_before_restoration": [
+        143
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [],
+      "active_physical_qubits": [
+        136,
+        142,
+        143,
+        144
+      ],
+      "scheduled_alap_seconds": 2.0280000000000003e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        3.0814879110195787e-31,
+        1.0
+      ],
+      "ideal_max_abs_error": 4.440892098500626e-16,
+      "total_cz_and_readout_error_proxy": 0.014467123321719011,
+      "worst_cz_error": 0.0030835048390495945,
+      "qpy_sha256": "e27ca76389d49b0f844950c1f66ae0fd59ce7c515be59ee3bb3feda0d0c82bee"
+    },
+    {
+      "name": "singleton__char3",
+      "native_gate_counts": {
+        "rz": 2,
+        "sx": 2,
+        "cz": 2,
+        "x": 1,
+        "measure": 1
+      },
+      "cz_links": {
+        "136,143": 1,
+        "142,143": 1
+      },
+      "depth": 7,
+      "readout_before_restoration": [
+        143
+      ],
+      "readout_physical_by_cbit": [
+        143
+      ],
+      "restoration_swaps": [],
+      "active_physical_qubits": [
+        136,
+        142,
+        143
+      ],
+      "scheduled_alap_seconds": 1.844e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ],
+      "ideal_max_abs_error": 4.440892098500626e-16,
+      "total_cz_and_readout_error_proxy": 0.009198432111956395,
+      "worst_cz_error": 0.0021851863707130215,
+      "qpy_sha256": "42f4fc0ed7b12addb6a833ae6bf69c2628cda1774e9f3147573578aa9a5976b5"
+    }
+  ],
+  "calibration_receipt_sha256": "64c5ceae7956476f4610db1f41c5d558e39217a9b2b99b8deb735fabc90a98cd"
+}

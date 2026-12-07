@@ -1,0 +1,130 @@
+{
+  "shots": 8192,
+  "primary_tests": 5,
+  "primary": {
+    "T1": {
+      "estimate": 0.29337543211774014,
+      "interval": [
+        0.19164895519781955,
+        0.39510190903766074
+      ],
+      "halfwidth": 0.10172647691992058,
+      "historical_repeated_channel_prediction": 0,
+      "prediction_intersects": false,
+      "zero_intersects": false
+    },
+    "R1": {
+      "estimate": 0.8026903934846984,
+      "interval": [
+        0.7009639165647779,
+        0.9044168704046189
+      ],
+      "halfwidth": 0.10172647691992058,
+      "historical_repeated_channel_prediction": 0.7830201281417033,
+      "prediction_intersects": true,
+      "zero_intersects": false
+    },
+    "T2": {
+      "estimate": 0.21482656543024528,
+      "interval": [
+        0.1131000885103247,
+        0.31655304235016585
+      ],
+      "halfwidth": 0.10172647691992058,
+      "historical_repeated_channel_prediction": -0.1632563908249717,
+      "prediction_intersects": false,
+      "zero_intersects": false
+    },
+    "R2": {
+      "estimate": 0.6479665069652334,
+      "interval": [
+        0.5462400300453129,
+        0.7496929838851539
+      ],
+      "halfwidth": 0.10172647691992058,
+      "historical_repeated_channel_prediction": 0.599798138733309,
+      "prediction_intersects": true,
+      "zero_intersects": false
+    },
+    "T2_minus_T1": {
+      "estimate": -0.07854886668749488,
+      "interval": [
+        -0.2224118300000802,
+        0.06531409662509043
+      ],
+      "halfwidth": 0.1438629633125853,
+      "historical_repeated_channel_prediction": -0.1632563908249717,
+      "prediction_intersects": true,
+      "zero_intersects": true
+    }
+  },
+  "raw_means": {
+    "depth1_p3_Y": 0.55859375,
+    "depth0_p3_X": -0.72265625,
+    "depth2_p0_X": 0.765625,
+    "depth1_p4_Y": -0.07421875,
+    "readout_z1": -0.99609375,
+    "depth2_p0_Y": 0.02734375,
+    "readout_z0": 1.0,
+    "depth1_p0_X": 0.8671875,
+    "depth1_p0_Y": 0.0703125,
+    "depth2_p4_Y": -0.046875,
+    "depth2_p3_Y": 0.39453125,
+    "depth1_p4_X": -0.8359375,
+    "depth1_p3_X": -0.56640625,
+    "depth0_p3_Y": 0.6796875,
+    "depth2_p3_X": -0.359375,
+    "depth2_p4_X": -0.59765625
+  },
+  "anchor_point_estimates": {
+    "1": {
+      "x": 0.8515625,
+      "y": 0.072265625,
+      "raw_length": 0.8546233158315367,
+      "angle_degrees": 4.850634646483321
+    },
+    "2": {
+      "x": 0.681640625,
+      "y": 0.037109375,
+      "raw_length": 0.6826500182108555,
+      "angle_degrees": 3.116178272285356
+    }
+  },
+  "readout_offset": 0.001953125,
+  "readout_gain": 0.998046875,
+  "transfer_descriptive": {
+    "0": {
+      "observed": [
+        -0.72265625,
+        0.6796875
+      ],
+      "historical_model_prediction": [
+        -0.6837674306625127,
+        0.7111111806625128
+      ]
+    },
+    "1": {
+      "observed": [
+        -0.56640625,
+        0.55859375
+      ],
+      "historical_model_prediction": [
+        -0.3751576871166865,
+        0.693327738433249
+      ]
+    },
+    "2": {
+      "observed": [
+        -0.359375,
+        0.39453125
+      ],
+      "historical_model_prediction": [
+        -0.1424685356751245,
+        0.6153616858887512
+      ]
+    }
+  },
+  "negative_depth_effect": false,
+  "single_depth_compatible_with_historical_direction": false,
+  "scope": "primary simultaneous Hoeffding intervals conditional on frozen historical direction and independent new draws; historical model prediction uncertainty, drift and correlated shots not included"
+}

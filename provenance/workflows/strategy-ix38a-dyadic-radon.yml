@@ -1,0 +1,66 @@
+name: Strategy IX-38a exact dyadic Radon
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'paper/strategy9/ix38a_dyadic_radon/**'
+      - '.github/workflows/strategy-ix38a-dyadic-radon.yml'
+permissions:
+  contents: read
+jobs:
+  native-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install parent native dependency
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libboost-dev
+      - name: Exact replay and timing
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=paper/strategy9/ix38a_dyadic_radon
+          out="$RUNNER_TEMP/ix38a"
+          mkdir -p "$out"
+          g++ --version > "$out/compiler.txt"
+          lscpu > "$out/cpu.txt"
+          g++ -O3 -DNDEBUG -std=c++17 "$p/radon.cpp" -o "$out/radon"
+          g++ -O3 -DNDEBUG -std=c++17 paper/strategy9/ix37a_native_precision/native.cpp -o "$out/parent_native"
+          cpu=$(python -c 'import os; print(min(os.sched_getaffinity(0)))')
+          ulimit -v 6291456
+          for mode in toy scale controls; do
+            reps=7
+            if [ "$mode" = controls ]; then reps=1; fi
+            python "$p/fixtures.py" "$mode" > "$out/$mode.txt"
+            /usr/bin/time -v -o "$out/$mode.time" timeout 120 taskset -c "$cpu" "$out/radon" "$reps" < "$out/$mode.txt" > "$out/$mode.tsv"
+            extra=()
+            if [ "$mode" = toy ]; then extra=(--parent-native-input "$out/from_radon.txt"); fi
+            python "$p/summarize.py" "$out/$mode.tsv" --mode "$mode" --reps "$reps" --out "$out/${mode}_report.json" "${extra[@]}" > "$out/${mode}_summary.json"
+            rm "$out/$mode.txt"
+          done
+          timeout 120 taskset -c "$cpu" "$out/parent_native" 1 < "$out/from_radon.txt" > "$out/from_radon.tsv"
+          python "$p/verify_parent.py" "$out/from_radon.tsv" paper/strategy9/ix35_observable_adjoint/results.json > "$out/parent_check.json"
+          python - "$p" "$out" <<'PY'
+          import json,pathlib,sys
+          p,out=map(pathlib.Path,sys.argv[1:])
+          ref=json.loads((p/'local_summary_compact.json').read_text())
+          for mode in ['toy','scale','controls']:
+              actual=json.loads((out/(mode+'_report.json')).read_text())['checks']
+              for k in ['cases','directions','raw_bins_per_recursive_arm','output_digest_sha256']:
+                  assert actual[k]==ref['checks'][mode][k], (mode,k,actual[k])
+          q=json.loads((out/'parent_check.json').read_text())
+          assert q['native_parent_exact_matches']==60
+          assert q['reference_sha256']==ref['checks']['native_parent_reference_sha256']
+          print('exact Radon and native parent replay passed')
+          PY
+          rm "$out/radon" "$out/parent_native" "$out/from_radon.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ix38a-native-raw-receipts
+          path: ${{ runner.temp }}/ix38a/

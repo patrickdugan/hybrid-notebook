@@ -1,0 +1,40 @@
+{
+  "scope": "CPU synthetic research",
+  "qpu_seconds": 0,
+  "qpu_jobs": 0,
+  "parent_pr": "https://github.com/patrickdugan/semaev-index-calculus/pull/109",
+  "parent_commit": "5abece319fac480d81936bc653c1c82c196d48c0",
+  "parent_local_replay": "PASS",
+  "parent_hosted_ci": [
+    {
+      "run": 47664457763,
+      "workflow": "Strategy IX adjoint Hadamard certificates",
+      "conclusion": "success"
+    },
+    {
+      "run": 47664457849,
+      "workflow": "exact sampling audit",
+      "conclusion": "success"
+    }
+  ],
+  "fixture_freeze_commit": "b65245fd476e7ba148071a3876015048578d8be0",
+  "first_hosted_ix28_run": {
+    "run": 47666916955,
+    "cpu_replay": "success",
+    "lean_kernel": "failed at invocation because an extraneous argument reached Lean"
+  },
+  "tensor_lab_commit": "14e902728a77fe5fdb6a8292664e415a1d042151",
+  "archive_platform": "Windows",
+  "node_version": "24.22.3",
+  "python_version": "3.12.10",
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "receipt_sha256": {
+    "axioms.txt": "f6cca7603b4eae00cb681e85ba19962d00cdf473335a2524a579048295116b88",
+    "certificate.json": "4cc919caa84ee040ed0c6b853bcfb7a090fcf51069f7ccb02ba0967a6971cfab",
+    "kernels.json": "5a8a465e02683204c18feed8b96635f3ba9b4fb1e267788217e5b10d50a6c6fa",
+    "leanchecker.txt": "e86c0a893913ff5400f8f2e9235a236961e0e60170bddb347354179a59d8f840",
+    "trace.json.gz": "75b38730a4efd85d5a53262b1ddc09d862dc44d4fc6fc29f33f5f48d09ba008c",
+    "transfer.json": "246bfa8c268e2d436f745eb4e6820b84222ae425024a301d6cf0951719607b75"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "scope": "native histogram stage with supplied masks and representative directions; toy and generic synthetic grids only",
+  "parent": "775ed58881205c02b0997447ebcf28719b3db230",
+  "parent_reference": "fef14d21ca95357d3d296418a7bd403bb64eb7e4",
+  "qpu_seconds": 0,
+  "environment": {
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "python": "3.13.5",
+    "arch": "x86_64",
+    "flags": "-O3 -DNDEBUG -std=c++17",
+    "affinity": "taskset -c 0",
+    "cgroup_limit_bytes": 4294967296,
+    "repetitions": {
+      "toy": 7,
+      "scale": 7,
+      "controls": 1
+    },
+    "toy_peak_RSS_KiB": 1792,
+    "scale_peak_RSS_KiB": 12484,
+    "toy_process_wall_s": 0.08,
+    "scale_process_wall_s": 17.11
+  },
+  "checks": {
+    "toy": {
+      "cases": 60,
+      "directions": 2872,
+      "raw_bins_per_recursive_arm": 66376,
+      "output_digest_sha256": "7a5a236945569aab0fd2a6bec278c6651ee41895c1922052c18065ec7a5b3555",
+      "raw_receipt_sha256": "391de3574d8c91fb24e551b98fd9aa73fb71700f6e3ac1f101b8b3cc3fd51c75"
+    },
+    "scale": {
+      "cases": 50,
+      "directions": 7728,
+      "raw_bins_per_recursive_arm": 1395816,
+      "output_digest_sha256": "e5557ab087f9dc308ca00e5ca70ed2ded1c53e7f247f98c74ee2ca809006cb6c",
+      "raw_receipt_sha256": "ba8bdb2a53cc51d59c213ebb8c52a0754285f3251801510a31941c0124568fc1"
+    },
+    "controls": {
+      "cases": 5,
+      "directions": 245,
+      "raw_bins_per_recursive_arm": 2760,
+      "output_digest_sha256": "e9417f48b584efa19735ca82c3b7b49ea48a7a3f73a66232f46b54a4486b3d1f",
+      "raw_receipt_sha256": "34f47abadcae83460028dcb238e9c15c0338c3d2f17b7dfa38ddbe407e3714be"
+    },
+    "native_parent_exact_matches": 60,
+    "native_parent_reference_sha256": "8a80cf2ccc651cb67ac396b6cbb47af78b55b1c997b1fdac5f4ba7854d063bc7"
+  },
+  "archive": {
+    "name": "IX38a_native_receipts.zip",
+    "sha256": "b6d1949558505e7a32b725cf19a6e3e6fed1be3c59761c1f26a258da9d8f369a",
+    "local_medians_git_blob": "3a13548369032c01847ae47cafaa7dfeaafe86f3",
+    "local_summary_git_blob": "82d9be288c3694814745a59536c2322f63967765"
+  },
+  "timings": {
+    "arm_order": [
+      "direct_real",
+      "direct_raw",
+      "aggregated_real",
+      "aggregated_raw",
+      "radon_full",
+      "radon_planned",
+      "radon_shared"
+    ],
+    "toy": {
+      "cases": 60,
+      "best_direct_sum_ns": 610025,
+      "sum_medians_ns": [
+        1148826,
+        649393,
+        1030931,
+        650190,
+        1965539,
+        961850,
+        1265559
+      ],
+      "wins_vs_best_direct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "radon_median_case_ratios": [
+        4.9245,
+        1.8831,
+        3.1559
+      ]
+    },
+    "scale": {
+      "cases": 50,
+      "best_direct_sum_ns": 174148554,
+      "sum_medians_ns": [
+        788338543,
+        186888692,
+        709548115,
+        177174241,
+        76303063,
+        33101969,
+        31385584
+      ],
+      "wins_vs_best_direct": [
+        0,
+        0,
+        0,
+        0,
+        11,
+        17,
+        18
+      ],
+      "radon_median_case_ratios": [
+        4.8133,
+        1.1926,
+        1.4182
+      ]
+    },
+    "scale_groups": {
+      "full": {
+        "cases": 13,
+        "best_direct_sum_ns": 134101225,
+        "radon_sum_medians_ns": [
+          32482765,
+          18856232,
+          19873008
+        ],
+        "radon_wins": [
+          5,
+          7,
+          6
+        ]
+      },
+      "cluster": {
+        "cases": 12,
+        "best_direct_sum_ns": 3761011,
+        "radon_sum_medians_ns": [
+          3824588,
+          1436994,
+          1522143
+        ],
+        "radon_wins": [
+          2,
+          4,
+          4
+        ]
+      },
+      "few": {
+        "cases": 13,
+        "best_direct_sum_ns": 2548927,
+        "radon_sum_medians_ns": [
+          21637036,
+          2844231,
+          2444440
+        ],
+        "radon_wins": [
+          0,
+          0,
+          2
+        ]
+      },
+      "multiscale": {
+        "cases": 12,
+        "best_direct_sum_ns": 33737391,
+        "radon_sum_medians_ns": [
+          18358674,
+          9964512,
+          7545993
+        ],
+        "radon_wins": [
+          4,
+          6,
+          6
+        ]
+      }
+    }
+  },
+  "work": {
+    "toy": {
+      "direct_cell_visits": 553672,
+      "shared_sources": 1952,
+      "shared_reuse_hits": 920,
+      "shared_leaf_visits": 198398,
+      "shared_partition_visits": 36702,
+      "shared_merge_bins": 65920,
+      "shared_reuse_bins": 25600,
+      "shared_aggregation_visits": 9015,
+      "shared_fold_bins": 66376,
+      "shared_max_live_raw_hist_slots": 1280
+    },
+    "scale": {
+      "direct_cell_visits": 171335099,
+      "aggregated_direct_visits": 157935368,
+      "shared_sources": 5604,
+      "shared_reuse_hits": 2124,
+      "shared_leaf_visits": 7515244,
+      "shared_partition_visits": 3624743,
+      "shared_merge_bins": 8929792,
+      "shared_reuse_bins": 261072,
+      "shared_aggregation_visits": 524618,
+      "shared_fold_bins": 1395816,
+      "shared_max_live_raw_hist_slots": 349504
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "expected": 1680,
+  "completed": 1680,
+  "checks": 19200,
+  "pairedCapChecks": 6400,
+  "pairedCapViolations": 939,
+  "summary": {
+    "forward_audit": {
+      "completeCases": 56,
+      "wins": 2,
+      "medianRatio": 1.347060188839938,
+      "aggregateRatio": 2.1684599008710106
+    },
+    "forward": {
+      "completeCases": 56,
+      "wins": 0,
+      "medianRatio": 1,
+      "aggregateRatio": 1
+    },
+    "eager": {
+      "completeCases": 56,
+      "wins": 42,
+      "medianRatio": 0.9570672560291005,
+      "aggregateRatio": 0.9529408473534703
+    },
+    "lazy": {
+      "completeCases": 56,
+      "wins": 40,
+      "medianRatio": 0.9168217556829239,
+      "aggregateRatio": 1.0354582554950003
+    },
+    "capped_opportunistic": {
+      "completeCases": 56,
+      "wins": 24,
+      "medianRatio": 1.0108033247997552,
+      "aggregateRatio": 0.9985243211223974
+    },
+    "capped_patient": {
+      "completeCases": 56,
+      "wins": 21,
+      "medianRatio": 1.021238585725182,
+      "aggregateRatio": 1.014098981460918
+    }
+  }
+}

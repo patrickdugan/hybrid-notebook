@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "parent": "5abece319fac480d81936bc653c1c82c196d48c0",
+  "upstream": "14e902728a77fe5fdb6a8292664e415a1d042151",
+  "upstream_cases": ["admitted255", "admitted511", "fresh255", "fresh511", "ternary", "strong"],
+  "modes": ["sweep", "hybrid"],
+  "domains": ["freq", "pos"],
+  "target_radius": "0.005",
+  "intermediate_probability": ["0.10", "0.90"],
+  "events": [
+    {"id": "digit-zero", "kind": "cells", "cells": [[1, "0"]]},
+    {"id": "digit-nonzero", "kind": "nonzero_digits"},
+    {"id": "three-level-union", "kind": "cells", "cells": [[2, "1"], [3, "0"], [4, "2"]]},
+    {"id": "coarse-odd-branches", "kind": "cells", "cells": [[3, "1"], [3, "5"], [3, "7"]]},
+    {"id": "seeded-minority", "kind": "seeded", "depth": 6, "count": 5, "seed": "ix28-event-a"},
+    {"id": "seeded-half", "kind": "seeded", "depth": 5, "count": 16, "seed": "ix28-event-b"},
+    {"id": "seeded-mixed-depth", "kind": "mixed", "depth": 5, "count": 9, "seed": "ix28-event-c"},
+    {"id": "deep-two-point", "kind": "deep", "residues": ["3", "10"]},
+    {"id": "empty", "kind": "cells", "cells": []},
+    {"id": "whole", "kind": "cells", "cells": [[0, "0"]]}
+  ],
+  "seeded_rule": "SHA-256 UTF-8 of seed|case|domain|counter, unsigned big-endian reduced modulo p^depth. Consume until count unique residues. For mixed, alternate depths depth and depth+1 by counter and reject any overlap. Counter starts at zero.",
+  "geometry_controls": [
+    {"id": "balanced-intermediate-pass", "unit": ["3/5", "4/5"], "proxy_scale": "1", "radius": "0.002"},
+    {"id": "balanced-intermediate-fail", "unit": ["3/5", "4/5"], "proxy_scale": "1", "radius": "0.02"},
+    {"id": "near-empty-event", "unit": ["1/101", "0"], "proxy_scale": "1", "radius": "0.02", "construction": "square-root-complement"},
+    {"id": "wrong-scale", "unit": ["3/5", "4/5"], "proxy_scale": "1/2", "radius": "0.501"},
+    {"id": "uninformative-zero-proxy", "unit": ["3/5", "4/5"], "proxy_scale": "0", "radius": "1"}
+  ],
+  "transfer_orders": [7, 19],
+  "kernel_seed": 280517,
+  "kernel_shells": [[2, 7], [2, 31], [3, 63], [5, 127]],
+  "kernel_walsh": [8, 32, 64, 128],
+  "kernel_layers": 8
+}

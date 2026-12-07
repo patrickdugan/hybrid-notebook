@@ -1,0 +1,75 @@
+{
+  "schema": "ix24-normalized-defect-preparations-v1",
+  "qubits": 2,
+  "basis_order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "little_endian": "q0 is the least significant bit",
+  "initial_basis_state": "00",
+  "target_amplitudes": [
+    "-1/(2*sqrt(3))",
+    "-1/(2*sqrt(3))",
+    "-1/(2*sqrt(3))",
+    "3/(2*sqrt(3))"
+  ],
+  "angle_definitions": {
+    "alpha": "2*asin(sqrt(5/6))",
+    "delta": "2*atan(-3)-pi/2"
+  },
+  "angle_values": {
+    "alpha": 2.300523983021863,
+    "delta": -4.068887871591405
+  },
+  "global_phase": 3.141592653589793,
+  "gates_in_execution_order": [
+    {
+      "gate": "ry",
+      "qubit": 1,
+      "angle": 2.300523983021863,
+      "formula": "alpha"
+    },
+    {
+      "gate": "ry",
+      "qubit": 0,
+      "angle": 1.5707963267948966,
+      "formula": "pi/2"
+    },
+    {
+      "gate": "ry",
+      "qubit": 0,
+      "angle": -2.0344439357957027,
+      "formula": "delta/2"
+    },
+    {
+      "gate": "cx",
+      "control": 1,
+      "target": 0
+    },
+    {
+      "gate": "ry",
+      "qubit": 0,
+      "angle": 2.0344439357957027,
+      "formula": "-delta/2"
+    },
+    {
+      "gate": "cx",
+      "control": 1,
+      "target": 0
+    }
+  ],
+  "logical_preparation_counts": {
+    "ry": 4,
+    "cx": 2,
+    "clean_work_ancillas": 0
+  },
+  "controlled_use": {
+    "global_phase_is_relative": true,
+    "required_phase": "retain the preparation global phase pi on its controlling branch; also retain arg(exp(i*theta)-1) for the normalized defect",
+    "compiled_controlled_gate_counts": null
+  },
+  "cost_scope": "counts describe the unconditioned logical preparation; controlled selection, native synthesis and routing remain separately charged",
+  "qpu_seconds": 0
+}

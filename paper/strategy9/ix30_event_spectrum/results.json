@@ -1,0 +1,3085 @@
+{
+  "scope": "EXHAUSTIVE_TOY_PUBLIC_FIBRES_EXACT_CYCLOTOMIC_EVENT_CONTRACTION",
+  "source_pin": "1436e0d69a82e511a30a19218bb150082e5d98d9",
+  "qpu_seconds": 0,
+  "cases": 30,
+  "events": 60,
+  "exact_passes": 60,
+  "old_angular_passes": 0,
+  "max_exact_interval_width": 1.702743552781921e-29,
+  "exact_zero_terms": 7,
+  "paired_nonzero_terms": 4572,
+  "generic_cut_median_fraction": 0.9832130965593785,
+  "conditioned_cut_median_fraction": 0.7358490566037735,
+  "generic_cut_total_terms": 4452,
+  "conditioned_cut_total_terms": 3276,
+  "total_direct_fft_and_event_coefficient_ops": 4733164,
+  "total_event_fft_and_contraction_coefficient_ops": 9430912,
+  "total_partial_direct_phase_visits": 880514,
+  "total_full_sparse_phase_visits": 890917,
+  "full_sparse_exact_matches": 60,
+  "online_generic_cut_matches": 60,
+  "scope_cost": "Distinct primitive counts, no bit-complexity or end-to-end runtime claim. Event-conditioned ranking computes the full spectrum. Public group lookup table, exhaustive masks and fibre pairs are shared and charged separately.",
+  "rows": [
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 0,
+      "radius": 0,
+      "accepted": 9,
+      "paired_nonzero_lags": 13,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "187876759976165931507365734711372",
+        "187876759976165931507365734711504"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 2.033782021272921e-31,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 12,
+        "tail_bound_numerator": "1426106925256758076683791106048",
+        "box": [
+          "186385018292038557546194103752864",
+          "189237232142552073699561685965536"
+        ],
+        "radius": 0.00439453125
+      },
+      "event_conditioned_cut": {
+        "terms": 11,
+        "tail_bound_numerator": "901028854291831000781072288164",
+        "box": [
+          "187745490458424699738390055006672",
+          "189547548167008361739952199583540"
+        ],
+        "radius": 0.0027765095219800975
+      },
+      "cost": {
+        "mask_candidate_checks": 56,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 36,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 208,
+        "partial_direct_phase_visits": 108,
+        "full_sparse_phase_visits": 117,
+        "partial_root_products": 48,
+        "full_sparse_root_products": 52,
+        "partial_kernel_scan_cells": 9,
+        "partial_sort_items": 13,
+        "event_spectral_sort_items": 13
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 0,
+      "radius": 1,
+      "accepted": 44,
+      "paired_nonzero_lags": 13,
+      "exact_zero_event_terms": 1,
+      "probability_interval_numerators": [
+        "312454482469687800206432834649324",
+        "312454482469687800206432834649680"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 5.485048481614848e-31,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 13,
+        "tail_bound_numerator": "0",
+        "box": [
+          "312454482469687800206432834648396",
+          "312454482469687800206432834650608"
+        ],
+        "radius": 3.4081256295876526e-30
+      },
+      "event_conditioned_cut": {
+        "terms": 10,
+        "tail_bound_numerator": "1021037227737040697691728532796",
+        "box": [
+          "310598051146529544392447873679716",
+          "312640125602003625787831330747476"
+        ],
+        "radius": 0.003146313873972634
+      },
+      "cost": {
+        "mask_candidate_checks": 241,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 176,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 208,
+        "partial_direct_phase_visits": 260,
+        "full_sparse_phase_visits": 260,
+        "partial_root_products": 52,
+        "full_sparse_root_products": 52,
+        "partial_kernel_scan_cells": 20,
+        "partial_sort_items": 13,
+        "event_spectral_sort_items": 13
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 1,
+      "radius": 0,
+      "accepted": 8,
+      "paired_nonzero_lags": 16,
+      "exact_zero_event_terms": 1,
+      "probability_interval_numerators": [
+        "173950558236815705462835478335162",
+        "173950558236815705462835478336536"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 2.1169821948704496e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 15,
+        "tail_bound_numerator": "1267650600228229401496703205376",
+        "box": [
+          "173111865828594105691550414807482",
+          "175647167029050564494543821219814"
+        ],
+        "radius": 0.00390625
+      },
+      "event_conditioned_cut": {
+        "terms": 12,
+        "tail_bound_numerator": "912289998587853072846095748000",
+        "box": [
+          "173950558236815705462835478335058",
+          "175775138233991411608527669832620"
+        ],
+        "radius": 0.0028112106019925367
+      },
+      "cost": {
+        "mask_candidate_checks": 56,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 32,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 264,
+        "partial_direct_phase_visits": 120,
+        "full_sparse_phase_visits": 128,
+        "partial_root_products": 60,
+        "full_sparse_root_products": 64,
+        "partial_kernel_scan_cells": 8,
+        "partial_sort_items": 16,
+        "event_spectral_sort_items": 16
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 1,
+      "radius": 1,
+      "accepted": 59,
+      "paired_nonzero_lags": 16,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "273638147661277747213954419724180",
+        "273638147661277747213954419724208"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 4.3140830754274083e-32,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 14,
+        "tail_bound_numerator": "1584563250285286751870879006720",
+        "box": [
+          "273135591878904864282181747825640",
+          "276304718379475437785923505839764"
+        ],
+        "radius": 0.0048828125
+      },
+      "event_conditioned_cut": {
+        "terms": 14,
+        "tail_bound_numerator": "1082007467912403820098207108512",
+        "box": [
+          "273638147661277747213954419723848",
+          "275802162597102554854150833941556"
+        ],
+        "radius": 0.0033341929320049755
+      },
+      "cost": {
+        "mask_candidate_checks": 229,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 236,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 264,
+        "partial_direct_phase_visits": 70,
+        "full_sparse_phase_visits": 80,
+        "partial_root_products": 56,
+        "full_sparse_root_products": 64,
+        "partial_kernel_scan_cells": 5,
+        "partial_sort_items": 16,
+        "event_spectral_sort_items": 16
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 2,
+      "radius": 0,
+      "accepted": 8,
+      "paired_nonzero_lags": 16,
+      "exact_zero_event_terms": 1,
+      "probability_interval_numerators": [
+        "173950558236815705462835478335162",
+        "173950558236815705462835478336536"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 2.1169821948704496e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 15,
+        "tail_bound_numerator": "1267650600228229401496703205376",
+        "box": [
+          "172794953178537048341176239006138",
+          "175330254378993507144169645418470"
+        ],
+        "radius": 0.00390625
+      },
+      "event_conditioned_cut": {
+        "terms": 12,
+        "tail_bound_numerator": "912289998587853072846095748000",
+        "box": [
+          "173950558236815705462835478335058",
+          "175775138233991411608527669832620"
+        ],
+        "radius": 0.0028112106019925367
+      },
+      "cost": {
+        "mask_candidate_checks": 56,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 32,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 264,
+        "partial_direct_phase_visits": 120,
+        "full_sparse_phase_visits": 128,
+        "partial_root_products": 60,
+        "full_sparse_root_products": 64,
+        "partial_kernel_scan_cells": 8,
+        "partial_sort_items": 16,
+        "event_spectral_sort_items": 16
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 2,
+      "radius": 1,
+      "accepted": 59,
+      "paired_nonzero_lags": 16,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "273638147661277747213954419724180",
+        "273638147661277747213954419724208"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 4.3140830754274083e-32,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 14,
+        "tail_bound_numerator": "1584563250285286751870879006720",
+        "box": [
+          "273135591878904864282181747825640",
+          "276304718379475437785923505839764"
+        ],
+        "radius": 0.0048828125
+      },
+      "event_conditioned_cut": {
+        "terms": 14,
+        "tail_bound_numerator": "1082007467912403820098207108512",
+        "box": [
+          "273638147661277747213954419723848",
+          "275802162597102554854150833941556"
+        ],
+        "radius": 0.0033341929320049755
+      },
+      "cost": {
+        "mask_candidate_checks": 221,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 236,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 264,
+        "partial_direct_phase_visits": 70,
+        "full_sparse_phase_visits": 80,
+        "partial_root_products": 56,
+        "full_sparse_root_products": 64,
+        "partial_kernel_scan_cells": 5,
+        "partial_sort_items": 16,
+        "event_spectral_sort_items": 16
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 3,
+      "radius": 0,
+      "accepted": 8,
+      "paired_nonzero_lags": 16,
+      "exact_zero_event_terms": 1,
+      "probability_interval_numerators": [
+        "173950558236815705462835478335162",
+        "173950558236815705462835478336536"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 2.1169821948704496e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 15,
+        "tail_bound_numerator": "1267650600228229401496703205376",
+        "box": [
+          "173111865828594105691550414807482",
+          "175647167029050564494543821219814"
+        ],
+        "radius": 0.00390625
+      },
+      "event_conditioned_cut": {
+        "terms": 12,
+        "tail_bound_numerator": "912289998587853072846095748000",
+        "box": [
+          "173950558236815705462835478335058",
+          "175775138233991411608527669832620"
+        ],
+        "radius": 0.0028112106019925367
+      },
+      "cost": {
+        "mask_candidate_checks": 56,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 32,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 264,
+        "partial_direct_phase_visits": 120,
+        "full_sparse_phase_visits": 128,
+        "partial_root_products": 60,
+        "full_sparse_root_products": 64,
+        "partial_kernel_scan_cells": 8,
+        "partial_sort_items": 16,
+        "event_spectral_sort_items": 16
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 3,
+      "radius": 1,
+      "accepted": 59,
+      "paired_nonzero_lags": 16,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "273638147661277747213954419724180",
+        "273638147661277747213954419724208"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 4.3140830754274083e-32,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 14,
+        "tail_bound_numerator": "1584563250285286751870879006720",
+        "box": [
+          "273135591878904864282181747825640",
+          "276304718379475437785923505839764"
+        ],
+        "radius": 0.0048828125
+      },
+      "event_conditioned_cut": {
+        "terms": 14,
+        "tail_bound_numerator": "1082007467912403820098207108512",
+        "box": [
+          "273638147661277747213954419723848",
+          "275802162597102554854150833941556"
+        ],
+        "radius": 0.0033341929320049755
+      },
+      "cost": {
+        "mask_candidate_checks": 218,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 236,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 264,
+        "partial_direct_phase_visits": 70,
+        "full_sparse_phase_visits": 80,
+        "partial_root_products": 56,
+        "full_sparse_root_products": 64,
+        "partial_kernel_scan_cells": 5,
+        "partial_sort_items": 16,
+        "event_spectral_sort_items": 16
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 4,
+      "radius": 0,
+      "accepted": 8,
+      "paired_nonzero_lags": 16,
+      "exact_zero_event_terms": 1,
+      "probability_interval_numerators": [
+        "173950558236815705462835478335162",
+        "173950558236815705462835478336536"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 2.1169821948704496e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 15,
+        "tail_bound_numerator": "1267650600228229401496703205376",
+        "box": [
+          "172794953178537048341176239006138",
+          "175330254378993507144169645418470"
+        ],
+        "radius": 0.00390625
+      },
+      "event_conditioned_cut": {
+        "terms": 12,
+        "tail_bound_numerator": "912289998587853072846095748000",
+        "box": [
+          "173950558236815705462835478335058",
+          "175775138233991411608527669832620"
+        ],
+        "radius": 0.0028112106019925367
+      },
+      "cost": {
+        "mask_candidate_checks": 56,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 32,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 264,
+        "partial_direct_phase_visits": 120,
+        "full_sparse_phase_visits": 128,
+        "partial_root_products": 60,
+        "full_sparse_root_products": 64,
+        "partial_kernel_scan_cells": 8,
+        "partial_sort_items": 16,
+        "event_spectral_sort_items": 16
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 4,
+      "radius": 1,
+      "accepted": 59,
+      "paired_nonzero_lags": 16,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "273638147661277747213954419724180",
+        "273638147661277747213954419724208"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 4.3140830754274083e-32,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 14,
+        "tail_bound_numerator": "1584563250285286751870879006720",
+        "box": [
+          "273135591878904864282181747825640",
+          "276304718379475437785923505839764"
+        ],
+        "radius": 0.0048828125
+      },
+      "event_conditioned_cut": {
+        "terms": 14,
+        "tail_bound_numerator": "1082007467912403820098207108512",
+        "box": [
+          "273638147661277747213954419723848",
+          "275802162597102554854150833941556"
+        ],
+        "radius": 0.0033341929320049755
+      },
+      "cost": {
+        "mask_candidate_checks": 228,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 236,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 264,
+        "partial_direct_phase_visits": 70,
+        "full_sparse_phase_visits": 80,
+        "partial_root_products": 56,
+        "full_sparse_root_products": 64,
+        "partial_kernel_scan_cells": 5,
+        "partial_sort_items": 16,
+        "event_spectral_sort_items": 16
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 5,
+      "radius": 0,
+      "accepted": 8,
+      "paired_nonzero_lags": 13,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "179478574749653911722450075975756",
+        "179478574749653911722450075975888"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 2.033782021272921e-31,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 12,
+        "tail_bound_numerator": "1267650600228229401496703205376",
+        "box": [
+          "178303745715583595111652620818592",
+          "180839046916040053914646027229920"
+        ],
+        "radius": 0.00390625
+      },
+      "event_conditioned_cut": {
+        "terms": 12,
+        "tail_bound_numerator": "92821566157912790699248048436",
+        "box": [
+          "179478574749653911722450075975532",
+          "179664217881969737303848572072980"
+        ],
+        "radius": 0.0002860285339975122
+      },
+      "cost": {
+        "mask_candidate_checks": 56,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 32,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 208,
+        "partial_direct_phase_visits": 96,
+        "full_sparse_phase_visits": 104,
+        "partial_root_products": 48,
+        "full_sparse_root_products": 52,
+        "partial_kernel_scan_cells": 8,
+        "partial_sort_items": 13,
+        "event_spectral_sort_items": 13
+      }
+    },
+    {
+      "order": 7,
+      "bits": 3,
+      "fixture_index": 5,
+      "radius": 1,
+      "accepted": 44,
+      "paired_nonzero_lags": 13,
+      "exact_zero_event_terms": 1,
+      "probability_interval_numerators": [
+        "312454482469687800206432834649324",
+        "312454482469687800206432834649680"
+      ],
+      "denominator": "324518553658426726783156020576256",
+      "probability_radius": 5.485048481614848e-31,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 13,
+        "tail_bound_numerator": "0",
+        "box": [
+          "312454482469687800206432834648396",
+          "312454482469687800206432834650608"
+        ],
+        "radius": 3.4081256295876526e-30
+      },
+      "event_conditioned_cut": {
+        "terms": 10,
+        "tail_bound_numerator": "1021037227737040697691728532796",
+        "box": [
+          "310598051146529544392447873679716",
+          "312640125602003625787831330747476"
+        ],
+        "radius": 0.003146313873972634
+      },
+      "cost": {
+        "mask_candidate_checks": 239,
+        "mask_coordinate_visits": 64,
+        "shared_oracle_group_adds": 85,
+        "shared_fibre_pair_visits": 586,
+        "direct_law_fft_coefficient_ops_shared": 2304,
+        "direct_event_sum_coefficient_ops": 176,
+        "event_fft_coefficient_ops": 2304,
+        "event_contraction_coefficient_ops": 208,
+        "partial_direct_phase_visits": 260,
+        "full_sparse_phase_visits": 260,
+        "partial_root_products": 52,
+        "full_sparse_root_products": 52,
+        "partial_kernel_scan_cells": 20,
+        "partial_sort_items": 13,
+        "event_spectral_sort_items": 13
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 6,
+      "radius": 0,
+      "accepted": 29,
+      "paired_nonzero_lags": 53,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "3561639507571901940226523834021504",
+        "3561639507571901940226523834040480"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 1.8273223312346094e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "13785700277481994741276647358464",
+        "box": [
+          "3548950275767003599153879031795356",
+          "3576521676321967588636432326595258"
+        ],
+        "radius": 0.002655029296875
+      },
+      "event_conditioned_cut": {
+        "terms": 39,
+        "tail_bound_numerator": "24519019990493879265584748450816",
+        "box": [
+          "3550199565912719469532200465529576",
+          "3599237605893707228063369962509780"
+        ],
+        "radius": 0.00472219148067214
+      },
+      "cost": {
+        "mask_candidate_checks": 208,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9366,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 232,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 1696,
+        "partial_direct_phase_visits": 1508,
+        "full_sparse_phase_visits": 1537,
+        "partial_root_products": 416,
+        "full_sparse_root_products": 424,
+        "partial_kernel_scan_cells": 29,
+        "partial_sort_items": 53,
+        "event_spectral_sort_items": 53
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 6,
+      "radius": 1,
+      "accepted": 174,
+      "paired_nonzero_lags": 53,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "5076341496242482492101408362503876",
+        "5076341496242482492101408362519700"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 1.523795771999181e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 53,
+        "tail_bound_numerator": "0",
+        "box": [
+          "5076341496242482492101408362422180",
+          "5076341496242482492101408362601396"
+        ],
+        "radius": 1.7257873045665143e-29
+      },
+      "event_conditioned_cut": {
+        "terms": 42,
+        "tail_bound_numerator": "24371695378983129384556456896424",
+        "box": [
+          "5048092622186250065831376498223888",
+          "5096836012944216324600489412192836"
+        ],
+        "radius": 0.004693817792586763
+      },
+      "cost": {
+        "mask_candidate_checks": 964,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9366,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 1392,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 1696,
+        "partial_direct_phase_visits": 4346,
+        "full_sparse_phase_visits": 4346,
+        "partial_root_products": 424,
+        "full_sparse_root_products": 424,
+        "partial_kernel_scan_cells": 82,
+        "partial_sort_items": 53,
+        "event_spectral_sort_items": 53
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 7,
+      "radius": 0,
+      "accepted": 28,
+      "paired_nonzero_lags": 68,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "3525478175590954898345616635854330",
+        "3525478175590954898345616635908380"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 5.204825674706505e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 67,
+        "tail_bound_numerator": "17747108403195211620953844875264",
+        "box": [
+          "3509261256823470379664110853566944",
+          "3544755473629860802906018543424422"
+        ],
+        "radius": 0.00341796875
+      },
+      "event_conditioned_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "24122684981725402419602530080196",
+        "box": [
+          "3508396775967381881833393789980304",
+          "3556642145930832686672598850242914"
+        ],
+        "radius": 0.004645860134532521
+      },
+      "cost": {
+        "mask_candidate_checks": 208,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9364,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 224,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 2192,
+        "partial_direct_phase_visits": 1876,
+        "full_sparse_phase_visits": 1904,
+        "partial_root_products": 536,
+        "full_sparse_root_products": 544,
+        "partial_kernel_scan_cells": 28,
+        "partial_sort_items": 68,
+        "event_spectral_sort_items": 68
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 7,
+      "radius": 1,
+      "accepted": 227,
+      "paired_nonzero_lags": 68,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "4407491972603200914551755544340580",
+        "4407491972603200914551755544362844"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 2.143945214091871e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 67,
+        "tail_bound_numerator": "18380933703309326321702196477952",
+        "box": [
+          "4387580849264180895290605285220796",
+          "4424342716670799547934009678253972"
+        ],
+        "radius": 0.0035400390625
+      },
+      "event_conditioned_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "22836028871705861198817193265608",
+        "box": [
+          "4375922974813444652818721228850436",
+          "4421595032556856375216355615452176"
+        ],
+        "radius": 0.004398059181490978
+      },
+      "cost": {
+        "mask_candidate_checks": 909,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9364,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 1816,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 2192,
+        "partial_direct_phase_visits": 1943,
+        "full_sparse_phase_visits": 1972,
+        "partial_root_products": 536,
+        "full_sparse_root_products": 544,
+        "partial_kernel_scan_cells": 29,
+        "partial_sort_items": 68,
+        "event_spectral_sort_items": 68
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 8,
+      "radius": 0,
+      "accepted": 28,
+      "paired_nonzero_lags": 68,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "3525478175590954898345616635854330",
+        "3525478175590954898345616635908380"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 5.204825674706505e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 67,
+        "tail_bound_numerator": "17747108403195211620953844875264",
+        "box": [
+          "3508885281510864440399526805078768",
+          "3544379498317254863641434494936174"
+        ],
+        "radius": 0.00341796875
+      },
+      "event_conditioned_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "24122684981725402419602530080196",
+        "box": [
+          "3508396775967381881833393789980304",
+          "3556642145930832686672598850242914"
+        ],
+        "radius": 0.004645860134532521
+      },
+      "cost": {
+        "mask_candidate_checks": 208,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9364,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 224,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 2192,
+        "partial_direct_phase_visits": 1876,
+        "full_sparse_phase_visits": 1904,
+        "partial_root_products": 536,
+        "full_sparse_root_products": 544,
+        "partial_kernel_scan_cells": 28,
+        "partial_sort_items": 68,
+        "event_spectral_sort_items": 68
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 8,
+      "radius": 1,
+      "accepted": 227,
+      "paired_nonzero_lags": 68,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "4407491972603200914551755544340580",
+        "4407491972603200914551755544362844"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 2.143945214091871e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 67,
+        "tail_bound_numerator": "18380933703309326321702196477952",
+        "box": [
+          "4383857063157996294701112640285516",
+          "4420618930564614947344517033318612"
+        ],
+        "radius": 0.0035400390625
+      },
+      "event_conditioned_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "22836028871705861198817193265608",
+        "box": [
+          "4375922974813444652818721228850436",
+          "4421595032556856375216355615452176"
+        ],
+        "radius": 0.004398059181490978
+      },
+      "cost": {
+        "mask_candidate_checks": 892,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9364,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 1816,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 2192,
+        "partial_direct_phase_visits": 1943,
+        "full_sparse_phase_visits": 1972,
+        "partial_root_products": 536,
+        "full_sparse_root_products": 544,
+        "partial_kernel_scan_cells": 29,
+        "partial_sort_items": 68,
+        "event_spectral_sort_items": 68
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 9,
+      "radius": 0,
+      "accepted": 28,
+      "paired_nonzero_lags": 68,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "3525478175590954898345616635854330",
+        "3525478175590954898345616635908380"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 5.204825674706505e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 67,
+        "tail_bound_numerator": "17747108403195211620953844875264",
+        "box": [
+          "3508885281510864440399526805078768",
+          "3544379498317254863641434494936174"
+        ],
+        "radius": 0.00341796875
+      },
+      "event_conditioned_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "24122684981725402419602530080196",
+        "box": [
+          "3508396775967381881833393789980304",
+          "3556642145930832686672598850242914"
+        ],
+        "radius": 0.004645860134532521
+      },
+      "cost": {
+        "mask_candidate_checks": 208,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9364,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 224,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 2192,
+        "partial_direct_phase_visits": 1876,
+        "full_sparse_phase_visits": 1904,
+        "partial_root_products": 536,
+        "full_sparse_root_products": 544,
+        "partial_kernel_scan_cells": 28,
+        "partial_sort_items": 68,
+        "event_spectral_sort_items": 68
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 9,
+      "radius": 1,
+      "accepted": 227,
+      "paired_nonzero_lags": 68,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "4407491972603200914551755544340580",
+        "4407491972603200914551755544362844"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 2.143945214091871e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 67,
+        "tail_bound_numerator": "18380933703309326321702196477952",
+        "box": [
+          "4383857063157996294701112640285516",
+          "4420618930564614947344517033318612"
+        ],
+        "radius": 0.0035400390625
+      },
+      "event_conditioned_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "22836028871705861198817193265608",
+        "box": [
+          "4375922974813444652818721228850436",
+          "4421595032556856375216355615452176"
+        ],
+        "radius": 0.004398059181490978
+      },
+      "cost": {
+        "mask_candidate_checks": 879,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9364,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 1816,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 2192,
+        "partial_direct_phase_visits": 1943,
+        "full_sparse_phase_visits": 1972,
+        "partial_root_products": 536,
+        "full_sparse_root_products": 544,
+        "partial_kernel_scan_cells": 29,
+        "partial_sort_items": 68,
+        "event_spectral_sort_items": 68
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 10,
+      "radius": 0,
+      "accepted": 28,
+      "paired_nonzero_lags": 68,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "3525478175590954898345616635854330",
+        "3525478175590954898345616635908380"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 5.204825674706505e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 67,
+        "tail_bound_numerator": "17747108403195211620953844875264",
+        "box": [
+          "3510528907423698609065607556772320",
+          "3546023124230089032307515246629798"
+        ],
+        "radius": 0.00341796875
+      },
+      "event_conditioned_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "24122684981725402419602530080196",
+        "box": [
+          "3508396775967381881833393789980304",
+          "3556642145930832686672598850242914"
+        ],
+        "radius": 0.004645860134532521
+      },
+      "cost": {
+        "mask_candidate_checks": 208,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9364,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 224,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 2192,
+        "partial_direct_phase_visits": 1876,
+        "full_sparse_phase_visits": 1904,
+        "partial_root_products": 536,
+        "full_sparse_root_products": 544,
+        "partial_kernel_scan_cells": 28,
+        "partial_sort_items": 68,
+        "event_spectral_sort_items": 68
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 10,
+      "radius": 1,
+      "accepted": 227,
+      "paired_nonzero_lags": 68,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "4407491972603200914551755544340580",
+        "4407491972603200914551755544362844"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 2.143945214091871e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 67,
+        "tail_bound_numerator": "18380933703309326321702196477952",
+        "box": [
+          "4394969258407251896449894238883500",
+          "4431731125813870549093298631916644"
+        ],
+        "radius": 0.0035400390625
+      },
+      "event_conditioned_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "22836028871705861198817193265608",
+        "box": [
+          "4375922974813444652818721228850436",
+          "4421595032556856375216355615452176"
+        ],
+        "radius": 0.004398059181490978
+      },
+      "cost": {
+        "mask_candidate_checks": 908,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9364,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 1816,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 2192,
+        "partial_direct_phase_visits": 1943,
+        "full_sparse_phase_visits": 1972,
+        "partial_root_products": 536,
+        "full_sparse_root_products": 544,
+        "partial_kernel_scan_cells": 29,
+        "partial_sort_items": 68,
+        "event_spectral_sort_items": 68
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 11,
+      "radius": 0,
+      "accepted": 28,
+      "paired_nonzero_lags": 53,
+      "exact_zero_event_terms": 1,
+      "probability_interval_numerators": [
+        "3561164138596816354200962570319488",
+        "3561164138596816354200962570338464"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 1.8273223312346094e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 52,
+        "tail_bound_numerator": "13310331302396408715715383656448",
+        "box": [
+          "3549425644742089185179440295497372",
+          "3576046307346882002610871062893242"
+        ],
+        "radius": 0.0025634765625
+      },
+      "event_conditioned_cut": {
+        "terms": 39,
+        "tail_bound_numerator": "23296029763306299034576629868572",
+        "box": [
+          "3529095472062750021194100028290896",
+          "3575687531589362619263253288106808"
+        ],
+        "radius": 0.004486652130648789
+      },
+      "cost": {
+        "mask_candidate_checks": 208,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9366,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 224,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 1696,
+        "partial_direct_phase_visits": 1456,
+        "full_sparse_phase_visits": 1484,
+        "partial_root_products": 416,
+        "full_sparse_root_products": 424,
+        "partial_kernel_scan_cells": 28,
+        "partial_sort_items": 53,
+        "event_spectral_sort_items": 53
+      }
+    },
+    {
+      "order": 7,
+      "bits": 4,
+      "fixture_index": 11,
+      "radius": 1,
+      "accepted": 174,
+      "paired_nonzero_lags": 53,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "5076341496242482492101408362503876",
+        "5076341496242482492101408362519700"
+      ],
+      "denominator": "5192296858534827628530496329220096",
+      "probability_radius": 1.523795771999181e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 53,
+        "tail_bound_numerator": "0",
+        "box": [
+          "5076341496242482492101408362422180",
+          "5076341496242482492101408362601396"
+        ],
+        "radius": 1.7257873045665143e-29
+      },
+      "event_conditioned_cut": {
+        "terms": 42,
+        "tail_bound_numerator": "24371695378983129384556456896424",
+        "box": [
+          "5048092622186250065831376498223888",
+          "5096836012944216324600489412192836"
+        ],
+        "radius": 0.004693817792586763
+      },
+      "cost": {
+        "mask_candidate_checks": 964,
+        "mask_coordinate_visits": 256,
+        "shared_oracle_group_adds": 293,
+        "shared_fibre_pair_visits": 9366,
+        "direct_law_fft_coefficient_ops_shared": 24576,
+        "direct_event_sum_coefficient_ops": 1392,
+        "event_fft_coefficient_ops": 24576,
+        "event_contraction_coefficient_ops": 1696,
+        "partial_direct_phase_visits": 4346,
+        "full_sparse_phase_visits": 4346,
+        "partial_root_products": 424,
+        "full_sparse_root_products": 424,
+        "partial_kernel_scan_cells": 82,
+        "partial_sort_items": 53,
+        "event_spectral_sort_items": 53
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 12,
+      "radius": 0,
+      "accepted": 57,
+      "paired_nonzero_lags": 79,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "63459561527006609371359090132066444",
+        "63459561527006609371359090132351636"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 1.7164369146865143e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 74,
+        "tail_bound_numerator": "397408463171549917369216454885376",
+        "box": [
+          "63096738592904973721669732211201644",
+          "63891555519248073556408165122470964"
+        ],
+        "radius": 0.00478363037109375
+      },
+      "event_conditioned_cut": {
+        "terms": 58,
+        "tail_bound_numerator": "405573254752021053736560936900048",
+        "box": [
+          "63260833149233724286224848024422772",
+          "64071979658737766393697969899707556"
+        ],
+        "radius": 0.004881910474809438
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55266,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 912,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 5056,
+        "partial_direct_phase_visits": 4218,
+        "full_sparse_phase_visits": 4503,
+        "partial_root_products": 1184,
+        "full_sparse_root_products": 1264,
+        "partial_kernel_scan_cells": 57,
+        "partial_sort_items": 79,
+        "event_spectral_sort_items": 79
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 12,
+      "radius": 1,
+      "accepted": 258,
+      "paired_nonzero_lags": 79,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "78963558313454225364468364149293484",
+        "78963558313454225364468364149874168"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 3.494864699457993e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 78,
+        "tail_bound_numerator": "245290391144162389189612070240256",
+        "box": [
+          "78719373399439164257102950202137024",
+          "79209954181727489035482174348937860"
+        ],
+        "radius": 0.00295257568359375
+      },
+      "event_conditioned_cut": {
+        "terms": 63,
+        "tail_bound_numerator": "382254647682631962283655580363812",
+        "box": [
+          "78630029923280381908244498672956400",
+          "79394539218645645832811809839978740"
+        ],
+        "radius": 0.004601222952207337
+      },
+      "cost": {
+        "mask_candidate_checks": 6700,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55266,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 4128,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 5056,
+        "partial_direct_phase_visits": 20124,
+        "full_sparse_phase_visits": 20382,
+        "partial_root_products": 1248,
+        "full_sparse_root_products": 1264,
+        "partial_kernel_scan_cells": 258,
+        "partial_sort_items": 79,
+        "event_spectral_sort_items": 79
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 13,
+      "radius": 0,
+      "accepted": 54,
+      "paired_nonzero_lags": 103,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62939251848538368024443696319782830",
+        "62939251848538368024443696321046080"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 7.602909382022424e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 100,
+        "tail_bound_numerator": "282369171200838099183390638997504",
+        "box": [
+          "62655661559442729896554688325517102",
+          "63220399901844406094921469605584730"
+        ],
+        "radius": 0.003398895263671875
+      },
+      "event_conditioned_cut": {
+        "terms": 75,
+        "tail_bound_numerator": "407585238689600250127119417401356",
+        "box": [
+          "62425372457912579596314387401483726",
+          "63240542935291780096568626238226690"
+        ],
+        "radius": 0.004906128850515751
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55212,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 864,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6624,
+        "partial_direct_phase_visits": 5400,
+        "full_sparse_phase_visits": 5562,
+        "partial_root_products": 1600,
+        "full_sparse_root_products": 1648,
+        "partial_kernel_scan_cells": 54,
+        "partial_sort_items": 103,
+        "event_spectral_sort_items": 103
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 13,
+      "radius": 1,
+      "accepted": 365,
+      "paired_nonzero_lags": 103,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "74429887877277222691600092227467824",
+        "74429887877277222691600092228441030"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 5.857270554554138e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 102,
+        "tail_bound_numerator": "404855910447890765103009586216960",
+        "box": [
+          "74030639882317742425016293540203026",
+          "74840351703213523955222312718397032"
+        ],
+        "radius": 0.0048732757568359375
+      },
+      "event_conditioned_cut": {
+        "terms": 73,
+        "tail_bound_numerator": "387042655904845279919362714160392",
+        "box": [
+          "74022355661174066502160303866294430",
+          "74796440972983757061999029300138968"
+        ],
+        "radius": 0.004658856504764417
+      },
+      "cost": {
+        "mask_candidate_checks": 6371,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55212,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 5840,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6624,
+        "partial_direct_phase_visits": 37230,
+        "full_sparse_phase_visits": 37595,
+        "partial_root_products": 1632,
+        "full_sparse_root_products": 1648,
+        "partial_kernel_scan_cells": 365,
+        "partial_sort_items": 103,
+        "event_spectral_sort_items": 103
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 14,
+      "radius": 0,
+      "accepted": 53,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62923822543519061034215924697173386",
+        "62923822543519061034215924698468366"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 7.793877373070571e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "411511076099088969460867278045184",
+        "box": [
+          "62499537245301982760476161861811938",
+          "63322559397500160699397896419995018"
+        ],
+        "radius": 0.0049533843994140625
+      },
+      "event_conditioned_cut": {
+        "terms": 76,
+        "tail_bound_numerator": "395161448255772407234385734542886",
+        "box": [
+          "62719695565794425218468258976121266",
+          "63510018462305970032937030447220946"
+        ],
+        "radius": 0.004756582912895121
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55190,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 848,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5247,
+        "full_sparse_phase_visits": 5512,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 53,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 14,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "75168322771085843571865455162425002",
+        "75168322771085843571865455163563000"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.849076327664955e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 104,
+        "tail_bound_numerator": "0",
+        "box": [
+          "75168322771085843571865455160480744",
+          "75168322771085843571865455165507258"
+        ],
+        "radius": 3.0252230714005195e-29
+      },
+      "event_conditioned_cut": {
+        "terms": 70,
+        "tail_bound_numerator": "413942811721437412321688301623092",
+        "box": [
+          "74846378237073227892277045081921708",
+          "75674263860516102716920421690034852"
+        ],
+        "radius": 0.004982655352238525
+      },
+      "cost": {
+        "mask_candidate_checks": 6187,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55190,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47840,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1664,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 15,
+      "radius": 0,
+      "accepted": 52,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62924379144988693379810652657140268",
+        "62924379144988693379810652658554852"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 8.513717763909605e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "387267258369724082157242829242368",
+        "box": [
+          "62548967473810187122647644725583846",
+          "63323501990549635286962130386202842"
+        ],
+        "radius": 0.00466156005859375
+      },
+      "event_conditioned_cut": {
+        "terms": 78,
+        "tail_bound_numerator": "394130133652067709858173433502284",
+        "box": [
+          "62780985498252471131508493563380436",
+          "63569245765556606551224840432417008"
+        ],
+        "radius": 0.004744168914911629
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55198,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 832,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5148,
+        "full_sparse_phase_visits": 5408,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 52,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 15,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "74211976836339765974844966637109702",
+        "74211976836339765974844966638261748"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.933624652223555e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 103,
+        "tail_bound_numerator": "218669728539369571758181302927360",
+        "box": [
+          "74002704362531426952935461727250878",
+          "74440043819610166096451824337860260"
+        ],
+        "radius": 0.00263214111328125
+      },
+      "event_conditioned_cut": {
+        "terms": 68,
+        "tail_bound_numerator": "396626182137551922343628960259830",
+        "box": [
+          "73815834185003962951360229560013752",
+          "74609086549279066796047487484930942"
+        ],
+        "radius": 0.0047742140056668565
+      },
+      "cost": {
+        "mask_candidate_checks": 6180,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55198,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47380,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1648,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 16,
+      "radius": 0,
+      "accepted": 52,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62924379144988693379810652657140268",
+        "62924379144988693379810652658554852"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 8.513717763909605e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "387267258369724082157242829242368",
+        "box": [
+          "62548967473810187122647644725583846",
+          "63323501990549635286962130386202842"
+        ],
+        "radius": 0.00466156005859375
+      },
+      "event_conditioned_cut": {
+        "terms": 78,
+        "tail_bound_numerator": "394130133652067709858173433502284",
+        "box": [
+          "62780985498252471131508493563380436",
+          "63569245765556606551224840432417008"
+        ],
+        "radius": 0.004744168914911629
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55198,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 832,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5148,
+        "full_sparse_phase_visits": 5408,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 52,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 16,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "74211976836339765974844966637109702",
+        "74211976836339765974844966638261748"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.933624652223555e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 103,
+        "tail_bound_numerator": "218669728539369571758181302927360",
+        "box": [
+          "74002704362531426952935461727250878",
+          "74440043819610166096451824337860260"
+        ],
+        "radius": 0.00263214111328125
+      },
+      "event_conditioned_cut": {
+        "terms": 68,
+        "tail_bound_numerator": "396626182137551922343628960259830",
+        "box": [
+          "73815834185003962951360229560013752",
+          "74609086549279066796047487484930942"
+        ],
+        "radius": 0.0047742140056668565
+      },
+      "cost": {
+        "mask_candidate_checks": 6175,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55198,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47380,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1648,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 17,
+      "radius": 0,
+      "accepted": 53,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62923822543519061034215924697173386",
+        "62923822543519061034215924698468366"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 7.793877373070571e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "411511076099088969460867278045184",
+        "box": [
+          "62512088011691017567463184341949888",
+          "63335110163889195506384918900132998"
+        ],
+        "radius": 0.0049533843994140625
+      },
+      "event_conditioned_cut": {
+        "terms": 76,
+        "tail_bound_numerator": "395161448255772407234385734542886",
+        "box": [
+          "62719695565794425218468258976121266",
+          "63510018462305970032937030447220946"
+        ],
+        "radius": 0.004756582912895121
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55190,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 848,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5247,
+        "full_sparse_phase_visits": 5512,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 53,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 17,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "75168322771085843571865455162425002",
+        "75168322771085843571865455163563000"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.849076327664955e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 104,
+        "tail_bound_numerator": "0",
+        "box": [
+          "75168322771085843571865455160480744",
+          "75168322771085843571865455165507258"
+        ],
+        "radius": 3.0252230714005195e-29
+      },
+      "event_conditioned_cut": {
+        "terms": 70,
+        "tail_bound_numerator": "413942811721437412321688301623092",
+        "box": [
+          "74846378237073227892277045081921708",
+          "75674263860516102716920421690034852"
+        ],
+        "radius": 0.004982655352238525
+      },
+      "cost": {
+        "mask_candidate_checks": 6187,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55190,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47840,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1664,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 18,
+      "radius": 0,
+      "accepted": 53,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62885541828195507450379658066180738",
+        "62885541828195507450379658067540150"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 8.181663367372941e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "377918335193040890321204643102720",
+        "box": [
+          "62504089362157537804062049489997554",
+          "63259926032543619584704458778328084"
+        ],
+        "radius": 0.0045490264892578125
+      },
+      "event_conditioned_cut": {
+        "terms": 72,
+        "tail_bound_numerator": "415227709809280765728952915523150",
+        "box": [
+          "62653127899514414188039691052583746",
+          "63483583319132975719497596885638708"
+        ],
+        "radius": 0.004998121750381421
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55194,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 848,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5247,
+        "full_sparse_phase_visits": 5512,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 53,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 18,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "73306727521279788648108774099349066",
+        "73306727521279788648108774100410090"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.385805916604758e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 103,
+        "tail_bound_numerator": "145779819026246381172120868618240",
+        "box": [
+          "73167746296070613337192811553966478",
+          "73459305934123106099537053296068190"
+        ],
+        "radius": 0.0017547607421875
+      },
+      "event_conditioned_cut": {
+        "terms": 65,
+        "tail_bound_numerator": "397052064913421067873305882842008",
+        "box": [
+          "72818115801378589364956315365108640",
+          "73612219931205431500702927135340624"
+        ],
+        "radius": 0.004779340383109639
+      },
+      "cost": {
+        "mask_candidate_checks": 6183,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55194,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47380,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1648,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 19,
+      "radius": 0,
+      "accepted": 53,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62885541828195507450379658066180738",
+        "62885541828195507450379658067540150"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 8.181663367372941e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "377918335193040890321204643102720",
+        "box": [
+          "62504089362157537804062049489997554",
+          "63259926032543619584704458778328084"
+        ],
+        "radius": 0.0045490264892578125
+      },
+      "event_conditioned_cut": {
+        "terms": 72,
+        "tail_bound_numerator": "415227709809280765728952915523150",
+        "box": [
+          "62653127899514414188039691052583746",
+          "63483583319132975719497596885638708"
+        ],
+        "radius": 0.004998121750381421
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55194,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 848,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5247,
+        "full_sparse_phase_visits": 5512,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 53,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 19,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "73306727521279788648108774099349066",
+        "73306727521279788648108774100410090"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.385805916604758e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 103,
+        "tail_bound_numerator": "145779819026246381172120868618240",
+        "box": [
+          "73167746296070613337192811553966478",
+          "73459305934123106099537053296068190"
+        ],
+        "radius": 0.0017547607421875
+      },
+      "event_conditioned_cut": {
+        "terms": 65,
+        "tail_bound_numerator": "397052064913421067873305882842008",
+        "box": [
+          "72818115801378589364956315365108640",
+          "73612219931205431500702927135340624"
+        ],
+        "radius": 0.004779340383109639
+      },
+      "cost": {
+        "mask_candidate_checks": 6191,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55194,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47380,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1648,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 20,
+      "radius": 0,
+      "accepted": 54,
+      "paired_nonzero_lags": 103,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62939251848538368024443696319782830",
+        "62939251848538368024443696321046080"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 7.602909382022424e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 100,
+        "tail_bound_numerator": "282369171200838099183390638997504",
+        "box": [
+          "62666927676638515224248129035970470",
+          "63231666019040191422614910316038098"
+        ],
+        "radius": 0.003398895263671875
+      },
+      "event_conditioned_cut": {
+        "terms": 75,
+        "tail_bound_numerator": "407585238689600250127119417401356",
+        "box": [
+          "62425372457912579596314387401483726",
+          "63240542935291780096568626238226690"
+        ],
+        "radius": 0.004906128850515751
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55212,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 864,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6624,
+        "partial_direct_phase_visits": 5400,
+        "full_sparse_phase_visits": 5562,
+        "partial_root_products": 1600,
+        "full_sparse_root_products": 1648,
+        "partial_kernel_scan_cells": 54,
+        "partial_sort_items": 103,
+        "event_spectral_sort_items": 103
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 20,
+      "radius": 1,
+      "accepted": 365,
+      "paired_nonzero_lags": 103,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "74429887877277222691600092227467824",
+        "74429887877277222691600092228441030"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 5.857270554554138e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 102,
+        "tail_bound_numerator": "404855910447890765103009586216960",
+        "box": [
+          "74030639882317742425016293540203026",
+          "74840351703213523955222312718397032"
+        ],
+        "radius": 0.0048732757568359375
+      },
+      "event_conditioned_cut": {
+        "terms": 73,
+        "tail_bound_numerator": "387042655904845279919362714160392",
+        "box": [
+          "74022355661174066502160303866294430",
+          "74796440972983757061999029300138968"
+        ],
+        "radius": 0.004658856504764417
+      },
+      "cost": {
+        "mask_candidate_checks": 6337,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55212,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 5840,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6624,
+        "partial_direct_phase_visits": 37230,
+        "full_sparse_phase_visits": 37595,
+        "partial_root_products": 1632,
+        "full_sparse_root_products": 1648,
+        "partial_kernel_scan_cells": 365,
+        "partial_sort_items": 103,
+        "event_spectral_sort_items": 103
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 21,
+      "radius": 0,
+      "accepted": 54,
+      "paired_nonzero_lags": 103,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62939251848538368024443696319782830",
+        "62939251848538368024443696321046080"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 7.602909382022424e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 100,
+        "tail_bound_numerator": "282369171200838099183390638997504",
+        "box": [
+          "62666927676638515224248129035970470",
+          "63231666019040191422614910316038098"
+        ],
+        "radius": 0.003398895263671875
+      },
+      "event_conditioned_cut": {
+        "terms": 75,
+        "tail_bound_numerator": "407585238689600250127119417401356",
+        "box": [
+          "62425372457912579596314387401483726",
+          "63240542935291780096568626238226690"
+        ],
+        "radius": 0.004906128850515751
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55212,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 864,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6624,
+        "partial_direct_phase_visits": 5400,
+        "full_sparse_phase_visits": 5562,
+        "partial_root_products": 1600,
+        "full_sparse_root_products": 1648,
+        "partial_kernel_scan_cells": 54,
+        "partial_sort_items": 103,
+        "event_spectral_sort_items": 103
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 21,
+      "radius": 1,
+      "accepted": 365,
+      "paired_nonzero_lags": 103,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "74429887877277222691600092227467824",
+        "74429887877277222691600092228441030"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 5.857270554554138e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 102,
+        "tail_bound_numerator": "404855910447890765103009586216960",
+        "box": [
+          "74030639882317742425016293540203026",
+          "74840351703213523955222312718397032"
+        ],
+        "radius": 0.0048732757568359375
+      },
+      "event_conditioned_cut": {
+        "terms": 73,
+        "tail_bound_numerator": "387042655904845279919362714160392",
+        "box": [
+          "74022355661174066502160303866294430",
+          "74796440972983757061999029300138968"
+        ],
+        "radius": 0.004658856504764417
+      },
+      "cost": {
+        "mask_candidate_checks": 6296,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55212,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 5840,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6624,
+        "partial_direct_phase_visits": 37230,
+        "full_sparse_phase_visits": 37595,
+        "partial_root_products": 1632,
+        "full_sparse_root_products": 1648,
+        "partial_kernel_scan_cells": 365,
+        "partial_sort_items": 103,
+        "event_spectral_sort_items": 103
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 22,
+      "radius": 0,
+      "accepted": 53,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62885541828195507450379658066180738",
+        "62885541828195507450379658067540150"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 8.181663367372941e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "377918335193040890321204643102720",
+        "box": [
+          "62504089362157537804062049489997554",
+          "63259926032543619584704458778328084"
+        ],
+        "radius": 0.0045490264892578125
+      },
+      "event_conditioned_cut": {
+        "terms": 72,
+        "tail_bound_numerator": "415227709809280765728952915523150",
+        "box": [
+          "62653127899514414188039691052583746",
+          "63483583319132975719497596885638708"
+        ],
+        "radius": 0.004998121750381421
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55194,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 848,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5247,
+        "full_sparse_phase_visits": 5512,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 53,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 22,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "73306727521279788648108774099349066",
+        "73306727521279788648108774100410090"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.385805916604758e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 103,
+        "tail_bound_numerator": "145779819026246381172120868618240",
+        "box": [
+          "73167746296070613337192811553966478",
+          "73459305934123106099537053296068190"
+        ],
+        "radius": 0.0017547607421875
+      },
+      "event_conditioned_cut": {
+        "terms": 65,
+        "tail_bound_numerator": "397052064913421067873305882842008",
+        "box": [
+          "72818115801378589364956315365108640",
+          "73612219931205431500702927135340624"
+        ],
+        "radius": 0.004779340383109639
+      },
+      "cost": {
+        "mask_candidate_checks": 6188,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55194,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47380,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1648,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 23,
+      "radius": 0,
+      "accepted": 53,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62885541828195507450379658066180738",
+        "62885541828195507450379658067540150"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 8.181663367372941e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "377918335193040890321204643102720",
+        "box": [
+          "62504089362157537804062049489997554",
+          "63259926032543619584704458778328084"
+        ],
+        "radius": 0.0045490264892578125
+      },
+      "event_conditioned_cut": {
+        "terms": 72,
+        "tail_bound_numerator": "415227709809280765728952915523150",
+        "box": [
+          "62653127899514414188039691052583746",
+          "63483583319132975719497596885638708"
+        ],
+        "radius": 0.004998121750381421
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55194,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 848,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5247,
+        "full_sparse_phase_visits": 5512,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 53,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 23,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "73306727521279788648108774099349066",
+        "73306727521279788648108774100410090"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.385805916604758e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 103,
+        "tail_bound_numerator": "145779819026246381172120868618240",
+        "box": [
+          "73167746296070613337192811553966478",
+          "73459305934123106099537053296068190"
+        ],
+        "radius": 0.0017547607421875
+      },
+      "event_conditioned_cut": {
+        "terms": 65,
+        "tail_bound_numerator": "397052064913421067873305882842008",
+        "box": [
+          "72818115801378589364956315365108640",
+          "73612219931205431500702927135340624"
+        ],
+        "radius": 0.004779340383109639
+      },
+      "cost": {
+        "mask_candidate_checks": 6185,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55194,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47380,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1648,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 24,
+      "radius": 0,
+      "accepted": 53,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62923822543519061034215924697173386",
+        "62923822543519061034215924698468366"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 7.793877373070571e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "411511076099088969460867278045184",
+        "box": [
+          "62512088011691017567463184341949888",
+          "63335110163889195506384918900132998"
+        ],
+        "radius": 0.0049533843994140625
+      },
+      "event_conditioned_cut": {
+        "terms": 76,
+        "tail_bound_numerator": "395161448255772407234385734542886",
+        "box": [
+          "62719695565794425218468258976121266",
+          "63510018462305970032937030447220946"
+        ],
+        "radius": 0.004756582912895121
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55190,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 848,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5247,
+        "full_sparse_phase_visits": 5512,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 53,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 24,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "75168322771085843571865455162425002",
+        "75168322771085843571865455163563000"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.849076327664955e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 104,
+        "tail_bound_numerator": "0",
+        "box": [
+          "75168322771085843571865455160480744",
+          "75168322771085843571865455165507258"
+        ],
+        "radius": 3.0252230714005195e-29
+      },
+      "event_conditioned_cut": {
+        "terms": 70,
+        "tail_bound_numerator": "413942811721437412321688301623092",
+        "box": [
+          "74846378237073227892277045081921708",
+          "75674263860516102716920421690034852"
+        ],
+        "radius": 0.004982655352238525
+      },
+      "cost": {
+        "mask_candidate_checks": 6183,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55190,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47840,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1664,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 25,
+      "radius": 0,
+      "accepted": 52,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62924379144988693379810652657140268",
+        "62924379144988693379810652658554852"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 8.513717763909605e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "387267258369724082157242829242368",
+        "box": [
+          "62548967473810187122647644725583846",
+          "63323501990549635286962130386202842"
+        ],
+        "radius": 0.00466156005859375
+      },
+      "event_conditioned_cut": {
+        "terms": 78,
+        "tail_bound_numerator": "394130133652067709858173433502284",
+        "box": [
+          "62780985498252471131508493563380436",
+          "63569245765556606551224840432417008"
+        ],
+        "radius": 0.004744168914911629
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55198,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 832,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5148,
+        "full_sparse_phase_visits": 5408,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 52,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 25,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "74211976836339765974844966637109702",
+        "74211976836339765974844966638261748"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.933624652223555e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 103,
+        "tail_bound_numerator": "218669728539369571758181302927360",
+        "box": [
+          "74002704362531426952935461727250878",
+          "74440043819610166096451824337860260"
+        ],
+        "radius": 0.00263214111328125
+      },
+      "event_conditioned_cut": {
+        "terms": 68,
+        "tail_bound_numerator": "396626182137551922343628960259830",
+        "box": [
+          "73815834185003962951360229560013752",
+          "74609086549279066796047487484930942"
+        ],
+        "radius": 0.0047742140056668565
+      },
+      "cost": {
+        "mask_candidate_checks": 6176,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55198,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47380,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1648,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 26,
+      "radius": 0,
+      "accepted": 52,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62924379144988693379810652657140268",
+        "62924379144988693379810652658554852"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 8.513717763909605e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "387267258369724082157242829242368",
+        "box": [
+          "62548967473810187122647644725583846",
+          "63323501990549635286962130386202842"
+        ],
+        "radius": 0.00466156005859375
+      },
+      "event_conditioned_cut": {
+        "terms": 78,
+        "tail_bound_numerator": "394130133652067709858173433502284",
+        "box": [
+          "62780985498252471131508493563380436",
+          "63569245765556606551224840432417008"
+        ],
+        "radius": 0.004744168914911629
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55198,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 832,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5148,
+        "full_sparse_phase_visits": 5408,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 52,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 26,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "74211976836339765974844966637109702",
+        "74211976836339765974844966638261748"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.933624652223555e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 103,
+        "tail_bound_numerator": "218669728539369571758181302927360",
+        "box": [
+          "74002704362531426952935461727250878",
+          "74440043819610166096451824337860260"
+        ],
+        "radius": 0.00263214111328125
+      },
+      "event_conditioned_cut": {
+        "terms": 68,
+        "tail_bound_numerator": "396626182137551922343628960259830",
+        "box": [
+          "73815834185003962951360229560013752",
+          "74609086549279066796047487484930942"
+        ],
+        "radius": 0.0047742140056668565
+      },
+      "cost": {
+        "mask_candidate_checks": 6175,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55198,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47380,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1648,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 27,
+      "radius": 0,
+      "accepted": 53,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62923822543519061034215924697173386",
+        "62923822543519061034215924698468366"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 7.793877373070571e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 99,
+        "tail_bound_numerator": "411511076099088969460867278045184",
+        "box": [
+          "62499537245301982760476161861811938",
+          "63322559397500160699397896419995018"
+        ],
+        "radius": 0.0049533843994140625
+      },
+      "event_conditioned_cut": {
+        "terms": 76,
+        "tail_bound_numerator": "395161448255772407234385734542886",
+        "box": [
+          "62719695565794425218468258976121266",
+          "63510018462305970032937030447220946"
+        ],
+        "radius": 0.004756582912895121
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55190,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 848,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 5247,
+        "full_sparse_phase_visits": 5512,
+        "partial_root_products": 1584,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 53,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 27,
+      "radius": 1,
+      "accepted": 460,
+      "paired_nonzero_lags": 104,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "75168322771085843571865455162425002",
+        "75168322771085843571865455163563000"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 6.849076327664955e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 104,
+        "tail_bound_numerator": "0",
+        "box": [
+          "75168322771085843571865455160480744",
+          "75168322771085843571865455165507258"
+        ],
+        "radius": 3.0252230714005195e-29
+      },
+      "event_conditioned_cut": {
+        "terms": 70,
+        "tail_bound_numerator": "413942811721437412321688301623092",
+        "box": [
+          "74846378237073227892277045081921708",
+          "75674263860516102716920421690034852"
+        ],
+        "radius": 0.004982655352238525
+      },
+      "cost": {
+        "mask_candidate_checks": 6194,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55190,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 7360,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6688,
+        "partial_direct_phase_visits": 47840,
+        "full_sparse_phase_visits": 47840,
+        "partial_root_products": 1664,
+        "full_sparse_root_products": 1664,
+        "partial_kernel_scan_cells": 460,
+        "partial_sort_items": 104,
+        "event_spectral_sort_items": 104
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 28,
+      "radius": 0,
+      "accepted": 54,
+      "paired_nonzero_lags": 103,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "62939251848538368024443696319782830",
+        "62939251848538368024443696321046080"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 7.602909382022424e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 100,
+        "tail_bound_numerator": "282369171200838099183390638997504",
+        "box": [
+          "62655661559442729896554688325517102",
+          "63220399901844406094921469605584730"
+        ],
+        "radius": 0.003398895263671875
+      },
+      "event_conditioned_cut": {
+        "terms": 75,
+        "tail_bound_numerator": "407585238689600250127119417401356",
+        "box": [
+          "62425372457912579596314387401483726",
+          "63240542935291780096568626238226690"
+        ],
+        "radius": 0.004906128850515751
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55212,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 864,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6624,
+        "partial_direct_phase_visits": 5400,
+        "full_sparse_phase_visits": 5562,
+        "partial_root_products": 1600,
+        "full_sparse_root_products": 1648,
+        "partial_kernel_scan_cells": 54,
+        "partial_sort_items": 103,
+        "event_spectral_sort_items": 103
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 28,
+      "radius": 1,
+      "accepted": 365,
+      "paired_nonzero_lags": 103,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "74429887877277222691600092227467824",
+        "74429887877277222691600092228441030"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 5.857270554554138e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 102,
+        "tail_bound_numerator": "404855910447890765103009586216960",
+        "box": [
+          "74030639882317742425016293540203026",
+          "74840351703213523955222312718397032"
+        ],
+        "radius": 0.0048732757568359375
+      },
+      "event_conditioned_cut": {
+        "terms": 73,
+        "tail_bound_numerator": "387042655904845279919362714160392",
+        "box": [
+          "74022355661174066502160303866294430",
+          "74796440972983757061999029300138968"
+        ],
+        "radius": 0.004658856504764417
+      },
+      "cost": {
+        "mask_candidate_checks": 6367,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55212,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 5840,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 6624,
+        "partial_direct_phase_visits": 37230,
+        "full_sparse_phase_visits": 37595,
+        "partial_root_products": 1632,
+        "full_sparse_root_products": 1648,
+        "partial_kernel_scan_cells": 365,
+        "partial_sort_items": 103,
+        "event_spectral_sort_items": 103
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 29,
+      "radius": 0,
+      "accepted": 56,
+      "paired_nonzero_lags": 79,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "63447994215279526778070432715317388",
+        "63447994215279526778070432715602580"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 1.7164369146865143e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 74,
+        "tail_bound_numerator": "390436384870294655660984587255808",
+        "box": [
+          "63085171281177891128381074794452588",
+          "63866044050918480439703043970462772"
+        ],
+        "radius": 0.00469970703125
+      },
+      "event_conditioned_cut": {
+        "terms": 59,
+        "tail_bound_numerator": "403797953888534650184305355473596",
+        "box": [
+          "63335672520631440648702394785174836",
+          "64143268428408509949071005497606908"
+        ],
+        "radius": 0.004860541067976407
+      },
+      "cost": {
+        "mask_candidate_checks": 992,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55266,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 896,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 5056,
+        "partial_direct_phase_visits": 4144,
+        "full_sparse_phase_visits": 4424,
+        "partial_root_products": 1184,
+        "full_sparse_root_products": 1264,
+        "partial_kernel_scan_cells": 56,
+        "partial_sort_items": 79,
+        "event_spectral_sort_items": 79
+      }
+    },
+    {
+      "order": 19,
+      "bits": 5,
+      "fixture_index": 29,
+      "radius": 1,
+      "accepted": 258,
+      "paired_nonzero_lags": 79,
+      "exact_zero_event_terms": 0,
+      "probability_interval_numerators": [
+        "78963558313454225364468364149293484",
+        "78963558313454225364468364149874168"
+      ],
+      "denominator": "83076749736557242056487941267521536",
+      "probability_radius": 3.494864699457993e-30,
+      "old_angular_pass": false,
+      "generic_cut": {
+        "terms": 78,
+        "tail_bound_numerator": "245290391144162389189612070240256",
+        "box": [
+          "78719373399439164257102950202137024",
+          "79209954181727489035482174348937860"
+        ],
+        "radius": 0.00295257568359375
+      },
+      "event_conditioned_cut": {
+        "terms": 63,
+        "tail_bound_numerator": "382254647682631962283655580363812",
+        "box": [
+          "78630029923280381908244498672956400",
+          "79394539218645645832811809839978740"
+        ],
+        "radius": 0.004601222952207337
+      },
+      "cost": {
+        "mask_candidate_checks": 6701,
+        "mask_coordinate_visits": 1024,
+        "shared_oracle_group_adds": 1105,
+        "shared_fibre_pair_visits": 55266,
+        "direct_law_fft_coefficient_ops_shared": 245760,
+        "direct_event_sum_coefficient_ops": 4128,
+        "event_fft_coefficient_ops": 245760,
+        "event_contraction_coefficient_ops": 5056,
+        "partial_direct_phase_visits": 20124,
+        "full_sparse_phase_visits": 20382,
+        "partial_root_products": 1248,
+        "full_sparse_root_products": 1264,
+        "partial_kernel_scan_cells": 258,
+        "partial_sort_items": 79,
+        "event_spectral_sort_items": 79
+      }
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "scope": "supplied binary grids and orbit weights; no oracle/mask compilation or quantum execution",
+  "parent": "fa611ac49a55a952fcd49521bb0f85d7656c95cc",
+  "policy_freeze": "2194b06ee6260afe9877166c1b977e6dd6b6c219",
+  "qpu_seconds": 0,
+  "environment": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "cpu_affinity": 0,
+    "compiler": "g++ 14.2.0 -O3 -DNDEBUG -std=c++17",
+    "python": "3.13.5",
+    "memory_cgroup_bytes": 4294967296,
+    "repetitions": 3
+  },
+  "source_blobs": {
+    "pipeline.cpp": "2a14d650afcaf630eebaae6d7304c5351cf50c34",
+    "fixtures.py": "69ae5c18388a2c4356af84966104c3e13d3eb635",
+    "summarize.py": "b7726bceb4f602cb90f58fe8ac0b1684756f02d0",
+    "independent.py": "28789b88e2efc8d7e4fb6d046d17ca5832ffc6c9",
+    "policy.json": "88553145bcb8f7f24f5bfa27a82c110efb9a293b"
+  },
+  "parent_exact_matches": 60,
+  "independent_checks": [
+    {
+      "mode": "cal",
+      "batches": 33,
+      "queries": 102,
+      "max_L": 64,
+      "reference_sha256": "cfb82dde65a18b4c40d3a13abad4e6b0169c0fe035fc49d28c6951c84a04e615"
+    },
+    {
+      "mode": "toy",
+      "batches": 30,
+      "queries": 60,
+      "max_L": 64,
+      "reference_sha256": "8a80cf2ccc651cb67ac396b6cbb47af78b55b1c997b1fdac5f4ba7854d063bc7"
+    },
+    {
+      "mode": "confirm",
+      "batches": 24,
+      "queries": 72,
+      "max_L": 64,
+      "reference_sha256": "5b82b5fdad3606fd8ca67e13e1aefdcc1cd1661b1a7d2ecde77a63e1846e5495"
+    }
+  ],
+  "inputs_sha256": {
+    "cal": "3d3ba8e0390e5dcf6a387dd38e03fa7d9188794e5fc883b99f0ba1fb4f0153ef",
+    "toy": "9977441127eb99d3ec1011f59fd5673a6980a274be6230bffe6dac64b228f491",
+    "confirm": "0868fbb10222d39f97befafb21b2b5aaa48dc411657b9530d8130b39c097a4f8"
+  },
+  "process_receipts": {
+    "cal": {
+      "elapsed": "0:01.62",
+      "peak_rss_kib": 3508
+    },
+    "fit": {
+      "elapsed": "0:01.19",
+      "peak_rss_kib": 104200
+    },
+    "toy": {
+      "elapsed": "0:00.20",
+      "peak_rss_kib": 2104
+    },
+    "confirm-32": {
+      "elapsed": "0:00.09",
+      "peak_rss_kib": 2264
+    },
+    "confirm-64": {
+      "elapsed": "0:00.34",
+      "peak_rss_kib": 2492
+    },
+    "confirm-128": {
+      "elapsed": "0:01.88",
+      "peak_rss_kib": 3536
+    },
+    "confirm-256": {
+      "elapsed": "0:11.61",
+      "peak_rss_kib": 7124
+    },
+    "confirm-512": {
+      "elapsed": "0:23.33",
+      "peak_rss_kib": 16076
+    }
+  },
+  "cohorts": {
+    "cal": {
+      "checks": {
+        "batches": 42,
+        "queries": 132,
+        "timed_interval_checks": 7128,
+        "max_radius": 0.0037562996516196647,
+        "reference_sha256": "407a0c272ed71c2cd7b6698667c46c02e2aad94fc24c4e30a131b51d02f8ad50",
+        "raw_sha256": "8b167c147391aeeb26f60ccc713eaf265e5957b3f15591ce937624a00aa11360"
+      },
+      "best_direct_total_ns": 16479180,
+      "best_fixed_total_ns": 10744704,
+      "raw_forward_total_ns": 20759224
+    },
+    "toy": {
+      "checks": {
+        "batches": 30,
+        "queries": 60,
+        "timed_interval_checks": 3420,
+        "max_radius": 0.003174855458799757,
+        "reference_sha256": "8a80cf2ccc651cb67ac396b6cbb47af78b55b1c997b1fdac5f4ba7854d063bc7",
+        "raw_sha256": "b679e2816974b173477218bfd4a5a7895fcf7f735b4f51388d3663d7406309af"
+      },
+      "best_direct_total_ns": 2349336,
+      "best_fixed_total_ns": 2349336,
+      "raw_forward_total_ns": 2628224,
+      "selector": {
+        "total_ns": 2512380,
+        "aggregate_ratio_to_best_direct": 1.0694000347332182,
+        "median_ratio_to_best_direct": 1.0479845283073028,
+        "wins_vs_best_direct": 1,
+        "stages_ns": {
+          "projection": 884956,
+          "prepare": 966581,
+          "action": 228594,
+          "selector": 37866
+        }
+      },
+      "choices": {
+        "1-2": 30
+      },
+      "selector_vs_best_fixed": 1.0694000347332182,
+      "selector_vs_raw_forward": 0.955923087225442
+    },
+    "confirm": {
+      "checks": {
+        "batches": 50,
+        "queries": 136,
+        "timed_interval_checks": 7752,
+        "max_radius": 0.003835020434154325,
+        "reference_sha256": "a0040f441fec45ea73ccde72425c641551a8b3ed1a50ef3aded7d78cc303107b",
+        "raw_sha256": "fffb8237c679e028c628effd60f00b8d3f09edac6b60a9eee6804cb5464540ca"
+      },
+      "best_direct_total_ns": 376688519,
+      "best_fixed_total_ns": 83876802,
+      "raw_forward_total_ns": 415573560,
+      "selector": {
+        "total_ns": 88120693,
+        "aggregate_ratio_to_best_direct": 0.23393517071859576,
+        "median_ratio_to_best_direct": 1.019756925531667,
+        "wins_vs_best_direct": 18,
+        "stages_ns": {
+          "projection": 64825339,
+          "prepare": 14238610,
+          "action": 5606733,
+          "selector": 153139
+        }
+      },
+      "choices": {
+        "5-2": 7,
+        "1-2": 25,
+        "1-0": 8,
+        "6-2": 6,
+        "5-0": 2,
+        "6-0": 2
+      },
+      "selector_vs_best_fixed": 1.050596719221603,
+      "selector_vs_raw_forward": 0.21204595643668958,
+      "groups": {
+        "full": {
+          "batches": 13,
+          "queries": 26,
+          "ratio": 0.1764220872326924,
+          "wins": 7
+        },
+        "cluster": {
+          "batches": 12,
+          "queries": 42,
+          "ratio": 0.7331757704391455,
+          "wins": 2
+        },
+        "few": {
+          "batches": 13,
+          "queries": 44,
+          "ratio": 1.0174293342777274,
+          "wins": 2
+        },
+        "multiscale": {
+          "batches": 12,
+          "queries": 24,
+          "ratio": 0.31588647061190006,
+          "wins": 7
+        }
+      },
+      "largest": {
+        "confirm-512-irregular-full-few": {
+          "best_direct_ns": 229618358,
+          "selector_ns": 30331206,
+          "choice": "5-2"
+        },
+        "confirm-512-irregular-few-dense": {
+          "best_direct_ns": 3674543,
+          "selector_ns": 3701894,
+          "choice": "1-2"
+        }
+      },
+      "ratio_excluding_512_full": 0.3929382181066627
+    }
+  }
+}

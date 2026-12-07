@@ -1,0 +1,58 @@
+name: Strategy IX-37a native precision engine
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'paper/strategy9/ix37a_native_precision/**'
+      - '.github/workflows/strategy-ix37a-native-precision.yml'
+permissions:
+  contents: read
+jobs:
+  native-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Boost multiprecision headers
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libboost-dev
+      - name: Build and run native replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=paper/strategy9/ix37a_native_precision
+          out="$RUNNER_TEMP/ix37a"
+          mkdir -p "$out"
+          g++ --version > "$out/compiler.txt"
+          lscpu > "$out/cpu.txt"
+          g++ -O3 -DNDEBUG -std=c++17 "$p/native.cpp" -o "$out/native"
+          cpu=$(python -c 'import os; print(min(os.sched_getaffinity(0)))')
+          ulimit -v 6291456
+          for mode in parent scale overflow; do
+            case "$mode" in parent) reps=5;; scale) reps=3;; overflow) reps=1;; esac
+            python "$p/fixtures.py" "$mode" > "$out/$mode.txt"
+            /usr/bin/time -v -o "$out/$mode.time" timeout 120 taskset -c "$cpu" "$out/native" "$reps" < "$out/$mode.txt" > "$out/$mode.tsv"
+            extra=()
+            if [ "$mode" = parent ]; then extra=(--parent paper/strategy9/ix35_observable_adjoint/results.json); fi
+            python "$p/summarize.py" "$out/$mode.tsv" "${extra[@]}" --out "$out/${mode}_report.json"
+            rm "$out/$mode.txt"
+          done
+          python - "$out" <<'PY'
+          import json, pathlib, sys
+          p = pathlib.Path(sys.argv[1])
+          for mode, count in [('parent',256),('scale',40),('overflow',3)]:
+              q = json.loads((p/(mode+'_report.json')).read_text())
+              assert q['checks']['queries'] == count and q['checks']['max_radius'] <= .005
+              if mode == 'parent':
+                  assert q['checks']['parent_exact_matches'] == 256
+                  assert q['checks']['reference_fnv64'] == '5952387a2b909298'
+              if mode == 'overflow':
+                  assert {x['type'] for x in q['cases'].values()} == {'i64','i128','bigint'}
+          PY
+          rm "$out/native"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ix37a-native-raw-receipts
+          path: ${{ runner.temp }}/ix37a/
