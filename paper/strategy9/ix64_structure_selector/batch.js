@@ -97,6 +97,7 @@ function buy(E,gates,n,labels,ticket,opt){
  if(!result&&opt.policy!=="demand"){
   // The selector explicitly reserves the complete fallback before discovery.
   assert(ticket.upper-planSpent>=ticket.stateUpper,"lost state reserve");
+  if(p?.plan)p.plan=null;
   result=state(E,gates,n,labels,ticket.upper-planSpent,fee);
  }
  if(!result)decision="deferred";
