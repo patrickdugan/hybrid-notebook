@@ -1,0 +1,21 @@
+import {readFileSync} from "node:fs";
+import {createHash} from "node:crypto";
+const bytes=readFileSync(new URL("./plan.json",import.meta.url)),plan=JSON.parse(bytes);
+const [analysisPath,registryPath]=process.argv.slice(2);
+if(!analysisPath||!registryPath)throw Error("usage: node decision.mjs ANALYSIS_JSON NATIVE_REGISTRY_JSON");
+const a=JSON.parse(readFileSync(analysisPath,"utf8")),g=JSON.parse(readFileSync(registryPath,"utf8"));
+const ck=(x,m)=>{if(!x)throw Error(m)};
+ck(g.plan_sha256===createHash("sha256").update(bytes).digest("hex"),"plan hash");
+ck(a.n_per_arm===2*plan.shots_per_pub,"shot roster");
+ck(JSON.stringify(a.arms.map(x=>x.id))===JSON.stringify(plan.arms.map(x=>x.id)),"analysis arm order");
+ck(Object.keys(g.rows).sort().join(",")===plan.arms.map(x=>x.id).sort().join(","),"registry arms");
+const base=a.arms[0],b=g.rows[base.id];
+ck(Number.isFinite(b.two_qubit_count)&&b.two_qubit_count>0&&Number.isFinite(b.modeled_shot_s)&&b.modeled_shot_s>0,"baseline cost");
+const comparisons=a.arms.slice(1).map(x=>{
+ const row=g.rows[x.id];ck(Number.isFinite(row.two_qubit_count)&&row.two_qubit_count>0&&Number.isFinite(row.modeled_shot_s)&&row.modeled_shot_s>0,"candidate cost");
+ const two=row.two_qubit_count/b.two_qubit_count,time=row.modeled_shot_s/b.modeled_shot_s;
+ const statistical=base.above_uniform===true&&x.above_uniform===true&&x.noninferior===true;
+ const resource=statistical&&two<=plan.native_two_qubit_ratio_max&&time<=plan.resource_admission_time_ratio_max;
+ return {id:x.id,primary:x.id==="q17_band3",statistical,two_qubit_ratio:two,modeled_shot_time_ratio:time,resource_efficiency_gate:resource,modeled_time_gate:resource&&time<=plan.modeled_time_ratio_max};
+});
+console.log(JSON.stringify({scope:"conditional shot statistics plus native resource metrics and modeled duration; no per-arm billing claim",comparisons},null,2));

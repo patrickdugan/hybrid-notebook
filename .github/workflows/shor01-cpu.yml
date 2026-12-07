@@ -1,0 +1,31 @@
+name: SHOR-01 CPU-only order-finding preflight
+on:
+  pull_request:
+    paths:
+      - 'research/shor01_fez/**'
+      - '.github/workflows/shor01-cpu.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node research/shor01_fez/reference.mjs
+      - run: node research/shor01_fez/power.mjs
+      - run: node --check research/shor01_fez/decision.mjs
+      - run: python -m pip install 'qiskit==2.6.2'
+      - run: python -m py_compile research/shor01_fez/native_prepare.py
+      - run: python research/shor01_fez/build.py --out /tmp/shor01-logical
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shor01-logical-cpu
+          path: /tmp/shor01-logical/

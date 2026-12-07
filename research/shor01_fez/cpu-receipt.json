@@ -1,0 +1,57 @@
+{
+  "id": "SHOR-01",
+  "rows": [
+    {
+      "id": "q17_exact",
+      "t": 11,
+      "band": 10,
+      "width": 17,
+      "controlled_swaps": 45,
+      "controlled_phases": 55,
+      "ideal_factor_probability": 0.3321877264893372,
+      "uniform_factor_probability": 0.1357421875,
+      "tv_from_exact_same_precision": 0
+    },
+    {
+      "id": "q17_band3",
+      "t": 11,
+      "band": 3,
+      "width": 17,
+      "controlled_swaps": 45,
+      "controlled_phases": 27,
+      "ideal_factor_probability": 0.31714789249520275,
+      "uniform_factor_probability": 0.1357421875,
+      "tv_from_exact_same_precision": 0.04031138048537308
+    },
+    {
+      "id": "q14_exact",
+      "t": 8,
+      "band": 7,
+      "width": 14,
+      "controlled_swaps": 33,
+      "controlled_phases": 28,
+      "ideal_factor_probability": 0.3239257474553214,
+      "uniform_factor_probability": 0.140625,
+      "tv_from_exact_same_precision": 0
+    },
+    {
+      "id": "q14_band3",
+      "t": 8,
+      "band": 3,
+      "width": 14,
+      "controlled_swaps": 33,
+      "controlled_phases": 18,
+      "ideal_factor_probability": 0.3154579041638197,
+      "uniform_factor_probability": 0.140625,
+      "tv_from_exact_same_precision": 0.019562530057028658
+    }
+  ],
+  "checks": {
+    "full_residue_basis": 1216,
+    "all_exponents": 2304,
+    "exact_dft_bins": 2304,
+    "probability_sums": 4
+  },
+  "count_fixtures_passed": 3,
+  "qpu_seconds": 0
+}
