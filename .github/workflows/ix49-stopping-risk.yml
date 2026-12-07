@@ -30,3 +30,8 @@ jobs:
           cmp /tmp/ix50-audit.json paper/strategy9/ix50_interval_admission/audit.json
           node paper/strategy9/ix50_interval_admission/interval.js replay > /tmp/ix50-replay.json
           cmp /tmp/ix50-replay.json paper/strategy9/ix50_interval_admission/replay.json
+      - run: |
+          node paper/strategy9/ix51_decision_probes/decision.js > /tmp/ix51-audit.json
+          cmp /tmp/ix51-audit.json paper/strategy9/ix51_decision_probes/audit.json
+          node paper/strategy9/ix51_decision_probes/decision.js replay > /tmp/ix51-replay.json
+          cmp /tmp/ix51-replay.json paper/strategy9/ix51_decision_probes/replay.json

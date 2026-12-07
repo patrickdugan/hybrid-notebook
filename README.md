@@ -18,6 +18,8 @@ The original folder names and Git tree identities are preserved under [paper/str
 
 - [IX-50 interval admission](paper/strategy9/ix50_interval_admission): certified prefix safety, charged probes, excess bound under uncertainty, and an exact structural sensitivity replay.
 
+- [IX-51 decision-sensitive probes](paper/strategy9/ix51_decision_probes): exact local information gate, conditional dominance, credit-only counterexample and matched charged structural replay.
+
 ## Reproduction
 
 From the root of a Git checkout:
@@ -27,6 +29,8 @@ From the root of a Git checkout:
     node paper/strategy9/ix49_stopping_risk/replay.js
     node paper/strategy9/ix50_interval_admission/interval.js
     node paper/strategy9/ix50_interval_admission/interval.js replay
+    node paper/strategy9/ix51_decision_probes/decision.js
+    node paper/strategy9/ix51_decision_probes/decision.js replay
 
 The new CPU-only CI checks the archival tree identities and regenerates both IX-49 receipts. Historical study READMEs describe their original replay conditions; some require upstream fixtures, other repositories, Lean or Qiskit. Historical hosted pass status does not imply that all historical replays are self-contained here. No live hardware work is scheduled by the new workflow.
 
