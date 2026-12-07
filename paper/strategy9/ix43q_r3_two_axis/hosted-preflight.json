@@ -1,0 +1,53 @@
+{
+  "tested_commit": "13dad63005d9f46a1e1a990adf996607ed382ffa",
+  "workflow_runs": [
+    {
+      "name": "Hybrid notebook stopping-risk replay",
+      "id": 47811745696,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 47811745587,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "IX-43q-R3 two-axis CPU preflight",
+      "id": 47811745871,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "archive": {
+    "run_id": 47811745871,
+    "id": 16056121402,
+    "name": "ix43q-r3-frozen-cpu",
+    "bytes": 44460,
+    "sha256": "0128d744a56bd682f767bb8e17d655a77da0fead66a258a5a6ab4134ea8fe363",
+    "verified_download": true
+  },
+  "registry_sha256": "3cbfe8f28e779f519351629db6b92d969d1dfcff4689bed475550e9239742938",
+  "qiskit": "2.6.2",
+  "statevector_checks": 52,
+  "qpy_roundtrip_checks": 52,
+  "unique_templates": 26,
+  "groups": [
+    {
+      "job": 1,
+      "file": "job1.qpy",
+      "sha256": "6d99aa4e11f659bf6a35eb3007dfaa60ead891024114b6adfabd059e57a340d4",
+      "pubs": 26,
+      "shots_per_pub": 512
+    },
+    {
+      "job": 2,
+      "file": "job2.qpy",
+      "sha256": "0c025758d0706bb323bbb7d8ac015178d93bbb537a7b74f1427601e50225c922",
+      "pubs": 26,
+      "shots_per_pub": 512
+    }
+  ],
+  "qpu_seconds": 0
+}
