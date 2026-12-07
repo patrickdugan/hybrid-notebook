@@ -61,3 +61,8 @@ jobs:
           cmp /tmp/ix55-structural.json paper/strategy9/ix55_retro_credit/structural.json
           node paper/strategy9/ix55_retro_credit/retro.js latent > /tmp/ix55-latent.json
           cmp /tmp/ix55-latent.json paper/strategy9/ix55_retro_credit/latent.json
+      - run: |
+          node paper/strategy9/ix56_quantum_observable_notebook/quantum.js > /tmp/ix56-audit.json
+          cmp /tmp/ix56-audit.json paper/strategy9/ix56_quantum_observable_notebook/audit.json
+          node paper/strategy9/ix56_quantum_observable_notebook/quantum.js replay > /tmp/ix56-replay.json
+          cmp /tmp/ix56-replay.json paper/strategy9/ix56_quantum_observable_notebook/replay.json
