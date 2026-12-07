@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "scope": "standalone generic exact signed integer native development pilot",
+  "source_sha256": "16d4810cb5e3d72215349d167c242998f7280c98ac7f39c0d03bd6ed45bed653",
+  "timings_sha256": "065de82c253b1b7b418f8500b2823440fd126c64a2766db0c589787a9d2697ac",
+  "compiler": "g++ Debian 14.2.0-19",
+  "flags": "-std=c++17 -O3 -DNDEBUG -Wall -Wextra",
+  "cpu": "AMD EPYC 9V74 80-Core Processor; pinned CPU 0",
+  "cases": 62,
+  "queries": 208,
+  "timed_center_checks": 1872,
+  "exit_status": 0,
+  "elapsed_seconds": 3.55,
+  "user_seconds": 3.51,
+  "system_seconds": 0.03,
+  "max_rss_KiB": 15004,
+  "seed_base": 402917,
+  "qpu_seconds": 0,
+  "limitations": [
+    "No cryptographic recovery predicates or archived recovery fixtures.",
+    "Reference direct signed histogram dot product uses int128; no cosine or directed interval verification.",
+    "Three rotated repetitions; per-batch median only. Fixture generation, reference construction, result comparison and printing excluded.",
+    "Standalone forward baseline has fixed recursion depth and lacks parent selector optimizations. No comparison to executable IX-39a parent.",
+    "Compiler reported a nonfatal parentheses warning in fixture selection."
+  ]
+}

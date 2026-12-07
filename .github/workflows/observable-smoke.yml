@@ -1,0 +1,46 @@
+name: Generic observable reproducibility smoke
+on:
+  pull_request:
+    paths:
+      - 'research/dyadic_observables/**'
+      - '.github/workflows/observable-smoke.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Native dependencies
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libboost-dev time coreutils
+      - name: Replay standalone integer and public native smoke
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=research/dyadic_observables
+          node "$p/ix40a_fused_adjoint_pilot/pilot.mjs" > "$RUNNER_TEMP/pilot.json"
+          diff -u "$p/ix40a_fused_adjoint_pilot/receipt.json" "$RUNNER_TEMP/pilot.json"
+          python "$p/ix43_cache_hit_first/prepare.py"
+          g++ -O3 -DNDEBUG -std=c++17 "$p/ix43_cache_hit_first/worker.generated.cpp" -o "$RUNNER_TEMP/native"
+          "$RUNNER_TEMP/native" controls
+          python "$p/smoke.py" "$RUNNER_TEMP/native" "$RUNNER_TEMP/smoke"
+          python "$p/ix41q_fez_observable/run.py" preflight
+          python - "$p" <<'PY'
+          import json, pathlib, sys
+          p=pathlib.Path(sys.argv[1])
+          nb=json.loads((p/'observable_results.ipynb').read_text())
+          ns={}
+          for c in nb['cells']:
+              if c['cell_type']=='code':
+                  exec(compile(''.join(c['source']),'<notebook>','exec'),ns)
+          PY

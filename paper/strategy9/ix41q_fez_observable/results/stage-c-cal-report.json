@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "batches": 48,
+    "independent_exact_checks": 135,
+    "interval_checks": 1080,
+    "queries": 180,
+    "receipt_sha256": "79443dd36e0aac48c9b9a19718e0553026a143b0f9bf9599b49d8cc8e2c390e3"
+  },
+  "policy": {
+    "calibration_ratio": 0.6163036869418593,
+    "calibration_receipt_sha256": "79443dd36e0aac48c9b9a19718e0553026a143b0f9bf9599b49d8cc8e2c390e3",
+    "calibration_selected": 22,
+    "candidate_count": 192,
+    "objective": "min sum median solve time, calibration median case ratio <=1.05, fewer fused selections then lexicographic tie",
+    "rule": [
+      250,
+      0,
+      125,
+      2
+    ]
+  }
+}

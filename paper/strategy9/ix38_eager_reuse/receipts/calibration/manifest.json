@@ -1,0 +1,108 @@
+{
+  "phase": "calibration",
+  "cases": [
+    {
+      "id": "sparse-128/fixed/calibration/0",
+      "stratum": "sparse-128/fixed",
+      "lifetime": "fixed",
+      "d": 128,
+      "family": "sparse",
+      "pattern": "fresh",
+      "seed": 391003,
+      "queries": 8,
+      "epochs": 24
+    },
+    {
+      "id": "sparse-128/refresh/calibration/0",
+      "stratum": "sparse-128/refresh",
+      "lifetime": "refresh",
+      "d": 128,
+      "family": "sparse",
+      "pattern": "fresh",
+      "seed": 391003,
+      "queries": 8,
+      "epochs": 24
+    },
+    {
+      "id": "sparse-512/fixed/calibration/0",
+      "stratum": "sparse-512/fixed",
+      "lifetime": "fixed",
+      "d": 512,
+      "family": "sparse",
+      "pattern": "shift",
+      "seed": 391009,
+      "queries": 8,
+      "epochs": 24
+    },
+    {
+      "id": "sparse-512/refresh/calibration/0",
+      "stratum": "sparse-512/refresh",
+      "lifetime": "refresh",
+      "d": 512,
+      "family": "sparse",
+      "pattern": "shift",
+      "seed": 391009,
+      "queries": 8,
+      "epochs": 24
+    },
+    {
+      "id": "dense-512/fixed/calibration/0",
+      "stratum": "dense-512/fixed",
+      "lifetime": "fixed",
+      "d": 512,
+      "family": "dense",
+      "pattern": "shift",
+      "seed": 391019,
+      "queries": 8,
+      "epochs": 24
+    },
+    {
+      "id": "dense-512/refresh/calibration/0",
+      "stratum": "dense-512/refresh",
+      "lifetime": "refresh",
+      "d": 512,
+      "family": "dense",
+      "pattern": "shift",
+      "seed": 391019,
+      "queries": 8,
+      "epochs": 24
+    },
+    {
+      "id": "dense-1024/fixed/calibration/0",
+      "stratum": "dense-1024/fixed",
+      "lifetime": "fixed",
+      "d": 1024,
+      "family": "dense",
+      "pattern": "dense",
+      "seed": 391031,
+      "queries": 8,
+      "epochs": 24
+    },
+    {
+      "id": "dense-1024/refresh/calibration/0",
+      "stratum": "dense-1024/refresh",
+      "lifetime": "refresh",
+      "d": 1024,
+      "family": "dense",
+      "pattern": "dense",
+      "seed": 391031,
+      "queries": 8,
+      "epochs": 24
+    }
+  ],
+  "repetitions": 2,
+  "host": {
+    "node": "v24.22.3",
+    "platform": "win32",
+    "arch": "x64",
+    "cpu": "AMD Ryzen AI 9 365 w/ Radeon 880M              ",
+    "availableParallelism": 20
+  },
+  "pins": {
+    "plan.json": "6e260bbe107787e6b8419a79d4d605a1c39da17f8f722e9940d28657005ef9b8",
+    "run.js": "fd53b0c937cbea1c9eed7ed40e7a83a40d0f777302427d2d0e95a15ee8db27c7",
+    "worker.js": "d921de9c8c015bd73bf541d92d1422e424471590ef8f07f932d9ea23563e79ac",
+    "analyze.py": "466c648d41f2e91c9555934a8f4e21dc44df3af7eb99c9b5a5d848ed84d73054",
+    "../ix38_runtime_prep/kernel.js": "e1d72862a226bc0b6160b3f85a71b97a6e21c1abf8d83a4deb311f1e2ef42ca7"
+  }
+}

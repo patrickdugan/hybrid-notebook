@@ -1,0 +1,920 @@
+{
+  "advancement_gate": false,
+  "all_in_wall_ns": {
+    "batch": 2709880081,
+    "eager": 873589838,
+    "hit": 1766255256,
+    "rent": 1027388959,
+    "rent_only": 1017928447,
+    "repeat2": 887564263
+  },
+  "calibration_wall_ns": 120119513,
+  "case_reports": {
+    "cluster-rectangle-fixed": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 512,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 508,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 4,
+          "hits": 508,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 4,
+          "hits": 508,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 4,
+          "fallback_epochs": 5,
+          "geometry_builds": 0,
+          "hits": 503,
+          "invalidations": 0,
+          "rent_builds": 4,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 4,
+          "hits": 508,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        }
+      },
+      "median_service_ns": {
+        "batch": 7698257.0,
+        "eager": 516292.0,
+        "hit": 550752.5,
+        "rent": 508499.0,
+        "rent_only": 577051.5,
+        "repeat2": 565239.5
+      },
+      "median_wall_ns": {
+        "batch": 14296064.0,
+        "eager": 6839752.0,
+        "hit": 7032280.0,
+        "rent": 6458052.5,
+        "rent_only": 6476046.5,
+        "repeat2": 6714454.0
+      },
+      "paired_trials": 4,
+      "quote_ns": 108176,
+      "rent_median_savings_vs_hit_after_key_bill_ns": -7563923.5,
+      "rent_speedup_vs_hit": 1.0889165115954074,
+      "rent_to_eager_ratio": 0.9441939561551355,
+      "rent_wins_vs_eager": 3
+    },
+    "few-sparse-fixed": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 384,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 380,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 0,
+          "fallback_epochs": 384,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 4,
+          "fallback_epochs": 8,
+          "geometry_builds": 0,
+          "hits": 372,
+          "invalidations": 0,
+          "rent_builds": 4,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 4,
+          "fallback_epochs": 8,
+          "geometry_builds": 0,
+          "hits": 372,
+          "invalidations": 0,
+          "rent_builds": 4,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 4,
+          "fallback_epochs": 4,
+          "geometry_builds": 0,
+          "hits": 376,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 4
+        }
+      },
+      "median_service_ns": {
+        "batch": 1497908.0,
+        "eager": 107128.5,
+        "hit": 1429309.0,
+        "rent": 142278.0,
+        "rent_only": 142996.5,
+        "repeat2": 136613.5
+      },
+      "median_wall_ns": {
+        "batch": 4471869.5,
+        "eager": 3189847.5,
+        "hit": 4448370.5,
+        "rent": 3110486.5,
+        "rent_only": 3152957.0,
+        "repeat2": 3164589.0
+      },
+      "paired_trials": 4,
+      "quote_ns": 53431,
+      "rent_median_savings_vs_hit_after_key_bill_ns": -5707553.0,
+      "rent_speedup_vs_hit": 1.4301204972276844,
+      "rent_to_eager_ratio": 0.9751207542053343,
+      "rent_wins_vs_eager": 2
+    },
+    "few-sparse-variable": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 384,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 54,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 330,
+          "invalidations": 50,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 0,
+          "fallback_epochs": 384,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 20,
+          "fallback_epochs": 136,
+          "geometry_builds": 0,
+          "hits": 228,
+          "invalidations": 17,
+          "rent_builds": 20,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 19,
+          "fallback_epochs": 135,
+          "geometry_builds": 0,
+          "hits": 230,
+          "invalidations": 16,
+          "rent_builds": 19,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 37,
+          "fallback_epochs": 54,
+          "geometry_builds": 0,
+          "hits": 293,
+          "invalidations": 33,
+          "rent_builds": 0,
+          "repeat_builds": 37
+        }
+      },
+      "median_service_ns": {
+        "batch": 2475140.0,
+        "eager": 718711.0,
+        "hit": 2583143.5,
+        "rent": 1273758.5,
+        "rent_only": 1293931.5,
+        "repeat2": 979249.5
+      },
+      "median_wall_ns": {
+        "batch": 5778924.0,
+        "eager": 4021034.5,
+        "hit": 5946317.0,
+        "rent": 4630796.0,
+        "rent_only": 4546060.0,
+        "repeat2": 4388145.5
+      },
+      "paired_trials": 4,
+      "quote_ns": 93768,
+      "rent_median_savings_vs_hit_after_key_bill_ns": -6259730.0,
+      "rent_speedup_vs_hit": 1.2840809657778058,
+      "rent_to_eager_ratio": 1.1516429416360392,
+      "rent_wins_vs_eager": 0
+    },
+    "full-dense-refresh": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 256,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 256,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 252,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 256,
+          "fallback_epochs": 0,
+          "geometry_builds": 256,
+          "hits": 0,
+          "invalidations": 252,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 256,
+          "fallback_epochs": 0,
+          "geometry_builds": 256,
+          "hits": 0,
+          "invalidations": 252,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 0,
+          "fallback_epochs": 256,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 256,
+          "fallback_epochs": 0,
+          "geometry_builds": 256,
+          "hits": 0,
+          "invalidations": 252,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        }
+      },
+      "median_service_ns": {
+        "batch": 15576779.5,
+        "eager": 16214399.5,
+        "hit": 15958563.5,
+        "rent": 16237136.5,
+        "rent_only": 15618218.5,
+        "repeat2": 16214421.0
+      },
+      "median_wall_ns": {
+        "batch": 31263361.0,
+        "eager": 31342902.5,
+        "hit": 30560921.5,
+        "rent": 31167133.0,
+        "rent_only": 31244134.5,
+        "repeat2": 31205000.5
+      },
+      "paired_trials": 4,
+      "quote_ns": 335126,
+      "rent_median_savings_vs_hit_after_key_bill_ns": -15647599.5,
+      "rent_speedup_vs_hit": 0.9805496546634559,
+      "rent_to_eager_ratio": 0.9943920477690285,
+      "rent_wins_vs_eager": 2
+    },
+    "full-sparse-bursts": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 512,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 52,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 460,
+          "invalidations": 48,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 0,
+          "fallback_epochs": 512,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 26,
+          "fallback_epochs": 111,
+          "geometry_builds": 0,
+          "hits": 375,
+          "invalidations": 23,
+          "rent_builds": 26,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 25,
+          "fallback_epochs": 109,
+          "geometry_builds": 0,
+          "hits": 378,
+          "invalidations": 22,
+          "rent_builds": 25,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 35,
+          "fallback_epochs": 52,
+          "geometry_builds": 0,
+          "hits": 425,
+          "invalidations": 32,
+          "rent_builds": 0,
+          "repeat_builds": 35
+        }
+      },
+      "median_service_ns": {
+        "batch": 20012571.5,
+        "eager": 3533899.5,
+        "hit": 19978376.5,
+        "rent": 6453939.5,
+        "rent_only": 6177651.5,
+        "repeat2": 4757870.0
+      },
+      "median_wall_ns": {
+        "batch": 26071425.5,
+        "eager": 7856947.0,
+        "hit": 26040928.5,
+        "rent": 11956983.5,
+        "rent_only": 10887461.5,
+        "repeat2": 9194159.0
+      },
+      "paired_trials": 4,
+      "quote_ns": 335126,
+      "rent_median_savings_vs_hit_after_key_bill_ns": -957443.0,
+      "rent_speedup_vs_hit": 2.177884455556872,
+      "rent_to_eager_ratio": 1.5218358352169106,
+      "rent_wins_vs_eager": 0
+    },
+    "full-sparse-fixed": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 384,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 380,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 0,
+          "fallback_epochs": 384,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 4,
+          "fallback_epochs": 8,
+          "geometry_builds": 0,
+          "hits": 372,
+          "invalidations": 0,
+          "rent_builds": 4,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 4,
+          "fallback_epochs": 7,
+          "geometry_builds": 0,
+          "hits": 373,
+          "invalidations": 0,
+          "rent_builds": 4,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 4,
+          "fallback_epochs": 4,
+          "geometry_builds": 0,
+          "hits": 376,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 4
+        }
+      },
+      "median_service_ns": {
+        "batch": 19097385.5,
+        "eager": 633751.5,
+        "hit": 19437432.5,
+        "rent": 983136.0,
+        "rent_only": 956115.0,
+        "repeat2": 886745.5
+      },
+      "median_wall_ns": {
+        "batch": 24896596.0,
+        "eager": 5352663.5,
+        "hit": 25480178.5,
+        "rent": 5580877.0,
+        "rent_only": 5347971.5,
+        "repeat2": 5496940.0
+      },
+      "paired_trials": 4,
+      "quote_ns": 335126,
+      "rent_median_savings_vs_hit_after_key_bill_ns": 4857913.5,
+      "rent_speedup_vs_hit": 4.565622661097889,
+      "rent_to_eager_ratio": 1.0426355028669372,
+      "rent_wins_vs_eager": 1
+    },
+    "full-sparse-refresh": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 256,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 256,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 252,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 0,
+          "fallback_epochs": 256,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 0,
+          "fallback_epochs": 256,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 0,
+          "fallback_epochs": 256,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 0,
+          "fallback_epochs": 256,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        }
+      },
+      "median_service_ns": {
+        "batch": 13260075.0,
+        "eager": 16074030.5,
+        "hit": 13260969.0,
+        "rent": 13233122.0,
+        "rent_only": 13254803.0,
+        "repeat2": 13327815.0
+      },
+      "median_wall_ns": {
+        "batch": 19017301.5,
+        "eager": 21177409.5,
+        "hit": 18949553.0,
+        "rent": 19044508.0,
+        "rent_only": 18945105.0,
+        "repeat2": 18971119.0
+      },
+      "paired_trials": 4,
+      "quote_ns": 335126,
+      "rent_median_savings_vs_hit_after_key_bill_ns": -15136343.0,
+      "rent_speedup_vs_hit": 0.9950140481444835,
+      "rent_to_eager_ratio": 0.8992841168793567,
+      "rent_wins_vs_eager": 4
+    },
+    "long-full-alternating": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 1024,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 1020,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 4,
+          "hits": 1020,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 4,
+          "hits": 1020,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 4,
+          "fallback_epochs": 6,
+          "geometry_builds": 0,
+          "hits": 1014,
+          "invalidations": 0,
+          "rent_builds": 4,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 4,
+          "hits": 1020,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        }
+      },
+      "median_service_ns": {
+        "batch": 202435197.5,
+        "eager": 7021597.0,
+        "hit": 7076437.0,
+        "rent": 7129238.0,
+        "rent_only": 8766336.0,
+        "repeat2": 7086714.5
+      },
+      "median_wall_ns": {
+        "batch": 304002632.5,
+        "eager": 100127413.5,
+        "hit": 100857712.0,
+        "rent": 100047335.0,
+        "rent_only": 98522162.0,
+        "repeat2": 100839282.0
+      },
+      "paired_trials": 4,
+      "quote_ns": 1258167,
+      "rent_median_savings_vs_hit_after_key_bill_ns": -62771036.0,
+      "rent_speedup_vs_hit": 1.008099935895344,
+      "rent_to_eager_ratio": 0.9992002340098399,
+      "rent_wins_vs_eager": 2
+    },
+    "long-full-sparse": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 1024,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 4,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 1020,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 0,
+          "fallback_epochs": 1024,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 4,
+          "fallback_epochs": 8,
+          "geometry_builds": 0,
+          "hits": 1012,
+          "invalidations": 0,
+          "rent_builds": 4,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 4,
+          "fallback_epochs": 8,
+          "geometry_builds": 0,
+          "hits": 1012,
+          "invalidations": 0,
+          "rent_builds": 4,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 4,
+          "fallback_epochs": 4,
+          "geometry_builds": 0,
+          "hits": 1016,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 4
+        }
+      },
+      "median_service_ns": {
+        "batch": 170795080.5,
+        "eager": 2386638.5,
+        "hit": 175523724.0,
+        "rent": 3514892.0,
+        "rent_only": 3511779.0,
+        "repeat2": 2912159.5
+      },
+      "median_wall_ns": {
+        "batch": 185652350.0,
+        "eager": 14298313.0,
+        "hit": 191083433.0,
+        "rent": 15016336.0,
+        "rent_only": 15027612.5,
+        "repeat2": 14763706.5
+      },
+      "paired_trials": 4,
+      "quote_ns": 1258167,
+      "rent_median_savings_vs_hit_after_key_bill_ns": 112485684.0,
+      "rent_speedup_vs_hit": 12.725037119574308,
+      "rent_to_eager_ratio": 1.0502173228408134,
+      "rent_wins_vs_eager": 0
+    },
+    "mixed-sparse-first": {
+      "lifecycle": {
+        "batch": {
+          "builds": 0,
+          "fallback_epochs": 512,
+          "geometry_builds": 0,
+          "hits": 0,
+          "invalidations": 0,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "eager": {
+          "builds": 66,
+          "fallback_epochs": 0,
+          "geometry_builds": 0,
+          "hits": 446,
+          "invalidations": 62,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "hit": {
+          "builds": 24,
+          "fallback_epochs": 174,
+          "geometry_builds": 24,
+          "hits": 314,
+          "invalidations": 22,
+          "rent_builds": 0,
+          "repeat_builds": 0
+        },
+        "rent": {
+          "builds": 36,
+          "fallback_epochs": 114,
+          "geometry_builds": 0,
+          "hits": 362,
+          "invalidations": 34,
+          "rent_builds": 36,
+          "repeat_builds": 0
+        },
+        "rent_only": {
+          "builds": 36,
+          "fallback_epochs": 114,
+          "geometry_builds": 0,
+          "hits": 362,
+          "invalidations": 34,
+          "rent_builds": 36,
+          "repeat_builds": 0
+        },
+        "repeat2": {
+          "builds": 48,
+          "fallback_epochs": 66,
+          "geometry_builds": 0,
+          "hits": 398,
+          "invalidations": 45,
+          "rent_builds": 0,
+          "repeat_builds": 48
+        }
+      },
+      "median_service_ns": {
+        "batch": 43117437.0,
+        "eager": 9183415.5,
+        "hit": 18934677.0,
+        "rent": 15365527.5,
+        "rent_only": 15386163.5,
+        "repeat2": 12850415.0
+      },
+      "median_wall_ns": {
+        "batch": 61299529.0,
+        "eager": 24121982.0,
+        "hit": 34324649.5,
+        "rent": 31032127.5,
+        "rent_only": 31136445.0,
+        "repeat2": 27875232.5
+      },
+      "paired_trials": 4,
+      "quote_ns": 480050,
+      "rent_median_savings_vs_hit_after_key_bill_ns": -15436112.0,
+      "rent_speedup_vs_hit": 1.1061004276938473,
+      "rent_to_eager_ratio": 1.2864667380980552,
+      "rent_wins_vs_eager": 0
+    }
+  },
+  "cases": 10,
+  "cold_rent_speedup_vs_hit": 4.060941457095458,
+  "cold_wall_ns": {
+    "batch": 1232976366,
+    "eager": 235689553,
+    "hit": 1135675765,
+    "rent": 279658246,
+    "rent_only": 278180102,
+    "repeat2": 257456402
+  },
+  "gate_components": {
+    "all_in_cost_vs_eager": false,
+    "cold_speedup_vs_hit": true,
+    "worker_cost_vs_eager": true
+  },
+  "integer_center_checks": 81379,
+  "interval_checks": 108288,
+  "lifecycle": {
+    "batch": {
+      "builds": 0,
+      "fallback_epochs": 5248,
+      "geometry_builds": 0,
+      "hits": 0,
+      "invalidations": 0,
+      "rent_builds": 0,
+      "repeat_builds": 0
+    },
+    "eager": {
+      "builds": 704,
+      "fallback_epochs": 0,
+      "geometry_builds": 0,
+      "hits": 4544,
+      "invalidations": 664,
+      "rent_builds": 0,
+      "repeat_builds": 0
+    },
+    "hit": {
+      "builds": 288,
+      "fallback_epochs": 3118,
+      "geometry_builds": 288,
+      "hits": 1842,
+      "invalidations": 274,
+      "rent_builds": 0,
+      "repeat_builds": 0
+    },
+    "rent": {
+      "builds": 358,
+      "fallback_epochs": 641,
+      "geometry_builds": 264,
+      "hits": 4249,
+      "invalidations": 326,
+      "rent_builds": 94,
+      "repeat_builds": 0
+    },
+    "rent_only": {
+      "builds": 100,
+      "fallback_epochs": 904,
+      "geometry_builds": 0,
+      "hits": 4244,
+      "invalidations": 72,
+      "rent_builds": 100,
+      "repeat_builds": 0
+    },
+    "repeat2": {
+      "builds": 396,
+      "fallback_epochs": 440,
+      "geometry_builds": 264,
+      "hits": 4412,
+      "invalidations": 362,
+      "rent_builds": 0,
+      "repeat_builds": 132
+    }
+  },
+  "max_worker_rss_kib": 6516,
+  "paired_trials": 40,
+  "policy_sha256": "2edeecbe203b6d09ace8439af415332c7587289d0a6a87fb54f30a3709f13192",
+  "qpu_seconds": 0,
+  "quote_checks": 72,
+  "quotes_ns": {
+    "128:full": 1258167,
+    "32:few": 53431,
+    "64:cluster": 108176,
+    "64:few": 93768,
+    "64:full": 335126,
+    "64:mixed": 480050
+  },
+  "reference_workers": 40,
+  "rent_all_in_to_eager_ratio": 1.1760541552911241,
+  "rent_worker_to_eager_ratio": 1.0385531132975474,
+  "service_ns": {
+    "batch": 1986804251,
+    "eager": 224844319,
+    "hit": 1085827874,
+    "rent": 255429739,
+    "rent_only": 259365892,
+    "repeat2": 235707472
+  },
+  "timed_workers": 240,
+  "worker_wall_ns": {
+    "batch": 2709880081,
+    "eager": 873589838,
+    "hit": 1766255256,
+    "rent": 907269446,
+    "rent_only": 897808934,
+    "repeat2": 887564263
+  }
+}

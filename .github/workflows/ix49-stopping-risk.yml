@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: python3 provenance/verify_import.py
+      - run: python3 provenance/verify_notebook_tree_import.py
       - run: |
           node paper/strategy9/ix49_stopping_risk/frontier.js > /tmp/ix49-audit.json
           cmp /tmp/ix49-audit.json paper/strategy9/ix49_stopping_risk/audit.json
