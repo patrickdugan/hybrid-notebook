@@ -184,3 +184,22 @@ jobs:
             node "$p/study.js" "$arm" > "/tmp/ix65-$arm.json"
             cmp "/tmp/ix65-$arm.json" "$p/$arm.json"
           done
+  ix66:
+    name: IX-66 overlap-controlled bounded cache
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay deterministic IX-66 receipts
+        run: |
+          p=paper/strategy9/ix66_overlap_cache
+          for mode in audit matched fresh; do
+            node "$p/study.js" "$mode" > "/tmp/ix66-$mode.json"
+            cmp "/tmp/ix66-$mode.json" "$p/$mode.json"
+          done
+      - name: Time exact engines on hosted CPU
+        run: |
+          node --expose-gc paper/strategy9/ix66_overlap_cache/timing.js
