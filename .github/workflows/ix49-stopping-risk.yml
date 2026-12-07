@@ -144,3 +144,27 @@ jobs:
           cmp /tmp/ix63-fresh.json "$p/fresh.json"
           node "$p/scale.js" > /tmp/ix63-scale.json
           cmp /tmp/ix63-scale.json "$p/scale.json"
+  ix64:
+    name: IX-64 structure-aware batch selection
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay IX-64 and verify matched controls
+        run: |
+          p=paper/strategy9/ix64_structure_selector
+          node "$p/online.js" audit > /tmp/ix64-audit.json
+          cmp /tmp/ix64-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix64-dev.json
+          cmp /tmp/ix64-dev.json "$p/dev.json"
+          node "$p/online.js" matched > /tmp/ix64-matched.json
+          cmp /tmp/ix64-matched.json "$p/matched.json"
+          node "$p/online.js" fresh > /tmp/ix64-fresh.json
+          cmp /tmp/ix64-fresh.json "$p/fresh.json"
+          node "$p/scale.js" > /tmp/ix64-scale.json
+          cmp /tmp/ix64-scale.json "$p/scale.json"
+          node "$p/verify.js" > /tmp/ix64-summary.json
+          cmp /tmp/ix64-summary.json "$p/summary.json"
