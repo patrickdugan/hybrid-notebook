@@ -1,0 +1,95 @@
+{
+  "scope": "public toy order recovery, seven simultaneous fixed Hoeffding contrasts, conditional on independent bounded shots; dynamic pilot only",
+  "shots": 12288,
+  "alpha": 0.05,
+  "family_size": 7,
+  "primary_pair": [
+    "coherent4",
+    "block2"
+  ],
+  "success": {
+    "coherent4": {
+      "estimate": 0.328125,
+      "interval": [
+        0.29103482535143244,
+        0.36521517464856756
+      ]
+    },
+    "block3": {
+      "estimate": 0.2734375,
+      "interval": [
+        0.23634732535143246,
+        0.31052767464856756
+      ]
+    },
+    "block2": {
+      "estimate": 0.283203125,
+      "interval": [
+        0.24611295035143246,
+        0.32029329964856756
+      ]
+    },
+    "recycle1": {
+      "estimate": 0.22705078125,
+      "interval": [
+        0.18996060660143246,
+        0.26414095589856756
+      ]
+    }
+  },
+  "differences_vs_coherent": {
+    "block3": {
+      "estimate": -0.0546875,
+      "interval": [
+        -0.10714092801879097,
+        -0.002234071981209035
+      ],
+      "above_zero": false
+    },
+    "block2": {
+      "estimate": -0.044921875,
+      "interval": [
+        -0.09737530301879097,
+        0.007531553018790965
+      ],
+      "above_zero": false
+    },
+    "recycle1": {
+      "estimate": -0.10107421875,
+      "interval": [
+        -0.15352764676879097,
+        -0.048620790731209035
+      ],
+      "above_zero": false
+    }
+  },
+  "per_job": {
+    "j1_coherent4": 0.3369140625,
+    "j1_block3": 0.2783203125,
+    "j1_block2": 0.2890625,
+    "j1_recycle1": 0.232421875,
+    "j2_recycle1": 0.2216796875,
+    "j2_block2": 0.27734375,
+    "j2_block3": 0.2685546875,
+    "j2_coherent4": 0.3193359375
+  },
+  "feedback_control_success": {
+    "j1_feedback0": 0.984375,
+    "j1_feedback1": 0.9296875,
+    "j2_feedback1": 0.9326171875,
+    "j2_feedback0": 0.9853515625
+  },
+  "active_physical_wires": {
+    "coherent4": 7,
+    "block3": 6,
+    "block2": 5,
+    "recycle1": 4
+  },
+  "gate_components": {
+    "both_lower_above_uniform": false,
+    "block2_lower_difference_at_least_minus_0p075": false,
+    "block2_active_width_reduction_at_least_15pct": true,
+    "feedback_controls_at_least_90pct": true
+  },
+  "pilot_advancement": false
+}

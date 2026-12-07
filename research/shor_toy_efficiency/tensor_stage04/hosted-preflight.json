@@ -1,0 +1,66 @@
+{
+  "tested_commit": "7e8115f62c1cf5e3b7a8ee6307632258deb34e17",
+  "workflow_run": 47826451677,
+  "workflows": [
+    {
+      "name": "TG-SHOR-04 dynamic CPU preflight",
+      "id": 47826451677,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 47826451441,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "archive": {
+    "id": 16061742928,
+    "name": "tg-shor04-frozen-cpu",
+    "bytes": 29664,
+    "sha256": "58ff5a1c47cb897f2dfed15d7a2aea2c1f27c325d974b5b17fcc64f3e03c6735",
+    "expires_at": "2027-03-07T13:03:44Z",
+    "download_hash_verified": true
+  },
+  "registry_sha256": "d97fba4a0e0cf862256338a6b56a55a5c21f06a04a7e66d611a00c0bf2ca82ba",
+  "summary_sha256": "8a962c0f48fe72c25986ee641f73f6653f93bab009a7c40795e6457efbb4d35e",
+  "qpy_groups": [
+    {
+      "job": 1,
+      "file": "job1.qpy",
+      "sha256": "2b6f228ff8e5f808dc62a73bc39a76cf25faeb6df5e7c3b898b1a428ff5eccda",
+      "bytes": 140072,
+      "shots_per_pub": 1024,
+      "pubs": 6,
+      "order": [
+        "j1_coherent4",
+        "j1_block3",
+        "j1_block2",
+        "j1_recycle1",
+        "j1_feedback0",
+        "j1_feedback1"
+      ]
+    },
+    {
+      "job": 2,
+      "file": "job2.qpy",
+      "sha256": "55eb9610e82161e525ca8e2e8fcb7a3cdfcc6e841d35c654f926ee47c2f0e2b9",
+      "bytes": 140072,
+      "shots_per_pub": 1024,
+      "pubs": 6,
+      "order": [
+        "j2_recycle1",
+        "j2_block2",
+        "j2_block3",
+        "j2_coherent4",
+        "j2_feedback1",
+        "j2_feedback0"
+      ]
+    }
+  ],
+  "local_zip_crc_passed": true,
+  "recursive_native_signatures_rehashed": 12,
+  "hardware_ready_cpu_only": true,
+  "qpu_seconds": 0
+}

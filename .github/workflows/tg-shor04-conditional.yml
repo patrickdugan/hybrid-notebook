@@ -1,0 +1,39 @@
+name: TG-SHOR-04 conditional model replay
+on:
+  pull_request:
+    paths:
+      - 'research/shor_toy_efficiency/tensor_stage04/conditional_model/**'
+      - '.github/workflows/tg-shor04-conditional.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python 'research/shor_toy_efficiency/tensor_stage04/verify_results.py'
+      - run: |
+          node 'research/shor_toy_efficiency/tensor_stage04/conditional_model/fit.mjs' > "$RUNNER_TEMP/tg04-conditional.json"
+          python - 'research/shor_toy_efficiency/tensor_stage04/conditional_model/receipt.json' "$RUNNER_TEMP/tg04-conditional.json" <<'PY'
+          import json,sys,math
+          a,b=[json.load(open(x)) for x in sys.argv[1:]]
+          a.pop("input_commit");a.pop("input_blobs")
+          def eq(a,b):
+              if isinstance(a,bool) or isinstance(b,bool):return a==b
+              if isinstance(a,(int,float)) and isinstance(b,(int,float)):return math.isclose(a,b,rel_tol=1e-11,abs_tol=1e-12)
+              if isinstance(a,dict) and isinstance(b,dict):return a.keys()==b.keys() and all(eq(a[k],b[k]) for k in a)
+              if isinstance(a,list) and isinstance(b,list):return len(a)==len(b) and all(eq(x,y) for x,y in zip(a,b))
+              return a==b
+          assert eq(a,b),"conditional model receipt differs"
+          print(json.dumps({"replayed":True,"model_comparisons":len(b["rows"]),"synthetic_controls":b["synthetic_controls"],"channel_gap":b["channel_witness"]["success_gap"]}))
+          PY

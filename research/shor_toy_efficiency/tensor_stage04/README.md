@@ -1,0 +1,26 @@
+# TG-SHOR-04: within-shot recycled counting-register hardware pilot
+
+Source: TG-SHOR-02 probability equivalence and SHOR-01's measured public N=7 order-finding experiment. This is a small non-dyadic-period readiness test before considering the separate 17/9-wire design. The work register has three wires and four counting bits are measured per shot in every arm. The same full reversible public toy multiplication table and repeated-squaring controlled powers are used throughout. No private key or actual cryptographic target. It is an order-finding pilot on a prime toy modulus, not a factorization/scaling result.
+
+| Arm | Counting wires | Work wires | Total logical wires | Internal controlled Fourier rotations |
+|---|---:|---:|---:|---:|
+| coherent4 | 4 | 3 | 7 | 6 |
+| block3 | 3 | 3 | 6 | 3 |
+| block2 (primary) | 2 | 3 | 5 | 2 |
+| recycle1 | 1 | 3 | 4 | 0 |
+
+Preserve the quantum work state throughout each shot; reset only reused counting wires. Each measured low-bit prefix controls later phases through single-bit, nonnested if_test conditions. No fresh work state between blocks. Qiskit compiles each arm on a nested connected subset of the known seven physical Fez sites with two fixed seeds. Select lowest native CZ count, then total worst-path instruction count, then seed. No live recompilation or routing search. Ordinary measure instructions are used for mid-circuit readout; no assumption of measure_2 support. CPU target is a local topology model, not a live backend promise. Verify each logical and native circuit by exact branch enumeration against the independent Fourier marginal, including reset and conditional semantics. The two feedback controls expect 0000 or 1111 and test repeated measure/reset/if behavior. Verify physical remapping and recursive QPY roundtrip fingerprints. Reject export if any compiled arm exceeds 500 native CZs or 3,000 total worst-path instructions, or the primary width gate fails.
+
+## Registered hardware pilot
+
+Two separately authorized mixed-arm jobs, six PUBs per job x 1,024 shots (12,288 total), reversed algorithm order and reversed feedback-control order in job 2. Conditional caps 9 seconds each, 18 combined. Last verified allocation 92 seconds; preserve at least 74 if both caps are honored. Live provider limits and estimates are not hard guarantees of billing; verify current account balance and cap feasibility. Do not submit if live dynamic execution support or conservative timing cannot be established. Both jobs retain the same circuits and shot counts; no change after inspecting job 1. No optional extra QPU probe.
+
+Use the same accepted four-bit bins 5,6,10,11 as SHOR-01. Uniform reference 25%, ideal 57.6768%. No postselection or adaptive decoder. Seven simultaneous fixed two-sided Hoeffding contrasts (four arm means, three differences versus coherent), equal weight across two jobs. Primary pilot gate: coherent and block2 lower bounds above uniform, block2-minus-coherent lower bound at least -0.075, >=15% reduction in actual active physical wires, and all four feedback control point success rates >=90%. Control failures remain in the receipt, never grounds to discard counts. This is a deliberately looser readiness margin than the earlier proposed 2 pp confirmation target. Secondary block3 and recycle1 results are reported without a separate advancement rule. No equivalence, scaling, or device-noise independence claim. Mixed-arm billing cannot resolve an individual arm's billed time; a later separately authorized isolated timing experiment would be required.
+
+## Live gate and archive
+
+Use IBM Fez only. Before any submission, require successful hosted CPU checks and verified frozen QPY/registry hashes. Check live target and dynamic Sampler compatibility for **all recursive instructions**, measure/reset support, conditional-bit broadcasts and control-flow restrictions. Do not substitute an ordinary static circuit for a rejected dynamic one. Establish a conservative per-job duration estimate including all conditional paths, resets, mid-circuit readout, feedback and initialization, repetition delay, provider subjobs/chunks and overhead. The static historical 350-us shot floor by itself is insufficient. If the available live data do not support a conservative <=9-second estimate, report the exact blocker and keep the allocation. Require explicit authorization for both jobs before the first; recheck live feasibility and balance before the second. One guarded submission per job, no automatic retry or redirect, preserve ambiguous ID and recover status without duplicate. Keep mitigation, twirling and DD off if compatible. Archive actual counts, provider input fingerprints including nested conditions, QPY equivalence, calibration, timing and finalized billing. Abort subsequent work on input mismatch, preserve partial results. Keep credentials outside Git. Coordinator does all CPU preparation and analysis.
+
+IBM documentation: https://quantum.cloud.ibm.com/docs/en/guides/execute-dynamic-circuits (conditional if supported, nested conditionals/measurement or reset inside conditions restricted; mid-circuit and feedback overhead can offset gate reductions).
+
+Replay in CPU CI: Qiskit 2.6.2, build.py, analyze.py --selftest. The builder has no hardware credentials or submission call.
