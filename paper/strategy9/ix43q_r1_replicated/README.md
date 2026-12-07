@@ -1,4 +1,7 @@
 # IX-43q-R1: replicated shallow/depth anchors (CPU-prepared)
+
+The pilot completed in one Fez job. See the [measured results](RESULTS.md) and [run receipts](results/). The preregistration follows.
+
 Parent: [IX-43q laboratory-frame addendum](https://github.com/patrickdugan/semaev-index-calculus/tree/a2d258284a4205571ac24e8c37b5e19cd97d1a06/paper/strategy9/ix43q_phase_depth/posthoc_lab_frame). New hypothesis family frozen for future independent data; no provider call, zero new QPU seconds.
 
 ## Circuit and resource lock

@@ -70,7 +70,7 @@ This repository collects the classical certified spectral-contraction and quantu
 | IX-42q | [Matched phase tomography](paper/strategy9/ix42q_matched_phase/RESULTS.md) | 14/25 intervals intersected; historical anomaly replicated; 8,192 shots, 4 QPU seconds |
 | IX-43q | [Depth diagnostic](paper/strategy9/ix43q_phase_depth) | 8,192 shots, 4 QPU seconds; registered clockwise criterion failed; see [results](paper/strategy9/ix43q_phase_depth/RESULTS.md) |
 | IX-43q posthoc | [Lab-frame reanalysis](paper/strategy9/ix43q_phase_depth/posthoc_lab_frame) | Exploratory visibility interval [-0.3340,-0.0094]; phase unresolved |
-| IX-43q-R1 | [Replicated depth pilot](paper/strategy9/ix43q_r1_replicated) | CPU CI passed; 28 PUBs prepared, no hardware submission; limited power |
+| IX-43q-R1 | [Replicated depth pilot](paper/strategy9/ix43q_r1_replicated) | 7,168 shots; both replicates lower visibility at 60 CZ; simultaneous incremental attenuation and phase unresolved; [results](paper/strategy9/ix43q_r1_replicated/RESULTS.md) |
 
 Original pull requests and exact source commits are listed in the provenance manifest. Original CI definitions are preserved as inactive files in [provenance/workflows](provenance/workflows). The source repository was private; source links may require access.
 
