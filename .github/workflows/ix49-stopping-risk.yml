@@ -35,3 +35,8 @@ jobs:
           cmp /tmp/ix51-audit.json paper/strategy9/ix51_decision_probes/audit.json
           node paper/strategy9/ix51_decision_probes/decision.js replay > /tmp/ix51-replay.json
           cmp /tmp/ix51-replay.json paper/strategy9/ix51_decision_probes/replay.json
+      - run: |
+          node paper/strategy9/ix52_information_notebook/notebook.js > /tmp/ix52-audit.json
+          cmp /tmp/ix52-audit.json paper/strategy9/ix52_information_notebook/audit.json
+          node paper/strategy9/ix52_information_notebook/notebook.js replay > /tmp/ix52-replay.json
+          cmp /tmp/ix52-replay.json paper/strategy9/ix52_information_notebook/replay.json
