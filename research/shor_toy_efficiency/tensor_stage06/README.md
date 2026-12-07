@@ -48,3 +48,7 @@ Previous prefix-local conditional model TV 0.055917; previous empirical baseline
 ## Reproduction
 
 Run `node research/shor_toy_efficiency/tensor_stage06/transfer.mjs` from the root. Compare numerical output against receipt.json after removing source metadata. Hosted replay checks the pinned archived inputs and unchanged upstream result audit. No provider connection.
+
+### Exported tensor receipt audit
+
+The refreshed first interface stores the effective redistributed latent weights, rather than the pre-refresh weights. Direct contraction of each archived retained/refreshed tensor reproduces its corresponding fixed prediction (maximum absolute error 0.0000e+0). This is an export correction only; the computed predictions and statistical comparisons are unchanged.

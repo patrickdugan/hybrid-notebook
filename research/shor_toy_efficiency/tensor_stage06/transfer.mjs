@@ -37,14 +37,15 @@ function run(reg,c4,prior,c5,analysis){
     const A=Array.from({length:4},(_,v)=>Array.from({length:3},(_,j)=>sum(Array.from({length:4},(_,u)=>kernel(j/3,0,0,u,ones[0])*C[u][v]))/3));
     const prefix=A.map(sum);
     const second=Array.from({length:4},(_,v)=>Array.from({length:3},(_,j)=>normalize(Array.from({length:4},(_,z)=>kernel(j/3,2,v,z,phasors[v])))));
+    const effective=refresh?prefix.map(v=>Array(3).fill(v/3)):A;
     const P=normalize(Array.from({length:16},(_,y)=>{
-       const v=y%4,z=y>>2;return sum([0,1,2].map(j=>(refresh?prefix[v]/3:A[v][j])*second[v][j][z]));
+       const v=y%4,z=y>>2;return sum([0,1,2].map(j=>effective[v][j]*second[v][j][z]));
     }));
-    ck(tv(pref(P),prefix)<1e-11,"prefix invariant");return {distribution:P,first_interface:A,second_interface:second,prefix};
+    ck(tv(pref(P),prefix)<1e-11,"prefix invariant");return {distribution:P,first_interface:effective,second_interface:second,prefix};
  }
  const ideal=tensor(J,ones,false),refreshIdeal=tensor(J,ones,true);
  ck(tv(I,ideal.distribution)<1e-12,"independent frozen ideal law");
- ck(tv(refreshIdeal.distribution,prior.rows.find(r=>r.mode==="global3")?I:I)>0.1,"refresh distinct");
+ ck(tv(refreshIdeal.distribution,I)>0.1,"refresh distinct");
  const table={ideal,ideal_refresh:refreshIdeal,confusion_only:tensor(C,ones,false),static_response:tensor(C,S,false),dynamic_response:tensor(C,D,false),dynamic_refresh:tensor(C,D,true)};
  ck(tv(table.dynamic_response.prefix,table.dynamic_refresh.prefix)<1e-12,"later phase refresh prefix invariant");
  const calibration={confusion:Object.fromEntries(["static","dynamic","both"].map(m=>[m,confusion(m)])),phasors:{static:S,dynamic:D},prefix_predictions:{}};
