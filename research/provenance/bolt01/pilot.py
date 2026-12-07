@@ -96,7 +96,8 @@ def run_pilot(out, fixture_only):
             check(a, "HEAD", h, 0, "--strict")
             ledger["controls"]["stamped_strict"] = {"oid": stamped_oid, "blake3": h}
             raw = git(a, "cat-file", "commit", "HEAD")
-            match = re.search(r"(?m)^bolt-tree blake3 ([0-9a-f]{64})$", raw)
+            tree_oid = git(a, "rev-parse", "HEAD^{tree}")
+            match = re.search(r"(?m)^bolt-tree blake3 " + re.escape(tree_oid) + r" ([0-9a-f]{64})$", raw)
             require(match is not None, "missing tree header")
             old = match.group(1)
             changed = ("1" if old[0] == "0" else "0") + old[1:]
@@ -110,7 +111,7 @@ def run_pilot(out, fixture_only):
                     "shallow fixture was not shallow")
             git(shallow, "bolt", "check", "HEAD", "--no-shallow", expected=1)
             ledger["controls"]["shallow_rejected"] = True
-            # A changed file and a changed parent message must change canonical identity.
+            # A changed file and a changed commit message must change canonical identity.
             (b / "data.txt").write_text("gamma\n", encoding="ascii")
             git(b, "add", "-f", "data.txt")
             git(b, "commit", "--quiet", "--amend", "--no-edit")
