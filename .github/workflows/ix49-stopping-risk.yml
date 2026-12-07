@@ -116,3 +116,5 @@ jobs:
           cmp /tmp/ix61-matched.json "$p/matched.json"
           node "$p/online.js" fresh > /tmp/ix61-fresh.json
           cmp /tmp/ix61-fresh.json "$p/fresh.json"
+          node "$p/fanout_symmetry.js" > /tmp/ix61-fanout.json
+          cmp /tmp/ix61-fanout.json "$p/fanout-symmetry.json"

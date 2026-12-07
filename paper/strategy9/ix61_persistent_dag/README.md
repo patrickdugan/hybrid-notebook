@@ -121,3 +121,16 @@ The first audit found a completed-root agenda cleanup defect when finalization c
     cmp /tmp/ix61-fresh.json "$p/fresh.json"
 
 Executed in the JS isolate with pinned source; hosted Node replay pending. No AGENTS.md exists in the parent tree.
+
+## Interpretation: graph overhead and a structurally inert priority heuristic
+
+At 1/16 work price on the 18 matched roots, dag-64 reduces raw gate visits by 47.11% relative to bounded-64, yet costs 117.42% more. The extra graph operations dominate. The free DAG saves only 0.40% relative to the IX-60 free scalar cache on matched roots, and costs 3.21% more on the 12 new roots. IX-58 remains the recommended charged engine. No positive physical timing result.
+
+The local fanout heuristic never selects a nondefault child in any replay or forced continuation audit. This is structural, not merely low fanout in the sample. Encode unsigned Pauli labels by two bits per site; multiplication modulo phase is XOR. Fix a branching rotation generator G with both coefficients nonzero. If P anticommutes with G, set R=P XOR G. R also anticommutes with G. Both P and R at depth i have exactly the same two children {P,R} at depth i-1. The only possible parents of either child are those same two labels: the identity map and XOR by G are bijections, and a commuting parent cannot yield an anticommuting child. Hence for any subset of already expanded nodes at depth i, both child labels have identical immediate incoming-edge demand. As the DAG counts all inserted edges and never removes them, the heuristic necessarily ties for every branching node at every point. Nonbranching rotations offer no ordering decision. The gate phase and signed coefficients do not change the graph adjacency.
+
+A separate exhaustive unsigned-Pauli check covers all nonidentity generators for 1–4 qubits, 17391 anticommuting pairs and 69564 possible partial predecessor-set checks. Replay fanout arms made zero nondefault choices while accounting for 6243290 graph operations (these include ordinary graph operations, not exclusively fanout metadata). Different costs can still change the outer acquisition schedule. Remove this immediate-indegree heuristic. A meaningful next priority must incorporate root/query influence, residual coefficients or demand propagated through several depths, with its own charged index and a held-out test. Compact layer-indexed batched propagation is a more promising next experiment than per-edge JavaScript agenda bookkeeping.
+
+Reproduce the combinatorial audit:
+
+    node paper/strategy9/ix61_persistent_dag/fanout_symmetry.js > /tmp/ix61-fanout.json
+    cmp /tmp/ix61-fanout.json paper/strategy9/ix61_persistent_dag/fanout-symmetry.json
