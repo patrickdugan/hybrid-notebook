@@ -138,3 +138,78 @@ Hosted timing is an independent job using two warm-ups and seven samples per cas
 ## Next
 
 Test admission based on observed repeated demand and estimate the marginal avoided work conditional on other retained nodes. Separate a fixed purchase/replay schedule from the online selector to measure cache effects without fallback confounding. Consider layer-block storage and an adaptive bypass triggered by low reuse before adding a more expensive index.
+
+## Archived hosted CPU timing
+
+The full replay and timing job succeeded on Linux x64, AMD EPYC 7763, Node v22.23.5. Source commit `e408d8a7247b2b465a6fac46175a58e001b79109`, [hosted timing job](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47944142218/job/147065051406). The 462 individual timings are in `timing-hosted.json`. All 66 case/policy logical work and retained-byte totals were checked against the deterministic fresh receipt, along with seven-sample median calculations. Two warm-ups, seven samples, rotated policy order, explicit GC outside the timer; exact validation after each timed run. The timer includes session setup and all six arrivals. No process affinity, dedicated-host controls, or total RSS measurement. Statevector is the instrumented exact parent engine, not a generic optimized simulator.
+
+| Qubits | Overlap | Policy | Median ms | Min–max ms | Logical work | Retained typed bytes |
+|---:|---:|---|---:|---:|---:|---:|
+| 10 | 0 | state | 2.2541 | 1.9684–16.4061 | 290,989 | 0 |
+| 10 | 0 | fresh | 2.6473 | 2.0428–13.8341 | 161,820 | 0 |
+| 10 | 0 | reuse | 2.0182 | 1.9072–14.2043 | 161,820 | 0 |
+| 10 | 0 | value-1024 | 5.4552 | 3.4681–16.852 | 190,753 | 0 |
+| 10 | 0 | value-4096 | 3.9115 | 3.3849–19.1531 | 190,185 | 0 |
+| 10 | 0 | packed-direct-1024 | 26.6411 | 13.3557–45.2827 | 363,736 | 24,576 |
+| 10 | 0 | packed-direct-depth-1024 | 12.2035 | 6.1944–33.8158 | 363,735 | 24,576 |
+| 10 | 0 | packed-direct-tree-1024 | 14.4241 | 5.0801–31.9283 | 363,733 | 24,576 |
+| 10 | 0 | packed-fifo-256 | 11.9843 | 3.9576–29.8397 | 363,735 | 6,144 |
+| 10 | 0 | packed-depth-256 | 17.4917 | 3.42–22.0597 | 363,736 | 6,144 |
+| 10 | 0 | packed-tree-256 | 15.3846 | 4.0101–27.6097 | 363,736 | 6,144 |
+| 10 | 0.5 | state | 16.1159 | 2.1516–26.414 | 290,989 | 0 |
+| 10 | 0.5 | fresh | 2.191 | 2.0283–9.6958 | 161,820 | 0 |
+| 10 | 0.5 | reuse | 1.1668 | 1.1106–5.4169 | 83,916 | 0 |
+| 10 | 0.5 | value-1024 | 11.8932 | 2.9288–14.5631 | 145,990 | 0 |
+| 10 | 0.5 | value-4096 | 8.2442 | 4.0074–11.5337 | 98,687 | 0 |
+| 10 | 0.5 | packed-direct-1024 | 11.6612 | 4.3821–14.5015 | 126,229 | 24,576 |
+| 10 | 0.5 | packed-direct-depth-1024 | 6.4835 | 2.2692–11.2724 | 130,451 | 24,576 |
+| 10 | 0.5 | packed-direct-tree-1024 | 9.5045 | 6.649–10.5106 | 140,806 | 24,576 |
+| 10 | 0.5 | packed-fifo-256 | 23.2635 | 19.4038–25.8857 | 363,736 | 6,144 |
+| 10 | 0.5 | packed-depth-256 | 15.9448 | 6.5423–23.1718 | 363,732 | 6,144 |
+| 10 | 0.5 | packed-tree-256 | 7.9663 | 4.325–24.7678 | 363,735 | 6,144 |
+| 10 | 1 | state | 12.7616 | 9.1834–14.2368 | 290,989 | 0 |
+| 10 | 1 | fresh | 2.3361 | 1.9561–8.0471 | 161,820 | 0 |
+| 10 | 1 | reuse | 0.8045 | 0.5254–2.1132 | 29,380 | 0 |
+| 10 | 1 | value-1024 | 5.9024 | 2.3303–10.0294 | 116,610 | 0 |
+| 10 | 1 | value-4096 | 2.602 | 1.2339–5.0702 | 34,055 | 0 |
+| 10 | 1 | packed-direct-1024 | 2.9841 | 1.1563–5.7607 | 46,645 | 24,576 |
+| 10 | 1 | packed-direct-depth-1024 | 4.0289 | 1.2367–6.0928 | 46,674 | 24,576 |
+| 10 | 1 | packed-direct-tree-1024 | 4.0224 | 1.7924–5.8537 | 49,949 | 24,576 |
+| 10 | 1 | packed-fifo-256 | 19.5793 | 14.3365–29.2044 | 363,736 | 6,144 |
+| 10 | 1 | packed-depth-256 | 1.2786 | 1.1995–2.953 | 63,782 | 6,144 |
+| 10 | 1 | packed-tree-256 | 1.9579 | 1.2374–6.7258 | 67,054 | 6,144 |
+| 15 | 0 | state | 106.0113 | 104.6838–112.1601 | 10,289,330 | 0 |
+| 15 | 0 | fresh | 2.8081 | 2.4852–7.7355 | 200,310 | 0 |
+| 15 | 0 | reuse | 5.9952 | 2.3497–8.0279 | 200,310 | 0 |
+| 15 | 0 | value-1024 | 10.0356 | 4.11–11.7759 | 236,860 | 0 |
+| 15 | 0 | value-4096 | 8.1133 | 4.4045–11.2069 | 236,142 | 0 |
+| 15 | 0 | packed-direct-1024 | 10.7543 | 7.9121–13.205 | 296,208 | 24,576 |
+| 15 | 0 | packed-direct-depth-1024 | 4.8641 | 4.5484–10.305 | 268,348 | 24,576 |
+| 15 | 0 | packed-direct-tree-1024 | 16.1085 | 13.3226–18.6759 | 290,434 | 24,576 |
+| 15 | 0 | packed-fifo-256 | 12.0037 | 10.2719–17.5996 | 433,134 | 6,144 |
+| 15 | 0 | packed-depth-256 | 7.9632 | 7.0224–13.2994 | 398,194 | 6,144 |
+| 15 | 0 | packed-tree-256 | 6.3956 | 6.0789–16.0309 | 420,280 | 6,144 |
+| 15 | 0.5 | state | 106.4784 | 100.9561–114.4812 | 10,289,330 | 0 |
+| 15 | 0.5 | fresh | 2.5106 | 2.4522–14.4944 | 200,310 | 0 |
+| 15 | 0.5 | reuse | 7.7924 | 1.3304–9.5844 | 103,206 | 0 |
+| 15 | 0.5 | value-1024 | 15.9243 | 3.2635–18.1754 | 180,355 | 0 |
+| 15 | 0.5 | value-4096 | 9.1151 | 5.346–15.2378 | 121,585 | 0 |
+| 15 | 0.5 | packed-direct-1024 | 10.1199 | 2.6894–17.6886 | 155,065 | 24,576 |
+| 15 | 0.5 | packed-direct-depth-1024 | 4.9483 | 2.9178–10.2293 | 161,568 | 24,576 |
+| 15 | 0.5 | packed-direct-tree-1024 | 12.6522 | 4.1083–16.451 | 174,251 | 24,576 |
+| 15 | 0.5 | packed-fifo-256 | 9.6943 | 4.9274–12.3353 | 383,609 | 6,144 |
+| 15 | 0.5 | packed-depth-256 | 8.1164 | 4.1963–12.5484 | 323,227 | 6,144 |
+| 15 | 0.5 | packed-tree-256 | 6.9797 | 5.7775–16.3164 | 340,888 | 6,144 |
+| 15 | 1 | state | 108.7044 | 106.0094–111.7567 | 10,289,330 | 0 |
+| 15 | 1 | fresh | 2.6562 | 2.4258–15.1472 | 200,310 | 0 |
+| 15 | 1 | reuse | 0.9113 | 0.6187–4.1757 | 35,870 | 0 |
+| 15 | 1 | value-1024 | 6.8262 | 2.2035–12.4055 | 99,759 | 0 |
+| 15 | 1 | value-4096 | 4.1218 | 1.0456–6.099 | 41,613 | 0 |
+| 15 | 1 | packed-direct-1024 | 5.7902 | 3.3577–6.2294 | 56,385 | 24,576 |
+| 15 | 1 | packed-direct-depth-1024 | 6.1662 | 3.5672–7.5477 | 56,326 | 24,576 |
+| 15 | 1 | packed-direct-tree-1024 | 6.5098 | 3.9888–8.3454 | 60,244 | 24,576 |
+| 15 | 1 | packed-fifo-256 | 13.0603 | 6.4486–19.2012 | 291,524 | 6,144 |
+| 15 | 1 | packed-depth-256 | 2.4485 | 1.54–5.5338 | 78,187 | 6,144 |
+| 15 | 1 | packed-tree-256 | 3.5596 | 2.2461–4.5143 | 82,096 | 6,144 |
+
+In the 15-qubit common-cone case, the 256-slot four-way depth score cuts work from 291,524 to 78,187 units relative to four-way FIFO, and median elapsed time from 13.0603 to 2.4485 ms. Its tree-score counterpart takes 82,096 units and 3.5596 ms. The unbounded journal still has the lower observed median (0.9113 ms), and the direct-mapped object cache with 4096 slots costs only 41,613 logical units; its object memory is unmeasured. At disjoint overlap, fresh discovery is favored. The timing data are noisy and host-dependent; the lower score overhead and bounded backing stores justify a constrained-memory candidate, not general replacement. Generated-circuit differences are confounded by fallback scheduling, and these timing cases are synthetic, not the generated circuits. No accelerator run or device timing took place.
