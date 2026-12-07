@@ -1,0 +1,45 @@
+{
+  "plan": {
+    "stratum": "dense-1024/fixed",
+    "reason": "Frozen using only the independent 24-epoch calibration, which projected 1,535 epochs to charge the full calibration bill. Confirmation results were not used to select the extension.",
+    "seeds": [
+      394061,
+      395069
+    ],
+    "epochs": 2048,
+    "repetitions": 2,
+    "order_seed": 396071,
+    "calibration_forecast_sha256": "64b3a202dfb60f081644b533c4fdb04406964796f8dbe94154a9250bda1262ac"
+  },
+  "cases": [
+    {
+      "id": "dense-1024/fixed/long/0",
+      "stratum": "dense-1024/fixed",
+      "lifetime": "fixed",
+      "d": 1024,
+      "family": "dense",
+      "pattern": "dense",
+      "seed": 394061,
+      "queries": 8,
+      "epochs": 2048
+    },
+    {
+      "id": "dense-1024/fixed/long/1",
+      "stratum": "dense-1024/fixed",
+      "lifetime": "fixed",
+      "d": 1024,
+      "family": "dense",
+      "pattern": "dense",
+      "seed": 395069,
+      "queries": 8,
+      "epochs": 2048
+    }
+  ],
+  "host": {
+    "node": "v24.22.3",
+    "platform": "win32",
+    "arch": "x64",
+    "cpu": "AMD Ryzen AI 9 365 w/ Radeon 880M              ",
+    "availableParallelism": 20
+  }
+}

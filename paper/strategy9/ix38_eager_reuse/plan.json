@@ -1,0 +1,21 @@
+{
+  "parent": "0189e170d2b9dd29bc26ef9f4a08e75fd7e36b42",
+  "primary_stratum": "dense-1024/fixed",
+  "order_seed": 390001,
+  "worker_timeout_ms": 25000,
+  "node_old_space_mib": 512,
+  "queries_per_epoch": 8,
+  "calibration_epochs": 24,
+  "calibration_repetitions": 2,
+  "confirmation_repetitions": 3,
+  "operator_lifetimes": ["fixed", "refresh"],
+  "shapes": [
+    {"id": "sparse-128", "d": 128, "family": "sparse", "queries": "fresh", "fixed_epochs": 128, "refresh_epochs": 128, "calibration_seed": 391003, "confirmation_seeds": [392003, 393007]},
+    {"id": "sparse-512", "d": 512, "family": "sparse", "queries": "shift", "fixed_epochs": 128, "refresh_epochs": 128, "calibration_seed": 391009, "confirmation_seeds": [392011, 393013]},
+    {"id": "dense-512", "d": 512, "family": "dense", "queries": "shift", "fixed_epochs": 128, "refresh_epochs": 128, "calibration_seed": 391019, "confirmation_seeds": [392023, 393029]},
+    {"id": "dense-1024", "d": 1024, "family": "dense", "queries": "dense", "fixed_epochs": 1024, "refresh_epochs": 64, "calibration_seed": 391031, "confirmation_seeds": [392033, 393037]}
+  ],
+  "arms": ["forward", "eager"],
+  "cost_contract": "Both arms have one persistent worker per independent stream, reuse dimension-only setup, return all exact outputs, and pay measured full process wall time. Eager charges every build and the entire supervised calibration campaign. Include calibration on every standalone break-even curve, without sharing it across workloads. Stop-on-prefix costs reuse the measured non-solve overhead of the complete process; measured horizon outcomes use actual full process wall time.",
+  "break_even": "Report the earliest prefix where the median paired saving remains strictly positive through the frozen horizon, after charging calibration to eager. Compare against a zero-calibration sensitivity. Fit an independent calibration forecast and keep all unfavorable cases. Preserve all failed workers, including the complete stderr and timeout status."
+}
