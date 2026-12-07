@@ -40,7 +40,15 @@ const arms=[
  {"name":"packed-depth-4096","policy":"packed","capacity":4096,"ways":4,"rank":"depth"},
  {"name":"packed-tree-4096","policy":"packed","capacity":4096,"ways":4,"rank":"tree"},
  {"name":"packed-tree-age-1024","policy":"packed","capacity":1024,"ways":4,"rank":"tree-age"},
- {"name":"packed-direct-1024","policy":"packed","capacity":1024,"ways":1,"rank":"fifo"}
+ {"name":"packed-direct-1024","policy":"packed","capacity":1024,"ways":1,"rank":"fifo"},
+ {"name":"packed-direct-fifo-256","policy":"packed","capacity":256,"ways":1,"rank":"fifo"},
+ {"name":"packed-direct-depth-256","policy":"packed","capacity":256,"ways":1,"rank":"depth"},
+ {"name":"packed-direct-tree-256","policy":"packed","capacity":256,"ways":1,"rank":"tree"},
+ {"name":"packed-direct-depth-1024","policy":"packed","capacity":1024,"ways":1,"rank":"depth"},
+ {"name":"packed-direct-tree-1024","policy":"packed","capacity":1024,"ways":1,"rank":"tree"},
+ {"name":"packed-direct-fifo-4096","policy":"packed","capacity":4096,"ways":1,"rank":"fifo"},
+ {"name":"packed-direct-depth-4096","policy":"packed","capacity":4096,"ways":1,"rank":"depth"},
+ {"name":"packed-direct-tree-4096","policy":"packed","capacity":4096,"ways":1,"rank":"tree"}
 ];
 function run(E,B,I,f,a){
  const s=I.session(E,B,f.gates,f.n,f.labels.length,{...a,alpha:.25,minN:8}),values=[];
@@ -58,7 +66,7 @@ function study(E,B,I,seeds=[0,1],dims=[8,12,15]){
    if(z.retained){assert(z.retained.peak<=a.capacity&&z.retained.hits===z.retained.valueHits+z.retained.descHits,"cache ledger");capacityChecks+=2}
    for(let j=0;j<f.labels.length;j++){assert(z.values[j]===ref.values[j],"exact overlap output");exact++}
    if(a.policy==="state")assert(z.paid===ref.spent,"state control");
-   const {values,...rest}=z;results.push({name:a.name,...rest})
+   const {values,trace,...rest}=z;results.push({name:a.name,...rest,arrivals:trace.length})
   }
   rows.push({n,rounds,group,overlap,seed,results})
  }
@@ -67,6 +75,25 @@ function study(E,B,I,seeds=[0,1],dims=[8,12,15]){
   return {overlap,group,name:a.name,runs:r.length,work:total("paid"),probeWork:total("probeWork"),stateBuys:total("stateBuys"),demandBuys:total("demandBuys"),valueHits:total("valueHits"),descHits:total("descHits"),cacheHits:ret("hits"),evictions:ret("evictions"),cacheWrites:ret("writes"),rejected:ret("rejected"),setupWork:ret("setupWork"),scanSlots:ret("scanSlots"),scoreOps:ret("scoreOps"),indexTraffic:ret("admissionReads")+ret("admissionWrites")+ret("lookupReads")+ret("setupWork")+ret("scoreOps"),peakBytes:Math.max(...r.map(x=>x.retained?.bytes??0)),peakRetained:Math.max(...r.map(x=>x.retained?.peak??0)),peakJournal:Math.max(...r.map(x=>x.peakEntries))};
  })));
  return {schema:"ix67-weighted-v1",seeds,dims,exact,reserveChecks,ledgerChecks,capacityChecks,aggregates,rows};
+}
+function naturalStudy(E,B,I,P,S,roots){
+ const names=["state","fresh","reuse","value-256","value-1024","value-4096","packed-fifo-256","packed-depth-256","packed-tree-256","packed-fifo-1024","packed-depth-1024","packed-tree-1024","packed-tree-age-1024","packed-direct-1024","packed-direct-depth-256","packed-direct-depth-1024","packed-direct-tree-1024","packed-direct-depth-4096"];
+ const selected=names.map(name=>arms.find(a=>a.name===name));assert(selected.every(Boolean),"natural roster");
+ let exact=0,reserveChecks=0,ledgerChecks=0,capacityChecks=0;const rows=[];
+ for(const n of [10,15])for(const root of roots){
+  const gates=P.circuit(root,n).gates,labels=S.labels(P,n),f={gates,labels,n,group:5,root},ref=B.state(E,gates,n,labels,B.stateQuote(gates,n,labels.length),1),results=[];
+  for(const a of selected){
+   const z=run(E,B,I,f,a);
+   assert(z.done===labels.length&&z.paid===z.visits+z.traffic&&z.paid<=z.limit,"natural ledger");ledgerChecks+=3;
+   for(const t of z.trace){assert(t.paid+t.reserve<=z.limit&&t.probeSpent<=t.probeCap,"natural reserve");reserveChecks++}
+   if(z.retained){assert(z.retained.peak<=a.capacity&&z.retained.hits===z.retained.valueHits+z.retained.descHits,"natural cache");capacityChecks+=2}
+   for(let j=0;j<labels.length;j++){assert(z.values[j]===ref.values[j],"natural exact");exact++}
+   const {values,trace,...rest}=z;results.push({name:a.name,...rest,arrivals:trace.length});
+  }
+  rows.push({n,root,kind:root%3,depth:gates.length,results});
+ }
+ const aggregates=names.map(name=>{const a=rows.map(x=>x.results.find(y=>y.name===name)),sum=k=>a.reduce((s,x)=>s+x[k],0),ret=k=>a.reduce((s,x)=>s+(x.retained?.[k]??0),0);return {name,runs:a.length,work:sum("paid"),probeWork:sum("probeWork"),stateBuys:sum("stateBuys"),demandBuys:sum("demandBuys"),hits:sum("valueHits"),rejected:ret("rejected"),indexTraffic:ret("admissionReads")+ret("admissionWrites")+ret("lookupReads")+ret("setupWork")+ret("scoreOps"),peakBytes:Math.max(...a.map(x=>x.retained?.bytes??0)),peakRetained:Math.max(...a.map(x=>x.retained?.peak??0))}});
+ return {schema:"ix67-generated-v1",roots,exact,reserveChecks,ledgerChecks,capacityChecks,aggregates,rows};
 }
 function audit(E,B,I){
  const f=fixture(8,1,5,1,0),C=I.cache(1,"both"),ref=B.state(E,f.gates,8,f.labels,B.stateQuote(f.gates,8,f.labels.length),1),rows=[];
@@ -91,8 +118,8 @@ function audit(E,B,I){
  }
  return {schema:"ix67-audit-v1",exact,forced,rows};
 }
-module.exports={fixture,arms,run,study,audit};
+module.exports={fixture,arms,run,study,naturalStudy,audit};
 if(require.main===module){
  const E=require("../ix63_demand_tensor/engine"),B=require("../ix64_structure_selector/batch"),I=require("./journal"),arg=process.argv[2];
- const v=arg==="audit"?audit(E,B,I):arg==="fresh"?study(E,B,I,[2],[10,12,15]):study(E,B,I,[0],[8,12,15]);console.log(JSON.stringify(v));
+ const v=arg==="audit"?audit(E,B,I):arg==="natural-matched"||arg==="natural-fresh"?naturalStudy(E,B,I,require("../ix56_quantum_observable_notebook/quantum"),require("../ix63_demand_tensor/scale"),arg==="natural-matched"?[72,73,74]:[84,85,86]):arg==="fresh"?study(E,B,I,[2],[10,12,15]):study(E,B,I,[0],[8,12,15]);console.log(JSON.stringify(v));
 }
