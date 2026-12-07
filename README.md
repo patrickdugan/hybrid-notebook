@@ -13,7 +13,9 @@ This repository collects the classical certified spectral-contraction and quantu
 | IX-41q | [Fez results](paper/strategy9/ix41q_fez_observable/RESULTS.md) | 19/21 intervals intersected; 7,680 shots, 4 QPU seconds |
 | IX-42 | [Persistent fusion](paper/strategy9/ix42_persistent_fusion) | 33,792 interval checks; 206-epoch median crossover after new calibration; adaptive gate passed, eager faster overall |
 | IX-42q | [Matched phase tomography](paper/strategy9/ix42q_matched_phase/RESULTS.md) | 14/25 intervals intersected; historical anomaly replicated; 8,192 shots, 4 QPU seconds |
-| IX-43q | [Depth diagnostic](paper/strategy9/ix43q_phase_depth) | 16/16 ideal checks and source CPU hosted preflight passed; hardware run not recorded at this snapshot |
+| IX-43q | [Depth diagnostic](paper/strategy9/ix43q_phase_depth) | 8,192 shots, 4 QPU seconds; registered clockwise criterion failed; see [results](paper/strategy9/ix43q_phase_depth/RESULTS.md) |
+| IX-43q posthoc | [Lab-frame reanalysis](paper/strategy9/ix43q_phase_depth/posthoc_lab_frame) | Exploratory visibility interval [-0.3340,-0.0094]; phase unresolved |
+| IX-43q-R1 | [Replicated depth pilot](paper/strategy9/ix43q_r1_replicated) | CPU CI passed; 28 PUBs prepared, no hardware submission; limited power |
 
 Original pull requests and exact source commits are listed in the provenance manifest. Original CI definitions are preserved as inactive files in [provenance/workflows](provenance/workflows). The source repository was private; source links may require access.
 
@@ -35,6 +37,16 @@ No credentials or live device access are required by these checks. The Fez submi
 
 ## Snapshot completeness
 
-All 140 imported files matched the original Git blobs, including the completed quantum QPY and Stage C ZIP receipts. Two large IX-38 compressed logs (6913753 and 5139403 bytes) could not be transferred through the available interface. Their precise source URLs and blob hashes are in the manifest. IX-42's full raw hosted receipts remain in the linked source run. Imported summaries and verification scripts are retained; an IX-38 full raw-receipt replay needs the two omitted logs. This is a scoped snapshot, not a complete mirror of the source repository.
+All 166 imported files matched the original Git blobs, including the completed quantum QPY and Stage C ZIP receipts. Two large IX-38 compressed logs (6913753 and 5139403 bytes) could not be transferred through the available interface. Their precise source URLs and blob hashes are in the manifest. IX-42's full raw hosted receipts remain in the linked source run. Imported summaries and verification scripts are retained; an IX-38 full raw-receipt replay needs the two omitted logs. This is a scoped snapshot, not a complete mirror of the source repository.
 
 Finite synthetic pilot evidence and device diagnostics establish no cryptographic-scale advantage or complexity-class separation.
+
+### IX-43q-R1 CPU replay
+
+```sh
+python paper/strategy9/ix43q_r1_replicated/build.py preflight
+node paper/strategy9/ix43q_r1_replicated/analyze.mjs selftest
+node paper/strategy9/ix43q_r1_replicated/analyze.mjs power
+python paper/strategy9/ix43q_r1_replicated/build.py build --out /tmp/ix43q-r1-frozen
+```
+Source CI passed both checks at `7195e886481ff7d8ea5a844f287933f2c7425da9`. No hardware authorization transfers with this mirror.

@@ -1,5 +1,7 @@
 # IX-43q: test whether routed phase rotation accumulates with depth
 
+The Fez run is complete. See the [five primary contrasts and interpretation](RESULTS.md) and the [archived run receipts](results/).
+
 Parent IX-42q 2d90e12960ee6fb3d480936348a5bf21ae727ca3, Fez job dcb4qvq47qes73bm5oo0, 4 billed seconds; last reported allocation 130 s. Generic hardware diagnostic. Fit four prior matched phase pairs after historical affine readout correction by ordinary complex least squares: visibility 0.7938738725, clockwise rotation -15.2262255 degrees. Raw quadrature RMSE 0.0363862 vs 0.1498964 for fitted attenuation alone and 0.2215899 for readout-only. Leave-one-phase-out RMSE 0.0485149. These are exploratory single-job summaries, not independent confirmation.
 
 ## Frozen experiment
@@ -11,7 +13,7 @@ Use the identical seven physical wires and ancilla readout 143 as IX-42q. The on
 - 3pi/4 target, X/Y at 0, 1, 2 blocks (6); the shallow variant shares the singleton preparation.
 - ancilla Z0 and Z1 (2).
 
-The ideal values are unchanged by adding the body. All 16 newly frozen circuits passed independent compact complex-amplitude checks, maximum error 7.44e-15. Qiskit verification is a separate required gate. No hardware submission has occurred.
+The ideal values are unchanged by adding the body. All 16 newly frozen circuits passed independent compact complex-amplitude checks, maximum error 7.44e-15. Qiskit verification was a separate gate before hardware submission.
 
 ## Prespecified analysis
 
