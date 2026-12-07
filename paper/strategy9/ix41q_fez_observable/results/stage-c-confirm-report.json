@@ -1,0 +1,114 @@
+{
+  "advancement_gate": true,
+  "checks": {
+    "batches": 52,
+    "independent_exact_checks": 90,
+    "interval_checks": 1503,
+    "queries": 167,
+    "receipt_sha256": "0eb9a4b529df1a796c9a1a8d006c97e52a975600731ce2b711864387363840bc"
+  },
+  "groups": {
+    "all": {
+      "batches": 52,
+      "fused_ns": 105190319,
+      "fused_selected": 25,
+      "fused_speedup": 1.2475001335436582,
+      "parent_ns": 131224937,
+      "selector_median_ratio": 0.9665341845967987,
+      "selector_ns": 95551028,
+      "selector_speedup": 1.3733492956245328,
+      "selector_wins": 31
+    },
+    "cluster": {
+      "batches": 13,
+      "fused_ns": 5046325,
+      "fused_selected": 7,
+      "fused_speedup": 2.5651259084581355,
+      "parent_ns": 12944459,
+      "selector_median_ratio": 0.8423365890308039,
+      "selector_ns": 4506128,
+      "selector_speedup": 2.872634554544389,
+      "selector_wins": 9
+    },
+    "dense": {
+      "batches": 20,
+      "fused_ns": 74055579,
+      "fused_selected": 14,
+      "fused_speedup": 1.402178706887161,
+      "parent_ns": 103839156,
+      "selector_median_ratio": 0.6995107975297545,
+      "selector_ns": 71609725,
+      "selector_speedup": 1.4500705874795636,
+      "selector_wins": 16
+    },
+    "few": {
+      "batches": 13,
+      "fused_ns": 9540997,
+      "fused_selected": 3,
+      "fused_speedup": 0.7143601449617897,
+      "parent_ns": 6815708,
+      "selector_median_ratio": 1.022323526333254,
+      "selector_ns": 6968092,
+      "selector_speedup": 0.9781311727801527,
+      "selector_wins": 5
+    },
+    "full": {
+      "batches": 13,
+      "fused_ns": 35793071,
+      "fused_selected": 7,
+      "fused_speedup": 1.371815176183122,
+      "parent_ns": 49101478,
+      "selector_median_ratio": 0.880464737519304,
+      "selector_ns": 32990307,
+      "selector_speedup": 1.488360747900891,
+      "selector_wins": 9
+    },
+    "multiscale": {
+      "batches": 13,
+      "fused_ns": 54809926,
+      "fused_selected": 8,
+      "fused_speedup": 1.1378101842356072,
+      "parent_ns": 62363292,
+      "selector_median_ratio": 0.8656193081617796,
+      "selector_ns": 51086501,
+      "selector_speedup": 1.2207391537737142,
+      "selector_wins": 8
+    },
+    "rectangle": {
+      "batches": 16,
+      "fused_ns": 16788321,
+      "fused_selected": 11,
+      "fused_speedup": 1.179909235712136,
+      "parent_ns": 19808695,
+      "selector_median_ratio": 0.8656927764322024,
+      "selector_ns": 16293523,
+      "selector_speedup": 1.2157404509755196,
+      "selector_wins": 10
+    },
+    "sparse": {
+      "batches": 16,
+      "fused_ns": 14346419,
+      "fused_selected": 0,
+      "fused_speedup": 0.5281517290133517,
+      "parent_ns": 7577086,
+      "selector_median_ratio": 1.0107779611811047,
+      "selector_ns": 7647780,
+      "selector_speedup": 0.9907562717546792,
+      "selector_wins": 5
+    }
+  },
+  "policy": {
+    "calibration_ratio": 0.6163036869418593,
+    "calibration_receipt_sha256": "79443dd36e0aac48c9b9a19718e0553026a143b0f9bf9599b49d8cc8e2c390e3",
+    "calibration_selected": 22,
+    "candidate_count": 192,
+    "objective": "min sum median solve time, calibration median case ratio <=1.05, fewer fused selections then lexicographic tie",
+    "rule": [
+      250,
+      0,
+      125,
+      2
+    ]
+  },
+  "policy_sha256": "ac3475600a4869c896589c40bbd41ab540b86f7f10f2034b66ec8047c25586a4"
+}
