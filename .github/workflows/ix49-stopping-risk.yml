@@ -118,3 +118,16 @@ jobs:
           cmp /tmp/ix61-fresh.json "$p/fresh.json"
           node "$p/fanout_symmetry.js" > /tmp/ix61-fanout.json
           cmp /tmp/ix61-fanout.json "$p/fanout-symmetry.json"
+      - name: Replay IX-62 packed exact tensor receipts
+        run: |
+          p=paper/strategy9/ix62_packed_tensor
+          node "$p/online.js" audit > /tmp/ix62-audit.json
+          cmp /tmp/ix62-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix62-dev.json
+          cmp /tmp/ix62-dev.json "$p/dev.json"
+          node "$p/online.js" matched > /tmp/ix62-matched.json
+          cmp /tmp/ix62-matched.json "$p/matched.json"
+          node "$p/online.js" fresh > /tmp/ix62-fresh.json
+          cmp /tmp/ix62-fresh.json "$p/fresh.json"
+          node "$p/crossover.js" > /tmp/ix62-crossover.json
+          cmp /tmp/ix62-crossover.json "$p/crossover.json"
