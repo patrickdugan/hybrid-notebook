@@ -16,6 +16,8 @@ The original folder names and Git tree identities are preserved under [paper/str
 - [IX-48 lifetime admission](paper/strategy9/ix48_lifetime_admission): negative aggregate runtime result.
 - [IX-49 stopping-risk frontier](paper/strategy9/ix49_stopping_risk): new sharp deterministic excess-cost bound under a forward prefix cap, exact audits and a retrospective structural-cost replay.
 
+- [IX-50 interval admission](paper/strategy9/ix50_interval_admission): certified prefix safety, charged probes, excess bound under uncertainty, and an exact structural sensitivity replay.
+
 ## Reproduction
 
 From the root of a Git checkout:
@@ -23,6 +25,8 @@ From the root of a Git checkout:
     python3 provenance/verify_import.py
     node paper/strategy9/ix49_stopping_risk/frontier.js
     node paper/strategy9/ix49_stopping_risk/replay.js
+    node paper/strategy9/ix50_interval_admission/interval.js
+    node paper/strategy9/ix50_interval_admission/interval.js replay
 
 The new CPU-only CI checks the archival tree identities and regenerates both IX-49 receipts. Historical study READMEs describe their original replay conditions; some require upstream fixtures, other repositories, Lean or Qiskit. Historical hosted pass status does not imply that all historical replays are self-contained here. No live hardware work is scheduled by the new workflow.
 

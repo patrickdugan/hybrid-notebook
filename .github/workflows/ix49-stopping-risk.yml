@@ -25,3 +25,8 @@ jobs:
           cmp /tmp/ix49-audit.json paper/strategy9/ix49_stopping_risk/audit.json
           node paper/strategy9/ix49_stopping_risk/replay.js > /tmp/ix49-replay.json
           cmp /tmp/ix49-replay.json paper/strategy9/ix49_stopping_risk/replay.json
+      - run: |
+          node paper/strategy9/ix50_interval_admission/interval.js > /tmp/ix50-audit.json
+          cmp /tmp/ix50-audit.json paper/strategy9/ix50_interval_admission/audit.json
+          node paper/strategy9/ix50_interval_admission/interval.js replay > /tmp/ix50-replay.json
+          cmp /tmp/ix50-replay.json paper/strategy9/ix50_interval_admission/replay.json
