@@ -105,3 +105,14 @@ jobs:
           cmp /tmp/ix60-dev.json "$p/dev.json"
           node "$p/online.js" fresh > /tmp/ix60-fresh.json
           cmp /tmp/ix60-fresh.json "$p/fresh.json"
+      - name: Replay IX-61 persistent DAG receipts
+        run: |
+          p=paper/strategy9/ix61_persistent_dag
+          node "$p/online.js" audit > /tmp/ix61-audit.json
+          cmp /tmp/ix61-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix61-dev.json
+          cmp /tmp/ix61-dev.json "$p/dev.json"
+          node "$p/online.js" matched > /tmp/ix61-matched.json
+          cmp /tmp/ix61-matched.json "$p/matched.json"
+          node "$p/online.js" fresh > /tmp/ix61-fresh.json
+          cmp /tmp/ix61-fresh.json "$p/fresh.json"
