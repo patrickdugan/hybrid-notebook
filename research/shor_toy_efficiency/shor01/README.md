@@ -1,5 +1,7 @@
 # SHOR-01: tiny order-finding efficiency gate (CPU first)
 
+The two authorized Fez groups completed. See the [hardware handoff](HARDWARE_RESULTS.md) and [raw receipts](results/). The preregistration follows.
+
 This study asks whether an actual reversible modular-multiplication circuit can benefit from cheaply certified structure or reduced inverse-QFT rotations. It uses only public toy moduli N=7 and N=15, base 2. N=7 is the preselected hardware candidate (non-dyadic period). N=15 is an additional CPU control. These are special-form moduli; no general factoring, large-key, cryptographic, or quantum-advantage claim is intended.
 
 ## Design
