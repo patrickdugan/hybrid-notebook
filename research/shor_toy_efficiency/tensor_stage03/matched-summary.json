@@ -1,0 +1,141 @@
+{
+  "source_commit": "c810399d6660407bd0b31546b91f64326f7cebca",
+  "workflow_run": 47823101050,
+  "rows": [
+    {
+      "family": "periodic_toy",
+      "batch": 1,
+      "dtype": "float32",
+      "topk_ns": 84047,
+      "reduction_ns": 85329,
+      "reduction_speedup": 0.9849757995523211,
+      "numpy_best_ns": 2774,
+      "full_score_ns": 87803,
+      "compact_fallbacks": 0
+    },
+    {
+      "family": "periodic_toy",
+      "batch": 1,
+      "dtype": "bfloat16",
+      "topk_ns": 81944,
+      "reduction_ns": 84588,
+      "reduction_speedup": 0.9687426112450939,
+      "numpy_best_ns": 2774,
+      "full_score_ns": 88504,
+      "compact_fallbacks": 0
+    },
+    {
+      "family": "periodic_toy",
+      "batch": 128,
+      "dtype": "float32",
+      "topk_ns": 309118,
+      "reduction_ns": 111589,
+      "reduction_speedup": 2.7701475951930745,
+      "numpy_best_ns": 14943,
+      "full_score_ns": 113042,
+      "compact_fallbacks": 0
+    },
+    {
+      "family": "periodic_toy",
+      "batch": 128,
+      "dtype": "bfloat16",
+      "topk_ns": 332574,
+      "reduction_ns": 124128,
+      "reduction_speedup": 2.6792826759474093,
+      "numpy_best_ns": 14943,
+      "full_score_ns": 131259,
+      "compact_fallbacks": 1
+    },
+    {
+      "family": "periodic_toy",
+      "batch": 2048,
+      "dtype": "float32",
+      "topk_ns": 3912164,
+      "reduction_ns": 416391,
+      "reduction_speedup": 9.39540960299334,
+      "numpy_best_ns": 213813,
+      "full_score_ns": 362909,
+      "compact_fallbacks": 0
+    },
+    {
+      "family": "periodic_toy",
+      "batch": 2048,
+      "dtype": "bfloat16",
+      "topk_ns": 3994339,
+      "reduction_ns": 446636,
+      "reduction_speedup": 8.943164008275195,
+      "numpy_best_ns": 213813,
+      "full_score_ns": 389419,
+      "compact_fallbacks": 2
+    },
+    {
+      "family": "generic_dense",
+      "batch": 1,
+      "dtype": "float32",
+      "topk_ns": 109115,
+      "reduction_ns": 96476,
+      "reduction_speedup": 1.1310066752352916,
+      "numpy_best_ns": 8472,
+      "full_score_ns": 94002,
+      "compact_fallbacks": 0
+    },
+    {
+      "family": "generic_dense",
+      "batch": 1,
+      "dtype": "bfloat16",
+      "topk_ns": 108214,
+      "reduction_ns": 94263,
+      "reduction_speedup": 1.1480008062548401,
+      "numpy_best_ns": 8472,
+      "full_score_ns": 106251,
+      "compact_fallbacks": 0
+    },
+    {
+      "family": "generic_dense",
+      "batch": 128,
+      "dtype": "float32",
+      "topk_ns": 3621624,
+      "reduction_ns": 517434,
+      "reduction_speedup": 6.999199897958,
+      "numpy_best_ns": 151980,
+      "full_score_ns": 275707,
+      "compact_fallbacks": 0
+    },
+    {
+      "family": "generic_dense",
+      "batch": 128,
+      "dtype": "bfloat16",
+      "topk_ns": 3661795,
+      "reduction_ns": 514699,
+      "reduction_speedup": 7.114439701650868,
+      "numpy_best_ns": 151980,
+      "full_score_ns": 247765,
+      "compact_fallbacks": 0
+    },
+    {
+      "family": "generic_dense",
+      "batch": 2048,
+      "dtype": "float32",
+      "topk_ns": 57183037,
+      "reduction_ns": 6800277,
+      "reduction_speedup": 8.408927606919542,
+      "numpy_best_ns": 2034080,
+      "full_score_ns": 2351701,
+      "compact_fallbacks": 0
+    },
+    {
+      "family": "generic_dense",
+      "batch": 2048,
+      "dtype": "bfloat16",
+      "topk_ns": 57760922,
+      "reduction_ns": 6787668,
+      "reduction_speedup": 8.509685800778707,
+      "numpy_best_ns": 2034080,
+      "full_score_ns": 2403920,
+      "compact_fallbacks": 3
+    }
+  ],
+  "guarded_errors": 0,
+  "tpu_measured": false,
+  "qpu_seconds": 0
+}

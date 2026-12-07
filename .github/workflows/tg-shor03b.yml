@@ -1,0 +1,38 @@
+name: TG-SHOR-03b compact reduction comparison
+on:
+  pull_request:
+    paths:
+      - 'research/shor_toy_efficiency/tensor_stage03/bench_reduction.py'
+      - 'research/shor_toy_efficiency/tensor_stage03/bench_topk_matched.py'
+      - '.github/workflows/tg-shor03b.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'jax[cpu]==0.9.0.1' 'numpy==2.3.5'
+      - name: Matched new-seed CPU comparison
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: |
+          cpu=$(python -c 'import os;print(min(os.sched_getaffinity(0)))')
+          taskset -c "$cpu" python 'research/shor_toy_efficiency/tensor_stage03/bench_topk_matched.py' --platform cpu --seed 431233 --out "$RUNNER_TEMP/tg03b-topk.json"
+          taskset -c "$cpu" python 'research/shor_toy_efficiency/tensor_stage03/bench_reduction.py' --platform cpu --seed 431233 --out "$RUNNER_TEMP/tg03b-reduction.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tg-shor03b-cpu
+          path: |
+            ${{ runner.temp }}/tg03b-topk.json
+            ${{ runner.temp }}/tg03b-reduction.json
