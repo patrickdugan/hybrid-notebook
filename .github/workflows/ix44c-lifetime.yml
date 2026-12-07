@@ -1,0 +1,51 @@
+name: IX-44c fixed lifetime stress test
+on:
+  pull_request:
+    paths:
+      - 'research/dyadic_observables/ix44_cumulative_admission/lifetime_review/driver.py'
+      - 'research/dyadic_observables/ix44_cumulative_admission/lifetime_review/proposed_roster.json'
+      - '.github/workflows/ix44c-lifetime.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Dependencies
+        run: sudo apt-get update && sudo apt-get install -y libboost-dev time
+      - name: Verify archived review and frozen roster
+        run: |
+          p='research/dyadic_observables/ix44_cumulative_admission/lifetime_review'
+          node "$p/review.mjs" > "$RUNNER_TEMP/ix44-review.json"
+          python -c 'import json,sys; assert json.load(open(sys.argv[1])) == json.load(open(sys.argv[2]))' "$p/receipt.json" "$RUNNER_TEMP/ix44-review.json"
+          python "$p/driver.py" selftest
+      - name: Run fixed CPU benchmark
+        run: |
+          p='research/dyadic_observables/ix44_cumulative_admission/lifetime_review'
+          /usr/bin/time -v -o "$RUNNER_TEMP/ix44c-time.txt" python "$p/driver.py" run --host-label github-hosted --out "$RUNNER_TEMP/ix44c" > "$RUNNER_TEMP/ix44c-stdout.txt"
+      - name: Replay raw receipts
+        run: |
+          p='research/dyadic_observables/ix44_cumulative_admission/lifetime_review'
+          python "$p/driver.py" verify --out "$RUNNER_TEMP/ix44c" | tee "$RUNNER_TEMP/ix44c-verification.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ix44c-cpu-receipts
+          path: |
+            ${{ runner.temp }}/ix44c/
+            ${{ runner.temp }}/ix44c-time.txt
+            ${{ runner.temp }}/ix44c-stdout.txt
+            ${{ runner.temp }}/ix44c-verification.json
+            ${{ runner.temp }}/ix44-review.json
