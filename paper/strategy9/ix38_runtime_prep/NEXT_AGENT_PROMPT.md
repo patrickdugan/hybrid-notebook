@@ -1,0 +1,9 @@
+# IX-38 execution handoff
+
+Use the current IX-38 research branch, run the pinned preparation bundle and report actual CPU/RSS results. No QPU time, paid inference, or change to existing manuscripts.
+
+Run node test.js --all, then node run.js smoke in a fresh output directory. Run the full calibration and freeze quotes.json, hashes, host fingerprint and raw JSONL before touching the confirmation split. Run the full confirmation on the same host, using the frozen quotes; no retuning on confirmation. Sequential processes, five repetitions, 25s timeout, 512 MiB heap. Use a 6 GiB hard process-tree memory cap if an external supervisor/cgroup is available; document its actual enforcement, and avoid claiming the heap option is a hard RAM limit. If the full campaign hits host limits retain all original failures and run a separately labeled reduced tranche selected by the original case order. Do not silently discard or replace timeouts.
+
+Primary: capped_opportunistic versus optimized forward; retain all six arms. Report per-case and aggregate median wall and CPU times, process-wall and peak RSS, empirical quote violations, internal cap violations and paired forward-prefix overspend. Include one-query and full-stream results, calibration total cost and number of future epochs needed to amortize it; keep the theorem's modeled-cost guarantee distinct from empirical time estimates. Verify centers and interval containment on every completed paired case. Preserve all failure rows. A comparison of isolated process timings is not a cryptographic-size or quantum-advantage result.
+
+Push raw receipts, a concise README and any corrections to a separate stacked research PR. Return a commit-pinned URI, CI status, actual measurements, blockers, and 0 QPU expenditure.

@@ -1,0 +1,197 @@
+{
+  "schema": "ix38-empirical-quotes-v1",
+  "host": {
+    "node": "v24.22.3",
+    "platform": "win32",
+    "arch": "x64",
+    "cpu": "AMD Ryzen AI 9 365 w/ Radeon 880M              ",
+    "availableParallelism": 20
+  },
+  "pins": {
+    "plan.json": "e91189e713a575ca424df3f4606690f2193a824842d0223c2c36d250a6126def",
+    "kernel.js": "e1d72862a226bc0b6160b3f85a71b97a6e21c1abf8d83a4deb311f1e2ef42ca7",
+    "worker.js": "3cfb5f7e88b853a55ff6b7dbce906d702215c4becca728066a716d647d224fa4",
+    "run.js": "56f8a319d8df7842fcb9a4f6c06535ba6c28205294b1ef0c6a5e6cdbc08fedb6"
+  },
+  "calibrationCases": [
+    "32-sparse-dense:calibration:0",
+    "32-sparse-fresh:calibration:0",
+    "32-sparse-reused:calibration:0",
+    "32-sparse-shift:calibration:0",
+    "32-dense-dense:calibration:0",
+    "32-dense-fresh:calibration:0",
+    "32-dense-reused:calibration:0",
+    "32-dense-shift:calibration:0",
+    "128-sparse-dense:calibration:0",
+    "128-sparse-fresh:calibration:0",
+    "128-sparse-reused:calibration:0",
+    "128-sparse-shift:calibration:0",
+    "128-dense-dense:calibration:0",
+    "128-dense-fresh:calibration:0",
+    "128-dense-reused:calibration:0",
+    "128-dense-shift:calibration:0",
+    "512-sparse-dense:calibration:0",
+    "512-sparse-fresh:calibration:0",
+    "512-sparse-reused:calibration:0",
+    "512-sparse-shift:calibration:0",
+    "512-dense-dense:calibration:0",
+    "512-dense-fresh:calibration:0",
+    "512-dense-reused:calibration:0",
+    "512-dense-shift:calibration:0",
+    "1024-sparse-dense:calibration:0",
+    "1024-sparse-reused:calibration:0",
+    "1024-dense-dense:calibration:0",
+    "1024-dense-reused:calibration:0"
+  ],
+  "reps": 3,
+  "calibrationProcessWallNs": 7575093500,
+  "calibrationCpuUs": 4551000,
+  "epochs": {
+    "1024:sparse": {
+      "Bhi": 14329400,
+      "Chi": 690200,
+      "buildSamples": 6,
+      "coordinateSamples": 26112
+    },
+    "32:dense": {
+      "Bhi": 700800,
+      "Chi": 761800,
+      "buildSamples": 12,
+      "coordinateSamples": 1728
+    },
+    "32:sparse": {
+      "Bhi": 854800,
+      "Chi": 98000,
+      "buildSamples": 12,
+      "coordinateSamples": 1728
+    },
+    "128:sparse": {
+      "Bhi": 1062600,
+      "Chi": 729200,
+      "buildSamples": 12,
+      "coordinateSamples": 6912
+    },
+    "512:sparse": {
+      "Bhi": 6079400,
+      "Chi": 777800,
+      "buildSamples": 12,
+      "coordinateSamples": 27648
+    },
+    "128:dense": {
+      "Bhi": 2062800,
+      "Chi": 812200,
+      "buildSamples": 12,
+      "coordinateSamples": 6912
+    },
+    "512:dense": {
+      "Bhi": 10046400,
+      "Chi": 702200,
+      "buildSamples": 12,
+      "coordinateSamples": 27648
+    },
+    "1024:dense": {
+      "Bhi": 25227200,
+      "Chi": 965400,
+      "buildSamples": 6,
+      "coordinateSamples": 26112
+    }
+  },
+  "queries": {
+    "1024:sparse:1024": {
+      "Flo": 242650,
+      "Fhi": 10081000,
+      "Ghi": 798800,
+      "samples": 24
+    },
+    "32:dense:32": {
+      "Flo": 6750,
+      "Fhi": 643600,
+      "Ghi": 214200,
+      "samples": 48
+    },
+    "32:sparse:32": {
+      "Flo": 5150,
+      "Fhi": 186400,
+      "Ghi": 121200,
+      "samples": 48
+    },
+    "128:sparse:128": {
+      "Flo": 18150,
+      "Fhi": 502200,
+      "Ghi": 484800,
+      "samples": 48
+    },
+    "512:sparse:32": {
+      "Flo": 50950,
+      "Fhi": 1017200,
+      "Ghi": 141600,
+      "samples": 96
+    },
+    "512:sparse:512": {
+      "Flo": 133250,
+      "Fhi": 3592600,
+      "Ghi": 404200,
+      "samples": 48
+    },
+    "128:dense:128": {
+      "Flo": 34800,
+      "Fhi": 897000,
+      "Ghi": 205400,
+      "samples": 48
+    },
+    "512:dense:32": {
+      "Flo": 42350,
+      "Fhi": 3241600,
+      "Ghi": 343200,
+      "samples": 96
+    },
+    "128:sparse:8": {
+      "Flo": 6700,
+      "Fhi": 297200,
+      "Ghi": 105600,
+      "samples": 96
+    },
+    "128:dense:8": {
+      "Flo": 14150,
+      "Fhi": 908000,
+      "Ghi": 142800,
+      "samples": 96
+    },
+    "32:dense:2": {
+      "Flo": 5250,
+      "Fhi": 209800,
+      "Ghi": 102000,
+      "samples": 96
+    },
+    "32:sparse:2": {
+      "Flo": 1300,
+      "Fhi": 239800,
+      "Ghi": 79000,
+      "samples": 96
+    },
+    "512:dense:512": {
+      "Flo": 286250,
+      "Fhi": 3640400,
+      "Ghi": 341800,
+      "samples": 48
+    },
+    "1024:dense:64": {
+      "Flo": 125200,
+      "Fhi": 5200600,
+      "Ghi": 293400,
+      "samples": 24
+    },
+    "1024:sparse:64": {
+      "Flo": 73050,
+      "Fhi": 1245000,
+      "Ghi": 201400,
+      "samples": 24
+    },
+    "1024:dense:1024": {
+      "Flo": 833950,
+      "Fhi": 7726800,
+      "Ghi": 596600,
+      "samples": 24
+    }
+  }
+}

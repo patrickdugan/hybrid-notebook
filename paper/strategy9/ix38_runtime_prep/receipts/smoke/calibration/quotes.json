@@ -1,0 +1,38 @@
+{
+  "schema": "ix38-empirical-quotes-v1",
+  "host": {
+    "node": "v24.22.3",
+    "platform": "win32",
+    "arch": "x64",
+    "cpu": "AMD Ryzen AI 9 365 w/ Radeon 880M              ",
+    "availableParallelism": 20
+  },
+  "pins": {
+    "plan.json": "e91189e713a575ca424df3f4606690f2193a824842d0223c2c36d250a6126def",
+    "kernel.js": "e1d72862a226bc0b6160b3f85a71b97a6e21c1abf8d83a4deb311f1e2ef42ca7",
+    "worker.js": "3cfb5f7e88b853a55ff6b7dbce906d702215c4becca728066a716d647d224fa4",
+    "run.js": "56f8a319d8df7842fcb9a4f6c06535ba6c28205294b1ef0c6a5e6cdbc08fedb6"
+  },
+  "calibrationCases": [
+    "32-sparse-dense:calibration:0"
+  ],
+  "reps": 1,
+  "calibrationProcessWallNs": 65503500,
+  "calibrationCpuUs": 0,
+  "epochs": {
+    "32:sparse": {
+      "Bhi": 395800,
+      "Chi": 76800,
+      "buildSamples": 1,
+      "coordinateSamples": 384
+    }
+  },
+  "queries": {
+    "32:sparse:32": {
+      "Flo": 5350,
+      "Fhi": 185000,
+      "Ghi": 119000,
+      "samples": 12
+    }
+  }
+}
