@@ -17,9 +17,9 @@ For a supported exact Gaussian-integer state circuit, let S be the exact charged
 
 The dimension gate sets b=0 below eight qubits in the gated arms. A probe costs p <= b. If the plan completes, its forward contraction and publication have an exact remaining quote R, computed from descriptor rows, edges, leaf count, layers and roster size. Choose demand contraction when R <= S and it fits the remaining budget. Otherwise discard the descriptors and spend S on the state fallback. Thus the supported full batch completes for work
 
-    W <= p + S <= (1 + alpha)*S <= L.
+    W <= p + S <= S + b <= min((1 + alpha)*S, L).
 
-The final inequality uses the explicit admission cap S+b <= L. The guarantee is relative to the state fallback, not the hindsight minimum of both engines. It relies on the exact-state range/domain checks succeeding, deterministic cost accounting, and enough memory. It is not a claim about physical runtime, energy, hardware pricing, or arbitrary noisy circuits. Probe cost is a sunk cost; selecting by remaining work is deliberate.
+The bound uses both the fractional probe limit and the explicit admission cap S+b <= L. The guarantee is relative to the state fallback, not the hindsight minimum of both engines. It relies on the exact-state range/domain checks succeeding, deterministic cost accounting, and enough memory. It is not a claim about physical runtime, energy, hardware pricing, or arbitrary noisy circuits. Probe cost is a sunk cost; selecting by remaining work is deliberate.
 
 Compilation charges a visit and metadata slots before discovering each row, including paid partial rows when the child-edge allocation fails. Both engines charge publication. Pauli denominators and state amplitude numerators retain the IX-63 integer guards; bounds are outward-rounded to dyadic endpoints. All scalar intervals are intersected with the existing ledger. Typed-byte peaks exclude JavaScript metadata, allocator retention, garbage collection, and other process memory. The memory figures for discarded plans and a subsequent state purchase are logical live-buffer peaks.
 
