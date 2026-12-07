@@ -1,0 +1,1654 @@
+{
+  "backend": "ibm_fez",
+  "backend_version": "1.3.37",
+  "backend_calibration_id": null,
+  "calibration_last_update": "2026-12-07T12:59:50+08:00",
+  "prepared_utc": "2026-12-07T06:08:18.143949+00:00",
+  "layout": [
+    136,
+    145,
+    123,
+    142,
+    144,
+    146,
+    143
+  ],
+  "calibration_sha256": "b88ae1850281743227a1893551bc765892212e65e692875d5af46802c76e0697",
+  "registry_sha256": "3f5d580b3332733e25b5d05de95a4fe0f4121191a60985421333d39b344757dc",
+  "qpy_sha256": "caef3c8beecdbca696ee113c1efbee484504047f4fb9859cd4b61eb97e3ae3f0",
+  "ordered_names": [
+    "matched_p0_Y",
+    "matched_p3_X",
+    "matched_p1_X",
+    "readout_z1",
+    "replay_p3_X",
+    "shallow_p3_X",
+    "matched_p3_Y",
+    "matched_p0_X",
+    "matched_p4_Y",
+    "shallow_p1_X",
+    "matched_p1_Y",
+    "shallow_p3_Y",
+    "shallow_p1_Y",
+    "replay_p1_X",
+    "matched_p4_X",
+    "readout_z0"
+  ],
+  "shots_per_circuit": 512,
+  "circuit_count": 16,
+  "rep_delay_seconds": 0.00025,
+  "remaining_seconds": 134,
+  "max_execution_time_seconds": 6,
+  "max_jobs": 1,
+  "init_qubits": true,
+  "gate_twirling": false,
+  "measurement_twirling": false,
+  "dynamical_decoupling": false,
+  "estimate": {
+    "scheduled_seconds": 4.089259008,
+    "serial_gate_seconds": 4.092998656000001,
+    "conservative_seconds": 5.3672,
+    "modeled_subjobs": 1,
+    "source": "https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute/estimate-job-run-time",
+    "approx_overhead_seconds": 2,
+    "contingency_seconds": 0.5,
+    "shot_floor_seconds": 0.00035
+  },
+  "software": {
+    "python": "3.12.10",
+    "qiskit": "2.6.2",
+    "qiskit_ibm_runtime": "0.52.0"
+  },
+  "circuits": [
+    {
+      "name": "matched_p0_Y",
+      "cz_order": [
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ]
+      ],
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ideal_x_or_y_or_z": 0.0,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 18,
+      "scheduled_seconds": 4.540000000000001e-06,
+      "serial_gate_seconds": 5.212000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "b51b96dd265e7a32f1d2affe28b3ccea3d9a15a54c41183884e5e2a9d91b5050",
+      "qpy_sha256": "adbd3f478fa2572bed76180c5bd53241110750e9b42ea7a10f59cc280ecfea46"
+    },
+    {
+      "name": "matched_p3_X",
+      "cz_order": [
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ]
+      ],
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ideal_x_or_y_or_z": -0.7071067811865548,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 1,
+      "scheduled_seconds": 4.540000000000001e-06,
+      "serial_gate_seconds": 5.212000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "3316ceedfaedf9d90ee7afb3f6550c011317f22e4c723585ddc70e47806ec256",
+      "qpy_sha256": "7c8f644b7a570a0d0c83415de83b78df314f6ada366aef2ec776bc8b8c648704"
+    },
+    {
+      "name": "matched_p1_X",
+      "cz_order": [
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ]
+      ],
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ideal_x_or_y_or_z": 0.7071067811865586,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 1,
+      "scheduled_seconds": 4.540000000000001e-06,
+      "serial_gate_seconds": 5.212000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "3cd836785cebc764690123058a3449937f39c93cac867c007c8f4ebf9a64a5f0",
+      "qpy_sha256": "be285a992dddcf1968c2df23e92d02e5e13b7c8531e1e4f61a1a480931bf9a94"
+    },
+    {
+      "name": "readout_z1",
+      "cz_order": [],
+      "native_counts": {
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 2,
+      "ideal_x_or_y_or_z": -1.0,
+      "physical_readout": 143,
+      "active_wires": [
+        143
+      ],
+      "zero_angle_rz": 0,
+      "scheduled_seconds": 1.6839999999999999e-06,
+      "serial_gate_seconds": 1.6839999999999999e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "d0e4208c5067ed77f3e314c97aa6e13ae7fda854c6cf1436d649cf404e1dbf45",
+      "qpy_sha256": "f8301445b4ba38c3c7b43ca863284e27c108dccc9fc9b85e9110da19ae16326d"
+    },
+    {
+      "name": "replay_p3_X",
+      "cz_order": [
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          143
+        ]
+      ],
+      "native_counts": {
+        "sx": 47,
+        "cz": 25,
+        "rz": 22,
+        "x": 2,
+        "measure": 1
+      },
+      "depth": 55,
+      "ideal_x_or_y_or_z": -0.7071067811865475,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 0,
+      "scheduled_seconds": 3.571999999999999e-06,
+      "serial_gate_seconds": 4.536e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "d122872753a617ded2a4be3eede1174e277d33378eff68e0c2e9a03b2ed31bca",
+      "qpy_sha256": "f88a23d5ea399a8bb5017c1d931a45e8d6795bce3b231abe40a60271276b6ba3"
+    },
+    {
+      "name": "shallow_p3_X",
+      "cz_order": [],
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "measure": 1
+      },
+      "depth": 9,
+      "ideal_x_or_y_or_z": -0.707106781186548,
+      "physical_readout": 143,
+      "active_wires": [
+        143
+      ],
+      "zero_angle_rz": 1,
+      "scheduled_seconds": 1.708e-06,
+      "serial_gate_seconds": 1.708e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "ae86cc578cf1dc47bea64ebb58a51c618dc9ea61d7a4f6149133953183d545c3",
+      "qpy_sha256": "61f028c4f2ef7b503c34426a003e5efdbcaf9c77611e8e8ee8b5c9e85bff14bc"
+    },
+    {
+      "name": "matched_p3_Y",
+      "cz_order": [
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ]
+      ],
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ideal_x_or_y_or_z": 0.7071067811865548,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 0,
+      "scheduled_seconds": 4.540000000000001e-06,
+      "serial_gate_seconds": 5.212000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "163d2caa3ef2ab6d59eedba57412dc35eaf8eb955aca1e3f6c94484b8d4317ae",
+      "qpy_sha256": "d59b2390a303f8b5d9778956faaf6ed16ebde71ba9d90a6c3023546919cb4c12"
+    },
+    {
+      "name": "matched_p0_X",
+      "cz_order": [
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ]
+      ],
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ideal_x_or_y_or_z": 1.0,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 19,
+      "scheduled_seconds": 4.540000000000001e-06,
+      "serial_gate_seconds": 5.212000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "eb8a382c59578733486aef3a04ed8ae51c44f82d52aea8c02cb5732c1a1e729a",
+      "qpy_sha256": "925cec6e71d40a92c6e32afab426eb2fed4455367ee21dbbe50e924834bf8a49"
+    },
+    {
+      "name": "matched_p4_Y",
+      "cz_order": [
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ]
+      ],
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ideal_x_or_y_or_z": 0.0,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 0,
+      "scheduled_seconds": 4.540000000000001e-06,
+      "serial_gate_seconds": 5.212000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "cf728b2f99bd56d7c2a8d930fe09dd2aa64668f825882a1c2ae8c21ff38f824e",
+      "qpy_sha256": "77aded47c5eeaf63b7ea916ac64a48a3b17cf2b1ccc1c341ad5d63e74728857e"
+    },
+    {
+      "name": "shallow_p1_X",
+      "cz_order": [],
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "measure": 1
+      },
+      "depth": 9,
+      "ideal_x_or_y_or_z": 0.7071067811865479,
+      "physical_readout": 143,
+      "active_wires": [
+        143
+      ],
+      "zero_angle_rz": 1,
+      "scheduled_seconds": 1.708e-06,
+      "serial_gate_seconds": 1.708e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "9abff289e6bfda65b8714f3776cf7d004fddb69bfb46f9004ee8a568edcbef4a",
+      "qpy_sha256": "a350e481a251e563287018af523a9b410518d5bf3214ee6a30904abb62bdfaf5"
+    },
+    {
+      "name": "matched_p1_Y",
+      "cz_order": [
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ]
+      ],
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ideal_x_or_y_or_z": 0.7071067811865597,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 0,
+      "scheduled_seconds": 4.540000000000001e-06,
+      "serial_gate_seconds": 5.212000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "e4c2aaaea431c40866e78519c42b2d641ab7488da80f87e7d24b62f07e315aeb",
+      "qpy_sha256": "1ee87f24b704d2620a2723ec74482b09bde824fec0ee9d8780ec4e8d7f63149a"
+    },
+    {
+      "name": "shallow_p3_Y",
+      "cz_order": [],
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "measure": 1
+      },
+      "depth": 9,
+      "ideal_x_or_y_or_z": 0.7071067811865483,
+      "physical_readout": 143,
+      "active_wires": [
+        143
+      ],
+      "zero_angle_rz": 0,
+      "scheduled_seconds": 1.708e-06,
+      "serial_gate_seconds": 1.708e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "f8a6afa3a61d9e58f8f24dbf948195d6a1bfc37bb8c3b95bf113e32e412ec339",
+      "qpy_sha256": "d6bc5064eac40e6725ae76ec6cdc02a362ed9ceaebbbbd30750421a252d470e2"
+    },
+    {
+      "name": "shallow_p1_Y",
+      "cz_order": [],
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "measure": 1
+      },
+      "depth": 9,
+      "ideal_x_or_y_or_z": 0.7071067811865479,
+      "physical_readout": 143,
+      "active_wires": [
+        143
+      ],
+      "zero_angle_rz": 0,
+      "scheduled_seconds": 1.708e-06,
+      "serial_gate_seconds": 1.708e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "58ee008a59c34968313b07bf8f417b1c915a50cf5a7485b25866fb54a5d8051d",
+      "qpy_sha256": "bf5f1e966ea50828d7ea24d053d2d776e81519f90c87ec88aadd389860fd4c50"
+    },
+    {
+      "name": "replay_p1_X",
+      "cz_order": [
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          144,
+          143
+        ]
+      ],
+      "native_counts": {
+        "sx": 47,
+        "cz": 25,
+        "rz": 21,
+        "x": 2,
+        "measure": 1
+      },
+      "depth": 54,
+      "ideal_x_or_y_or_z": 0.7071067811865481,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 0,
+      "scheduled_seconds": 3.571999999999999e-06,
+      "serial_gate_seconds": 4.536e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "42ce67e98ea84c14256de35b33210b215b6e98e42fe5bdca1846a3b8cfdebe91",
+      "qpy_sha256": "8ea24edf85c350d4ffadfa6ac68b43cddbe3845855656b66d3c131ae247e61ba"
+    },
+    {
+      "name": "matched_p4_X",
+      "cz_order": [
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          142
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          136,
+          123
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          136,
+          143
+        ],
+        [
+          143,
+          136
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          145,
+          144
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          144,
+          143
+        ],
+        [
+          143,
+          144
+        ]
+      ],
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ideal_x_or_y_or_z": -1.0,
+      "physical_readout": 143,
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "zero_angle_rz": 1,
+      "scheduled_seconds": 4.540000000000001e-06,
+      "serial_gate_seconds": 5.212000000000002e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "58856a64244b38046273b4437a0c5b9a0772b6d918f8d85532e12027c3c9b752",
+      "qpy_sha256": "0e16b982fcd5b70bac8808c51298721cd8c8930631c6ccb919a0eed3584a980a"
+    },
+    {
+      "name": "readout_z0",
+      "cz_order": [],
+      "native_counts": {
+        "measure": 1
+      },
+      "depth": 1,
+      "ideal_x_or_y_or_z": 1.0,
+      "physical_readout": 143,
+      "active_wires": [
+        143
+      ],
+      "zero_angle_rz": 0,
+      "scheduled_seconds": 1.66e-06,
+      "serial_gate_seconds": 1.66e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "native_signature_sha256": "bff860e9c96a1406a060ae3caabd065ef83d69fc03c64523c053d80869daa654",
+      "qpy_sha256": "860fb58aa8ca5c0e2c65240f6a13aceed58d6e509a4024f7f891ee8c9f83e41a"
+    }
+  ],
+  "source_commit": "faa86fcdf23957a48bea141c6c710c5085184001",
+  "source_sha256": {
+    "manifest.json": "485c1ecd9df00f0e54286f463cdaa7061f1c856c41e153ff9a668c9b13a8d980",
+    "run.py": "ab8ea94872b64ecd84a0ad5550c4a361390a366a855ec27846a9640ee2ad4043",
+    "fez.py": "9090d3ec0182d10347333e93bc585d4f8512c5ee420a421b607dfb267bffef72"
+  },
+  "tag": "ix42q-caef3c8beecdbca6"
+}

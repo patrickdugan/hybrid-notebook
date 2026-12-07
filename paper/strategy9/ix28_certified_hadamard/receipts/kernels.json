@@ -1,0 +1,2337 @@
+{
+  "arithmetic": "binary64 kernel diagnostics and exact-arithmetic-form radius",
+  "operation_score": "one unit per reported count; sort charge is n ceil(log2 n); no wall-clock claim",
+  "cases": 16,
+  "selected_direct": 16,
+  "largest_kernel_error": 1.389512421408389e-16,
+  "results": [
+    {
+      "family": "shell",
+      "p": 2,
+      "cells": 8,
+      "seed": 282525,
+      "strength": 0.002,
+      "layers": 8,
+      "kept": 7,
+      "kernel_error": 1.1102230246251565e-16,
+      "trajectory_error": 1.0618978676363489e-16,
+      "exact_mass": 7.167946516964373e-07,
+      "baseline_mass": 1.0370974875917689e-06,
+      "quadratic_bound": 1.3202863648194114e-06,
+      "setup_work": {
+        "kernel_coefficient_entries": 23,
+        "norm_entries": 8,
+        "phase_entries_constructed": 64
+      },
+      "direct_work": {
+        "complex_additions": 233,
+        "scalar_products": 357,
+        "vector_entries": 312,
+        "complex_products": 64,
+        "event_coordinate_checks": 4
+      },
+      "forward_candidate_work": {
+        "complex_additions": 240,
+        "scalar_products": 368,
+        "vector_entries": 320,
+        "complex_products": 64,
+        "projection_entries": 64
+      },
+      "certificate_work": {
+        "norm_entries": 16,
+        "event_coordinate_checks": 8,
+        "centered_event_entries": 8
+      },
+      "direct_total": 1065,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -3.281179180117228e-07,
+          "linear_error": 0.0,
+          "radius": 1.3202863648194114e-06,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 8,
+            "defect_dot_entries": 8,
+            "complex_additions": 210,
+            "scalar_products": 322,
+            "vector_entries": 280,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 233,
+            "scalar_products": 357,
+            "vector_entries": 312,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 3037
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -3.281179180117228e-07,
+          "linear_error": 0.0,
+          "radius": 1.3202863648194114e-06,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 8,
+            "defect_dot_entries": 8,
+            "complex_additions": 197,
+            "scalar_products": 302,
+            "vector_entries": 266,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 233,
+            "scalar_products": 357,
+            "vector_entries": 312,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2990
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 2.941764122616701e-05,
+          "radius": 3.0737927590986424e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 64,
+            "sort_n_log2_n_charge": 192,
+            "norm_entries": 64,
+            "vector_entries": 344,
+            "defect_dot_entries": 8,
+            "complex_additions": 210,
+            "scalar_products": 322,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 233,
+            "scalar_products": 357,
+            "vector_entries": 312,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 3413
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 2,
+          "linear": 0.0,
+          "linear_error": 1.377980480456131e-05,
+          "radius": 1.5100091169380721e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 64,
+            "sort_n_log2_n_charge": 192,
+            "norm_entries": 56,
+            "vector_entries": 344,
+            "defect_dot_entries": 8,
+            "complex_additions": 210,
+            "scalar_products": 322,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 233,
+            "scalar_products": 357,
+            "vector_entries": 312,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 3405
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "shell",
+      "p": 2,
+      "cells": 8,
+      "seed": 282525,
+      "strength": 0.11,
+      "layers": 8,
+      "kept": 7,
+      "kernel_error": 1.1102230246251565e-16,
+      "trajectory_error": 2.220717083251841e-16,
+      "exact_mass": 0.002148068822742544,
+      "baseline_mass": 0.003030588051520893,
+      "quadratic_bound": 0.003761217521331606,
+      "setup_work": {
+        "kernel_coefficient_entries": 23,
+        "norm_entries": 8,
+        "phase_entries_constructed": 64
+      },
+      "direct_work": {
+        "complex_additions": 233,
+        "scalar_products": 357,
+        "vector_entries": 312,
+        "complex_products": 64,
+        "event_coordinate_checks": 4
+      },
+      "forward_candidate_work": {
+        "complex_additions": 240,
+        "scalar_products": 368,
+        "vector_entries": 320,
+        "complex_products": 64,
+        "projection_entries": 64
+      },
+      "certificate_work": {
+        "norm_entries": 16,
+        "event_coordinate_checks": 8,
+        "centered_event_entries": 8
+      },
+      "direct_total": 1065,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -0.0009289534048969646,
+          "linear_error": 0.0,
+          "radius": 0.003761217521331606,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 8,
+            "defect_dot_entries": 8,
+            "complex_additions": 210,
+            "scalar_products": 322,
+            "vector_entries": 280,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 233,
+            "scalar_products": 357,
+            "vector_entries": 312,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 3037
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -0.0009289534048969646,
+          "linear_error": 0.0,
+          "radius": 0.003761217521331606,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 8,
+            "defect_dot_entries": 8,
+            "complex_additions": 197,
+            "scalar_products": 302,
+            "vector_entries": 266,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 233,
+            "scalar_products": 357,
+            "vector_entries": 312,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2990
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 0.08113348265282033,
+          "radius": 0.08489470017415193,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 64,
+            "sort_n_log2_n_charge": 192,
+            "norm_entries": 64,
+            "vector_entries": 344,
+            "defect_dot_entries": 8,
+            "complex_additions": 210,
+            "scalar_products": 322,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 233,
+            "scalar_products": 357,
+            "vector_entries": 312,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 3413
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 2,
+          "linear": 0.0,
+          "linear_error": 0.04040781007069642,
+          "radius": 0.04416902759202803,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 64,
+            "sort_n_log2_n_charge": 192,
+            "norm_entries": 56,
+            "vector_entries": 344,
+            "defect_dot_entries": 8,
+            "complex_additions": 210,
+            "scalar_products": 322,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 233,
+            "scalar_products": 357,
+            "vector_entries": 312,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 3405
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "shell",
+      "p": 2,
+      "cells": 32,
+      "seed": 282549,
+      "strength": 0.002,
+      "layers": 8,
+      "kept": 28,
+      "kernel_error": 5.551115123125783e-17,
+      "trajectory_error": 1.3018463782570289e-18,
+      "exact_mass": 2.568464313375675e-10,
+      "baseline_mass": 2.5711679836157446e-10,
+      "quadratic_bound": 2.2617114352213728e-12,
+      "setup_work": {
+        "kernel_coefficient_entries": 95,
+        "norm_entries": 32,
+        "phase_entries_constructed": 256
+      },
+      "direct_work": {
+        "complex_additions": 977,
+        "scalar_products": 1473,
+        "vector_entries": 1248,
+        "complex_products": 256,
+        "event_coordinate_checks": 16
+      },
+      "forward_candidate_work": {
+        "complex_additions": 1008,
+        "scalar_products": 1520,
+        "vector_entries": 1280,
+        "complex_products": 256,
+        "projection_entries": 256
+      },
+      "certificate_work": {
+        "norm_entries": 64,
+        "event_coordinate_checks": 32,
+        "centered_event_entries": 32
+      },
+      "direct_total": 4353,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -2.925531015515936e-13,
+          "linear_error": 0.0,
+          "radius": 2.2617114352213728e-12,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 32,
+            "defect_dot_entries": 32,
+            "complex_additions": 882,
+            "scalar_products": 1330,
+            "vector_entries": 1120,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 977,
+            "scalar_products": 1473,
+            "vector_entries": 1248,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 12421
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -2.925531015515936e-13,
+          "linear_error": 0.0,
+          "radius": 2.2617114352213728e-12,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 32,
+            "defect_dot_entries": 32,
+            "complex_additions": 827,
+            "scalar_products": 1247,
+            "vector_entries": 1064,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 977,
+            "scalar_products": 1473,
+            "vector_entries": 1248,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 12227
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 2.6471490807126264e-08,
+          "radius": 2.6473752518561484e-08,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 256,
+            "sort_n_log2_n_charge": 1280,
+            "norm_entries": 280,
+            "vector_entries": 1376,
+            "defect_dot_entries": 32,
+            "complex_additions": 882,
+            "scalar_products": 1330,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 977,
+            "scalar_products": 1473,
+            "vector_entries": 1248,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 14461
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 8,
+          "linear": 0.0,
+          "linear_error": 1.509634709550353e-09,
+          "radius": 1.5118964209855744e-09,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 256,
+            "sort_n_log2_n_charge": 1280,
+            "norm_entries": 224,
+            "vector_entries": 1376,
+            "defect_dot_entries": 32,
+            "complex_additions": 882,
+            "scalar_products": 1330,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 977,
+            "scalar_products": 1473,
+            "vector_entries": 1248,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 14405
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "shell",
+      "p": 2,
+      "cells": 32,
+      "seed": 282549,
+      "strength": 0.11,
+      "layers": 8,
+      "kept": 28,
+      "kernel_error": 5.551115123125783e-17,
+      "trajectory_error": 4.751972903889094e-18,
+      "exact_mass": 7.635280641627769e-07,
+      "baseline_mass": 7.64307724707487e-07,
+      "quadratic_bound": 6.074400256813504e-09,
+      "setup_work": {
+        "kernel_coefficient_entries": 95,
+        "norm_entries": 32,
+        "phase_entries_constructed": 256
+      },
+      "direct_work": {
+        "complex_additions": 977,
+        "scalar_products": 1473,
+        "vector_entries": 1248,
+        "complex_products": 256,
+        "event_coordinate_checks": 16
+      },
+      "forward_candidate_work": {
+        "complex_additions": 1008,
+        "scalar_products": 1520,
+        "vector_entries": 1280,
+        "complex_products": 256,
+        "projection_entries": 256
+      },
+      "certificate_work": {
+        "norm_entries": 64,
+        "event_coordinate_checks": 32,
+        "centered_event_entries": 32
+      },
+      "direct_total": 4353,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -8.89975135457421e-10,
+          "linear_error": 0.0,
+          "radius": 6.074400256813504e-09,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 32,
+            "defect_dot_entries": 32,
+            "complex_additions": 882,
+            "scalar_products": 1330,
+            "vector_entries": 1120,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 977,
+            "scalar_products": 1473,
+            "vector_entries": 1248,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 12421
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -8.89975135457421e-10,
+          "linear_error": 0.0,
+          "radius": 6.074400256813504e-09,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 32,
+            "defect_dot_entries": 32,
+            "complex_additions": 827,
+            "scalar_products": 1247,
+            "vector_entries": 1064,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 977,
+            "scalar_products": 1473,
+            "vector_entries": 1248,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 12227
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 7.424801161418795e-05,
+          "radius": 7.425408601444476e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 256,
+            "sort_n_log2_n_charge": 1280,
+            "norm_entries": 280,
+            "vector_entries": 1376,
+            "defect_dot_entries": 32,
+            "complex_additions": 882,
+            "scalar_products": 1330,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 977,
+            "scalar_products": 1473,
+            "vector_entries": 1248,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 14461
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 8,
+          "linear": 0.0,
+          "linear_error": 4.5667974309424625e-06,
+          "radius": 4.572871831199276e-06,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 256,
+            "sort_n_log2_n_charge": 1280,
+            "norm_entries": 224,
+            "vector_entries": 1376,
+            "defect_dot_entries": 32,
+            "complex_additions": 882,
+            "scalar_products": 1330,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 977,
+            "scalar_products": 1473,
+            "vector_entries": 1248,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 14405
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "shell",
+      "p": 3,
+      "cells": 64,
+      "seed": 283581,
+      "strength": 0.002,
+      "layers": 8,
+      "kept": 56,
+      "kernel_error": 5.003707553108401e-17,
+      "trajectory_error": 2.695992994354129e-23,
+      "exact_mass": 4.2916450677082126e-21,
+      "baseline_mass": 1.110265941075833e-16,
+      "quadratic_bound": 1.1634083612774286e-30,
+      "setup_work": {
+        "kernel_coefficient_entries": 191,
+        "norm_entries": 64,
+        "phase_entries_constructed": 512
+      },
+      "direct_work": {
+        "complex_additions": 1969,
+        "scalar_products": 2961,
+        "vector_entries": 2496,
+        "complex_products": 512,
+        "event_coordinate_checks": 32
+      },
+      "forward_candidate_work": {
+        "complex_additions": 2032,
+        "scalar_products": 3056,
+        "vector_entries": 2560,
+        "complex_products": 512,
+        "projection_entries": 512
+      },
+      "certificate_work": {
+        "norm_entries": 128,
+        "event_coordinate_checks": 64,
+        "centered_event_entries": 64
+      },
+      "direct_total": 8737,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -1.5064899607907082e-31,
+          "linear_error": 0.0,
+          "radius": 1.1634083612774286e-30,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 64,
+            "defect_dot_entries": 64,
+            "complex_additions": 1778,
+            "scalar_products": 2674,
+            "vector_entries": 2240,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 1969,
+            "scalar_products": 2961,
+            "vector_entries": 2496,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 24933
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -1.5064899607907082e-31,
+          "linear_error": 0.0,
+          "radius": 1.1634083612774286e-30,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 64,
+            "defect_dot_entries": 64,
+            "complex_additions": 1667,
+            "scalar_products": 2507,
+            "vector_entries": 2128,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 1969,
+            "scalar_products": 2961,
+            "vector_entries": 2496,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 24543
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 2.3146471717473852e-17,
+          "radius": 2.3146471717475017e-17,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 512,
+            "sort_n_log2_n_charge": 3072,
+            "norm_entries": 568,
+            "vector_entries": 2752,
+            "defect_dot_entries": 64,
+            "complex_additions": 1778,
+            "scalar_products": 2674,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 1969,
+            "scalar_products": 2961,
+            "vector_entries": 2496,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 29533
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 16,
+          "linear": 0.0,
+          "linear_error": 3.2028305813313738e-21,
+          "radius": 3.2028305824947822e-21,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 512,
+            "sort_n_log2_n_charge": 3072,
+            "norm_entries": 448,
+            "vector_entries": 2752,
+            "defect_dot_entries": 64,
+            "complex_additions": 1778,
+            "scalar_products": 2674,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 1969,
+            "scalar_products": 2961,
+            "vector_entries": 2496,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 29413
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "shell",
+      "p": 3,
+      "cells": 64,
+      "seed": 283581,
+      "strength": 0.11,
+      "layers": 8,
+      "kept": 56,
+      "kernel_error": 5.003707553108401e-17,
+      "trajectory_error": 4.147796877104257e-23,
+      "exact_mass": 1.29002999472962e-17,
+      "baseline_mass": 5.680118122597345e-16,
+      "quadratic_bound": 3.188816902131702e-27,
+      "setup_work": {
+        "kernel_coefficient_entries": 191,
+        "norm_entries": 64,
+        "phase_entries_constructed": 512
+      },
+      "direct_work": {
+        "complex_additions": 1969,
+        "scalar_products": 2961,
+        "vector_entries": 2496,
+        "complex_products": 512,
+        "event_coordinate_checks": 32
+      },
+      "forward_candidate_work": {
+        "complex_additions": 2032,
+        "scalar_products": 3056,
+        "vector_entries": 2560,
+        "complex_products": 512,
+        "projection_entries": 512
+      },
+      "certificate_work": {
+        "norm_entries": 128,
+        "event_coordinate_checks": 64,
+        "centered_event_entries": 64
+      },
+      "direct_total": 8737,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -4.536855823701768e-28,
+          "linear_error": 0.0,
+          "radius": 3.188816902131702e-27,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 64,
+            "defect_dot_entries": 64,
+            "complex_additions": 1778,
+            "scalar_products": 2674,
+            "vector_entries": 2240,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 1969,
+            "scalar_products": 2961,
+            "vector_entries": 2496,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 24933
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -4.536855823701768e-28,
+          "linear_error": 0.0,
+          "radius": 3.188816902131702e-27,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 64,
+            "defect_dot_entries": 64,
+            "complex_additions": 1667,
+            "scalar_products": 2507,
+            "vector_entries": 2128,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 1969,
+            "scalar_products": 2961,
+            "vector_entries": 2496,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 24543
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 6.345178753362046e-14,
+          "radius": 6.345178753362366e-14,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 512,
+            "sort_n_log2_n_charge": 3072,
+            "norm_entries": 568,
+            "vector_entries": 2752,
+            "defect_dot_entries": 64,
+            "complex_additions": 1778,
+            "scalar_products": 2674,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 1969,
+            "scalar_products": 2961,
+            "vector_entries": 2496,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 29533
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 16,
+          "linear": 0.0,
+          "linear_error": 9.176202198225177e-18,
+          "radius": 9.176202201413993e-18,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 512,
+            "sort_n_log2_n_charge": 3072,
+            "norm_entries": 448,
+            "vector_entries": 2752,
+            "defect_dot_entries": 64,
+            "complex_additions": 1778,
+            "scalar_products": 2674,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 1969,
+            "scalar_products": 2961,
+            "vector_entries": 2496,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 29413
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "shell",
+      "p": 5,
+      "cells": 128,
+      "seed": 285645,
+      "strength": 0.002,
+      "layers": 8,
+      "kept": 112,
+      "kernel_error": 5.419449386414209e-17,
+      "trajectory_error": 3.728495346917855e-38,
+      "exact_mass": 3.962731254398558e-50,
+      "baseline_mass": 1.2212453270876722e-15,
+      "quadratic_bound": 2.3840238032935028e-82,
+      "setup_work": {
+        "kernel_coefficient_entries": 383,
+        "norm_entries": 128,
+        "phase_entries_constructed": 1024
+      },
+      "direct_work": {
+        "complex_additions": 3953,
+        "scalar_products": 5937,
+        "vector_entries": 4992,
+        "complex_products": 1024,
+        "event_coordinate_checks": 64
+      },
+      "forward_candidate_work": {
+        "complex_additions": 4080,
+        "scalar_products": 6128,
+        "vector_entries": 5120,
+        "complex_products": 1024,
+        "projection_entries": 1024
+      },
+      "certificate_work": {
+        "norm_entries": 256,
+        "event_coordinate_checks": 128,
+        "centered_event_entries": 128
+      },
+      "direct_total": 17505,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -4.164766559971361e-83,
+          "linear_error": 0.0,
+          "radius": 2.3840238032935028e-82,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 128,
+            "defect_dot_entries": 128,
+            "complex_additions": 3570,
+            "scalar_products": 5362,
+            "vector_entries": 4480,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 3953,
+            "scalar_products": 5937,
+            "vector_entries": 4992,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 49957
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -4.164766559971361e-83,
+          "linear_error": 0.0,
+          "radius": 2.3840238032935028e-82,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 128,
+            "defect_dot_entries": 128,
+            "complex_additions": 3347,
+            "scalar_products": 5027,
+            "vector_entries": 4256,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 3953,
+            "scalar_products": 5937,
+            "vector_entries": 4992,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 49175
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 1.547347527974103e-43,
+          "radius": 1.547347527974103e-43,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 1024,
+            "sort_n_log2_n_charge": 7168,
+            "norm_entries": 1144,
+            "vector_entries": 5504,
+            "defect_dot_entries": 128,
+            "complex_additions": 3570,
+            "scalar_products": 5362,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 3953,
+            "scalar_products": 5937,
+            "vector_entries": 4992,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 60189
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 32,
+          "linear": 0.0,
+          "linear_error": 1.411712780892343e-54,
+          "radius": 1.411712780892343e-54,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 1024,
+            "sort_n_log2_n_charge": 7168,
+            "norm_entries": 896,
+            "vector_entries": 5504,
+            "defect_dot_entries": 128,
+            "complex_additions": 3570,
+            "scalar_products": 5362,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 3953,
+            "scalar_products": 5937,
+            "vector_entries": 4992,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 59941
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "shell",
+      "p": 5,
+      "cells": 128,
+      "seed": 285645,
+      "strength": 0.11,
+      "layers": 8,
+      "kept": 112,
+      "kernel_error": 5.419449386414209e-17,
+      "trajectory_error": 1.111982246832895e-37,
+      "exact_mass": 1.1710665715999873e-46,
+      "baseline_mass": 1.3322676295501878e-15,
+      "quadratic_bound": 6.896216830998868e-79,
+      "setup_work": {
+        "kernel_coefficient_entries": 383,
+        "norm_entries": 128,
+        "phase_entries_constructed": 1024
+      },
+      "direct_work": {
+        "complex_additions": 3953,
+        "scalar_products": 5937,
+        "vector_entries": 4992,
+        "complex_products": 1024,
+        "event_coordinate_checks": 64
+      },
+      "forward_candidate_work": {
+        "complex_additions": 4080,
+        "scalar_products": 6128,
+        "vector_entries": 5120,
+        "complex_products": 1024,
+        "projection_entries": 1024
+      },
+      "certificate_work": {
+        "norm_entries": 256,
+        "event_coordinate_checks": 128,
+        "centered_event_entries": 128
+      },
+      "direct_total": 17505,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -1.2373477886498573e-79,
+          "linear_error": 0.0,
+          "radius": 6.896216830998868e-79,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 128,
+            "defect_dot_entries": 128,
+            "complex_additions": 3570,
+            "scalar_products": 5362,
+            "vector_entries": 4480,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 3953,
+            "scalar_products": 5937,
+            "vector_entries": 4992,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 49957
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -1.2373477886498573e-79,
+          "linear_error": 0.0,
+          "radius": 6.896216830998868e-79,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 128,
+            "defect_dot_entries": 128,
+            "complex_additions": 3347,
+            "scalar_products": 5027,
+            "vector_entries": 4256,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 3953,
+            "scalar_products": 5937,
+            "vector_entries": 4992,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 49175
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 4.517146847664786e-40,
+          "radius": 4.517146847664786e-40,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 1024,
+            "sort_n_log2_n_charge": 7168,
+            "norm_entries": 1144,
+            "vector_entries": 5504,
+            "defect_dot_entries": 128,
+            "complex_additions": 3570,
+            "scalar_products": 5362,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 3953,
+            "scalar_products": 5937,
+            "vector_entries": 4992,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 60189
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 32,
+          "linear": 0.0,
+          "linear_error": 4.2433377491309756e-51,
+          "radius": 4.2433377491309756e-51,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 1024,
+            "sort_n_log2_n_charge": 7168,
+            "norm_entries": 896,
+            "vector_entries": 5504,
+            "defect_dot_entries": 128,
+            "complex_additions": 3570,
+            "scalar_products": 5362,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "complex_additions": 3953,
+            "scalar_products": 5937,
+            "vector_entries": 4992,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 59941
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "walsh",
+      "p": null,
+      "cells": 8,
+      "seed": 282525,
+      "strength": 0.002,
+      "layers": 8,
+      "kept": 7,
+      "kernel_error": 4.163336342344337e-17,
+      "trajectory_error": 3.336490935144768e-16,
+      "exact_mass": 1.4249929250144596e-05,
+      "baseline_mass": 1.8843482952526748e-05,
+      "quadratic_bound": 3.840323832693505e-05,
+      "setup_work": {
+        "norm_entries": 8,
+        "phase_entries_constructed": 64
+      },
+      "direct_work": {
+        "vector_entries": 192,
+        "complex_additions": 372,
+        "scalar_products": 128,
+        "complex_products": 64,
+        "event_coordinate_checks": 4
+      },
+      "forward_candidate_work": {
+        "vector_entries": 192,
+        "complex_additions": 384,
+        "scalar_products": 128,
+        "complex_products": 64,
+        "projection_entries": 64
+      },
+      "certificate_work": {
+        "norm_entries": 16,
+        "event_coordinate_checks": 8,
+        "centered_event_entries": 8
+      },
+      "direct_total": 832,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -6.124717662244027e-06,
+          "linear_error": 0.0,
+          "radius": 3.840323832693505e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 8,
+            "defect_dot_entries": 8,
+            "vector_entries": 168,
+            "complex_additions": 336,
+            "scalar_products": 112,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 192,
+            "complex_additions": 372,
+            "scalar_products": 128,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2384
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -6.1247176622440275e-06,
+          "linear_error": 0.0,
+          "radius": 3.840323832693505e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 8,
+            "defect_dot_entries": 8,
+            "vector_entries": 168,
+            "complex_additions": 319,
+            "scalar_products": 108,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 192,
+            "complex_additions": 372,
+            "scalar_products": 128,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2363
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 0.00018750369686512547,
+          "radius": 0.0002259069351920605,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 64,
+            "sort_n_log2_n_charge": 192,
+            "norm_entries": 64,
+            "vector_entries": 232,
+            "defect_dot_entries": 8,
+            "complex_additions": 336,
+            "scalar_products": 112,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 192,
+            "complex_additions": 372,
+            "scalar_products": 128,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2760
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 2,
+          "linear": -3.0623278116822546e-06,
+          "linear_error": 0.00015285220901744103,
+          "radius": 0.00019125544734437607,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 64,
+            "sort_n_log2_n_charge": 192,
+            "norm_entries": 56,
+            "vector_entries": 232,
+            "defect_dot_entries": 8,
+            "complex_additions": 336,
+            "scalar_products": 112,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 192,
+            "complex_additions": 372,
+            "scalar_products": 128,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2752
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "walsh",
+      "p": null,
+      "cells": 8,
+      "seed": 282525,
+      "strength": 0.11,
+      "layers": 8,
+      "kept": 7,
+      "kernel_error": 4.163336342344337e-17,
+      "trajectory_error": 3.7936542325292945e-16,
+      "exact_mass": 0.04246283335146522,
+      "baseline_mass": 0.054625322100374976,
+      "quadratic_bound": 0.13072643065326703,
+      "setup_work": {
+        "norm_entries": 8,
+        "phase_entries_constructed": 64
+      },
+      "direct_work": {
+        "vector_entries": 192,
+        "complex_additions": 372,
+        "scalar_products": 128,
+        "complex_products": 64,
+        "event_coordinate_checks": 4
+      },
+      "forward_candidate_work": {
+        "vector_entries": 192,
+        "complex_additions": 384,
+        "scalar_products": 128,
+        "complex_products": 64,
+        "projection_entries": 64
+      },
+      "certificate_work": {
+        "norm_entries": 16,
+        "event_coordinate_checks": 8,
+        "centered_event_entries": 8
+      },
+      "direct_total": 832,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -0.016068345428873376,
+          "linear_error": 0.0,
+          "radius": 0.13072643065326703,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 8,
+            "defect_dot_entries": 8,
+            "vector_entries": 168,
+            "complex_additions": 336,
+            "scalar_products": 112,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 192,
+            "complex_additions": 372,
+            "scalar_products": 128,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2384
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -0.016068345428873376,
+          "linear_error": 0.0,
+          "radius": 0.13072643065326703,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 8,
+            "defect_dot_entries": 8,
+            "vector_entries": 168,
+            "complex_additions": 319,
+            "scalar_products": 108,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 192,
+            "complex_additions": 372,
+            "scalar_products": 128,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2363
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 0.5320883294870078,
+          "radius": 0.6628147601402749,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 64,
+            "sort_n_log2_n_charge": 192,
+            "norm_entries": 64,
+            "vector_entries": 232,
+            "defect_dot_entries": 8,
+            "complex_additions": 336,
+            "scalar_products": 112,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 192,
+            "complex_additions": 372,
+            "scalar_products": 128,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2760
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 2,
+          "linear": -0.007804592181887291,
+          "linear_error": 0.4452935836689272,
+          "radius": 0.5760200143221942,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 64,
+            "sort_n_log2_n_charge": 192,
+            "norm_entries": 56,
+            "vector_entries": 232,
+            "defect_dot_entries": 8,
+            "complex_additions": 336,
+            "scalar_products": 112,
+            "complex_products": 56
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 192,
+            "complex_additions": 372,
+            "scalar_products": 128,
+            "complex_products": 64,
+            "event_coordinate_checks": 4
+          },
+          "total_if_attempted": 2752
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "walsh",
+      "p": null,
+      "cells": 32,
+      "seed": 282549,
+      "strength": 0.002,
+      "layers": 8,
+      "kept": 28,
+      "kernel_error": 8.355534721610419e-17,
+      "trajectory_error": 2.4042481495925873e-16,
+      "exact_mass": 9.249943916842386e-06,
+      "baseline_mass": 1.460926144557921e-05,
+      "quadratic_bound": 5.466021506977048e-05,
+      "setup_work": {
+        "norm_entries": 32,
+        "phase_entries_constructed": 256
+      },
+      "direct_work": {
+        "vector_entries": 768,
+        "complex_additions": 2480,
+        "scalar_products": 512,
+        "complex_products": 256,
+        "event_coordinate_checks": 16
+      },
+      "forward_candidate_work": {
+        "vector_entries": 768,
+        "complex_additions": 2560,
+        "scalar_products": 512,
+        "complex_products": 256,
+        "projection_entries": 256
+      },
+      "certificate_work": {
+        "norm_entries": 64,
+        "event_coordinate_checks": 32,
+        "centered_event_entries": 32
+      },
+      "direct_total": 4320,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -6.12493767887029e-06,
+          "linear_error": 0.0,
+          "radius": 5.466021506977048e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 32,
+            "defect_dot_entries": 32,
+            "vector_entries": 672,
+            "complex_additions": 2240,
+            "scalar_products": 448,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 768,
+            "complex_additions": 2480,
+            "scalar_products": 512,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 12448
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -6.124937678870289e-06,
+          "linear_error": 0.0,
+          "radius": 5.466021506977048e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 32,
+            "defect_dot_entries": 32,
+            "vector_entries": 672,
+            "complex_additions": 2116,
+            "scalar_products": 432,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 768,
+            "complex_additions": 2480,
+            "scalar_products": 512,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 12308
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 0.00018785014300624678,
+          "radius": 0.00024251035807601725,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 256,
+            "sort_n_log2_n_charge": 1280,
+            "norm_entries": 280,
+            "vector_entries": 928,
+            "defect_dot_entries": 32,
+            "complex_additions": 2240,
+            "scalar_products": 448,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 768,
+            "complex_additions": 2480,
+            "scalar_products": 512,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 14488
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 8,
+          "linear": -2.87103809956052e-06,
+          "linear_error": 0.00010784153760822594,
+          "radius": 0.0001625017526779964,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 256,
+            "sort_n_log2_n_charge": 1280,
+            "norm_entries": 224,
+            "vector_entries": 928,
+            "defect_dot_entries": 32,
+            "complex_additions": 2240,
+            "scalar_products": 448,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 768,
+            "complex_additions": 2480,
+            "scalar_products": 512,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 14432
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "walsh",
+      "p": null,
+      "cells": 32,
+      "seed": 282549,
+      "strength": 0.11,
+      "layers": 8,
+      "kept": 28,
+      "kernel_error": 8.355534721610419e-17,
+      "trajectory_error": 4.85722573273506e-16,
+      "exact_mass": 0.027472891243584662,
+      "baseline_mass": 0.04314149819975403,
+      "quadratic_bound": 0.1590042698456219,
+      "setup_work": {
+        "norm_entries": 32,
+        "phase_entries_constructed": 256
+      },
+      "direct_work": {
+        "vector_entries": 768,
+        "complex_additions": 2480,
+        "scalar_products": 512,
+        "complex_products": 256,
+        "event_coordinate_checks": 16
+      },
+      "forward_candidate_work": {
+        "vector_entries": 768,
+        "complex_additions": 2560,
+        "scalar_products": 512,
+        "complex_products": 256,
+        "projection_entries": 256
+      },
+      "certificate_work": {
+        "norm_entries": 64,
+        "event_coordinate_checks": 32,
+        "centered_event_entries": 32
+      },
+      "direct_total": 4320,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -0.017951049395960334,
+          "linear_error": 0.0,
+          "radius": 0.1590042698456219,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 32,
+            "defect_dot_entries": 32,
+            "vector_entries": 672,
+            "complex_additions": 2240,
+            "scalar_products": 448,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 768,
+            "complex_additions": 2480,
+            "scalar_products": 512,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 12448
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -0.017951049395960334,
+          "linear_error": 0.0,
+          "radius": 0.1590042698456219,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 32,
+            "defect_dot_entries": 32,
+            "vector_entries": 672,
+            "complex_additions": 2116,
+            "scalar_products": 432,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 768,
+            "complex_additions": 2480,
+            "scalar_products": 512,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 12308
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 0.5165680646442203,
+          "radius": 0.6755723344898422,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 256,
+            "sort_n_log2_n_charge": 1280,
+            "norm_entries": 280,
+            "vector_entries": 928,
+            "defect_dot_entries": 32,
+            "complex_additions": 2240,
+            "scalar_products": 448,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 768,
+            "complex_additions": 2480,
+            "scalar_products": 512,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 14488
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 8,
+          "linear": -0.008168161843174548,
+          "linear_error": 0.3139634275112686,
+          "radius": 0.4729676973568905,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 256,
+            "sort_n_log2_n_charge": 1280,
+            "norm_entries": 224,
+            "vector_entries": 928,
+            "defect_dot_entries": 32,
+            "complex_additions": 2240,
+            "scalar_products": 448,
+            "complex_products": 224
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 768,
+            "complex_additions": 2480,
+            "scalar_products": 512,
+            "complex_products": 256,
+            "event_coordinate_checks": 16
+          },
+          "total_if_attempted": 14432
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "walsh",
+      "p": null,
+      "cells": 64,
+      "seed": 282581,
+      "strength": 0.002,
+      "layers": 8,
+      "kept": 56,
+      "kernel_error": 8.886119947416683e-17,
+      "trajectory_error": 3.694962423008219e-16,
+      "exact_mass": 1.2281195656352544e-05,
+      "baseline_mass": 1.7449015958043516e-05,
+      "quadratic_bound": 5.649552835804197e-05,
+      "setup_work": {
+        "norm_entries": 64,
+        "phase_entries_constructed": 512
+      },
+      "direct_work": {
+        "vector_entries": 1536,
+        "complex_additions": 5952,
+        "scalar_products": 1024,
+        "complex_products": 512,
+        "event_coordinate_checks": 32
+      },
+      "forward_candidate_work": {
+        "vector_entries": 1536,
+        "complex_additions": 6144,
+        "scalar_products": 1024,
+        "complex_products": 512,
+        "projection_entries": 512
+      },
+      "certificate_work": {
+        "norm_entries": 128,
+        "event_coordinate_checks": 64,
+        "centered_event_entries": 64
+      },
+      "direct_total": 9632,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -6.124770297698425e-06,
+          "linear_error": 0.0,
+          "radius": 5.649552835804197e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 64,
+            "defect_dot_entries": 64,
+            "vector_entries": 1344,
+            "complex_additions": 5376,
+            "scalar_products": 896,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 1536,
+            "complex_additions": 5952,
+            "scalar_products": 1024,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 27808
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -6.124770297698425e-06,
+          "linear_error": 0.0,
+          "radius": 5.649552835804197e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 64,
+            "defect_dot_entries": 64,
+            "vector_entries": 1344,
+            "complex_additions": 5072,
+            "scalar_products": 864,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 1536,
+            "complex_additions": 5952,
+            "scalar_products": 1024,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 27472
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 0.0001919517436886257,
+          "radius": 0.0002484472720466677,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 512,
+            "sort_n_log2_n_charge": 3072,
+            "norm_entries": 568,
+            "vector_entries": 1856,
+            "defect_dot_entries": 64,
+            "complex_additions": 5376,
+            "scalar_products": 896,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 1536,
+            "complex_additions": 5952,
+            "scalar_products": 1024,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 32408
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 16,
+          "linear": -4.737164100228784e-06,
+          "linear_error": 7.177177681303061e-05,
+          "radius": 0.00012826730517107257,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 512,
+            "sort_n_log2_n_charge": 3072,
+            "norm_entries": 448,
+            "vector_entries": 1856,
+            "defect_dot_entries": 64,
+            "complex_additions": 5376,
+            "scalar_products": 896,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 1536,
+            "complex_additions": 5952,
+            "scalar_products": 1024,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 32288
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "walsh",
+      "p": null,
+      "cells": 64,
+      "seed": 282581,
+      "strength": 0.11,
+      "layers": 8,
+      "kept": 56,
+      "kernel_error": 8.886119947416683e-17,
+      "trajectory_error": 2.6177230159926155e-16,
+      "exact_mass": 0.03665633143309328,
+      "baseline_mass": 0.05096112113260658,
+      "quadratic_bound": 0.1645835841479815,
+      "setup_work": {
+        "norm_entries": 64,
+        "phase_entries_constructed": 512
+      },
+      "direct_work": {
+        "vector_entries": 1536,
+        "complex_additions": 5952,
+        "scalar_products": 1024,
+        "complex_products": 512,
+        "event_coordinate_checks": 32
+      },
+      "forward_candidate_work": {
+        "vector_entries": 1536,
+        "complex_additions": 6144,
+        "scalar_products": 1024,
+        "complex_products": 512,
+        "projection_entries": 512
+      },
+      "certificate_work": {
+        "norm_entries": 128,
+        "event_coordinate_checks": 64,
+        "centered_event_entries": 64
+      },
+      "direct_total": 9632,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -0.016516258761679444,
+          "linear_error": 0.0,
+          "radius": 0.1645835841479815,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 64,
+            "defect_dot_entries": 64,
+            "vector_entries": 1344,
+            "complex_additions": 5376,
+            "scalar_products": 896,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 1536,
+            "complex_additions": 5952,
+            "scalar_products": 1024,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 27808
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -0.016516258761679444,
+          "linear_error": 0.0,
+          "radius": 0.1645835841479815,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 64,
+            "defect_dot_entries": 64,
+            "vector_entries": 1344,
+            "complex_additions": 5072,
+            "scalar_products": 864,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 1536,
+            "complex_additions": 5952,
+            "scalar_products": 1024,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 27472
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 0.5267046415378632,
+          "radius": 0.6912882256858447,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 512,
+            "sort_n_log2_n_charge": 3072,
+            "norm_entries": 568,
+            "vector_entries": 1856,
+            "defect_dot_entries": 64,
+            "complex_additions": 5376,
+            "scalar_products": 896,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 1536,
+            "complex_additions": 5952,
+            "scalar_products": 1024,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 32408
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 16,
+          "linear": -0.013246399854060757,
+          "linear_error": 0.2256284776077954,
+          "radius": 0.3902120617557769,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 512,
+            "sort_n_log2_n_charge": 3072,
+            "norm_entries": 448,
+            "vector_entries": 1856,
+            "defect_dot_entries": 64,
+            "complex_additions": 5376,
+            "scalar_products": 896,
+            "complex_products": 448
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 1536,
+            "complex_additions": 5952,
+            "scalar_products": 1024,
+            "complex_products": 512,
+            "event_coordinate_checks": 32
+          },
+          "total_if_attempted": 32288
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "walsh",
+      "p": null,
+      "cells": 128,
+      "seed": 282645,
+      "strength": 0.002,
+      "layers": 8,
+      "kept": 112,
+      "kernel_error": 1.389512421408389e-16,
+      "trajectory_error": 8.108056364252773e-16,
+      "exact_mass": 5.921813963833286e-06,
+      "baseline_mass": 1.118544843509986e-05,
+      "quadratic_bound": 5.5872269086885074e-05,
+      "setup_work": {
+        "norm_entries": 128,
+        "phase_entries_constructed": 1024
+      },
+      "direct_work": {
+        "vector_entries": 3072,
+        "complex_additions": 13888,
+        "scalar_products": 2048,
+        "complex_products": 1024,
+        "event_coordinate_checks": 64
+      },
+      "forward_candidate_work": {
+        "vector_entries": 3072,
+        "complex_additions": 14336,
+        "scalar_products": 2048,
+        "complex_products": 1024,
+        "projection_entries": 1024
+      },
+      "certificate_work": {
+        "norm_entries": 256,
+        "event_coordinate_checks": 128,
+        "centered_event_entries": 128
+      },
+      "direct_total": 21248,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -6.124957439329889e-06,
+          "linear_error": 0.0,
+          "radius": 5.5872269086885074e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 128,
+            "defect_dot_entries": 128,
+            "vector_entries": 2688,
+            "complex_additions": 12544,
+            "scalar_products": 1792,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 3072,
+            "complex_additions": 13888,
+            "scalar_products": 2048,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 61440
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -6.124957439329889e-06,
+          "linear_error": 0.0,
+          "radius": 5.5872269086885074e-05,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 128,
+            "defect_dot_entries": 128,
+            "vector_entries": 2688,
+            "complex_additions": 11824,
+            "scalar_products": 1728,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 3072,
+            "complex_additions": 13888,
+            "scalar_products": 2048,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 60656
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 0.0001884438211413326,
+          "radius": 0.0002443160902282177,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 1024,
+            "sort_n_log2_n_charge": 7168,
+            "norm_entries": 1144,
+            "vector_entries": 3712,
+            "defect_dot_entries": 128,
+            "complex_additions": 12544,
+            "scalar_products": 1792,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 3072,
+            "complex_additions": 13888,
+            "scalar_products": 2048,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 71672
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 32,
+          "linear": -4.605615631879955e-06,
+          "linear_error": 7.199880028220036e-05,
+          "radius": 0.00012787106936908542,
+          "passes": true,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 1024,
+            "sort_n_log2_n_charge": 7168,
+            "norm_entries": 896,
+            "vector_entries": 3712,
+            "defect_dot_entries": 128,
+            "complex_additions": 12544,
+            "scalar_products": 1792,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 3072,
+            "complex_additions": 13888,
+            "scalar_products": 2048,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 71424
+        }
+      ],
+      "selector": "direct"
+    },
+    {
+      "family": "walsh",
+      "p": null,
+      "cells": 128,
+      "seed": 282645,
+      "strength": 0.11,
+      "layers": 8,
+      "kept": 112,
+      "kernel_error": 1.389512421408389e-16,
+      "trajectory_error": 2.15039374833849e-15,
+      "exact_mass": 0.017363160382073282,
+      "baseline_mass": 0.03291052062311206,
+      "quadratic_bound": 0.1627577632120696,
+      "setup_work": {
+        "norm_entries": 128,
+        "phase_entries_constructed": 1024
+      },
+      "direct_work": {
+        "vector_entries": 3072,
+        "complex_additions": 13888,
+        "scalar_products": 2048,
+        "complex_products": 1024,
+        "event_coordinate_checks": 64
+      },
+      "forward_candidate_work": {
+        "vector_entries": 3072,
+        "complex_additions": 14336,
+        "scalar_products": 2048,
+        "complex_products": 1024,
+        "projection_entries": 1024
+      },
+      "certificate_work": {
+        "norm_entries": 256,
+        "event_coordinate_checks": 128,
+        "centered_event_entries": 128
+      },
+      "direct_total": 21248,
+      "options": [
+        {
+          "variant": "full",
+          "adjoint_cap": null,
+          "linear": -0.01807943478586433,
+          "linear_error": 0.0,
+          "radius": 0.1627577632120696,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 128,
+            "defect_dot_entries": 128,
+            "vector_entries": 2688,
+            "complex_additions": 12544,
+            "scalar_products": 1792,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 3072,
+            "complex_additions": 13888,
+            "scalar_products": 2048,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 61440
+        },
+        {
+          "variant": "tail_only_final",
+          "adjoint_cap": null,
+          "linear": -0.01807943478586433,
+          "linear_error": 0.0,
+          "radius": 0.1627577632120696,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "norm_entries": 128,
+            "defect_dot_entries": 128,
+            "vector_entries": 2688,
+            "complex_additions": 11824,
+            "scalar_products": 1728,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 3072,
+            "complex_additions": 13888,
+            "scalar_products": 2048,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 60656
+        },
+        {
+          "variant": "cap_one",
+          "adjoint_cap": 1,
+          "linear": 0.0,
+          "linear_error": 0.5179945526095318,
+          "radius": 0.6807523158216013,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 1024,
+            "sort_n_log2_n_charge": 7168,
+            "norm_entries": 1144,
+            "vector_entries": 3712,
+            "defect_dot_entries": 128,
+            "complex_additions": 12544,
+            "scalar_products": 1792,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 3072,
+            "complex_additions": 13888,
+            "scalar_products": 2048,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 71672
+        },
+        {
+          "variant": "cap_quarter",
+          "adjoint_cap": 32,
+          "linear": -0.01260735641660149,
+          "linear_error": 0.22690403417755625,
+          "radius": 0.38966179738962586,
+          "passes": false,
+          "cheaper_than_direct": false,
+          "adjoint_work": {
+            "ranked_entries": 1024,
+            "sort_n_log2_n_charge": 7168,
+            "norm_entries": 896,
+            "vector_entries": 3712,
+            "defect_dot_entries": 128,
+            "complex_additions": 12544,
+            "scalar_products": 1792,
+            "complex_products": 896
+          },
+          "fallback_work_if_attempted": {
+            "vector_entries": 3072,
+            "complex_additions": 13888,
+            "scalar_products": 2048,
+            "complex_products": 1024,
+            "event_coordinate_checks": 64
+          },
+          "total_if_attempted": 71424
+        }
+      ],
+      "selector": "direct"
+    }
+  ]
+}

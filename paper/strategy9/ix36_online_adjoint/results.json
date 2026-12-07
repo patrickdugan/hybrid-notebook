@@ -1,0 +1,840 @@
+{
+  "schema": "ix36-online-adjoint-admission-v1",
+  "scope": "Trace-driven online replay of IX35 synthetic integer contractions; no new hardware or measured runtime.",
+  "parentSchema": "ix35-cached-adjoint-v1",
+  "qpu_seconds": 0,
+  "exactSmall": {
+    "sequences": 607500,
+    "prefixes": 2430000,
+    "partialWorst": 2.0833333333333335,
+    "eagerWorst": 1.6,
+    "partialExcessWorst": 2.875,
+    "eagerExcessWorst": 1.8823529411764706,
+    "witness": {
+      "c": [
+        1,
+        3,
+        5
+      ],
+      "B": 8,
+      "seq": [
+        {
+          "S": [
+            1
+          ],
+          "F": 3,
+          "G": 2
+        },
+        {
+          "S": [
+            1
+          ],
+          "F": 3,
+          "G": 2
+        },
+        {
+          "S": [
+            1,
+            2
+          ],
+          "F": 7,
+          "G": 2
+        },
+        {
+          "S": [
+            2
+          ],
+          "F": 3,
+          "G": 2
+        }
+      ],
+      "online": 31,
+      "opt": 16,
+      "baseline": 8
+    }
+  },
+  "checks": 21738,
+  "originalStreams": 54,
+  "derivedStreams": 36,
+  "onlineRuns": 270,
+  "columns": {
+    "events": [
+      "source",
+      "nonzero",
+      "quoteF",
+      "quoteG",
+      "actualF",
+      "actualG",
+      "eager_arm",
+      "eager_full_purchase",
+      "eager_new_coordinate_count",
+      "eager_purchase_cost",
+      "eager_quoted_service",
+      "eager_control_count",
+      "eager_credit",
+      "partial_arm",
+      "partial_full_purchase",
+      "partial_new_coordinate_count",
+      "partial_purchase_cost",
+      "partial_quoted_service",
+      "partial_control_count",
+      "partial_credit"
+    ],
+    "arm": {
+      "0": "forward",
+      "1": "full_cache",
+      "2": "partial_cache"
+    },
+    "prefix_model": [
+      "baseline",
+      "forward",
+      "full",
+      "all_needed_lazy",
+      "eager_paid",
+      "partial_paid"
+    ],
+    "prefix_fixed": [
+      "forward",
+      "global",
+      "tight",
+      "lazy"
+    ],
+    "prefix_actual": [
+      "eager",
+      "partial"
+    ],
+    "prefix_purchases": [
+      "eager_full_query",
+      "partial_full_query",
+      "partial_coordinate_count"
+    ]
+  },
+  "stats": [
+    {
+      "kind": "frozen",
+      "H": 1,
+      "q": 1,
+      "batches": 54,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.384880180060903,
+        "worstRatio": 1.8461538461538463,
+        "aggregateRelativeToForward": 1.0001738060746066,
+        "aggregateCost": 2370870,
+        "forwardCost": 2370458
+      },
+      "partial": {
+        "wins": 30,
+        "medianRatio": 1.2317073170731707,
+        "worstRatio": 2.190909090909091,
+        "aggregateRelativeToForward": 1.5125701446724642,
+        "aggregateCost": 3585484,
+        "forwardCost": 2370458
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 1,
+      "q": 2,
+      "batches": 54,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.9547583487272204,
+        "worstRatio": 2.6222222222222222,
+        "aggregateRelativeToForward": 1.0045052860775858,
+        "aggregateCost": 4724108,
+        "forwardCost": 4702920
+      },
+      "partial": {
+        "wins": 40,
+        "medianRatio": 1.2323232323232323,
+        "worstRatio": 2.951908978303782,
+        "aggregateRelativeToForward": 1.0930219948457554,
+        "aggregateCost": 5140395,
+        "forwardCost": 4702920
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 1,
+      "q": 4,
+      "batches": 54,
+      "eager": {
+        "wins": 14,
+        "medianRatio": 2,
+        "worstRatio": 4.556390977443609,
+        "aggregateRelativeToForward": 0.6449443283016161,
+        "aggregateCost": 6041694,
+        "forwardCost": 9367776
+      },
+      "partial": {
+        "wins": 47,
+        "medianRatio": 1.191358024691358,
+        "worstRatio": 2.917530205959496,
+        "aggregateRelativeToForward": 0.6127090357412475,
+        "aggregateCost": 5739721,
+        "forwardCost": 9367776
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 1,
+      "q": 8,
+      "batches": 54,
+      "eager": {
+        "wins": 22,
+        "medianRatio": 2.0551589876703438,
+        "worstRatio": 9.778465861781848,
+        "aggregateRelativeToForward": 0.48655407784690674,
+        "aggregateCost": 9097304,
+        "forwardCost": 18697416
+      },
+      "partial": {
+        "wins": 47,
+        "medianRatio": 1.1598173515981736,
+        "worstRatio": 2.852282733298998,
+        "aggregateRelativeToForward": 0.402272057272513,
+        "aggregateCost": 7521448,
+        "forwardCost": 18697416
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 1,
+      "q": 12,
+      "batches": 48,
+      "eager": {
+        "wins": 30,
+        "medianRatio": 1.821561338289963,
+        "worstRatio": 10.917674731182796,
+        "aggregateRelativeToForward": 0.3677154829853334,
+        "aggregateCost": 3460894,
+        "forwardCost": 9411880
+      },
+      "partial": {
+        "wins": 43,
+        "medianRatio": 1.1623376623376624,
+        "worstRatio": 2.700857070252039,
+        "aggregateRelativeToForward": 0.26713047765164877,
+        "aggregateCost": 2514200,
+        "forwardCost": 9411880
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 1,
+      "q": 16,
+      "batches": 48,
+      "eager": {
+        "wins": 34,
+        "medianRatio": 1.7371663244353184,
+        "worstRatio": 16.372177162849873,
+        "aggregateRelativeToForward": 0.31956547320833756,
+        "aggregateCost": 4008288,
+        "forwardCost": 12542932
+      },
+      "partial": {
+        "wins": 43,
+        "medianRatio": 1.2030744336569579,
+        "worstRatio": 2.6240184400917594,
+        "aggregateRelativeToForward": 0.21554234687710974,
+        "aggregateCost": 2703533,
+        "forwardCost": 12542932
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 4,
+      "q": 1,
+      "batches": 54,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.046875,
+        "worstRatio": 1.7843137254901962,
+        "aggregateRelativeToForward": 1.0001600289166679,
+        "aggregateCost": 2512448,
+        "forwardCost": 2512046
+      },
+      "partial": {
+        "wins": 20,
+        "medianRatio": 1.419871794871795,
+        "worstRatio": 1.9730983505878223,
+        "aggregateRelativeToForward": 1.9362507692932374,
+        "aggregateCost": 4863951,
+        "forwardCost": 2512046
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 4,
+      "q": 2,
+      "batches": 54,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.3461538461538463,
+        "worstRatio": 2.496732026143791,
+        "aggregateRelativeToForward": 1.0002585064464167,
+        "aggregateCost": 4987625,
+        "forwardCost": 4986336
+      },
+      "partial": {
+        "wins": 22,
+        "medianRatio": 1.4222222222222223,
+        "worstRatio": 1.980967358789372,
+        "aggregateRelativeToForward": 1.9272913016692015,
+        "aggregateCost": 9610122,
+        "forwardCost": 4986336
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 4,
+      "q": 4,
+      "batches": 54,
+      "eager": {
+        "wins": 3,
+        "medianRatio": 1.6434386855200276,
+        "worstRatio": 3.528169014084507,
+        "aggregateRelativeToForward": 1.1281297044967087,
+        "aggregateCost": 11207567,
+        "forwardCost": 9934644
+      },
+      "partial": {
+        "wins": 29,
+        "medianRatio": 1.3860759493670887,
+        "worstRatio": 2.702019233270046,
+        "aggregateRelativeToForward": 1.5972349889940696,
+        "aggregateCost": 15867961,
+        "forwardCost": 9934644
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 4,
+      "q": 8,
+      "batches": 54,
+      "eager": {
+        "wins": 16,
+        "medianRatio": 1.6924197976606867,
+        "worstRatio": 7.760135135135135,
+        "aggregateRelativeToForward": 0.7221579960881394,
+        "aggregateCost": 14321095,
+        "forwardCost": 19830972
+      },
+      "partial": {
+        "wins": 42,
+        "medianRatio": 1.3370165745856353,
+        "worstRatio": 2.6632429375659226,
+        "aggregateRelativeToForward": 0.9438816715590138,
+        "aggregateCost": 18718091,
+        "forwardCost": 19830972
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 4,
+      "q": 12,
+      "batches": 48,
+      "eager": {
+        "wins": 20,
+        "medianRatio": 1.6498993963782695,
+        "worstRatio": 11.562745098039215,
+        "aggregateRelativeToForward": 0.5757878344467714,
+        "aggregateCost": 5891445,
+        "forwardCost": 10231972
+      },
+      "partial": {
+        "wins": 38,
+        "medianRatio": 1.2299019607843138,
+        "worstRatio": 2.5706109473913994,
+        "aggregateRelativeToForward": 0.6677579844823657,
+        "aggregateCost": 6832481,
+        "forwardCost": 10231972
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 4,
+      "q": 16,
+      "batches": 48,
+      "eager": {
+        "wins": 28,
+        "medianRatio": 1.6619397759103642,
+        "worstRatio": 12.284953298307064,
+        "aggregateRelativeToForward": 0.6240313891940331,
+        "aggregateCost": 8509629,
+        "forwardCost": 13636540
+      },
+      "partial": {
+        "wins": 39,
+        "medianRatio": 1.1947381671701913,
+        "worstRatio": 2.895616860626212,
+        "aggregateRelativeToForward": 0.5940051508667155,
+        "aggregateCost": 8100175,
+        "forwardCost": 13636540
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 16,
+      "q": 1,
+      "batches": 54,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.0031948881789137,
+        "worstRatio": 1.7459935897435896,
+        "aggregateRelativeToForward": 1.0001208420743517,
+        "aggregateCost": 3078770,
+        "forwardCost": 3078398
+      },
+      "partial": {
+        "wins": 10,
+        "medianRatio": 1.3775,
+        "worstRatio": 1.9509486031101195,
+        "aggregateRelativeToForward": 1.865293246682203,
+        "aggregateCost": 5742115,
+        "forwardCost": 3078398
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 16,
+      "q": 2,
+      "batches": 54,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.0627765486725664,
+        "worstRatio": 2.579520697167756,
+        "aggregateRelativeToForward": 1.000326797385621,
+        "aggregateCost": 6122000,
+        "forwardCost": 6120000
+      },
+      "partial": {
+        "wins": 13,
+        "medianRatio": 1.3570261437908497,
+        "worstRatio": 1.9702868852459017,
+        "aggregateRelativeToForward": 1.8570691176470588,
+        "aggregateCost": 11365263,
+        "forwardCost": 6120000
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 16,
+      "q": 4,
+      "batches": 54,
+      "eager": {
+        "wins": 2,
+        "medianRatio": 1.1056547619047619,
+        "worstRatio": 3.8830409356725144,
+        "aggregateRelativeToForward": 0.9999839372122016,
+        "aggregateCost": 12201920,
+        "forwardCost": 12202116
+      },
+      "partial": {
+        "wins": 19,
+        "medianRatio": 1.269041769041769,
+        "worstRatio": 2.136904761904762,
+        "aggregateRelativeToForward": 1.8328702988891434,
+        "aggregateCost": 22364896,
+        "forwardCost": 12202116
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 16,
+      "q": 8,
+      "batches": 54,
+      "eager": {
+        "wins": 3,
+        "medianRatio": 1.2628398791540785,
+        "worstRatio": 5.617525162818236,
+        "aggregateRelativeToForward": 1.0012012216113508,
+        "aggregateCost": 24394464,
+        "forwardCost": 24365196
+      },
+      "partial": {
+        "wins": 23,
+        "medianRatio": 1.233160621761658,
+        "worstRatio": 2.4596165458937196,
+        "aggregateRelativeToForward": 1.7976031877601149,
+        "aggregateCost": 43798954,
+        "forwardCost": 24365196
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 16,
+      "q": 12,
+      "batches": 48,
+      "eager": {
+        "wins": 8,
+        "medianRatio": 1.6176010371959944,
+        "worstRatio": 8.805211558307533,
+        "aggregateRelativeToForward": 1.305058265259755,
+        "aggregateCost": 17634391,
+        "forwardCost": 13512340
+      },
+      "partial": {
+        "wins": 25,
+        "medianRatio": 1.138064381270903,
+        "worstRatio": 2.8392116912569176,
+        "aggregateRelativeToForward": 1.5710128667573493,
+        "aggregateCost": 21228060,
+        "forwardCost": 13512340
+      }
+    },
+    {
+      "kind": "frozen",
+      "H": 16,
+      "q": 16,
+      "batches": 48,
+      "eager": {
+        "wins": 11,
+        "medianRatio": 1.7385232419037853,
+        "worstRatio": 16.819181478619267,
+        "aggregateRelativeToForward": 1.155379565300529,
+        "aggregateCost": 20809509,
+        "forwardCost": 18010972
+      },
+      "partial": {
+        "wins": 26,
+        "medianRatio": 1.1423611111111112,
+        "worstRatio": 2.792825368351298,
+        "aggregateRelativeToForward": 1.2661862446957333,
+        "aggregateCost": 22805245,
+        "forwardCost": 18010972
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 1,
+      "q": 1,
+      "batches": 36,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.1340996168582376,
+        "worstRatio": 1.8461538461538463,
+        "aggregateRelativeToForward": 1.0001307880418737,
+        "aggregateCost": 2049385,
+        "forwardCost": 2049117
+      },
+      "partial": {
+        "wins": 15,
+        "medianRatio": 1.2317073170731707,
+        "worstRatio": 2.190909090909091,
+        "aggregateRelativeToForward": 1.602199874384918,
+        "aggregateCost": 3283095,
+        "forwardCost": 2049117
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 1,
+      "q": 2,
+      "batches": 36,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.9697590087231314,
+        "worstRatio": 2.6222222222222222,
+        "aggregateRelativeToForward": 1.0051315468348176,
+        "aggregateCost": 4093746,
+        "forwardCost": 4072846
+      },
+      "partial": {
+        "wins": 25,
+        "medianRatio": 1.1939890710382515,
+        "worstRatio": 2.951908978303782,
+        "aggregateRelativeToForward": 1.1197899454091806,
+        "aggregateCost": 4560732,
+        "forwardCost": 4072846
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 1,
+      "q": 4,
+      "batches": 36,
+      "eager": {
+        "wins": 14,
+        "medianRatio": 1.9526819882186008,
+        "worstRatio": 4.556390977443609,
+        "aggregateRelativeToForward": 0.589885364292987,
+        "aggregateCost": 4790065,
+        "forwardCost": 8120332
+      },
+      "partial": {
+        "wins": 31,
+        "medianRatio": 1.1633986928104576,
+        "worstRatio": 2.917530205959496,
+        "aggregateRelativeToForward": 0.5732543940321652,
+        "aggregateCost": 4655016,
+        "forwardCost": 8120332
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 1,
+      "q": 8,
+      "batches": 36,
+      "eager": {
+        "wins": 18,
+        "medianRatio": 1.9265108879570367,
+        "worstRatio": 3.5089179548156957,
+        "aggregateRelativeToForward": 0.5929388014729741,
+        "aggregateCost": 6279063,
+        "forwardCost": 10589732
+      },
+      "partial": {
+        "wins": 35,
+        "medianRatio": 1.2615156017830609,
+        "worstRatio": 2.9054664934798584,
+        "aggregateRelativeToForward": 0.5378908550282481,
+        "aggregateCost": 5696120,
+        "forwardCost": 10589732
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 1,
+      "q": 12,
+      "batches": 36,
+      "eager": {
+        "wins": 34,
+        "medianRatio": 1.5078125,
+        "worstRatio": 1.9407826578011023,
+        "aggregateRelativeToForward": 0.3726010961646653,
+        "aggregateCost": 6961971,
+        "forwardCost": 18684784
+      },
+      "partial": {
+        "wins": 34,
+        "medianRatio": 1.2894736842105263,
+        "worstRatio": 2.8935537835749283,
+        "aggregateRelativeToForward": 0.4051258499964463,
+        "aggregateCost": 7569689,
+        "forwardCost": 18684784
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 4,
+      "q": 1,
+      "batches": 36,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.0082644628099173,
+        "worstRatio": 1.7843137254901962,
+        "aggregateRelativeToForward": 1.000122642455274,
+        "aggregateCost": 2144708,
+        "forwardCost": 2144445
+      },
+      "partial": {
+        "wins": 10,
+        "medianRatio": 1.6179245283018868,
+        "worstRatio": 1.9730983505878223,
+        "aggregateRelativeToForward": 1.9467456614648546,
+        "aggregateCost": 4174689,
+        "forwardCost": 2144445
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 4,
+      "q": 2,
+      "batches": 36,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.1337973704563031,
+        "worstRatio": 2.496732026143791,
+        "aggregateRelativeToForward": 1.0002371296754538,
+        "aggregateCost": 4264501,
+        "forwardCost": 4263490
+      },
+      "partial": {
+        "wins": 12,
+        "medianRatio": 1.427710843373494,
+        "worstRatio": 1.980967358789372,
+        "aggregateRelativeToForward": 1.933903445299508,
+        "aggregateCost": 8245178,
+        "forwardCost": 4263490
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 4,
+      "q": 4,
+      "batches": 36,
+      "eager": {
+        "wins": 3,
+        "medianRatio": 1.6544034164215307,
+        "worstRatio": 3.528169014084507,
+        "aggregateRelativeToForward": 1.1496604440621938,
+        "aggregateCost": 9774059,
+        "forwardCost": 8501692
+      },
+      "partial": {
+        "wins": 18,
+        "medianRatio": 1.4193548387096775,
+        "worstRatio": 2.702019233270046,
+        "aggregateRelativeToForward": 1.546981824323911,
+        "aggregateCost": 13151963,
+        "forwardCost": 8501692
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 4,
+      "q": 8,
+      "batches": 36,
+      "eager": {
+        "wins": 12,
+        "medianRatio": 1.6108174770965469,
+        "worstRatio": 4.470550161812298,
+        "aggregateRelativeToForward": 0.9915610367176415,
+        "aggregateCost": 11246083,
+        "forwardCost": 11341796
+      },
+      "partial": {
+        "wins": 21,
+        "medianRatio": 1.399092970521542,
+        "worstRatio": 2.6968825763960016,
+        "aggregateRelativeToForward": 1.395354845035125,
+        "aggregateCost": 15825830,
+        "forwardCost": 11341796
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 4,
+      "q": 12,
+      "batches": 36,
+      "eager": {
+        "wins": 28,
+        "medianRatio": 1.527474832214765,
+        "worstRatio": 1.9170044872775482,
+        "aggregateRelativeToForward": 0.86772473423848,
+        "aggregateCost": 17197020,
+        "forwardCost": 19818520
+      },
+      "partial": {
+        "wins": 23,
+        "medianRatio": 1.3695231958762886,
+        "worstRatio": 2.847173346129983,
+        "aggregateRelativeToForward": 1.2118423575524309,
+        "aggregateCost": 24016922,
+        "forwardCost": 19818520
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 16,
+      "q": 1,
+      "batches": 36,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.0025773195876289,
+        "worstRatio": 1.7459935897435896,
+        "aggregateRelativeToForward": 1.00009818838471,
+        "aggregateCost": 2526005,
+        "forwardCost": 2525757
+      },
+      "partial": {
+        "wins": 5,
+        "medianRatio": 1.5560567010309279,
+        "worstRatio": 1.9509486031101195,
+        "aggregateRelativeToForward": 1.8830239805333608,
+        "aggregateCost": 4756061,
+        "forwardCost": 2525757
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 16,
+      "q": 2,
+      "batches": 36,
+      "eager": {
+        "wins": 0,
+        "medianRatio": 1.0377155172413792,
+        "worstRatio": 2.579520697167756,
+        "aggregateRelativeToForward": 1.0003485827683123,
+        "aggregateCost": 5027818,
+        "forwardCost": 5026066
+      },
+      "partial": {
+        "wins": 8,
+        "medianRatio": 1.4351464435146444,
+        "worstRatio": 1.9702868852459017,
+        "aggregateRelativeToForward": 1.872004864241735,
+        "aggregateCost": 9408820,
+        "forwardCost": 5026066
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 16,
+      "q": 4,
+      "batches": 36,
+      "eager": {
+        "wins": 2,
+        "medianRatio": 1.1056547619047619,
+        "worstRatio": 3.8830409356725144,
+        "aggregateRelativeToForward": 0.9999309872454057,
+        "aggregateCost": 10026440,
+        "forwardCost": 10027132
+      },
+      "partial": {
+        "wins": 12,
+        "medianRatio": 1.393939393939394,
+        "worstRatio": 2.136904761904762,
+        "aggregateRelativeToForward": 1.8422197892677588,
+        "aggregateCost": 18472181,
+        "forwardCost": 10027132
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 16,
+      "q": 8,
+      "batches": 36,
+      "eager": {
+        "wins": 3,
+        "medianRatio": 1.1761363636363635,
+        "worstRatio": 2.8193473193473193,
+        "aggregateRelativeToForward": 1.002121664785605,
+        "aggregateCost": 14380498,
+        "forwardCost": 14350052
+      },
+      "partial": {
+        "wins": 11,
+        "medianRatio": 1.3061234683004794,
+        "worstRatio": 2.204042654782747,
+        "aggregateRelativeToForward": 1.7733561522982635,
+        "aggregateCost": 25447753,
+        "forwardCost": 14350052
+      }
+    },
+    {
+      "kind": "derived_shift",
+      "H": 16,
+      "q": 12,
+      "batches": 36,
+      "eager": {
+        "wins": 8,
+        "medianRatio": 1.252388535031847,
+        "worstRatio": 1.8384526959756864,
+        "aggregateRelativeToForward": 1.0533943343747731,
+        "aggregateCost": 25653801,
+        "forwardCost": 24353464
+      },
+      "partial": {
+        "wins": 8,
+        "medianRatio": 1.3848175910765452,
+        "worstRatio": 1.9607605063815146,
+        "aggregateRelativeToForward": 1.8087081164305825,
+        "aggregateCost": 44048308,
+        "forwardCost": 24353464
+      }
+    }
+  ]
+}

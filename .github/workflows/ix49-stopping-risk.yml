@@ -1,0 +1,49 @@
+name: Hybrid notebook stopping-risk replay
+on:
+  pull_request:
+    paths:
+      - 'paper/strategy9/ix49_stopping_risk/**'
+      - 'paper/strategy9/ix48_lifetime_admission/**'
+      - 'provenance/**'
+      - 'paper/strategy9/**'
+      - '.github/workflows/ix49-stopping-risk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 provenance/verify_notebook_tree_import.py
+      - run: |
+          node paper/strategy9/ix49_stopping_risk/frontier.js > /tmp/ix49-audit.json
+          cmp /tmp/ix49-audit.json paper/strategy9/ix49_stopping_risk/audit.json
+          node paper/strategy9/ix49_stopping_risk/replay.js > /tmp/ix49-replay.json
+          cmp /tmp/ix49-replay.json paper/strategy9/ix49_stopping_risk/replay.json
+      - run: |
+          node paper/strategy9/ix50_interval_admission/interval.js > /tmp/ix50-audit.json
+          cmp /tmp/ix50-audit.json paper/strategy9/ix50_interval_admission/audit.json
+          node paper/strategy9/ix50_interval_admission/interval.js replay > /tmp/ix50-replay.json
+          cmp /tmp/ix50-replay.json paper/strategy9/ix50_interval_admission/replay.json
+      - run: |
+          node paper/strategy9/ix51_decision_probes/decision.js > /tmp/ix51-audit.json
+          cmp /tmp/ix51-audit.json paper/strategy9/ix51_decision_probes/audit.json
+          node paper/strategy9/ix51_decision_probes/decision.js replay > /tmp/ix51-replay.json
+          cmp /tmp/ix51-replay.json paper/strategy9/ix51_decision_probes/replay.json
+      - run: |
+          node paper/strategy9/ix52_information_notebook/notebook.js > /tmp/ix52-audit.json
+          cmp /tmp/ix52-audit.json paper/strategy9/ix52_information_notebook/audit.json
+          node paper/strategy9/ix52_information_notebook/notebook.js replay > /tmp/ix52-replay.json
+          cmp /tmp/ix52-replay.json paper/strategy9/ix52_information_notebook/replay.json
+      - run: |
+          node paper/strategy9/ix53_feature_transfer/feature.js > /tmp/ix53-audit.json
+          cmp /tmp/ix53-audit.json paper/strategy9/ix53_feature_transfer/audit.json
+          node paper/strategy9/ix53_feature_transfer/feature.js structural > /tmp/ix53-structural.json
+          cmp /tmp/ix53-structural.json paper/strategy9/ix53_feature_transfer/structural.json
+          node paper/strategy9/ix53_feature_transfer/feature.js latent > /tmp/ix53-latent.json
+          cmp /tmp/ix53-latent.json paper/strategy9/ix53_feature_transfer/latent.json

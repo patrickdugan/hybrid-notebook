@@ -1,0 +1,45 @@
+{
+  "pinned_preparation": "fe6aba47297413270d0f931c2fa3a2240dc8c785",
+  "parent_pull_request": 123,
+  "first_parent_hosted_smoke": {
+    "run": 47735341018,
+    "result": "syntax error before spawning a worker"
+  },
+  "qpu_seconds": 0,
+  "paid_inference_calls": 0,
+  "operating_system": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.12.10",
+  "phase_receipt_last_write_utc": {
+    "test": "2026-12-07T03:07:42.421160+00:00",
+    "smoke": "2026-12-07T03:07:43.047236+00:00",
+    "calibrate": "2026-12-07T03:07:50.881923+00:00",
+    "confirm": "2026-12-07T03:10:04.431129+00:00"
+  },
+  "worker_schedule": "Sequential; once per scheduled row; 25 s timeout per worker",
+  "quote_freeze": "Calibration quotes hashed and marked read-only before confirmation; SHA-256 rechecked afterward.",
+  "archive_encoding": "Raw JSONL losslessly gzipped. Text line endings normalized. Manifest quote paths made relative.",
+  "receipt_sha256": {
+    "analysis.json": "c571d784a85e2b1af5f184f02b0a4a65419a27263127903629724c995d7a1055",
+    "calibrate-supervisor.json": "8855336312f239865ea623fecc5f4b44257de2c897a2ab11a502ae7c659b7360",
+    "calibrate.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "calibration/quotes.json": "aa4f423c29ed8465f5737f31660ed4aecbc73a68e4a77ae2029bffe1dca1da13",
+    "calibration/raw.jsonl.gz": "21cf004c2e7aa48a28d0ca68cf542e3458c52b883ad33d36a702afc1c15f5dfd",
+    "confirm-supervisor.json": "c1e3d6f5bdccbb565d78309ca61a9376b622cb4129c57c2e43ebfa7205044081",
+    "confirm.log": "1d0da767ab09b90515ba0ff3801d44e911a8d480cb3a91711ee2c74811dcade4",
+    "confirmation/manifest.json": "f81805c6790fb6329ade16a43fb7059cfed07c7a1d5dd454d642fe9c7e8a87df",
+    "confirmation/raw.jsonl.gz": "b67a266ec9488e57d872550db83b3491dbae2a9c3bbd878f8ea4bf14c398a279",
+    "confirmation/summary.json": "d7f51de5f6010bd073a6cdb624590bd73f30771eb1a025aed5af788b1ccd9f18",
+    "quotes.sha256": "0badef5c369a0b59601e7bb5cf02505e919b95250d78355133f14e425bb5af7f",
+    "smoke/calibration/quotes.json": "e871e424eca964c9f9e44a50578f593b91553d683b4217fa4f55568d9f2c41b4",
+    "smoke/calibration/raw.jsonl.gz": "49a7184757a99a4bfbb503a654e55dea7c2e7d1125303c1fe6683a88bbba646a",
+    "smoke/confirmation/manifest.json": "16884d76854a4f8f7d45fbb4431560d019bfcb5570e85330500f1f07296282a7",
+    "smoke/confirmation/raw.jsonl.gz": "fcd2b2af5cac37705a996c7603320d79ee2ad6bc5fdfcab673be038d9e086c62",
+    "smoke/confirmation/summary.json": "30d660053e381f442e7737e48ea841c92fb995ef18235d9ae4f580c8757ab299",
+    "smoke-supervisor.json": "030657f635b8cbeb5059e22fd447c8911468b5c754b8d152bf8e786925fe6c55",
+    "smoke.log": "20a18dcd064431d16f64cdf3b2fac61966911dc3dc31af85f0b59fffcf05a533",
+    "supervisor-probe.json": "96f66915297b6da531235611af1a490472177962ed5da747b1fa58bf78aff1cb",
+    "supervisor-probe.log": "4409d3bfa08b82f385bd424eeda65fc63b756129f0e89e82df77f1fecafccc14",
+    "test-supervisor.json": "f19b89db962f4bb9f631f05edb8ee0b6a24b9a5260f73232c1ade8347a5245c6",
+    "test.log": "1a185a8320b9dfe15f75e7046b21fb5952d05fcbaeef2260b4db2d8bc0e5c03b"
+  }
+}

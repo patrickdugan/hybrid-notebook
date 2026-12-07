@@ -1,0 +1,108 @@
+name: Strategy IX-40a generic adjoint pilot
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'paper/strategy9/ix40a_fused_adjoint_pilot/**'
+      - '.github/workflows/strategy-ix40a-fused-adjoint-pilot.yml'
+permissions:
+  contents: read
+jobs:
+  exact-pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay deterministic integer checks
+        run: |
+          set -euo pipefail
+          p=paper/strategy9/ix40a_fused_adjoint_pilot
+          node "$p/pilot.mjs" > "$RUNNER_TEMP/ix40a.json"
+          diff -u "$p/receipt.json" "$RUNNER_TEMP/ix40a.json"
+
+      - name: Verify and replay native generic integer pilot
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=paper/strategy9/ix40a_fused_adjoint_pilot/stage_b
+          out="$RUNNER_TEMP/ix40a-b"
+          mkdir -p "$out"
+          python - "$p" <<'PY'
+          import hashlib,json,pathlib,sys
+          p=pathlib.Path(sys.argv[1])
+          r=json.loads((p/'receipt.json').read_text())
+          for file,key in [('native.cpp','source_sha256'),('timings.csv','timings_sha256')]:
+              assert hashlib.sha256((p/file).read_bytes()).hexdigest()==r[key]
+          PY
+          g++ -std=c++17 -O3 -DNDEBUG -Wall -Wextra "$p/native.cpp" -o "$out/native"
+          cpu=$(python -c 'import os;print(min(os.sched_getaffinity(0)))')
+          g++ --version > "$out/compiler.txt"
+          lscpu > "$out/cpu.txt"
+          ulimit -v 6291456
+          /usr/bin/time -v -o "$out/time.txt" timeout 90 taskset -c "$cpu" "$out/native" > "$out/timings.csv" 2> "$out/checks.txt"
+          cat "$out/checks.txt"
+          grep -Fx 'cases=62 queries=208 timed_centers=1872' "$out/checks.txt"
+          python - "$out/timings.csv" "$p/timings.csv" <<'PY'
+          import csv,sys
+          a,b=[list(csv.DictReader(open(x))) for x in sys.argv[1:]]
+          assert len(a)==len(b)==62
+          keys=['L','shape','geometry','horizon','queries']
+          assert [[r[k] for k in keys] for r in a]==[[r[k] for k in keys] for r in b]
+          assert sum(int(r['queries']) for r in a)==208
+          assert all(int(r[k])>0 for r in a for k in ['direct_ns','forward_ns','fused_ns'])
+          PY
+          rm "$out/native"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ix40a-stage-b-native-replay
+          path: ${{ runner.temp }}/ix40a-b/
+
+  integrated-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install native headers
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libboost-dev
+      - name: Replay native integrated selective fusion
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=paper/strategy9/ix40a_fused_adjoint_pilot/stage_c
+          out="$RUNNER_TEMP/ix40a-c"
+          mkdir -p "$out"
+          python "$p/prepare.py"
+          g++ -O3 -DNDEBUG -std=c++17 "$p/pipeline.cpp" -o "$out/native"
+          g++ --version > "$out/compiler.txt"
+          lscpu > "$out/cpu.txt"
+          cpu=$(python -c 'import os;print(min(os.sched_getaffinity(0)))')
+          ulimit -v 6291456
+          python "$p/gen.py" cal > "$out/cal.txt"
+          /usr/bin/time -v -o "$out/cal.time" timeout 240 taskset -c "$cpu" "$out/native" 3 < "$out/cal.txt" > "$out/cal.tsv"
+          /usr/bin/time -v -o "$out/fit.time" python "$p/report.py" cal "$out/cal.tsv" "$out/policy.json" "$out/cal-report.json"
+          sha256sum "$out/policy.json" > "$out/policy.sha256"
+          chmod a-w "$out/policy.json"
+          python "$p/gen.py" confirm > "$out/confirm.txt"
+          read -r -a rule <<< "$(python -c 'import json,sys;print(*json.load(open(sys.argv[1]))["rule"])' "$out/policy.json")"
+          /usr/bin/time -v -o "$out/confirm.time" timeout 240 taskset -c "$cpu" "$out/native" 3 "${rule[@]}" < "$out/confirm.txt" > "$out/confirm.tsv"
+          sha256sum -c "$out/policy.sha256"
+          python "$p/report.py" confirm "$out/confirm.tsv" "$out/policy.json" "$out/confirm-report.json"
+          cat "$out/cal.time" "$out/fit.time" "$out/confirm.time"
+          sha256sum "$out/cal.txt" "$out/confirm.txt" > "$out/inputs.sha256"
+          rm "$out/native" "$out/cal.txt" "$out/confirm.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ix40a-stage-c-native-receipts
+          path: ${{ runner.temp }}/ix40a-c/

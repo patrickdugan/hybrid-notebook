@@ -1,0 +1,1488 @@
+{
+  "scope": "BINARY64_PARENT_RECONSTRUCTION_AND_ADJOINT_CERTIFICATE",
+  "workloads": 21,
+  "parent_pin": "8c46f21c14267748610cfde2082c9e3074188b59",
+  "max_parent_error": 1.1102230246251565e-16,
+  "max_adjoint_error": 3.764892043955914e-16,
+  "linear_only_target_counts": {
+    "0.05": 9,
+    "0.02": 9,
+    "0.01": 9,
+    "0.005": 9
+  },
+  "truncated_one_coordinate_target005": 9,
+  "direct_selected": 21,
+  "rows": [
+    {
+      "id": "nested_dyadic_5_4",
+      "m": 4,
+      "T": 6,
+      "p": 0.2499999999999999,
+      "parent_abs_error": 0,
+      "baseline": 0.2500000000000001,
+      "S": 0.6487973041897439,
+      "actual_defect_norm": 0.6270423634964569,
+      "linear": -1.6046192152785466e-17,
+      "quadratic": 0,
+      "quadratic_bound": 0.10523448548096977,
+      "linear_only_abs_error": 2.0599841277224584e-16,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.10523448548096978,
+      "adjoint_abs_error": 1.8648277366750676e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.2818329866054691,
+          "total_radius": 0.3870674720864389,
+          "certified": []
+        },
+        {
+          "k": 2,
+          "linear": 0,
+          "linear_error_bound": 0.08576085968869869,
+          "total_radius": 0.19099534516966846,
+          "certified": []
+        },
+        {
+          "k": 4,
+          "linear": -1.6046192152785466e-17,
+          "linear_error_bound": 0,
+          "total_radius": 0.10523448548096977,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.31281117229287064,
+        "variance": 9.448650540658812e-35,
+        "rmse_linear": 7.386057432413466e-19,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.1803344100140563,
+        "expected_uncached_suffix_matvecs_per_draw": 2.517681133640647,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 112,
+        "dense_adjoint_upper": 232,
+        "dense_proxy_plus_terminal": 128,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "intersecting_affine_5_4",
+      "m": 4,
+      "T": 6,
+      "p": 0.047902326673803564,
+      "parent_abs_error": 6.245004513516506e-17,
+      "baseline": 0.4717654454124019,
+      "S": 0.6487973041897437,
+      "actual_defect_norm": 0.6270423634964565,
+      "linear": -0.5092292298854473,
+      "quadratic": 0.08536611114684978,
+      "quadratic_bound": 0.2104689709619394,
+      "linear_only_abs_error": 0.08536611114684894,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.7196982008473867,
+      "adjoint_abs_error": 0,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": -0.29302812564449354,
+          "linear_error_bound": 0.5731604716608121,
+          "total_radius": 0.7836294426227515,
+          "certified": []
+        },
+        {
+          "k": 2,
+          "linear": -0.5412786390472124,
+          "linear_error_bound": 0.3204070710465253,
+          "total_radius": 0.5308760420084647,
+          "certified": []
+        },
+        {
+          "k": 4,
+          "linear": -0.5092292298854473,
+          "linear_error_bound": 0,
+          "total_radius": 0.2104689709619394,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.6256223445857407,
+        "variance": 0.004209813210898805,
+        "rmse_linear": 0.00626457671731671,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.36066882002811235,
+        "expected_uncached_suffix_matvecs_per_draw": 2.517681133640648,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 112,
+        "dense_adjoint_upper": 232,
+        "dense_proxy_plus_terminal": 128,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "alternating_masks_5_4",
+      "m": 4,
+      "T": 6,
+      "p": 0.10553528744837429,
+      "parent_abs_error": 1.1102230246251565e-16,
+      "baseline": 0.4999999999999999,
+      "S": 0.6487973041897437,
+      "actual_defect_norm": 0.6270423634964565,
+      "linear": -0.4854783959930435,
+      "quadratic": 0.09101368344141858,
+      "quadratic_bound": 0.2104689709619394,
+      "linear_only_abs_error": 0.09101368344141786,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.6959473669549829,
+      "adjoint_abs_error": 5.551115123125783e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": -0.2979182623021446,
+          "linear_error_bound": 0.5636659732109377,
+          "total_radius": 0.7741349441728771,
+          "certified": []
+        },
+        {
+          "k": 2,
+          "linear": -0.5062813001207398,
+          "linear_error_bound": 0.17152171937739716,
+          "total_radius": 0.3819906903393365,
+          "certified": []
+        },
+        {
+          "k": 4,
+          "linear": -0.48547839599304343,
+          "linear_error_bound": 0,
+          "total_radius": 0.2104689709619394,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.6256223445857407,
+        "variance": 0.003012005214677066,
+        "rmse_linear": 0.005395877160430388,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.36066882002811235,
+        "expected_uncached_suffix_matvecs_per_draw": 2.517681133640648,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 112,
+        "dense_adjoint_upper": 232,
+        "dense_proxy_plus_terminal": 128,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "weak_breaking_5_4",
+      "m": 4,
+      "T": 6,
+      "p": 0.24999999999999978,
+      "parent_abs_error": 0,
+      "baseline": 0.24999999999999994,
+      "S": 0.008999971312552583,
+      "actual_defect_norm": 0.008851363440381486,
+      "linear": 3.282252670610414e-21,
+      "quadratic": -3.3881317890172014e-21,
+      "quadratic_bound": 0.000020249870906692366,
+      "linear_only_abs_error": 1.665367359464441e-16,
+      "linear_only_targets": [
+        0.05,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "proxy_only_bound": 0.00002024987090669237,
+      "adjoint_abs_error": 5.757462936988771e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.0031938811962022454,
+          "total_radius": 0.0032141310671089376,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 2,
+          "linear": 0,
+          "linear_error_bound": 0.000016874822813384184,
+          "total_radius": 0.00003712469372007655,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 4,
+          "linear": 3.282252670610414e-21,
+          "linear_error_bound": 0,
+          "total_radius": 0.000020249870906692366,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        }
+      ],
+      "importance": {
+        "range": 0.0044999552814642355,
+        "variance": 1.0279876310966932e-41,
+        "rmse_linear": 2.7872652329796256e-22,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.001100602275084331,
+        "expected_uncached_suffix_matvecs_per_draw": 2.500003281251231,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 112,
+        "dense_adjoint_upper": 232,
+        "dense_proxy_plus_terminal": 128,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "coherent_defects_5_4",
+      "m": 4,
+      "T": 12,
+      "p": 0.1236504853677166,
+      "parent_abs_error": 0,
+      "baseline": 0.012367544273057113,
+      "S": 0.7704612337659819,
+      "actual_defect_norm": 0.75121090457003,
+      "linear": 0.12871191151317354,
+      "quadratic": -0.017428970418514107,
+      "quadratic_bound": 0.14840262818404973,
+      "linear_only_abs_error": 0.01742897041851406,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.27711453969722327,
+      "adjoint_abs_error": 5.551115123125783e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.36021775201767997,
+          "total_radius": 0.5086203802017297,
+          "certified": []
+        },
+        {
+          "k": 2,
+          "linear": 0,
+          "linear_error_bound": 0.13384378195143587,
+          "total_radius": 0.28224641013548557,
+          "certified": []
+        },
+        {
+          "k": 4,
+          "linear": 0.12871191151317354,
+          "linear_error_bound": 0,
+          "total_radius": 0.14840262818404973,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.37558104835951545,
+        "variance": 0.006053850927365382,
+        "rmse_linear": 0.007331802559001541,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.2385723883659177,
+        "expected_uncached_suffix_matvecs_per_draw": 5.525191432928022,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 208,
+        "dense_adjoint_upper": 448,
+        "dense_proxy_plus_terminal": 224,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "nested_dyadic_6_8",
+      "m": 8,
+      "T": 6,
+      "p": 0.24999999999999983,
+      "parent_abs_error": 0,
+      "baseline": 0.25000000000000006,
+      "S": 0.6487973041897439,
+      "actual_defect_norm": 0.6317575046886642,
+      "linear": -2.168404344971009e-19,
+      "quadratic": 0,
+      "quadratic_bound": 0.10523448548096977,
+      "linear_only_abs_error": 2.218277644905342e-16,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.10523448548096977,
+      "adjoint_abs_error": 4.83554168928535e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.31378285163756625,
+          "total_radius": 0.419017337118536,
+          "certified": []
+        },
+        {
+          "k": 4,
+          "linear": 0,
+          "linear_error_bound": 0.08576085968869869,
+          "total_radius": 0.19099534516966846,
+          "certified": []
+        },
+        {
+          "k": 8,
+          "linear": -2.168404344971009e-19,
+          "linear_error_bound": 0,
+          "total_radius": 0.10523448548096977,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.31281117229287064,
+        "variance": 2.715912257068575e-35,
+        "rmse_linear": 4.700177071205174e-19,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.1803344100140563,
+        "expected_uncached_suffix_matvecs_per_draw": 2.5176811336406475,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 448,
+        "dense_adjoint_upper": 880,
+        "dense_proxy_plus_terminal": 512,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "intersecting_affine_6_8",
+      "m": 8,
+      "T": 6,
+      "p": 0.011153730434631238,
+      "parent_abs_error": 3.469446951953614e-18,
+      "baseline": 0.04545306358630214,
+      "S": 0.6487973041897439,
+      "actual_defect_norm": 0.6317575046886643,
+      "linear": 0.16080778970789775,
+      "quadratic": -0.19510712285956852,
+      "quadratic_bound": 0.21046897096193953,
+      "linear_only_abs_error": 0.19510712285956866,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.3712767606698373,
+      "adjoint_abs_error": 8.326672684688674e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.6318566699004549,
+          "total_radius": 0.8423256408623944,
+          "certified": []
+        },
+        {
+          "k": 4,
+          "linear": 0,
+          "linear_error_bound": 0.17152171937739738,
+          "total_radius": 0.3819906903393369,
+          "certified": []
+        },
+        {
+          "k": 8,
+          "linear": 0.16080778970789777,
+          "linear_error_bound": 0,
+          "total_radius": 0.21046897096193953,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.6256223445857412,
+        "variance": 0.011398724749187215,
+        "rmse_linear": 0.009644527487127753,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.3606688200281126,
+        "expected_uncached_suffix_matvecs_per_draw": 2.517681133640648,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 448,
+        "dense_adjoint_upper": 880,
+        "dense_proxy_plus_terminal": 512,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "alternating_masks_6_8",
+      "m": 8,
+      "T": 6,
+      "p": 0.051003743676076255,
+      "parent_abs_error": 1.3877787807814457e-17,
+      "baseline": 0.4999999999999999,
+      "S": 0.6487973041897439,
+      "actual_defect_norm": 0.6317575046886643,
+      "linear": -0.5506024620781793,
+      "quadratic": 0.10160620575425587,
+      "quadratic_bound": 0.21046897096193953,
+      "linear_only_abs_error": 0.10160620575425566,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.7610714330401188,
+      "adjoint_abs_error": 0,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": -0.1482439940177893,
+          "linear_error_bound": 0.6329600272844738,
+          "total_radius": 0.8434289982464133,
+          "certified": []
+        },
+        {
+          "k": 4,
+          "linear": -0.5740189689720485,
+          "linear_error_bound": 0.1715217193773974,
+          "total_radius": 0.38199069033933697,
+          "certified": []
+        },
+        {
+          "k": 8,
+          "linear": -0.5506024620781793,
+          "linear_error_bound": 0,
+          "total_radius": 0.21046897096193953,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.6256223445857413,
+        "variance": 0.002226546341615232,
+        "rmse_linear": 0.004354571619450706,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.3606688200281126,
+        "expected_uncached_suffix_matvecs_per_draw": 2.517681133640648,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 448,
+        "dense_adjoint_upper": 880,
+        "dense_proxy_plus_terminal": 512,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "weak_breaking_6_8",
+      "m": 8,
+      "T": 6,
+      "p": 0.2499999999999999,
+      "parent_abs_error": 2.7755575615628914e-17,
+      "baseline": 0.25000000000000006,
+      "S": 0.008999971312552583,
+      "actual_defect_norm": 0.008918677416742469,
+      "linear": -1.641126335305207e-21,
+      "quadratic": 2.541098841762901e-21,
+      "quadratic_bound": 0.000020249870906692366,
+      "linear_only_abs_error": 1.6653181256743818e-16,
+      "linear_only_targets": [
+        0.05,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "proxy_only_bound": 0.000020249870906692366,
+      "adjoint_abs_error": 6.781292836158725e-18,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.0039055130010486735,
+          "total_radius": 0.003925762871955366,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 4,
+          "linear": 0,
+          "linear_error_bound": 0.000016874822813384184,
+          "total_radius": 0.00003712469372007655,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 8,
+          "linear": -1.641126335305207e-21,
+          "linear_error_bound": 0,
+          "total_radius": 0.000020249870906692366,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        }
+      ],
+      "importance": {
+        "range": 0.004499955281464235,
+        "variance": 7.538969752847523e-43,
+        "rmse_linear": 7.259833665752829e-23,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.0011006022750843308,
+        "expected_uncached_suffix_matvecs_per_draw": 2.500003281251231,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 448,
+        "dense_adjoint_upper": 880,
+        "dense_proxy_plus_terminal": 512,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "coherent_defects_6_8",
+      "m": 8,
+      "T": 12,
+      "p": 0.12365048536771664,
+      "parent_abs_error": 4.163336342344337e-17,
+      "baseline": 0.012367544273056946,
+      "S": 0.770461233765982,
+      "actual_defect_norm": 0.7512109045700303,
+      "linear": 0.12871191151317363,
+      "quadratic": -0.017428970418514156,
+      "quadratic_bound": 0.14840262818404978,
+      "linear_only_abs_error": 0.017428970418513934,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.27711453969722344,
+      "adjoint_abs_error": 8.326672684688674e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.3921846200350503,
+          "total_radius": 0.5405872482191001,
+          "certified": []
+        },
+        {
+          "k": 4,
+          "linear": 0,
+          "linear_error_bound": 0.13384378195143595,
+          "total_radius": 0.28224641013548574,
+          "certified": []
+        },
+        {
+          "k": 8,
+          "linear": 0.1287119115131736,
+          "linear_error_bound": 0,
+          "total_radius": 0.14840262818404978,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.3755810483595156,
+        "variance": 0.006053850927365389,
+        "rmse_linear": 0.007226591804785063,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.23857238836591782,
+        "expected_uncached_suffix_matvecs_per_draw": 5.525191432928022,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 832,
+        "dense_adjoint_upper": 1696,
+        "dense_proxy_plus_terminal": 896,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "nested_dyadic_7_16",
+      "m": 16,
+      "T": 6,
+      "p": 0.24999999999999986,
+      "parent_abs_error": 2.7755575615628914e-17,
+      "baseline": 0.25000000000000006,
+      "S": 0.6487973041897438,
+      "actual_defect_norm": 0.6345726381385649,
+      "linear": -7.37257477290143e-18,
+      "quadratic": -3.469446951953614e-18,
+      "quadratic_bound": 0.10523448548096974,
+      "linear_only_abs_error": 1.8691645453650096e-16,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.10523448548096975,
+      "adjoint_abs_error": 4.7704895589362195e-18,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.3229291010918923,
+          "total_radius": 0.4281635865728621,
+          "certified": []
+        },
+        {
+          "k": 8,
+          "linear": 0,
+          "linear_error_bound": 0.08576085968869868,
+          "total_radius": 0.19099534516966843,
+          "certified": []
+        },
+        {
+          "k": 16,
+          "linear": -7.37257477290143e-18,
+          "linear_error_bound": 0,
+          "total_radius": 0.10523448548096974,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.31281117229287053,
+        "variance": 3.3797474102671105e-35,
+        "rmse_linear": 5.083915544477803e-19,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.18033441001405626,
+        "expected_uncached_suffix_matvecs_per_draw": 2.517681133640648,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 1792,
+        "dense_adjoint_upper": 3424,
+        "dense_proxy_plus_terminal": 2048,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "intersecting_affine_7_16",
+      "m": 16,
+      "T": 6,
+      "p": 3.75556339155511e-33,
+      "parent_abs_error": 8.666684749742561e-34,
+      "baseline": 0.03508192174829,
+      "S": 0.6487973041897437,
+      "actual_defect_norm": 0.6345726381385647,
+      "linear": 0.16625929478877965,
+      "quadratic": -0.20134121653706885,
+      "quadratic_bound": 0.2104689709619394,
+      "linear_only_abs_error": 0.20134121653706966,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.37672826575071905,
+      "adjoint_abs_error": 1.6653345369377348e-16,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.6556420516206396,
+          "total_radius": 0.866111022582579,
+          "certified": []
+        },
+        {
+          "k": 8,
+          "linear": 0,
+          "linear_error_bound": 0.17152171937739719,
+          "total_radius": 0.3819906903393366,
+          "certified": []
+        },
+        {
+          "k": 16,
+          "linear": 0.16625929478877968,
+          "linear_error_bound": 0,
+          "total_radius": 0.2104689709619394,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.6256223445857406,
+        "variance": 0.012190201832809732,
+        "rmse_linear": 0.009894502427186645,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.3606688200281123,
+        "expected_uncached_suffix_matvecs_per_draw": 2.517681133640648,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 1792,
+        "dense_adjoint_upper": 3424,
+        "dense_proxy_plus_terminal": 2048,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "alternating_masks_7_16",
+      "m": 16,
+      "T": 6,
+      "p": 0.05240768001882298,
+      "parent_abs_error": 2.7755575615628914e-17,
+      "baseline": 0.49999999999999994,
+      "S": 0.6487973041897437,
+      "actual_defect_norm": 0.6345726381385647,
+      "linear": -0.5463400276150974,
+      "quadratic": 0.09874770763392134,
+      "quadratic_bound": 0.2104689709619394,
+      "linear_only_abs_error": 0.09874770763392038,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.7568089985770368,
+      "adjoint_abs_error": 1.1102230246251565e-16,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": -0.07260694061210246,
+          "linear_error_bound": 0.6556420516206397,
+          "total_radius": 0.8661110225825791,
+          "certified": []
+        },
+        {
+          "k": 8,
+          "linear": -0.5694079602567859,
+          "linear_error_bound": 0.1715217193773972,
+          "total_radius": 0.38199069033933664,
+          "certified": []
+        },
+        {
+          "k": 16,
+          "linear": -0.5463400276150974,
+          "linear_error_bound": 0,
+          "total_radius": 0.2104689709619394,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.6256223445857407,
+        "variance": 0.0012166477365329054,
+        "rmse_linear": 0.003100210937147495,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.36066882002811235,
+        "expected_uncached_suffix_matvecs_per_draw": 2.517681133640648,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 1792,
+        "dense_adjoint_upper": 3424,
+        "dense_proxy_plus_terminal": 2048,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "weak_breaking_7_16",
+      "m": 16,
+      "T": 6,
+      "p": 0.24999999999999994,
+      "parent_abs_error": 5.551115123125783e-17,
+      "baseline": 0.24999999999999997,
+      "S": 0.008999971312552583,
+      "actual_defect_norm": 0.008959785835934049,
+      "linear": 4.764560328305439e-22,
+      "quadratic": 1.2705494208814505e-21,
+      "quadratic_bound": 0.000020249870906692366,
+      "linear_only_abs_error": 2.7756052071661744e-17,
+      "linear_only_targets": [
+        0.05,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "proxy_only_bound": 0.000020249870906692366,
+      "adjoint_abs_error": 4.399695592319729e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.0042152888805821,
+          "total_radius": 0.004235538751488792,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 8,
+          "linear": 0,
+          "linear_error_bound": 0.000016874822813384184,
+          "total_radius": 0.00003712469372007655,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 16,
+          "linear": 4.764560328305439e-22,
+          "linear_error_bound": 0,
+          "total_radius": 0.000020249870906692366,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        }
+      ],
+      "importance": {
+        "range": 0.0044999552814642355,
+        "variance": 2.5475533154473438e-42,
+        "rmse_linear": 1.5451201522965366e-22,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.001100602275084331,
+        "expected_uncached_suffix_matvecs_per_draw": 2.500003281251231,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 1792,
+        "dense_adjoint_upper": 3424,
+        "dense_proxy_plus_terminal": 2048,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "coherent_defects_7_16",
+      "m": 16,
+      "T": 12,
+      "p": 0.1236504853677166,
+      "parent_abs_error": 0,
+      "baseline": 0.012367544273057113,
+      "S": 0.7704612337659819,
+      "actual_defect_norm": 0.75121090457003,
+      "linear": 0.12871191151317352,
+      "quadratic": -0.017428970418514104,
+      "quadratic_bound": 0.14840262818404973,
+      "linear_only_abs_error": 0.01742897041851403,
+      "linear_only_targets": [],
+      "proxy_only_bound": 0.2771145396972232,
+      "adjoint_abs_error": 2.7755575615628914e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.39864482390042755,
+          "total_radius": 0.5470474520844772,
+          "certified": []
+        },
+        {
+          "k": 8,
+          "linear": 0,
+          "linear_error_bound": 0.13384378195143587,
+          "total_radius": 0.28224641013548557,
+          "certified": []
+        },
+        {
+          "k": 16,
+          "linear": 0.12871191151317354,
+          "linear_error_bound": 0,
+          "total_radius": 0.14840262818404973,
+          "certified": []
+        }
+      ],
+      "importance": {
+        "range": 0.37558104835951545,
+        "variance": 0.006053850927365389,
+        "rmse_linear": 0.006776289311057879,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.2385723883659177,
+        "expected_uncached_suffix_matvecs_per_draw": 5.525191432928022,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 3328,
+        "dense_adjoint_upper": 6592,
+        "dense_proxy_plus_terminal": 3584,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "valuation_2_4",
+      "m": 4,
+      "T": 6,
+      "p": 0.0001647144537550548,
+      "parent_abs_error": 0,
+      "baseline": 0.0005074783761536581,
+      "S": 0.04445011849203343,
+      "actual_defect_norm": 0.010494223197503398,
+      "linear": -0.00039751103762234775,
+      "quadratic": 0.00005474711522347344,
+      "quadratic_bound": 0.0009879065169779062,
+      "linear_only_abs_error": 0.0000547471152237444,
+      "linear_only_targets": [
+        0.05,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "proxy_only_bound": 0.001385417554600254,
+      "adjoint_abs_error": 3.3610267347050637e-18,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.0013108455021080964,
+          "total_radius": 0.0022987520190860026,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 2,
+          "linear": -0.00028181445424259446,
+          "linear_error_bound": 0.0009187787092553243,
+          "total_radius": 0.0019066852262332305,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 4,
+          "linear": -0.00039751103762234775,
+          "linear_error_bound": 0,
+          "total_radius": 0.0009879065169779062,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        }
+      ],
+      "importance": {
+        "range": 0.044430021663771586,
+        "variance": 2.7400611529470626e-7,
+        "rmse_linear": 0.000045444592922134026,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.011654697122617326,
+        "expected_uncached_suffix_matvecs_per_draw": 1.0687325825196294,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 112,
+        "dense_adjoint_upper": 232,
+        "dense_proxy_plus_terminal": 128,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "valuation_2_8",
+      "m": 8,
+      "T": 6,
+      "p": 0.00005465692212048773,
+      "parent_abs_error": 4.0657581468206416e-20,
+      "baseline": 0.00007600817305511567,
+      "S": 0.011127289048642713,
+      "actual_defect_norm": 0.0026572134087931116,
+      "linear": -0.000024876696905543328,
+      "quadratic": 0.000003525445970489044,
+      "quadratic_bound": 0.00006190828078602203,
+      "linear_only_abs_error": 0.0000035254459709153867,
+      "linear_only_targets": [
+        0.05,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "proxy_only_bound": 0.00008678497769156536,
+      "adjoint_abs_error": 8.642107754246175e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.00047969520106800874,
+          "total_radius": 0.0005416034818540307,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 4,
+          "linear": 0,
+          "linear_error_bound": 0.00011149987551524991,
+          "total_radius": 0.00017340815630127195,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 8,
+          "linear": -0.000024876696905543328,
+          "linear_error_bound": 0,
+          "total_radius": 0.00006190828078602203,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        }
+      ],
+      "importance": {
+        "range": 0.01112697321461886,
+        "variance": 1.0763353501281995e-9,
+        "rmse_linear": 0.0000033942999660849667,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.0027332797748872155,
+        "expected_uncached_suffix_matvecs_per_draw": 1.066034595137327,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 448,
+        "dense_adjoint_upper": 880,
+        "dense_proxy_plus_terminal": 512,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "valuation_2_16",
+      "m": 16,
+      "T": 6,
+      "p": 0.000002793113209853278,
+      "parent_abs_error": 2.964615315390051e-21,
+      "baseline": 0.000002877199905567411,
+      "S": 0.0006930152311127157,
+      "actual_defect_norm": 0.0001619542373730726,
+      "linear": -9.720007164479941e-8,
+      "quadratic": 1.3113375424878135e-8,
+      "quadratic_bound": 2.401350552771054e-7,
+      "linear_only_abs_error": 1.3113375930666483e-8,
+      "linear_only_targets": [
+        0.05,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "proxy_only_bound": 3.373351269219048e-7,
+      "adjoint_abs_error": 4.9948632927079633e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.000024704211116012536,
+          "total_radius": 0.000024944346171289642,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 8,
+          "linear": 0,
+          "linear_error_bound": 0.0000018021342311436772,
+          "total_radius": 0.0000020422692864207828,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 16,
+          "linear": -9.720007164479941e-8,
+          "linear_error_bound": 0,
+          "total_radius": 2.401350552771054e-7,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        }
+      ],
+      "importance": {
+        "range": 0.0006930151551314982,
+        "variance": 1.631312972765852e-14,
+        "rmse_linear": 1.13546567101582e-8,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.00016661969710599916,
+        "expected_uncached_suffix_matvecs_per_draw": 1.0718057651340587,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 1792,
+        "dense_adjoint_upper": 3424,
+        "dense_proxy_plus_terminal": 2048,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "valuation_3_4",
+      "m": 4,
+      "T": 6,
+      "p": 0.00010132188163657367,
+      "parent_abs_error": 1.7618285302889447e-19,
+      "baseline": 0.00023661817816261513,
+      "S": 0.027932883925537232,
+      "actual_defect_norm": 0.006587323551902142,
+      "linear": -0.00015691842601919608,
+      "quadratic": 0.000021622129493444648,
+      "quadratic_bound": 0.00039012300219876816,
+      "linear_only_abs_error": 0.00002162212949315462,
+      "linear_only_targets": [
+        0.05,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "proxy_only_bound": 0.0005470414282179642,
+      "adjoint_abs_error": 3.764892043955914e-16,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.0007591302238361795,
+          "total_radius": 0.0011492532260349477,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 2,
+          "linear": 0,
+          "linear_error_bound": 0.0003907100183051652,
+          "total_radius": 0.0007808330205039334,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 4,
+          "linear": -0.00015691842601919608,
+          "linear_error_bound": 0,
+          "total_radius": 0.00039012300219876816,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        }
+      ],
+      "importance": {
+        "range": 0.027927898189134364,
+        "variance": 4.268197012689492e-8,
+        "rmse_linear": 0.00001624400757545492,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.007095072288370786,
+        "expected_uncached_suffix_matvecs_per_draw": 1.0689659195973413,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 112,
+        "dense_adjoint_upper": 232,
+        "dense_proxy_plus_terminal": 128,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "valuation_3_8",
+      "m": 8,
+      "T": 6,
+      "p": 0.000014089665858295864,
+      "parent_abs_error": 4.2351647362715017e-20,
+      "baseline": 0.00001575250969514325,
+      "S": 0.0031099446926486645,
+      "actual_defect_norm": 0.00074567716781087,
+      "linear": -0.00000194075947832262,
+      "quadratic": 2.779156412972414e-7,
+      "quadratic_bound": 0.000004835877995666798,
+      "linear_only_abs_error": 2.77915641475234e-7,
+      "linear_only_targets": [
+        0.05,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "proxy_only_bound": 0.000006776637473989419,
+      "adjoint_abs_error": 3.0530455550834e-17,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.00012544141020499574,
+          "total_radius": 0.00013027728820066254,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 4,
+          "linear": 0,
+          "linear_error_bound": 0.000015441062909714422,
+          "total_radius": 0.00002027694090538122,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 8,
+          "linear": -0.00000194075947832262,
+          "linear_error_bound": 0,
+          "total_radius": 0.000004835877995666798,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        }
+      ],
+      "importance": {
+        "range": 0.003109937792348541,
+        "variance": 6.55785909608353e-12,
+        "rmse_linear": 2.3763665987881982e-7,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.0007514719133905325,
+        "expected_uncached_suffix_matvecs_per_draw": 1.0650342038993081,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 448,
+        "dense_adjoint_upper": 880,
+        "dense_proxy_plus_terminal": 512,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    },
+    {
+      "id": "valuation_3_16",
+      "m": 16,
+      "T": 6,
+      "p": 1.4208546102204834e-7,
+      "parent_abs_error": 1.0587911840678754e-22,
+      "baseline": 1.4234157794257074e-7,
+      "S": 0.0000381971685059684,
+      "actual_defect_norm": 0.000008887075751427766,
+      "linear": -2.95606895275821e-10,
+      "quadratic": 3.9489865650086734e-11,
+      "quadratic_bound": 7.295118409366722e-10,
+      "linear_only_abs_error": 3.9489974753425346e-11,
+      "linear_only_targets": [
+        0.05,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "proxy_only_bound": 1.025118736212493e-9,
+      "adjoint_abs_error": 1.0227486143600916e-16,
+      "truncation": [
+        {
+          "k": 1,
+          "linear": 0,
+          "linear_error_bound": 0.0000011376467780479376,
+          "total_radius": 0.0000011383762898888743,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 8,
+          "linear": 0,
+          "linear_error_bound": 2.1795277771006e-8,
+          "total_radius": 2.2524789611942672e-8,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        },
+        {
+          "k": 16,
+          "linear": -2.95606895275821e-10,
+          "linear_error_bound": 0,
+          "total_radius": 7.295118409366722e-10,
+          "certified": [
+            0.05,
+            0.02,
+            0.01,
+            0.005
+          ]
+        }
+      ],
+      "importance": {
+        "range": 0.00003819716849325682,
+        "variance": 1.5059189006815537e-19,
+        "rmse_linear": 3.4006156841299156e-11,
+        "coverage_count": 128,
+        "reps": 128,
+        "samples": 128,
+        "full_acceptance_radius": 0.000009171132378831368,
+        "expected_uncached_suffix_matvecs_per_draw": 1.073098183381292,
+        "diagnostic_reuses_exact_terms": true
+      },
+      "cost_model": {
+        "dense_direct": 1792,
+        "dense_adjoint_upper": 3424,
+        "dense_proxy_plus_terminal": 2048,
+        "coordinate_truncation_still_dense": true,
+        "selector": "direct_exact",
+        "candidate_and_fallback_accounted_separately": true
+      }
+    }
+  ],
+  "repeated": {
+    "id": "repeated_projection_512",
+    "m": 2,
+    "T": 512,
+    "p": 1.0000000000000195,
+    "parent_abs_error": 1.9539925233402755e-14,
+    "baseline": 0.0024037784299895115,
+    "S": 1.5689066005895689,
+    "actual_defect_norm": 1.4125128116728853,
+    "linear": 0.9951924431400219,
+    "quadratic": 0.0024037784299995035,
+    "quadratic_bound": 1.2307339606867584,
+    "linear_only_abs_error": 0.0024037784300081633,
+    "linear_only_targets": [],
+    "proxy_only_bound": 2.2259264038267803,
+    "adjoint_abs_error": 1.1102230246251565e-15,
+    "truncation": [
+      {
+        "k": 1,
+        "linear": 0,
+        "linear_error_bound": 1.22636012602797,
+        "total_radius": 2.4570940867147284,
+        "certified": []
+      },
+      {
+        "k": 2,
+        "linear": 0.9951924431400216,
+        "linear_error_bound": 0,
+        "total_radius": 1.2307339606867584,
+        "certified": []
+      }
+    ],
+    "importance": {
+      "range": 1.5651307531265557,
+      "variance": 0.23261496995276532,
+      "rmse_linear": 0.03931799743250574,
+      "coverage_count": 128,
+      "reps": 128,
+      "samples": 128,
+      "full_acceptance_radius": 1.6064916440925443,
+      "expected_uncached_suffix_matvecs_per_draw": 255.60280813832486,
+      "diagnostic_reuses_exact_terms": true
+    },
+    "cost_model": {
+      "dense_direct": 2052,
+      "dense_adjoint_upper": 5124,
+      "dense_proxy_plus_terminal": 2056,
+      "coordinate_truncation_still_dense": true,
+      "selector": "direct_exact",
+      "candidate_and_fallback_accounted_separately": true
+    }
+  }
+}
