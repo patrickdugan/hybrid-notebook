@@ -1,0 +1,71 @@
+{
+  "source_commit": "9200c3bca1824ca8f79ca47e587ae37ded8dbd36",
+  "runner_merge_commit": "77323b56d55935dbb7d6b17c88fee55502bb3118",
+  "run_id": 47794418241,
+  "artifact_id": 16047617946,
+  "artifact_bytes": 6325785,
+  "artifact_sha256": "70dd4275a2ddcef7bcc00ac7b7d44111c9441e89957629a87e34969e3fc02132",
+  "artifact_expires_at": "2027-03-07T09:52:37Z",
+  "summary_sha256": "6c55c8e84840e70442b54f279c25af214a38b7a7b7e6442bd6a1f2e1e7ff4396",
+  "verification_sha256": "2608ca0a697e459a2d5d117b8670e64b75870de189dc00853159d8be130a75f1",
+  "verification": {
+    "aggregate_1p05_gate": false,
+    "ineligible_singleton_builds": 0,
+    "integer_center_checks": 49672,
+    "interval_checks": 98304,
+    "reference_workers": 64,
+    "repeat2_service_to_eager": 1.372594307380245,
+    "repeat2_wall_to_eager": 1.2419156647873495,
+    "timed_workers": 256
+  },
+  "cpu": "AMD EPYC 7763",
+  "address_space_cap": 6442450944,
+  "wall_s": 61.54,
+  "user_s": 56.99,
+  "system_s": 2.13,
+  "max_rss_kib": 571008,
+  "wall_ns": {
+    "batch": 4171623237,
+    "eager": 2162492158,
+    "hit": 3587440976,
+    "repeat2": 2685632886
+  },
+  "service_ns": {
+    "batch": 3381009084,
+    "eager": 1382085391,
+    "hit": 2810792571,
+    "repeat2": 1897042540
+  },
+  "eager_builds": 2568,
+  "repeat2_builds": 1544,
+  "groups": {
+    "full": {
+      "single": {
+        "operators": 512,
+        "eager_ns": 207533094,
+        "repeat2_ns": 140250195
+      },
+      "multi": {
+        "operators": 772,
+        "eager_ns": 323805386,
+        "repeat2_ns": 541811451
+      },
+      "break_even_singleton_fraction": 0.6824289519387204,
+      "observed_singleton_fraction": 0.3987538940809969
+    },
+    "mixed": {
+      "single": {
+        "operators": 512,
+        "eager_ns": 303086712,
+        "repeat2_ns": 263641357
+      },
+      "multi": {
+        "operators": 772,
+        "eager_ns": 547660199,
+        "repeat2_ns": 951339537
+      },
+      "break_even_singleton_fraction": 0.8715848250934373,
+      "observed_singleton_fraction": 0.3987538940809969
+    }
+  }
+}
