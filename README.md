@@ -24,6 +24,8 @@ The original folder names and Git tree identities are preserved under [paper/str
 
 - [IX-53 feature-metric transfer](paper/strategy9/ix53_feature_transfer): sharp Lipschitz envelopes, packing bounds, false-metric witness and charged structural/latent replays.
 
+- [IX-54 decision-sensitive credit compression](paper/strategy9/ix54_credit_compression): dual ledgers, zero-debt decision preservation, observable excess certificate, and matched replays.
+
 ## Reproduction
 
 From the root of a Git checkout:
@@ -40,6 +42,9 @@ From the root of a Git checkout:
     node paper/strategy9/ix53_feature_transfer/feature.js
     node paper/strategy9/ix53_feature_transfer/feature.js structural
     node paper/strategy9/ix53_feature_transfer/feature.js latent
+    node paper/strategy9/ix54_credit_compression/credit.js
+    node paper/strategy9/ix54_credit_compression/credit.js structural
+    node paper/strategy9/ix54_credit_compression/credit.js latent
 
 The new CPU-only CI checks the archival tree identities and regenerates both IX-49 receipts. Historical study READMEs describe their original replay conditions; some require upstream fixtures, other repositories, Lean or Qiskit. Historical hosted pass status does not imply that all historical replays are self-contained here. No live hardware work is scheduled by the new workflow.
 
