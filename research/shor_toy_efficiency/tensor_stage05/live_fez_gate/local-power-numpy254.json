@@ -1,0 +1,67 @@
+{
+  "analyzer_controls": 4,
+  "power": {
+    "contrast_radius": 0.09251294920629989,
+    "scenarios": {
+      "contrast_loss_0p10": {
+        "any_interpretable_discrepancy": 0.9848,
+        "population_x_difference": -0.12213700809631944,
+        "population_y_difference": -2.7755575615628914e-17,
+        "quality_pass": 1.0,
+        "trials": 2500,
+        "x_loss_detection": 0.9844,
+        "y_bias_detection": 0.0048
+      },
+      "contrast_loss_0p15": {
+        "any_interpretable_discrepancy": 1.0,
+        "population_x_difference": -0.1708499727418823,
+        "population_y_difference": -1.3877787807814457e-17,
+        "quality_pass": 1.0,
+        "trials": 2500,
+        "x_loss_detection": 1.0,
+        "y_bias_detection": 0.004
+      },
+      "matched_null": {
+        "any_interpretable_discrepancy": 0.0052,
+        "population_x_difference": 0.0,
+        "population_y_difference": 0.0,
+        "quality_pass": 1.0,
+        "trials": 2500,
+        "x_loss_detection": 0.0,
+        "y_bias_detection": 0.0052
+      },
+      "phase_bias_0p10rad": {
+        "any_interpretable_discrepancy": 0.5144,
+        "population_x_difference": -0.02938362767277669,
+        "population_y_difference": 0.09337308855480349,
+        "quality_pass": 1.0,
+        "trials": 2500,
+        "x_loss_detection": 0.0,
+        "y_bias_detection": 0.5144
+      },
+      "phase_bias_0p15rad": {
+        "any_interpretable_discrepancy": 0.9312,
+        "population_x_difference": -0.03521336520857343,
+        "population_y_difference": 0.13976782970659907,
+        "quality_pass": 1.0,
+        "trials": 2500,
+        "x_loss_detection": 0.0,
+        "y_bias_detection": 0.9312
+      },
+      "prefix_only_0p02": {
+        "any_interpretable_discrepancy": 0.0024,
+        "population_x_difference": -0.024711078805193853,
+        "population_y_difference": 0.0,
+        "quality_pass": 1.0,
+        "trials": 2500,
+        "x_loss_detection": 0.0,
+        "y_bias_detection": 0.0024
+      }
+    },
+    "scope": "independent synthetic shots, illustrative prefix errors, no Fez prediction",
+    "seed": 431251,
+    "total_trials": 15000,
+    "trials_per_scenario": 2500
+  },
+  "status": "passed"
+}

@@ -1,0 +1,1741 @@
+{
+  "artifact_verification": {
+    "id": "TG-SHOR-05",
+    "original_artifact_verified": true,
+    "qpu_submission": false,
+    "recursive_native_signatures": 16
+  },
+  "backend": "ibm_fez",
+  "backend_operational": true,
+  "budget_gate_passed": true,
+  "calibration_last_update": "2026-12-07T22:26:25+08:00",
+  "checked_at_utc": "2026-12-07T14:40:08.870734+00:00",
+  "checked_native_properties": [
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.0091552734375,
+      "instruction": "measure",
+      "physical_qubits": [
+        123
+      ]
+    },
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.010009765625,
+      "instruction": "measure",
+      "physical_qubits": [
+        136
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "physical_qubits": [
+        123
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "physical_qubits": [
+        136
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "physical_qubits": [
+        136
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00022112627339767818,
+      "instruction": "sx",
+      "physical_qubits": [
+        136
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00023998616032262028,
+      "instruction": "x",
+      "physical_qubits": [
+        123
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00022112627339767818,
+      "instruction": "x",
+      "physical_qubits": [
+        136
+      ]
+    }
+  ],
+  "circuits": [
+    {
+      "arm": "static",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [],
+      "depth_top_level": 12,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 0,
+      "mid_circuit_measurements": 2,
+      "name": "static_p0_X",
+      "operations_including_true_bodies": {
+        "measure": 3,
+        "reset": 2,
+        "rz": 7,
+        "sx": 2
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "f4d7484b1147b22f39070ba2c648d12e145ee2616cfdef71b7bc8c8f2927cedf",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08
+      }
+    },
+    {
+      "arm": "static",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [],
+      "depth_top_level": 13,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 0,
+      "mid_circuit_measurements": 2,
+      "name": "static_p0_Y",
+      "operations_including_true_bodies": {
+        "measure": 3,
+        "reset": 2,
+        "rz": 8,
+        "sx": 2
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "4e445b8786dc6e424b1dcbd3800d693c3d5827eb93afb58fe19555921f8e3e89",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08
+      }
+    },
+    {
+      "arm": "dynamic",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [
+        {
+          "bit": 0,
+          "sites": [
+            136
+          ],
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "sites": [
+            136
+          ],
+          "value": 1
+        }
+      ],
+      "depth_top_level": 13,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 2,
+      "mid_circuit_measurements": 2,
+      "name": "dynamic_p3_X",
+      "operations_including_true_bodies": {
+        "if_else": 2,
+        "measure": 3,
+        "reset": 2,
+        "rz": 7,
+        "sx": 2,
+        "x": 2
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "d420712b54a79db4dc62a7f4e25c2a2ff0e4b95add39ee25cb63d48c756ea48d",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 4.8e-08
+      }
+    },
+    {
+      "arm": "static",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            123
+          ]
+        }
+      ],
+      "condition_sites": [],
+      "depth_top_level": 13,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 0,
+      "mid_circuit_measurements": 2,
+      "name": "static_p1_Y",
+      "operations_including_true_bodies": {
+        "measure": 3,
+        "reset": 2,
+        "rz": 8,
+        "sx": 2,
+        "x": 1
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "8097d6aae04e7dd834c1c7e0f526103ec8f619e0f889a47b746fffb0883b7eb3",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 2.4e-08
+      }
+    },
+    {
+      "arm": "dynamic",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            123
+          ]
+        }
+      ],
+      "condition_sites": [
+        {
+          "bit": 0,
+          "sites": [
+            136
+          ],
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "sites": [
+            136
+          ],
+          "value": 1
+        }
+      ],
+      "depth_top_level": 12,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 2,
+      "mid_circuit_measurements": 2,
+      "name": "dynamic_p1_X",
+      "operations_including_true_bodies": {
+        "if_else": 2,
+        "measure": 3,
+        "reset": 2,
+        "rz": 7,
+        "sx": 2,
+        "x": 1
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "adcf901431fc83af6343edef3cd38fe12b3e30e3e66ace3c91271e87a1d76687",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 2.4e-08
+      }
+    },
+    {
+      "arm": "static",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [],
+      "depth_top_level": 14,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 0,
+      "mid_circuit_measurements": 2,
+      "name": "static_p3_Y",
+      "operations_including_true_bodies": {
+        "measure": 3,
+        "reset": 2,
+        "rz": 8,
+        "sx": 2,
+        "x": 2
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "e6b5bea99dfb0e5bab42a3bab288072ac3f66d882eaeb40fe91c1a474095097d",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 4.8e-08
+      }
+    },
+    {
+      "arm": "static",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [],
+      "depth_top_level": 13,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 0,
+      "mid_circuit_measurements": 2,
+      "name": "static_p2_X",
+      "operations_including_true_bodies": {
+        "measure": 3,
+        "reset": 2,
+        "rz": 7,
+        "sx": 2,
+        "x": 1
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "95812d22d10b1d44afcf18feef35a993ff29efd9d18a41e2c3a46f8572249f10",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 2.4e-08
+      }
+    },
+    {
+      "arm": "dynamic",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [
+        {
+          "bit": 0,
+          "sites": [
+            136
+          ],
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "sites": [
+            136
+          ],
+          "value": 1
+        }
+      ],
+      "depth_top_level": 13,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 2,
+      "mid_circuit_measurements": 2,
+      "name": "dynamic_p0_Y",
+      "operations_including_true_bodies": {
+        "if_else": 2,
+        "measure": 3,
+        "reset": 2,
+        "rz": 8,
+        "sx": 2
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "8b0e7b6c8cdeacb85d2027c00cfe5d5966eee58b5dc4fdb3845f8b4e86d18dbb",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08
+      }
+    },
+    {
+      "arm": "dynamic",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [
+        {
+          "bit": 0,
+          "sites": [
+            136
+          ],
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "sites": [
+            136
+          ],
+          "value": 1
+        }
+      ],
+      "depth_top_level": 12,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 2,
+      "mid_circuit_measurements": 2,
+      "name": "dynamic_p0_X",
+      "operations_including_true_bodies": {
+        "if_else": 2,
+        "measure": 3,
+        "reset": 2,
+        "rz": 7,
+        "sx": 2
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "209b37e3ba6996ad1d1ef4e1d5fb6f935381f49b8ddbf01c5ad69e3e88b4bbeb",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08
+      }
+    },
+    {
+      "arm": "static",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [],
+      "depth_top_level": 13,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 0,
+      "mid_circuit_measurements": 2,
+      "name": "static_p3_X",
+      "operations_including_true_bodies": {
+        "measure": 3,
+        "reset": 2,
+        "rz": 7,
+        "sx": 2,
+        "x": 2
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "fbe4d2aa5bc1697870aa904b224f176f24e34cea7ec57304400b2e2a7f3b3637",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 4.8e-08
+      }
+    },
+    {
+      "arm": "static",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            123
+          ]
+        }
+      ],
+      "condition_sites": [],
+      "depth_top_level": 12,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 0,
+      "mid_circuit_measurements": 2,
+      "name": "static_p1_X",
+      "operations_including_true_bodies": {
+        "measure": 3,
+        "reset": 2,
+        "rz": 7,
+        "sx": 2,
+        "x": 1
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "59dbe15cf0d58c97384370987eef2429fec06c987b8bb1f60bda6bd9cb4db619",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 2.4e-08
+      }
+    },
+    {
+      "arm": "dynamic",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            123
+          ]
+        }
+      ],
+      "condition_sites": [
+        {
+          "bit": 0,
+          "sites": [
+            136
+          ],
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "sites": [
+            136
+          ],
+          "value": 1
+        }
+      ],
+      "depth_top_level": 13,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 2,
+      "mid_circuit_measurements": 2,
+      "name": "dynamic_p1_Y",
+      "operations_including_true_bodies": {
+        "if_else": 2,
+        "measure": 3,
+        "reset": 2,
+        "rz": 8,
+        "sx": 2,
+        "x": 1
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "113ac933b38cb910b97e6bf6f0d54b1fdbe26255a1a39b057dd2f835f048afd9",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 2.4e-08
+      }
+    },
+    {
+      "arm": "dynamic",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [
+        {
+          "bit": 0,
+          "sites": [
+            136
+          ],
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "sites": [
+            136
+          ],
+          "value": 1
+        }
+      ],
+      "depth_top_level": 13,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 2,
+      "mid_circuit_measurements": 2,
+      "name": "dynamic_p2_X",
+      "operations_including_true_bodies": {
+        "if_else": 2,
+        "measure": 3,
+        "reset": 2,
+        "rz": 7,
+        "sx": 2,
+        "x": 1
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "33702654a3ebd177a53820818da4fb97dbebac8e0970673caa212173eeed80f0",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 2.4e-08
+      }
+    },
+    {
+      "arm": "dynamic",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [
+        {
+          "bit": 0,
+          "sites": [
+            136
+          ],
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "sites": [
+            136
+          ],
+          "value": 1
+        }
+      ],
+      "depth_top_level": 14,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 2,
+      "mid_circuit_measurements": 2,
+      "name": "dynamic_p2_Y",
+      "operations_including_true_bodies": {
+        "if_else": 2,
+        "measure": 3,
+        "reset": 2,
+        "rz": 8,
+        "sx": 2,
+        "x": 1
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "7c9f59025e7ea8148d5676cb4b659268362d129f404789a0c767323320c270eb",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 2.4e-08
+      }
+    },
+    {
+      "arm": "static",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [],
+      "depth_top_level": 14,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 0,
+      "mid_circuit_measurements": 2,
+      "name": "static_p2_Y",
+      "operations_including_true_bodies": {
+        "measure": 3,
+        "reset": 2,
+        "rz": 8,
+        "sx": 2,
+        "x": 1
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "4ee80a9dd5f62857685ed736d206528c82523909021feb32eddb4d81beee3734",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 2.4e-08
+      }
+    },
+    {
+      "arm": "dynamic",
+      "checked_native_operands": [
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "measure",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "reset",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "rz",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "sx",
+          "physical_qubits": [
+            136
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            123
+          ]
+        },
+        {
+          "instruction": "x",
+          "physical_qubits": [
+            136
+          ]
+        }
+      ],
+      "condition_sites": [
+        {
+          "bit": 0,
+          "sites": [
+            136
+          ],
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "sites": [
+            136
+          ],
+          "value": 1
+        }
+      ],
+      "depth_top_level": 14,
+      "initialization_seconds": 1.684e-06,
+      "issues": [],
+      "max_single_bit_broadcasts": 2,
+      "mid_circuit_measurements": 2,
+      "name": "dynamic_p3_Y",
+      "operations_including_true_bodies": {
+        "if_else": 2,
+        "measure": 3,
+        "reset": 2,
+        "rz": 8,
+        "sx": 2,
+        "x": 2
+      },
+      "physical_measurement_map": [
+        {
+          "classical_bit": 0,
+          "physical_qubit": 123
+        },
+        {
+          "classical_bit": 1,
+          "physical_qubit": 136
+        },
+        {
+          "classical_bit": 2,
+          "physical_qubit": 136
+        }
+      ],
+      "physical_sites": [
+        123,
+        136
+      ],
+      "physical_width": 2,
+      "recursive_native_sha256": "4565f2863d1feecaa6b399b7d2ba7e6ccf4704a610b02efd84b80c9b58ce2225",
+      "serial_calibrated_seconds": {
+        "measure": 1.66e-06,
+        "mid_circuit_measure_pulse": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08,
+        "x": 4.8e-08
+      }
+    }
+  ],
+  "compatibility_gate_passed_locally": true,
+  "existing_tagged_jobs": {},
+  "job_timing": {
+    "cap_s": 9,
+    "events_per_one_shot_of_each_pub": {
+      "conditional_evaluations": 16,
+      "explicit_resets": 32,
+      "mid_circuit_measurements": 32
+    },
+    "job": 1,
+    "provider_verified_chunk_count": null,
+    "provider_verified_dynamic_latency_bound": null,
+    "pub_order": [
+      "static_p0_X",
+      "static_p0_Y",
+      "dynamic_p3_X",
+      "static_p1_Y",
+      "dynamic_p1_X",
+      "static_p3_Y",
+      "static_p2_X",
+      "dynamic_p0_Y",
+      "dynamic_p0_X",
+      "static_p3_X",
+      "static_p1_X",
+      "dynamic_p1_Y",
+      "dynamic_p2_X",
+      "dynamic_p2_Y",
+      "static_p2_Y",
+      "dynamic_p3_Y"
+    ],
+    "qpy_sha256": "6e02ab7e97a750dc4f6f9db9bf8bf736cc3e4c6336174894ccb93537adcf7e3d",
+    "serial_calibrated_components_and_repetition_s": 2.130771968,
+    "shots_per_pub": 512,
+    "timing_sensitivity": [
+      {
+        "allowable_extra_us_per_event_before_cap": 118.8776375,
+        "assumed_chunks": 1,
+        "serial_components_plus_nominal_overhead_s": 4.1307719679999995
+      },
+      {
+        "allowable_extra_us_per_event_before_cap": 70.04951250000002,
+        "assumed_chunks": 2,
+        "serial_components_plus_nominal_overhead_s": 6.1307719679999995
+      },
+      {
+        "allowable_extra_us_per_event_before_cap": 21.221387500000013,
+        "assumed_chunks": 3,
+        "serial_components_plus_nominal_overhead_s": 8.130771968
+      },
+      {
+        "allowable_extra_us_per_event_before_cap": -27.606737499999987,
+        "assumed_chunks": 4,
+        "serial_components_plus_nominal_overhead_s": 10.130771968
+      },
+      {
+        "allowable_extra_us_per_event_before_cap": -76.4348625,
+        "assumed_chunks": 5,
+        "serial_components_plus_nominal_overhead_s": 12.130771968
+      }
+    ],
+    "within_cap_established": false
+  },
+  "live_configuration": {
+    "backend_version": "1.3.37",
+    "clbit_write_latency": null,
+    "conditional": false,
+    "conditional_latency": null,
+    "default_rep_delay": 0.00025,
+    "feedback_latency": null,
+    "max_experiments": 300,
+    "max_shots": 100000,
+    "mid_circuit_measurement_latency": null,
+    "rep_delay_range": [
+      0.0,
+      0.002
+    ],
+    "supported_features": [
+      "qobj",
+      "qasm3",
+      "dynamic_circuits",
+      "parameters"
+    ],
+    "supported_instructions": [
+      "cz",
+      "id",
+      "delay",
+      "measure",
+      "measure_reset",
+      "measure_2",
+      "measure_reset_2",
+      "reset",
+      "reset_2",
+      "rz",
+      "sx",
+      "x",
+      "if_else",
+      "store",
+      "xslow"
+    ]
+  },
+  "live_dynamic_backend_filter": true,
+  "minimum_reserve_seconds": 74,
+  "provider_plan": "open",
+  "qpu_seconds_spent": 0,
+  "remaining_if_full_cap_billed": 75,
+  "software": {
+    "qiskit": "2.6.2",
+    "qiskit_ibm_runtime": "0.52.0"
+  },
+  "submission_attempts": 0,
+  "tg_shor04_timing_override_applied": false,
+  "usage_seconds": {
+    "usage_consumed_seconds": 516,
+    "usage_limit_seconds": 600,
+    "usage_remaining_seconds": 84
+  }
+}
