@@ -96,3 +96,12 @@ jobs:
           cmp /tmp/ix59-historical.json paper/strategy9/ix59_shared_prefix/historical.json
           node paper/strategy9/ix59_shared_prefix/online.js fresh > /tmp/ix59-fresh.json
           cmp /tmp/ix59-fresh.json paper/strategy9/ix59_shared_prefix/fresh.json
+      - name: Replay IX-60 bounded acquisition receipts
+        run: |
+          p=paper/strategy9/ix60_hit_aware
+          node "$p/online.js" audit > /tmp/ix60-audit.json
+          cmp /tmp/ix60-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix60-dev.json
+          cmp /tmp/ix60-dev.json "$p/dev.json"
+          node "$p/online.js" fresh > /tmp/ix60-fresh.json
+          cmp /tmp/ix60-fresh.json "$p/fresh.json"
