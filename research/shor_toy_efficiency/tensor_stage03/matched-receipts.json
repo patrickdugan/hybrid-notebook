@@ -1,0 +1,2442 @@
+{
+  "topk": {
+    "affinity": [
+      0
+    ],
+    "backend": "cpu",
+    "compact_mode": "top_k",
+    "device": "TFRT_CPU_0",
+    "device_kind": "cpu",
+    "jax": "0.9.0.1",
+    "numpy": "2.3.5",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "python": "3.12.16",
+    "qpu_seconds": 0,
+    "repeats": 7,
+    "rows": [
+      {
+        "batch": 1,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 12,
+        "compile_compact_ns": 50557935,
+        "compile_full_ns": 34568133,
+        "conditional_error_bound": 0.0014454491695234549,
+        "dictionary_setup_ns": 613709,
+        "dictionary_upload_ns": 752640,
+        "download_compact_ns": 68774,
+        "download_full_ns": 120793,
+        "dtype": "float32",
+        "family": "periodic_toy",
+        "first_compact_ns": 167244,
+        "first_full_ns": 396110,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 120,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 83797,
+        "max_compact_top2_error": 0.00000839323331547348,
+        "max_full_error": 0.000027628342536445416,
+        "numpy32_guarded": {
+          "median_ns": 7972,
+          "samples_ns": [
+            46390,
+            11468,
+            8393,
+            7712,
+            7972,
+            7311,
+            7001
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 2343,
+          "samples_ns": [
+            5077,
+            3576,
+            2444,
+            2133,
+            2343,
+            2054,
+            2013
+          ]
+        },
+        "quantization_ns": 1923,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 17697,
+          "samples_ns": [
+            21573,
+            21633,
+            18498,
+            17697,
+            17507,
+            17336,
+            17586
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 84047,
+          "samples_ns": [
+            100412,
+            87553,
+            82244,
+            80281,
+            80001,
+            84047,
+            107813
+          ]
+        },
+        "warm_full": {
+          "median_ns": 15062,
+          "samples_ns": [
+            29284,
+            18798,
+            15062,
+            15183,
+            14522,
+            14532,
+            14582
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 90437,
+          "samples_ns": [
+            215276,
+            110186,
+            90437,
+            81424,
+            77137,
+            83136,
+            92040
+          ]
+        }
+      },
+      {
+        "batch": 1,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 12,
+        "compile_compact_ns": 43693380,
+        "compile_full_ns": 17868256,
+        "conditional_error_bound": 0.9993182997021395,
+        "dictionary_setup_ns": 613709,
+        "dictionary_upload_ns": 93121,
+        "download_compact_ns": 26891,
+        "download_full_ns": 76306,
+        "dtype": "bfloat16",
+        "family": "periodic_toy",
+        "first_compact_ns": 130647,
+        "first_full_ns": 362509,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 120,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 34472,
+        "max_compact_top2_error": 0.09738293630454109,
+        "max_full_error": 0.8161749235623574,
+        "numpy32_guarded": {
+          "median_ns": 7972,
+          "samples_ns": [
+            46390,
+            11468,
+            8393,
+            7712,
+            7972,
+            7311,
+            7001
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 2343,
+          "samples_ns": [
+            5077,
+            3576,
+            2444,
+            2133,
+            2343,
+            2054,
+            2013
+          ]
+        },
+        "quantization_ns": 25749,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 18688,
+          "samples_ns": [
+            24668,
+            20701,
+            18458,
+            30836,
+            18688,
+            18078,
+            18287
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 81944,
+          "samples_ns": [
+            97628,
+            91649,
+            81944,
+            82054,
+            78489,
+            75945,
+            79180
+          ]
+        },
+        "warm_full": {
+          "median_ns": 16235,
+          "samples_ns": [
+            27812,
+            17957,
+            15964,
+            16235,
+            15434,
+            18177,
+            14932
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 85289,
+          "samples_ns": [
+            230439,
+            105640,
+            85289,
+            79480,
+            75624,
+            93001,
+            77497
+          ]
+        }
+      },
+      {
+        "batch": 128,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 1536,
+        "compile_compact_ns": 51884734,
+        "compile_full_ns": 9723363,
+        "conditional_error_bound": 0.0014454491695234549,
+        "dictionary_setup_ns": 613709,
+        "dictionary_upload_ns": 70828,
+        "download_compact_ns": 40090,
+        "download_full_ns": 106642,
+        "dtype": "float32",
+        "family": "periodic_toy",
+        "first_compact_ns": 1568405,
+        "first_full_ns": 1997475,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 15360,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 63636,
+        "max_compact_top2_error": 0.00004136210748129088,
+        "max_full_error": 0.00006428813821912627,
+        "numpy32_guarded": {
+          "median_ns": 19289,
+          "samples_ns": [
+            42595,
+            22394,
+            19289,
+            19490,
+            18598,
+            18948,
+            19009
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 13951,
+          "samples_ns": [
+            18408,
+            14642,
+            13600,
+            14422,
+            13751,
+            13951,
+            13951
+          ]
+        },
+        "quantization_ns": 2794,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 230799,
+          "samples_ns": [
+            253634,
+            235426,
+            228316,
+            237610,
+            230799,
+            226673,
+            226623
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 309118,
+          "samples_ns": [
+            323299,
+            309118,
+            321427,
+            306855,
+            298953,
+            297170,
+            331381
+          ]
+        },
+        "warm_full": {
+          "median_ns": 21412,
+          "samples_ns": [
+            64698,
+            22424,
+            23936,
+            21412,
+            17256,
+            16384,
+            15944
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 101764,
+          "samples_ns": [
+            246824,
+            123837,
+            101764,
+            92941,
+            90938,
+            91208,
+            125099
+          ]
+        }
+      },
+      {
+        "batch": 128,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 1,
+        "compact_output_bytes": 1536,
+        "compile_compact_ns": 70244614,
+        "compile_full_ns": 33819710,
+        "conditional_error_bound": 0.9993182997021395,
+        "dictionary_setup_ns": 613709,
+        "dictionary_upload_ns": 52370,
+        "download_compact_ns": 28072,
+        "download_full_ns": 84918,
+        "dtype": "bfloat16",
+        "family": "periodic_toy",
+        "first_compact_ns": 1567974,
+        "first_full_ns": 1739995,
+        "forced_tie_control": true,
+        "full_fallbacks": 1,
+        "full_output_bytes": 15360,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 40181,
+        "max_compact_top2_error": 0.511539717881476,
+        "max_full_error": 0.8161749235634375,
+        "numpy32_guarded": {
+          "median_ns": 19289,
+          "samples_ns": [
+            42595,
+            22394,
+            19289,
+            19490,
+            18598,
+            18948,
+            19009
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 13951,
+          "samples_ns": [
+            18408,
+            14642,
+            13600,
+            14422,
+            13751,
+            13951,
+            13951
+          ]
+        },
+        "quantization_ns": 24397,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 235967,
+          "samples_ns": [
+            276578,
+            276318,
+            235967,
+            251130,
+            235146,
+            234245,
+            232081
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 332574,
+          "samples_ns": [
+            337170,
+            340105,
+            332574,
+            324442,
+            317290,
+            364532,
+            322769
+          ]
+        },
+        "warm_full": {
+          "median_ns": 23766,
+          "samples_ns": [
+            52890,
+            23766,
+            39340,
+            25298,
+            16926,
+            17747,
+            17377
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 124959,
+          "samples_ns": [
+            282037,
+            147243,
+            124959,
+            113452,
+            150127,
+            124218,
+            112550
+          ]
+        }
+      },
+      {
+        "batch": 2048,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 24576,
+        "compile_compact_ns": 50199262,
+        "compile_full_ns": 10174466,
+        "conditional_error_bound": 0.0014454491695234549,
+        "dictionary_setup_ns": 613709,
+        "dictionary_upload_ns": 239012,
+        "download_compact_ns": 48293,
+        "download_full_ns": 129997,
+        "dtype": "float32",
+        "family": "periodic_toy",
+        "first_compact_ns": 5352946,
+        "first_full_ns": 1909742,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 245760,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 251510,
+        "max_compact_top2_error": 0.000054406753065450175,
+        "max_full_error": 0.00007357793703022253,
+        "numpy32_guarded": {
+          "median_ns": 255617,
+          "samples_ns": [
+            354868,
+            276118,
+            266143,
+            255617,
+            233323,
+            228476,
+            211620
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 216588,
+          "samples_ns": [
+            402961,
+            225912,
+            224049,
+            216588,
+            196918,
+            201765,
+            200634
+          ]
+        },
+        "quantization_ns": 180684,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 3780865,
+          "samples_ns": [
+            3849078,
+            3874687,
+            3810079,
+            3780865,
+            3765182,
+            3756068,
+            3771871
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 3912164,
+          "samples_ns": [
+            3938083,
+            3929180,
+            3923491,
+            3888648,
+            3912164,
+            3877511,
+            3898002
+          ]
+        },
+        "warm_full": {
+          "median_ns": 68494,
+          "samples_ns": [
+            96066,
+            72220,
+            150708,
+            68494,
+            66681,
+            65469,
+            67793
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 367968,
+          "samples_ns": [
+            597825,
+            422760,
+            396891,
+            367968,
+            346004,
+            319113,
+            320566
+          ]
+        }
+      },
+      {
+        "batch": 2048,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 2,
+        "compact_output_bytes": 24576,
+        "compile_compact_ns": 72961318,
+        "compile_full_ns": 35086608,
+        "conditional_error_bound": 0.9993182997021395,
+        "dictionary_setup_ns": 613709,
+        "dictionary_upload_ns": 161134,
+        "download_compact_ns": 41273,
+        "download_full_ns": 159412,
+        "dtype": "bfloat16",
+        "family": "periodic_toy",
+        "first_compact_ns": 5401179,
+        "first_full_ns": 1896242,
+        "forced_tie_control": true,
+        "full_fallbacks": 2,
+        "full_output_bytes": 245760,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 78810,
+        "max_compact_top2_error": 0.5726475293746489,
+        "max_full_error": 0.8274562692044469,
+        "numpy32_guarded": {
+          "median_ns": 255617,
+          "samples_ns": [
+            354868,
+            276118,
+            266143,
+            255617,
+            233323,
+            228476,
+            211620
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 216588,
+          "samples_ns": [
+            402961,
+            225912,
+            224049,
+            216588,
+            196918,
+            201765,
+            200634
+          ]
+        },
+        "quantization_ns": 165370,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 3825843,
+          "samples_ns": [
+            3922549,
+            3836489,
+            3817620,
+            3852483,
+            3820875,
+            3825843,
+            3803770
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 3994339,
+          "samples_ns": [
+            4073428,
+            4033328,
+            3990161,
+            3911273,
+            4033097,
+            3994339,
+            3981369
+          ]
+        },
+        "warm_full": {
+          "median_ns": 89947,
+          "samples_ns": [
+            142576,
+            98609,
+            160994,
+            89947,
+            78649,
+            81995,
+            77026
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 378163,
+          "samples_ns": [
+            716275,
+            435849,
+            407357,
+            378163,
+            358684,
+            372344,
+            369951
+          ]
+        }
+      },
+      {
+        "batch": 1,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 12,
+        "compile_compact_ns": 52309667,
+        "compile_full_ns": 20365788,
+        "conditional_error_bound": 0.007029580409136468,
+        "dictionary_setup_ns": 15335371,
+        "dictionary_upload_ns": 350772,
+        "download_compact_ns": 25829,
+        "download_full_ns": 109235,
+        "dtype": "float32",
+        "family": "generic_dense",
+        "first_compact_ns": 174655,
+        "first_full_ns": 402049,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 1024,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 80392,
+        "max_compact_top2_error": 0.000007144906021494535,
+        "max_full_error": 0.00003935353845463396,
+        "numpy32_guarded": {
+          "median_ns": 12619,
+          "samples_ns": [
+            46160,
+            42064,
+            15333,
+            12619,
+            9785,
+            9765,
+            9364
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 7592,
+          "samples_ns": [
+            10456,
+            8313,
+            7592,
+            7451,
+            7431,
+            8703,
+            7471
+          ]
+        },
+        "quantization_ns": 13631,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 39940,
+          "samples_ns": [
+            47001,
+            44687,
+            40872,
+            39791,
+            39940,
+            39590,
+            39279
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 109115,
+          "samples_ns": [
+            125670,
+            114754,
+            109115,
+            112720,
+            105129,
+            105179,
+            106071
+          ]
+        },
+        "warm_full": {
+          "median_ns": 19018,
+          "samples_ns": [
+            31828,
+            21302,
+            19018,
+            18258,
+            18218,
+            28734,
+            18678
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 94423,
+          "samples_ns": [
+            218861,
+            114273,
+            94423,
+            88794,
+            86350,
+            86241,
+            105209
+          ]
+        }
+      },
+      {
+        "batch": 1,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 12,
+        "compile_compact_ns": 52505213,
+        "compile_full_ns": 21000008,
+        "conditional_error_bound": 1.0069780827114179,
+        "dictionary_setup_ns": 15335371,
+        "dictionary_upload_ns": 60792,
+        "download_compact_ns": 25569,
+        "download_full_ns": 79861,
+        "dtype": "bfloat16",
+        "family": "generic_dense",
+        "first_compact_ns": 167123,
+        "first_full_ns": 383281,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 1024,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 37357,
+        "max_compact_top2_error": 0.1000294761877285,
+        "max_full_error": 0.2557703250540726,
+        "numpy32_guarded": {
+          "median_ns": 12619,
+          "samples_ns": [
+            46160,
+            42064,
+            15333,
+            12619,
+            9785,
+            9765,
+            9364
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 7592,
+          "samples_ns": [
+            10456,
+            8313,
+            7592,
+            7451,
+            7431,
+            8703,
+            7471
+          ]
+        },
+        "quantization_ns": 442690,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 41854,
+          "samples_ns": [
+            46250,
+            51377,
+            41854,
+            40531,
+            40061,
+            39751,
+            52249
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 108214,
+          "samples_ns": [
+            122215,
+            113322,
+            108214,
+            106061,
+            102926,
+            105160,
+            122025
+          ]
+        },
+        "warm_full": {
+          "median_ns": 19299,
+          "samples_ns": [
+            30897,
+            21232,
+            19980,
+            19299,
+            18168,
+            18548,
+            18498
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 97878,
+          "samples_ns": [
+            252553,
+            114814,
+            94863,
+            88133,
+            119861,
+            97878,
+            93141
+          ]
+        }
+      },
+      {
+        "batch": 128,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 1536,
+        "compile_compact_ns": 51473481,
+        "compile_full_ns": 10204992,
+        "conditional_error_bound": 0.007029580409136468,
+        "dictionary_setup_ns": 15335371,
+        "dictionary_upload_ns": 93953,
+        "download_compact_ns": 32799,
+        "download_full_ns": 121955,
+        "dtype": "float32",
+        "family": "generic_dense",
+        "first_compact_ns": 4941272,
+        "first_full_ns": 1928500,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 131072,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 65589,
+        "max_compact_top2_error": 0.00014078857020649593,
+        "max_full_error": 0.00016712171202470927,
+        "numpy32_guarded": {
+          "median_ns": 143227,
+          "samples_ns": [
+            180163,
+            148315,
+            143077,
+            143227,
+            153372,
+            142866,
+            142426
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 209978,
+          "samples_ns": [
+            213833,
+            213683,
+            209978,
+            201826,
+            202006,
+            203168,
+            211721
+          ]
+        },
+        "quantization_ns": 16846,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 3535874,
+          "samples_ns": [
+            3567542,
+            3541993,
+            3519289,
+            3521873,
+            3512108,
+            3536244,
+            3535874
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 3621624,
+          "samples_ns": [
+            3672922,
+            3658649,
+            3621624,
+            3595734,
+            3606991,
+            3599671,
+            3622465
+          ]
+        },
+        "warm_full": {
+          "median_ns": 107292,
+          "samples_ns": [
+            144309,
+            110237,
+            107292,
+            101944,
+            112410,
+            101413,
+            102134
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 247935,
+          "samples_ns": [
+            429781,
+            288086,
+            247935,
+            233183,
+            251401,
+            229217,
+            225061
+          ]
+        }
+      },
+      {
+        "batch": 128,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 1536,
+        "compile_compact_ns": 73563210,
+        "compile_full_ns": 39645200,
+        "conditional_error_bound": 1.0069780827114179,
+        "dictionary_setup_ns": 15335371,
+        "dictionary_upload_ns": 65419,
+        "download_compact_ns": 56746,
+        "download_full_ns": 101213,
+        "dtype": "bfloat16",
+        "family": "generic_dense",
+        "first_compact_ns": 5057367,
+        "first_full_ns": 1928630,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 131072,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 48192,
+        "max_compact_top2_error": 0.23122463765798784,
+        "max_full_error": 0.36277965240236654,
+        "numpy32_guarded": {
+          "median_ns": 143227,
+          "samples_ns": [
+            180163,
+            148315,
+            143077,
+            143227,
+            153372,
+            142866,
+            142426
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 209978,
+          "samples_ns": [
+            213833,
+            213683,
+            209978,
+            201826,
+            202006,
+            203168,
+            211721
+          ]
+        },
+        "quantization_ns": 467428,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 3531718,
+          "samples_ns": [
+            3533851,
+            3552389,
+            3542724,
+            3531718,
+            3517186,
+            3510686,
+            3500541
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 3661795,
+          "samples_ns": [
+            3660083,
+            3663167,
+            3740233,
+            3701785,
+            3661795,
+            3651409,
+            3597557
+          ]
+        },
+        "warm_full": {
+          "median_ns": 109105,
+          "samples_ns": [
+            149817,
+            111679,
+            109105,
+            105539,
+            105640,
+            115725,
+            105680
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 244460,
+          "samples_ns": [
+            444854,
+            275076,
+            246323,
+            233854,
+            244460,
+            232061,
+            228867
+          ]
+        }
+      },
+      {
+        "batch": 2048,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 24576,
+        "compile_compact_ns": 49626575,
+        "compile_full_ns": 10319676,
+        "conditional_error_bound": 0.007029580409136468,
+        "dictionary_setup_ns": 15335371,
+        "dictionary_upload_ns": 301767,
+        "download_compact_ns": 43406,
+        "download_full_ns": 193162,
+        "dtype": "float32",
+        "family": "generic_dense",
+        "first_compact_ns": 58814948,
+        "first_full_ns": 3345025,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 2097152,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 181775,
+        "max_compact_top2_error": 0.0001419874459429593,
+        "max_full_error": 0.00019292739324328068,
+        "numpy32_guarded": {
+          "median_ns": 1934950,
+          "samples_ns": [
+            2201814,
+            2052558,
+            1958315,
+            1934950,
+            1913768,
+            1910072,
+            1903442
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 3251653,
+          "samples_ns": [
+            4280681,
+            4214672,
+            3251653,
+            3230903,
+            3182248,
+            3214327,
+            3279225
+          ]
+        },
+        "quantization_ns": 766761,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 56963424,
+          "samples_ns": [
+            57143266,
+            56895621,
+            56905186,
+            56963424,
+            58371156,
+            57179230,
+            56728508
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 57183037,
+          "samples_ns": [
+            56874159,
+            56608086,
+            57183037,
+            57186272,
+            57281085,
+            57260464,
+            56554765
+          ]
+        },
+        "warm_full": {
+          "median_ns": 1220818,
+          "samples_ns": [
+            1520602,
+            1222090,
+            1922631,
+            1216072,
+            1218235,
+            1212846,
+            1220818
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 2393074,
+          "samples_ns": [
+            4116203,
+            2550412,
+            2370008,
+            2393074,
+            3124811,
+            2377150,
+            2363158
+          ]
+        }
+      },
+      {
+        "batch": 2048,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 3,
+        "compact_output_bytes": 24576,
+        "compile_compact_ns": 80088621,
+        "compile_full_ns": 40484842,
+        "conditional_error_bound": 1.0069780827114179,
+        "dictionary_setup_ns": 15335371,
+        "dictionary_upload_ns": 277991,
+        "download_compact_ns": 61423,
+        "download_full_ns": 179902,
+        "dtype": "bfloat16",
+        "family": "generic_dense",
+        "first_compact_ns": 60010468,
+        "first_full_ns": 3369572,
+        "forced_tie_control": true,
+        "full_fallbacks": 3,
+        "full_output_bytes": 2097152,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 148405,
+        "max_compact_top2_error": 0.33032144070563163,
+        "max_full_error": 0.42944902798200246,
+        "numpy32_guarded": {
+          "median_ns": 1934950,
+          "samples_ns": [
+            2201814,
+            2052558,
+            1958315,
+            1934950,
+            1913768,
+            1910072,
+            1903442
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 3251653,
+          "samples_ns": [
+            4280681,
+            4214672,
+            3251653,
+            3230903,
+            3182248,
+            3214327,
+            3279225
+          ]
+        },
+        "quantization_ns": 1019313,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 57040200,
+          "samples_ns": [
+            56462836,
+            56413261,
+            57040200,
+            57186853,
+            56457719,
+            57182647,
+            57346254
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 57760922,
+          "samples_ns": [
+            57654431,
+            57785840,
+            57760922,
+            57802966,
+            57938961,
+            57585766,
+            57300414
+          ]
+        },
+        "warm_full": {
+          "median_ns": 1254410,
+          "samples_ns": [
+            2053320,
+            1972637,
+            1995652,
+            1249252,
+            1249622,
+            1254410,
+            1235331
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 2549540,
+          "samples_ns": [
+            3070430,
+            2679557,
+            2547517,
+            2619186,
+            2549540,
+            2508638,
+            2482229
+          ]
+        }
+      }
+    ],
+    "scope": "synthetic dense likelihood scoring; CPU/TPU timings separate, no quantum execution",
+    "seed": 431233,
+    "shots_per_histogram": 64
+  },
+  "reduction": {
+    "affinity": [
+      0
+    ],
+    "backend": "cpu",
+    "compact_mode": "argmax_masked_max",
+    "device": "TFRT_CPU_0",
+    "device_kind": "cpu",
+    "jax": "0.9.0.1",
+    "numpy": "2.3.5",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "python": "3.12.16",
+    "qpu_seconds": 0,
+    "repeats": 7,
+    "rows": [
+      {
+        "batch": 1,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 12,
+        "compile_compact_ns": 70701760,
+        "compile_full_ns": 38529914,
+        "conditional_error_bound": 0.0014454491695234549,
+        "dictionary_setup_ns": 651727,
+        "dictionary_upload_ns": 793261,
+        "download_compact_ns": 43305,
+        "download_full_ns": 129766,
+        "dtype": "float32",
+        "family": "periodic_toy",
+        "first_compact_ns": 192321,
+        "first_full_ns": 430311,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 120,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 109175,
+        "max_compact_top2_error": 0.00000839323331547348,
+        "max_full_error": 0.000027628342536445416,
+        "numpy32_guarded": {
+          "median_ns": 8182,
+          "samples_ns": [
+            48594,
+            12369,
+            8934,
+            7912,
+            8182,
+            7401,
+            7531
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 2774,
+          "samples_ns": [
+            5448,
+            4066,
+            2774,
+            2554,
+            2474,
+            2293,
+            4998
+          ]
+        },
+        "quantization_ns": 2504,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 18258,
+          "samples_ns": [
+            22303,
+            21372,
+            18889,
+            18198,
+            17907,
+            18078,
+            18258
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 85329,
+          "samples_ns": [
+            98840,
+            89085,
+            85329,
+            83226,
+            81844,
+            80642,
+            98950
+          ]
+        },
+        "warm_full": {
+          "median_ns": 16926,
+          "samples_ns": [
+            31248,
+            33481,
+            16926,
+            16775,
+            17337,
+            15513,
+            15693
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 87803,
+          "samples_ns": [
+            237209,
+            142746,
+            102154,
+            87803,
+            83066,
+            80602,
+            77618
+          ]
+        }
+      },
+      {
+        "batch": 1,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 12,
+        "compile_compact_ns": 61013289,
+        "compile_full_ns": 19041323,
+        "conditional_error_bound": 0.9993182997021395,
+        "dictionary_setup_ns": 651727,
+        "dictionary_upload_ns": 88745,
+        "download_compact_ns": 31057,
+        "download_full_ns": 79921,
+        "dtype": "bfloat16",
+        "family": "periodic_toy",
+        "first_compact_ns": 135565,
+        "first_full_ns": 385393,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 120,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 38789,
+        "max_compact_top2_error": 0.09738293630454109,
+        "max_full_error": 0.8161749235623574,
+        "numpy32_guarded": {
+          "median_ns": 8182,
+          "samples_ns": [
+            48594,
+            12369,
+            8934,
+            7912,
+            8182,
+            7401,
+            7531
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 2774,
+          "samples_ns": [
+            5448,
+            4066,
+            2774,
+            2554,
+            2474,
+            2293,
+            4998
+          ]
+        },
+        "quantization_ns": 43576,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 18879,
+          "samples_ns": [
+            22945,
+            20802,
+            19159,
+            18328,
+            18879,
+            18288,
+            18448
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 84588,
+          "samples_ns": [
+            93431,
+            92400,
+            84588,
+            79771,
+            81343,
+            83106,
+            93101
+          ]
+        },
+        "warm_full": {
+          "median_ns": 16104,
+          "samples_ns": [
+            27822,
+            45900,
+            19310,
+            16044,
+            15924,
+            16104,
+            15914
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 88504,
+          "samples_ns": [
+            233804,
+            110897,
+            110397,
+            88504,
+            82465,
+            78489,
+            80522
+          ]
+        }
+      },
+      {
+        "batch": 128,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 1536,
+        "compile_compact_ns": 75241534,
+        "compile_full_ns": 10321979,
+        "conditional_error_bound": 0.0014454491695234549,
+        "dictionary_setup_ns": 651727,
+        "dictionary_upload_ns": 77948,
+        "download_compact_ns": 43696,
+        "download_full_ns": 108284,
+        "dtype": "float32",
+        "family": "periodic_toy",
+        "first_compact_ns": 1409755,
+        "first_full_ns": 2059679,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 15360,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 66882,
+        "max_compact_top2_error": 0.00004136210748129088,
+        "max_full_error": 0.00006428813821912627,
+        "numpy32_guarded": {
+          "median_ns": 20821,
+          "samples_ns": [
+            46260,
+            24107,
+            20821,
+            32479,
+            20120,
+            20411,
+            20311
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 14943,
+          "samples_ns": [
+            19740,
+            15444,
+            14552,
+            14943,
+            14993,
+            14802,
+            14732
+          ]
+        },
+        "quantization_ns": 3996,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 34593,
+          "samples_ns": [
+            39690,
+            37196,
+            34713,
+            34593,
+            33591,
+            33321,
+            33090
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 111589,
+          "samples_ns": [
+            123948,
+            114664,
+            111589,
+            103467,
+            105580,
+            106721,
+            127843
+          ]
+        },
+        "warm_full": {
+          "median_ns": 18388,
+          "samples_ns": [
+            58919,
+            30727,
+            19269,
+            16375,
+            18388,
+            17005,
+            17516
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 113042,
+          "samples_ns": [
+            255977,
+            134083,
+            113042,
+            102385,
+            104578,
+            129807,
+            106391
+          ]
+        }
+      },
+      {
+        "batch": 128,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 1,
+        "compact_output_bytes": 1536,
+        "compile_compact_ns": 98163723,
+        "compile_full_ns": 34912867,
+        "conditional_error_bound": 0.9993182997021395,
+        "dictionary_setup_ns": 651727,
+        "dictionary_upload_ns": 60452,
+        "download_compact_ns": 33080,
+        "download_full_ns": 90587,
+        "dtype": "bfloat16",
+        "family": "periodic_toy",
+        "first_compact_ns": 1426170,
+        "first_full_ns": 1798694,
+        "forced_tie_control": true,
+        "full_fallbacks": 1,
+        "full_output_bytes": 15360,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 42885,
+        "max_compact_top2_error": 0.511539717881476,
+        "max_full_error": 0.8161749235634375,
+        "numpy32_guarded": {
+          "median_ns": 20821,
+          "samples_ns": [
+            46260,
+            24107,
+            20821,
+            32479,
+            20120,
+            20411,
+            20311
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 14943,
+          "samples_ns": [
+            19740,
+            15444,
+            14552,
+            14943,
+            14993,
+            14802,
+            14732
+          ]
+        },
+        "quantization_ns": 26710,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 38107,
+          "samples_ns": [
+            52249,
+            39610,
+            38107,
+            35073,
+            33871,
+            47261,
+            34171
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 124128,
+          "samples_ns": [
+            138259,
+            128945,
+            123547,
+            150387,
+            124128,
+            118880,
+            115965
+          ]
+        },
+        "warm_full": {
+          "median_ns": 25088,
+          "samples_ns": [
+            69366,
+            28213,
+            22234,
+            19550,
+            25088,
+            25249,
+            20992
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 131259,
+          "samples_ns": [
+            281766,
+            152401,
+            163106,
+            131259,
+            116707,
+            113341,
+            111919
+          ]
+        }
+      },
+      {
+        "batch": 2048,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 24576,
+        "compile_compact_ns": 76081926,
+        "compile_full_ns": 10503235,
+        "conditional_error_bound": 0.0014454491695234549,
+        "dictionary_setup_ns": 651727,
+        "dictionary_upload_ns": 234405,
+        "download_compact_ns": 65149,
+        "download_full_ns": 117899,
+        "dtype": "float32",
+        "family": "periodic_toy",
+        "first_compact_ns": 1740325,
+        "first_full_ns": 2015031,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 245760,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 254446,
+        "max_compact_top2_error": 0.000054406753065450175,
+        "max_full_error": 0.00007357793703022253,
+        "numpy32_guarded": {
+          "median_ns": 261997,
+          "samples_ns": [
+            355569,
+            288827,
+            281466,
+            261997,
+            240434,
+            237750,
+            236057
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 213813,
+          "samples_ns": [
+            434218,
+            246143,
+            223749,
+            213813,
+            208516,
+            209928,
+            205251
+          ]
+        },
+        "quantization_ns": 193072,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 312252,
+          "samples_ns": [
+            313175,
+            312864,
+            316028,
+            306303,
+            303980,
+            312252,
+            304130
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 416391,
+          "samples_ns": [
+            438785,
+            416391,
+            421428,
+            411423,
+            444884,
+            407477,
+            399054
+          ]
+        },
+        "warm_full": {
+          "median_ns": 84127,
+          "samples_ns": [
+            106862,
+            169496,
+            157839,
+            67743,
+            84127,
+            68423,
+            71157
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 362909,
+          "samples_ns": [
+            618967,
+            451854,
+            377121,
+            354376,
+            362909,
+            339253,
+            337090
+          ]
+        }
+      },
+      {
+        "batch": 2048,
+        "bins": 64,
+        "candidates": 30,
+        "compact_fallbacks": 2,
+        "compact_output_bytes": 24576,
+        "compile_compact_ns": 94217618,
+        "compile_full_ns": 36048075,
+        "conditional_error_bound": 0.9993182997021395,
+        "dictionary_setup_ns": 651727,
+        "dictionary_upload_ns": 152772,
+        "download_compact_ns": 32609,
+        "download_full_ns": 96156,
+        "dtype": "bfloat16",
+        "family": "periodic_toy",
+        "first_compact_ns": 1761156,
+        "first_full_ns": 2012287,
+        "forced_tie_control": true,
+        "full_fallbacks": 2,
+        "full_output_bytes": 245760,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 302588,
+        "max_compact_top2_error": 0.5726475293746489,
+        "max_full_error": 0.8274562692044469,
+        "numpy32_guarded": {
+          "median_ns": 261997,
+          "samples_ns": [
+            355569,
+            288827,
+            281466,
+            261997,
+            240434,
+            237750,
+            236057
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 213813,
+          "samples_ns": [
+            434218,
+            246143,
+            223749,
+            213813,
+            208516,
+            209928,
+            205251
+          ]
+        },
+        "quantization_ns": 167303,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 323750,
+          "samples_ns": [
+            323750,
+            336891,
+            318462,
+            317221,
+            337882,
+            325102,
+            316739
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 446636,
+          "samples_ns": [
+            469862,
+            464834,
+            440446,
+            446636,
+            431543,
+            423992,
+            458645
+          ]
+        },
+        "warm_full": {
+          "median_ns": 81924,
+          "samples_ns": [
+            127233,
+            166032,
+            181555,
+            81924,
+            80091,
+            81793,
+            78469
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 389419,
+          "samples_ns": [
+            620469,
+            454969,
+            396069,
+            389419,
+            371302,
+            353996,
+            383922
+          ]
+        }
+      },
+      {
+        "batch": 1,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 12,
+        "compile_compact_ns": 87479805,
+        "compile_full_ns": 19882116,
+        "conditional_error_bound": 0.007029580409136468,
+        "dictionary_setup_ns": 2533516,
+        "dictionary_upload_ns": 161124,
+        "download_compact_ns": 29404,
+        "download_full_ns": 99371,
+        "dtype": "float32",
+        "family": "generic_dense",
+        "first_compact_ns": 161264,
+        "first_full_ns": 404242,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 1024,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 56706,
+        "max_compact_top2_error": 0.000007144906021494535,
+        "max_full_error": 0.00003935353845463396,
+        "numpy32_guarded": {
+          "median_ns": 10847,
+          "samples_ns": [
+            29064,
+            13230,
+            10887,
+            10847,
+            10396,
+            10336,
+            10275
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 8472,
+          "samples_ns": [
+            10636,
+            9354,
+            8472,
+            8302,
+            8252,
+            8753,
+            8343
+          ]
+        },
+        "quantization_ns": 10546,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 23977,
+          "samples_ns": [
+            28984,
+            27903,
+            24477,
+            23977,
+            23615,
+            23966,
+            23756
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 96476,
+          "samples_ns": [
+            154534,
+            102496,
+            96476,
+            94112,
+            92379,
+            96877,
+            90267
+          ]
+        },
+        "warm_full": {
+          "median_ns": 19449,
+          "samples_ns": [
+            29575,
+            21863,
+            19449,
+            18578,
+            18698,
+            19981,
+            18678
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 94002,
+          "samples_ns": [
+            226202,
+            118058,
+            99961,
+            94002,
+            90618,
+            87823,
+            87983
+          ]
+        }
+      },
+      {
+        "batch": 1,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 12,
+        "compile_compact_ns": 87328947,
+        "compile_full_ns": 21042994,
+        "conditional_error_bound": 1.0069780827114179,
+        "dictionary_setup_ns": 2533516,
+        "dictionary_upload_ns": 63566,
+        "download_compact_ns": 29164,
+        "download_full_ns": 79400,
+        "dtype": "bfloat16",
+        "family": "generic_dense",
+        "first_compact_ns": 186142,
+        "first_full_ns": 405674,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 1024,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 37597,
+        "max_compact_top2_error": 0.1000294761877285,
+        "max_full_error": 0.2557703250540726,
+        "numpy32_guarded": {
+          "median_ns": 10847,
+          "samples_ns": [
+            29064,
+            13230,
+            10887,
+            10847,
+            10396,
+            10336,
+            10275
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 8472,
+          "samples_ns": [
+            10636,
+            9354,
+            8472,
+            8302,
+            8252,
+            8753,
+            8343
+          ]
+        },
+        "quantization_ns": 453376,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 24687,
+          "samples_ns": [
+            31858,
+            28664,
+            24918,
+            24687,
+            24538,
+            24086,
+            24237
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 94263,
+          "samples_ns": [
+            112220,
+            99050,
+            98499,
+            94263,
+            92350,
+            90657,
+            89866
+          ]
+        },
+        "warm_full": {
+          "median_ns": 20781,
+          "samples_ns": [
+            34472,
+            21913,
+            20781,
+            20291,
+            20251,
+            19259,
+            20801
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 106251,
+          "samples_ns": [
+            262868,
+            139211,
+            106251,
+            93902,
+            88875,
+            86521,
+            114243
+          ]
+        }
+      },
+      {
+        "batch": 128,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 1536,
+        "compile_compact_ns": 90359476,
+        "compile_full_ns": 10310132,
+        "conditional_error_bound": 0.007029580409136468,
+        "dictionary_setup_ns": 2533516,
+        "dictionary_upload_ns": 127143,
+        "download_compact_ns": 34051,
+        "download_full_ns": 116016,
+        "dtype": "float32",
+        "family": "generic_dense",
+        "first_compact_ns": 1942101,
+        "first_full_ns": 2006108,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 131072,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 91419,
+        "max_compact_top2_error": 0.00014078857020649593,
+        "max_full_error": 0.00016712171202470927,
+        "numpy32_guarded": {
+          "median_ns": 151980,
+          "samples_ns": [
+            190328,
+            152661,
+            147203,
+            151980,
+            155495,
+            145961,
+            145541
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 207354,
+          "samples_ns": [
+            229948,
+            207354,
+            215466,
+            206933,
+            205231,
+            205422,
+            214695
+          ]
+        },
+        "quantization_ns": 16495,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 430612,
+          "samples_ns": [
+            459165,
+            429731,
+            430612,
+            443682,
+            422970,
+            435189,
+            424502
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 517434,
+          "samples_ns": [
+            560308,
+            525225,
+            527548,
+            513758,
+            517414,
+            502892,
+            517434
+          ]
+        },
+        "warm_full": {
+          "median_ns": 106381,
+          "samples_ns": [
+            152581,
+            129025,
+            106912,
+            102305,
+            106381,
+            103707,
+            104278
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 275707,
+          "samples_ns": [
+            440086,
+            333234,
+            284942,
+            255126,
+            275707,
+            265953,
+            247765
+          ]
+        }
+      },
+      {
+        "batch": 128,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 1536,
+        "compile_compact_ns": 115499565,
+        "compile_full_ns": 40933312,
+        "conditional_error_bound": 1.0069780827114179,
+        "dictionary_setup_ns": 2533516,
+        "dictionary_upload_ns": 100903,
+        "download_compact_ns": 34161,
+        "download_full_ns": 93101,
+        "dtype": "bfloat16",
+        "family": "generic_dense",
+        "first_compact_ns": 1915872,
+        "first_full_ns": 1998546,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 131072,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 47301,
+        "max_compact_top2_error": 0.23122463765798784,
+        "max_full_error": 0.36277965240236654,
+        "numpy32_guarded": {
+          "median_ns": 151980,
+          "samples_ns": [
+            190328,
+            152661,
+            147203,
+            151980,
+            155495,
+            145961,
+            145541
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 207354,
+          "samples_ns": [
+            229948,
+            207354,
+            215466,
+            206933,
+            205231,
+            205422,
+            214695
+          ]
+        },
+        "quantization_ns": 473787,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 436611,
+          "samples_ns": [
+            436611,
+            437733,
+            450733,
+            428018,
+            437081,
+            423812,
+            432936
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 514699,
+          "samples_ns": [
+            527659,
+            514610,
+            533428,
+            507508,
+            514699,
+            506557,
+            542892
+          ]
+        },
+        "warm_full": {
+          "median_ns": 112129,
+          "samples_ns": [
+            150558,
+            118469,
+            112129,
+            108414,
+            108254,
+            109376,
+            120463
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 247765,
+          "samples_ns": [
+            458575,
+            278601,
+            247765,
+            272212,
+            247715,
+            234956,
+            229167
+          ]
+        }
+      },
+      {
+        "batch": 2048,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 0,
+        "compact_output_bytes": 24576,
+        "compile_compact_ns": 90419707,
+        "compile_full_ns": 10223311,
+        "conditional_error_bound": 0.007029580409136468,
+        "dictionary_setup_ns": 2533516,
+        "dictionary_upload_ns": 367236,
+        "download_compact_ns": 43796,
+        "download_full_ns": 222006,
+        "dtype": "float32",
+        "family": "generic_dense",
+        "first_compact_ns": 9340333,
+        "first_full_ns": 3402983,
+        "forced_tie_control": true,
+        "full_fallbacks": 0,
+        "full_output_bytes": 2097152,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 160884,
+        "max_compact_top2_error": 0.0001419874459429593,
+        "max_full_error": 0.00019292739324328068,
+        "numpy32_guarded": {
+          "median_ns": 2034080,
+          "samples_ns": [
+            2307183,
+            2188104,
+            2064967,
+            2034080,
+            1994490,
+            1979878,
+            1961139
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 3149459,
+          "samples_ns": [
+            4269906,
+            4176784,
+            3191092,
+            3149459,
+            3100245,
+            3113805,
+            3111622
+          ]
+        },
+        "quantization_ns": 753341,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 6488856,
+          "samples_ns": [
+            6518922,
+            6461985,
+            6363776,
+            6487183,
+            6524870,
+            6488856,
+            6545131
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 6800277,
+          "samples_ns": [
+            6800277,
+            6642318,
+            6754447,
+            7106361,
+            7004156,
+            6816673,
+            6740357
+          ]
+        },
+        "warm_full": {
+          "median_ns": 1261020,
+          "samples_ns": [
+            2362928,
+            1974730,
+            1978906,
+            1246657,
+            1250363,
+            1255621,
+            1261020
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 2351701,
+          "samples_ns": [
+            2815994,
+            2465463,
+            2351701,
+            2388457,
+            2344580,
+            2321695,
+            2280113
+          ]
+        }
+      },
+      {
+        "batch": 2048,
+        "bins": 256,
+        "candidates": 256,
+        "compact_fallbacks": 3,
+        "compact_output_bytes": 24576,
+        "compile_compact_ns": 110915423,
+        "compile_full_ns": 39930294,
+        "conditional_error_bound": 1.0069780827114179,
+        "dictionary_setup_ns": 2533516,
+        "dictionary_upload_ns": 250659,
+        "download_compact_ns": 44578,
+        "download_full_ns": 175185,
+        "dtype": "bfloat16",
+        "family": "generic_dense",
+        "first_compact_ns": 9495999,
+        "first_full_ns": 3253517,
+        "forced_tie_control": true,
+        "full_fallbacks": 3,
+        "full_output_bytes": 2097152,
+        "guarded_top1_errors": 0,
+        "histogram_upload_ns": 129887,
+        "max_compact_top2_error": 0.33032144070563163,
+        "max_full_error": 0.42944902798200246,
+        "numpy32_guarded": {
+          "median_ns": 2034080,
+          "samples_ns": [
+            2307183,
+            2188104,
+            2064967,
+            2034080,
+            1994490,
+            1979878,
+            1961139
+          ]
+        },
+        "numpy64_argmax": {
+          "median_ns": 3149459,
+          "samples_ns": [
+            4269906,
+            4176784,
+            3191092,
+            3149459,
+            3100245,
+            3113805,
+            3111622
+          ]
+        },
+        "quantization_ns": 1074538,
+        "unguarded_compact_top1_errors": 0,
+        "unguarded_full_top1_errors": 0,
+        "warm_compact": {
+          "median_ns": 6405460,
+          "samples_ns": [
+            6405460,
+            6414153,
+            6375334,
+            6385108,
+            6366831,
+            6463908,
+            6449977
+          ]
+        },
+        "warm_compact_end_to_end": {
+          "median_ns": 6787668,
+          "samples_ns": [
+            6894701,
+            6873138,
+            6787668,
+            6791184,
+            6765915,
+            6733716,
+            6776732
+          ]
+        },
+        "warm_full": {
+          "median_ns": 1310235,
+          "samples_ns": [
+            1788147,
+            1990725,
+            1984244,
+            1286618,
+            1310235,
+            1276333,
+            1263934
+          ]
+        },
+        "warm_full_end_to_end": {
+          "median_ns": 2403920,
+          "samples_ns": [
+            2966562,
+            2506375,
+            2418362,
+            2403920,
+            2354185,
+            2328956,
+            2347995
+          ]
+        }
+      }
+    ],
+    "scope": "synthetic dense likelihood scoring; CPU/TPU timings separate, no quantum execution",
+    "seed": 431233,
+    "shots_per_histogram": 64
+  }
+}
