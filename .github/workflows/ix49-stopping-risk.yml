@@ -69,7 +69,8 @@ jobs:
       - run: |
           node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js > /tmp/ix57-audit.json
           cmp /tmp/ix57-audit.json paper/strategy9/ix57_adaptive_quantum_budget/audit.json
-          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js historical > /tmp/ix57-historical-summary.json
-          cmp /tmp/ix57-historical-summary.json paper/strategy9/ix57_adaptive_quantum_budget/historical-summary.json
-          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js fresh > /tmp/ix57-fresh-summary.json
-          cmp /tmp/ix57-fresh-summary.json paper/strategy9/ix57_adaptive_quantum_budget/fresh-summary.json
+          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js historical write /tmp/ix57
+          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js fresh write /tmp/ix57
+          for file in /tmp/ix57/*.json; do
+            cmp "$file" "paper/strategy9/ix57_adaptive_quantum_budget/$(basename "$file")"
+          done
