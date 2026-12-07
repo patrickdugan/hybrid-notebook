@@ -27,7 +27,7 @@ function compile(gates,n,labels,budget,fee=1,opt={}){
  let typed=0,peakBytes=0,peakMeta=0,rows=0,edges=0,peakWidth=labels.length,depth=gates.length-1,done=false,leaf=null;
  let current=labels.slice(),next=null,index=null;
  const mode=opt.mode??'none',stateUpper=opt.stateUpper??Number.MAX_SAFE_INTEGER,widths=[labels.length],branchRatios=[];
- assert(['none','lower','forecast'].includes(mode),'predictor mode');
+ assert(['none','lower','lower-lite','forecast'].includes(mode),'predictor mode');
  let reason='budget',checkpoints=0,checkpointWork=0,lastLower=null,lastUpper=null,lastForecast=null;
  function memory(){peakBytes=Math.max(peakBytes,typed);peakMeta=Math.max(peakMeta,current.length+(next?.length??0)+(index?.size??0))}
  function result(){return {complete:done,spent:m.spent,visits:m.visits,traffic:m.traffic,rows,edges,peakWidth,peakBytes,peakMeta,depth,leafCount:leaf?.length??0,reason,checkpoints,checkpointWork,widths,lastLower,lastUpper,lastForecast,plan:done?{gates,n,labels,den,layers,leaf,typed,peakBytes,peakMeta,rows,edges}:null}}
@@ -38,13 +38,13 @@ function compile(gates,n,labels,budget,fee=1,opt={}){
   if(mode!=="none"){
    // Pay the suffix metadata scans and checkpoint arithmetic slots. Width
    // cannot decrease at a Pauli rotation: its one/two-label blocks are disjoint.
-   const cost=depth+1+4;
+   const cost=mode==='lower-lite'?4:depth+1+4;
    if(!m.take(0,cost))return result();
    checkpoints++;checkpointWork+=fee*cost;
    const R=depth+1,L=4**n,lowerRows=R*k;
    let upperRows=0,upperWidth=k,forecastRows=0,forecastWidth=k;
    const rho=branchRatios.length?branchRatios.reduce((a,b)=>a+b,0)/branchRatios.length:1;
-   for(let j=depth;j>=0;j--){
+   if(mode!=='lower-lite')for(let j=depth;j>=0;j--){
     upperRows+=upperWidth;forecastRows+=forecastWidth;
     if(gates[j].c&&gates[j].s){upperWidth=Math.min(L,2*upperWidth);forecastWidth=Math.min(L,Math.ceil(forecastWidth*rho))}
    }
@@ -53,7 +53,7 @@ function compile(gates,n,labels,budget,fee=1,opt={}){
    const maxDiscovery=upperRows*(1+13*fee)+2*fee*R;
    const minEval=(rows+lowerRows)*(1+5*fee)+fee*(edges+lowerRows+gates.length+3*k+1+2*labels.length);
    const estDiscovery=Math.ceil(forecastRows*(1+11.5*fee)+2*fee*R);
-   lastLower={discovery:minDiscovery,evaluation:minEval};lastUpper={discovery:maxDiscovery,rows:upperRows,leaf:upperWidth};lastForecast=estDiscovery;
+   lastLower={discovery:minDiscovery,evaluation:minEval};lastUpper=mode==='lower-lite'?null:{discovery:maxDiscovery,rows:upperRows,leaf:upperWidth};lastForecast=mode==='lower-lite'?null:estDiscovery;
    if(minDiscovery>budget-m.spent){reason="lower-probe";return result()}
    if(minEval>stateUpper){reason="lower-eval";return result()}
    if(mode==="forecast"&&branchRatios.length>=2&&estDiscovery>budget-m.spent){reason="forecast";return result()}
