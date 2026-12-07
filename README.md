@@ -38,6 +38,8 @@ The original folder names and Git tree identities are preserved under [paper/str
 
 - [IX-56 hybrid quantum observable notebook](paper/strategy9/ix56_quantum_observable_notebook): noncommuting Pauli queries, exact truncated Heisenberg certificates, persistent grouped simulated shots and retrospective confidence intervals.
 
+- [IX-57 adaptive quantum/classical budget](paper/strategy9/ix57_adaptive_quantum_budget): charged refinement, certified fallback reservation, historical and fresh simulated shot replays.
+
 ## Reproduction
 
 From the root of a Git checkout:
@@ -62,6 +64,9 @@ From the root of a Git checkout:
     node paper/strategy9/ix55_retro_credit/retro.js latent
     node paper/strategy9/ix56_quantum_observable_notebook/quantum.js
     node paper/strategy9/ix56_quantum_observable_notebook/quantum.js replay
+    node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js
+    node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js historical
+    node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js fresh
 
 The new CPU-only CI checks the archival tree identities and regenerates both IX-49 receipts. Historical study READMEs describe their original replay conditions; some require upstream fixtures, other repositories, Lean or Qiskit. Historical hosted pass status does not imply that all historical replays are self-contained here. No live hardware work is scheduled by the new workflow.
 

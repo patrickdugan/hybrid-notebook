@@ -66,3 +66,10 @@ jobs:
           cmp /tmp/ix56-audit.json paper/strategy9/ix56_quantum_observable_notebook/audit.json
           node paper/strategy9/ix56_quantum_observable_notebook/quantum.js replay > /tmp/ix56-replay.json
           cmp /tmp/ix56-replay.json paper/strategy9/ix56_quantum_observable_notebook/replay.json
+      - run: |
+          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js > /tmp/ix57-audit.json
+          cmp /tmp/ix57-audit.json paper/strategy9/ix57_adaptive_quantum_budget/audit.json
+          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js historical > /tmp/ix57-historical-summary.json
+          cmp /tmp/ix57-historical-summary.json paper/strategy9/ix57_adaptive_quantum_budget/historical-summary.json
+          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js fresh > /tmp/ix57-fresh-summary.json
+          cmp /tmp/ix57-fresh-summary.json paper/strategy9/ix57_adaptive_quantum_budget/fresh-summary.json
