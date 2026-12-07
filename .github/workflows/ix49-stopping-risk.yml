@@ -203,3 +203,24 @@ jobs:
       - name: Time exact engines on hosted CPU
         run: |
           node --expose-gc paper/strategy9/ix66_overlap_cache/timing.js
+  ix67:
+    name: IX-67 value-weighted packed admission
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay deterministic IX-67 receipts
+        run: |
+          p=paper/strategy9/ix67_weighted_admission
+          for mode in audit matched fresh natural-matched natural-fresh; do
+            node "$p/study.js" "$mode" > "/tmp/ix67-$mode.json"
+            cmp "/tmp/ix67-$mode.json" "$p/$mode.json"
+          done
+          node "$p/verify.js" > /tmp/ix67-summary.json
+          cmp /tmp/ix67-summary.json "$p/summary.json"
+      - name: Time packed and object caches on hosted CPU
+        run: |
+          node --expose-gc paper/strategy9/ix67_weighted_admission/timing.js

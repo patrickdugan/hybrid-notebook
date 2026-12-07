@@ -116,7 +116,18 @@ function audit(E,B,I){
   }
   assert(Q.evictions>0&&Q.bytes===96&&Q.setupWork===16,"packed eviction/setup");forced++;
  }
- return {schema:"ix67-audit-v1",exact,forced,rows};
+ // Direct, charged rank-selection witnesses independent of circuit evaluation.
+ function m(cap){return {cap,fee:1,spent:0,take(v,t){if(this.spent+v+t>this.cap)return false;this.spent+=v+t;return true}}}
+ const Q=I.packedCache(8,4,4,"tree");
+ const first=m(7);assert(I.packedGet(Q,0,1,first)===false&&first.spent===7&&Q.bytes===0&&Q.setupLeft===9,"partial setup");
+ const second=m(13);assert(I.packedGet(Q,0,1,second)===null&&second.spent===13&&Q.bytes===96,"setup resume");
+ Q.epoch=1;
+ for(let k=1;k<=4;k++){const z=m(100);I.packedPut(Q,0,k,{value:BigInt(-k),weight:2*k+1},z);assert(z.spent===20,"empty slot charge")}
+ let z=m(100);I.packedPut(Q,0,5,{value:5n,weight:1},z);assert(z.spent===16&&Q.rejected===1&&Q.writes===4,"lower score rejection");
+ z=m(100);I.packedPut(Q,0,6,{value:6n,weight:12},z);assert(z.spent===21&&Q.evictions===1&&Q.peak===4,"high score replacement");
+ assert(I.packedGet(Q,0,1,m(100))===null&&I.packedGet(Q,0,6,m(100)).value===6n&&I.packedGet(Q,0,2,m(100)).value===-2n,"tagged victim and signed value");
+ const reads=Q.admissionReads,writes=Q.writes;z=m(15);I.packedPut(Q,0,7,{value:7n,weight:20},z);assert(z.spent===0&&Q.admissionReads===reads&&Q.writes===writes,"unaffordable scan skipped");
+ return {schema:"ix67-audit-v2",exact,forced,rankChecks:10,rows};
 }
 module.exports={fixture,arms,run,study,naturalStudy,audit};
 if(require.main===module){
