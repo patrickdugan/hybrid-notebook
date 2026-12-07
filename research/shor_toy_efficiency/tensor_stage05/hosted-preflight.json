@@ -1,0 +1,50 @@
+{
+  "tested_commit": "7ff013b124ad6b25829eefccc46f3ddf657543f3",
+  "workflow_run": 47842677425,
+  "artifact": {
+    "id": 16069172697,
+    "name": "tg-shor05-frozen-cpu",
+    "bytes": 6787,
+    "sha256": "20a2f926781bbfc88d18ced85e3a47d7ea33a33988709b5c796310dd9f3d29f7",
+    "expires_at": "2027-03-07T14:30:19Z"
+  },
+  "files": {
+    "job1.qpy": {
+      "bytes": 28260,
+      "sha256": "6e02ab7e97a750dc4f6f9db9bf8bf736cc3e4c6336174894ccb93537adcf7e3d"
+    },
+    "power.json": {
+      "bytes": 2209,
+      "sha256": "5b13c81e15ea7fd2ac0aac0a3bee8daf0f8fb818673c9b314b02dbf2c45e7e01"
+    },
+    "registry.json": {
+      "bytes": 63880,
+      "sha256": "4c452b8af5f8b0feb55b391d917d1447829d9e77bf97093b410910bc937eafcc"
+    },
+    "summary.json": {
+      "bytes": 11793,
+      "sha256": "7421f84c31e0a0c5b13b5aab4b0b4df33373c3551ce19e0bcdf463f00032ccf6"
+    }
+  },
+  "archive_verification": {
+    "sha256": true,
+    "crc": true,
+    "recursive_fingerprints": 16,
+    "summary_consistency": true
+  },
+  "cpu_workflows": [
+    {
+      "name": "TG-SHOR-05 matched phase-feedback CPU preflight",
+      "id": 47842677425,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 47842677005,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "qpu_seconds": 0
+}

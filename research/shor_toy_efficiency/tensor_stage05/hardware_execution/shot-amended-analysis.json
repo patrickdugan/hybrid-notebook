@@ -1,0 +1,287 @@
+{
+  "id": "TG-SHOR-05",
+  "scope": "two simultaneous raw mean differences, independent bounded shot model; descriptive prefix adjustment, no mechanism identification",
+  "total_shots": 32768,
+  "alpha": 0.05,
+  "family_size": 2,
+  "contrast_radius": 0.046256474603149945,
+  "means": {
+    "static": {
+      "X": 0.976806640625,
+      "Y": -0.00439453125
+    },
+    "dynamic": {
+      "X": 0.95751953125,
+      "Y": -0.025634765625
+    }
+  },
+  "contrasts": {
+    "X": {
+      "estimate": -0.019287109375,
+      "interval": [
+        -0.06554358397814994,
+        0.026969365228149945
+      ],
+      "excludes_zero": false,
+      "recorded_prefix_adjusted_descriptive": -0.006696952601774581
+    },
+    "Y": {
+      "estimate": -0.021240234375,
+      "interval": [
+        -0.06749670897814994,
+        0.025016240228149945
+      ],
+      "excludes_zero": false,
+      "recorded_prefix_adjusted_descriptive": -0.028334069625513682
+    }
+  },
+  "quality": {
+    "static_x_mean_at_least_0p85": true,
+    "all_prefix_match_at_least_0p90": true
+  },
+  "primary_x_loss": false,
+  "primary_y_bias": false,
+  "interpretable_discrepancy": false,
+  "per_pub": {
+    "static_p0_X": {
+      "mode": "static",
+      "command": 0,
+      "axis": "X",
+      "mean": 0.9921875,
+      "recorded_prefix_counts": [
+        2029,
+        9,
+        10,
+        0
+      ],
+      "prefix_match": 0.99072265625,
+      "recorded_prefix_model_mean": 1,
+      "residual_mean": -0.0078125
+    },
+    "static_p0_Y": {
+      "mode": "static",
+      "command": 0,
+      "axis": "Y",
+      "mean": 0.021484375,
+      "recorded_prefix_counts": [
+        2035,
+        3,
+        10,
+        0
+      ],
+      "prefix_match": 0.99365234375,
+      "recorded_prefix_model_mean": 0,
+      "residual_mean": 0.021484375
+    },
+    "static_p1_X": {
+      "mode": "static",
+      "command": 1,
+      "axis": "X",
+      "mean": 0.998046875,
+      "recorded_prefix_counts": [
+        29,
+        2009,
+        0,
+        10
+      ],
+      "prefix_match": 0.98095703125,
+      "recorded_prefix_model_mean": 1,
+      "residual_mean": -0.001953125
+    },
+    "static_p1_Y": {
+      "mode": "static",
+      "command": 1,
+      "axis": "Y",
+      "mean": 0.0078125,
+      "recorded_prefix_counts": [
+        21,
+        2018,
+        0,
+        9
+      ],
+      "prefix_match": 0.9853515625,
+      "recorded_prefix_model_mean": 0,
+      "residual_mean": 0.0078125
+    },
+    "static_p2_X": {
+      "mode": "static",
+      "command": 2,
+      "axis": "X",
+      "mean": 0.953125,
+      "recorded_prefix_counts": [
+        24,
+        0,
+        2017,
+        7
+      ],
+      "prefix_match": 0.98486328125,
+      "recorded_prefix_model_mean": 1,
+      "residual_mean": -0.046875
+    },
+    "static_p2_Y": {
+      "mode": "static",
+      "command": 2,
+      "axis": "Y",
+      "mean": -0.0234375,
+      "recorded_prefix_counts": [
+        24,
+        0,
+        2020,
+        4
+      ],
+      "prefix_match": 0.986328125,
+      "recorded_prefix_model_mean": 0,
+      "residual_mean": -0.0234375
+    },
+    "static_p3_X": {
+      "mode": "static",
+      "command": 3,
+      "axis": "X",
+      "mean": 0.9638671875,
+      "recorded_prefix_counts": [
+        0,
+        22,
+        31,
+        1995
+      ],
+      "prefix_match": 0.97412109375,
+      "recorded_prefix_model_mean": 1,
+      "residual_mean": -0.0361328125
+    },
+    "static_p3_Y": {
+      "mode": "static",
+      "command": 3,
+      "axis": "Y",
+      "mean": -0.0234375,
+      "recorded_prefix_counts": [
+        1,
+        21,
+        31,
+        1995
+      ],
+      "prefix_match": 0.97412109375,
+      "recorded_prefix_model_mean": 0,
+      "residual_mean": -0.0234375
+    },
+    "dynamic_p0_X": {
+      "mode": "dynamic",
+      "command": 0,
+      "axis": "X",
+      "mean": 0.98828125,
+      "recorded_prefix_counts": [
+        2034,
+        5,
+        9,
+        0
+      ],
+      "prefix_match": 0.9931640625,
+      "recorded_prefix_model_mean": 0.9948903974150062,
+      "residual_mean": -0.006609147415006178
+    },
+    "dynamic_p0_Y": {
+      "mode": "dynamic",
+      "command": 0,
+      "axis": "Y",
+      "mean": -0.0107421875,
+      "recorded_prefix_counts": [
+        2034,
+        8,
+        6,
+        0
+      ],
+      "prefix_match": 0.9931640625,
+      "recorded_prefix_model_mean": -0.005691823364009951,
+      "residual_mean": -0.005050364135990049
+    },
+    "dynamic_p1_X": {
+      "mode": "dynamic",
+      "command": 1,
+      "axis": "X",
+      "mean": 0.97265625,
+      "recorded_prefix_counts": [
+        28,
+        2008,
+        1,
+        11
+      ],
+      "prefix_match": 0.98046875,
+      "recorded_prefix_model_mean": 0.9904814925070361,
+      "residual_mean": -0.0178252425070361
+    },
+    "dynamic_p1_Y": {
+      "mode": "dynamic",
+      "command": 1,
+      "axis": "Y",
+      "mean": -0.0234375,
+      "recorded_prefix_counts": [
+        27,
+        2012,
+        1,
+        8
+      ],
+      "prefix_match": 0.982421875,
+      "recorded_prefix_model_mean": 0.005070691558032341,
+      "residual_mean": -0.02850819155803234
+    },
+    "dynamic_p2_X": {
+      "mode": "dynamic",
+      "command": 2,
+      "axis": "X",
+      "mean": 0.935546875,
+      "recorded_prefix_counts": [
+        29,
+        0,
+        2013,
+        6
+      ],
+      "prefix_match": 0.98291015625,
+      "recorded_prefix_model_mean": 0.9849817581480075,
+      "residual_mean": -0.04943488314800748
+    },
+    "dynamic_p2_Y": {
+      "mode": "dynamic",
+      "command": 2,
+      "axis": "Y",
+      "mean": -0.0078125,
+      "recorded_prefix_counts": [
+        17,
+        0,
+        2025,
+        6
+      ],
+      "prefix_match": 0.98876953125,
+      "recorded_prefix_model_mean": 0.006229179351992537,
+      "residual_mean": -0.014041679351992537
+    },
+    "dynamic_p3_X": {
+      "mode": "dynamic",
+      "command": 3,
+      "axis": "X",
+      "mean": 0.93359375,
+      "recorded_prefix_counts": [
+        0,
+        31,
+        39,
+        1978
+      ],
+      "prefix_match": 0.9658203125,
+      "recorded_prefix_model_mean": 0.9792857248370486,
+      "residual_mean": -0.045691974837048566
+    },
+    "dynamic_p3_Y": {
+      "mode": "dynamic",
+      "command": 3,
+      "axis": "Y",
+      "mean": -0.060546875,
+      "recorded_prefix_counts": [
+        0,
+        24,
+        32,
+        1992
+      ],
+      "prefix_match": 0.97265625,
+      "recorded_prefix_model_mean": 0.022767293456039804,
+      "residual_mean": -0.08331416845603981
+    }
+  }
+}
