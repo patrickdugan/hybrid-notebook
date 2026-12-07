@@ -1,0 +1,40 @@
+name: BOLT-01 read-only provenance pilot
+on:
+  push:
+    branches: [research/bolt-01-provenance]
+    paths:
+      - 'research/provenance/bolt01/**'
+      - '.github/workflows/bolt01-provenance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  provenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install fixed release with locked dependencies
+        run: |
+          set -euo pipefail
+          rustc --version
+          cargo --version
+          git --version
+          cargo install git-bolt --version '=1.2.1' --locked --root "$RUNNER_TEMP/bolt01-tools"
+          echo "$RUNNER_TEMP/bolt01-tools/bin" >> "$GITHUB_PATH"
+      - name: Execute isolated pilot
+        run: |
+          set -euo pipefail
+          p=research/provenance/bolt01
+          python3 -m py_compile "$p/pilot.py"
+          python3 "$p/pilot.py" --out "$RUNNER_TEMP/bolt01-receipt"
+          (cd "$RUNNER_TEMP/bolt01-receipt" && sha256sum -c receipt.sha256)
+      - name: Archive receipt even on test failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: bolt01-receipt
+          path: ${{ runner.temp }}/bolt01-receipt/
+          if-no-files-found: warn
