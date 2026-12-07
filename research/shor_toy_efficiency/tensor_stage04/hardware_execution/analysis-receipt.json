@@ -1,0 +1,270 @@
+{
+  "input_commit": "1a53be96e7e7714859b7f470ee365aabd09972c5",
+  "analyzer_blob": "a2a5253dc6655a44ee02b2d3d80a3d2b28295a84",
+  "hosted_summary_blob": "26da7b4954ec28aeb321a879f08b2b7487693155",
+  "counts_blob": "aa5dc7b443af8ea4e5eb73f2a41f5b675e312797",
+  "registered": {
+    "scope": "public toy order recovery, seven simultaneous fixed Hoeffding contrasts, conditional on independent bounded shots; dynamic pilot only",
+    "shots": 12288,
+    "alpha": 0.05,
+    "family_size": 7,
+    "primary_pair": [
+      "coherent4",
+      "block2"
+    ],
+    "success": {
+      "coherent4": {
+        "estimate": 0.328125,
+        "interval": [
+          0.29103482535143244,
+          0.36521517464856756
+        ]
+      },
+      "block3": {
+        "estimate": 0.2734375,
+        "interval": [
+          0.23634732535143246,
+          0.31052767464856756
+        ]
+      },
+      "block2": {
+        "estimate": 0.283203125,
+        "interval": [
+          0.24611295035143246,
+          0.32029329964856756
+        ]
+      },
+      "recycle1": {
+        "estimate": 0.22705078125,
+        "interval": [
+          0.18996060660143246,
+          0.26414095589856756
+        ]
+      }
+    },
+    "differences_vs_coherent": {
+      "block3": {
+        "estimate": -0.0546875,
+        "interval": [
+          -0.10714092801879097,
+          -0.002234071981209035
+        ],
+        "above_zero": false
+      },
+      "block2": {
+        "estimate": -0.044921875,
+        "interval": [
+          -0.09737530301879097,
+          0.007531553018790965
+        ],
+        "above_zero": false
+      },
+      "recycle1": {
+        "estimate": -0.10107421875,
+        "interval": [
+          -0.15352764676879097,
+          -0.048620790731209035
+        ],
+        "above_zero": false
+      }
+    },
+    "per_job": {
+      "j1_coherent4": 0.3369140625,
+      "j1_block3": 0.2783203125,
+      "j1_block2": 0.2890625,
+      "j1_recycle1": 0.232421875,
+      "j2_recycle1": 0.2216796875,
+      "j2_block2": 0.27734375,
+      "j2_block3": 0.2685546875,
+      "j2_coherent4": 0.3193359375
+    },
+    "feedback_control_success": {
+      "j1_feedback0": 0.984375,
+      "j1_feedback1": 0.9296875,
+      "j2_feedback1": 0.9326171875,
+      "j2_feedback0": 0.9853515625
+    },
+    "active_physical_wires": {
+      "coherent4": 7,
+      "block3": 6,
+      "block2": 5,
+      "recycle1": 4
+    },
+    "gate_components": {
+      "both_lower_above_uniform": false,
+      "block2_lower_difference_at_least_minus_0p075": false,
+      "block2_active_width_reduction_at_least_15pct": true,
+      "feedback_controls_at_least_90pct": true
+    },
+    "pilot_advancement": false
+  },
+  "descriptive": {
+    "scope": "descriptive finite-instance summaries; not per-arm timing or causation",
+    "per_arm": {
+      "coherent4": {
+        "accepted": 672,
+        "per_job_accepted": [
+          345,
+          327
+        ],
+        "tv_from_ideal": 0.46272061377607965,
+        "distribution": [
+          0.146484375,
+          0.03564453125,
+          0.04931640625,
+          0.072265625,
+          0.04150390625,
+          0.09375,
+          0.08349609375,
+          0.0458984375,
+          0.0625,
+          0.0400390625,
+          0.048828125,
+          0.10205078125,
+          0.046875,
+          0.041015625,
+          0.06103515625,
+          0.029296875
+        ],
+        "cz": 157,
+        "physical_wires": 7
+      },
+      "block3": {
+        "accepted": 560,
+        "per_job_accepted": [
+          285,
+          275
+        ],
+        "tv_from_ideal": 0.47736905127607987,
+        "distribution": [
+          0.169921875,
+          0.052734375,
+          0.04443359375,
+          0.0478515625,
+          0.048828125,
+          0.095703125,
+          0.03662109375,
+          0.04638671875,
+          0.0576171875,
+          0.056640625,
+          0.06689453125,
+          0.07421875,
+          0.05810546875,
+          0.05029296875,
+          0.05126953125,
+          0.04248046875
+        ],
+        "cz": 157,
+        "physical_wires": 6
+      },
+      "block2": {
+        "accepted": 580,
+        "per_job_accepted": [
+          296,
+          284
+        ],
+        "tv_from_ideal": 0.4127052536661793,
+        "distribution": [
+          0.216796875,
+          0.05029296875,
+          0.0400390625,
+          0.03759765625,
+          0.0556640625,
+          0.08447265625,
+          0.0498046875,
+          0.0439453125,
+          0.03466796875,
+          0.04736328125,
+          0.04638671875,
+          0.1025390625,
+          0.04052734375,
+          0.04150390625,
+          0.0302734375,
+          0.078125
+        ],
+        "cz": 128,
+        "physical_wires": 5
+      },
+      "recycle1": {
+        "accepted": 465,
+        "per_job_accepted": [
+          238,
+          227
+        ],
+        "tv_from_ideal": 0.5215919724161792,
+        "distribution": [
+          0.1640625,
+          0.083984375,
+          0.0537109375,
+          0.04638671875,
+          0.05419921875,
+          0.06103515625,
+          0.03369140625,
+          0.04931640625,
+          0.056640625,
+          0.05224609375,
+          0.048828125,
+          0.08349609375,
+          0.05126953125,
+          0.0537109375,
+          0.04296875,
+          0.064453125
+        ],
+        "cz": 127,
+        "physical_wires": 4
+      }
+    },
+    "per_job_block2_minus_coherent": [
+      -0.0478515625,
+      -0.0419921875
+    ],
+    "block2_recovery_per_active_wire_ratio": 1.2083333333333333,
+    "block2_width_reduction": 0.2857142857142857,
+    "block2_cz_reduction": 0.1847133757961783
+  },
+  "execution": [
+    {
+      "job": 1,
+      "job_id": "dcbbcucaia7s73esmkc0",
+      "billed_qpu_seconds": 4,
+      "remaining_after_seconds": 88,
+      "chunks": 1,
+      "chunk_wall_seconds": [
+        2.741993
+      ],
+      "device_circuit_seconds": 1.684808704,
+      "pubs": 6,
+      "shots_per_pub": 1024,
+      "qpy_sha256": "2b6f228ff8e5f808dc62a73bc39a76cf25faeb6df5e7c3b898b1a428ff5eccda",
+      "calibration_timestamp": "2026-12-07T20:48:28+08:00",
+      "job_timestamps": {
+        "created": "2026-12-07T13:36:57.508767Z",
+        "finished": "2026-12-07T13:45:32.412093Z",
+        "running": "2026-12-07T13:37:56.421388Z"
+      }
+    },
+    {
+      "job": 2,
+      "job_id": "dcbbhra47qes73bmeutg",
+      "billed_qpu_seconds": 4,
+      "remaining_after_seconds": 84,
+      "chunks": 1,
+      "chunk_wall_seconds": [
+        4.599421
+      ],
+      "device_circuit_seconds": 1.68480896,
+      "pubs": 6,
+      "shots_per_pub": 1024,
+      "qpy_sha256": "55eb9610e82161e525ca8e2e8fcb7a3cdfcc6e841d35c654f926ee47c2f0e2b9",
+      "calibration_timestamp": "2026-12-07T20:48:28+08:00",
+      "job_timestamps": {
+        "created": "2026-12-07T13:47:25.610908Z",
+        "finished": "2026-12-07T13:47:34.189864Z",
+        "running": "2026-12-07T13:47:26.660153Z"
+      }
+    }
+  ],
+  "pre_submission_timing_gate_overridden": true,
+  "independent_replay": "Frozen arithmetic reproduced in JS runtime; 12 per-PUB counts, job union and provider fingerprint records matched pinned hosted summary. Hosted Python CLI and archive audit required.",
+  "additional_qpu_seconds": 0
+}
