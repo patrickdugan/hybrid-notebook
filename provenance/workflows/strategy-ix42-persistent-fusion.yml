@@ -1,0 +1,58 @@
+name: IX-42 persistent generic observable benchmark
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'paper/strategy9/ix42_persistent_fusion/**'
+      - '.github/workflows/strategy-ix42-persistent-fusion.yml'
+permissions:
+  contents: read
+jobs:
+  persistent-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Native dependencies
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libboost-dev
+      - name: Build, validate and measure persistent workers
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=paper/strategy9/ix42_persistent_fusion
+          out="$RUNNER_TEMP/ix42"
+          mkdir -p "$out"
+          python "$p/prepare.py"
+          g++ --version > "$out/compiler.txt"
+          lscpu > "$out/cpu.txt"
+          python --version > "$out/python.txt"
+          g++ -std=c++17 -O3 -DNDEBUG "$p/worker.cpp" -o "$out/native"
+          cpu=$(python -c 'import os;print(min(os.sched_getaffinity(0)))')
+          echo "$cpu" > "$out/pinned_cpu.txt"
+          ulimit -v 6291456
+          taskset -c "$cpu" "$out/native" controls | tee "$out/controls.txt"
+          taskset -c "$cpu" python "$p/benchmark.py" cal "$out/native" "$out/cal" "$out/policy.json"
+          sha256sum "$out/policy.json" > "$out/policy.sha256"
+          chmod a-w "$out/policy.json"
+          taskset -c "$cpu" python "$p/benchmark.py" confirm "$out/native" "$out/confirm" "$out/policy.json"
+          sha256sum -c "$out/policy.sha256"
+          python - "$out/confirm/summary.json" <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1]))
+          assert r["cases"]==7 and r["paired_trials"]==14
+          assert r["timed_workers"]==56 and r["fresh_reference_workers"]==14
+          assert r["interval_checks"]==33792
+          s=r["comparisons"]["long-full-fixed"]["adaptive_vs_batch"]
+          gate=s["all_in_median_savings_ns"]>0 and s["all_in_wins"]==2
+          print(json.dumps({"advancement_gate":gate,"long_fixed_dense":s},sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ix42-native-receipts
+          path: ${{ runner.temp }}/ix42/

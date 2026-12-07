@@ -1,0 +1,76 @@
+name: Strategy IX-39a integrated spectral pipeline
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'paper/strategy9/ix39a_integrated_pipeline/**'
+      - '.github/workflows/strategy-ix39a-integrated-pipeline.yml'
+permissions:
+  contents: read
+jobs:
+  native-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install native headers
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libboost-dev
+      - name: Replay fixed policy and independent references
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=paper/strategy9/ix39a_integrated_pipeline
+          out="$RUNNER_TEMP/ix39a"
+          mkdir -p "$out"
+          g++ --version > "$out/compiler.txt"
+          lscpu > "$out/cpu.txt"
+          python --version > "$out/python.txt"
+          g++ -O3 -DNDEBUG -std=c++17 "$p/pipeline.cpp" -o "$out/native"
+          cpu=$(python -c 'import os;print(min(os.sched_getaffinity(0)))')
+          rule=$(python -c 'import json,sys;print(*json.load(open(sys.argv[1]))["rule"])' "$p/policy.json")
+          ulimit -v 6291456
+          for mode in cal toy confirm; do
+            python "$p/fixtures.py" "$mode" > "$out/$mode.txt"
+            extra=()
+            args=()
+            pol="$p/policy.json"
+            if [ "$mode" = cal ]; then
+              pol="$out/diagnostic_recalibrated_policy.json"
+            else
+              read -r -a args <<< "$rule"
+            fi
+            if [ "$mode" = toy ]; then
+              extra=(--parent paper/strategy9/ix35_observable_adjoint/results.json)
+            fi
+            /usr/bin/time -v -o "$out/$mode.time" timeout 180 taskset -c "$cpu" "$out/native" 3 "${args[@]}" < "$out/$mode.txt" > "$out/$mode.tsv"
+            python "$p/summarize.py" "$mode" "$out/$mode.tsv" --policy "$pol" "${extra[@]}" --out "$out/${mode}_report.json" > "$out/${mode}_summary.json"
+            python "$p/independent.py" "$mode" "$out/$mode.tsv" > "$out/${mode}_independent.json"
+          done
+          python - "$out" "$p/local_summary_compact.json" <<'PY'
+          import hashlib, json, pathlib, sys
+          p=pathlib.Path(sys.argv[1])
+          local=json.loads(pathlib.Path(sys.argv[2]).read_text())
+          for mode in ('cal','toy','confirm'):
+              q=json.loads((p/(mode+'_report.json')).read_text())
+              a=local['cohorts'][mode]['checks']
+              for k in ('batches','queries','timed_interval_checks','reference_sha256'):
+                  assert q['checks'][k]==a[k], (mode,k,q['checks'][k],a[k])
+              assert q['checks']['max_radius']<=.005
+              assert hashlib.sha256((p/(mode+'.txt')).read_bytes()).hexdigest()==local['inputs_sha256'][mode]
+              expect=next(x for x in local['independent_checks'] if x['mode']==mode)
+              assert json.loads((p/(mode+'_independent.json')).read_text())==expect
+              if mode=='toy':assert q['checks']['parent_exact_matches']==60
+              if mode!='cal':assert q['policy']['rule']==[0,4000,0,50,0,0]
+              print(mode,q['checks'],q['summary'].get('choices',{}))
+          PY
+          rm "$out/native" "$out/"*.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ix39a-native-raw-receipts
+          path: ${{ runner.temp }}/ix39a/

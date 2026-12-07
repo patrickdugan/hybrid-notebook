@@ -1,0 +1,1240 @@
+{
+  "schema": 1,
+  "source_repository": "patrickdugan/semaev-index-calculus",
+  "destination_repository": "patrickdugan/hybrid-notebook",
+  "scope": "Current IX-39a–IX-43q research thread, supporting IX-37a/38a classical kernels, IX-38 eager reuse comparison and required runtime source, latest IX-42 persistent fusion report, original CPU workflows archived as inert reference files.",
+  "source_visibility_at_import": "private",
+  "destination_visibility_at_import": "public",
+  "imported_blob_count": 140,
+  "imported_bytes": 1581944,
+  "omission_count": 2,
+  "snapshots": [
+    {
+      "commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "pr": "https://github.com/patrickdugan/semaev-index-calculus/pull/130",
+      "directories": [
+        "ix37a_native_precision",
+        "ix38a_dyadic_radon",
+        "ix39a_integrated_pipeline"
+      ],
+      "archived_workflows": [
+        "strategy-ix37a-native-precision.yml",
+        "strategy-ix38a-dyadic-radon.yml",
+        "strategy-ix39a-integrated-pipeline.yml"
+      ]
+    },
+    {
+      "commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "pr": "https://github.com/patrickdugan/semaev-index-calculus/pull/131",
+      "directories": [
+        "ix40a_fused_adjoint_pilot"
+      ],
+      "archived_workflows": [
+        "strategy-ix40a-fused-adjoint-pilot.yml"
+      ]
+    },
+    {
+      "commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "pr": "https://github.com/patrickdugan/semaev-index-calculus/pull/133",
+      "directories": [
+        "ix41q_fez_observable"
+      ],
+      "archived_workflows": [
+        "strategy-ix41q-preflight.yml"
+      ]
+    },
+    {
+      "commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "pr": "https://github.com/patrickdugan/semaev-index-calculus/pull/138",
+      "directories": [
+        "ix42q_matched_phase"
+      ],
+      "archived_workflows": [
+        "strategy-ix42q-preflight.yml"
+      ]
+    },
+    {
+      "commit": "7a935053b2331614c1acdd93384f61157d4faf6d",
+      "pr": "https://github.com/patrickdugan/semaev-index-calculus/pull/145",
+      "directories": [
+        "ix43q_phase_depth"
+      ],
+      "archived_workflows": [
+        "strategy-ix43q-preflight.yml"
+      ]
+    },
+    {
+      "commit": "1f6243b518137a5bb108b88059d3df30e373ca60",
+      "pr": "https://github.com/patrickdugan/semaev-index-calculus/pull/136",
+      "directories": [
+        "ix42_persistent_fusion"
+      ],
+      "archived_workflows": [
+        "strategy-ix42-persistent-fusion.yml"
+      ]
+    },
+    {
+      "commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "pr": "https://github.com/patrickdugan/semaev-index-calculus/pull/135",
+      "directories": [
+        "ix38_eager_reuse",
+        "ix38_runtime_prep"
+      ],
+      "archived_workflows": []
+    }
+  ],
+  "files": [
+    {
+      "path": "paper/strategy9/ix37a_native_precision/fixtures.py",
+      "source_path": "paper/strategy9/ix37a_native_precision/fixtures.py",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "dc16d4c11d43a9f98664fc968484b4991926b368",
+      "bytes": 4696,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix37a_native_precision/fixtures.py"
+    },
+    {
+      "path": "paper/strategy9/ix37a_native_precision/local_medians.tsv",
+      "source_path": "paper/strategy9/ix37a_native_precision/local_medians.tsv",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "f2c23c335df27ad1ec40c11a34d76572968ac6a8",
+      "bytes": 8255,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix37a_native_precision/local_medians.tsv"
+    },
+    {
+      "path": "paper/strategy9/ix37a_native_precision/local_summary.json",
+      "source_path": "paper/strategy9/ix37a_native_precision/local_summary.json",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "bd41a7afa0a7edea7084236d9c7fe59f86d8d9b7",
+      "bytes": 3306,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix37a_native_precision/local_summary.json"
+    },
+    {
+      "path": "paper/strategy9/ix37a_native_precision/native.cpp",
+      "source_path": "paper/strategy9/ix37a_native_precision/native.cpp",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "d780cb2b62f21d293920a2e5cd74195457c6c9a3",
+      "bytes": 12052,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix37a_native_precision/native.cpp"
+    },
+    {
+      "path": "paper/strategy9/ix37a_native_precision/README.md",
+      "source_path": "paper/strategy9/ix37a_native_precision/README.md",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "4bde13dac0e6a807a4d43509a5bf3c667eb534ca",
+      "bytes": 7754,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix37a_native_precision/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix37a_native_precision/summarize.py",
+      "source_path": "paper/strategy9/ix37a_native_precision/summarize.py",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "b94431d6c14e4d7b8c74770aec4c76f3c6ce2fa6",
+      "bytes": 4068,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix37a_native_precision/summarize.py"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/analyze.py",
+      "source_path": "paper/strategy9/ix38_eager_reuse/analyze.py",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "5477e0570bb71412832c886dcbbec48eefba5c0c",
+      "bytes": 9603,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/analyze.py"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/long-plan.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/long-plan.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "257e5a6667fb279194e93fc173c90de082d27a9a",
+      "bytes": 425,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/long-plan.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/long.py",
+      "source_path": "paper/strategy9/ix38_eager_reuse/long.py",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "2fef59c98d5aff7993c28570603975240f9b6aa5",
+      "bytes": 6208,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/long.py"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/plan.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/plan.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "bcf24d205973eb9103db1ffdfc660bf255b008c4",
+      "bytes": 2007,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/plan.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/README.md",
+      "source_path": "paper/strategy9/ix38_eager_reuse/README.md",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "5d4dcaeca50dfe4a8460485527828dd35b33b1be",
+      "bytes": 6994,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/.gitattributes",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/.gitattributes",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "fa8f528c3f97ab9c87080cb81cf0f913e4855dab",
+      "bytes": 25,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/.gitattributes"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/analysis.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/analysis.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "0f4e3b8ea2a6573fba2de58f3eabc5865406a490",
+      "bytes": 59526,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/analysis.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/calibration-supervisor.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/calibration-supervisor.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "a8e1a7d26ed12a56f8c34b89d57a7f5dbd1d01f2",
+      "bytes": 666,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/calibration-supervisor.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/calibration.log",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/calibration.log",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "0628e29870a14bd16b193e739d53032f9247b80c",
+      "bytes": 50,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/calibration.log"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/calibration/manifest.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/calibration/manifest.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "2a7e2663784c0e677c0bad6612c3e2072a1b8391",
+      "bytes": 2738,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/calibration/manifest.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/calibration/raw.jsonl.gz",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/calibration/raw.jsonl.gz",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "7e7caa4699a1a6a82a1e8d93cb58ae2b884ad16c",
+      "bytes": 244742,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/calibration/raw.jsonl.gz"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/confirmation-supervisor.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/confirmation-supervisor.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "9d821cbd4dd9357edb3a5b397cf2aa7b6f0fad2f",
+      "bytes": 670,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/confirmation-supervisor.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/confirmation.log",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/confirmation.log",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "08b3f49d46ad9b7781be9d97f009ae3c9a53e548",
+      "bytes": 51,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/confirmation.log"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/confirmation/manifest.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/confirmation/manifest.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "fb88fc7d928754c4cdfa2a51422e7fd73ffe4510",
+      "bytes": 4894,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/confirmation/manifest.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/forecast.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/forecast.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "5bd88d75f444e3739c6f50b7a812bb45b765f9ab",
+      "bytes": 2557,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/forecast.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/forecast.sha256",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/forecast.sha256",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "17ef8fe97a764bf28d998a48ff6c757601e3783a",
+      "bytes": 65,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/forecast.sha256"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/long-analysis.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/long-analysis.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "150dd9d07d4867ec53177c0904322210ee442e30",
+      "bytes": 40378,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/long-analysis.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/long-supervisor.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/long-supervisor.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "9424e34cb9edc89e40461ed5a9fc343d8696d095",
+      "bytes": 667,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/long-supervisor.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/long.log",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/long.log",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "9f71800a6b882537fe1021dabbc1fad47a5f6d47",
+      "bytes": 30,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/long.log"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/long/manifest.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/long/manifest.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "709cc6b5d3438639d4f6ce437cce1b8c05b07a98",
+      "bytes": 1162,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/long/manifest.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/provenance.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/provenance.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "964c9abd4cdf5c9d1b98665cd37550a160976482",
+      "bytes": 2424,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/provenance.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/smoke-supervisor.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/smoke-supervisor.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "1a48059ddc30d87817f3971492af65ac3e5bd48a",
+      "bytes": 660,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/smoke-supervisor.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/smoke.log",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/smoke.log",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "bdd51b864488b60f0a4d825c7e5ff31c463fe206",
+      "bytes": 43,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/smoke.log"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/smoke/manifest.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/smoke/manifest.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "32e6ccdcf424c3df16f8de3770325ba85064add4",
+      "bytes": 1206,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/smoke/manifest.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/smoke/raw.jsonl.gz",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/smoke/raw.jsonl.gz",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "ad5524a43f1519ad09b7d4fc951a88187b0e20d9",
+      "bytes": 2667,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/smoke/raw.jsonl.gz"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/verify-supervisor.json",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/verify-supervisor.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "1cc34b24dfe132ab959c2fc02cd5bed473d59aee",
+      "bytes": 659,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/verify-supervisor.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/verify.log",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/verify.log",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "11ddd96922f7eeba1278ca085d9b52999d415ccb",
+      "bytes": 55,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/verify.log"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/run.js",
+      "source_path": "paper/strategy9/ix38_eager_reuse/run.js",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "f1030cc7176aefd0c326fe55deb90341eeb0a59a",
+      "bytes": 3983,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/run.js"
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/worker.js",
+      "source_path": "paper/strategy9/ix38_eager_reuse/worker.js",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "b3a6bee3dac052f236d520f05475b9b1903a6d10",
+      "bytes": 4908,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/worker.js"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/analyze.py",
+      "source_path": "paper/strategy9/ix38_runtime_prep/analyze.py",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "eac4f6fcb004a6a44d4351b5b82ed2bdcf1a4d1f",
+      "bytes": 18051,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/analyze.py"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/EXECUTION.md",
+      "source_path": "paper/strategy9/ix38_runtime_prep/EXECUTION.md",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "e3bf0856377c71af998b1b55cb4383324e25cbee",
+      "bytes": 10543,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/EXECUTION.md"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/kernel.js",
+      "source_path": "paper/strategy9/ix38_runtime_prep/kernel.js",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "1136b118bfedde748d174fb9b4059f9bd2fbe443",
+      "bytes": 9548,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/kernel.js"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/NEXT_AGENT_PROMPT.md",
+      "source_path": "paper/strategy9/ix38_runtime_prep/NEXT_AGENT_PROMPT.md",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "41aa754f3f429783aabaddaa793f863665003ae1",
+      "bytes": 1771,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/NEXT_AGENT_PROMPT.md"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/plan.json",
+      "source_path": "paper/strategy9/ix38_runtime_prep/plan.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "281e07d8ee9b07f6327762b01a8d55ca122a33dc",
+      "bytes": 21861,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/plan.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/README.md",
+      "source_path": "paper/strategy9/ix38_runtime_prep/README.md",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "e5572a8ae81d86af2e2765246d1807c95b8fadf7",
+      "bytes": 5954,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/run.js",
+      "source_path": "paper/strategy9/ix38_runtime_prep/run.js",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "2d4c69a8697686e28f0ed8f6c5ca120f8498c31b",
+      "bytes": 7155,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/run.js"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/test.js",
+      "source_path": "paper/strategy9/ix38_runtime_prep/test.js",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "926ab0d23da38f4a0bd613445b9ed99bc548a14c",
+      "bytes": 411,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/test.js"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/verification.json",
+      "source_path": "paper/strategy9/ix38_runtime_prep/verification.json",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "3eb22de505ad67509cb9a7cc60569dadbd46c55b",
+      "bytes": 2258,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/verification.json"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/windows_job.py",
+      "source_path": "paper/strategy9/ix38_runtime_prep/windows_job.py",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "11341f4c4a421cfc26f72011e50c79a245e445cf",
+      "bytes": 8043,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/windows_job.py"
+    },
+    {
+      "path": "paper/strategy9/ix38_runtime_prep/worker.js",
+      "source_path": "paper/strategy9/ix38_runtime_prep/worker.js",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "3659ec43ab6c25244d1f808783256d8d428a2293",
+      "bytes": 5739,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_runtime_prep/worker.js"
+    },
+    {
+      "path": "paper/strategy9/ix38a_dyadic_radon/fixtures.py",
+      "source_path": "paper/strategy9/ix38a_dyadic_radon/fixtures.py",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "c10e9aecd243aa97c1ae1bf08c1ff7e72ec0668d",
+      "bytes": 3752,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix38a_dyadic_radon/fixtures.py"
+    },
+    {
+      "path": "paper/strategy9/ix38a_dyadic_radon/local_summary_compact.json",
+      "source_path": "paper/strategy9/ix38a_dyadic_radon/local_summary_compact.json",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "e4088ca064765bec579daa852bd8becfa7bff6df",
+      "bytes": 5074,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix38a_dyadic_radon/local_summary_compact.json"
+    },
+    {
+      "path": "paper/strategy9/ix38a_dyadic_radon/radon.cpp",
+      "source_path": "paper/strategy9/ix38a_dyadic_radon/radon.cpp",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "06edd26ace6333088c9f42f061a04b407fae57a8",
+      "bytes": 9642,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix38a_dyadic_radon/radon.cpp"
+    },
+    {
+      "path": "paper/strategy9/ix38a_dyadic_radon/README.md",
+      "source_path": "paper/strategy9/ix38a_dyadic_radon/README.md",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "f8742378d261c69e9ab224f325c0199cb6317716",
+      "bytes": 8844,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix38a_dyadic_radon/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix38a_dyadic_radon/summarize.py",
+      "source_path": "paper/strategy9/ix38a_dyadic_radon/summarize.py",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "66d06eaa9b1f2751300a3d58b6a6e0939bdbf0b6",
+      "bytes": 4902,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix38a_dyadic_radon/summarize.py"
+    },
+    {
+      "path": "paper/strategy9/ix38a_dyadic_radon/verify_parent.py",
+      "source_path": "paper/strategy9/ix38a_dyadic_radon/verify_parent.py",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "31a817be6735096ecef579d22cdfb39dfb69cd1d",
+      "bytes": 707,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix38a_dyadic_radon/verify_parent.py"
+    },
+    {
+      "path": "paper/strategy9/ix39a_integrated_pipeline/fixtures.py",
+      "source_path": "paper/strategy9/ix39a_integrated_pipeline/fixtures.py",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "69ae5c18388a2c4356af84966104c3e13d3eb635",
+      "bytes": 3924,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix39a_integrated_pipeline/fixtures.py"
+    },
+    {
+      "path": "paper/strategy9/ix39a_integrated_pipeline/independent.py",
+      "source_path": "paper/strategy9/ix39a_integrated_pipeline/independent.py",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "28789b88e2efc8d7e4fb6d046d17ca5832ffc6c9",
+      "bytes": 2295,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix39a_integrated_pipeline/independent.py"
+    },
+    {
+      "path": "paper/strategy9/ix39a_integrated_pipeline/local_summary_compact.json",
+      "source_path": "paper/strategy9/ix39a_integrated_pipeline/local_summary_compact.json",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "8d0ebec682080425f5a9e0eb342f0f06ad377091",
+      "bytes": 5947,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix39a_integrated_pipeline/local_summary_compact.json"
+    },
+    {
+      "path": "paper/strategy9/ix39a_integrated_pipeline/pipeline.cpp",
+      "source_path": "paper/strategy9/ix39a_integrated_pipeline/pipeline.cpp",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "2a14d650afcaf630eebaae6d7304c5351cf50c34",
+      "bytes": 6577,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix39a_integrated_pipeline/pipeline.cpp"
+    },
+    {
+      "path": "paper/strategy9/ix39a_integrated_pipeline/policy.json",
+      "source_path": "paper/strategy9/ix39a_integrated_pipeline/policy.json",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "88553145bcb8f7f24f5bfa27a82c110efb9a293b",
+      "bytes": 562,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix39a_integrated_pipeline/policy.json"
+    },
+    {
+      "path": "paper/strategy9/ix39a_integrated_pipeline/README.md",
+      "source_path": "paper/strategy9/ix39a_integrated_pipeline/README.md",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "4ccbb13b1affe006b87b3ef498b4250bcad1f179",
+      "bytes": 8941,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix39a_integrated_pipeline/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix39a_integrated_pipeline/summarize.py",
+      "source_path": "paper/strategy9/ix39a_integrated_pipeline/summarize.py",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "b7726bceb4f602cb90f58fe8ac0b1684756f02d0",
+      "bytes": 7460,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/paper/strategy9/ix39a_integrated_pipeline/summarize.py"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/pilot.mjs",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/pilot.mjs",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "96803771a2a59ca77cc1fa5d72eae683c7215216",
+      "bytes": 6691,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/pilot.mjs"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/README.md",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/README.md",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "0ecacb1beae396c388f7a80a34a42294ed80c618",
+      "bytes": 5498,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/receipt.json",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/receipt.json",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "0b0d7be6abba344a82d0ead2b1c921905ee56a50",
+      "bytes": 15476,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/receipt.json"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/native.cpp",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/native.cpp",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "3a196c1e8deeca14e0d6be08bc21a082c9dea81d",
+      "bytes": 5968,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/native.cpp"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/README.md",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/README.md",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "2863fd5e37cb45134974ad16786eea5e8e4c989c",
+      "bytes": 3445,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/receipt.json",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/receipt.json",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "a506443f8328cc910833773e67b8e46643d49777",
+      "bytes": 1222,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/receipt.json"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/timings.csv",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/timings.csv",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "7fa0adda73862e527c0c044b6620c13968a0ae9b",
+      "bytes": 2628,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/stage_b/timings.csv"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/gen.py",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/gen.py",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "8795d9abef845354c8514d82965bef7729ba3f63",
+      "bytes": 2739,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/gen.py"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/pipeline.cpp",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/pipeline.cpp",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "3650f554da9e120ca5f444590cd86b59e47788ba",
+      "bytes": 6406,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/pipeline.cpp"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/prepare.py",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/prepare.py",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "e6d7f020838447876a67bdfc9c625bb561b6a244",
+      "bytes": 393,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/prepare.py"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/README.md",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/README.md",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "a15e8d52ad4ebc2253414968b144ac2465eb4d0b",
+      "bytes": 4120,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/report.py",
+      "source_path": "paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/report.py",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "0cf94fd7f9a0b70c23e8ba0e754f98351bed11b7",
+      "bytes": 4412,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/paper/strategy9/ix40a_fused_adjoint_pilot/stage_c/report.py"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/diagnostics.py",
+      "source_path": "paper/strategy9/ix41q_fez_observable/diagnostics.py",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "129f1a13bb1fbe4359650d874ec0f84b4ecace71",
+      "bytes": 3442,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/diagnostics.py"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/fez.py",
+      "source_path": "paper/strategy9/ix41q_fez_observable/fez.py",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "e5a178556d9c802a1ef195f8dc339c5fe4b27b62",
+      "bytes": 19654,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/fez.py"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/manifest.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/manifest.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "1fa5f5280d558586f9448ebef501d4273ab3842a",
+      "bytes": 6193,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/manifest.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/README.md",
+      "source_path": "paper/strategy9/ix41q_fez_observable/README.md",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "5132821256f405bfe96e30d47bf178f2a24622a1",
+      "bytes": 5903,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/RESULTS.md",
+      "source_path": "paper/strategy9/ix41q_fez_observable/RESULTS.md",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "046c1091df201868b5bfc09a38afeab5e060da3d",
+      "bytes": 7809,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/RESULTS.md"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/.gitattributes",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/.gitattributes",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "6cc49d3afb4f3b8b2f83b3c0ba526fcdd8460bee",
+      "bytes": 38,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/.gitattributes"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/analysis.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/analysis.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "17c35077c6687fb016cd033f9d0ec6eb1c516206",
+      "bytes": 5662,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/analysis.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/build.jsonl",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/build.jsonl",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "de8ea1f5d461eadda92a9d3c0b1add8f7027564f",
+      "bytes": 359,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/build.jsonl"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/counts.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/counts.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "db57865f2da8f01a2ba8be437419dbbe6571e7c1",
+      "bytes": 1349,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/counts.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/diagnostics.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/diagnostics.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "fbffc8fe605bfaa117fd2fdd08722226f00ccf39",
+      "bytes": 10846,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/diagnostics.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/frozen/calibration.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/frozen/calibration.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "d2637396c5d5fc4d4bc603c38d56a9e3bd13c6d5",
+      "bytes": 3480,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/frozen/calibration.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/frozen/selected.qpy",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/frozen/selected.qpy",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "fcb771986cf67c7c6dfec91e0b9381bbc20eb933",
+      "bytes": 45069,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/frozen/selected.qpy"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/frozen/transpilation.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/frozen/transpilation.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "209ab7627bedb6e5d3b6863951e1b868fce29a0e",
+      "bytes": 24236,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/frozen/transpilation.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/independent-cpu.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/independent-cpu.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "a2a9984b9cdd0ef40b44f592f40a6374e675d6a1",
+      "bytes": 4216,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/independent-cpu.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/job.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/job.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "f51b4609a281d92d20b73a6837bcdbd711cd7c59",
+      "bytes": 1250,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/job.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/logical/circuits.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/logical/circuits.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "ede8fcc7df3031f5162258050dcbbf93675ef7f7",
+      "bytes": 1751,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/logical/circuits.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/logical/logical.qpy",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/logical/logical.qpy",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "46a8d38fe858520c6b8c4d1274238d8b22e4d13d",
+      "bytes": 10367,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/logical/logical.qpy"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/preflight.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/preflight.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "e552005fbf10d909a966d21de90fd87b5e34eb72",
+      "bytes": 205,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/preflight.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/receipt-sha256.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/receipt-sha256.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "c9b8eef34943fc469a341a7d72bf9e4c65110ae8",
+      "bytes": 1755,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/receipt-sha256.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/stage-c-cal-report.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/stage-c-cal-report.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "71f6e501565b2d867421105968931464e186b60c",
+      "bytes": 632,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/stage-c-cal-report.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/stage-c-confirm-report.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/stage-c-confirm-report.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "52645cfdd1ca81d1fe13f31fd3681edeba7ea39d",
+      "bytes": 3350,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/stage-c-confirm-report.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/stage-c-policy.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/stage-c-policy.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "b5b7a62f754492fb32b03dfa73936f04632b96f9",
+      "bytes": 379,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/stage-c-policy.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/stage-c.zip",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/stage-c.zip",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "79b1a8e5f17e82549a80c7eac4b9e11aabb46cb4",
+      "bytes": 42383,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/stage-c.zip"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/submission-intent.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/submission-intent.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "6ca3f5534bcab20f0700c803f05583bf05eff6b9",
+      "bytes": 1214,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/submission-intent.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/usage-first-provider-snapshot.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/usage-first-provider-snapshot.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "db776f4c647d3ba7295ac1aa48acba8d1097a394",
+      "bytes": 903,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/usage-first-provider-snapshot.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/results/usage.json",
+      "source_path": "paper/strategy9/ix41q_fez_observable/results/usage.json",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "90e5f61fcb3e08b2475ca638b077ee7bddf02606",
+      "bytes": 901,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/results/usage.json"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/run.py",
+      "source_path": "paper/strategy9/ix41q_fez_observable/run.py",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "f789de0bc814630b07676d8c0e5d4373cedc806e",
+      "bytes": 9507,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/run.py"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/verify_cpu.py",
+      "source_path": "paper/strategy9/ix41q_fez_observable/verify_cpu.py",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "b0f546e04b53903b1a0a431c71dcf07cc5a54b32",
+      "bytes": 6007,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/verify_cpu.py"
+    },
+    {
+      "path": "paper/strategy9/ix41q_fez_observable/verify_results.py",
+      "source_path": "paper/strategy9/ix41q_fez_observable/verify_results.py",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "a3c20776cf6a61583784ad7fcdbbc942684aeb92",
+      "bytes": 4751,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/paper/strategy9/ix41q_fez_observable/verify_results.py"
+    },
+    {
+      "path": "paper/strategy9/ix42_persistent_fusion/benchmark.py",
+      "source_path": "paper/strategy9/ix42_persistent_fusion/benchmark.py",
+      "source_commit": "1f6243b518137a5bb108b88059d3df30e373ca60",
+      "git_blob_sha": "a9a63d08271529b84d8e723f0b45be04a02baf3f",
+      "bytes": 9249,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1f6243b518137a5bb108b88059d3df30e373ca60/paper/strategy9/ix42_persistent_fusion/benchmark.py"
+    },
+    {
+      "path": "paper/strategy9/ix42_persistent_fusion/hosted_summary.json",
+      "source_path": "paper/strategy9/ix42_persistent_fusion/hosted_summary.json",
+      "source_commit": "1f6243b518137a5bb108b88059d3df30e373ca60",
+      "git_blob_sha": "ad27b9192cc283a2d93e0994c84ad504f5bd6db2",
+      "bytes": 20019,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1f6243b518137a5bb108b88059d3df30e373ca60/paper/strategy9/ix42_persistent_fusion/hosted_summary.json"
+    },
+    {
+      "path": "paper/strategy9/ix42_persistent_fusion/prepare.py",
+      "source_path": "paper/strategy9/ix42_persistent_fusion/prepare.py",
+      "source_commit": "1f6243b518137a5bb108b88059d3df30e373ca60",
+      "git_blob_sha": "584de957e8072b17401befd7694351ff19e419ee",
+      "bytes": 489,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1f6243b518137a5bb108b88059d3df30e373ca60/paper/strategy9/ix42_persistent_fusion/prepare.py"
+    },
+    {
+      "path": "paper/strategy9/ix42_persistent_fusion/README.md",
+      "source_path": "paper/strategy9/ix42_persistent_fusion/README.md",
+      "source_commit": "1f6243b518137a5bb108b88059d3df30e373ca60",
+      "git_blob_sha": "1427975cf347c293ebdcffb0f402840010f66833",
+      "bytes": 8205,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1f6243b518137a5bb108b88059d3df30e373ca60/paper/strategy9/ix42_persistent_fusion/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix42_persistent_fusion/worker.cpp",
+      "source_path": "paper/strategy9/ix42_persistent_fusion/worker.cpp",
+      "source_commit": "1f6243b518137a5bb108b88059d3df30e373ca60",
+      "git_blob_sha": "992fd717f0dad2c2af730d3a9e175eb4414cf175",
+      "bytes": 8703,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1f6243b518137a5bb108b88059d3df30e373ca60/paper/strategy9/ix42_persistent_fusion/worker.cpp"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/diagnostics.py",
+      "source_path": "paper/strategy9/ix42q_matched_phase/diagnostics.py",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "f8f4d78050bb5b70e79f0fa87ec0ca2459285e21",
+      "bytes": 3045,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/diagnostics.py"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/fez.py",
+      "source_path": "paper/strategy9/ix42q_matched_phase/fez.py",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "8e0d11716afce53dd094e36463b89dd4515ab88c",
+      "bytes": 13863,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/fez.py"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/manifest.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/manifest.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "a57df59a317c4d04fb2aa45c2e55f441e518b9e6",
+      "bytes": 115863,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/manifest.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/preflight-js.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/preflight-js.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "4d780016548e70d7a94015ded5f3e2a6cdfc6089",
+      "bytes": 2856,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/preflight-js.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/README.md",
+      "source_path": "paper/strategy9/ix42q_matched_phase/README.md",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "d5e67d850de969d5e34ae22318e4fbad35415a6f",
+      "bytes": 6009,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/RESULTS.md",
+      "source_path": "paper/strategy9/ix42q_matched_phase/RESULTS.md",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "ec283a32777474fc1193b06a47d10a4840928b42",
+      "bytes": 8334,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/RESULTS.md"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/.gitattributes",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/.gitattributes",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "73846805147d1141cf61653f97b6eedce39e8d98",
+      "bytes": 67,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/.gitattributes"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/analysis.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/analysis.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "2ecd340620708ddaca7ae6eb590bfde49e5608d0",
+      "bytes": 8561,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/analysis.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/calibration.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/calibration.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "53f73cb339240fb321e722d8581d8bb1eed3e8ab",
+      "bytes": 3107,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/calibration.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/counts.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/counts.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "b1b24d288b9c1511f5acf89d2f0d715e651c2327",
+      "bytes": 804,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/counts.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/cpu-build.jsonl",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/cpu-build.jsonl",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "74431bf4cb8e6124163e2a1fe7c52371bd8f36a4",
+      "bytes": 8557,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/cpu-build.jsonl"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/cpu-preflight.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/cpu-preflight.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "f57b8cdccabdd235dc0d52203db343f1d1f73b66",
+      "bytes": 1685,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/cpu-preflight.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/diagnostics.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/diagnostics.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "0039635608ec91abbf146690d1706f97756adab1",
+      "bytes": 7146,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/diagnostics.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/frozen/registry.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/frozen/registry.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "3ea9491cb1a2af8afb1c2bc5cf377a63486710c3",
+      "bytes": 20850,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/frozen/registry.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/frozen/selected.qpy",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/frozen/selected.qpy",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "b604d789ce804ffaee00d93f05ca1d3cf6327a73",
+      "bytes": 117878,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/frozen/selected.qpy"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/job.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/job.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "d1857b6caa39a444c91008adcf0769ea971de668",
+      "bytes": 1200,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/job.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/preparation.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/preparation.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "d4da8faee6772bafd2da32e8aa8dd3ddd7ca0839",
+      "bytes": 27967,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/preparation.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/provider-verification.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/provider-verification.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "e458f21210ce6c97d7a21c3eb59372d77b92b77d",
+      "bytes": 3284,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/provider-verification.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/receipt-sha256.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/receipt-sha256.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "456ea5b16fc878525c5d9e563a4f5944bb631059",
+      "bytes": 1075,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/receipt-sha256.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/submission-intent.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/submission-intent.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "5c010575f75786d313211c601ebbb342e59d9044",
+      "bytes": 1164,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/submission-intent.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/results/usage.json",
+      "source_path": "paper/strategy9/ix42q_matched_phase/results/usage.json",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "c718c389ed7280f8101eee7553fec20f7c87214a",
+      "bytes": 900,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/results/usage.json"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/run.py",
+      "source_path": "paper/strategy9/ix42q_matched_phase/run.py",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "04b94102a3766747a310936d6ca79cbcd49bdd7b",
+      "bytes": 9742,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/run.py"
+    },
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/verify_results.py",
+      "source_path": "paper/strategy9/ix42q_matched_phase/verify_results.py",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "669d2680e0886ada61507be2b1ee742a0682fe87",
+      "bytes": 3876,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/paper/strategy9/ix42q_matched_phase/verify_results.py"
+    },
+    {
+      "path": "paper/strategy9/ix43q_phase_depth/manifest.json",
+      "source_path": "paper/strategy9/ix43q_phase_depth/manifest.json",
+      "source_commit": "7a935053b2331614c1acdd93384f61157d4faf6d",
+      "git_blob_sha": "36373c5c180e043942897517529d7e3c4799f7cf",
+      "bytes": 250417,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/7a935053b2331614c1acdd93384f61157d4faf6d/paper/strategy9/ix43q_phase_depth/manifest.json"
+    },
+    {
+      "path": "paper/strategy9/ix43q_phase_depth/preflight-js.json",
+      "source_path": "paper/strategy9/ix43q_phase_depth/preflight-js.json",
+      "source_commit": "7a935053b2331614c1acdd93384f61157d4faf6d",
+      "git_blob_sha": "757307d5871156183b389e4a39a39ec72214c713",
+      "bytes": 3060,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/7a935053b2331614c1acdd93384f61157d4faf6d/paper/strategy9/ix43q_phase_depth/preflight-js.json"
+    },
+    {
+      "path": "paper/strategy9/ix43q_phase_depth/README.md",
+      "source_path": "paper/strategy9/ix43q_phase_depth/README.md",
+      "source_commit": "7a935053b2331614c1acdd93384f61157d4faf6d",
+      "git_blob_sha": "5f68a1744a48a9dc8e4823065db4e745afda2074",
+      "bytes": 4749,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/7a935053b2331614c1acdd93384f61157d4faf6d/paper/strategy9/ix43q_phase_depth/README.md"
+    },
+    {
+      "path": "paper/strategy9/ix43q_phase_depth/run.py",
+      "source_path": "paper/strategy9/ix43q_phase_depth/run.py",
+      "source_commit": "7a935053b2331614c1acdd93384f61157d4faf6d",
+      "git_blob_sha": "1332786d439a495aba0652736c20e5ad4a014361",
+      "bytes": 7148,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/7a935053b2331614c1acdd93384f61157d4faf6d/paper/strategy9/ix43q_phase_depth/run.py"
+    },
+    {
+      "path": "provenance/workflows/strategy-ix37a-native-precision.yml",
+      "source_path": ".github/workflows/strategy-ix37a-native-precision.yml",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "a9c97b1b6aee66a9ebcd530dcaac5d227b116556",
+      "bytes": 2505,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/.github/workflows/strategy-ix37a-native-precision.yml"
+    },
+    {
+      "path": "provenance/workflows/strategy-ix38a-dyadic-radon.yml",
+      "source_path": ".github/workflows/strategy-ix38a-dyadic-radon.yml",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "a5aa844e1e66a10c477f3202935894fec30553df",
+      "bytes": 3107,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/.github/workflows/strategy-ix38a-dyadic-radon.yml"
+    },
+    {
+      "path": "provenance/workflows/strategy-ix39a-integrated-pipeline.yml",
+      "source_path": ".github/workflows/strategy-ix39a-integrated-pipeline.yml",
+      "source_commit": "021708ad0c558b75bf052d55e8f759d61610ea70",
+      "git_blob_sha": "18af9d2a2066987b32a3748958a169469cee84e0",
+      "bytes": 3502,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/021708ad0c558b75bf052d55e8f759d61610ea70/.github/workflows/strategy-ix39a-integrated-pipeline.yml"
+    },
+    {
+      "path": "provenance/workflows/strategy-ix40a-fused-adjoint-pilot.yml",
+      "source_path": ".github/workflows/strategy-ix40a-fused-adjoint-pilot.yml",
+      "source_commit": "26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1",
+      "git_blob_sha": "b2ef00d033bfe649153a8ef5dcb918edc0eba19b",
+      "bytes": 4738,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/26124ef2fb7c9f1476b3cc4344e0d0e99c8df3b1/.github/workflows/strategy-ix40a-fused-adjoint-pilot.yml"
+    },
+    {
+      "path": "provenance/workflows/strategy-ix41q-preflight.yml",
+      "source_path": ".github/workflows/strategy-ix41q-preflight.yml",
+      "source_commit": "1e66800c1dd1d4f1c431f3f42cb794992fcfc426",
+      "git_blob_sha": "d658ae95cd8bee71507dc8c51037fe09c22903cb",
+      "bytes": 908,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1e66800c1dd1d4f1c431f3f42cb794992fcfc426/.github/workflows/strategy-ix41q-preflight.yml"
+    },
+    {
+      "path": "provenance/workflows/strategy-ix42-persistent-fusion.yml",
+      "source_path": ".github/workflows/strategy-ix42-persistent-fusion.yml",
+      "source_commit": "1f6243b518137a5bb108b88059d3df30e373ca60",
+      "git_blob_sha": "7c526cd315a7d56c543b7e610ebaf02aefeae552",
+      "bytes": 2382,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/1f6243b518137a5bb108b88059d3df30e373ca60/.github/workflows/strategy-ix42-persistent-fusion.yml"
+    },
+    {
+      "path": "provenance/workflows/strategy-ix42q-preflight.yml",
+      "source_path": ".github/workflows/strategy-ix42q-preflight.yml",
+      "source_commit": "2d90e12960ee6fb3d480936348a5bf21ae727ca3",
+      "git_blob_sha": "f59339378fd0536c283654a1bad52d249a9c43a8",
+      "bytes": 1210,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/2d90e12960ee6fb3d480936348a5bf21ae727ca3/.github/workflows/strategy-ix42q-preflight.yml"
+    },
+    {
+      "path": "provenance/workflows/strategy-ix43q-preflight.yml",
+      "source_path": ".github/workflows/strategy-ix43q-preflight.yml",
+      "source_commit": "7a935053b2331614c1acdd93384f61157d4faf6d",
+      "git_blob_sha": "5aed10370e0f666e0d07283524d4e2a360d461ee",
+      "bytes": 956,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/7a935053b2331614c1acdd93384f61157d4faf6d/.github/workflows/strategy-ix43q-preflight.yml"
+    }
+  ],
+  "omissions": [
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/confirmation/raw.jsonl.gz",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/confirmation/raw.jsonl.gz",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "f195f8682122b7c432731c45507d0a16818ab0da",
+      "bytes": 6913753,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/confirmation/raw.jsonl.gz",
+      "reason": "Large base64 transfer timed out; target Git object not present (GitHub 422)."
+    },
+    {
+      "path": "paper/strategy9/ix38_eager_reuse/receipts/long/raw.jsonl.gz",
+      "source_path": "paper/strategy9/ix38_eager_reuse/receipts/long/raw.jsonl.gz",
+      "source_commit": "41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab",
+      "git_blob_sha": "a37ad9eca197da32d8029704adf72aae1e46c27b",
+      "bytes": 5139403,
+      "source_url": "https://github.com/patrickdugan/semaev-index-calculus/blob/41f191d8a67f704d9c26c23e69d8ac9e00d4b0ab/paper/strategy9/ix38_eager_reuse/receipts/long/raw.jsonl.gz",
+      "reason": "Large base64 transfer timed out; target Git object not present (GitHub 422)."
+    }
+  ],
+  "external_receipts": [
+    {
+      "experiment": "IX-42 persistent fusion",
+      "url": "https://github.com/patrickdugan/semaev-index-calculus/actions/runs/47754456330",
+      "note": "Raw hosted artifact remains at source; the exact summary is imported."
+    }
+  ],
+  "notes": [
+    "The previous IX-38 runtime receipts are outside the thread scope; its required source code is included.",
+    "Byte-exact Git blob SHA-1 comparison was performed for every imported file before the consolidation commit.",
+    "This is a snapshot mirror, not a merge of private repository histories. No QPU submissions are triggered by the destination verification workflow."
+  ]
+}
