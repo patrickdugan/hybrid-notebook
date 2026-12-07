@@ -51,4 +51,79 @@ Separate run: demand exact scalar for all 30 primitive terms per circuit directl
     node paper/strategy9/ix59_shared_prefix/engine.js exact > /tmp/ix59-exact.json
     cmp /tmp/ix59-exact.json paper/strategy9/ix59_shared_prefix/exact.json
 
-CPU-only deterministic BigInt arithmetic. No Lean formalization. Online allocation replay follows in the same bundle.
+CPU-only deterministic BigInt arithmetic. No Lean formalization. Online allocation replay is included below.
+
+## Charged hybrid allocation
+
+The IX-58 allocator is retained with per-action quotes for the new engine. The isolated arm exactly reproduces IX-58 resume with unit frontier fee; plain-4 contracts the first four branching rotations without cache; private-4 caches within observable; shared-4 caches across observables with unit lookup/write/eviction fee; free and expensive variants change cache fee to 0 and 4 respectively. shared-2 shortens the exact prefix; shared-4-512 limits the shared table to 512 FIFO entries. All arms retain the full outer residual frontier. High-budget reserved runs at weights 1/16, 1 and 4 shot-equivalents per work unit; tight-budget unrestricted runs at weight 1, with four selected arms. Same circuits, observable order, three noise contracts, precision threshold, fixed measurement look grid and confidence rule as IX-58. Each arm starts with an empty cache, all actual charged computation is included. Conservative preflight quote ignores cache hits; this may defer profitable actions. Shared and private schedules may diverge as cost affects future allocation. The forced ladder above isolates the arithmetic comparison at matched sweep schedules.
+
+Online trace audit: 3630 scoring/quote/enclosure checks, 4570 independent trace checks, 42 traced runs. Replay: 28 arms per root/noise, 18 historical and 18 fresh roots; 177984 query/ledger checks, 42931 upper-quote checks, 42931 classical truth containment checks; 384 matched IX-58 aggregate fields. All high-budget reserved runs completed at the registered precision; individual tight-budget runs may not. These are synthetic operation-count weights, not measured timing.
+
+### Historical roots, known depolarization, reserved high budget
+
+| Arm | Work price (shots) | Combined cost | Shots | Gate visits | Frontier ops | Cache ops | Certified | Peak cache entries |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+ | isolated | 0.0625 | 90118.1875 | 76672 | 161323 | 53816 | 0 | 324/324 | 0 | 
+ | plain-4 | 0.0625 | 132528.0625 | 126976 | 83281 | 5552 | 0 | 324/324 | 0 | 
+ | private-4 | 0.0625 | 172302.375 | 162304 | 61308 | 4614 | 94052 | 324/324 | 4523 | 
+ | shared-4 | 0.0625 | 171547.3125 | 162304 | 57195 | 4614 | 86084 | 324/324 | 4347 | 
+ | shared-4-free | 0.0625 | 131671.1875 | 126976 | 69571 | 5552 | 107699 | 324/324 | 6677 | 
+ | shared-4-expensive | 0.0625 | 255574.375 | 236544 | 43664 | 3942 | 64220 | 324/324 | 4129 | 
+ | shared-2 | 0.0625 | 157534.625 | 150016 | 51433 | 7468 | 61397 | 324/324 | 3272 | 
+ | shared-4-512 | 0.0625 | 174405.6875 | 162304 | 60295 | 4614 | 128718 | 324/324 | 512 | 
+ | isolated | 1 | 243002 | 197120 | 37416 | 8466 | 0 | 324/324 | 0 | 
+ | plain-4 | 1 | 294185 | 241152 | 49151 | 3882 | 0 | 324/324 | 0 | 
+ | private-4 | 1 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4 | 1 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4-free | 1 | 288247 | 241152 | 43213 | 3882 | 63481 | 324/324 | 4129 | 
+ | shared-4-expensive | 1 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-2 | 1 | 372248 | 297984 | 32988 | 4980 | 36296 | 324/324 | 1586 | 
+ | shared-4-512 | 1 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | isolated | 4 | 332808 | 280064 | 11966 | 1220 | 0 | 324/324 | 0 | 
+ | plain-4 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | private-4 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4-free | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4-expensive | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-2 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4-512 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+
+### Fresh roots, known depolarization, reserved high budget
+
+| Arm | Work price (shots) | Combined cost | Shots | Gate visits | Frontier ops | Cache ops | Certified | Peak cache entries |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+ | isolated | 0.0625 | 82523.6875 | 69760 | 155525 | 48694 | 0 | 324/324 | 0 | 
+ | plain-4 | 0.0625 | 128501.8125 | 123136 | 80607 | 5246 | 0 | 324/324 | 0 | 
+ | private-4 | 0.0625 | 170600.8125 | 161280 | 57421 | 4444 | 87268 | 324/324 | 4380 | 
+ | shared-4 | 0.0625 | 170113.625 | 161280 | 54758 | 4444 | 82136 | 324/324 | 3863 | 
+ | shared-4-free | 0.0625 | 127526 | 123136 | 64994 | 5246 | 99874 | 324/324 | 7495 | 
+ | shared-4-expensive | 0.0625 | 253785.0625 | 234496 | 44443 | 4086 | 65024 | 324/324 | 3863 | 
+ | shared-2 | 0.0625 | 159815.375 | 153088 | 46325 | 6122 | 55191 | 324/324 | 2267 | 
+ | shared-4-512 | 0.0625 | 172468.4375 | 161280 | 56343 | 4444 | 118228 | 324/324 | 512 | 
+ | isolated | 1 | 250649 | 205952 | 36459 | 8238 | 0 | 324/324 | 0 | 
+ | plain-4 | 1 | 299951 | 244224 | 51743 | 3984 | 0 | 324/324 | 0 | 
+ | private-4 | 1 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4 | 1 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4-free | 1 | 292091 | 244224 | 43883 | 3984 | 64415 | 324/324 | 3863 | 
+ | shared-4-expensive | 1 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-2 | 1 | 372139 | 297984 | 33178 | 5130 | 35847 | 324/324 | 1648 | 
+ | shared-4-512 | 1 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | isolated | 4 | 345052 | 291840 | 11915 | 1388 | 0 | 324/324 | 0 | 
+ | plain-4 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | private-4 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4-free | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4-expensive | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-2 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+ | shared-4-512 | 4 | 442368 | 442368 | 0 | 0 | 0 | 324/324 | 0 | 
+
+### Reproduction of online receipts
+
+    node paper/strategy9/ix59_shared_prefix/online.js > /tmp/ix59-online-audit.json
+    cmp /tmp/ix59-online-audit.json paper/strategy9/ix59_shared_prefix/online-audit.json
+    node paper/strategy9/ix59_shared_prefix/online.js historical > /tmp/ix59-historical.json
+    cmp /tmp/ix59-historical.json paper/strategy9/ix59_shared_prefix/historical.json
+    node paper/strategy9/ix59_shared_prefix/online.js fresh > /tmp/ix59-fresh.json
+    cmp /tmp/ix59-fresh.json paper/strategy9/ix59_shared_prefix/fresh.json
+
+Append full to historical/fresh for all query intervals. Compact receipts retain each root/arm's ledger, counts, certification masks and maxima. No extrapolation to larger circuits or measured quantum-device advantage. The cache is useful only when saved propagation/measurement is worth its construction, lookup and memory costs. A one-pass full classical expansion remains an essential comparator.

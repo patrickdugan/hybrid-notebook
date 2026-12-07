@@ -83,3 +83,16 @@ jobs:
           cmp /tmp/ix58-historical.json paper/strategy9/ix58_resumable_heisenberg/historical.json
           node paper/strategy9/ix58_resumable_heisenberg/frontier.js fresh > /tmp/ix58-fresh.json
           cmp /tmp/ix58-fresh.json paper/strategy9/ix58_resumable_heisenberg/fresh.json
+      - run: |
+          node paper/strategy9/ix59_shared_prefix/engine.js > /tmp/ix59-audit.json
+          cmp /tmp/ix59-audit.json paper/strategy9/ix59_shared_prefix/audit.json
+          node paper/strategy9/ix59_shared_prefix/engine.js ladder > /tmp/ix59-ladder.json
+          cmp /tmp/ix59-ladder.json paper/strategy9/ix59_shared_prefix/ladder.json
+          node paper/strategy9/ix59_shared_prefix/engine.js exact > /tmp/ix59-exact.json
+          cmp /tmp/ix59-exact.json paper/strategy9/ix59_shared_prefix/exact.json
+          node paper/strategy9/ix59_shared_prefix/online.js > /tmp/ix59-online-audit.json
+          cmp /tmp/ix59-online-audit.json paper/strategy9/ix59_shared_prefix/online-audit.json
+          node paper/strategy9/ix59_shared_prefix/online.js historical > /tmp/ix59-historical.json
+          cmp /tmp/ix59-historical.json paper/strategy9/ix59_shared_prefix/historical.json
+          node paper/strategy9/ix59_shared_prefix/online.js fresh > /tmp/ix59-fresh.json
+          cmp /tmp/ix59-fresh.json paper/strategy9/ix59_shared_prefix/fresh.json
