@@ -131,3 +131,16 @@ jobs:
           cmp /tmp/ix62-fresh.json "$p/fresh.json"
           node "$p/crossover.js" > /tmp/ix62-crossover.json
           cmp /tmp/ix62-crossover.json "$p/crossover.json"
+      - name: Replay IX-63 compact demand and exact statevector receipts
+        run: |
+          p=paper/strategy9/ix63_demand_tensor
+          node "$p/online.js" audit > /tmp/ix63-audit.json
+          cmp /tmp/ix63-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix63-dev.json
+          cmp /tmp/ix63-dev.json "$p/dev.json"
+          node "$p/online.js" matched > /tmp/ix63-matched.json
+          cmp /tmp/ix63-matched.json "$p/matched.json"
+          node "$p/online.js" fresh > /tmp/ix63-fresh.json
+          cmp /tmp/ix63-fresh.json "$p/fresh.json"
+          node "$p/scale.js" > /tmp/ix63-scale.json
+          cmp /tmp/ix63-scale.json "$p/scale.json"
