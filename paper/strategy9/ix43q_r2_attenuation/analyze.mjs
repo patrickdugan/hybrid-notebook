@@ -10,12 +10,13 @@ function analyzeAnchors(a,N,alpha=.05){
  const u=mul(b[1].x,dy),v=mul(b[1].y,dx),cross=[u[0]-v[1],u[1]-v[0]];
  const a1=angles(b[1]),a2=angles(b[2]);let phase=a1&&a2?[a2[0]-a1[1],a2[1]-a1[0]]:null;
  if(phase){if(cross[1]<0)phase[1]=Math.min(phase[1],0);if(cross[0]>0)phase[0]=Math.max(phase[0],0)}
- return {visibility_interval:vis,phase_interval:phase,attenuation:vis[1]<0,clockwise:!!phase&&cross[1]<0,counterclockwise:!!phase&&cross[0]>0,phase_equivalent_10deg:!!phase&&phase[0]>-10&&phase[1]<10,radius:r};
+ const a0=angles(b[0]);const phase01=a0&&a1?[a1[0]-a0[1],a1[1]-a0[0]]:null;
+ return {coordinate_bounds:b,difference_bounds:{x:dx,y:dy},cross_interval:cross,phase_01_interval:phase01,visibility_interval:vis,phase_interval:phase,attenuation:vis[1]<0,clockwise:!!phase&&cross[1]<0,counterclockwise:!!phase&&cross[0]>0,phase_equivalent_10deg:!!phase&&phase[0]>-10&&phase[1]<10,radius:r};
 }
 function anchors(m,counts){
  const n=m.shots_per_pub,ck=(ok,msg)=>{if(!ok)throw Error(msg)};
  ck(Object.keys(counts).length===m.order.length&&m.order.every(o=>Object.hasOwn(counts,o.name)),"roster");
- const mu=k=>{const c=counts[k];ck(c&&Object.keys(c).every(x=>x==="0"||x==="1")&&Object.values(c).every(v=>Number.isInteger(v)&&v>=0)&&(c["0"]??0)+(c["1"]??0)===n,"invalid count");return ((c["0"]??0)-(c["1"]??0))/n};
+ const mu=k=>{const c=counts[k];ck(c&&typeof c==="object"&&!Array.isArray(c)&&Object.keys(c).every(x=>x==="0"||x==="1")&&Object.values(c).every(v=>Number.isInteger(v)&&v>=0)&&(c["0"]??0)+(c["1"]??0)===n,"invalid count");return ((c["0"]??0)-(c["1"]??0))/n};
  for(const o of m.order)mu(o.name);
  const sets=[1,2].map(r=>[0,1,2].map(k=>{const q=a=>(mu(`r${r}_depth${k}_p0_${a}`)-mu(`r${r}_depth${k}_p4_${a}`))/2;return {x:q("X"),y:q("Y")}}));
  return {per:sets,pooled:sets[0].map((v,k)=>({x:(v.x+sets[1][k].x)/2,y:(v.y+sets[1][k].y)/2}))};
@@ -53,9 +54,10 @@ if(mode==="preflight"){
  let rejected=false;try{anchors(prior,{...old,r1_readout_z0:{"0":1}})}catch{rejected=true}ck(rejected,"malformed counts accepted");
  result={r1_replay:true,malformed_counts_rejected:true,power:p};
 }else if(mode==="analyze"&&input&&out){
- const a=anchors(m,JSON.parse(readFileSync(input,"utf8"))),r=analyzeAnchors(a.pooled,m.shots_per_pub),point=v=>({...v,visibility:Math.hypot(v.x,v.y),angle_deg:Math.atan2(v.y,v.x)*180/Math.PI});
+ const observed=JSON.parse(readFileSync(input,"utf8")),a=anchors(m,observed),r=analyzeAnchors(a.pooled,m.shots_per_pub),point=v=>({...v,visibility:Math.hypot(v.x,v.y),angle_deg:Math.atan2(v.y,v.x)*180/Math.PI});
  const p=a.pooled.map(point);
- result={scope:"eight-contrast simultaneous bounds conditional on independent bounded shots; two job mean estimand",pooled:p,per_job:a.per.map(row=>row.map(point)),visibility_change:p[2].visibility-p[1].visibility,phase_change_deg:p[2].angle_deg-p[1].angle_deg,...r};
+ const readout=[1,2].map(j=>{const mu=k=>((observed[k]["0"]??0)-(observed[k]["1"]??0))/m.shots_per_pub,z0=mu("r"+j+"_readout_z0"),z1=mu("r"+j+"_readout_z1");return {offset:(z0+z1)/2,gain:(z0-z1)/2};});
+ result={scope:"eight-contrast simultaneous bounds conditional on independent bounded shots; two job mean estimand",total_shots:m.total_shots,alpha:m.alpha,primary_linear_family:8,pooled:p,per_job:a.per.map(row=>row.map(point)),readout,visibility_change:p[2].visibility-p[1].visibility,phase_01_estimate_deg:p[1].angle_deg-p[0].angle_deg,phase_change_deg:p[2].angle_deg-p[1].angle_deg,...r};
  // The ±10° tally is a planning diagnostic only, not an equivalence claim.
  delete result.phase_equivalent_10deg;
  writeFileSync(out,JSON.stringify(result,null,2)+"\n",{flag:"wx"});
