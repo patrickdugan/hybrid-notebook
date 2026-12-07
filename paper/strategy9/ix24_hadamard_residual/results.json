@@ -1,0 +1,1332 @@
+{
+  "schema": "ix24-hadamard-residual-v1",
+  "seed": 2405,
+  "qpu_seconds": 0,
+  "arithmetic": "binary64 dense finite checks; exact Fraction arithmetic for the IX17 fixture",
+  "orbit_leakage": {
+    "checks": 350,
+    "maximum_equality_error": 2.52862e-14,
+    "phase_cases": 40,
+    "state_cases": 200,
+    "families": [
+      {
+        "prime": 2,
+        "exponent": 1,
+        "ambient_dimension": 2,
+        "compressed_dimension": 2,
+        "largest_tested_leakage_norm": 0.0
+      },
+      {
+        "prime": 2,
+        "exponent": 2,
+        "ambient_dimension": 4,
+        "compressed_dimension": 3,
+        "largest_tested_leakage_norm": 0.419898366704
+      },
+      {
+        "prime": 2,
+        "exponent": 3,
+        "ambient_dimension": 8,
+        "compressed_dimension": 4,
+        "largest_tested_leakage_norm": 0.883523998762
+      },
+      {
+        "prime": 2,
+        "exponent": 4,
+        "ambient_dimension": 16,
+        "compressed_dimension": 5,
+        "largest_tested_leakage_norm": 0.908531874538
+      },
+      {
+        "prime": 2,
+        "exponent": 5,
+        "ambient_dimension": 32,
+        "compressed_dimension": 6,
+        "largest_tested_leakage_norm": 0.998535347621
+      },
+      {
+        "prime": 3,
+        "exponent": 1,
+        "ambient_dimension": 3,
+        "compressed_dimension": 2,
+        "largest_tested_leakage_norm": 0.762175272914
+      },
+      {
+        "prime": 3,
+        "exponent": 2,
+        "ambient_dimension": 9,
+        "compressed_dimension": 3,
+        "largest_tested_leakage_norm": 0.789976344506
+      },
+      {
+        "prime": 3,
+        "exponent": 3,
+        "ambient_dimension": 27,
+        "compressed_dimension": 4,
+        "largest_tested_leakage_norm": 0.980706307894
+      },
+      {
+        "prime": 5,
+        "exponent": 1,
+        "ambient_dimension": 5,
+        "compressed_dimension": 2,
+        "largest_tested_leakage_norm": 0.879660164676
+      },
+      {
+        "prime": 5,
+        "exponent": 2,
+        "ambient_dimension": 25,
+        "compressed_dimension": 3,
+        "largest_tested_leakage_norm": 0.986964110728
+      }
+    ]
+  },
+  "projected_trajectories": {
+    "checks": 784,
+    "maximum_equality_error": 3.07875e-15,
+    "trajectories": 28,
+    "event_checks": 56,
+    "interferometer_checks": {
+      "checks": 1512,
+      "maximum_equality_error": 1.44329e-15
+    },
+    "cases": [
+      {
+        "prime": 2,
+        "exponent": 2,
+        "strength": 0.0,
+        "layers": 6,
+        "proxy_norm_squared": 1.0,
+        "local_squared_norm_sum": 0.0,
+        "local_norm_sum": 0.0,
+        "actual_vector_error": 0.0,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.75469924812,
+            "unnormalized_proxy_probability": 0.75469924812,
+            "centered_baseline": 0.75469924812,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": -0.0,
+            "flag_probability": null
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.347421704879,
+            "unnormalized_proxy_probability": 0.347421704879,
+            "centered_baseline": 0.347421704879,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": -0.0,
+            "flag_probability": null
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 2,
+        "strength": 0.02,
+        "layers": 6,
+        "proxy_norm_squared": 0.999687831433,
+        "local_squared_norm_sum": 0.000312168567,
+        "local_norm_sum": 0.022392387204,
+        "actual_vector_error": 0.011094284482,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.761757475405,
+            "unnormalized_proxy_probability": 0.754387079554,
+            "centered_baseline": 0.754543163837,
+            "linear_residual_envelope": 0.022390639518,
+            "quadratic_residual_envelope": 0.022639601334,
+            "signed_correction": 0.007214311568,
+            "flag_probability": 0.661101061059
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.082114221341,
+            "unnormalized_proxy_probability": 0.086454566894,
+            "centered_baseline": 0.086610651178,
+            "linear_residual_envelope": 0.022390639518,
+            "quadratic_residual_envelope": 0.022639601334,
+            "signed_correction": -0.004496429837,
+            "flag_probability": 0.399591303918
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 2,
+        "strength": 0.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.975948841825,
+        "local_squared_norm_sum": 0.024051158175,
+        "local_norm_sum": 0.20088623255,
+        "actual_vector_error": 0.096147250627,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.772926691741,
+            "unnormalized_proxy_probability": 0.730648089945,
+            "centered_baseline": 0.742673669033,
+            "linear_residual_envelope": 0.199670994469,
+            "quadratic_residual_envelope": 0.218633395602,
+            "signed_correction": 0.030253022708,
+            "flag_probability": 0.575757179426
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.307030961015,
+            "unnormalized_proxy_probability": 0.322791129616,
+            "centered_baseline": 0.334816708703,
+            "linear_residual_envelope": 0.199670994469,
+            "quadratic_residual_envelope": 0.218633395602,
+            "signed_correction": -0.027785747688,
+            "flag_probability": 0.430421171684
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 2,
+        "strength": 1.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.760705538306,
+        "local_squared_norm_sum": 0.239294461694,
+        "local_norm_sum": 0.6898807996,
+        "actual_vector_error": 0.436564676895,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.832410285986,
+            "unnormalized_proxy_probability": 0.515404786426,
+            "centered_baseline": 0.635052017273,
+            "linear_residual_envelope": 0.645792017777,
+            "quadratic_residual_envelope": 0.839670994782,
+            "signed_correction": 0.197358268712,
+            "flag_probability": 0.652803273562
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.218245677558,
+            "unnormalized_proxy_probability": 0.033727606911,
+            "centered_baseline": 0.153374837758,
+            "linear_residual_envelope": 0.645792017777,
+            "quadratic_residual_envelope": 0.839670994782,
+            "signed_correction": 0.0648708398,
+            "flag_probability": 0.55022579872
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 3,
+        "strength": 0.0,
+        "layers": 6,
+        "proxy_norm_squared": 1.0,
+        "local_squared_norm_sum": 0.0,
+        "local_norm_sum": 0.0,
+        "actual_vector_error": 0.0,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.832012551442,
+            "unnormalized_proxy_probability": 0.832012551442,
+            "centered_baseline": 0.832012551442,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": -0.0,
+            "flag_probability": null
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.061040848598,
+            "unnormalized_proxy_probability": 0.061040848598,
+            "centered_baseline": 0.061040848598,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": -0.0,
+            "flag_probability": null
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 3,
+        "strength": 0.02,
+        "layers": 6,
+        "proxy_norm_squared": 0.999513616466,
+        "local_squared_norm_sum": 0.000486383534,
+        "local_norm_sum": 0.032478934497,
+        "actual_vector_error": 0.018693515285,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.825525449733,
+            "unnormalized_proxy_probability": 0.825068215988,
+            "centered_baseline": 0.825311407755,
+            "linear_residual_envelope": 0.032474984712,
+            "quadratic_residual_envelope": 0.03299847552,
+            "signed_correction": 0.000214041978,
+            "flag_probability": 0.503295490048
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.022701574953,
+            "unnormalized_proxy_probability": 0.022600649299,
+            "centered_baseline": 0.022843841066,
+            "linear_residual_envelope": 0.032474984712,
+            "quadratic_residual_envelope": 0.03299847552,
+            "signed_correction": -0.000142266113,
+            "flag_probability": 0.497809604619
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 3,
+        "strength": 0.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.953015796795,
+        "local_squared_norm_sum": 0.046984203205,
+        "local_norm_sum": 0.320333709482,
+        "actual_vector_error": 0.189020397365,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.754350135171,
+            "unnormalized_proxy_probability": 0.711970741996,
+            "centered_baseline": 0.735462843598,
+            "linear_residual_envelope": 0.316525787314,
+            "quadratic_residual_envelope": 0.364024707863,
+            "signed_correction": 0.018887291572,
+            "flag_probability": 0.529835312523
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.295135675824,
+            "unnormalized_proxy_probability": 0.225701647088,
+            "centered_baseline": 0.24919374869,
+            "linear_residual_envelope": 0.316525787314,
+            "quadratic_residual_envelope": 0.364024707863,
+            "signed_correction": 0.045941927134,
+            "flag_probability": 0.572572171013
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 3,
+        "strength": 1.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.494762128504,
+        "local_squared_norm_sum": 0.505237871496,
+        "local_norm_sum": 1.178739340341,
+        "actual_vector_error": 0.646560584976,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.855643206986,
+            "unnormalized_proxy_probability": 0.313005703549,
+            "centered_baseline": 0.565624639298,
+            "linear_residual_envelope": 1.003928344885,
+            "quadratic_residual_envelope": 1.523830565663,
+            "signed_correction": 0.290018567688,
+            "flag_probability": 0.644441866377
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.591486999021,
+            "unnormalized_proxy_probability": 0.180548698194,
+            "centered_baseline": 0.433167633942,
+            "linear_residual_envelope": 1.003928344885,
+            "quadratic_residual_envelope": 1.523830565663,
+            "signed_correction": 0.158319365079,
+            "flag_probability": 0.578849932809
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 4,
+        "strength": 0.0,
+        "layers": 6,
+        "proxy_norm_squared": 1.0,
+        "local_squared_norm_sum": 0.0,
+        "local_norm_sum": 0.0,
+        "actual_vector_error": 0.0,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.772903959982,
+            "unnormalized_proxy_probability": 0.772903959982,
+            "centered_baseline": 0.772903959982,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": -0.0,
+            "flag_probability": null
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.050059864307,
+            "unnormalized_proxy_probability": 0.050059864307,
+            "centered_baseline": 0.050059864307,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": -0.0,
+            "flag_probability": null
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 4,
+        "strength": 0.02,
+        "layers": 6,
+        "proxy_norm_squared": 0.999621785836,
+        "local_squared_norm_sum": 0.000378214164,
+        "local_norm_sum": 0.031113690082,
+        "actual_vector_error": 0.016332921766,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.773101340357,
+            "unnormalized_proxy_probability": 0.772573847838,
+            "centered_baseline": 0.77276295492,
+            "linear_residual_envelope": 0.031110747894,
+            "quadratic_residual_envelope": 0.031591836562,
+            "signed_correction": 0.000338385437,
+            "flag_probability": 0.505438400877
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.016996184253,
+            "unnormalized_proxy_probability": 0.016072922669,
+            "centered_baseline": 0.016262029751,
+            "linear_residual_envelope": 0.031110747894,
+            "quadratic_residual_envelope": 0.031591836562,
+            "signed_correction": 0.000734154501,
+            "flag_probability": 0.51179904938
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 4,
+        "strength": 0.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.963088329138,
+        "local_squared_norm_sum": 0.036911670862,
+        "local_norm_sum": 0.307610074166,
+        "actual_vector_error": 0.162746077948,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.779280531692,
+            "unnormalized_proxy_probability": 0.740739329099,
+            "centered_baseline": 0.75919516453,
+            "linear_residual_envelope": 0.304744784453,
+            "quadratic_residual_envelope": 0.349191473605,
+            "signed_correction": 0.020085367162,
+            "flag_probability": 0.532954406747
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.042051170126,
+            "unnormalized_proxy_probability": 0.047092333729,
+            "centered_baseline": 0.065548169161,
+            "linear_residual_envelope": 0.304744784453,
+            "quadratic_residual_envelope": 0.349191473605,
+            "signed_correction": -0.023496999034,
+            "flag_probability": 0.461448070265
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 4,
+        "strength": 1.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.402745809344,
+        "local_squared_norm_sum": 0.597254190656,
+        "local_norm_sum": 1.236420958184,
+        "actual_vector_error": 0.797236248408,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.758183711639,
+            "unnormalized_proxy_probability": 0.28012888358,
+            "centered_baseline": 0.578755978908,
+            "linear_residual_envelope": 1.010540803591,
+            "quadratic_residual_envelope": 1.549029041916,
+            "signed_correction": 0.179427732731,
+            "flag_probability": 0.588778074123
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.032230295156,
+            "unnormalized_proxy_probability": 0.049760792663,
+            "centered_baseline": 0.348387887991,
+            "linear_residual_envelope": 1.010540803591,
+            "quadratic_residual_envelope": 1.549029041916,
+            "signed_correction": -0.316157592835,
+            "flag_probability": 0.34357010043
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 5,
+        "strength": 0.0,
+        "layers": 6,
+        "proxy_norm_squared": 1.0,
+        "local_squared_norm_sum": 0.0,
+        "local_norm_sum": 0.0,
+        "actual_vector_error": 0.0,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.62989287504,
+            "unnormalized_proxy_probability": 0.62989287504,
+            "centered_baseline": 0.62989287504,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": 0.0,
+            "flag_probability": null
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.003192636324,
+            "unnormalized_proxy_probability": 0.003192636324,
+            "centered_baseline": 0.003192636324,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": -0.0,
+            "flag_probability": null
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 5,
+        "strength": 0.02,
+        "layers": 6,
+        "proxy_norm_squared": 0.99977423228,
+        "local_squared_norm_sum": 0.00022576772,
+        "local_norm_sum": 0.023857903624,
+        "actual_vector_error": 0.012883460195,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.628556691524,
+            "unnormalized_proxy_probability": 0.628392400052,
+            "centered_baseline": 0.628505283912,
+            "linear_residual_envelope": 0.023856556962,
+            "quadratic_residual_envelope": 0.024139810083,
+            "signed_correction": 5.1407612e-05,
+            "flag_probability": 0.501077431511
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.029263597689,
+            "unnormalized_proxy_probability": 0.030536002917,
+            "centered_baseline": 0.030648886777,
+            "linear_residual_envelope": 0.023856556962,
+            "quadratic_residual_envelope": 0.024139810083,
+            "signed_correction": -0.001385289088,
+            "flag_probability": 0.470966282141
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 5,
+        "strength": 0.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.977941286045,
+        "local_squared_norm_sum": 0.022058713955,
+        "local_norm_sum": 0.235925477972,
+        "actual_vector_error": 0.128321101537,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.618812412454,
+            "unnormalized_proxy_probability": 0.603061851616,
+            "centered_baseline": 0.614091208593,
+            "linear_residual_envelope": 0.234617169681,
+            "quadratic_residual_envelope": 0.261139276968,
+            "signed_correction": 0.00472120386,
+            "flag_probability": 0.510061505445
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.029233075855,
+            "unnormalized_proxy_probability": 0.021494377995,
+            "centered_baseline": 0.032523734972,
+            "linear_residual_envelope": 0.234617169681,
+            "quadratic_residual_envelope": 0.261139276968,
+            "signed_correction": -0.003290659117,
+            "flag_probability": 0.492987173271
+          }
+        ]
+      },
+      {
+        "prime": 2,
+        "exponent": 5,
+        "strength": 1.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.629912132737,
+        "local_squared_norm_sum": 0.370087867263,
+        "local_norm_sum": 0.955431344027,
+        "actual_vector_error": 0.625019766674,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.663420975574,
+            "unnormalized_proxy_probability": 0.379660124276,
+            "centered_baseline": 0.564704057908,
+            "linear_residual_envelope": 0.856864288632,
+            "quadratic_residual_envelope": 1.214721759812,
+            "signed_correction": 0.098716917667,
+            "flag_probability": 0.557603589609
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.02597335329,
+            "unnormalized_proxy_probability": 0.010308560979,
+            "centered_baseline": 0.195352494611,
+            "linear_residual_envelope": 0.856864288632,
+            "quadratic_residual_envelope": 1.214721759812,
+            "signed_correction": -0.169379141321,
+            "flag_probability": 0.401163379331
+          }
+        ]
+      },
+      {
+        "prime": 3,
+        "exponent": 2,
+        "strength": 0.0,
+        "layers": 6,
+        "proxy_norm_squared": 1.0,
+        "local_squared_norm_sum": 0.0,
+        "local_norm_sum": 0.0,
+        "actual_vector_error": 0.0,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.88376665199,
+            "unnormalized_proxy_probability": 0.88376665199,
+            "centered_baseline": 0.88376665199,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": 0.0,
+            "flag_probability": null
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.049436993572,
+            "unnormalized_proxy_probability": 0.049436993572,
+            "centered_baseline": 0.049436993572,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": 0.0,
+            "flag_probability": null
+          }
+        ]
+      },
+      {
+        "prime": 3,
+        "exponent": 2,
+        "strength": 0.02,
+        "layers": 6,
+        "proxy_norm_squared": 0.999901430573,
+        "local_squared_norm_sum": 9.8569427e-05,
+        "local_norm_sum": 0.016747276246,
+        "actual_vector_error": 0.009300694039,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.885789565661,
+            "unnormalized_proxy_probability": 0.884551063827,
+            "centered_baseline": 0.88460034854,
+            "linear_residual_envelope": 0.016746863544,
+            "quadratic_residual_envelope": 0.016886686472,
+            "signed_correction": 0.001189217121,
+            "flag_probability": 0.535505667016
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.086575480742,
+            "unnormalized_proxy_probability": 0.087486419572,
+            "centered_baseline": 0.087535704285,
+            "linear_residual_envelope": 0.016746863544,
+            "quadratic_residual_envelope": 0.016886686472,
+            "signed_correction": -0.000960223544,
+            "flag_probability": 0.471331242382
+          }
+        ]
+      },
+      {
+        "prime": 3,
+        "exponent": 2,
+        "strength": 0.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.989894690862,
+        "local_squared_norm_sum": 0.010105309138,
+        "local_norm_sum": 0.170798166629,
+        "actual_vector_error": 0.089480781934,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.903046639394,
+            "unnormalized_proxy_probability": 0.883852747168,
+            "centered_baseline": 0.888905401737,
+            "linear_residual_envelope": 0.170365578928,
+            "quadratic_residual_envelope": 0.184518998088,
+            "signed_correction": 0.014141237657,
+            "flag_probability": 0.541502625547
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.018231123996,
+            "unnormalized_proxy_probability": 0.016533755115,
+            "centered_baseline": 0.021586409684,
+            "linear_residual_envelope": 0.170365578928,
+            "quadratic_residual_envelope": 0.184518998088,
+            "signed_correction": -0.003355285688,
+            "flag_probability": 0.490152688974
+          }
+        ]
+      },
+      {
+        "prime": 3,
+        "exponent": 2,
+        "strength": 1.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.74694682214,
+        "local_squared_norm_sum": 0.25305317786,
+        "local_norm_sum": 0.854556561109,
+        "actual_vector_error": 0.429385579239,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.869752862746,
+            "unnormalized_proxy_probability": 0.646199328842,
+            "centered_baseline": 0.772725917772,
+            "linear_residual_envelope": 0.796558171802,
+            "quadratic_residual_envelope": 1.103693240563,
+            "signed_correction": 0.097026944974,
+            "flag_probability": 0.560903866414
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.129222202431,
+            "unnormalized_proxy_probability": 0.074023080117,
+            "centered_baseline": 0.200549669047,
+            "linear_residual_envelope": 0.796558171802,
+            "quadratic_residual_envelope": 1.103693240563,
+            "signed_correction": -0.071327466616,
+            "flag_probability": 0.455227710203
+          }
+        ]
+      },
+      {
+        "prime": 3,
+        "exponent": 3,
+        "strength": 0.0,
+        "layers": 6,
+        "proxy_norm_squared": 1.0,
+        "local_squared_norm_sum": 0.0,
+        "local_norm_sum": 0.0,
+        "actual_vector_error": 0.0,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.955503222664,
+            "unnormalized_proxy_probability": 0.955503222664,
+            "centered_baseline": 0.955503222664,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": 0.0,
+            "flag_probability": null
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.197424755084,
+            "unnormalized_proxy_probability": 0.197424755084,
+            "centered_baseline": 0.197424755084,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": 0.0,
+            "flag_probability": null
+          }
+        ]
+      },
+      {
+        "prime": 3,
+        "exponent": 3,
+        "strength": 0.02,
+        "layers": 6,
+        "proxy_norm_squared": 0.99973348985,
+        "local_squared_norm_sum": 0.00026651015,
+        "local_norm_sum": 0.02303892183,
+        "actual_vector_error": 0.016325138599,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.955503222664,
+            "unnormalized_proxy_probability": 0.955240447548,
+            "centered_baseline": 0.955373702623,
+            "linear_residual_envelope": 0.023037386701,
+            "quadratic_residual_envelope": 0.023301247532,
+            "signed_correction": 0.000129520041,
+            "flag_probability": 0.50281108363
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.02767501525,
+            "unnormalized_proxy_probability": 0.028084873121,
+            "centered_baseline": 0.028218128196,
+            "linear_residual_envelope": 0.023037386701,
+            "quadratic_residual_envelope": 0.023301247532,
+            "signed_correction": -0.000543112945,
+            "flag_probability": 0.488212357753
+          }
+        ]
+      },
+      {
+        "prime": 3,
+        "exponent": 3,
+        "strength": 0.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.974053680103,
+        "local_squared_norm_sum": 0.025946319897,
+        "local_norm_sum": 0.227865230735,
+        "actual_vector_error": 0.161078614029,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.955503222664,
+            "unnormalized_proxy_probability": 0.929925501738,
+            "centered_baseline": 0.942898661686,
+            "linear_residual_envelope": 0.226377450663,
+            "quadratic_residual_envelope": 0.250850952281,
+            "signed_correction": 0.012604560978,
+            "flag_probability": 0.527839700775
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.023477372649,
+            "unnormalized_proxy_probability": 0.012421494685,
+            "centered_baseline": 0.025394654634,
+            "linear_residual_envelope": 0.226377450663,
+            "quadratic_residual_envelope": 0.250850952281,
+            "signed_correction": -0.001917281985,
+            "flag_probability": 0.495765298224
+          }
+        ]
+      },
+      {
+        "prime": 3,
+        "exponent": 3,
+        "strength": 1.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.65713665527,
+        "local_squared_norm_sum": 0.34286334473,
+        "local_norm_sum": 0.906893001174,
+        "actual_vector_error": 0.585545339603,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.955503222664,
+            "unnormalized_proxy_probability": 0.620752490046,
+            "centered_baseline": 0.792184162411,
+            "linear_residual_envelope": 0.821028216786,
+            "quadratic_residual_envelope": 1.146390890186,
+            "signed_correction": 0.163319060253,
+            "flag_probability": 0.599460077567
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.000449584242,
+            "unnormalized_proxy_probability": 0.007760164885,
+            "centered_baseline": 0.179191837251,
+            "linear_residual_envelope": 0.821028216786,
+            "quadratic_residual_envelope": 1.146390890186,
+            "signed_correction": -0.178742253008,
+            "flag_probability": 0.391147314213
+          }
+        ]
+      },
+      {
+        "prime": 5,
+        "exponent": 2,
+        "strength": 0.0,
+        "layers": 6,
+        "proxy_norm_squared": 1.0,
+        "local_squared_norm_sum": 0.0,
+        "local_norm_sum": 0.0,
+        "actual_vector_error": 0.0,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.801762571097,
+            "unnormalized_proxy_probability": 0.801762571097,
+            "centered_baseline": 0.801762571097,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": 0.0,
+            "flag_probability": null
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.083821088042,
+            "unnormalized_proxy_probability": 0.083821088042,
+            "centered_baseline": 0.083821088042,
+            "linear_residual_envelope": 0.0,
+            "quadratic_residual_envelope": 0.0,
+            "signed_correction": 0.0,
+            "flag_probability": null
+          }
+        ]
+      },
+      {
+        "prime": 5,
+        "exponent": 2,
+        "strength": 0.02,
+        "layers": 6,
+        "proxy_norm_squared": 0.999866465428,
+        "local_squared_norm_sum": 0.000133534572,
+        "local_norm_sum": 0.018478347373,
+        "actual_vector_error": 0.012067550192,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.800482019422,
+            "unnormalized_proxy_probability": 0.801720919397,
+            "centered_baseline": 0.801787686683,
+            "linear_residual_envelope": 0.018477730477,
+            "quadratic_residual_envelope": 0.018647838243,
+            "signed_correction": -0.00130566726,
+            "flag_probability": 0.464669165894
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.043235363927,
+            "unnormalized_proxy_probability": 0.042233287899,
+            "centered_baseline": 0.042300055185,
+            "linear_residual_envelope": 0.018477730477,
+            "quadratic_residual_envelope": 0.018647838243,
+            "signed_correction": 0.000935308742,
+            "flag_probability": 0.525309080654
+          }
+        ]
+      },
+      {
+        "prime": 5,
+        "exponent": 2,
+        "strength": 0.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.986971729399,
+        "local_squared_norm_sum": 0.013028270601,
+        "local_norm_sum": 0.182863349962,
+        "actual_vector_error": 0.122439087173,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.78484651127,
+            "unnormalized_proxy_probability": 0.791196268689,
+            "centered_baseline": 0.797710403989,
+            "linear_residual_envelope": 0.182265799016,
+            "quadratic_residual_envelope": 0.198387750449,
+            "signed_correction": -0.012863892719,
+            "flag_probability": 0.464711172395
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.021464968649,
+            "unnormalized_proxy_probability": 0.019092298424,
+            "centered_baseline": 0.025606433724,
+            "linear_residual_envelope": 0.182265799016,
+            "quadratic_residual_envelope": 0.198387750449,
+            "signed_correction": -0.004141465075,
+            "flag_probability": 0.488638940774
+          }
+        ]
+      },
+      {
+        "prime": 5,
+        "exponent": 2,
+        "strength": 1.2,
+        "layers": 6,
+        "proxy_norm_squared": 0.804465624254,
+        "local_squared_norm_sum": 0.195534375746,
+        "local_norm_sum": 0.749758244518,
+        "actual_vector_error": 0.42755095726,
+        "effects": [
+          {
+            "effect": "diagonal",
+            "exact_probability": 0.764910015717,
+            "unnormalized_proxy_probability": 0.640139281427,
+            "centered_baseline": 0.7379064693,
+            "linear_residual_envelope": 0.711115733404,
+            "quadratic_residual_envelope": 0.953541934902,
+            "signed_correction": 0.027003546417,
+            "flag_probability": 0.518986745159
+          },
+          {
+            "effect": "rank_one",
+            "exact_probability": 0.079891538295,
+            "unnormalized_proxy_probability": 0.076868338423,
+            "centered_baseline": 0.174635526296,
+            "linear_residual_envelope": 0.711115733404,
+            "quadratic_residual_envelope": 0.953541934902,
+            "signed_correction": -0.094743988001,
+            "flag_probability": 0.43338356645
+          }
+        ]
+      }
+    ]
+  },
+  "final_state_projection": {
+    "checks": 594,
+    "maximum_equality_error": 6.66134e-16,
+    "projected_state_cases": 18,
+    "cases": [
+      {
+        "dimension": 2,
+        "epsilon": 0.0,
+        "largest_commuting_gap": 0.0,
+        "commuting_centered_envelope": 0.0,
+        "sharp_general_gap": 0.0
+      },
+      {
+        "dimension": 2,
+        "epsilon": 0.000244140625,
+        "largest_commuting_gap": 0.000244140625,
+        "commuting_centered_envelope": 0.0001220703125,
+        "sharp_general_gap": 0.015625
+      },
+      {
+        "dimension": 2,
+        "epsilon": 0.015625,
+        "largest_commuting_gap": 0.015625,
+        "commuting_centered_envelope": 0.0078125,
+        "sharp_general_gap": 0.125
+      },
+      {
+        "dimension": 2,
+        "epsilon": 0.25,
+        "largest_commuting_gap": 0.25,
+        "commuting_centered_envelope": 0.125,
+        "sharp_general_gap": 0.5
+      },
+      {
+        "dimension": 2,
+        "epsilon": 0.5,
+        "largest_commuting_gap": 0.5,
+        "commuting_centered_envelope": 0.25,
+        "sharp_general_gap": 0.707106781187
+      },
+      {
+        "dimension": 2,
+        "epsilon": 1.0,
+        "largest_commuting_gap": 1.0,
+        "commuting_centered_envelope": 0.5,
+        "sharp_general_gap": 1.0
+      },
+      {
+        "dimension": 4,
+        "epsilon": 0.0,
+        "largest_commuting_gap": 0.0,
+        "commuting_centered_envelope": 0.0,
+        "sharp_general_gap": 0.0
+      },
+      {
+        "dimension": 4,
+        "epsilon": 0.000244140625,
+        "largest_commuting_gap": 0.000244140625,
+        "commuting_centered_envelope": 0.0001220703125,
+        "sharp_general_gap": 0.015625
+      },
+      {
+        "dimension": 4,
+        "epsilon": 0.015625,
+        "largest_commuting_gap": 0.015625,
+        "commuting_centered_envelope": 0.0078125,
+        "sharp_general_gap": 0.125
+      },
+      {
+        "dimension": 4,
+        "epsilon": 0.25,
+        "largest_commuting_gap": 0.25,
+        "commuting_centered_envelope": 0.125,
+        "sharp_general_gap": 0.5
+      },
+      {
+        "dimension": 4,
+        "epsilon": 0.5,
+        "largest_commuting_gap": 0.5,
+        "commuting_centered_envelope": 0.25,
+        "sharp_general_gap": 0.707106781187
+      },
+      {
+        "dimension": 4,
+        "epsilon": 1.0,
+        "largest_commuting_gap": 1.0,
+        "commuting_centered_envelope": 0.5,
+        "sharp_general_gap": 1.0
+      },
+      {
+        "dimension": 8,
+        "epsilon": 0.0,
+        "largest_commuting_gap": 0.0,
+        "commuting_centered_envelope": 0.0,
+        "sharp_general_gap": 0.0
+      },
+      {
+        "dimension": 8,
+        "epsilon": 0.000244140625,
+        "largest_commuting_gap": 0.000244140625,
+        "commuting_centered_envelope": 0.0001220703125,
+        "sharp_general_gap": 0.015625
+      },
+      {
+        "dimension": 8,
+        "epsilon": 0.015625,
+        "largest_commuting_gap": 0.015625,
+        "commuting_centered_envelope": 0.0078125,
+        "sharp_general_gap": 0.125
+      },
+      {
+        "dimension": 8,
+        "epsilon": 0.25,
+        "largest_commuting_gap": 0.25,
+        "commuting_centered_envelope": 0.125,
+        "sharp_general_gap": 0.5
+      },
+      {
+        "dimension": 8,
+        "epsilon": 0.5,
+        "largest_commuting_gap": 0.5,
+        "commuting_centered_envelope": 0.25,
+        "sharp_general_gap": 0.707106781187
+      },
+      {
+        "dimension": 8,
+        "epsilon": 1.0,
+        "largest_commuting_gap": 1.0,
+        "commuting_centered_envelope": 0.5,
+        "sharp_general_gap": 1.0
+      }
+    ],
+    "scope": "epsilon is the leakage of the final exact state, not accumulated loss of a projected trajectory"
+  },
+  "partial_phase_defects": {
+    "checks": 182,
+    "maximum_equality_error": 2.22045e-16,
+    "phase_cases": 52,
+    "directions": [
+      {
+        "ambient_dimension": 2,
+        "inside_count": 1,
+        "inside_fraction": 0.5,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 4,
+        "inside_count": 1,
+        "inside_fraction": 0.25,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 4,
+        "inside_count": 2,
+        "inside_fraction": 0.5,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 4,
+        "inside_count": 3,
+        "inside_fraction": 0.75,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 8,
+        "inside_count": 1,
+        "inside_fraction": 0.125,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 8,
+        "inside_count": 4,
+        "inside_fraction": 0.5,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 8,
+        "inside_count": 7,
+        "inside_fraction": 0.875,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 16,
+        "inside_count": 1,
+        "inside_fraction": 0.0625,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 16,
+        "inside_count": 8,
+        "inside_fraction": 0.5,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 16,
+        "inside_count": 15,
+        "inside_fraction": 0.9375,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 32,
+        "inside_count": 1,
+        "inside_fraction": 0.03125,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 32,
+        "inside_count": 16,
+        "inside_fraction": 0.5,
+        "direction_independent_of_phase_angle": true
+      },
+      {
+        "ambient_dimension": 32,
+        "inside_count": 31,
+        "inside_fraction": 0.96875,
+        "direction_independent_of_phase_angle": true
+      }
+    ],
+    "preparation_contract": "preparing normalized inside and outside states, and their weighted superposition, remains a charged operation"
+  },
+  "repeated_projection_counterexample": {
+    "checks": 30,
+    "maximum_equality_error": 9.822e-14,
+    "cases": [
+      {
+        "repetitions": 4,
+        "angle": 0.392699081699,
+        "projected_norm_loss": 0.469209957055,
+        "sum_local_defect_norms": 1.364654259474,
+        "exact_final_leakage": 1.0,
+        "exact_event_probability": 1.0,
+        "unnormalized_proxy_event_probability": 0.0,
+        "actual_vector_error": 1.237251002402
+      },
+      {
+        "repetitions": 16,
+        "angle": 0.098174770425,
+        "projected_norm_loss": 0.143123031586,
+        "sum_local_defect_norms": 1.512889754576,
+        "exact_final_leakage": 1.0,
+        "exact_event_probability": 1.0,
+        "unnormalized_proxy_event_probability": 0.0,
+        "actual_vector_error": 1.362672729753
+      },
+      {
+        "repetitions": 64,
+        "angle": 0.024543692606,
+        "projected_norm_loss": 0.037823153897,
+        "sum_local_defect_norms": 1.55582997071,
+        "exact_final_leakage": 1.0,
+        "exact_event_probability": 1.0,
+        "unnormalized_proxy_event_probability": 0.0,
+        "actual_vector_error": 1.400777229292
+      },
+      {
+        "repetitions": 256,
+        "angle": 0.006135923152,
+        "projected_norm_loss": 0.009592046042,
+        "sum_local_defect_norms": 1.567022346507,
+        "exact_final_leakage": 1.0,
+        "exact_event_probability": 1.0,
+        "unnormalized_proxy_event_probability": 0.0,
+        "actual_vector_error": 1.410818186003
+      }
+    ],
+    "rejected_substitution": "using projected norm loss as the leakage epsilon of the final exact state"
+  },
+  "general_proxy_and_merging": {
+    "checks": 9,
+    "maximum_equality_error": 0.0,
+    "proxy_controls": [
+      {
+        "proxy_scale": 0.0,
+        "proxy_norm": 0.0,
+        "norm_sum": 1.0,
+        "centered_offset": 0.5,
+        "centered_envelope": 0.5,
+        "envelope_at_most_norm_sum": true
+      },
+      {
+        "proxy_scale": 0.8,
+        "proxy_norm": 0.8,
+        "norm_sum": 0.2,
+        "centered_offset": 0.82,
+        "centered_envelope": 0.18,
+        "envelope_at_most_norm_sum": true
+      },
+      {
+        "proxy_scale": 1.2,
+        "proxy_norm": 1.2,
+        "norm_sum": 0.2,
+        "centered_offset": 1.22,
+        "centered_envelope": 0.22,
+        "envelope_at_most_norm_sum": false
+      }
+    ],
+    "identical_label_cancellation": {
+      "l1_before_merging": 10.0,
+      "l1_after_merging": 0.0
+    },
+    "distinct_label_dependency": {
+      "state_norm": 0.0,
+      "coefficient_l1": 3.414213562373
+    },
+    "scope": "the centered identity permits noncontractive proxies; R <= S requires proxy norm <= 1"
+  },
+  "ix17_estimator_and_sign": {
+    "checks": 5,
+    "maximum_equality_error": 2.22045e-16,
+    "enumerated_joint_inputs": 64,
+    "enumerated_disagreement_inputs": 8,
+    "classical_proxy": "3/8",
+    "exact_probability": "13/32",
+    "disagreement_probability": "1/8",
+    "conditional_signed_mean": "1/4",
+    "flag_probability": "5/8",
+    "variance_per_sample": {
+      "direct": "247/1024",
+      "unconditional_coupled_residual": "127/1024",
+      "directly_prepared_conditional_residual": "15/1024"
+    },
+    "equal_cost_variance_ratio_direct_over_conditional": "247/15",
+    "conditional_sample_cost_break_even_vs_unit_direct_cost": "247/15",
+    "rejection_expected_raw_trials_per_conditional_sample": "8/1",
+    "rejection_cost_times_conditional_variance": "15/128",
+    "strongest_classical_baseline": "exact symbolic evaluation gives 13/32 without sampling",
+    "cost_scope": "per-sample variances are exact; gate costs and coherent preparation costs are not inferred",
+    "sign_controls": [
+      {
+        "signed_mean": 0.25,
+        "bare_return_probability": 0.0625,
+        "ancilla_zero_probability": 0.625
+      },
+      {
+        "signed_mean": -0.25,
+        "bare_return_probability": 0.0625,
+        "ancilla_zero_probability": 0.375
+      }
+    ]
+  }
+}

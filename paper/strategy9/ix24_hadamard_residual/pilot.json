@@ -1,0 +1,110 @@
+{
+  "schema": "ix24-two-qubit-defect-pilot-v1",
+  "qpu_seconds": 0,
+  "arithmetic": "binary64 finite matrix verification",
+  "numerical_checks": 77,
+  "maximum_equality_error": 2.30265e-15,
+  "logical_defect_preparation": {
+    "ry": 4,
+    "cx": 2,
+    "clean_work_ancillas": 0
+  },
+  "interferometer_qubits": 3,
+  "event": "positive-Y outcome on q0; W=I tensor Y in little-endian data order",
+  "cases": [
+    {
+      "name": "zero",
+      "theta": 0.0,
+      "proxy_norm": 1.0,
+      "defect_norm": 0.0,
+      "residual_envelope": 0.0,
+      "centered_baseline": 0.5,
+      "direct_probability": 0.4999999999999998,
+      "closed_form_probability": 0.5,
+      "combined_flag_probability": null,
+      "reconstructed_probability": 0.5
+    },
+    {
+      "name": "plus_pi_over_8",
+      "theta": 0.39269908169872414,
+      "proxy_norm": 0.9856240787905562,
+      "defect_norm": 0.16895317489845363,
+      "residual_envelope": 0.16773874613324086,
+      "centered_baseline": 0.5,
+      "direct_probability": 0.5956708580912722,
+      "closed_form_probability": 0.5956708580912724,
+      "tag_flag_probability_exact_branch": 0.7831283228290133,
+      "tag_flag_probability_proxy_branch": 0.7872579200545056,
+      "index_weights": [
+        0.503620000724961,
+        0.49637999927503895
+      ],
+      "combined_flag_probability": 0.7851781722968094,
+      "reconstructed_probability": 0.5956708580912723,
+      "dropped_global_phase_probability": 0.40432914190872754,
+      "dropped_global_phase_absolute_error": 0.19134171618254464
+    },
+    {
+      "name": "minus_pi_over_8",
+      "theta": -0.39269908169872414,
+      "proxy_norm": 0.9856240787905562,
+      "defect_norm": 0.16895317489845363,
+      "residual_envelope": 0.16773874613324086,
+      "centered_baseline": 0.5,
+      "direct_probability": 0.4043291419087274,
+      "closed_form_probability": 0.40432914190872754,
+      "tag_flag_probability_exact_branch": 0.21687167717098607,
+      "tag_flag_probability_proxy_branch": 0.21274207994549374,
+      "index_weights": [
+        0.503620000724961,
+        0.49637999927503895
+      ],
+      "combined_flag_probability": 0.21482182770318997,
+      "reconstructed_probability": 0.40432914190872754,
+      "dropped_global_phase_probability": 0.5956708580912723,
+      "dropped_global_phase_absolute_error": 0.19134171618254492
+    },
+    {
+      "name": "pi_over_2",
+      "theta": 1.5707963267948966,
+      "proxy_norm": 0.7905694150420949,
+      "defect_norm": 0.6123724356957945,
+      "residual_envelope": 0.5482476769858609,
+      "centered_baseline": 0.49999999999999994,
+      "direct_probability": 0.7499999999999997,
+      "closed_form_probability": 0.75,
+      "tag_flag_probability_exact_branch": 0.7041241452319312,
+      "tag_flag_probability_proxy_branch": 0.7581988897471608,
+      "index_weights": [
+        0.5584815598877471,
+        0.4415184401122529
+      ],
+      "combined_flag_probability": 0.7279991420797639,
+      "reconstructed_probability": 0.7499999999999996,
+      "dropped_global_phase_probability": 0.24999999999999972,
+      "dropped_global_phase_absolute_error": 0.49999999999999994
+    },
+    {
+      "name": "pi",
+      "theta": 3.141592653589793,
+      "proxy_norm": 0.5,
+      "defect_norm": 0.8660254037844386,
+      "residual_envelope": 0.649519052838329,
+      "centered_baseline": 0.5,
+      "direct_probability": 0.4999999999999998,
+      "closed_form_probability": 0.5,
+      "tag_flag_probability_exact_branch": 0.4999999999999998,
+      "tag_flag_probability_proxy_branch": 0.4999999999999998,
+      "index_weights": [
+        0.6666666666666666,
+        0.3333333333333333
+      ],
+      "combined_flag_probability": 0.4999999999999997,
+      "reconstructed_probability": 0.49999999999999967,
+      "dropped_global_phase_probability": 0.49999999999999956,
+      "dropped_global_phase_absolute_error": 2.220446049250313e-16
+    }
+  ],
+  "classical_baseline": "p(theta)=1/2+sin(theta)/4, available without sampling",
+  "scope": "explicit normalized-defect access and coherent phase verification on a classically solved fixture; controlled native synthesis and routing are unmeasured"
+}

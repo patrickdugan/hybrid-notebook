@@ -4,6 +4,8 @@ on:
     paths:
       - 'paper/strategy9/ix49_stopping_risk/**'
       - 'paper/strategy9/ix48_lifetime_admission/**'
+      - 'provenance/**'
+      - 'paper/strategy9/**'
       - '.github/workflows/ix49-stopping-risk.yml'
   workflow_dispatch:
 permissions:
@@ -17,6 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: python3 provenance/verify_import.py
       - run: |
           node paper/strategy9/ix49_stopping_risk/frontier.js > /tmp/ix49-audit.json
           cmp /tmp/ix49-audit.json paper/strategy9/ix49_stopping_risk/audit.json

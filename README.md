@@ -2,23 +2,28 @@
 
 Generic certified finite arithmetic, persistent adjoint contraction, and online resource admission.
 
-## Research line
+## Imported research
 
-The original folder names are preserved under [paper/strategy9](paper/strategy9). IX-35–48 are verified copies of the pinned source research. Their existing compact receipts, executed sources, limitations and negative results are retained. Historical timing is specific to the recorded workloads and hosts.
+The original folder names and Git tree identities are preserved under [paper/strategy9](paper/strategy9). This public import contains 27 complete source directories (213 files): IX-16, IX-21, IX-23–25, IX-27–48. The historical source, archived receipts, conditional gains and negative results are preserved byte-for-byte. See [import provenance](provenance/notebook-import.json) for the pinned source commit, all tree hashes, excluded stages and separately retained raw archive hashes.
 
-- [IX-35 cached adjoint](paper/strategy9/ix35_cached_adjoint): directed scalar contraction.
-- [IX-38 runtime preparation/results](paper/strategy9/ix38_runtime_prep): the first measured controller failure.
-- [IX-39 through IX-44](paper/strategy9): persistent, deferred, dyadic and indexed maintenance.
-- [IX-45 admission](paper/strategy9/ix45_calibrated_admission): calibration fails to amortize over the tested horizon.
+- [IX-16 hybrid notebook](paper/strategy9/ix16_hybrid_notebook): information-interface limits and residual-estimation contracts.
+- [IX-21 nonlinear notebook](paper/strategy9/ix21_nonlinear_notebook) and [IX-23 quotient](paper/strategy9/ix23_linear_quotient): exact restricted Boolean controls.
+- [IX-24 Hadamard residual](paper/strategy9/ix24_hadamard_residual) through [IX-34 weight symmetry](paper/strategy9/ix34_weight_symmetry): directed certificates, spectral contraction and finite synthetic comparisons.
+- [IX-35 cached adjoint](paper/strategy9/ix35_cached_adjoint) through [IX-44 bitmask history](paper/strategy9/ix44_bitmask_history): persistent arithmetic and maintenance, with charged cost controls.
+- [IX-45 admission](paper/strategy9/ix45_calibrated_admission): preparation fails to amortize over the tested horizon.
 - [IX-46 batching](paper/strategy9/ix46_batch_sharing): conditional fixed-operator reuse gains.
-- [IX-47 stable admission](paper/strategy9/ix47_stable_admission): modeled rent-or-buy and prefix safety.
+- [IX-47 stable admission](paper/strategy9/ix47_stable_admission): rent-or-buy and prefix safety under structural prices.
 - [IX-48 lifetime admission](paper/strategy9/ix48_lifetime_admission): negative aggregate runtime result.
-- [IX-49 stopping-risk frontier](paper/strategy9/ix49_stopping_risk): sharp deterministic excess-cost bound under prefix safety, with exact finite checks and retrospective structural-cost replay.
+- [IX-49 stopping-risk frontier](paper/strategy9/ix49_stopping_risk): new sharp deterministic excess-cost bound under a forward prefix cap, exact audits and a retrospective structural-cost replay.
 
-See [import provenance](provenance/notebook-import.json) for the original tree hashes and archive boundaries. Separate open research branches/PRs are preserved rather than overwritten. Archived source reports may contain references to their original private repository; those references establish provenance and may require source access. This repository contains no new QPU submission or unrestricted circuit-simulation result.
+## Reproduction
 
-## Replay
+From the root of a Git checkout:
 
-`node paper/strategy9/ix49_stopping_risk/frontier.js` and `node paper/strategy9/ix49_stopping_risk/replay.js` regenerate the new exact receipts. Individual study READMEs give their historical replay requirements. The new CI is CPU-only.
+    python3 provenance/verify_import.py
+    node paper/strategy9/ix49_stopping_risk/frontier.js
+    node paper/strategy9/ix49_stopping_risk/replay.js
 
-The source branch remains the original private record; imported content does not imply that unrelated private materials are published. Separate full worker archives for IX-45–48 are retained outside this Git tree and linked by hashes in the study reports.
+The new CPU-only CI checks the archival tree identities and regenerates both IX-49 receipts. Historical study READMEs describe their original replay conditions; some require upstream fixtures, other repositories, Lean or Qiskit. Historical hosted pass status does not imply that all historical replays are self-contained here. No live hardware work is scheduled by the new workflow.
+
+The source remains the original private record. Earlier foundations IX-07–15 and hardware-related IX-17–20, IX-22 and IX-26 were not bulk published. Full raw ZIPs for IX-45–48 are retained separately; their hashes and the corresponding repository compact receipts are preserved. The three parallel destination research PRs remain independent. No unrelated private manuscript or protected account records are intentionally included. This is restricted finite arithmetic research, with no unrestricted quantum simulation or general runtime advantage claim.
