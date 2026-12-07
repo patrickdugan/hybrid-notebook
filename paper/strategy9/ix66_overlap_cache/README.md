@@ -69,3 +69,50 @@ The deterministic receipts are exact logical-work results. The separate timing h
 ## Next
 
 Test admission based on estimated avoided descendant work, with a charged bounded index. Compare exact-value-only retention with a compact typed-array layer-block cache. Use independently generated sparse and dense circuits with controlled cross-arrival dependency overlap before promoting a general retention policy.
+
+## Archived hosted CPU calibration
+
+The timing harness ran successfully on a GitHub-hosted Linux x64 AMD EPYC 7763 runner (4 logical CPUs, Node v22.23.5). The original timing job is [146764351658](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47858073660/job/146764351658) at commit `dfa29764874f88ba4b4d3f719f0376dc932fb17d`. All 252 timing samples are archived in `timing-hosted.json`; the 36 per-case/policy logical totals exactly match the deterministic fresh receipt. The timer measures session construction plus all six five-label arrivals, excluding explicit GC and reference comparisons. There is one warm-up per arm, rotated order, seven measured repetitions. No CPU affinity or dedicated-host controls; observed ranges show substantial host/JIT/GC noise. This is one host run, not a universal conversion from logical work to time. The reference is the instrumented exact Gaussian-integer implementation, not an optimized generic statevector library. No GPU/TPU/QPU timings were performed.
+
+| Qubits | Overlap | Policy | Median ms | Min–max ms | Logical work |
+|---:|---:|---|---:|---:|---:|
+| 10 | 0 | state | 26.8241 | 21.8154–40.08 | 290,989 |
+| 10 | 0 | fresh | 2.6163 | 2.3841–13.9545 | 161,820 |
+| 10 | 0 | reuse | 2.1757 | 1.8785–10.7381 | 161,820 |
+| 10 | 0 | value-1024 | 3.7387 | 3.3065–15.3417 | 190,753 |
+| 10 | 0 | value-4096 | 3.7554 | 3.3492–13.2936 | 190,185 |
+| 10 | 0 | both-1024 | 6.2611 | 4.0586–22.9743 | 212,839 |
+| 10 | 0.5 | state | 24.9369 | 20.7901–33.7108 | 290,989 |
+| 10 | 0.5 | fresh | 6.0431 | 2.5292–13.7712 | 161,820 |
+| 10 | 0.5 | reuse | 2.8586 | 1.1025–7.8882 | 83,916 |
+| 10 | 0.5 | value-1024 | 3.0121 | 2.525–17.7836 | 145,990 |
+| 10 | 0.5 | value-4096 | 4.0868 | 1.8267–10.2777 | 98,687 |
+| 10 | 0.5 | both-1024 | 8.2653 | 3.703–16.0086 | 212,827 |
+| 10 | 1 | state | 24.7118 | 22.7864–27.236 | 290,989 |
+| 10 | 1 | fresh | 2.6823 | 1.9959–8.6864 | 161,820 |
+| 10 | 1 | reuse | 1.674 | 0.5783–3.4008 | 29,380 |
+| 10 | 1 | value-1024 | 3.272 | 2.1157–13.8336 | 116,610 |
+| 10 | 1 | value-4096 | 1.0779 | 0.797–3.8501 | 34,055 |
+| 10 | 1 | both-1024 | 10.4185 | 3.5949–16.5285 | 209,846 |
+| 15 | 0 | state | 105.1117 | 102.9258–112.6131 | 10,289,330 |
+| 15 | 0 | fresh | 2.9325 | 2.7266–12.9296 | 200,310 |
+| 15 | 0 | reuse | 6.3686 | 5.4472–14.2726 | 200,310 |
+| 15 | 0 | value-1024 | 9.0319 | 5.7368–13.1578 | 236,860 |
+| 15 | 0 | value-4096 | 5.521 | 4.0649–8.8841 | 236,142 |
+| 15 | 0 | both-1024 | 4.7414 | 4.5043–5.6269 | 264,706 |
+| 15 | 0.5 | state | 104.5593 | 101.6275–110.8582 | 10,289,330 |
+| 15 | 0.5 | fresh | 2.4069 | 2.3632–17.1918 | 200,310 |
+| 15 | 0.5 | reuse | 1.3164 | 1.2799–3.0158 | 103,206 |
+| 15 | 0.5 | value-1024 | 14.1377 | 5.916–21.0245 | 180,355 |
+| 15 | 0.5 | value-4096 | 6.6969 | 4.3074–11.3832 | 121,585 |
+| 15 | 0.5 | both-1024 | 7.1061 | 4.6241–15.332 | 264,697 |
+| 15 | 1 | state | 107.2912 | 102.5517–112.5656 | 10,289,330 |
+| 15 | 1 | fresh | 2.7415 | 2.3469–10.6074 | 200,310 |
+| 15 | 1 | reuse | 1.0082 | 0.6532–2.7987 | 35,870 |
+| 15 | 1 | value-1024 | 3.7386 | 1.7898–7.5243 | 99,759 |
+| 15 | 1 | value-4096 | 1.7176 | 1.0581–4.0681 | 41,613 |
+| 15 | 1 | both-1024 | 13.5051 | 4.268–24.2121 | 236,601 |
+
+At 15 qubits with full overlap, retained discovery reduces median elapsed time from 2.7415 ms (fresh) to 1.0082 ms, and the bounded value-4096 arm reaches 1.7176 ms. For disjoint cones, fresh and reuse incur identical modeled work, yet fresh is faster on this 15-qubit timing run (2.9325 vs 6.3686 ms), illustrating the unpriced physical impact of larger live maps. The bounded value cache wins on modeled work at full overlap but still pays indexing/copy/replacement costs; it is slower than fresh at some partial-overlap settings. Do not extrapolate the timing ratios beyond these constructed circuits and host.
+
+Optional cache admission reads the candidate slot before the combined meter charge; when the charge cannot fit, admission is skipped. There were 11 skipped admissions across the deterministic study grid. Gate metadata, allocator behavior, hashing arithmetic, skipped probe inspection, and instrumentation are outside the abstract operation schedule. No total-process RSS measurement was performed. The isolated execution container could not resolve github.com, so the exact pinned Node timing was executed and retrieved through hosted CI instead of a local clone.
