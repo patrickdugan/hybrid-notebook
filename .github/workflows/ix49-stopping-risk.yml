@@ -40,3 +40,10 @@ jobs:
           cmp /tmp/ix52-audit.json paper/strategy9/ix52_information_notebook/audit.json
           node paper/strategy9/ix52_information_notebook/notebook.js replay > /tmp/ix52-replay.json
           cmp /tmp/ix52-replay.json paper/strategy9/ix52_information_notebook/replay.json
+      - run: |
+          node paper/strategy9/ix53_feature_transfer/feature.js > /tmp/ix53-audit.json
+          cmp /tmp/ix53-audit.json paper/strategy9/ix53_feature_transfer/audit.json
+          node paper/strategy9/ix53_feature_transfer/feature.js structural > /tmp/ix53-structural.json
+          cmp /tmp/ix53-structural.json paper/strategy9/ix53_feature_transfer/structural.json
+          node paper/strategy9/ix53_feature_transfer/feature.js latent > /tmp/ix53-latent.json
+          cmp /tmp/ix53-latent.json paper/strategy9/ix53_feature_transfer/latent.json

@@ -22,6 +22,8 @@ The original folder names and Git tree identities are preserved under [paper/str
 
 - [IX-52 persistent information notebook](paper/strategy9/ix52_information_notebook): certified drift-limited transfer, bounded records, amortized fresh calls, and charged sensitivity replay.
 
+- [IX-53 feature-metric transfer](paper/strategy9/ix53_feature_transfer): sharp Lipschitz envelopes, packing bounds, false-metric witness and charged structural/latent replays.
+
 ## Reproduction
 
 From the root of a Git checkout:
@@ -35,6 +37,9 @@ From the root of a Git checkout:
     node paper/strategy9/ix51_decision_probes/decision.js replay
     node paper/strategy9/ix52_information_notebook/notebook.js
     node paper/strategy9/ix52_information_notebook/notebook.js replay
+    node paper/strategy9/ix53_feature_transfer/feature.js
+    node paper/strategy9/ix53_feature_transfer/feature.js structural
+    node paper/strategy9/ix53_feature_transfer/feature.js latent
 
 The new CPU-only CI checks the archival tree identities and regenerates both IX-49 receipts. Historical study READMEs describe their original replay conditions; some require upstream fixtures, other repositories, Lean or Qiskit. Historical hosted pass status does not imply that all historical replays are self-contained here. No live hardware work is scheduled by the new workflow.
 
