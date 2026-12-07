@@ -13,7 +13,7 @@
 
 The original IX-42 and IX-43 process measurements used Python's timeout-based child wait, which distorted short process timings. The [corrected replay](ix43b_blocking_clock/) uses blocking waits and an external GNU watchdog. Its results supersede the earlier 206-epoch crossover and 20.42% overhead estimate. The corrected IX-42 incremental calibration cost is 280.829 ms. Long dense median batch wall is 1.052017 s, persistent adaptive worker wall 0.430433 s, and adaptive all-in wall 0.711262 s. Corrected IX-43 aggregate wall times are 3.981 s (batch), 2.666 s (wait1), 1.697 s (hit-first), and 1.456 s (eager).
 
-All five IX-43 lifecycle counts reproduced: 432 builds, 3,520 hits, 1,452 rescued hits, 1,040 gated misses, 404 invalidations. Eager reuse remains the fastest measured aggregate comparator. Cumulative-cost admission for unknown observable lifetimes (IX-44) is a proposed experiment; no IX-44 result is included.
+All five IX-43 lifecycle counts reproduced: 432 builds, 3,520 hits, 1,452 rescued hits, 1,040 gated misses, 404 invalidations. Eager reuse remains the fastest measured aggregate comparator. [IX-44](ix44_cumulative_admission/) now contains the registered cumulative-cost admission experiment for unknown operator lifetimes. Its new native confirmation is tracked separately from these corrected historical measurements.
 
 ## Mathematical object
 
