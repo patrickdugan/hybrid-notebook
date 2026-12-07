@@ -1,0 +1,35 @@
+name: SHOR-01 toy order-finding CPU resource gate
+on:
+  pull_request:
+    paths:
+      - 'research/shor_toy_efficiency/shor01/**'
+      - '.github/workflows/shor01-cpu.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'qiskit==2.6.2'
+      - name: Exact oracle and Fourier marginal checks, compile resource gate
+        env:
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          cpu=$(python -c 'import os;print(min(os.sched_getaffinity(0)))')
+          taskset -c "$cpu" python 'research/shor_toy_efficiency/shor01/build.py' --out "$RUNNER_TEMP/shor01" | tee "$RUNNER_TEMP/shor01.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shor01-cpu-receipts
+          path: |
+            ${{ runner.temp }}/shor01/
+            ${{ runner.temp }}/shor01.log
