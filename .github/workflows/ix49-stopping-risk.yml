@@ -74,3 +74,12 @@ jobs:
           for file in /tmp/ix57/*.json; do
             cmp "$file" "paper/strategy9/ix57_adaptive_quantum_budget/$(basename "$file")"
           done
+      - run: |
+          node paper/strategy9/ix58_resumable_heisenberg/frontier.js > /tmp/ix58-audit.json
+          cmp /tmp/ix58-audit.json paper/strategy9/ix58_resumable_heisenberg/audit.json
+          node paper/strategy9/ix58_resumable_heisenberg/frontier.js ladder > /tmp/ix58-ladder.json
+          cmp /tmp/ix58-ladder.json paper/strategy9/ix58_resumable_heisenberg/ladder.json
+          node paper/strategy9/ix58_resumable_heisenberg/frontier.js historical > /tmp/ix58-historical.json
+          cmp /tmp/ix58-historical.json paper/strategy9/ix58_resumable_heisenberg/historical.json
+          node paper/strategy9/ix58_resumable_heisenberg/frontier.js fresh > /tmp/ix58-fresh.json
+          cmp /tmp/ix58-fresh.json paper/strategy9/ix58_resumable_heisenberg/fresh.json
