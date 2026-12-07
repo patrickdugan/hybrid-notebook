@@ -7,7 +7,7 @@ function fixture(n,rounds,group,overlap,seed){
  assert(n>=8&&n<=15&&[5,10].includes(group)&&[0,.5,1].includes(overlap),"fixture");
  const m=6,K=30,groups=K/group,bits=Math.ceil(Math.log2(group)),gates=[],labels=[];
  let x=(0x9e3779b9^seed^n)>>>0;
- const sign=()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x&1?1:-1};
+ const sign=()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return (x>>>27)&1?1:-1};
  for(let j=0;j<n;j++)gates.push({p:2<<(2*j),c:0,s:sign(),d:1});
  for(let r=0;r<rounds;r++)for(let j=0;j<m;j++)gates.push({p:1<<(2*j),c:3,s:4*sign(),d:5});
  for(let a=0;a<groups;a++){
