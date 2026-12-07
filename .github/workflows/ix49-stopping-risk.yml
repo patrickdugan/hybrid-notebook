@@ -54,3 +54,10 @@ jobs:
           cmp /tmp/ix54-structural.json paper/strategy9/ix54_credit_compression/structural.json
           node paper/strategy9/ix54_credit_compression/credit.js latent > /tmp/ix54-latent.json
           cmp /tmp/ix54-latent.json paper/strategy9/ix54_credit_compression/latent.json
+      - run: |
+          node paper/strategy9/ix55_retro_credit/retro.js > /tmp/ix55-audit.json
+          cmp /tmp/ix55-audit.json paper/strategy9/ix55_retro_credit/audit.json
+          node paper/strategy9/ix55_retro_credit/retro.js structural > /tmp/ix55-structural.json
+          cmp /tmp/ix55-structural.json paper/strategy9/ix55_retro_credit/structural.json
+          node paper/strategy9/ix55_retro_credit/retro.js latent > /tmp/ix55-latent.json
+          cmp /tmp/ix55-latent.json paper/strategy9/ix55_retro_credit/latent.json
