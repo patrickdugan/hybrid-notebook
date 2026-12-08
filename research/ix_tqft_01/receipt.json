@@ -1,0 +1,304 @@
+{
+  "experiment": "IX-TQFT-01",
+  "status": "EXACT_RESTRICTED_PILOT",
+  "seed_rule": "0x13579bdf + genus*100003 + root*27183; xorshift32",
+  "genera": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "roots_per_genus": 32,
+  "passes": 2,
+  "algebras": [
+    {
+      "algebra": "split-Q2-w1-2",
+      "local_identity_assertions": 74,
+      "queries": 448,
+      "distinct_literal": 121,
+      "distinct_topology": 7,
+      "literal_hits": 327,
+      "topology_hits": 441,
+      "uncached_work": 28968,
+      "literal_cache_work": 12744,
+      "topology_cache_work": 348,
+      "canonicalizer_wire_steps": 2688,
+      "peak_active_wires": 5,
+      "peak_tensor_entries": 32,
+      "direct_formula_queries": 448,
+      "perturbations": [
+        {
+          "delta": "1/16",
+          "cases": 224,
+          "bound_passes": 224,
+          "base_nonzero": 192,
+          "first_order_improved": 192,
+          "first_order_equal": 32,
+          "first_order_worse": 0,
+          "max_base_error": 0.23665180196985602,
+          "max_first_order_error": 0.019366645719856024,
+          "max_bound_fraction": 0.125,
+          "derivative_kernel_work": 26234,
+          "direct_perturbed_kernel_work": 15755,
+          "collision": {
+            "genus": 2,
+            "seed_a": 324708645,
+            "seed_b": 324790194,
+            "ops_a": [
+              [
+                "s",
+                0
+              ],
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ],
+              [
+                "m",
+                0,
+                1
+              ]
+            ],
+            "ops_b": [
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ],
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ]
+            ],
+            "value_a": "3217/2048",
+            "value_b": "3251/2048",
+            "gap": "17/1024"
+          }
+        },
+        {
+          "delta": "1/64",
+          "cases": 224,
+          "bound_passes": 224,
+          "base_nonzero": 192,
+          "first_order_improved": 192,
+          "first_order_equal": 32,
+          "first_order_worse": 0,
+          "max_base_error": 0.055491973435323416,
+          "max_first_order_error": 0.0011706843728234162,
+          "max_bound_fraction": 0.125,
+          "derivative_kernel_work": 26234,
+          "direct_perturbed_kernel_work": 15755,
+          "collision": {
+            "genus": 2,
+            "seed_a": 324708645,
+            "seed_b": 324790194,
+            "ops_a": [
+              [
+                "s",
+                0
+              ],
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ],
+              [
+                "m",
+                0,
+                1
+              ]
+            ],
+            "ops_b": [
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ],
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ]
+            ],
+            "value_a": "49729/32768",
+            "value_b": "49859/32768",
+            "gap": "65/16384"
+          }
+        }
+      ]
+    },
+    {
+      "algebra": "dual-numbers-Q",
+      "local_identity_assertions": 74,
+      "queries": 448,
+      "distinct_literal": 121,
+      "distinct_topology": 7,
+      "literal_hits": 327,
+      "topology_hits": 441,
+      "uncached_work": 2722,
+      "literal_cache_work": 988,
+      "topology_cache_work": 34,
+      "canonicalizer_wire_steps": 2688,
+      "peak_active_wires": 5,
+      "peak_tensor_entries": 32,
+      "direct_formula_queries": 448,
+      "perturbations": [
+        {
+          "delta": "1/16",
+          "cases": 224,
+          "bound_passes": 224,
+          "base_nonzero": 134,
+          "first_order_improved": 32,
+          "first_order_equal": 192,
+          "first_order_worse": 0,
+          "max_base_error": 0.375,
+          "max_first_order_error": 0.046875,
+          "max_bound_fraction": 0.25,
+          "derivative_kernel_work": 2414,
+          "direct_perturbed_kernel_work": 3380,
+          "collision": {
+            "genus": 2,
+            "seed_a": 324708645,
+            "seed_b": 324790194,
+            "ops_a": [
+              [
+                "s",
+                0
+              ],
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ],
+              [
+                "m",
+                0,
+                1
+              ]
+            ],
+            "ops_b": [
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ],
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ]
+            ],
+            "value_a": "1/256",
+            "value_b": "0/1",
+            "gap": "1/256"
+          }
+        },
+        {
+          "delta": "1/64",
+          "cases": 224,
+          "bound_passes": 224,
+          "base_nonzero": 134,
+          "first_order_improved": 32,
+          "first_order_equal": 192,
+          "first_order_worse": 0,
+          "max_base_error": 0.09375,
+          "max_first_order_error": 0.0029296875,
+          "max_bound_fraction": 0.25,
+          "derivative_kernel_work": 2414,
+          "direct_perturbed_kernel_work": 3380,
+          "collision": {
+            "genus": 2,
+            "seed_a": 324708645,
+            "seed_b": 324790194,
+            "ops_a": [
+              [
+                "s",
+                0
+              ],
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ],
+              [
+                "m",
+                0,
+                1
+              ]
+            ],
+            "ops_b": [
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ],
+              [
+                "s",
+                0
+              ],
+              [
+                "m",
+                0,
+                1
+              ]
+            ],
+            "value_a": "1/4096",
+            "value_b": "0/1",
+            "gap": "1/4096"
+          }
+        }
+      ]
+    }
+  ],
+  "assertions": 3065,
+  "work_unit": "nonzero scalar multiply-adds in local tensor kernels; excludes key creation, bookkeeping, final scalar, BigInt bit complexity and storage overhead"
+}
