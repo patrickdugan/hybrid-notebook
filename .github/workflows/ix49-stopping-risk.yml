@@ -245,3 +245,24 @@ jobs:
       - name: Time fixed-schedule caches on hosted CPU
         run: |
           node --expose-gc paper/strategy9/ix68_adaptive_bypass/timing.js
+  ix69:
+    name: IX-69 compact separator blocks
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay deterministic IX-69 receipts
+        run: |
+          p=paper/strategy9/ix69_separator_blocks
+          for mode in audit matched fresh generated-matched generated-fresh hybrid-matched hybrid-fresh; do
+            node "$p/study.js" "$mode" > "/tmp/ix69-$mode.json"
+            cmp "/tmp/ix69-$mode.json" "$p/$mode.json"
+          done
+          node "$p/verify.js" > /tmp/ix69-summary.json
+          cmp /tmp/ix69-summary.json "$p/summary.json"
+      - name: Time exact separator block policies on hosted CPU
+        run: |
+          node --expose-gc paper/strategy9/ix69_separator_blocks/timing.js
