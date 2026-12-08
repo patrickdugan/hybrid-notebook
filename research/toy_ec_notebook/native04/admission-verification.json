@@ -1,0 +1,112 @@
+{
+  "schema": "toy-ec-native04-admission-offline-verification-v1",
+  "executableCommit": "a7c9fbed3468d3caf07fe37ff955170cd90e6117",
+  "workflowsAtCheck": [
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48066862197,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC precision and topology CPU study",
+      "id": 48066862175,
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "name": "Toy EC notebook CPU pilot",
+      "id": 48066862284,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC historical topology and noise sensitivity",
+      "id": 48066862373,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC native width and circuit replay",
+      "id": 48066862163,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC matched retention admission software review",
+      "id": 48066862488,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC matched retention CPU preflight",
+      "id": 48066862181,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "workflow": 48066862488,
+  "job": 147479035191,
+  "sourceCpuArtifact": {
+    "id": 16169316885,
+    "sha256": "c109ae2cae7d68db35aaab5eb41e2246ffda4fa91c6e951926dfb9c584d4f19a"
+  },
+  "artifact": {
+    "id": 16171415105,
+    "bytes": 2588,
+    "sha256": "dc11c92cd3783319934166287e093f09f2a55b1310234ce3d3bdbef8bbd04782",
+    "zipCRCVerified": true,
+    "member": {
+      "name": "admission.json",
+      "bytes": 13210,
+      "sha256": "6541df29d5e2a8c946922d6d7a715b1ffa28bd6ff84f52432ca0d3bef3a86fb4",
+      "gitBlob": "4d85d3905d9d7086f534de923ad2c300c9e29fcb"
+    }
+  },
+  "offlineChecks": {
+    "sourceMemberHashes": 4,
+    "sourceCircuitSignatures": 14,
+    "embeddedQpyRoundTrips": 14,
+    "mockWireSignatures": 14,
+    "shotsPerPub": 768,
+    "negativeControls": 3,
+    "eligibleSyntheticStars": 12,
+    "softwareChecksPassed": true,
+    "actualSubmissionCalls": 0
+  },
+  "syntheticTiming": {
+    "latenciesMicroseconds": [
+      0,
+      1,
+      5,
+      10
+    ],
+    "oneChunkSeconds": [
+      6.263199999999999,
+      6.279119103999998,
+      6.713813247999995,
+      7.266773247999995
+    ],
+    "twoChunkSeconds": [
+      8.2632,
+      8.279119103999998,
+      8.713813247999994,
+      9.266773247999996
+    ],
+    "threeChunkSeconds": [
+      10.2632,
+      10.279119103999998,
+      10.713813247999996,
+      11.266773247999996
+    ],
+    "providerBoundEstablished": false
+  },
+  "proposedCapSeconds": 9,
+  "proposedReserveSeconds": 50,
+  "lastRecordedBalanceSeconds": 59,
+  "liveTargetVerified": false,
+  "allocationSufficient": false,
+  "hardwareReady": false,
+  "executionAuthorized": false,
+  "qpuSeconds": 0
+}
