@@ -1,0 +1,67 @@
+{
+  "schema": "hybrid-debugger-benchmark-v1",
+  "node": "v22.23.5",
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "repetitions": 7,
+  "exactTerms": 46,
+  "gcBeforeTiming": true,
+  "arms": [
+    {
+      "engine": "state",
+      "work": 416004,
+      "visits": 76800,
+      "cacheHits": 0,
+      "retainedBytes": 0,
+      "statePurchases": 10,
+      "demandPurchases": 0,
+      "medianMs": 29.07248599999997,
+      "samplesMs": [
+        28.693532000000005,
+        46.22594200000003,
+        33.27309600000001,
+        29.07248599999997,
+        31.688500999999974,
+        18.317749999999933,
+        5.7583419999999705
+      ]
+    },
+    {
+      "engine": "fresh",
+      "work": 151094,
+      "visits": 14834,
+      "cacheHits": 0,
+      "retainedBytes": 0,
+      "statePurchases": 0,
+      "demandPurchases": 10,
+      "medianMs": 3.1686150000000453,
+      "samplesMs": [
+        4.419751000000019,
+        18.331095000000005,
+        2.9380219999999895,
+        2.51509800000008,
+        9.003664999999955,
+        2.3926380000000336,
+        3.1686150000000453
+      ]
+    },
+    {
+      "engine": "orbit",
+      "work": 154602,
+      "visits": 14834,
+      "cacheHits": 0,
+      "retainedBytes": 2096,
+      "statePurchases": 0,
+      "demandPurchases": 10,
+      "medianMs": 7.512035999999966,
+      "samplesMs": [
+        5.173713000000021,
+        17.503475999999978,
+        9.362998000000005,
+        11.573137000000088,
+        7.512035999999966,
+        2.8377490000000307,
+        2.718278000000055
+      ]
+    }
+  ]
+}

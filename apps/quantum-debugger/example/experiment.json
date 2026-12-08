@@ -1,0 +1,389 @@
+{
+  "schema": "hybrid-debugger-experiment-v1",
+  "title": "Open-chain transverse-field Ising ansatz (10 qubits)",
+  "circuit": {
+    "qubits": 10,
+    "initialState": "zero",
+    "gates": [
+      {
+        "pauli": "IIIIIIIIIY",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIIIIYI",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIIIYII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIIYIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIYIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIYIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIYIIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIYIIIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IYIIIIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "YIIIIIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIIIIZZ",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIIZZI",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIZZII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIZZIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIZZIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIZZIIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIZZIIIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IZZIIIIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "ZZIIIIIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIIIIX",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIIIXI",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIIXII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIXIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIXIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIXIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIXIIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIXIIIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IXIIIIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "XIIIIIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      }
+    ]
+  },
+  "observables": [
+    {
+      "id": "ZZ 0-1",
+      "pauli": "IIIIIIIIZZ",
+      "weight": -1
+    },
+    {
+      "id": "ZZ 1-2",
+      "pauli": "IIIIIIIZZI",
+      "weight": -1
+    },
+    {
+      "id": "ZZ 2-3",
+      "pauli": "IIIIIIZZII",
+      "weight": -1
+    },
+    {
+      "id": "ZZ 3-4",
+      "pauli": "IIIIIZZIII",
+      "weight": -1
+    },
+    {
+      "id": "ZZ 4-5",
+      "pauli": "IIIIZZIIII",
+      "weight": -1
+    },
+    {
+      "id": "ZZ 5-6",
+      "pauli": "IIIZZIIIII",
+      "weight": -1
+    },
+    {
+      "id": "ZZ 6-7",
+      "pauli": "IIZZIIIIII",
+      "weight": -1
+    },
+    {
+      "id": "ZZ 7-8",
+      "pauli": "IZZIIIIIII",
+      "weight": -1
+    },
+    {
+      "id": "ZZ 8-9",
+      "pauli": "ZZIIIIIIII",
+      "weight": -1
+    },
+    {
+      "id": "X 0",
+      "pauli": "IIIIIIIIIX",
+      "weight": -0.7
+    },
+    {
+      "id": "X 1",
+      "pauli": "IIIIIIIIXI",
+      "weight": -0.7
+    },
+    {
+      "id": "X 2",
+      "pauli": "IIIIIIIXII",
+      "weight": -0.7
+    },
+    {
+      "id": "X 3",
+      "pauli": "IIIIIIXIII",
+      "weight": -0.7
+    },
+    {
+      "id": "X 4",
+      "pauli": "IIIIIXIIII",
+      "weight": -0.7
+    },
+    {
+      "id": "X 5",
+      "pauli": "IIIIXIIIII",
+      "weight": -0.7
+    },
+    {
+      "id": "X 6",
+      "pauli": "IIIXIIIIII",
+      "weight": -0.7
+    },
+    {
+      "id": "X 7",
+      "pauli": "IIXIIIIIII",
+      "weight": -0.7
+    },
+    {
+      "id": "X 8",
+      "pauli": "IXIIIIIIII",
+      "weight": -0.7
+    },
+    {
+      "id": "X 9",
+      "pauli": "XIIIIIIIII",
+      "weight": -0.7
+    },
+    {
+      "id": "Z 0",
+      "pauli": "IIIIIIIIIZ"
+    },
+    {
+      "id": "Z 1",
+      "pauli": "IIIIIIIIZI"
+    },
+    {
+      "id": "Z 2",
+      "pauli": "IIIIIIIZII"
+    },
+    {
+      "id": "Z 3",
+      "pauli": "IIIIIIZIII"
+    },
+    {
+      "id": "Z 4",
+      "pauli": "IIIIIZIIII"
+    },
+    {
+      "id": "Z 5",
+      "pauli": "IIIIZIIIII"
+    },
+    {
+      "id": "Z 6",
+      "pauli": "IIIZIIIIII"
+    },
+    {
+      "id": "Z 7",
+      "pauli": "IIZIIIIIII"
+    },
+    {
+      "id": "Z 8",
+      "pauli": "IZIIIIIIII"
+    },
+    {
+      "id": "Z 9",
+      "pauli": "ZIIIIIIIII"
+    },
+    {
+      "id": "ZZ 0-2",
+      "pauli": "IIIIIIIZIZ"
+    },
+    {
+      "id": "ZZ 1-3",
+      "pauli": "IIIIIIZIZI"
+    },
+    {
+      "id": "ZZ 2-4",
+      "pauli": "IIIIIZIZII"
+    },
+    {
+      "id": "ZZ 3-5",
+      "pauli": "IIIIZIZIII"
+    },
+    {
+      "id": "ZZ 4-6",
+      "pauli": "IIIZIZIIII"
+    },
+    {
+      "id": "ZZ 5-7",
+      "pauli": "IIZIZIIIII"
+    },
+    {
+      "id": "ZZ 6-8",
+      "pauli": "IZIZIIIIII"
+    },
+    {
+      "id": "ZZ 7-9",
+      "pauli": "ZIZIIIIIII"
+    },
+    {
+      "id": "YY 0-1",
+      "pauli": "IIIIIIIIYY"
+    },
+    {
+      "id": "YY 1-2",
+      "pauli": "IIIIIIIYYI"
+    },
+    {
+      "id": "YY 2-3",
+      "pauli": "IIIIIIYYII"
+    },
+    {
+      "id": "YY 3-4",
+      "pauli": "IIIIIYYIII"
+    },
+    {
+      "id": "YY 4-5",
+      "pauli": "IIIIYYIIII"
+    },
+    {
+      "id": "YY 5-6",
+      "pauli": "IIIYYIIIII"
+    },
+    {
+      "id": "YY 6-7",
+      "pauli": "IIYYIIIIII"
+    },
+    {
+      "id": "YY 7-8",
+      "pauli": "IYYIIIIIII"
+    },
+    {
+      "id": "YY 8-9",
+      "pauli": "YYIIIIIIII"
+    }
+  ]
+}
