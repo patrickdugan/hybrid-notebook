@@ -199,3 +199,94 @@ The hosted timing harness uses two warm-ups, seven measured repetitions, rotated
 ## Next
 
 Use the actual union of skipped rows to calibrate a cheap, shared separator-layer admission policy. A first-class compact layer cache could reuse already-computed contiguous Pauli blocks and avoid per-node hash indexing. Test multiple separator cuts and a bounded history sketch with a fixed budget and held-out phase schedules. Reintegrate only after pricing all index work and measuring performance on the real hybrid scheduler; the current fixed-demand experiment has no fallback.
+
+## Archived hosted CPU timings
+
+The executable commit `80441e9397040a36cbd98f3bc5be461ea4f9285c` passed both hosted workflows and the IX-68 replay/timing job. [Original hosted timing job](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47953901661/job/147098807654). Linux x64, AMD EPYC 9V45 96-Core Processor, Node v22.23.5, 4 reported logical CPUs. All 560 individual timings are archived in `timing-hosted.json`. 80 case/policy work and typed-byte totals match the deterministic fresh receipt; the median of seven measured samples was independently checked. Two warm-ups per policy, rotated order, GC outside the timer, exact reference comparison after each sample. The timed section includes the full twelve-arrival session. Host allocation, scheduling, JIT and GC noise are uncontrolled. No affinity or RSS measurement. No accelerator run.
+
+| Qubits | Arrival mode | Policy | Median ms | Min–max ms | Logical work | Retained typed bytes |
+|---:|---|---|---:|---:|---:|---:|
+| 10 | disjoint | fresh | 2.6664 | 2.3518–9.0624 | 323,640 | 0 |
+| 10 | disjoint | reuse | 5.7317 | 2.2587–14.1061 | 323,640 | 0 |
+| 10 | disjoint | object-4096 | 17.1863 | 5.5498–18.8738 | 381,453 | 0 |
+| 10 | disjoint | packed-depth-256 | 22.0901 | 5.238–25.4546 | 630,110 | 6,144 |
+| 10 | disjoint | lean-half-1024 | 8.2904 | 4.361–11.3563 | 380,658 | 16,384 |
+| 10 | disjoint | adaptive-half-1024 | 3.0856 | 2.9627–9.5972 | 354,111 | 16,384 |
+| 10 | disjoint | separator-6-1024 | 2.9098 | 2.5646–13.4464 | 331,059 | 16,384 |
+| 10 | disjoint | sketch-half-1024 | 3.1743 | 2.8375–5.7916 | 347,282 | 16,384 |
+| 10 | common | fresh | 5.0177 | 2.4742–13.3732 | 323,640 | 0 |
+| 10 | common | reuse | 0.8465 | 0.3647–1.4487 | 32,584 | 0 |
+| 10 | common | object-4096 | 0.9852 | 0.624–1.7952 | 38,390 | 0 |
+| 10 | common | packed-depth-256 | 2.8974 | 1.7835–7.9634 | 189,809 | 6,144 |
+| 10 | common | lean-half-1024 | 1.1178 | 0.5832–2.7697 | 43,886 | 16,384 |
+| 10 | common | adaptive-half-1024 | 1.3171 | 0.5608–2.7504 | 43,958 | 16,384 |
+| 10 | common | separator-6-1024 | 4.6665 | 2.0766–10.7905 | 248,864 | 16,384 |
+| 10 | common | sketch-half-1024 | 1.2613 | 0.8372–1.8521 | 60,710 | 16,384 |
+| 10 | high-low | fresh | 2.9092 | 2.6015–8.0509 | 323,640 | 0 |
+| 10 | high-low | reuse | 3.7197 | 2.7431–9.3428 | 192,968 | 0 |
+| 10 | high-low | object-4096 | 6.6339 | 3.1375–11.3385 | 227,736 | 0 |
+| 10 | high-low | packed-depth-256 | 10.3664 | 6.4176–14.8867 | 437,300 | 6,144 |
+| 10 | high-low | lean-half-1024 | 5.254 | 2.3739–7.6577 | 230,690 | 16,384 |
+| 10 | high-low | adaptive-half-1024 | 2.458 | 2.0703–4.4307 | 217,131 | 16,384 |
+| 10 | high-low | separator-6-1024 | 4.1371 | 2.4635–14.7887 | 293,658 | 16,384 |
+| 10 | high-low | sketch-half-1024 | 3.1302 | 2.0125–10.0393 | 219,902 | 16,384 |
+| 10 | low-high | fresh | 4.6377 | 2.4543–10.2727 | 323,640 | 0 |
+| 10 | low-high | reuse | 1.6215 | 1.5467–3.5377 | 192,968 | 0 |
+| 10 | low-high | object-4096 | 7.5997 | 2.735–10.8878 | 227,736 | 0 |
+| 10 | low-high | packed-depth-256 | 9.6356 | 5.8126–16.7301 | 611,632 | 6,144 |
+| 10 | low-high | lean-half-1024 | 6.65 | 3.1697–9.9588 | 340,192 | 16,384 |
+| 10 | low-high | adaptive-half-1024 | 3.1594 | 2.7572–14.6929 | 315,840 | 16,384 |
+| 10 | low-high | separator-6-1024 | 4.3112 | 2.3514–8.8839 | 293,658 | 16,384 |
+| 10 | low-high | sketch-half-1024 | 3.868 | 2.1836–9.6973 | 250,986 | 16,384 |
+| 10 | alternating | fresh | 2.5785 | 2.4152–8.0679 | 323,640 | 0 |
+| 10 | alternating | reuse | 7.2364 | 1.4653–7.9916 | 192,968 | 0 |
+| 10 | alternating | object-4096 | 8.5956 | 4.1295–17.6034 | 378,036 | 0 |
+| 10 | alternating | packed-depth-256 | 11.877 | 5.1968–16.476 | 609,859 | 6,144 |
+| 10 | alternating | lean-half-1024 | 5.2407 | 2.8027–14.1209 | 288,082 | 16,384 |
+| 10 | alternating | adaptive-half-1024 | 3.5094 | 2.5042–9.998 | 305,754 | 16,384 |
+| 10 | alternating | separator-6-1024 | 2.6708 | 2.4266–8.9518 | 305,823 | 16,384 |
+| 10 | alternating | sketch-half-1024 | 1.977 | 1.8864–6.6653 | 219,902 | 16,384 |
+| 15 | disjoint | fresh | 2.9274 | 2.8705–6.507 | 400,620 | 0 |
+| 15 | disjoint | reuse | 2.9471 | 2.843–6.3269 | 400,620 | 0 |
+| 15 | disjoint | object-4096 | 6.3799 | 4.9088–9.5815 | 473,580 | 0 |
+| 15 | disjoint | packed-depth-256 | 10.0084 | 8.06–15.5422 | 785,560 | 6,144 |
+| 15 | disjoint | lean-half-1024 | 6.8487 | 5.3633–9.3922 | 473,493 | 16,384 |
+| 15 | disjoint | adaptive-half-1024 | 3.8597 | 3.6433–8.1284 | 439,529 | 16,384 |
+| 15 | disjoint | separator-6-1024 | 5.6809 | 3.073–9.0702 | 408,139 | 16,384 |
+| 15 | disjoint | sketch-half-1024 | 6.0275 | 3.3021–7.4262 | 425,842 | 16,384 |
+| 15 | common | fresh | 6.931 | 3.1737–16.3293 | 400,620 | 0 |
+| 15 | common | reuse | 1.009 | 0.5183–1.7564 | 39,164 | 0 |
+| 15 | common | object-4096 | 1.3192 | 0.7554–2.0171 | 46,060 | 0 |
+| 15 | common | packed-depth-256 | 4.2819 | 2.2145–9.3383 | 259,287 | 6,144 |
+| 15 | common | lean-half-1024 | 2.0492 | 0.6803–2.9289 | 52,445 | 16,384 |
+| 15 | common | adaptive-half-1024 | 2.5666 | 0.8697–3.1341 | 52,517 | 16,384 |
+| 15 | common | separator-6-1024 | 9.9698 | 2.564–10.9805 | 329,892 | 16,384 |
+| 15 | common | sketch-half-1024 | 1.4484 | 0.8777–3.0086 | 69,269 | 16,384 |
+| 15 | high-low | fresh | 3.306 | 3.1456–10.1856 | 400,620 | 0 |
+| 15 | high-low | reuse | 4.6029 | 1.788–10.0239 | 237,948 | 0 |
+| 15 | high-low | object-4096 | 9.559 | 3.4104–12.2931 | 281,456 | 0 |
+| 15 | high-low | packed-depth-256 | 11.9684 | 4.9542–16.2028 | 596,341 | 6,144 |
+| 15 | high-low | lean-half-1024 | 3.9191 | 3.0283–9.5413 | 285,503 | 16,384 |
+| 15 | high-low | adaptive-half-1024 | 2.7322 | 2.5613–4.235 | 268,227 | 16,384 |
+| 15 | high-low | separator-6-1024 | 3.1777 | 2.9342–17.3813 | 372,531 | 16,384 |
+| 15 | high-low | sketch-half-1024 | 3.4209 | 2.4566–11.2263 | 266,662 | 16,384 |
+| 15 | low-high | fresh | 5.5235 | 3.1917–10.2068 | 400,620 | 0 |
+| 15 | low-high | reuse | 3.6422 | 1.9385–7.6503 | 237,948 | 0 |
+| 15 | low-high | object-4096 | 3.8354 | 3.0944–10.6066 | 281,456 | 0 |
+| 15 | low-high | packed-depth-256 | 13.7887 | 6.5432–19.2047 | 773,144 | 6,144 |
+| 15 | low-high | lean-half-1024 | 7.197 | 4.0102–18.9114 | 426,834 | 16,384 |
+| 15 | low-high | adaptive-half-1024 | 7.0263 | 3.6312–18.1382 | 402,059 | 16,384 |
+| 15 | low-high | separator-6-1024 | 3.3102 | 2.9216–17.392 | 372,531 | 16,384 |
+| 15 | low-high | sketch-half-1024 | 4.6326 | 2.858–8.24 | 310,399 | 16,384 |
+| 15 | alternating | fresh | 5.5616 | 2.9997–10.6192 | 400,620 | 0 |
+| 15 | alternating | reuse | 3.9301 | 1.7797–5.1054 | 237,948 | 0 |
+| 15 | alternating | object-4096 | 10.4673 | 5.2022–16.7531 | 463,512 | 0 |
+| 15 | alternating | packed-depth-256 | 11.6556 | 6.385–25.0618 | 768,362 | 6,144 |
+| 15 | alternating | lean-half-1024 | 4.8003 | 3.7043–6.0228 | 367,620 | 16,384 |
+| 15 | alternating | adaptive-half-1024 | 3.6166 | 3.3834–5.9978 | 379,033 | 16,384 |
+| 15 | alternating | separator-6-1024 | 4.1736 | 3.0726–11.2566 | 384,903 | 16,384 |
+| 15 | alternating | sketch-half-1024 | 9.9715 | 2.4046–12.9796 | 266,662 | 16,384 |
+
+The alternating workload has a measurable but nonuniform result. At 10 qubits, sketch median 1.977 ms versus fresh 2.5785 ms and cooldown 3.5094 ms; at 15 qubits, sketch median 9.9715 ms versus fresh 5.5616 ms and cooldown 3.6166 ms. The sketch lowers metered work at both sizes; the elapsed-time reversal is a negative result that prevents a CPU performance promotion. For common cones, unbounded retention remains fastest in these timing samples. For disjoint cones, fresh has low overhead. The separator's low logical indexing overhead does not guarantee low elapsed time. A packed 16 KiB retained cache and bounded sketch history do not bound active scratch or total resident memory.
+
+The selected cut offsets, history length, cooldowns and accounting charges are experimental choices. The statevector reference is the exact instrumented parent engine. The fixed schedule intentionally does not exercise hybrid state fallback or the IX-64 budget-reserve guarantee; future reintegration requires separate validation.
