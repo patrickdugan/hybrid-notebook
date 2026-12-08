@@ -241,3 +241,112 @@ CPU timing is a separate non-deterministic hosted experiment with two warmups, s
 ## Next
 
 Use measured marginal cut costs to choose among several separator layers. Consider amortizing orbit coordinates by propagating a compact quotient index directly through contraction, rather than re-encoding every label at the boundary. Test a calibrated cut-selection policy against fixed offset controls and preserve the budget reserve. Keep fresh discovery as the generated-circuit default.
+
+## Archived hosted CPU timings
+
+Executable commit `fc3013d5299a52cf1ab6bfbee3e0fc47ab6a0c14` passed both hosted workflows and the dedicated IX-69 job. [Original hosted timing job](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47962255004/job/147127337267). Linux x64, AMD EPYC 9V74 80-Core Processor, Node v22.23.5, 4 reported logical CPUs. All 700 individual timings are archived in `timing-hosted.json`. All 100 case/policy work and retained-byte totals matched the deterministic fresh receipt, and seven-sample medians were independently recomputed. Two warmups, rotated policy order, explicit GC outside the timer, and exact reference validation after each sample. The timer includes the entire twelve-arrival session. Host scheduling, JIT and GC noise are uncontrolled; no RSS measurement or accelerator timing.
+
+| Qubits | Arrival mode | Policy | Median ms | Min–max ms | Logical work | Retained typed bytes |
+|---:|---|---|---:|---:|---:|---:|
+| 10 | disjoint | fresh | 3.3576 | 3.0707–4.8245 | 323,640 | 0 |
+| 10 | disjoint | reuse | 3.0915 | 2.914–11.4205 | 323,640 | 0 |
+| 10 | disjoint | object-4096 | 21.6057 | 15.4715–26.2672 | 381,453 | 0 |
+| 10 | disjoint | lean-half-1024 | 13.468 | 9.6614–27.3268 | 380,658 | 16,384 |
+| 10 | disjoint | separator-6-1024 | 4.5645 | 3.8184–20.6405 | 331,059 | 16,384 |
+| 10 | disjoint | sketch-half-1024 | 4.2291 | 3.9532–8.8394 | 347,282 | 16,384 |
+| 10 | disjoint | raw-3-1024 | 3.595 | 3.2536–18.934 | 330,815 | 8,384 |
+| 10 | disjoint | raw-6-1024 | 6.2626 | 3.4355–20.2911 | 333,410 | 8,384 |
+| 10 | disjoint | orbit-6-1024 | 4.1527 | 3.4795–21.5647 | 341,582 | 8,384 |
+| 10 | disjoint | orbit-auto-256 | 3.9976 | 3.389–18.5598 | 340,778 | 2,096 |
+| 10 | paired | fresh | 3.4399 | 3.1361–7.4128 | 323,640 | 0 |
+| 10 | paired | reuse | 4.7709 | 1.761–9.7682 | 171,576 | 0 |
+| 10 | paired | object-4096 | 10.6501 | 2.8871–15.7474 | 203,630 | 0 |
+| 10 | paired | lean-half-1024 | 11.1227 | 6.944–20.4824 | 298,361 | 16,384 |
+| 10 | paired | separator-6-1024 | 3.9224 | 3.0828–12.5728 | 289,507 | 16,384 |
+| 10 | paired | sketch-half-1024 | 4.3985 | 3.8659–7.1439 | 346,549 | 16,384 |
+| 10 | paired | raw-3-1024 | 4.0891 | 3.4216–9.9446 | 327,533 | 8,384 |
+| 10 | paired | raw-6-1024 | 3.846 | 2.9349–15.4067 | 280,618 | 8,384 |
+| 10 | paired | orbit-6-1024 | 4.6522 | 3.2908–9.7658 | 213,290 | 8,384 |
+| 10 | paired | orbit-auto-256 | 4.8427 | 2.1772–12.8858 | 212,486 | 2,096 |
+| 10 | common | fresh | 3.1416 | 3.0373–14.2116 | 323,640 | 0 |
+| 10 | common | reuse | 0.6203 | 0.4893–1.9814 | 32,584 | 0 |
+| 10 | common | object-4096 | 1.5739 | 0.8805–3.205 | 38,390 | 0 |
+| 10 | common | lean-half-1024 | 2.2246 | 0.9001–2.8006 | 43,886 | 16,384 |
+| 10 | common | separator-6-1024 | 7.8125 | 2.4982–15.0845 | 248,864 | 16,384 |
+| 10 | common | sketch-half-1024 | 2.9971 | 2.1923–4.0819 | 60,710 | 16,384 |
+| 10 | common | raw-3-1024 | 2.7506 | 0.9555–4.7289 | 73,223 | 8,384 |
+| 10 | common | raw-6-1024 | 3.3189 | 2.5695–5.0321 | 97,746 | 8,384 |
+| 10 | common | orbit-6-1024 | 2.5091 | 1.7046–5.6642 | 106,380 | 8,384 |
+| 10 | common | orbit-auto-256 | 2.7353 | 1.2779–6.365 | 105,576 | 2,096 |
+| 10 | low-high | fresh | 3.4577 | 3.0458–12.4253 | 323,640 | 0 |
+| 10 | low-high | reuse | 2.0218 | 1.8631–6.7084 | 192,968 | 0 |
+| 10 | low-high | object-4096 | 6.8449 | 3.6406–15.9899 | 227,736 | 0 |
+| 10 | low-high | lean-half-1024 | 12.0439 | 3.9443–19.7765 | 340,192 | 16,384 |
+| 10 | low-high | separator-6-1024 | 3.2828 | 3.0448–11.5872 | 293,658 | 16,384 |
+| 10 | low-high | sketch-half-1024 | 3.0103 | 2.7845–9.9391 | 250,986 | 16,384 |
+| 10 | low-high | raw-3-1024 | 2.8814 | 2.2883–6.8054 | 227,399 | 8,384 |
+| 10 | low-high | raw-6-1024 | 2.7954 | 2.266–14.2705 | 226,290 | 8,384 |
+| 10 | low-high | orbit-6-1024 | 2.5054 | 2.3408–12.7929 | 234,672 | 8,384 |
+| 10 | low-high | orbit-auto-256 | 2.7358 | 2.3768–4.9192 | 233,868 | 2,096 |
+| 10 | alternating | fresh | 3.3044 | 3.0707–4.97 | 323,640 | 0 |
+| 10 | alternating | reuse | 4.864 | 1.8119–7.2453 | 192,968 | 0 |
+| 10 | alternating | object-4096 | 17.0279 | 12.7911–21.8792 | 378,036 | 0 |
+| 10 | alternating | lean-half-1024 | 8.5191 | 5.9694–18.2838 | 288,082 | 16,384 |
+| 10 | alternating | separator-6-1024 | 4.9643 | 3.0864–8.0429 | 305,823 | 16,384 |
+| 10 | alternating | sketch-half-1024 | 2.4953 | 2.4291–3.0071 | 219,902 | 16,384 |
+| 10 | alternating | raw-3-1024 | 3.4199 | 3.1048–16.0908 | 319,014 | 8,384 |
+| 10 | alternating | raw-6-1024 | 7.5015 | 3.1761–17.3862 | 326,502 | 8,384 |
+| 10 | alternating | orbit-6-1024 | 10.4617 | 2.923–14.6581 | 256,054 | 8,384 |
+| 10 | alternating | orbit-auto-256 | 5.9065 | 2.838–13.6683 | 276,632 | 2,096 |
+| 15 | disjoint | fresh | 3.7365 | 3.5479–6.8019 | 400,620 | 0 |
+| 15 | disjoint | reuse | 3.7311 | 3.5175–7.3425 | 400,620 | 0 |
+| 15 | disjoint | object-4096 | 6.5946 | 6.3212–17.4976 | 473,580 | 0 |
+| 15 | disjoint | lean-half-1024 | 7.8611 | 6.8512–10.45 | 473,493 | 16,384 |
+| 15 | disjoint | separator-6-1024 | 7.4428 | 4.0133–10.0417 | 408,139 | 16,384 |
+| 15 | disjoint | sketch-half-1024 | 6.4504 | 4.0533–8.243 | 425,842 | 16,384 |
+| 15 | disjoint | raw-3-1024 | 4.266 | 3.892–8.4497 | 407,915 | 8,384 |
+| 15 | disjoint | raw-6-1024 | 4.5001 | 3.8853–9.4222 | 410,510 | 8,384 |
+| 15 | disjoint | orbit-6-1024 | 4.5367 | 3.9549–10.6508 | 418,682 | 8,384 |
+| 15 | disjoint | orbit-auto-256 | 5.1913 | 3.9457–8.6612 | 417,878 | 2,096 |
+| 15 | paired | fresh | 6.2996 | 3.6937–22.2169 | 400,620 | 0 |
+| 15 | paired | reuse | 4.7757 | 2.2944–6.3269 | 210,156 | 0 |
+| 15 | paired | object-4096 | 8.3281 | 3.4878–16.1387 | 249,678 | 0 |
+| 15 | paired | lean-half-1024 | 11.9899 | 7.911–22.6708 | 366,297 | 16,384 |
+| 15 | paired | separator-6-1024 | 3.5139 | 3.423–8.4632 | 346,684 | 16,384 |
+| 15 | paired | sketch-half-1024 | 5.7021 | 4.7498–8.6461 | 425,682 | 16,384 |
+| 15 | paired | raw-3-1024 | 4.1702 | 3.7226–15.1303 | 404,633 | 8,384 |
+| 15 | paired | raw-6-1024 | 7.6539 | 3.2511–19.924 | 344,918 | 8,384 |
+| 15 | paired | orbit-6-1024 | 4.7409 | 2.4825–14.614 | 251,990 | 8,384 |
+| 15 | paired | orbit-auto-256 | 2.8636 | 2.5391–7.8188 | 251,186 | 2,096 |
+| 15 | common | fresh | 4.8844 | 3.5994–10.7776 | 400,620 | 0 |
+| 15 | common | reuse | 0.8594 | 0.5361–1.4819 | 39,164 | 0 |
+| 15 | common | object-4096 | 1.5235 | 1.2771–3.2854 | 46,060 | 0 |
+| 15 | common | lean-half-1024 | 2.1981 | 1.5378–3.6025 | 52,445 | 16,384 |
+| 15 | common | separator-6-1024 | 10.6913 | 6.0793–19.6829 | 329,892 | 16,384 |
+| 15 | common | sketch-half-1024 | 2.4112 | 1.741–5.443 | 69,269 | 16,384 |
+| 15 | common | raw-3-1024 | 2.7948 | 1.4606–6.1043 | 86,323 | 8,384 |
+| 15 | common | raw-6-1024 | 3.3065 | 1.6486–7.2134 | 104,446 | 8,384 |
+| 15 | common | orbit-6-1024 | 2.9041 | 1.4386–3.6536 | 113,080 | 8,384 |
+| 15 | common | orbit-auto-256 | 2.2243 | 1.2782–3.9248 | 112,276 | 2,096 |
+| 15 | low-high | fresh | 4.6632 | 3.5724–11.1303 | 400,620 | 0 |
+| 15 | low-high | reuse | 2.3044 | 2.2094–3.7651 | 237,948 | 0 |
+| 15 | low-high | object-4096 | 9.1273 | 3.985–12.0601 | 281,456 | 0 |
+| 15 | low-high | lean-half-1024 | 14.328 | 8.4037–21.5633 | 426,834 | 16,384 |
+| 15 | low-high | separator-6-1024 | 10.2254 | 3.7362–17.7239 | 372,531 | 16,384 |
+| 15 | low-high | sketch-half-1024 | 4.2572 | 3.3174–7.0544 | 310,399 | 16,384 |
+| 15 | low-high | raw-3-1024 | 2.8669 | 2.6648–3.1783 | 278,899 | 8,384 |
+| 15 | low-high | raw-6-1024 | 3.1374 | 2.676–5.6815 | 271,390 | 8,384 |
+| 15 | low-high | orbit-6-1024 | 3.1861 | 2.9348–12.9832 | 279,772 | 8,384 |
+| 15 | low-high | orbit-auto-256 | 8.6305 | 2.7188–16.1607 | 278,968 | 2,096 |
+| 15 | alternating | fresh | 3.8504 | 3.6169–5.83 | 400,620 | 0 |
+| 15 | alternating | reuse | 4.9023 | 2.213–7.2278 | 237,948 | 0 |
+| 15 | alternating | object-4096 | 13.6852 | 6.3078–26.6227 | 463,512 | 0 |
+| 15 | alternating | lean-half-1024 | 8.6672 | 5.6082–23.003 | 367,620 | 16,384 |
+| 15 | alternating | separator-6-1024 | 5.0621 | 3.6905–10.1871 | 384,903 | 16,384 |
+| 15 | alternating | sketch-half-1024 | 3.0185 | 2.8791–5.0384 | 266,662 | 16,384 |
+| 15 | alternating | raw-3-1024 | 4.228 | 3.8119–7.6246 | 396,114 | 8,384 |
+| 15 | alternating | raw-6-1024 | 7.3455 | 4.0165–23.1474 | 403,602 | 8,384 |
+| 15 | alternating | orbit-6-1024 | 4.8495 | 3.1311–16.2753 | 307,554 | 8,384 |
+| 15 | alternating | orbit-auto-256 | 4.8585 | 3.2442–19.7838 | 334,532 | 2,096 |
+
+The 15-qubit paired-cone case has a favorable median for the small orbit block: 2.8636 ms versus 6.2996 ms fresh, 3.5139 ms scalar separator and 8.3281 ms object-4096. The 10-qubit paired case reverses the comparison against fresh (4.8427 versus 3.4399 ms). Common cones still favor the unbounded journal or object cache. Thus the new packed representation is a memory-constrained candidate for structured overlap; the timings do not support a universal CPU speedup or a cross-host comparison with earlier IX-68 timing runs. No physical quantum-device calls or TPU/GPU runs occurred. The offset choices, maximum rank, block size, direct-map hash, and traffic weights are experimental. The initial parent-source transformation failed before committing any changes; the corrected implementation and all archived receipts passed replay. The basis construction and grouped-index costs are included in the work ledger, but the logical model is not a measured instruction or memory bandwidth model.
