@@ -11,13 +11,29 @@ permissions:
 jobs:
   evidence:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: node 'paper/finite_order_finding/audit.mjs'
       - run: node 'paper/finite_order_finding/check_literature.mjs'
+      - name: Install review-draft typesetting tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends pandoc texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern
+      - name: Build standalone LaTeX and review PDF
+        run: python3 paper/finite_order_finding/build_publication.py --out "$RUNNER_TEMP/hybrid-publication"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finite-order-finding-review-draft
+          path: |
+            ${{ runner.temp }}/hybrid-publication/manuscript.tex
+            ${{ runner.temp }}/hybrid-publication/manuscript.pdf
+            ${{ runner.temp }}/hybrid-publication/manuscript.log
+            ${{ runner.temp }}/hybrid-publication/publication.md
+          if-no-files-found: error

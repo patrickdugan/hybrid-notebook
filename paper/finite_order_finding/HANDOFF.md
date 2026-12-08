@@ -14,3 +14,7 @@ Literature update v0.3: read LITERATURE_MAP.md, literature.json, references.bib 
 ## Controller closeout
 
 The final [NOTEBOOK-CONTROLLER-01 bundle](https://github.com/patrickdugan/hybrid-notebook/tree/71ed031d038f822c949b41d1b8ff4c9be8317799/research/clifford_rewrite/notebook_cache/controller) records 18,432 exact comparisons and 48 causal prefix checks, with a failed 20% runtime-improvement gate (69.156 vs 52.839 ms). Retire the tested heuristic; preserve the independent exact evaluation and signed rewrite authorization interfaces. The manuscript on this stacked branch now includes all CPU pilots and their negative outcomes. Proceed to manuscript consolidation and independent review. No further QPU or controller tuning is required for the stated claims. Recheck the exact-head workflows and merge the stacked research changes only after review.
+
+## Publication preparation v0.4
+
+The abstract, architecture contract, discussion and conclusion now integrate the hardware and CPU findings; the original evidence tables, citations, numerical receipts and gates are preserved. The claim ledger clarifies the failed recycling criteria. See [REFEREE_PACKET.md](REFEREE_PACKET.md) for the internal technical review and external-release checklist. The reproducible review-draft LaTeX builder is [build_publication.py](build_publication.py). Re-run both audits, build on the exact clean head, inspect the complete PDF, and obtain independent reviewer and author approval. No new experiment, provider call or publication submission is requested.
