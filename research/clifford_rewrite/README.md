@@ -1,0 +1,3 @@
+# Signed Clifford rewrite checker (development milestone)
+
+Generic CPU-only verification of small unitary Clifford circuits. Pinned MathCan source [QuantumDiamond.lean](https://github.com/patrickdugan/MathCan/blob/8664c6bac3ddbd96582542653f3833b3477f8422/MathCan/Pregeometry/QuantumDiamond.lean) is preserved byte-for-byte (Git blob 495a64d2c0db4b61ae5ee6f1cbd0460d935651ba). The sign formula uses Hermitian tensor letters I,X,Y,Z, with Y=iXZ. The signed support bridge and exact Gaussian-integer local matrix check are in Checker.lean. First milestone: kernel compile only; CLI and archive extraction follow. No end-to-end algorithm or performance claim. No QPU access.

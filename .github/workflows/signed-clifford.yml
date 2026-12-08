@@ -1,0 +1,37 @@
+name: Signed Clifford rewrite certificate
+on:
+  pull_request:
+    paths:
+      - 'research/clifford_rewrite/**'
+      - '.github/workflows/signed-clifford.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: research/clifford_rewrite
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain leanprover/lean4:v4.35.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check pinned MathCan and Lean kernel
+        run: |
+          set -euo pipefail
+          test "$(git hash-object QuantumDiamond.lean)" = 495a64d2c0db4b61ae5ee6f1cbd0460d935651ba
+          lean --version
+          export LEAN_PATH="$PWD"
+          lean -o QuantumDiamond.olean QuantumDiamond.lean | tee kernel.log
+          lean -o Checker.olean Checker.lean | tee -a kernel.log
+          if grep -Eq 'sorryAx|ofReduceBool|native_decide' kernel.log; then exit 1; fi
