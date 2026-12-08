@@ -1,0 +1,1293 @@
+{
+  "admission_sha256": "2a289af7e585ba2436fcd797b44f1a5a5001e67f985006546784a4d0c7ae8793",
+  "candidate_records": [
+    {
+      "id": "cancel_h",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "h",
+            0
+          ],
+          [
+            "h",
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "result": {
+        "comparison_count": 2,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "lean_verified": true,
+        "n": 1,
+        "original_images": [
+          {
+            "letters": "X",
+            "negative": false
+          },
+          {
+            "letters": "Z",
+            "negative": false
+          }
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "rewritten_images": [
+          {
+            "letters": "X",
+            "negative": false
+          },
+          {
+            "letters": "Z",
+            "negative": false
+          }
+        ],
+        "status": "EQUIVALENT"
+      }
+    },
+    {
+      "id": "cancel_s",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "s",
+            0
+          ],
+          [
+            "sdg",
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "result": {
+        "comparison_count": 2,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "lean_verified": true,
+        "n": 1,
+        "original_images": [
+          {
+            "letters": "X",
+            "negative": false
+          },
+          {
+            "letters": "Z",
+            "negative": false
+          }
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "rewritten_images": [
+          {
+            "letters": "X",
+            "negative": false
+          },
+          {
+            "letters": "Z",
+            "negative": false
+          }
+        ],
+        "status": "EQUIVALENT"
+      }
+    },
+    {
+      "id": "sx_squared",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "sx",
+            0
+          ],
+          [
+            "sx",
+            0
+          ]
+        ],
+        "rewritten": [
+          [
+            "x",
+            0
+          ]
+        ]
+      },
+      "result": {
+        "comparison_count": 2,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "lean_verified": true,
+        "n": 1,
+        "original_images": [
+          {
+            "letters": "X",
+            "negative": false
+          },
+          {
+            "letters": "Z",
+            "negative": true
+          }
+        ],
+        "pivot": [
+          0,
+          1
+        ],
+        "rewritten_images": [
+          {
+            "letters": "X",
+            "negative": false
+          },
+          {
+            "letters": "Z",
+            "negative": true
+          }
+        ],
+        "status": "EQUIVALENT"
+      }
+    },
+    {
+      "id": "commute_control_z",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "cx",
+            0,
+            1
+          ],
+          [
+            "z",
+            0
+          ]
+        ],
+        "rewritten": [
+          [
+            "z",
+            0
+          ],
+          [
+            "cx",
+            0,
+            1
+          ]
+        ]
+      },
+      "result": {
+        "comparison_count": 4,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "lean_verified": true,
+        "n": 2,
+        "original_images": [
+          {
+            "letters": "XX",
+            "negative": true
+          },
+          {
+            "letters": "ZI",
+            "negative": false
+          },
+          {
+            "letters": "IX",
+            "negative": false
+          },
+          {
+            "letters": "ZZ",
+            "negative": false
+          }
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "rewritten_images": [
+          {
+            "letters": "XX",
+            "negative": true
+          },
+          {
+            "letters": "ZI",
+            "negative": false
+          },
+          {
+            "letters": "IX",
+            "negative": false
+          },
+          {
+            "letters": "ZZ",
+            "negative": false
+          }
+        ],
+        "status": "EQUIVALENT"
+      }
+    },
+    {
+      "id": "cz_via_cx",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "h",
+            1
+          ],
+          [
+            "cx",
+            0,
+            1
+          ],
+          [
+            "h",
+            1
+          ]
+        ],
+        "rewritten": [
+          [
+            "cz",
+            0,
+            1
+          ]
+        ]
+      },
+      "result": {
+        "comparison_count": 4,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "lean_verified": true,
+        "n": 2,
+        "original_images": [
+          {
+            "letters": "XZ",
+            "negative": false
+          },
+          {
+            "letters": "ZI",
+            "negative": false
+          },
+          {
+            "letters": "ZX",
+            "negative": false
+          },
+          {
+            "letters": "IZ",
+            "negative": false
+          }
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "rewritten_images": [
+          {
+            "letters": "XZ",
+            "negative": false
+          },
+          {
+            "letters": "ZI",
+            "negative": false
+          },
+          {
+            "letters": "ZX",
+            "negative": false
+          },
+          {
+            "letters": "IZ",
+            "negative": false
+          }
+        ],
+        "status": "EQUIVALENT"
+      }
+    },
+    {
+      "id": "global_phase_xz",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "x",
+            0
+          ],
+          [
+            "z",
+            0
+          ]
+        ],
+        "rewritten": [
+          [
+            "z",
+            0
+          ],
+          [
+            "x",
+            0
+          ]
+        ]
+      },
+      "result": {
+        "comparison_count": 2,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "lean_verified": true,
+        "n": 1,
+        "original_images": [
+          {
+            "letters": "X",
+            "negative": true
+          },
+          {
+            "letters": "Z",
+            "negative": true
+          }
+        ],
+        "pivot": [
+          0,
+          1
+        ],
+        "rewritten_images": [
+          {
+            "letters": "X",
+            "negative": true
+          },
+          {
+            "letters": "Z",
+            "negative": true
+          }
+        ],
+        "status": "EQUIVALENT"
+      }
+    },
+    {
+      "id": "dropped_z",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "z",
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "result": {
+        "comparison_count": 2,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "lean_verified": true,
+        "n": 1,
+        "original_images": [
+          {
+            "letters": "X",
+            "negative": true
+          },
+          {
+            "letters": "Z",
+            "negative": false
+          }
+        ],
+        "rewritten_images": [
+          {
+            "letters": "X",
+            "negative": false
+          },
+          {
+            "letters": "Z",
+            "negative": false
+          }
+        ],
+        "status": "DISTINGUISHABLE",
+        "witness": {
+          "generator_index": 0,
+          "input_axes": "X",
+          "input_states": [
+            "|+>"
+          ],
+          "observable": "X",
+          "original_expectation": -1,
+          "original_image": {
+            "letters": "X",
+            "negative": true
+          },
+          "rewritten_expectation": 1,
+          "rewritten_image": {
+            "letters": "X",
+            "negative": false
+          }
+        }
+      }
+    }
+  ],
+  "controls": {
+    "directional_wire_parity_comparisons": 1024,
+    "embedded_cancellation": true,
+    "ordered_embedding_miss": true,
+    "same_epoch_changed_base_miss": true,
+    "signed_pulled_reuse": true
+  },
+  "exact_trace_comparisons": 10080,
+  "id": "CLIFFORD-CONTEXTUAL-BOUNDARY-02",
+  "kernel_cases": 7,
+  "local_aliases": 6,
+  "qpu_seconds": 0,
+  "scope": "finite generic ideal rational-rotation prefix and independently certified local Clifford suffixes; no production journal or hardware change",
+  "status": "passed",
+  "traces": [
+    {
+      "arms": {
+        "certified": {
+          "alias_requests": 96,
+          "base_calls": 80,
+          "cross_spelling_hits": 112,
+          "entries": 80,
+          "evictions": 0,
+          "hits": 112,
+          "misses": 80,
+          "peak_entries": 80,
+          "pullbacks": 80,
+          "recurrence_visits": 5768,
+          "requests": 192,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 80
+        },
+        "fresh": {
+          "alias_requests": 0,
+          "base_calls": 192,
+          "cross_spelling_hits": 0,
+          "entries": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 192,
+          "peak_entries": 0,
+          "pullbacks": 192,
+          "recurrence_visits": 13762,
+          "requests": 192,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 0
+        },
+        "memo": {
+          "alias_requests": 0,
+          "base_calls": 33,
+          "cross_spelling_hits": 159,
+          "entries": 33,
+          "evictions": 0,
+          "hits": 159,
+          "misses": 33,
+          "peak_entries": 33,
+          "pullbacks": 192,
+          "recurrence_visits": 1124,
+          "requests": 192,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 1124,
+          "subproblem_hits": 246,
+          "writes": 33
+        },
+        "pulled": {
+          "alias_requests": 0,
+          "base_calls": 33,
+          "cross_spelling_hits": 159,
+          "entries": 33,
+          "evictions": 0,
+          "hits": 159,
+          "misses": 33,
+          "peak_entries": 33,
+          "pullbacks": 192,
+          "recurrence_visits": 2510,
+          "requests": 192,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 33
+        },
+        "state": {
+          "alias_requests": 0,
+          "base_calls": 0,
+          "cross_spelling_hits": 159,
+          "entries": 33,
+          "evictions": 0,
+          "hits": 159,
+          "misses": 33,
+          "peak_entries": 33,
+          "pullbacks": 192,
+          "recurrence_visits": 0,
+          "requests": 192,
+          "state_builds": 1,
+          "state_expectations": 33,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 33
+        },
+        "syntax": {
+          "alias_requests": 0,
+          "base_calls": 176,
+          "cross_spelling_hits": 0,
+          "entries": 176,
+          "evictions": 0,
+          "hits": 16,
+          "misses": 176,
+          "peak_entries": 176,
+          "pullbacks": 176,
+          "recurrence_visits": 12649,
+          "requests": 192,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 176
+        }
+      },
+      "capacity": 4096,
+      "depth": 8,
+      "n": 4,
+      "name": "cross_4",
+      "requests": 192,
+      "seed": 7901,
+      "truth_sha256": "681e6a6b06706a33b378d112cfa9a8539250e0c6721929cb70bbaf6cb3403df7"
+    },
+    {
+      "arms": {
+        "certified": {
+          "alias_requests": 144,
+          "base_calls": 120,
+          "cross_spelling_hits": 168,
+          "entries": 120,
+          "evictions": 0,
+          "hits": 168,
+          "misses": 120,
+          "peak_entries": 120,
+          "pullbacks": 120,
+          "recurrence_visits": 48439,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 120
+        },
+        "fresh": {
+          "alias_requests": 0,
+          "base_calls": 288,
+          "cross_spelling_hits": 0,
+          "entries": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 0,
+          "pullbacks": 288,
+          "recurrence_visits": 116096,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 0
+        },
+        "memo": {
+          "alias_requests": 0,
+          "base_calls": 58,
+          "cross_spelling_hits": 230,
+          "entries": 58,
+          "evictions": 0,
+          "hits": 230,
+          "misses": 58,
+          "peak_entries": 58,
+          "pullbacks": 288,
+          "recurrence_visits": 13570,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 13570,
+          "subproblem_hits": 2110,
+          "writes": 58
+        },
+        "pulled": {
+          "alias_requests": 0,
+          "base_calls": 58,
+          "cross_spelling_hits": 230,
+          "entries": 58,
+          "evictions": 0,
+          "hits": 230,
+          "misses": 58,
+          "peak_entries": 58,
+          "pullbacks": 288,
+          "recurrence_visits": 23918,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 58
+        },
+        "state": {
+          "alias_requests": 0,
+          "base_calls": 0,
+          "cross_spelling_hits": 230,
+          "entries": 58,
+          "evictions": 0,
+          "hits": 230,
+          "misses": 58,
+          "peak_entries": 58,
+          "pullbacks": 288,
+          "recurrence_visits": 0,
+          "requests": 288,
+          "state_builds": 1,
+          "state_expectations": 58,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 58
+        },
+        "syntax": {
+          "alias_requests": 0,
+          "base_calls": 264,
+          "cross_spelling_hits": 0,
+          "entries": 264,
+          "evictions": 0,
+          "hits": 24,
+          "misses": 264,
+          "peak_entries": 264,
+          "pullbacks": 264,
+          "recurrence_visits": 106487,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 264
+        }
+      },
+      "capacity": 4096,
+      "depth": 12,
+      "n": 6,
+      "name": "cross_6",
+      "requests": 288,
+      "seed": 7902,
+      "truth_sha256": "d9fd00f386f1ed8f31938ec02061d0d4c6bd07b35b4b24adf124de34e98392cb"
+    },
+    {
+      "arms": {
+        "certified": {
+          "alias_requests": 144,
+          "base_calls": 120,
+          "cross_spelling_hits": 168,
+          "entries": 120,
+          "evictions": 0,
+          "hits": 168,
+          "misses": 120,
+          "peak_entries": 120,
+          "pullbacks": 120,
+          "recurrence_visits": 167583,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 120
+        },
+        "fresh": {
+          "alias_requests": 0,
+          "base_calls": 288,
+          "cross_spelling_hits": 0,
+          "entries": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 0,
+          "pullbacks": 288,
+          "recurrence_visits": 405202,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 0
+        },
+        "memo": {
+          "alias_requests": 0,
+          "base_calls": 56,
+          "cross_spelling_hits": 232,
+          "entries": 56,
+          "evictions": 0,
+          "hits": 232,
+          "misses": 56,
+          "peak_entries": 56,
+          "pullbacks": 288,
+          "recurrence_visits": 69478,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 69478,
+          "subproblem_hits": 3372,
+          "writes": 56
+        },
+        "pulled": {
+          "alias_requests": 0,
+          "base_calls": 56,
+          "cross_spelling_hits": 232,
+          "entries": 56,
+          "evictions": 0,
+          "hits": 232,
+          "misses": 56,
+          "peak_entries": 56,
+          "pullbacks": 288,
+          "recurrence_visits": 82007,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 56
+        },
+        "state": {
+          "alias_requests": 0,
+          "base_calls": 0,
+          "cross_spelling_hits": 232,
+          "entries": 56,
+          "evictions": 0,
+          "hits": 232,
+          "misses": 56,
+          "peak_entries": 56,
+          "pullbacks": 288,
+          "recurrence_visits": 0,
+          "requests": 288,
+          "state_builds": 1,
+          "state_expectations": 56,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 56
+        },
+        "syntax": {
+          "alias_requests": 0,
+          "base_calls": 264,
+          "cross_spelling_hits": 0,
+          "entries": 264,
+          "evictions": 0,
+          "hits": 24,
+          "misses": 264,
+          "peak_entries": 264,
+          "pullbacks": 264,
+          "recurrence_visits": 370184,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 264
+        }
+      },
+      "capacity": 4096,
+      "depth": 15,
+      "n": 8,
+      "name": "cross_8",
+      "requests": 288,
+      "seed": 7903,
+      "truth_sha256": "c6b1c33e2b1bb018dde7cb865257daa0005a5d4e7422387c5e6a8b6cf6e8fa59"
+    },
+    {
+      "arms": {
+        "certified": {
+          "alias_requests": 288,
+          "base_calls": 120,
+          "cross_spelling_hits": 48,
+          "entries": 120,
+          "evictions": 0,
+          "hits": 168,
+          "misses": 120,
+          "peak_entries": 120,
+          "pullbacks": 120,
+          "recurrence_visits": 48439,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 120
+        },
+        "fresh": {
+          "alias_requests": 0,
+          "base_calls": 288,
+          "cross_spelling_hits": 0,
+          "entries": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 0,
+          "pullbacks": 288,
+          "recurrence_visits": 116096,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 0
+        },
+        "memo": {
+          "alias_requests": 0,
+          "base_calls": 58,
+          "cross_spelling_hits": 172,
+          "entries": 58,
+          "evictions": 0,
+          "hits": 230,
+          "misses": 58,
+          "peak_entries": 58,
+          "pullbacks": 288,
+          "recurrence_visits": 13570,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 13570,
+          "subproblem_hits": 2110,
+          "writes": 58
+        },
+        "pulled": {
+          "alias_requests": 0,
+          "base_calls": 58,
+          "cross_spelling_hits": 172,
+          "entries": 58,
+          "evictions": 0,
+          "hits": 230,
+          "misses": 58,
+          "peak_entries": 58,
+          "pullbacks": 288,
+          "recurrence_visits": 23918,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 58
+        },
+        "state": {
+          "alias_requests": 0,
+          "base_calls": 0,
+          "cross_spelling_hits": 172,
+          "entries": 58,
+          "evictions": 0,
+          "hits": 230,
+          "misses": 58,
+          "peak_entries": 58,
+          "pullbacks": 288,
+          "recurrence_visits": 0,
+          "requests": 288,
+          "state_builds": 1,
+          "state_expectations": 58,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 58
+        },
+        "syntax": {
+          "alias_requests": 0,
+          "base_calls": 144,
+          "cross_spelling_hits": 0,
+          "entries": 144,
+          "evictions": 0,
+          "hits": 144,
+          "misses": 144,
+          "peak_entries": 144,
+          "pullbacks": 144,
+          "recurrence_visits": 58048,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 144
+        }
+      },
+      "capacity": 4096,
+      "depth": 12,
+      "n": 6,
+      "name": "same_6",
+      "requests": 288,
+      "seed": 7902,
+      "truth_sha256": "d9fd00f386f1ed8f31938ec02061d0d4c6bd07b35b4b24adf124de34e98392cb"
+    },
+    {
+      "arms": {
+        "certified": {
+          "alias_requests": 144,
+          "base_calls": 240,
+          "cross_spelling_hits": 24,
+          "entries": 240,
+          "evictions": 0,
+          "hits": 48,
+          "misses": 240,
+          "peak_entries": 240,
+          "pullbacks": 240,
+          "recurrence_visits": 96878,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 240
+        },
+        "fresh": {
+          "alias_requests": 0,
+          "base_calls": 288,
+          "cross_spelling_hits": 0,
+          "entries": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 0,
+          "pullbacks": 288,
+          "recurrence_visits": 116096,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 0
+        },
+        "memo": {
+          "alias_requests": 0,
+          "base_calls": 116,
+          "cross_spelling_hits": 148,
+          "entries": 116,
+          "evictions": 0,
+          "hits": 172,
+          "misses": 116,
+          "peak_entries": 116,
+          "pullbacks": 288,
+          "recurrence_visits": 27140,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 27140,
+          "subproblem_hits": 4220,
+          "writes": 116
+        },
+        "pulled": {
+          "alias_requests": 0,
+          "base_calls": 116,
+          "cross_spelling_hits": 148,
+          "entries": 116,
+          "evictions": 0,
+          "hits": 172,
+          "misses": 116,
+          "peak_entries": 116,
+          "pullbacks": 288,
+          "recurrence_visits": 47836,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 116
+        },
+        "state": {
+          "alias_requests": 0,
+          "base_calls": 0,
+          "cross_spelling_hits": 148,
+          "entries": 116,
+          "evictions": 0,
+          "hits": 172,
+          "misses": 116,
+          "peak_entries": 116,
+          "pullbacks": 288,
+          "recurrence_visits": 0,
+          "requests": 288,
+          "state_builds": 2,
+          "state_expectations": 116,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 116
+        },
+        "syntax": {
+          "alias_requests": 0,
+          "base_calls": 264,
+          "cross_spelling_hits": 0,
+          "entries": 264,
+          "evictions": 0,
+          "hits": 24,
+          "misses": 264,
+          "peak_entries": 264,
+          "pullbacks": 264,
+          "recurrence_visits": 106487,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 264
+        }
+      },
+      "capacity": 4096,
+      "depth": 12,
+      "n": 6,
+      "name": "epoch_6",
+      "requests": 288,
+      "seed": 7902,
+      "truth_sha256": "d9fd00f386f1ed8f31938ec02061d0d4c6bd07b35b4b24adf124de34e98392cb"
+    },
+    {
+      "arms": {
+        "certified": {
+          "alias_requests": 144,
+          "base_calls": 288,
+          "cross_spelling_hits": 0,
+          "entries": 8,
+          "evictions": 280,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 8,
+          "pullbacks": 288,
+          "recurrence_visits": 116096,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 288
+        },
+        "fresh": {
+          "alias_requests": 0,
+          "base_calls": 288,
+          "cross_spelling_hits": 0,
+          "entries": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 0,
+          "pullbacks": 288,
+          "recurrence_visits": 116096,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 0
+        },
+        "memo": {
+          "alias_requests": 0,
+          "base_calls": 288,
+          "cross_spelling_hits": 0,
+          "entries": 8,
+          "evictions": 280,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 8,
+          "pullbacks": 288,
+          "recurrence_visits": 13570,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 13570,
+          "subproblem_hits": 2340,
+          "writes": 288
+        },
+        "pulled": {
+          "alias_requests": 0,
+          "base_calls": 288,
+          "cross_spelling_hits": 0,
+          "entries": 8,
+          "evictions": 280,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 8,
+          "pullbacks": 288,
+          "recurrence_visits": 116096,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 288
+        },
+        "state": {
+          "alias_requests": 0,
+          "base_calls": 0,
+          "cross_spelling_hits": 0,
+          "entries": 8,
+          "evictions": 280,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 8,
+          "pullbacks": 288,
+          "recurrence_visits": 0,
+          "requests": 288,
+          "state_builds": 1,
+          "state_expectations": 288,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 288
+        },
+        "syntax": {
+          "alias_requests": 0,
+          "base_calls": 288,
+          "cross_spelling_hits": 0,
+          "entries": 8,
+          "evictions": 280,
+          "hits": 0,
+          "misses": 288,
+          "peak_entries": 8,
+          "pullbacks": 288,
+          "recurrence_visits": 116096,
+          "requests": 288,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 288
+        }
+      },
+      "capacity": 8,
+      "depth": 12,
+      "n": 6,
+      "name": "tight_6",
+      "requests": 288,
+      "seed": 7902,
+      "truth_sha256": "d9fd00f386f1ed8f31938ec02061d0d4c6bd07b35b4b24adf124de34e98392cb"
+    },
+    {
+      "arms": {
+        "certified": {
+          "alias_requests": 0,
+          "base_calls": 48,
+          "cross_spelling_hits": 0,
+          "entries": 48,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 48,
+          "peak_entries": 48,
+          "pullbacks": 48,
+          "recurrence_visits": 19218,
+          "requests": 48,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 48
+        },
+        "fresh": {
+          "alias_requests": 0,
+          "base_calls": 48,
+          "cross_spelling_hits": 0,
+          "entries": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 48,
+          "peak_entries": 0,
+          "pullbacks": 48,
+          "recurrence_visits": 19218,
+          "requests": 48,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 0
+        },
+        "memo": {
+          "alias_requests": 0,
+          "base_calls": 24,
+          "cross_spelling_hits": 24,
+          "entries": 24,
+          "evictions": 0,
+          "hits": 24,
+          "misses": 24,
+          "peak_entries": 24,
+          "pullbacks": 48,
+          "recurrence_visits": 7413,
+          "requests": 48,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 7413,
+          "subproblem_hits": 692,
+          "writes": 24
+        },
+        "pulled": {
+          "alias_requests": 0,
+          "base_calls": 24,
+          "cross_spelling_hits": 24,
+          "entries": 24,
+          "evictions": 0,
+          "hits": 24,
+          "misses": 24,
+          "peak_entries": 24,
+          "pullbacks": 48,
+          "recurrence_visits": 9609,
+          "requests": 48,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 24
+        },
+        "state": {
+          "alias_requests": 0,
+          "base_calls": 0,
+          "cross_spelling_hits": 24,
+          "entries": 24,
+          "evictions": 0,
+          "hits": 24,
+          "misses": 24,
+          "peak_entries": 24,
+          "pullbacks": 48,
+          "recurrence_visits": 0,
+          "requests": 48,
+          "state_builds": 1,
+          "state_expectations": 24,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 24
+        },
+        "syntax": {
+          "alias_requests": 0,
+          "base_calls": 48,
+          "cross_spelling_hits": 0,
+          "entries": 48,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 48,
+          "peak_entries": 48,
+          "pullbacks": 48,
+          "recurrence_visits": 19218,
+          "requests": 48,
+          "state_builds": 0,
+          "state_expectations": 0,
+          "subproblem_entries": 0,
+          "subproblem_hits": 0,
+          "writes": 48
+        }
+      },
+      "capacity": 4096,
+      "depth": 12,
+      "n": 6,
+      "name": "rejected_6",
+      "requests": 48,
+      "seed": 7902,
+      "truth_sha256": "71d0af23e90432829e846b52279d1d2685a02a92034276593f41d3b00e2ec8e9"
+    }
+  ]
+}

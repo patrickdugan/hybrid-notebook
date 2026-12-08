@@ -1,0 +1,337 @@
+{
+  "kernel_ns": 4920684419,
+  "preflight_ns": 2577453,
+  "scope": "exploratory one hosted CPU process, three interleaved cold store measurements, separate full local certificate setup, no hardware timing",
+  "setup_ns": 4923318908,
+  "traces": [
+    {
+      "best_ordinary": "state",
+      "median_ns": {
+        "certified": 12725462,
+        "fresh": 28597519,
+        "memo": 4172269,
+        "pulled": 6355885,
+        "state": 2380763,
+        "syntax": 26641024
+      },
+      "name": "cross_4",
+      "samples_ns": {
+        "certified": [
+          12795867,
+          12634594,
+          12725462
+        ],
+        "fresh": [
+          28859833,
+          28573672,
+          28597519
+        ],
+        "memo": [
+          4129335,
+          4185088,
+          4172269
+        ],
+        "pulled": [
+          6420162,
+          6318339,
+          6355885
+        ],
+        "state": [
+          2446382,
+          2378329,
+          2380763
+        ],
+        "syntax": [
+          26641024,
+          26569266,
+          26706983
+        ]
+      },
+      "sessions_to_amortize": null,
+      "setup_inclusive_certified_ns": 4936044370,
+      "warm_saving_ns": -10344699
+    },
+    {
+      "best_ordinary": "state",
+      "median_ns": {
+        "certified": 113556559,
+        "fresh": 268558151,
+        "memo": 39548389,
+        "pulled": 57549179,
+        "state": 9514579,
+        "syntax": 247274509
+      },
+      "name": "cross_6",
+      "samples_ns": {
+        "certified": [
+          113556559,
+          113520875,
+          114023011
+        ],
+        "fresh": [
+          267547099,
+          268558151,
+          268733364
+        ],
+        "memo": [
+          39764414,
+          39194276,
+          39548389
+        ],
+        "pulled": [
+          57771715,
+          57549179,
+          57406564
+        ],
+        "state": [
+          9571855,
+          9463963,
+          9514579
+        ],
+        "syntax": [
+          247722534,
+          247147378,
+          247274509
+        ]
+      },
+      "sessions_to_amortize": null,
+      "setup_inclusive_certified_ns": 5036875467,
+      "warm_saving_ns": -104041980
+    },
+    {
+      "best_ordinary": "state",
+      "median_ns": {
+        "certified": 457724746,
+        "fresh": 1095783015,
+        "memo": 220204077,
+        "pulled": 224742026,
+        "state": 34334647,
+        "syntax": 992117505
+      },
+      "name": "cross_8",
+      "samples_ns": {
+        "certified": [
+          459245422,
+          457724746,
+          453185583
+        ],
+        "fresh": [
+          1093859205,
+          1095783015,
+          1112710990
+        ],
+        "memo": [
+          220204077,
+          217737360,
+          220693699
+        ],
+        "pulled": [
+          222049500,
+          224742026,
+          225926633
+        ],
+        "state": [
+          33912992,
+          34437430,
+          34334647
+        ],
+        "syntax": [
+          1009731865,
+          992117505,
+          984916119
+        ]
+      },
+      "sessions_to_amortize": null,
+      "setup_inclusive_certified_ns": 5381043654,
+      "warm_saving_ns": -423390099
+    },
+    {
+      "best_ordinary": "state",
+      "median_ns": {
+        "certified": 113544245,
+        "fresh": 268394460,
+        "memo": 39526936,
+        "pulled": 57513401,
+        "state": 9851929,
+        "syntax": 135655302
+      },
+      "name": "same_6",
+      "samples_ns": {
+        "certified": [
+          112765204,
+          114891020,
+          113544245
+        ],
+        "fresh": [
+          267975210,
+          269049905,
+          268394460
+        ],
+        "memo": [
+          39204731,
+          39526936,
+          41585730
+        ],
+        "pulled": [
+          57180311,
+          57525780,
+          57513401
+        ],
+        "state": [
+          9874303,
+          9850527,
+          9851929
+        ],
+        "syntax": [
+          134602629,
+          135655302,
+          136964019
+        ]
+      },
+      "sessions_to_amortize": null,
+      "setup_inclusive_certified_ns": 5036863153,
+      "warm_saving_ns": -103692316
+    },
+    {
+      "best_ordinary": "state",
+      "median_ns": {
+        "certified": 225126151,
+        "fresh": 269532229,
+        "memo": 76972722,
+        "pulled": 111941095,
+        "state": 17169922,
+        "syntax": 246176283
+      },
+      "name": "epoch_6",
+      "samples_ns": {
+        "certified": [
+          224767732,
+          225126151,
+          225966343
+        ],
+        "fresh": [
+          267333095,
+          273205541,
+          269532229
+        ],
+        "memo": [
+          76972722,
+          76466471,
+          79987478
+        ],
+        "pulled": [
+          111941095,
+          111751130,
+          112464913
+        ],
+        "state": [
+          17051120,
+          17343079,
+          17169922
+        ],
+        "syntax": [
+          246176283,
+          246107008,
+          247635131
+        ]
+      },
+      "sessions_to_amortize": null,
+      "setup_inclusive_certified_ns": 5148445059,
+      "warm_saving_ns": -207956229
+    },
+    {
+      "best_ordinary": "state",
+      "median_ns": {
+        "certified": 269317426,
+        "fresh": 268573187,
+        "memo": 39992330,
+        "pulled": 268986960,
+        "state": 34461276,
+        "syntax": 269406110
+      },
+      "name": "tight_6",
+      "samples_ns": {
+        "certified": [
+          268005615,
+          270359263,
+          269317426
+        ],
+        "fresh": [
+          268839628,
+          267604992,
+          268573187
+        ],
+        "memo": [
+          39837889,
+          39992330,
+          40302827
+        ],
+        "pulled": [
+          268092214,
+          269590166,
+          268986960
+        ],
+        "state": [
+          34461276,
+          34496529,
+          34111019
+        ],
+        "syntax": [
+          269511759,
+          269359339,
+          269406110
+        ]
+      },
+      "sessions_to_amortize": null,
+      "setup_inclusive_certified_ns": 5192636334,
+      "warm_saving_ns": -234856150
+    },
+    {
+      "best_ordinary": "state",
+      "median_ns": {
+        "certified": 44586597,
+        "fresh": 44586197,
+        "memo": 19930702,
+        "pulled": 22304371,
+        "state": 4066433,
+        "syntax": 44804775
+      },
+      "name": "rejected_6",
+      "samples_ns": {
+        "certified": [
+          44586597,
+          44525385,
+          44713338
+        ],
+        "fresh": [
+          44586197,
+          44453608,
+          45621563
+        ],
+        "memo": [
+          19912685,
+          20030662,
+          19930702
+        ],
+        "pulled": [
+          22374997,
+          22304371,
+          22270960
+        ],
+        "state": [
+          4066433,
+          4049388,
+          4107585
+        ],
+        "syntax": [
+          44804775,
+          44500638,
+          45053319
+        ]
+      },
+      "sessions_to_amortize": null,
+      "setup_inclusive_certified_ns": 4967905505,
+      "warm_saving_ns": -40520164
+    }
+  ]
+}
