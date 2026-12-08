@@ -18,3 +18,7 @@ The final [NOTEBOOK-CONTROLLER-01 bundle](https://github.com/patrickdugan/hybrid
 ## Publication preparation v0.4
 
 The abstract, architecture contract, discussion and conclusion now integrate the hardware and CPU findings; the original evidence tables, citations, numerical receipts and gates are preserved. The claim ledger clarifies the failed recycling criteria. See [REFEREE_PACKET.md](REFEREE_PACKET.md) for the internal technical review and external-release checklist. The reproducible review-draft LaTeX builder is [build_publication.py](build_publication.py). Re-run both audits, build on the exact clean head, inspect the complete PDF, and obtain independent reviewer and author approval. No new experiment, provider call or publication submission is requested.
+
+## Controller manuscript integration v0.5
+
+The controller section now includes the prospectively frozen ordered decision rule, Table 5 with all six width/cap strata, exactness and storage checks, separate work and RSS diagnostics, and the explicit failed advancement gate. The paper audit now independently recomputes Table 5 from the pinned raw timing samples and checks the negative gate. The LaTeX build recognizes all five tables. The four original hardware tables and registered evidence remain unchanged. No further experiments requested.

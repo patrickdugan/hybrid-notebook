@@ -1,4 +1,4 @@
-# Referee packet: manuscript v0.4 (internal editorial review)
+# Referee packet: manuscript v0.5 (internal editorial review)
 
 Evidence baseline: [87d321e5](https://github.com/patrickdugan/hybrid-notebook/tree/87d321e5cc564e095a1fe9ae6919ce8e2933a021); [draft PR #48](https://github.com/patrickdugan/hybrid-notebook/pull/48). Seven exact-head PR workflows completed successfully, including the [paper evidence audit](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48040331305) and [controller replay](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48040331978). No independent external reviewer has signed off. No new experiment was commissioned.
 
@@ -32,6 +32,8 @@ From a clean, committed checkout:
     node paper/finite_order_finding/check_literature.mjs
     python3 paper/finite_order_finding/build_publication.py --out /tmp/hybrid-publication
 
-Dependencies: Python 3, Git, Pandoc, pdfLaTeX, Latin Modern, recommended LaTeX packages and longtable/booktabs. The builder preserves manual reference numbers and audited table cells, converts relative links to exact-HEAD GitHub links, emits standalone manuscript.tex and compiles a review-only manuscript.pdf. It fails on missing glyphs or horizontal overflow above 2 pt. The local layout smoke used a synthetic front matter and all four original evidence tables, Pandoc 3.1.11.1 and TeX Live 2025/dev; it compiled with zero overfull hboxes. The full render and page-by-page human layout review are separate checks.
+Dependencies: Python 3, Git, Pandoc, pdfLaTeX, Latin Modern, recommended LaTeX packages and longtable/booktabs. The builder preserves manual reference numbers and audited table cells, converts relative links to exact-HEAD GitHub links, emits standalone manuscript.tex and compiles a review-only manuscript.pdf. It fails on missing glyphs or horizontal overflow above 2 pt. The original local layout smoke used a synthetic front matter and all four hardware evidence tables, Pandoc 3.1.11.1 and TeX Live 2025/dev; it compiled with zero overfull hboxes. The full render and page-by-page human layout review are separate checks.
 
 Before external release: confirm title, complete author list, affiliations, contributions, funding, conflict-of-interest, AI-assistance statement and permissions for raw device/provider data; review the full references; inspect all final rendered pages and links; obtain independent scientific review. No author or funding details have been inferred, no publication venue is selected, and no further QPU time is authorized. The existing working title is retained; a possible narrower title for human consideration is "The Hybrid Notebook: Certified Classical Records and Resource-Aware Quantum Execution in Finite Order-Finding Experiments."
+
+The v0.5 controller section adds the frozen ordered policy and a fifth evidence table. The paper audit reconstructs that table from raw timing samples; full PDF build and visual review must cover the new table.

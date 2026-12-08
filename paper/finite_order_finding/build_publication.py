@@ -27,7 +27,8 @@ def prepare(source, ref):
     body = re.sub(r'^<!-- (?:BEGIN|END) EVIDENCE TABLES -->\n?', '', body, flags=re.M)
     pattern = r'^## Table (\d+)\. ([^\n]+)\n\n((?:\|[^\n]+\n)+)'
     widths = {1: [20, 8, 12, 15, 45], 2: [18, 10, 10, 9, 13, 12, 28],
-              3: [16, 10, 10, 13, 12, 27, 12], 4: [12, 33, 13, 28, 14]}
+              3: [16, 10, 10, 13, 12, 27, 12], 4: [12, 33, 13, 28, 14],
+              5: [10, 19, 18, 17, 18, 18]}
 
     def table(m):
         rows = m[3].splitlines()
@@ -41,8 +42,8 @@ def prepare(source, ref):
         return '\n'.join(rows) + '\n\n: ' + m[2] + '\n'
 
     body, tables = re.subn(pattern, table, body, flags=re.M)
-    if tables != 4:
-        raise ValueError(f'expected four audited tables, found {tables}')
+    if tables != 5:
+        raise ValueError(f'expected five audited tables, found {tables}')
 
     def link(m):
         target = m[1]
@@ -90,7 +91,7 @@ def run():
     widths = [float(s) for s in re.findall(r'Overfull \\hbox \(([\d.]+)pt too wide\)', log)]
     if any(x > 2 for x in widths):
         raise SystemExit('overfull LaTeX line >2 pt: inspect manuscript.log')
-    print(json.dumps({'source_ref': ref, 'tables': 4, 'pdf': str(out / 'manuscript.pdf'),
+    print(json.dumps({'source_ref': ref, 'tables': 5, 'pdf': str(out / 'manuscript.pdf'),
                       'maximum_overfull_hbox_pt': max(widths, default=0)}))
 
 

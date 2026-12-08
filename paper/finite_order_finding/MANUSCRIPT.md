@@ -1,6 +1,6 @@
 # The Hybrid Notebook: Benchmarking a New Paradigm of Classical-Quantum Computing Through Tensor Geometry-Inspired Shor Experiments
 
-**Working manuscript v0.4 | December 8, 2026**
+**Working manuscript v0.5 | December 8, 2026**
 
 Author order, affiliations, contribution, funding and AI-assistance declarations require human review. This paper introduces the Hybrid Notebook as a research architecture and uses finite Shor-style order-finding and generic spectator experiments as its first benchmark campaign. The reported experimental evidence stands independently of unresolved mathematical conjectures. Source snapshot: `e208b65c4d676e5836b2d84ebba7a02b23ccf989`.
 
@@ -167,7 +167,34 @@ A generic synthetic follow-up uses the pinned, unchanged IX-69 discovery/evaluat
 
 ### Online resource selection (CPU pilot)
 
-The final controller pilot freezes a causal decision rule over current and historical signed root labels. It selects an exact prepared state, fresh contraction, signed-root caching or orbit separator blocks while charging its 152-byte feature history, setup and switching. Across twelve fresh mixed-demand sessions, 18,432 exact comparisons, 7,488 streaming-refactor comparisons and 48 causal-prefix checks pass. Five rotated cold-session timings per arm include preparation, feature observation, cache switching and evaluation; result and oracle assertions are outside the timer. Under matched retained typed-storage caps, the sum of complete-session median times is 69.156 ms for the controller versus 52.839 ms for the strongest fixed policy within each width/cap stratum. The controller is 30.88% slower, misses the prospective 20% improvement gate, and loses in all six strata. The logical-work ledger is 4,666,521 versus 3,784,534 units (23.31% more). The 21 policy changes and measured feature cost are specific to this frozen implementation; the timing difference cannot be decomposed into unique causal contributions. Fresh-process high-water RSS is recorded as a diagnostic, not an equal total-process-memory constraint. The [pinned protocol and negative result](https://github.com/patrickdugan/hybrid-notebook/tree/71ed031d038f822c949b41d1b8ff4c9be8317799/research/clifford_rewrite/notebook_cache/controller) close this numerical controller pilot; fixed evaluators and proof authorization remain separate. No hardware circuit or registered hardware result changes.
+NOTEBOOK-CONTROLLER-01 prospectively freezes a causal selector over current and historical positive pulled-back Pauli labels. Twelve fresh seeded mixed-demand sessions cover widths 6, 8 and 10, two retained typed-storage caps (2,096 and 8,384 bytes) and two traces per stratum. Each session has 24 arrivals of eight requests. Hidden demand phases are unavailable to the selector, which makes a decision every fourth arrival using the current group and a 32-label history ring. The rank-six suffix basis and ring cost 152 retained typed bytes. The ordered policy is:
+
+1. If at least half of the current labels occurred in the history ring, select the signed-root cache.
+2. Otherwise, if the exact prepared-state amplitudes fit the remaining storage, select the prepared-state evaluator.
+3. Otherwise, if at least half of the current labels share a dependency quotient with another current or past label, select orbit separator blocks.
+4. Otherwise, select fresh contraction.
+
+The same policy preserves its evaluator session across decisions; a change discards that session and incurs new setup and a logical switching fee. Fixed controls (fresh, syntax, root, raw blocks, orbit blocks, split, and prepared state with fresh fallback) receive the full retained-storage budget. The fresh evaluator is also the default in the absence of sufficient reuse evidence. No hard execution-time reserve is asserted.
+
+All 18,432 exact oracle comparisons, 7,488 streaming-refactor comparisons and 48 causal-prefix checks pass. Every tested retained typed allocation fits its declared cap. Five rotated cold-session timings per arm include preparation, feature observation, history updates, switching, disposal and evaluation; result and oracle assertions are outside the timer. The strongest fixed comparator is selected retrospectively within each width/cap stratum from the sums of complete-session medians for its two traces. The registered advancement criterion requires at least a 20% reduction in the summed medians, with exactness, retained-storage and causal-prefix checks passing.
+
+### Table 5. Frozen online controller versus strongest feasible fixed policy
+
+| Qubits | Retained cap (B) | Best fixed | Fixed (ms) | Adaptive (ms) | Overhead |
+|---:|---:|---|---:|---:|---:|
+| 6 | 2096 | state | 0.974 | 2.526 | +159.28% |
+| 6 | 8384 | state | 0.913 | 2.447 | +168.10% |
+| 8 | 2096 | split | 8.418 | 12.113 | +43.90% |
+| 8 | 8384 | state | 3.682 | 4.719 | +28.16% |
+| 10 | 2096 | split | 18.682 | 22.915 | +22.66% |
+| 10 | 8384 | root | 20.170 | 24.436 | +21.15% |
+| **Total** | | | **52.839** | **69.156** | **+30.88%** |
+
+Each cell reports the sum of the two trace-level medians in its width/cap stratum; the total sums the six strata. State denotes the prepared-state policy, split divides the typed cache budget between root records and separator blocks, and root denotes signed-root caching. The controller takes 69.156 ms versus 52.839 ms and is 30.88% slower, losing in all six strata. The separate logical-work comparator is the minimum-work fixed policy per stratum: 4,666,521 adaptive versus 3,784,534 fixed units (23.31% more). Feature observation and switching contribute 239,841 logical units, and 21 policy changes occur. This ledger is a proxy rather than a calibrated instruction cost. The six sessions that consistently select a prepared state still incur observation overhead. Other sessions also lose cache contents on changes and/or select less favorable evaluators; these measurements do not uniquely decompose the runtime deficit.
+
+All 36 fresh-process high-water RSS measurements are preserved, including startup and transient allocations. Adaptive high-water RSS spans 56,076–69,908 KiB. Only retained typed storage is matched; total process memory is a separate diagnostic. These timings describe a small synthetic grid on one hosted CPU. The prepared-state arm shares base preparation with the exact amplitude reference.
+
+The [frozen protocol and negative result](https://github.com/patrickdugan/hybrid-notebook/tree/71ed031d038f822c949b41d1b8ff4c9be8317799/research/clifford_rewrite/notebook_cache/controller) retire this numerical controller heuristic without post-gate tuning. The signed Clifford authorization layer, normalized record contract, specialized separator caches and independent exact evaluator interfaces remain available as scoped components. The completed campaign supports review of these finite claims without further hardware work. No hardware circuit, original gate or registered hardware result changes.
 
 ## 5. Discussion and limitations
 
