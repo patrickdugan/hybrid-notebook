@@ -22,3 +22,7 @@ The abstract, architecture contract, discussion and conclusion now integrate the
 ## Controller manuscript integration v0.5
 
 The controller section now includes the prospectively frozen ordered decision rule, Table 5 with all six width/cap strata, exactness and storage checks, separate work and RSS diagnostics, and the explicit failed advancement gate. The paper audit now independently recomputes Table 5 from the pinned raw timing samples and checks the negative gate. The LaTeX build recognizes all five tables. The four original hardware tables and registered evidence remain unchanged. No further experiments requested.
+
+## Quantum-space framing v0.6
+
+The paper's central objective is quantum width at a fixed output contract. The finite ideal result is seven to four active sites (42.86% reduction), with independent 16-bin distribution agreement. Five-site hardware width and descriptive TV improvement remain distinct from the failed original recovery gate. Classical runtime is a separately accounted supporting cost. Do not treat the controller's CPU timing result as a test of quantum-width reduction. Preserve all original gates and evidence. Future proposed savings beyond semiclassical readout need a separate matched-output, width-reduction protocol; no new experiment is requested here.

@@ -138,3 +138,27 @@ eq(aw,cr.work.adaptive,"controller work adaptive");eq(fw,cr.work.baseline,"contr
 const rss=ct.memory.filter(x=>x.mode==="adaptive").map(x=>x.maxRSSKiB);
 ck(rss.length===12&&Math.min(...rss)===56076&&Math.max(...rss)===69908,"controller RSS summary");
 console.log(JSON.stringify({controller_table_verified:true,raw_timing_samples:12*8*5,strata:6,fixed_ns:fixedNs,adaptive_ns:adaptiveNs,gate_pass:false,additional_qpu_seconds:0}));
+
+// Quantum-space claims use the same pinned preflight and hardware inputs.
+const ws=I.d4Summary;
+ck(ws.logical_distribution_checks===6&&ws.native_distribution_checks===12&&ws.qpy_roundtrip_checks===12,"width preflight checks");
+const widthNames=["coherent4","block3","block2","recycle1"],expectedWidths=[7,6,5,4];
+let maxWidthError=0;
+for(let i=0;i<widthNames.length;i++){
+ const arm=ws.arms[widthNames[i]],s=arm.selected;
+ ck(s.active_physical_wires===expectedWidths[i]&&s.logical_width===expectedWidths[i],"selected quantum width");
+ ck(s.physical_sites.length===expectedWidths[i]&&new Set(s.physical_sites).size===expectedWidths[i],"active site roster");
+ ck(s.ideal_distribution.length===16,"output contract");
+ ck(Math.max(...s.ideal_distribution.map((x,k)=>Math.abs(x-ws.reference_distribution[k])))<1.7e-15,"selected ideal output");
+ eq(sum(s.ideal_distribution.filter((x,k)=>[5,6,10,11].includes(k))),ws.ideal_success,"ideal accepted probability");
+ for(const trial of arm.trials){maxWidthError=Math.max(maxWidthError,trial.max_distribution_error);ck(trial.ideal_distribution.length===16&&Math.max(...trial.ideal_distribution.map((x,k)=>Math.abs(x-ws.reference_distribution[k])))<1.7e-15,"native trial ideal output")}
+}
+for(const key of ["feedback0","feedback1"])for(const trial of ws.arms[key].trials)maxWidthError=Math.max(maxWidthError,trial.max_distribution_error);
+ck(maxWidthError<1.7e-15,"all native trial precision");
+eq(ws.ideal_success,.5767677536661793,"ideal recovery");
+ck(expectedWidths.slice(1).map(x=>(100*(7-x)/7).toFixed(2)).join(",")==="14.29,28.57,42.86","width percentages");
+ck(paper.includes("42.86%")&&paper.includes("28.57%")&&paper.includes("1.2083"),"width prose");
+ck((B[2].r/5)/(B[0].r/7)>1.2082&&(B[2].r/5)/(B[0].r/7)<1.2084,"descriptive recovery per active site");
+ck(B[2].tv<B[0].tv&&B[3].r<.25,"descriptive hardware comparisons");
+ck(I.t2.resource_model.filter(x=>[1,3,11].includes(x.block_width)).map(x=>x.peak_logical_wires).join(",")==="7,9,17","illustrative width model");
+console.log(JSON.stringify({quantum_width_verified:true,active_sites:expectedWidths,ideal_max_component_error:maxWidthError,hardware_recovery_gate:false,additional_qpu_seconds:0}));
