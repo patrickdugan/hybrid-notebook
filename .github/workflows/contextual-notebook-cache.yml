@@ -1,0 +1,50 @@
+name: Contextual certified notebook boundary
+on:
+  pull_request:
+    paths:
+      - 'research/clifford_rewrite/notebook_cache/contextual/**'
+      - '.github/workflows/contextual-notebook-cache.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: research/clifford_rewrite/notebook_cache/contextual
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain leanprover/lean4:v4.35.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Context algebra kernel
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/context-lean"
+          cp ../../QuantumDiamond.lean ../../Checker.lean Contextual.lean "$RUNNER_TEMP/context-lean/"
+          cd "$RUNNER_TEMP/context-lean"
+          export LEAN_PATH="$PWD"
+          lean -o QuantumDiamond.olean QuantumDiamond.lean
+          lean -o Checker.olean Checker.lean
+          lean Contextual.lean | tee "$RUNNER_TEMP/context-axioms.log"
+          ! grep -Eq 'sorryAx|ofReduceBool|native_decide' "$RUNNER_TEMP/context-axioms.log"
+      - name: Exact contextual boundary and matched timing
+        run: |
+          python verify_archive.py
+          python study.py --out "$RUNNER_TEMP/contextual" --replay
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: contextual-notebook-cache
+          path: |
+            ${{ runner.temp }}/contextual/
+            ${{ runner.temp }}/context-axioms.log

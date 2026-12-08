@@ -1,0 +1,32 @@
+name: Signed separator cache pilot
+on:
+  pull_request:
+    paths:
+      - 'research/clifford_rewrite/notebook_cache/separator/**'
+      - '.github/workflows/signed-separator-cache.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: research/clifford_rewrite/notebook_cache/separator
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Matched retained-storage exact comparison
+        run: |
+          node verify_archive.cjs
+          node study.cjs "$RUNNER_TEMP/signed-separator" --replay
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signed-separator-cache
+          path: ${{ runner.temp }}/signed-separator/

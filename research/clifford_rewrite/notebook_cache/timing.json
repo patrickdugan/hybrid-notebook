@@ -1,0 +1,178 @@
+{
+  "kernel_ns": 112152772686,
+  "preflight_ns": 40157169,
+  "scope": "exploratory single hosted CPU process, actual cold-store trace medians, kernel setup once, no independent host or calibrated memory measurements",
+  "setup_ns": 112193006541,
+  "workloads": [
+    {
+      "best_uncertified_minus_certified_ns": -461949,
+      "illustrative_identical_sessions_to_amortize": null,
+      "median_ns": {
+        "certified": 11449234,
+        "fresh": 10987285,
+        "syntax": 13513878
+      },
+      "samples_ns": {
+        "certified": [
+          11535815,
+          11449234,
+          11318857,
+          11401041,
+          11510126
+        ],
+        "fresh": [
+          10987285,
+          11063610,
+          11002198,
+          10964090,
+          10975237
+        ],
+        "syntax": [
+          13276789,
+          13081393,
+          13587800,
+          13513878,
+          13538666
+        ]
+      },
+      "setup_inclusive_certified_ns": 112204455775,
+      "workload": "cross_spelling"
+    },
+    {
+      "best_uncertified_minus_certified_ns": -256719,
+      "illustrative_identical_sessions_to_amortize": null,
+      "median_ns": {
+        "certified": 13227234,
+        "fresh": 13067047,
+        "syntax": 12970515
+      },
+      "samples_ns": {
+        "certified": [
+          13358874,
+          13227234,
+          13165381,
+          23684607,
+          13200945
+        ],
+        "fresh": [
+          13067047,
+          13134284,
+          13072870,
+          12922974,
+          13029526
+        ],
+        "syntax": [
+          13112261,
+          12970515,
+          13037037,
+          12966720,
+          12544611
+        ]
+      },
+      "setup_inclusive_certified_ns": 112206233775,
+      "workload": "same_spelling"
+    },
+    {
+      "best_uncertified_minus_certified_ns": -3084297,
+      "illustrative_identical_sessions_to_amortize": null,
+      "median_ns": {
+        "certified": 14181358,
+        "fresh": 11097061,
+        "syntax": 13975667
+      },
+      "samples_ns": {
+        "certified": [
+          14236301,
+          14187417,
+          14181358,
+          14028597,
+          14107707
+        ],
+        "fresh": [
+          11352998,
+          11166706,
+          11080136,
+          11097061,
+          11087026
+        ],
+        "syntax": [
+          14026734,
+          14954367,
+          13975667,
+          13820061,
+          13556973
+        ]
+      },
+      "setup_inclusive_certified_ns": 112207187899,
+      "workload": "epoch_churn"
+    },
+    {
+      "best_uncertified_minus_certified_ns": -1988439,
+      "illustrative_identical_sessions_to_amortize": null,
+      "median_ns": {
+        "certified": 13068484,
+        "fresh": 11080045,
+        "syntax": 12815021
+      },
+      "samples_ns": {
+        "certified": [
+          13068484,
+          12945909,
+          12943024,
+          13078099,
+          13193814
+        ],
+        "fresh": [
+          11029499,
+          11080045,
+          11015348,
+          11104051,
+          11195690
+        ],
+        "syntax": [
+          12780618,
+          12815021,
+          12721118,
+          12837234,
+          12963475
+        ]
+      },
+      "setup_inclusive_certified_ns": 112206075025,
+      "workload": "tight_fifo"
+    },
+    {
+      "best_uncertified_minus_certified_ns": -114253,
+      "illustrative_identical_sessions_to_amortize": null,
+      "median_ns": {
+        "certified": 717986,
+        "fresh": 603733,
+        "syntax": 702794
+      },
+      "samples_ns": {
+        "certified": [
+          718206,
+          717986,
+          715233,
+          726829,
+          712728
+        ],
+        "fresh": [
+          603964,
+          630013,
+          602171,
+          590153,
+          603733
+        ],
+        "syntax": [
+          717476,
+          694371,
+          699939,
+          711347,
+          702794
+        ]
+      },
+      "setup_inclusive_certified_ns": 112193724527,
+      "workload": "rejected_pairs"
+    }
+  ]
+}

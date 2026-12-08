@@ -94,3 +94,71 @@ ck(I.d6.aggregate.find(x=>x.name==="calibrated_uniform_refresh").mean_tv>I.d6.ag
 ck(I.model.exact_controls.endpoint_checks===36&&I.model.cross_validation.filter(x=>x.model==="complex_shared").every(x=>x.component_rmse>I.model.cross_validation.find(y=>y.kind===x.kind&&y.model==="direct_early_mean").component_rmse),"endpoint model checks");
 ck(I.d8.execution.remaining_after_seconds===66&&I.d8.execution.authorized_reserve_seconds===64,"recorded reserve");
 console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],registered_studies:5,additional_qpu_seconds:0}));
+
+// Recompute the frozen controller table from pinned raw timing samples.
+const controllerDir = "../../research/clifford_rewrite/notebook_cache/controller/";
+const controllerInput = (name, expected) => {
+ const bytes = readFileSync(new URL(controllerDir+name,here));
+ const blob = createHash("sha1").update(Buffer.concat([Buffer.from("blob "+bytes.length),Buffer.from([0]),bytes])).digest("hex");
+ ck(blob===expected,"controller source hash "+name);
+ return JSON.parse(bytes.toString("utf8"));
+};
+const ct = controllerInput("timing.json","20863717f2c14fc2eb6bc59f1e7508a7ca0e93d8");
+const cr = controllerInput("receipt.json","595b08b331b38ff9f01f49e83498e33e2f3205d6");
+const modesFixed=["fresh","syntax","root","raw","orbit","split","state"],allModes=[...modesFixed,"adaptive"];
+ck(ct.timing.length===12&&ct.strata.length===6&&ct.memory.length===36&&cr.rows.length===12,"controller roster");
+ck(cr.comparisons===18432&&cr.stream_refactor_checks===7488&&cr.causal_prefix_controls===48&&cr.qpu_seconds===0,"controller exact controls");
+ck(cr.policy.interval===4&&cr.policy.feature_bytes===152&&cr.policy.repeat_threshold===.5&&cr.policy.cone_threshold===.5&&cr.policy.state_if_fits,"frozen selector");
+const med = samples => {ck(samples.length===5&&samples.every(x=>Number.isSafeInteger(x)&&x>0),"five timing samples");return [...samples].sort((a,b)=>a-b)[2]};
+const ctRows=[];
+let fixedNs=0,adaptiveNs=0;
+for(const s of ct.strata){
+ const matches=ct.timing.filter(x=>x.n===s.n&&x.budget===s.budget);
+ ck(matches.length===2,"controller stratum trace count");
+ const totals=Object.fromEntries(allModes.map(mode=>[mode,sum(matches.map(x=>{const v=med(x.samples_ns[mode]);eq(v,x.median_ns[mode],"controller median");return v}))]));
+ for(const mode of allModes)eq(totals[mode],s.sums_ns[mode],"controller stratum sum");
+ const best=modesFixed.reduce((a,b)=>totals[a]<=totals[b]?a:b);
+ ck(best===s.best_fixed,"controller best fixed");
+ eq(totals[best],s.baseline_ns,"controller fixed");
+ eq(totals.adaptive,s.adaptive_ns,"controller adaptive");
+ ck(totals.adaptive>totals[best],"controller loses each stratum");
+ fixedNs+=totals[best];adaptiveNs+=totals.adaptive;
+ ctRows.push("| "+[s.n,s.budget,best,(totals[best]/1e6).toFixed(3),(totals.adaptive/1e6).toFixed(3),"+"+(100*(totals.adaptive/totals[best]-1)).toFixed(2)+"%"].join(" | ")+" |");
+}
+eq(fixedNs,ct.baseline_ns,"controller total fixed");eq(adaptiveNs,ct.adaptive_ns,"controller total adaptive");
+eq(1-adaptiveNs/fixedNs,ct.improvement,"controller improvement");ck(ct.required_improvement===.2&&!ct.gate_pass&&ct.improvement<ct.required_improvement,"controller negative gate");
+const ctTotal="| **Total** | | | **"+(fixedNs/1e6).toFixed(3)+"** | **"+(adaptiveNs/1e6).toFixed(3)+"** | **+"+(-100*ct.improvement).toFixed(2)+"%** |";
+ck(paper.includes([...ctRows,ctTotal].join("\n")),"controller table text drift");
+eq(sum(cr.rows.map(x=>x.arms.adaptive.ledger.switches)),21,"controller switches");
+eq(sum(cr.rows.map(x=>x.arms.adaptive.ledger.controller_units)),239841,"controller feature and switching work");
+ck(cr.rows.every(x=>allModes.every(mode=>x.arms[mode].ledger.retained_typed_bytes<=x.budget)),"controller retained caps");
+const aw=sum(cr.rows.map(x=>x.arms.adaptive.ledger.charged_units));
+const fw=sum(cr.strata.map(x=>Math.min(...modesFixed.map(mode=>sum(x.indices.map(i=>cr.rows[i].arms[mode].ledger.charged_units))))));
+eq(aw,cr.work.adaptive,"controller work adaptive");eq(fw,cr.work.baseline,"controller work fixed");
+const rss=ct.memory.filter(x=>x.mode==="adaptive").map(x=>x.maxRSSKiB);
+ck(rss.length===12&&Math.min(...rss)===56076&&Math.max(...rss)===69908,"controller RSS summary");
+console.log(JSON.stringify({controller_table_verified:true,raw_timing_samples:12*8*5,strata:6,fixed_ns:fixedNs,adaptive_ns:adaptiveNs,gate_pass:false,additional_qpu_seconds:0}));
+
+// Quantum-space claims use the same pinned preflight and hardware inputs.
+const ws=I.d4Summary;
+ck(ws.logical_distribution_checks===6&&ws.native_distribution_checks===12&&ws.qpy_roundtrip_checks===12,"width preflight checks");
+const widthNames=["coherent4","block3","block2","recycle1"],expectedWidths=[7,6,5,4];
+let maxWidthError=0;
+for(let i=0;i<widthNames.length;i++){
+ const arm=ws.arms[widthNames[i]],s=arm.selected;
+ ck(s.active_physical_wires===expectedWidths[i]&&s.logical_width===expectedWidths[i],"selected quantum width");
+ ck(s.physical_sites.length===expectedWidths[i]&&new Set(s.physical_sites).size===expectedWidths[i],"active site roster");
+ ck(s.ideal_distribution.length===16,"output contract");
+ ck(Math.max(...s.ideal_distribution.map((x,k)=>Math.abs(x-ws.reference_distribution[k])))<1.7e-15,"selected ideal output");
+ eq(sum(s.ideal_distribution.filter((x,k)=>[5,6,10,11].includes(k))),ws.ideal_success,"ideal accepted probability");
+ for(const trial of arm.trials){maxWidthError=Math.max(maxWidthError,trial.max_distribution_error);ck(trial.ideal_distribution.length===16&&Math.max(...trial.ideal_distribution.map((x,k)=>Math.abs(x-ws.reference_distribution[k])))<1.7e-15,"native trial ideal output")}
+}
+for(const key of ["feedback0","feedback1"])for(const trial of ws.arms[key].trials)maxWidthError=Math.max(maxWidthError,trial.max_distribution_error);
+ck(maxWidthError<1.7e-15,"all native trial precision");
+eq(ws.ideal_success,.5767677536661793,"ideal recovery");
+ck(expectedWidths.slice(1).map(x=>(100*(7-x)/7).toFixed(2)).join(",")==="14.29,28.57,42.86","width percentages");
+ck(paper.includes("42.86%")&&paper.includes("28.57%")&&paper.includes("1.2083"),"width prose");
+ck((B[2].r/5)/(B[0].r/7)>1.2082&&(B[2].r/5)/(B[0].r/7)<1.2084,"descriptive recovery per active site");
+ck(B[2].tv<B[0].tv&&B[3].r<.25,"descriptive hardware comparisons");
+ck(I.t2.resource_model.filter(x=>[1,3,11].includes(x.block_width)).map(x=>x.peak_logical_wires).join(",")==="7,9,17","illustrative width model");
+console.log(JSON.stringify({quantum_width_verified:true,active_sites:expectedWidths,ideal_max_component_error:maxWidthError,hardware_recovery_gate:false,additional_qpu_seconds:0}));

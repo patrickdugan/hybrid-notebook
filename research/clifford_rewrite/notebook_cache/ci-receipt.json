@@ -1,0 +1,63 @@
+{
+  "tested_commit": "c927d870a055d47e2f5375d27e57429a759c45e3",
+  "workflow_run": 48015394562,
+  "job_id": 147303119586,
+  "conclusion": "success",
+  "artifact": {
+    "id": 16147087785,
+    "bytes": 5559,
+    "sha256": "8f5f11af668227c1b004d6a8017b169a965712cf7170df177de2fd6022dd7f94",
+    "expires_at": "2027-03-08T07:59:30Z",
+    "download_sha256_verified": true,
+    "zip_crc_verified": true,
+    "members": {
+      "receipt.json": {
+        "bytes": 35412,
+        "sha256": "f8d9eba016eb74647c3d8622243643047e008a0a298adf9da5e8713ba8b34c89",
+        "git_blob": "b0416ef36b47df308ed8318ae320ee72d805014d"
+      },
+      "timing.json": {
+        "bytes": 3976,
+        "sha256": "5cf1df1466aa8f4c195af6f2b7e82f252cc5dd251373464a60c2f30af6446118",
+        "git_blob": "a19855c3c66aaa6d71b335f963a11b18b0a519e2"
+      },
+      "admission.lean": {
+        "bytes": 4845,
+        "sha256": "9cd93bffba56a9265a4e21c3e9210fc96b7f028618a2dbe265cbdbe28517870a",
+        "git_blob": "c7ddbfea353d3a2a4178f85dca8f581137f40b24"
+      },
+      "kernel.log": {
+        "bytes": 2108,
+        "sha256": "a9a7eae376bb4fc490cbd31ed0d35d28af42e0ee2f0f9421f07639dd53258ebb",
+        "git_blob": "41a60014d49c97e14096ce1cadc93f09e0e1261e"
+      }
+    }
+  },
+  "source_blobs": {
+    "research/clifford_rewrite/notebook_cache/adapter.py": "0a2bedab33fd0708443f9146407c18fd6abc5329",
+    "research/clifford_rewrite/notebook_cache/study.py": "0ae2b7d8862df0f168e0c518b8235f2e5279dc24",
+    "research/clifford_rewrite/checker.py": "529890e324631b7b4abe1feb1728fe99e15b12bc",
+    "research/clifford_rewrite/Checker.lean": "41f8f9da36b9de4c5afc29de5044a7f01ac601b0",
+    "research/clifford_rewrite/QuantumDiamond.lean": "495a64d2c0db4b61ae5ee6f1cbd0460d935651ba",
+    "research/clifford_rewrite/fixtures.json": "96629a5b06be92ea2582ffd269c3ab6c2ae6f874",
+    "research/clifford_rewrite/lean-toolchain": "a6aff065db2882c535684f8c5bcd4f16e9a23915"
+  },
+  "source_ci": [
+    {
+      "id": 48015394562,
+      "name": "Certified notebook cache boundary",
+      "conclusion": "success"
+    },
+    {
+      "id": 48015394478,
+      "name": "Signed Clifford rewrite certificate",
+      "conclusion": "success"
+    },
+    {
+      "id": 48015394837,
+      "name": "Hybrid notebook offline replay",
+      "conclusion": "success"
+    }
+  ],
+  "qpu_seconds": 0
+}
