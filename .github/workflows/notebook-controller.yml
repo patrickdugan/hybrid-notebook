@@ -22,7 +22,9 @@ jobs:
         with:
           node-version: '22'
       - name: Frozen CPU controller comparison
-        run: node study.cjs "$RUNNER_TEMP/notebook-controller"
+        run: |
+          node verify_archive.cjs
+          node study.cjs "$RUNNER_TEMP/notebook-controller" --replay
       - uses: actions/upload-artifact@v4
         if: always()
         with:

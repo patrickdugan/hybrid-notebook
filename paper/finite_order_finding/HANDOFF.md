@@ -9,3 +9,8 @@ Continuation prompt: Review and polish the commit-pinned paper and claim ledger.
 Working title: The Hybrid Notebook: Benchmarking a New Paradigm of Classical-Quantum Computing Through Tensor Geometry-Inspired Shor Experiments. Preserve the architecture-level framing while keeping empirical claims tied to the finite benchmark. The term paradigm denotes the proposed research architecture; comparative general advantage is unestablished.
 
 Literature update v0.3: read LITERATURE_MAP.md, literature.json, references.bib and the related-work section. Run `node paper/finite_order_finding/check_literature.mjs` after the evidence audit. The 35 references pin the November 24 OpenAI papers at 231fff3d84657fd4e36282e32c099d048bbe6b68. Metadata, abstracts and official summaries were checked for the new sources; mathematical proofs were not independently reverified. Review complete texts, author lists and novelty before release. Evidence tables and numerical claims are unchanged.
+
+
+## Controller closeout
+
+The final [NOTEBOOK-CONTROLLER-01 bundle](https://github.com/patrickdugan/hybrid-notebook/tree/71ed031d038f822c949b41d1b8ff4c9be8317799/research/clifford_rewrite/notebook_cache/controller) records 18,432 exact comparisons and 48 causal prefix checks, with a failed 20% runtime-improvement gate (69.156 vs 52.839 ms). Retire the tested heuristic; preserve the independent exact evaluation and signed rewrite authorization interfaces. The manuscript on this stacked branch now includes all CPU pilots and their negative outcomes. Proceed to manuscript consolidation and independent review. No further QPU or controller tuning is required for the stated claims. Recheck the exact-head workflows and merge the stacked research changes only after review.
