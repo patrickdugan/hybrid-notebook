@@ -1,4 +1,4 @@
-# Claim ledger: v0.4
+# Claim ledger: v0.5
 
 | Claim | Disposition | Evidence | Boundary |
 |---|---|---|---|
@@ -21,5 +21,8 @@
 | Residual period-five alignment in initial ten-wire histogram | Retrospective hypothesis, failed independent replication | [Exploratory fit](https://github.com/patrickdugan/hybrid-notebook/tree/35f89a206c1066cbbbbaa3d3d2a81c15fa5282af/research/shor_toy_efficiency/shor_final10/period_diagnostic) | Conditional bit-model fit 4.16%; full scan tail 0.0987. Not a registered success |
 | Independent period-five residual confirmation | Registered gate failed | [Confirmation](https://github.com/patrickdugan/hybrid-notebook/blob/b3e84ea6cc95b7376844834d83c4403c8e99a0f5/research/shor_toy_efficiency/shor_final10/period_confirmation/hardware_execution/confirmation.json), [Fresh per-PUB counts](https://github.com/patrickdugan/hybrid-notebook/blob/b3e84ea6cc95b7376844834d83c4403c8e99a0f5/research/shor_toy_efficiency/shor_final10/period_confirmation/hardware_execution/pub-counts.json) | 3,974 nonzero outcomes. Period five ranked 14th with full-scan bootstrap tail 0.6453 under the registered model |
 | 9 jobs, 74,752 shots, 39 billed seconds | Final audited accounting including confirmation | [Confirmation execution](https://github.com/patrickdugan/hybrid-notebook/blob/b3e84ea6cc95b7376844834d83c4403c8e99a0f5/research/shor_toy_efficiency/shor_final10/period_confirmation/hardware_execution/execution-summary.json) and the preceding totals | Confirmation billed 4 seconds. Fez reported 59 seconds remaining |
+
+| Post-campaign permutation-aware comparator | CPU-only mixed result | [COMPARATOR.md](COMPARATOR.md), [receipt](review-comparator.json) | Stock wire permutation 140 CZ / 387 depth; original 143 / 348. No hardware advantage over this baseline demonstrated. |
+| Retained versus fresh exact contraction | Companion CPU ablation | [IX-66](https://github.com/patrickdugan/hybrid-notebook/tree/2f5cb4af389336beb7b23f23c90f3be3256220bc/paper/strategy9/ix66_overlap_cache) | Controlled overlap helps; disjoint-cone overhead can hurt. No integrated notebook performance claim. |
 
 Excluded: general factoring or Shor speedup, cryptographic-scale inference, complexity separation, identified physical detuning or microscopic decoherence, calibrated entangled work-register channel, mitigation efficacy, static/dynamic equivalence, per-arm billing, TPU gain, tensor-price-to-hardware-cost theorem. The hardware campaign is closed.

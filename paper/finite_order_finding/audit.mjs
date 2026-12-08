@@ -182,8 +182,11 @@ const freshRadius=Math.sqrt(Math.log(40)/(2*4096));
 const freshInterval=[freshRecovery-freshRadius,freshRecovery+freshRadius];
 pair(freshInterval,confirmation.new_recovery.interval,"fresh interval");
 ck(freshCount===746&&confirmation.new_recovery.accepted===freshCount,"fresh accepted");
-row(["Feasibility",finalCount+" / 1024",p(finalRecovery),ci(finalInterval,p),finalTV.toFixed(5),"Feasibility fails"]);
-row(["Confirmation",freshCount+" / 4096",p(freshRecovery),ci(freshInterval,p),confirmation.new_recovery.tv_to_ideal.toFixed(5),"Period replication fails"]);
+const uniformTV=(c,n)=>sum(Array.from({length:32},(_,i)=>Math.abs((c[i.toString(2).padStart(5,"0")]??0)/n-1/32)))/2;
+const tv0=uniformTV(final10Counts,1024),tv1=uniformTV(freshSelected,4096);
+eq(tv0,.0927734375,"initial TV uniform");eq(tv1,.042236328125,"fresh TV uniform");
+row(["Feasibility",finalCount+" / 1024",p(finalRecovery),ci(finalInterval,p),finalTV.toFixed(5),tv0.toFixed(5),"Feasibility fails"]);
+row(["Confirmation",freshCount+" / 4096",p(freshRecovery),ci(freshInterval,p),confirmation.new_recovery.tv_to_ideal.toFixed(5),tv1.toFixed(5),"Period replication fails"]);
 ck(primary.target_lr===0&&confirmation.uniform_sensitivity.target_rank===15&&confirmation.uniform_sensitivity.rankings[0].period===8,"secondary period diagnostic");
 eq(confirmation.uniform_sensitivity.scan_tail,(confirmation.uniform_sensitivity.scan_hits+1)/8193,"secondary full scan");
 const abstract=paper.split("## Abstract\n")[1].split("## 1. Introduction")[0];
@@ -192,6 +195,22 @@ ck(I.final10Intent.reserve_seconds===60&&I.final10Intent.requested_limit_seconds
 ck(I.confirmIntent.protected_reserve_seconds===null&&I.confirmIntent.timing_override===true&&I.confirmIntent.requested_limit_seconds===7,"confirmation authorization receipt");
 ck(I.confirmProtocol.statistics.draws===8192&&I.confirmProtocol.statistics.minNonzeroShots===3072&&I.confirmProtocol.statistics.noPooling&&I.confirmProtocol.payload.wirePubs.length===6,"confirmation protocol");
 ck(I.periodDiscovery.cases.find(x=>x.mode==="nonzero_bit").target_rank===1,"discovery receipt");
+ck([I.d8LiveTiming.backend_dt_s,I.d8LiveTiming.backend_config_dt_s,I.d8LiveTiming.target_dt_s].every(v=>v===4e-9),"live scheduler dt");
+const jobDelta=[1,2].map(j=>accepted(I.shorCounts["j"+j+"_structured_exact"])-accepted(I.shorCounts["j"+j+"_generic_exact"]));
+ck(jobDelta.join(",")==="118,175","job-level synthesis differences");
+ck(primary.rankings.filter(x=>x.lr<=1e-10).length===17,"zero gain ties");
+const bitCounts=Array.from({length:5},(_,i)=>sum(Object.entries(freshSelected).map(([k,v])=>((parseInt(k,2)>>i)&1)*v)));
+ck(bitCounts.join(",")==="1974,1978,2066,2044,2079","fresh bit marginals");
+const div4=sum(Object.entries(freshSelected).filter(([k])=>parseInt(k,2)>0&&parseInt(k,2)%4===0).map(([,v])=>v));
+ck(div4===976,"conditional multiples of four");
+eq(sum(primary.background.map((v,i)=>(i+1)%4===0?v:0)),.2445305617764093,"period 8 background mass");
+eq(primary.rankings.find(x=>x.period===8).lr,.02806978921093184,"period 8 fitted background gain");
+const compBytes=readFileSync(new URL("review-comparator.json",here));
+ck(createHash("sha256").update(compBytes).digest("hex")==="880c4876a0574bfffcaaab7d0a31f0b61f0bcd75eb9c034dca3b408d188095e3","comparator artifact hash");
+const comp=JSON.parse(compBytes);
+ck(comp.qpu_seconds===0&&comp.rows.length===4&&comp.rows.every(x=>x.trials.length===3&&x.max_oracle_matrix_error<1e-10&&x.trials.every(t=>t.max_distribution_error<1e-9)),"review comparator");
+const display=["Dense unitary","Original structured","Generic basis permutation","Stock wire permutation"];
+for(let i=0;i<4;i++){const x=comp.rows[i].selected;ck(paper.includes("| "+display[i]+" | "+x.cz+" | "+x.depth+" |"),"comparator table");}
 console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,
  jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],registered_studies:5,
  additional_qpu_seconds:finalExecution.actual_billed_qpu_seconds+confirmationExecution.actual_billed_qpu_seconds,

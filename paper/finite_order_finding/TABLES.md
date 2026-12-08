@@ -42,10 +42,10 @@
 | TG08 | Dynamic late minus early norm | 0.1998 | [-0.1591, 0.4353] | Unresolved |
 ### Table 5. Ten-wire order-finding follow-up and independent confirmation
 
-| Run | Accepted / selected shots | Recovery | 95% interval | TV to ideal | Registered result |
-|---|---:|---:|---|---:|---|
-| Feasibility | 210 / 1024 | 20.51% | [16.26%, 24.75%] | 0.62636 | Feasibility fails |
-| Confirmation | 746 / 4096 | 18.21% | [16.09%, 20.33%] | 0.67421 | Period replication fails |
+| Run | Accepted / selected shots | Recovery | 95% interval | TV to ideal | TV to uniform | Registered result |
+|---|---:|---:|---|---:|---:|---|
+| Feasibility | 210 / 1024 | 20.51% | [16.26%, 24.75%] | 0.62636 | 0.09277 | Feasibility fails |
+| Confirmation | 746 / 4096 | 18.21% | [16.09%, 20.33%] | 0.67421 | 0.04224 | Period replication fails |
 
 The confirmation recovery interval is a secondary descriptive quantity; its primary decision uses the full-scan statistic. Both runs use the same physical circuit and a uniform acceptance reference of 18.75%.
 

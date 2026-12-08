@@ -1,0 +1,218 @@
+{
+  "schema": "shor01-review-comparator-v1",
+  "scope": "N=7 a=2 m=4; retrospective CPU comparator only; no new hardware comparison",
+  "qiskit": "2.6.2",
+  "source_blob": "2dd02fa59c2ed71cef701ab7af66efe29b8e02dc",
+  "coupling": [
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "basis": [
+    "rz",
+    "sx",
+    "x",
+    "cz"
+  ],
+  "seeds": [
+    431220,
+    431221,
+    431222
+  ],
+  "rows": [
+    {
+      "arm": "generic_exact",
+      "full_controlled_table_entries": 64,
+      "max_oracle_matrix_error": 0.0,
+      "trials": [
+        {
+          "seed": 431220,
+          "cz": 340,
+          "sx": 947,
+          "rz": 777,
+          "x": 10,
+          "depth": 1223,
+          "max_distribution_error": 1.1879386363489175e-14
+        },
+        {
+          "seed": 431221,
+          "cz": 340,
+          "sx": 947,
+          "rz": 779,
+          "x": 7,
+          "depth": 1230,
+          "max_distribution_error": 1.1268763699945339e-14
+        },
+        {
+          "seed": 431222,
+          "cz": 340,
+          "sx": 947,
+          "rz": 777,
+          "x": 10,
+          "depth": 1223,
+          "max_distribution_error": 1.1879386363489175e-14
+        }
+      ],
+      "selected": {
+        "seed": 431220,
+        "cz": 340,
+        "sx": 947,
+        "rz": 777,
+        "x": 10,
+        "depth": 1223,
+        "max_distribution_error": 1.1879386363489175e-14
+      }
+    },
+    {
+      "arm": "structured_exact",
+      "full_controlled_table_entries": 64,
+      "max_oracle_matrix_error": 0.0,
+      "trials": [
+        {
+          "seed": 431220,
+          "cz": 143,
+          "sx": 257,
+          "rz": 140,
+          "x": 8,
+          "depth": 348,
+          "max_distribution_error": 3.3306690738754696e-16
+        },
+        {
+          "seed": 431221,
+          "cz": 143,
+          "sx": 257,
+          "rz": 140,
+          "x": 8,
+          "depth": 348,
+          "max_distribution_error": 3.3306690738754696e-16
+        },
+        {
+          "seed": 431222,
+          "cz": 143,
+          "sx": 257,
+          "rz": 140,
+          "x": 8,
+          "depth": 348,
+          "max_distribution_error": 3.3306690738754696e-16
+        }
+      ],
+      "selected": {
+        "seed": 431220,
+        "cz": 143,
+        "sx": 257,
+        "rz": 140,
+        "x": 8,
+        "depth": 348,
+        "max_distribution_error": 3.3306690738754696e-16
+      }
+    },
+    {
+      "arm": "basis_permutation",
+      "full_controlled_table_entries": 64,
+      "max_oracle_matrix_error": 2.7758351034426472e-15,
+      "trials": [
+        {
+          "seed": 431220,
+          "cz": 1186,
+          "sx": 2636,
+          "rz": 1895,
+          "x": 151,
+          "depth": 4116,
+          "max_distribution_error": 9.71445146547012e-16
+        },
+        {
+          "seed": 431221,
+          "cz": 1186,
+          "sx": 2636,
+          "rz": 1895,
+          "x": 151,
+          "depth": 4116,
+          "max_distribution_error": 9.71445146547012e-16
+        },
+        {
+          "seed": 431222,
+          "cz": 1186,
+          "sx": 2636,
+          "rz": 1895,
+          "x": 151,
+          "depth": 4116,
+          "max_distribution_error": 9.71445146547012e-16
+        }
+      ],
+      "selected": {
+        "seed": 431220,
+        "cz": 1186,
+        "sx": 2636,
+        "rz": 1895,
+        "x": 151,
+        "depth": 4116,
+        "max_distribution_error": 9.71445146547012e-16
+      }
+    },
+    {
+      "arm": "standard_wire_permutation",
+      "full_controlled_table_entries": 64,
+      "max_oracle_matrix_error": 0.0,
+      "trials": [
+        {
+          "seed": 431220,
+          "cz": 140,
+          "sx": 248,
+          "rz": 153,
+          "x": 15,
+          "depth": 387,
+          "max_distribution_error": 4.440892098500626e-16
+        },
+        {
+          "seed": 431221,
+          "cz": 140,
+          "sx": 248,
+          "rz": 153,
+          "x": 15,
+          "depth": 387,
+          "max_distribution_error": 4.440892098500626e-16
+        },
+        {
+          "seed": 431222,
+          "cz": 140,
+          "sx": 248,
+          "rz": 153,
+          "x": 15,
+          "depth": 387,
+          "max_distribution_error": 4.440892098500626e-16
+        }
+      ],
+      "selected": {
+        "seed": 431220,
+        "cz": 140,
+        "sx": 248,
+        "rz": 153,
+        "x": 15,
+        "depth": 387,
+        "max_distribution_error": 4.440892098500626e-16
+      }
+    }
+  ],
+  "qpu_seconds": 0
+}

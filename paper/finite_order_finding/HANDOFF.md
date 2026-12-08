@@ -17,3 +17,5 @@ Review author metadata, funding, conflicts, contributions, AI assistance, biblio
 ## Layout
 
 Verify the two vector figures with `node paper/finite_order_finding/review_figures.mjs --check` from the repository root. Build the review PDF with `bash paper/finite_order_finding/render_review.sh /tmp/hybrid-review` using Pandoc and WeasyPrint. The hosted paper workflow archives the review source and evidence, citation and figure replay logs. Author metadata remains pending.
+
+Referee revision: read REFEREE_RESPONSE.md, COMPARATOR.md and review-comparator.json. The stronger CPU comparator and the additional raw-count diagnostics are included; no new QPU jobs. The revised title is proposed for author approval. The original v0.4 PDF build receipt remains historical; render v0.5 separately.

@@ -1,4 +1,4 @@
-# Publication release review — v0.4
+# Publication release review — v0.5
 
 Evidence head: [62558ac67a74a1cf2cc6e9bac2a9f0d06bc0b220](https://github.com/patrickdugan/hybrid-notebook/tree/62558ac67a74a1cf2cc6e9bac2a9f0d06bc0b220/paper/finite_order_finding). Prior CI at this head: five passed, including the [evidence audit](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48035553118). Frozen hardware: nine jobs, 74,752 shots, 39 billed QPU seconds; 59 seconds last reported available. Release review consumes no QPU time.
 
@@ -30,11 +30,11 @@ The companion numerical receipts were checked against their pinned Git blobs or 
 ## Author-controlled release gates
 
 - [ ] Confirm author names/order, affiliations, ORCID, correspondence and contributor roles.
-- [ ] Confirm funding, conflict-of-interest, acknowledgments and accurate AI-assistance disclosure.
-- [ ] Review the full text and exact metadata of all 35 references, especially recent preprints and priority/novelty relative to qTPU, compiler and dynamic-circuit studies. Existing citation audit verifies internal consistency, not correctness of all external claims.
+- [ ] Confirm funding, conflict-of-interest, acknowledgments and accurate AI-assistance disclosure, including any relevant TradeLayer relationship identified by the reviewer.
+- [ ] Review the full text and exact metadata of all 43 references, especially recent preprints and priority/novelty relative to qTPU, compiler and dynamic-circuit studies. Existing citation audit verifies internal consistency, not correctness of all external claims.
 - [ ] Confirm license and publication rights for source, figures, provider execution receipts and raw counts; review for account identifiers and protected material. Publish an approved archive rather than uploading the whole working repository.
 - [ ] Review final figure captions, formatting and venue policies, approve abstract and title.
 - [ ] Select venue and approve the exact submission files. No submission performed in this review.
 
-The source and figures are prepared for author/referee review. Do not describe an author-pending draft as an accepted paper. Preserve the complete negative record and current allocation.
+See REFEREE_RESPONSE.md for the revised comparator, diagnostics, references and title decision. The source and figures are prepared for author/referee review. Do not describe an author-pending draft as an accepted paper. Preserve the complete negative record and current allocation.
 
