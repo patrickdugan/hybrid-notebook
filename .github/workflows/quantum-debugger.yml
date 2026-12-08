@@ -43,10 +43,8 @@ jobs:
       - name: Replay archived Fez reports
         run: |
           node apps/quantum-debugger/hardware-test.js > /tmp/hardware-test.json
-          cmp /tmp/hardware-test.json apps/quantum-debugger/example/fez-test-receipt.json
           node apps/quantum-debugger/hardware.js archived-fez --out-dir /tmp/debugger-demo/fez
-          cmp /tmp/debugger-demo/fez/report.json apps/quantum-debugger/example/fez-report.json
-          cmp /tmp/debugger-demo/fez/report.html apps/quantum-debugger/example/fez-report.html
+          node apps/quantum-debugger/hardware-verify.js /tmp/hardware-test.json /tmp/debugger-demo/fez
           node apps/quantum-debugger/hardware.js analyze --spec /tmp/debugger-demo/fez/IX-42q-spec.json --counts /tmp/debugger-demo/fez/IX-42q-counts.json --out-dir /tmp/standalone-fez
           node -e 'const x=require("/tmp/standalone-fez/report.json");if(x.intersections!==14||x.comparisonCount!==25)throw Error("standalone hardware replay")'
       - uses: actions/upload-artifact@v4
