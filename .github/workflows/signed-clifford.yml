@@ -35,3 +35,10 @@ jobs:
           lean -o QuantumDiamond.olean QuantumDiamond.lean | tee kernel.log
           lean -o Checker.olean Checker.lean | tee -a kernel.log
           if grep -Eq 'sorryAx|ofReduceBool|native_decide' kernel.log; then exit 1; fi
+      - name: Run exact signed CLI and archive fixture gate
+        run: python run_suite.py --out "$RUNNER_TEMP/signed-clifford"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signed-clifford-receipt
+          path: ${{ runner.temp }}/signed-clifford/
