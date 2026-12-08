@@ -11,7 +11,7 @@ for(const [k,s] of Object.entries(manifest.inputs)){
 }
 const ck=(b,m)=>{if(!b)throw Error(m)},sum=a=>a.reduce((x,y)=>x+y,0),avg=a=>sum(a)/a.length;
 const eq=(a,b,m)=>ck(typeof a==="number"&&typeof b==="number"&&Math.abs(a-b)<1e-11,m+": "+a+" "+b),pair=(a,b,m)=>{eq(a[0],b[0],m);eq(a[1],b[1],m)};
-const raw=(c,p,n)=>{ck(Object.keys(c).length===p,"PUB roster");for(const [k,v] of Object.entries(c))ck(Object.keys(v).every(x=>/^[01]{4}$/.test(x))&&Object.values(v).every(x=>Number.isInteger(x)&&x>=0)&&sum(Object.values(v))===n,"raw counts "+k);return p*n};
+const raw=(c,p,n,width=4)=>{ck(Object.keys(c).length===p,"PUB roster");for(const [k,v] of Object.entries(c))ck(Object.keys(v).every(x=>x.length===width&&/^[01]+$/.test(x))&&Object.values(v).every(x=>Number.isInteger(x)&&x>=0)&&sum(Object.values(v))===n,"raw counts "+k);return p*n};
 const accepted=c=>sum(Object.entries(c).filter(([k])=>[5,6,10,11].includes(parseInt(k,2))).map(([,v])=>v));
 const table=readFileSync(new URL("TABLES.md",here),"utf8").trim();
 const paper=readFileSync(new URL("MANUSCRIPT.md",here),"utf8");
@@ -93,4 +93,46 @@ ck(I.cond.aggregate.find(x=>x.mode==="prefix_local3").mean_test_tv>I.cond.aggreg
 ck(I.d6.aggregate.find(x=>x.name==="calibrated_uniform_refresh").mean_tv>I.d6.aggregate.find(x=>x.name==="empirical").mean_tv,"calibration baseline");
 ck(I.model.exact_controls.endpoint_checks===36&&I.model.cross_validation.filter(x=>x.model==="complex_shared").every(x=>x.component_rmse>I.model.cross_validation.find(y=>y.kind===x.kind&&y.model==="direct_early_mean").component_rmse),"endpoint model checks");
 ck(I.d8.execution.remaining_after_seconds===66&&I.d8.execution.authorized_reserve_seconds===64,"recorded reserve");
-console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],registered_studies:5,additional_qpu_seconds:0}));
+const final10 = I.final10Analysis;
+const final10Total = raw(I.final10Counts, 3, 1024, 5);
+const final10Counts = I.final10Counts.selected;
+const finalBins = [6, 7, 13, 19, 25, 26];
+const finalCount = sum(finalBins.map(y => final10Counts[y.toString(2).padStart(5, "0")] ?? 0));
+const finalRecovery = finalCount / 1024;
+const finalRadius = Math.sqrt(Math.log(2 / .05) / (2 * 1024));
+const finalInterval = [finalRecovery - finalRadius, finalRecovery + finalRadius];
+// The reduced counting state retains coherence between exponents of the same residue mod 5.
+const finalIdeal = Array.from({length: 32}, (_, y) => {
+ let probability = 0;
+ for (let residue = 0; residue < 5; residue++) {
+  let real = 0, imaginary = 0;
+  for (let exponent = residue; exponent < 32; exponent += 5) {
+   const angle = 2 * Math.PI * y * exponent / 32;
+   real += Math.cos(angle);
+   imaginary += Math.sin(angle);
+  }
+  probability += (real * real + imaginary * imaginary) / 32 ** 2;
+ }
+ return probability;
+});
+const finalTV = sum(finalIdeal.map((v, y) => Math.abs((final10Counts[y.toString(2).padStart(5, "0")] ?? 0) / 1024 - v))) / 2;
+eq(sum(finalBins.map(y => finalIdeal[y])), I.final10Cpu.idealRecovery, "final10 independent ideal recovery");
+eq(finalRecovery, final10.raw.selected.recovery, "final10 recovery");
+pair(finalInterval, final10.raw.selected.interval, "final10 interval");
+eq(finalTV, final10.raw.selected.tvToIdeal, "final10 total variation");
+eq((I.final10Counts.selected_readout_zero["00000"] ?? 0) / 1024, final10.descriptiveReadoutControls.selected_readout_zero, "final10 zero control");
+eq((I.final10Counts.selected_readout_one["11111"] ?? 0) / 1024, final10.descriptiveReadoutControls.selected_readout_one, "final10 one control");
+ck(final10.mode === "single" && I.final10Cpu.evaluatorOrder === 5 && I.final10Cpu.pairedGate === false
+   && finalCount === final10.raw.selected.accepted && finalCount === 210
+   && finalInterval[0] < .1875 && final10.feasibilityGate === false, "final10 registered negative");
+const finalExecution = I.final10Execution;
+ck(finalExecution.total_shots === final10Total && finalExecution.provider_fingerprints_verified
+   && finalExecution.actual_billed_qpu_seconds === 3 && finalExecution.balance_after_seconds === 63,
+   "final10 finalized receipt");
+ck(paper.includes("210 of 1,024") && paper.includes("[16.26%, 24.75%]") && paper.includes("0.62636"),
+   "final10 manuscript metrics");
+console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,
+ jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],registered_studies:5,
+ additional_qpu_seconds:finalExecution.actual_billed_qpu_seconds,
+ final10:{jobs:1,shots:final10Total,accepted:finalCount,feasibility_gate:final10.feasibilityGate},
+ campaign_including_final10:{jobs:T[0]+1,shots:T[1]+final10Total,billed_qpu_seconds:T[2]+finalExecution.actual_billed_qpu_seconds}}));
