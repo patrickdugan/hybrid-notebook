@@ -8,5 +8,10 @@ The prefix stores the normalized integer expectation (-1,0,1 for the supported i
 
 Run from this folder with Python 3.12 and Lean 4.35.0:
 ```sh
-python study.py --out /tmp/notebook-cache-01
+python verify_archive.py
+python study.py --out /tmp/notebook-cache-01 --replay
 ```
+
+## Completed result
+
+[Exact results and negative CPU timing](RESULTS.md) · [Receipt](receipt.json) · [Lean declarations](admission.lean) · [Original timings](timing.json) · [CI provenance](ci-receipt.json). All four members match the independently verified source artifact. Eleven direct equivalence aliases and 20,304 independent exact workload comparisons passed. The favorable access trace halves evaluations, but certified warm-cache timing loses to the strongest ordinary evaluator on all five traces. Keep this reference adapter opt-in.
