@@ -30,7 +30,16 @@ jobs:
               if isinstance(a,dict) and isinstance(b,dict):return a.keys()==b.keys() and all(eq(a[k],b[k]) for k in a)
               if isinstance(a,list) and isinstance(b,list):return len(a)==len(b) and all(eq(x,y) for x,y in zip(a,b))
               return a==b
-          assert eq(a,b),"receipt mismatch"
+          def differences(a,b,path="root"):
+              if eq(a,b):return []
+              if isinstance(a,dict) and isinstance(b,dict) and a.keys()==b.keys():
+                  return [d for k in a for d in differences(a[k],b[k],path+"."+k)]
+              if isinstance(a,list) and isinstance(b,list) and len(a)==len(b):
+                  return [d for i,(x,y) in enumerate(zip(a,b)) for d in differences(x,y,path+"["+str(i)+"]")]
+              return [(path,a,b)]
+          d=differences(a,b)
+          if d: print(json.dumps({"first_mismatches":d[:10],"mismatch_count":len(d)},default=str))
+          assert not d,"receipt mismatch"
           assert b["exact_controls"]["endpoint_checks"]==36
           assert len(b["split_predictions"])==22 and b["allocation"]["additional_qpu_seconds"]==0
           print(json.dumps({"receipt_replay":True,"endpoint_checks":36,"split_models":22,"historical_models":6,"additional_qpu_seconds":0}))

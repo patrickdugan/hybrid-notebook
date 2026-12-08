@@ -74,7 +74,7 @@ function study(latest,prior){
    const predictions=Object.fromEntries(families.map(f=>[f,transferAt(c,s,f)]));
    let largest=0,pair=null;
    for(let i=0;i<families.length;i++)for(let j=i+1;j<families.length;j++){
-      const d=mag(delta(predictions[families[i]],predictions[families[j]]));if(d>largest){largest=d;pair=[families[i],families[j]]}
+      const d=mag(delta(predictions[families[i]],predictions[families[j]]));if(d>largest+1e-12){largest=d;pair=[families[i],families[j]]}
    }
    trajectories.push({fit:k,normalized_exposure:s,predictions,max_vector_separation:largest,max_pair:pair});
  }
