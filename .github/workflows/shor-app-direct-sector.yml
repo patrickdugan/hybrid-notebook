@@ -1,0 +1,43 @@
+name: Shor direct acceptance and invariant sector audit
+on:
+  pull_request:
+    paths:
+      - 'paper/finite_order_finding/application_benchmarks/direct_acceptance/**'
+      - '.github/workflows/shor-app-direct-sector.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  exact-offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 qiskit==2.6.2
+      - name: Replay direct acceptance and finite sector
+        working-directory: paper/finite_order_finding/application_benchmarks/direct_acceptance
+        run: |
+          python direct.py --out /tmp/direct-acceptance.json
+          python verify.py --fresh /tmp/direct-acceptance.json
+      - name: Historical offline native compilation
+        working-directory: paper/finite_order_finding/application_benchmarks/direct_acceptance
+        run: |
+          python native.py --out /tmp/direct-native.json
+          python verify.py --native /tmp/direct-native.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shor-direct-sector-offline
+          path: |
+            /tmp/direct-acceptance.json
+            /tmp/direct-native.json
+          if-no-files-found: warn
