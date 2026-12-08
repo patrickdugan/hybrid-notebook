@@ -1,0 +1,71 @@
+{
+  "schema": "toy-ec-native01-v1",
+  "scope": "fixed synthetic seven-point F5 group only; native CPU compilation and ideal branch replay; no QPU request",
+  "pilot": {
+    "commit": "47c7dd9e45c86dc2266dbd7448e9a88704303419",
+    "blob": "5b82676038987b466247a950096b18b48fa8bbcf"
+  },
+  "curve": {
+    "p": 5,
+    "a": 2,
+    "b": 1,
+    "order": 7,
+    "phaseBits": 5,
+    "syntheticScalars": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "arms": [
+    "two_register",
+    "sequential_coherent",
+    "recycled_control",
+    "recycled_reset_work"
+  ],
+  "synthesis": [
+    "dense_controlled",
+    "reversible_weighted"
+  ],
+  "basis": [
+    "rz",
+    "sx",
+    "x",
+    "cz"
+  ],
+  "topology": "bidirectional path on exactly the declared width; no external ancillas",
+  "widths": {
+    "two_register": 13,
+    "sequential_coherent": 8,
+    "recycled_control": 4,
+    "recycled_reset_work": 4
+  },
+  "seeds": [
+    431220,
+    431221,
+    431222
+  ],
+  "optimizationLevel": 3,
+  "oracleWeights": {
+    "x": 1,
+    "cx": 6,
+    "ccx": 14
+  },
+  "selection": "min total CZ then worst-case unitary/control-flow depth then seed then synthesis name, independently per arm; both syntheses checked before selecting; gates in conditional blocks charged conservatively",
+  "tolerance": {
+    "oracleMatrix": 1e-10,
+    "distributionTV": 1e-9
+  },
+  "nativeScreen": {
+    "maxCZ": 500,
+    "maxConservativeDepth": 2500,
+    "scope": "CPU resource screen only; prior experimental heuristic, not a fidelity or live timing guarantee"
+  },
+  "qiskit": "2.6.2",
+  "numpy": "2.3.5",
+  "hardwareAuthorized": false,
+  "qpuSeconds": 0
+}
