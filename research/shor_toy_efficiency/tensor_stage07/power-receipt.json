@@ -1,0 +1,217 @@
+{
+  "analyzer_controls": 3,
+  "gym": {
+    "contrast_radius": 0.09251294920629989,
+    "exact_hidden_witness_negative_controls": 16,
+    "parameters": [
+      "prefix_bit_error",
+      "target_base",
+      "target_preparation_dependence",
+      "target_dynamic_difference",
+      "witness_base",
+      "shared_exposure",
+      "dynamic_extra_exposure"
+    ],
+    "rank_with_witness": 7,
+    "rank_without_witness": 4,
+    "scenarios": {
+      "combined": {
+        "dynamic_loss_detection": 1,
+        "interpretable_any_loss": 1,
+        "parameter_mae": [
+          0.0008591328125000001,
+          0.004610444104932519,
+          0.006523996806042578,
+          0.00665854093901994,
+          0.003037984375000009,
+          0.009631578124999998,
+          0.014299484374999994
+        ],
+        "parameters": [
+          0.02,
+          0.97,
+          0.05,
+          0.03,
+          0.97,
+          0.12,
+          0.06
+        ],
+        "quality_pass": 1,
+        "static_loss_detection": 0.9876
+      },
+      "dynamic_extra_0p15": {
+        "dynamic_loss_detection": 1,
+        "interpretable_any_loss": 1,
+        "parameter_mae": [
+          0.00075316015625,
+          0.00374757544073462,
+          0.004448738177278374,
+          0.004448760883202903,
+          0.003041117187500006,
+          0.005245507812500004,
+          0.011073828125000006
+        ],
+        "parameters": [
+          0.015,
+          0.97,
+          0,
+          0,
+          0.97,
+          0,
+          0.15
+        ],
+        "quality_pass": 1,
+        "static_loss_detection": 0
+      },
+      "matched_null": {
+        "dynamic_loss_detection": 0,
+        "interpretable_any_loss": 0,
+        "parameter_mae": [
+          0.0007639560546875,
+          0.0037717837485950747,
+          0.004290383628812111,
+          0.004364800061248159,
+          0.003037046874999995,
+          0.005353125000000004,
+          0.005971875000000035
+        ],
+        "parameters": [
+          0.015,
+          0.97,
+          0,
+          0,
+          0.97,
+          0,
+          0
+        ],
+        "quality_pass": 1,
+        "static_loss_detection": 0
+      },
+      "prefix_only": {
+        "dynamic_loss_detection": 0,
+        "interpretable_any_loss": 0,
+        "parameter_mae": [
+          0.0011630322265625001,
+          0.003866984544710736,
+          0.004569948419396804,
+          0.004505358995723958,
+          0.0030804140624999987,
+          0.005105273437500002,
+          0.0060144531250000246
+        ],
+        "parameters": [
+          0.035,
+          0.97,
+          0,
+          0,
+          0.97,
+          0,
+          0
+        ],
+        "quality_pass": 0.94,
+        "static_loss_detection": 0
+      },
+      "reset_dependence_only": {
+        "dynamic_loss_detection": 0,
+        "interpretable_any_loss": 0,
+        "parameter_mae": [
+          0.0007690449218749999,
+          0.004694296940336272,
+          0.0068353966524326605,
+          0.007021486703245236,
+          0.0029865156250000117,
+          0.00509570312500001,
+          0.0060085937500000295
+        ],
+        "parameters": [
+          0.015,
+          0.97,
+          0.1,
+          0,
+          0.97,
+          0,
+          0
+        ],
+        "quality_pass": 1,
+        "static_loss_detection": 0
+      },
+      "shared_exposure_0p10": {
+        "dynamic_loss_detection": 0.7528,
+        "interpretable_any_loss": 0.9444,
+        "parameter_mae": [
+          0.0007539755859375001,
+          0.003790924536371643,
+          0.004318659681370816,
+          0.004424298056877973,
+          0.0030645234375000145,
+          0.008931445312500001,
+          0.01226406250000001
+        ],
+        "parameters": [
+          0.015,
+          0.97,
+          0,
+          0,
+          0.97,
+          0.1,
+          0
+        ],
+        "quality_pass": 1,
+        "static_loss_detection": 0.7324
+      },
+      "shared_exposure_0p15": {
+        "dynamic_loss_detection": 1,
+        "interpretable_any_loss": 1,
+        "parameter_mae": [
+          0.0007792851562499999,
+          0.003907008829185834,
+          0.004473193050933822,
+          0.004497935246651009,
+          0.003075406250000013,
+          0.010589999999999992,
+          0.01421953125
+        ],
+        "parameters": [
+          0.015,
+          0.97,
+          0,
+          0,
+          0.97,
+          0.15,
+          0
+        ],
+        "quality_pass": 1,
+        "static_loss_detection": 1
+      },
+      "target_conditional_only": {
+        "dynamic_loss_detection": 0,
+        "interpretable_any_loss": 0,
+        "parameter_mae": [
+          0.00075419921875,
+          0.004644796828787699,
+          0.007082835022308745,
+          0.006813743148792642,
+          0.0031090390625000083,
+          0.005325585937500011,
+          0.0060558593750000295
+        ],
+        "parameters": [
+          0.015,
+          0.97,
+          0,
+          0.1,
+          0.97,
+          0,
+          0
+        ],
+        "quality_pass": 1,
+        "static_loss_detection": 0
+      }
+    },
+    "scope": "restricted synthetic joint distributions, no hardware noise fit; 8 illustrative scenarios, no prospective physical mechanism attribution",
+    "seed": 431271,
+    "total_trials": 20000,
+    "trials_per_scenario": 2500
+  },
+  "status": "passed"
+}

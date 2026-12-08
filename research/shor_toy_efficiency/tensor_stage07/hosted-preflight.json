@@ -1,0 +1,54 @@
+{
+  "tested_commit": "c4923afb8a2307d13c1afddbf27179b9d03f403f",
+  "workflow_run": 47950151981,
+  "artifact": {
+    "id": 16118865657,
+    "name": "tg-shor07-frozen-cpu",
+    "bytes": 10147,
+    "sha256": "7518ba1aac368459e7d93119e8cdaf9c02e7036013498b0c39563a57834b7853",
+    "expires_at": "2027-03-08T00:03:09Z"
+  },
+  "files": {
+    "registry.json": {
+      "bytes": 146560,
+      "sha256": "4726ac0713eb6d1688ac7527f7fff1584f95be18b0da742e0181eb6bc83abac7"
+    },
+    "power.json": {
+      "bytes": 5399,
+      "sha256": "29ecdd44d666d7553f5f655bd9f772bd2ad522469a0526bde97405d606ea0c1d"
+    },
+    "summary.json": {
+      "bytes": 14080,
+      "sha256": "64f030332c6f7c3b694cd72f840b971f6169b45ca76f70af6afed291de211d62"
+    },
+    "job1.qpy": {
+      "bytes": 36580,
+      "sha256": "9f0a3b65b1d482ba4fa4eafa85dbfcb26b7dd1900a4a5e203a05cd4de7e0d22e"
+    }
+  },
+  "cpu_workflows": [
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 47950151876,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "TG-SHOR-07 spectator exposure CPU preflight",
+      "id": 47950151981,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "verification": {
+    "download_sha256": true,
+    "zip_crc": true,
+    "member_hashes": 4,
+    "native_fingerprints": 16,
+    "barrier_aware_fingerprints": 16
+  },
+  "hardware_authorized": false,
+  "last_reported_balance_seconds": 73,
+  "previous_reserve_seconds": 74,
+  "qpu_seconds_spent": 0
+}
