@@ -266,3 +266,33 @@ jobs:
       - name: Time exact separator block policies on hosted CPU
         run: |
           node --expose-gc paper/strategy9/ix69_separator_blocks/timing.js
+
+  ix71:
+    name: IX-71 native symplectic coordinates
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay IX-70 and IX-71 deterministic receipts
+        run: |
+          p=paper/strategy9/ix70_direct_quotient
+          node "$p/study.js" > /tmp/ix70.json
+          cmp /tmp/ix70.json "$p/receipt.json"
+          node "$p/fallback.js" > /tmp/ix70-fallback.json
+          cmp /tmp/ix70-fallback.json "$p/fallback.json"
+          p=paper/strategy9/ix71_native_symplectic
+          node "$p/study.js" > /tmp/ix71.json
+          cmp /tmp/ix71.json "$p/receipt.json"
+      - name: Matched CPU timing
+        run: |
+          node --expose-gc paper/strategy9/ix71_native_symplectic/timing.js > /tmp/ix71-timing.json
+          node -e 'const j=require("/tmp/ix71-timing.json"); console.log(j.cpu,j.node); for(const r of j.rows)console.log(r.id,r.name,r.median)'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ix71-hosted-timing
+          path: /tmp/ix71-timing.json
