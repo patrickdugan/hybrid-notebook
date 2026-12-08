@@ -1,0 +1,49 @@
+{
+  "scope": "Logical candidate plan only; no live compilation, provider scheduling, charge estimate, or authorization. Do not submit this JSON or synthetic phase estimates to a device.",
+  "archived_balance_seconds": 66,
+  "reserve_seconds": 64,
+  "live_balance_verified": false,
+  "hardware_ready": false,
+  "common_gate": ["Verify live account allocation and reserve", "Compile and verify exact logical/native probabilities and all recursive operations", "Confirm native mappings and actual physical active wires", "Verify schedule gap and operation ordering for every arm; reject if provider timing unavailable or unmatched", "Establish conservative complete job charge bound including all reset, measurement, conditional, initialization, repetition-delay and provider overhead", "Obtain explicit authorization of the new frozen job cap and reserve before submission", "Use one guarded submission per job, no automatic retry", "Archive raw all-shot counts, calibration, provider input fingerprints, scheduler data and finalized billing"],
+  "APP02": {
+    "status": "logical templates and synthetic holdout complete; native/scheduler/hardware blocked",
+    "logical_templates": 48,
+    "windows": 2,
+    "full_pubs": 96,
+    "target_gap_ticks": [0,1024,1536,2048],
+    "historical_dt_seconds": 4e-9,
+    "gap_tolerance_ticks": 6,
+    "commands": [0,3],
+    "axes": ["X","Y"],
+    "contexts": ["idle","static","dynamic"],
+    "candidate_sites": [123,136,143],
+    "full_planning_shots_per_pub": 4096,
+    "full_planning_total_shots": 393216,
+    "first_contrast": {"contexts":["idle","dynamic"],"ticks":[0,1024,2048],"commands":[0,3],"axes":["X","Y"],"pubs_per_window":24,"shots_per_pub":1024,"shots_per_window":24576,"purpose":"smaller initial duration/context contrast; cannot establish all five response families or identify microscopic noise; full held-out model stage also needs 1536 ticks and static context"},
+    "actual_schedule_gate": "Measured end-of-first to start-of-second witness SX gap within 6 ticks of registered gap on every PUB; early prep precedes exposure context, late prep follows it; confirm idle has no intervening measurement/reset, static and dynamic have the registered operations and dynamic single-bit conditions. Historical nominal padding is only a starting template. Verify current dt and alignment."
+  },
+  "APP03": {
+    "status": "logical boundary-witness circuit audit and hypothetical channels complete; actual retained-work mapping/context and native scheduler unverified",
+    "candidate_work_sites": [136,123,143],
+    "candidate_count_sites": [142,144],
+    "work_pairs": [[1,2],[1,4],[2,4]],
+    "train": {"arms":["uncorrected"],"commands":[0,3],"axes":["X","Y"],"pubs":12,"shots_per_pub":2048,"shots":24576},
+    "holdout": {"arms":["idle","uncorrected","corrected","sham"],"commands":[0,3],"axes":["X","Y"],"pubs":48,"shots_per_pub":2048,"shots":98304},
+    "total_shots":122880,
+    "calibration": "Fit phi2 and phi4 relative to work |1> from training pair XY means, use the third pair as phase-closure check. No archived spectator phase or simulated parameter may be used as a physical correction.",
+    "candidate_gate": {"family":18,"alpha":0.05,"per_pair_pooled_shots":4096,"all_six_X_contrast_lower_bounds_gt":0,"max_corrected_leakage_upper_le":0.05,"absolute_training_phase_closure_rad_le":0.15,"all_shots_denominator":true,"closure_is_point_diagnostic":true},
+    "scope_warning":"The logical witness has deterministic counting prefixes and exercises measurement/reset and feedforward boundary context. It omits preceding controlled multiplication on the prepared witness; it is not the actual application channel. Require actual timing/context checks, no transfer claim from a finite pair witness alone."
+  },
+  "APP04": {
+    "status": "exact two-block simulation, independent logical branch audit, conditional four-arm power complete; no device rescue",
+    "modulus":7,"base":2,"counting_bits":4,"accepted_bins":[5,6,10,11],
+    "arms":["coherent","uncorrected","corrected","sham"],
+    "feedback_controls":["feedback0","feedback1"],
+    "windows":2,"algorithm_shots_per_arm_per_window":4096,"algorithm_shots_per_arm_total":8192,"algorithm_shots_total":32768,"feedback_shots_per_control_per_window":1024,"feedback_shots_total":4096,"candidate_total_shots":36864,
+    "registered_family":7,"alpha":0.05,"coherent_lower_gt":0.25,"corrected_lower_gt":0.25,"corrected_minus_coherent_lower_ge":-0.075,"corrected_minus_uncorrected_lower_gt":0,"corrected_minus_sham_lower_gt":0,"active_site_reduction_min":0.15,"min_feedback_control_point_success":0.9,
+    "window_order_seed":260704,"per_window_arm_order":[["coherent","uncorrected","corrected","sham","feedback0","feedback1"],["sham","corrected","uncorrected","coherent","feedback1","feedback0"]],
+    "precondition":"APP03 must pass a real independently acquired retained-work confirmation, correction parameters frozen from its training data, then new actual schedule/charge/authorization gate. Shot roster is a conditional proposal, not a power guarantee or estimate of billed seconds. No automatic escalation."
+  },
+  "APP05": {"status":"complete finite logical gate and clean-scratch checks; no native device compilation", "toy_moduli":[7,15,21],"counting_resolutions":[16,32,64],"native_gate_or_wall_claim":false},
+  "APP06": {"status":"matched classical in-process cache replay completed; matched qTPU and hardware integration blocked", "qtpu_repo":"https://github.com/TUM-DSE/qtpu", "qtpu_paper":"https://www.usenix.org/conference/osdi26/presentation/tornow", "local_dependencies":"qiskit, qiskit_ibm_runtime, qtpu absent; GitHub DNS checkout failed; no IBM token configured", "no_cross_paper_ranking":true}
+}
