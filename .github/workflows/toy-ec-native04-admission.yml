@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'research/toy_ec_notebook/native04/prepare_review.py'
+      - 'research/toy_ec_notebook/native04/run_fez.py'
+      - 'research/toy_ec_notebook/native04/hardware_execution/**'
       - 'research/toy_ec_notebook/native04/LIVE_REVIEW.md'
       - '.github/workflows/toy-ec-native04-admission.yml'
   workflow_dispatch:
@@ -35,6 +37,18 @@ jobs:
           set -euo pipefail
           python research/toy_ec_notebook/native04/prepare_review.py --archive /tmp/native04-original.zip --out /tmp/native04-review
           sha256sum /tmp/native04-review/admission.json
+      - name: Replay guarded transport self-test and registered result offline
+        run: |
+          set -euo pipefail
+          p=research/toy_ec_notebook/native04
+          python "$p/run_fez.py" selftest
+          python "$p/analyze.py" selftest
+          python -m zipfile -e /tmp/native04-original.zip /tmp/native04-original
+          python "$p/analyze.py" analyze --bundle /tmp/native04-original \
+            --counts "$p/hardware_execution/counts.json" \
+            --execution "$p/hardware_execution/execution.json" \
+            --out /tmp/native04-analysis.json
+          diff -u "$p/hardware_execution/analysis.json" /tmp/native04-analysis.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -1,5 +1,7 @@
 # NATIVE04 — prospective matched retained-work test
 
+The [Fez result and archived receipts](hardware_execution/README.md) record a failed primary gate and two passing feedback controls.
+
 Fixed seven-point synthetic curve only. One proposed hardware test of state retention; no practical cryptography, external inputs or scalable arithmetic. The previous Shor manuscript and all historical failures remain unchanged. The retained and reset arms use the already verified four-wire, four-bit, star-control circuit family, with all six synthetic public cases. The two arms are standard semiclassical phase estimation and a deliberately invalid coherence-breaking sham. The sham cannot establish advantage over an optimized alternative.
 
 ## Frozen statistics and roster

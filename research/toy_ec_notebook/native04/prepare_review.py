@@ -119,7 +119,7 @@ def map_signature(s,sites,width):
                 for op in seq]
     return {**s,"width":width,"ops":mapped(s["ops"])}
 
-def embed(circuits,receipt,backend,sites):
+def embed(circuits,receipt,backend,sites,*,qpy_output=None):
     out=[]
     for c,row in zip(circuits,receipt["registry"],strict=True):
         # Compose remaps control-flow blocks and their classical conditions.
@@ -132,9 +132,11 @@ def embed(circuits,receipt,backend,sites):
     stream=BytesIO();qpy.dump(out,stream);raw=stream.getvalue()
     restored=qpy.load(BytesIO(raw))
     ck(len(restored)==14 and all(signature(a)==signature(b) for a,b in zip(out,restored,strict=True)),"physical QPY round trip")
+    if qpy_output is not None:
+        qpy_output.write_bytes(raw)
     return restored,digest(raw)
 
-def local_wire(circuits,backend,rep):
+def prepare_wire(circuits,backend,rep,*,tags=None):
     # No Runtime service, authenticated session, or actual POST.
     from qiskit_ibm_runtime import Executor
     from qiskit_ibm_runtime.api.rest.runtime import Runtime
@@ -149,6 +151,8 @@ def local_wire(circuits,backend,rep):
     opts.twirling.enable_gates=False
     opts.twirling.enable_measure=False
     opts.dynamical_decoupling.enable=False
+    if tags:
+        opts.environment.job_tags=tags
     program,execution=prepare(circuits,opts,shots=SHOTS,backend=backend)
     program._semantic_role="sampler_v2"
     converter=QUANTUM_PROGRAM_PARAMS_CONVERTERS[Executor._SCHEMA_VERSION]
@@ -162,6 +166,13 @@ def local_wire(circuits,backend,rep):
     envelope=json.loads(raw)
     ck(envelope["backend"]==backend.name and envelope["cost"]==CAP,"mock envelope cap/backend")
     params=envelope["params"]
+    verify_runtime_params(params,circuits,rep)
+    return program,execution,raw
+
+
+def verify_runtime_params(params,circuits,rep):
+    from qiskit_ibm_runtime.quantum_program.params_converters import QUANTUM_PROGRAM_PARAMS_CONVERTERS
+
     ck(params["options"]["scheduler_timing"] is True and params["options"]["init_qubits"] is True and params["options"]["rep_delay"]==rep,"wire options")
     ck(all(x["item_type"]=="circuit" for x in params["quantum_program"]["items"]),"unexpected samplex/extra items")
     converter=QUANTUM_PROGRAM_PARAMS_CONVERTERS[params["schema_version"]]
@@ -169,7 +180,12 @@ def local_wire(circuits,backend,rep):
     ck(decoded.shots==SHOTS and len(decoded.items)==14,"wire shot contract")
     for item,c in zip(decoded.items,circuits,strict=True):
         ck(signature(item.circuit)==signature(c),"wire signature "+c.name)
-    return {"mockWireSha256":digest(raw),"wirePubOrder":NAMES,"wireShotsPerPub":decoded.shots,
+    return {c.name:fingerprint(item.circuit) for item,c in zip(decoded.items,circuits,strict=True)}
+
+
+def local_wire(circuits,backend,rep):
+    _,_,raw=prepare_wire(circuits,backend,rep)
+    return {"mockWireSha256":digest(raw),"wirePubOrder":NAMES,"wireShotsPerPub":SHOTS,
             "wireSignaturesVerified":14,"mockTransportCalls":1,"actualSubmissionCalls":0,
             "schedulerTimingRequested":True,"twirling":False,"dd":False,"initialization":True}
 
