@@ -8,7 +8,9 @@
 | TG-SHOR-05 | 1 | 32768 | 11 | Both aggregate contrasts unresolved |
 | TG-SHOR-07 | 1 | 8192 | 4 | Both X exposure losses resolved |
 | TG-SHOR-08 | 1 | 4096 | 3 | Both transverse responses resolved; norm loss unresolved |
-| **Total** | **7** | **65536** | **32** | Selected campaign only |
+| SHOR-FINAL10 | 1 | 3072 | 3 | Ten-wire feasibility fails |
+| FINAL10 confirmation | 1 | 6144 | 4 | Residual period-five confirmation fails |
+| **Total** | **9** | **74752** | **39** | Complete campaign |
 
 ### Table 2. Finite structural synthesis comparison
 
@@ -38,4 +40,13 @@
 | TG08 | Dynamic transverse | -0.6561 | [-0.8814, -0.3342] | Resolved |
 | TG08 | Static late minus early norm | 0.2466 | [-0.1099, 0.4678] | Unresolved |
 | TG08 | Dynamic late minus early norm | 0.1998 | [-0.1591, 0.4353] | Unresolved |
+### Table 5. Ten-wire order-finding follow-up and independent confirmation
+
+| Run | Accepted / selected shots | Recovery | 95% interval | TV to ideal | Registered result |
+|---|---:|---:|---|---:|---|
+| Feasibility | 210 / 1024 | 20.51% | [16.26%, 24.75%] | 0.62636 | Feasibility fails |
+| Confirmation | 746 / 4096 | 18.21% | [16.09%, 20.33%] | 0.67421 | Period replication fails |
+
+The confirmation recovery interval is a secondary descriptive quantity; its primary decision uses the full-scan statistic. Both runs use the same physical circuit and a uniform acceptance reference of 18.75%.
+
 <!-- END EVIDENCE TABLES -->

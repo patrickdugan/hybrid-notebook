@@ -83,7 +83,7 @@ const totals=[
  ["TG-SHOR-08",1,raw(I.d8Counts,16,256),I.d8.execution.actual_billed_qpu_seconds,"Both transverse responses resolved; norm loss unresolved"]
 ];
 for(const r of totals)row(r);
-const T=[1,2,3].map(k=>sum(totals.map(r=>r[k])));ck(T.join(",")==="7,65536,32","campaign totals");row(["**Total**",...T.map(x=>"**"+x+"**"),"Selected campaign only"]);
+const T=[1,2,3].map(k=>sum(totals.map(r=>r[k])));ck(T.join(",")==="7,65536,32","campaign totals");
 ck(I.t1.exact_cosine_interface["16"].exact_rational_rank===9&&I.t1.exact_cosine_interface["64"].exact_rational_rank===30&&I.t1.direct_DFT_checks===2400,"finite rank receipts");
 ck(I.t2.case_count===390&&I.t2.probability_checks===149760&&I.t2.max_total_variation<5.54e-13,"finite distribution receipt");
 ck(I.t3.tpu_measured===false&&I.t3.rows.filter(x=>x.batch===2048&&x.dtype==="bfloat16").every(x=>x.reduction_ns>x.numpy_best_ns),"CPU timing negative");
@@ -172,6 +172,26 @@ eq(confirmation.readout_controls.one, I.periodConfirmPubs.selected_readout_one["
 ck(confirmationExecution.shots_total === confirmationTotal && confirmationExecution.provider_fingerprints_verified
    && confirmationExecution.actual_billed_qpu_seconds === 4 && confirmationExecution.remaining_after_seconds === 59
    && paper.includes("0.6453") && paper.includes("74,752"), "confirmation accounting and manuscript");
+const finalCampaign=[T[0]+2,T[1]+final10Total+confirmationTotal,T[2]+finalExecution.actual_billed_qpu_seconds+confirmationExecution.actual_billed_qpu_seconds];
+ck(finalCampaign.join(",")==="9,74752,39","closed campaign totals");
+row(["SHOR-FINAL10",1,final10Total,finalExecution.actual_billed_qpu_seconds,"Ten-wire feasibility fails"]);
+row(["FINAL10 confirmation",1,confirmationTotal,confirmationExecution.actual_billed_qpu_seconds,"Residual period-five confirmation fails"]);
+row(["**Total**",...finalCampaign.map(x=>"**"+x+"**"),"Complete campaign"]);
+const freshCount=sum(finalBins.map(y=>freshSelected[y.toString(2).padStart(5,"0")]??0));
+const freshRadius=Math.sqrt(Math.log(40)/(2*4096));
+const freshInterval=[freshRecovery-freshRadius,freshRecovery+freshRadius];
+pair(freshInterval,confirmation.new_recovery.interval,"fresh interval");
+ck(freshCount===746&&confirmation.new_recovery.accepted===freshCount,"fresh accepted");
+row(["Feasibility",finalCount+" / 1024",p(finalRecovery),ci(finalInterval,p),finalTV.toFixed(5),"Feasibility fails"]);
+row(["Confirmation",freshCount+" / 4096",p(freshRecovery),ci(freshInterval,p),confirmation.new_recovery.tv_to_ideal.toFixed(5),"Period replication fails"]);
+ck(primary.target_lr===0&&confirmation.uniform_sensitivity.target_rank===15&&confirmation.uniform_sensitivity.rankings[0].period===8,"secondary period diagnostic");
+eq(confirmation.uniform_sensitivity.scan_tail,(confirmation.uniform_sensitivity.scan_hits+1)/8193,"secondary full scan");
+const abstract=paper.split("## Abstract\n")[1].split("## 1. Introduction")[0];
+ck(abstract.includes("74,752 shots and 39 billed QPU seconds")&&abstract.includes("failed to replicate"),"abstract covers complete campaign");
+ck(I.final10Intent.reserve_seconds===60&&I.final10Intent.requested_limit_seconds===6,"feasibility authorization receipt");
+ck(I.confirmIntent.protected_reserve_seconds===null&&I.confirmIntent.timing_override===true&&I.confirmIntent.requested_limit_seconds===7,"confirmation authorization receipt");
+ck(I.confirmProtocol.statistics.draws===8192&&I.confirmProtocol.statistics.minNonzeroShots===3072&&I.confirmProtocol.statistics.noPooling&&I.confirmProtocol.payload.wirePubs.length===6,"confirmation protocol");
+ck(I.periodDiscovery.cases.find(x=>x.mode==="nonzero_bit").target_rank===1,"discovery receipt");
 console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,
  jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],registered_studies:5,
  additional_qpu_seconds:finalExecution.actual_billed_qpu_seconds+confirmationExecution.actual_billed_qpu_seconds,
