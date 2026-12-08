@@ -1,0 +1,613 @@
+{
+  "allocation_sufficient": false,
+  "backend": "ibm_fez",
+  "calibration_timestamp": "2026-12-08T16:59:38+08:00",
+  "checked_at_utc": "2026-12-08T09:42:50.159402+00:00",
+  "conservative_provider_bound_established": false,
+  "default_rep_delay_s": 0.00025,
+  "exact_live_isa_and_fault_checks_passed": true,
+  "execution_authorized": false,
+  "frozen_path": [
+    105,
+    117,
+    125,
+    124,
+    123,
+    136,
+    143,
+    144,
+    145,
+    146
+  ],
+  "init_reset_model_s": 1.684e-06,
+  "one_subjob_model_s": 4.650399999999999,
+  "plan": "open",
+  "probe_jobs": 0,
+  "proposed_cap_s": 7,
+  "protected_reserve_s": 60,
+  "pub_timing": [
+    {
+      "cost_component_s": 1.4336,
+      "name": "selected",
+      "serial_gate_and_readout_s": 5.066e-05,
+      "shots": 4096
+    },
+    {
+      "cost_component_s": 0.3584,
+      "name": "selected_readout_zero",
+      "serial_gate_and_readout_s": 8.3e-06,
+      "shots": 1024
+    },
+    {
+      "cost_component_s": 0.3584,
+      "name": "selected_readout_one",
+      "serial_gate_and_readout_s": 8.42e-06,
+      "shots": 1024
+    }
+  ],
+  "qiskit": "2.6.2",
+  "qpu_spend_seconds": 0,
+  "readout_map": [
+    146,
+    145,
+    136,
+    144,
+    143
+  ],
+  "remaining_if_proposed_cap_billed_s": 56,
+  "required_remaining_s": 67,
+  "runtime": "0.52.0",
+  "selected_calibration": [
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.002841506302508928,
+      "instruction": "cz",
+      "operands": [
+        105,
+        117
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.002841506302508928,
+      "instruction": "cz",
+      "operands": [
+        117,
+        105
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0013964266910258816,
+      "instruction": "cz",
+      "operands": [
+        117,
+        125
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.002415065995714477,
+      "instruction": "cz",
+      "operands": [
+        123,
+        124
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0021145363265777095,
+      "instruction": "cz",
+      "operands": [
+        123,
+        136
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.002415065995714477,
+      "instruction": "cz",
+      "operands": [
+        124,
+        123
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0015166191002315699,
+      "instruction": "cz",
+      "operands": [
+        124,
+        125
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0013964266910258816,
+      "instruction": "cz",
+      "operands": [
+        125,
+        117
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0015166191002315699,
+      "instruction": "cz",
+      "operands": [
+        125,
+        124
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0021145363265777095,
+      "instruction": "cz",
+      "operands": [
+        136,
+        123
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0017157689321358749,
+      "instruction": "cz",
+      "operands": [
+        136,
+        143
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0017157689321358749,
+      "instruction": "cz",
+      "operands": [
+        143,
+        136
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0018915515893453971,
+      "instruction": "cz",
+      "operands": [
+        143,
+        144
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0018915515893453971,
+      "instruction": "cz",
+      "operands": [
+        144,
+        143
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0014470474958203638,
+      "instruction": "cz",
+      "operands": [
+        144,
+        145
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0014470474958203638,
+      "instruction": "cz",
+      "operands": [
+        145,
+        144
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0019190283718267531,
+      "instruction": "cz",
+      "operands": [
+        145,
+        146
+      ]
+    },
+    {
+      "duration_s": 6.8e-08,
+      "error": 0.0019190283718267531,
+      "instruction": "cz",
+      "operands": [
+        146,
+        145
+      ]
+    },
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.011474609375,
+      "instruction": "measure",
+      "operands": [
+        136
+      ]
+    },
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.004638671875,
+      "instruction": "measure",
+      "operands": [
+        143
+      ]
+    },
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.0035400390625,
+      "instruction": "measure",
+      "operands": [
+        144
+      ]
+    },
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.0166015625,
+      "instruction": "measure",
+      "operands": [
+        145
+      ]
+    },
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.0084228515625,
+      "instruction": "measure",
+      "operands": [
+        146
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        105
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        117
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        123
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        124
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        125
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        136
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        143
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        144
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        145
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        146
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        105
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        117
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        123
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        124
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        125
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        136
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        143
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        144
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        145
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        146
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00039381823162504596,
+      "instruction": "sx",
+      "operands": [
+        105
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0002258284849641574,
+      "instruction": "sx",
+      "operands": [
+        117
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0003115967574511964,
+      "instruction": "sx",
+      "operands": [
+        123
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0002460928508786178,
+      "instruction": "sx",
+      "operands": [
+        124
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0002486175433934486,
+      "instruction": "sx",
+      "operands": [
+        125
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00021465120820454267,
+      "instruction": "sx",
+      "operands": [
+        136
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00021782270359857735,
+      "instruction": "sx",
+      "operands": [
+        143
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0002909923003883735,
+      "instruction": "sx",
+      "operands": [
+        144
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00015345929470187198,
+      "instruction": "sx",
+      "operands": [
+        145
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00022307516785863765,
+      "instruction": "sx",
+      "operands": [
+        146
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0003115967574511964,
+      "instruction": "x",
+      "operands": [
+        123
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0002460928508786178,
+      "instruction": "x",
+      "operands": [
+        124
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0002486175433934486,
+      "instruction": "x",
+      "operands": [
+        125
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00021465120820454267,
+      "instruction": "x",
+      "operands": [
+        136
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00021782270359857735,
+      "instruction": "x",
+      "operands": [
+        143
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0002909923003883735,
+      "instruction": "x",
+      "operands": [
+        144
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00015345929470187198,
+      "instruction": "x",
+      "operands": [
+        145
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00022307516785863765,
+      "instruction": "x",
+      "operands": [
+        146
+      ]
+    }
+  ],
+  "submission_attempts": 0,
+  "two_subjob_model_s": 6.650399999999999,
+  "usage_seconds": {
+    "usage_consumed_seconds": 537,
+    "usage_limit_seconds": 600,
+    "usage_remaining_seconds": 63
+  },
+  "verified_payload": {
+    "original_zip_sha256": "4c777f1b3a69c8593c86710768a32a6cdfcce40d3b84b085e3c4c963df4fc11f",
+    "physical_qpy_sha256": "55b498da42198d2f05e2fce4a171215fa12120b56e4ecf4a0c6e7becff0c0276",
+    "provider_calls": 0,
+    "shots_per_pub": {
+      "selected": 4096,
+      "selected_readout_one": 1024,
+      "selected_readout_zero": 1024
+    },
+    "total_shots": 6144
+  },
+  "wire_contract": {
+    "client_sampler_error": "'All pubs must have the same number of shots. Found: {4096, 1024}'",
+    "execution_envelope_sha256": null,
+    "executor_circuit_item_fields": [
+      "chunk_size",
+      "circuit_arguments",
+      "item_type",
+      "shape"
+    ],
+    "executor_program_fields": [
+      "circuits",
+      "items",
+      "meas_level",
+      "passthrough_data",
+      "semantic_role",
+      "shots"
+    ],
+    "executor_schema_version": "v2.0",
+    "frozen_wire_contract_supported": false,
+    "rejected_before_serialization": true,
+    "requested_shots_per_pub": {
+      "selected": 4096,
+      "selected_readout_one": 1024,
+      "selected_readout_zero": 1024
+    },
+    "server_sampler_error": "Specifying different 'shots' across pubs is not supported. Submit one job for each desired shot count instead. To reduce overhead, Consider submitting these jobs inside a Batch execution mode."
+  }
+}
