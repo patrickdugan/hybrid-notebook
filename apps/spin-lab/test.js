@@ -14,12 +14,13 @@ function run(){
  const r=L.run({n:8}),rr=L.sweep(r.candidates,[375,875],8,r.bonds.length);
  ok(r.summary.states===50&&r.summary.observablesPerState===58&&r.summary.exactExpectations===2900,"default grid roster");ok(r.summary.energyEvaluations===450&&rr.length===2,"coefficient reweight");
  ok(r.fields.every(f=>L.value(f.productImprovement)>=0),"includes both product trials");ok(L.value(r.fields[0].best.energy)===-7,"zero-field exact ground");
+ const mid=r.fields.find(f=>f.fieldMilli===1000);ok(mid.uniformProductEnergy.num==="-65"&&mid.uniformProductEnergy.den==="7"&&L.value(mid.uniformProductMx)===4/7,"optimized uniform product");ok(r.fields.every(f=>!L.lt(f.productEnergy,f.uniformProductEnergy)),"uniform product includes polarized endpoints");
  for(const x of r.candidates){
   ok(Math.abs(L.value(x.metrics.mx))<=1&&L.value(x.metrics.mz2)>=0&&L.value(x.metrics.mz2)<=1,"observable norms");
  }
  // Test all 50 exact candidate states against the independent exact state engine.
  for(const x of r.candidates){const a=L.readCandidate({...r.options,engine:"state"},x);ok(a.reference.denominator===x.reference.denominator&&a.reference.numerators.join()===x.reference.numerators.join(),"exact state parity "+x.id)}
  ok(H.render(r).includes("Spin Materials Lab")&&H.render(r).includes("Connected ZZ correlation"),"report");
- return {checks,summary:r.summary,fieldSelections:r.fields.map(f=>({fieldMilli:f.fieldMilli,candidate:f.best.candidate,energy:f.best.energy,productImprovement:f.productImprovement,mx:f.best.metrics.mx,mz2:f.best.metrics.mz2}))};
+ return {checks,summary:r.summary,fieldSelections:r.fields.map(f=>({fieldMilli:f.fieldMilli,candidate:f.best.candidate,energy:f.best.energy,productImprovement:f.productImprovement,uniformProductEnergy:f.uniformProductEnergy,mx:f.best.metrics.mx,mz2:f.best.metrics.mz2}))};
 }
 module.exports={run};if(require.main===module)console.log(JSON.stringify(run(),null,2));

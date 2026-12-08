@@ -100,6 +100,10 @@ def reference(report, values):
         max_energy_error = max(error, max_energy_error)
         if error > 1e-9 or min(energies.values()) < ground - 1e-8:
             raise ValueError(f"field ranking or variational bound failed: {h}")
+        uniform = int(f["uniformProductEnergy"]["num"]) / int(f["uniformProductEnergy"]["den"])
+        x = min(1.0, h*n/(2*len(bonds)))
+        if abs(uniform - (-len(bonds)*(1-x*x)-h*n*x)) > 1e-10 or uniform < ground - 1e-8:
+            raise ValueError("uniform product reference failed")
         count += len(energies)
         out.append({
             "fieldMilli": f["fieldMilli"], "groundEnergy": ground,

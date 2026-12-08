@@ -12,7 +12,7 @@ function options(o){return L.options({n:Number(o.qubits??8),boundary:o.boundary,
 function imported(p){const r=read(p);if(r.schema!==L.SCHEMA||!Array.isArray(r.candidates)||r.candidates.length!==50||!Array.isArray(r.fields)||r.bonds.length!==L.bonds(r.options.n,r.options.boundary).length)throw Error("invalid sweep file");L.options(r.options);return r}
 function out(dir,r){
  json(path.join(dir,"sweep.json"),r);write(path.join(dir,"report.html"),H.render(r));
- write(path.join(dir,"energies.csv"),"field_milli,candidate,total_energy_num,total_energy_den,energy_per_spin,mean_x,mz_squared,product_energy,total_improvement\n"+r.fields.map(f=>[f.fieldMilli,f.best.candidate,f.best.energy.num,f.best.energy.den,f.energyPerSite,L.value(f.best.metrics.mx),L.value(f.best.metrics.mz2),L.value(f.productEnergy),L.value(f.productImprovement)].join(",")).join("\n")+"\n");
+ write(path.join(dir,"energies.csv"),"field_milli,candidate,total_energy_num,total_energy_den,energy_per_spin,mean_x,mz_squared,product_energy,uniform_product_energy,total_improvement\n"+r.fields.map(f=>[f.fieldMilli,f.best.candidate,f.best.energy.num,f.best.energy.den,f.energyPerSite,L.value(f.best.metrics.mx),L.value(f.best.metrics.mz2),L.value(f.productEnergy),L.value(f.uniformProductEnergy),L.value(f.productImprovement)].join(",")).join("\n")+"\n");
  console.log(JSON.stringify({directory:dir,summary:r.summary,referenceWorkReused:r.reweightOnly??false}));
 }
 function benchmark(o){

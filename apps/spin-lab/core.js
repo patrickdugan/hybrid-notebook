@@ -58,8 +58,14 @@ function bestAt(candidates,h,n,bondCount){
   if(x.kind==="one-layer"&&(!ansatz||lt(E,ansatz.energy)))ansatz={candidate:x.id,energy:E};
  }
  const plus=rational(-BigInt(h*n),BigInt(FIELD_DEN)),polarized=rational(-BigInt(bondCount),1n),product=lt(plus,polarized)?plus:polarized;
+ // Uniform pure product |theta> on each site: optimize -b(1-m_x^2)-h*n*m_x.
+ // At saturation m_x=1. This is a stronger analytic trial, not a grid circuit.
+ const F=BigInt(FIELD_DEN),B=BigInt(bondCount),hn=BigInt(h)*BigInt(n);
+ const saturated=hn>=2n*B*F;
+ const uniformProductMx=saturated?rational(1n,1n):rational(hn,2n*B*F);
+ const uniformProductEnergy=saturated?plus:rational(-4n*B*B*F*F-hn*hn,4n*B*F*F);
  const gap=rational(BigInt(product.num)*BigInt(best.energy.den)-BigInt(best.energy.num)*BigInt(product.den),BigInt(product.den)*BigInt(best.energy.den));
- return {fieldMilli:h,best,ansatz,productEnergy:product,productImprovement:gap,energyPerSite:value(best.energy)/n};
+ return {fieldMilli:h,best,ansatz,productEnergy:product,uniformProductEnergy,uniformProductMx,productImprovement:gap,energyPerSite:value(best.energy)/n};
 }
 function sweep(candidates,fields,n,bondCount){return fields.map(h=>bestAt(candidates,h,n,bondCount))}
 function run(raw={}){
