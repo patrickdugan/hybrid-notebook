@@ -251,7 +251,7 @@ def lean_run(args, work):
         raise RuntimeError("Lean kernel rejected certificate:\n"+run.stdout)
     return run.stdout
 def compile_kernel(work):
-    for file in ("QuantumDiamond.lean","Checker.lean"):
+    for file in ("QuantumDiamond.lean","Checker.lean","lean-toolchain"):
         shutil.copyfile(HERE/file,work/file)
     ck(git_blob((work/"QuantumDiamond.lean").read_bytes())=="495a64d2c0db4b61ae5ee6f1cbd0460d935651ba","MathCan blob")
     return lean_run(["--version"],work)+lean_run(["-o","QuantumDiamond.olean","QuantumDiamond.lean"],work)+lean_run(["-o","Checker.olean","Checker.lean"],work)
