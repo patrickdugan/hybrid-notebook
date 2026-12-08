@@ -1,0 +1,114 @@
+{
+  "schema": "toy-ec-native03-receipt-v1",
+  "historical": {
+    "archiveBlob": "66f3a6539f8e3fc5fa1b8e0dbbbdcc2a0550c3b9",
+    "calibrationTimestamp": "2026-12-08 17:31:39+08:00",
+    "usablePropertySites": 155,
+    "usableUndirectedCZLinks": 173,
+    "degreeThreeStars": 45,
+    "sitesInStars": 126,
+    "edgesInStars": 135,
+    "errorSamples": {
+      "oneQ": {
+        "n": 252,
+        "min": 0.00014769210185456395,
+        "median": 0.0003116475332916611,
+        "q90": 0.0006854630771129503,
+        "max": 0.02481738639796108
+      },
+      "twoQ": {
+        "n": 135,
+        "min": 0.0013964266910258816,
+        "median": 0.0024834587440283606,
+        "q90": 0.005913394001862238,
+        "max": 0.10908366936146059
+      },
+      "readout": {
+        "n": 126,
+        "min": 0.0029296875,
+        "median": 0.01080322265625,
+        "q90": 0.063720703125,
+        "max": 0.2071533203125
+      }
+    },
+    "liveTargetVerified": false,
+    "physicalPathSelected": false
+  },
+  "models": [
+    {
+      "name": "ideal",
+      "kind": "fixed",
+      "oneQ": 0,
+      "twoQ": 0,
+      "readout": 0,
+      "resetFlip": 0,
+      "spectatorPhaseFlip": 0
+    },
+    {
+      "name": "optimistic",
+      "kind": "fixed",
+      "oneQ": 0.0001,
+      "twoQ": 0.0005,
+      "readout": 0.0025,
+      "resetFlip": 0.0005,
+      "spectatorPhaseFlip": 0
+    },
+    {
+      "name": "archived_median",
+      "kind": "archive",
+      "resetFlip": 0.001,
+      "spectatorPhaseFlip": 0,
+      "oneQ": 0.0003116475332916611,
+      "twoQ": 0.0024834587440283606,
+      "readout": 0.01080322265625
+    },
+    {
+      "name": "archived_plus_wait",
+      "kind": "archive",
+      "resetFlip": 0.001,
+      "spectatorPhaseFlip": 0.01,
+      "oneQ": 0.0003116475332916611,
+      "twoQ": 0.0024834587440283606,
+      "readout": 0.01080322265625
+    }
+  ],
+  "selftests": 6,
+  "summary": [
+    {
+      "model": "ideal",
+      "retainedMean": 0.6812886129460699,
+      "resetMean": 0.11603332514166402,
+      "minimumGap": 0.563405904290267,
+      "minimumUniformMargin": 0.5696073986654309,
+      "modeledScreenPass": true
+    },
+    {
+      "model": "optimistic",
+      "retainedMean": 0.5085091166628866,
+      "resetMean": 0.1134803139844968,
+      "minimumGap": 0.3917024578606915,
+      "minimumUniformMargin": 0.3952126768425811,
+      "modeledScreenPass": true
+    },
+    {
+      "model": "archived_median",
+      "retainedMean": 0.23204165054124495,
+      "resetMean": 0.10842938956189663,
+      "minimumGap": 0.12099586205717566,
+      "minimumUniformMargin": 0.11832152602699636,
+      "modeledScreenPass": true
+    },
+    {
+      "model": "archived_plus_wait",
+      "retainedMean": 0.19812800682728504,
+      "resetMean": 0.10703570747291591,
+      "minimumGap": 0.08872169410652611,
+      "minimumUniformMargin": 0.0847477464577697,
+      "modeledScreenPass": true
+    }
+  ],
+  "modelComparisons": 48,
+  "maxIdealTV": 3.192690794899533e-15,
+  "hardwareReady": false,
+  "qpuSeconds": 0
+}
