@@ -1,0 +1,51 @@
+# Quantum Experiment Debugger
+
+A local Node application for fixed quantum circuits. Compute exact ideal Pauli expectations with the existing Hybrid Notebook journal and its reserved statevector fallback. Import measurement counts, identify deviations, inspect Hamiltonian energy and plan additional measurement bases. No account or QPU required.
+
+## Run
+
+Node 22, from the repository root:
+
+```sh
+node --expose-gc apps/quantum-debugger/cli.js demo --out-dir debugger-demo
+```
+
+Open `debugger-demo/report.html` in a browser. The demo generates a one-layer open-chain transverse-field Ising ansatz with Hamiltonian `H = -sum Z_i Z_(i+1) - 0.7 sum X_i`. It prepares |+> on each qubit, applies ZZ evolution followed by transverse X rotations and queries energy, magnetization and correlations. The synthetic counts intentionally apply a 25% classical readout bit flip to logical q0 in every basis. This is a fixed ansatz, not an optimized VQE ground state. The report labels the data as synthetic. `benchmark.json` compares exact state, fresh demand and orbit-cache engines using the same roster and batches, with setup included in timing. Auto uses fresh demand with reserved statevector fallback; choose `--engine orbit` to test cache retention. Output files at the chosen directory are overwritten on rerun.
+
+## Use hardware results
+
+```sh
+node apps/quantum-debugger/cli.js plan --experiment my-experiment.json --out measurement-plan.json
+node apps/quantum-debugger/cli.js analyze --experiment my-experiment.json --measurements my-counts.json --out-dir results
+```
+
+Copy the plan to my-counts.json, set source.kind to hardware and source.label to an identifying job label, and fill group counts with independent batches from the **same logical circuit**. Each group ID must be unique. Do not duplicate shots. Pauli strings, bases and bitstrings use Qiskit order, q0 on the right. Convert transpiled physical registers and readout results to logical ordering before import. Counts must be nonnegative integer shot frequencies, not quasi-probabilities. The exact logical circuit declaration is checked for equality; this cannot independently attest what ran on hardware. You can add measurement groups with unique IDs. The plan uses greedy qubitwise-commuting grouping, not optimal grouping.
+
+Example files: [experiment](example/experiment.json), [measurement plan](example/measurement-plan.json), [synthetic counts](example/measurements.json), [report](example/report.html), [test receipt](example/test-receipt.json). The HTML file is self-contained; download or open it locally. Machine-readable exact expectation fractions appear in report.json.
+
+## Qiskit bridge (optional)
+
+```sh
+python -m pip install qiskit==2.2.3
+python apps/quantum-debugger/qiskit_bridge.py --plan debugger-demo/measurement-plan.json --reference debugger-demo/report.json --qasm-dir debugger-demo/qasm --counts-out debugger-demo/qiskit-counts.json
+node apps/quantum-debugger/cli.js analyze --experiment debugger-demo/experiment.json --measurements debugger-demo/qiskit-counts.json --out-dir qiskit-check
+```
+
+The bridge reconstructs each gate as exp(-i theta P/2), theta=atan2(s,c), checks the exact reference expectations against Qiskit Statevector, exports measured OpenQASM 3 circuits, and can generate seeded ideal local shot counts. It never submits a job or accesses credentials. See IBM's [Statevector API](https://qiskit.qotlabs.org/docs/api/qiskit/qiskit.quantum_info.Statevector).
+
+## Supported scope and inference
+
+The JSON experiment declares a zero initial state, 1–15 logical qubits, 1–256 nonidentity Pauli rotations, each with integer c,s,d satisfying c²+s²=d², and at most 512 unique nonidentity observables. Denominator product must fit signed 63 bits and the reduced amplitude norm bound must fit the exact state engine. Arbitrary QASM inputs and general-angle gates are unsupported. The default 24M logical-unit cap reserves the whole exact fallback; increase with --max-work only if appropriate. The cache capacity counts retained typed buffers only, not total memory. Logical work is not calibrated wall time.
+
+Per-term intervals use bounded-shot Hoeffding with Bonferroni alpha/m for the declared fixed roster, pooling compatible basis groups. Coverage assumes independent shots and a common expectation for pooled samples; correlations between observables from the same shots are allowed by the union bound. Drift, context dependence, reused shots, postselection and adaptive repeated testing can invalidate coverage. The interval is not time-uniform. Energy bounds sum sign-aware intervals and require all weighted terms measured. Flagged terms and their sites are descriptive clues, not causal physical localization. Suggestions are a heuristic fixed-look sample estimate, not an optimal experiment design.
+
+## Tests
+
+```sh
+node apps/quantum-debugger/test.js
+node --expose-gc apps/quantum-debugger/cli.js demo --out-dir /tmp/debugger-demo
+```
+
+Independent V8 execution passed 25 assertions on analytic asymmetric circuits, invalid inputs, budgets, exact three-engine Ising parity, readout counts and HTML escaping. The committed example uses the auto engine, 10 qubits, 2,048 shots per basis and seed 72123. Hosted CI verifies CLI operation, deterministic replay and independent Qiskit parity. No real hardware result was consumed.
+
+On the example, all 46 exact expectations agree across the three engines. Fresh demand costs 151094 logical units versus 416004 statevector; orbit costs 154602 and has zero retained hits. Three synthetic discrepancies involve q0. The initial completion test incorrectly required the unused state preparation reserve to vanish even if all observables were answered via demand; it now checks the actual completed roster and budget invariant.

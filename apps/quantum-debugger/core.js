@@ -83,7 +83,7 @@ function interval(plus,shots,m,alpha){
 }
 function analyze(raw,measurement,opt={}){
  const e=normalize(raw),m=counts(measurement,e),ref=reference(e,opt),alpha=opt.confidenceAlpha??.05,target=opt.targetRadius??.05;
- need(Number.isFinite(alpha)&&alpha>0&&alpha<1,"confidence alpha must be between zero and one");need(Number.isFinite(target)&&target>=1e-6&&target<=2,"target radius must be in [1e-6,2]");
+ need(Number.isFinite(alpha)&&alpha>=1e-9&&alpha<1,"confidence alpha must be in [1e-9,1)");need(Number.isFinite(target)&&target>=1e-6&&target<=2,"target radius must be in [1e-6,2]");
  const obs=e.observables.map((o,i)=>{
   const numerator=ref.numerators[i],ideal=Number(numerator)/Number(ref.denominator);let plus=0,shots=0;const used=[];
   for(const g of m.groups){if(!g.shots||!compatible(o.pauli,g.basis))continue;used.push(g.id);shots+=g.shots;for(const [bits,k] of g.entries){let parity=0;for(let j=0;j<bits.length;j++)if(o.pauli[j]!=="I"&&bits[j]==="1")parity^=1;if(!parity)plus+=k}}

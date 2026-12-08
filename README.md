@@ -6,6 +6,10 @@ Start with the [research guide](research/dyadic_observables/README.md) and [exec
 
 The public import excludes private recovery fixtures, unrelated cryptographic material, credentials, and raw hardware submissions. The destination smoke workflow is separate from the historical upstream full runs.
 
+## Application
+
+[Quantum Experiment Debugger](apps/quantum-debugger/README.md): local circuit reference, measurement planning, hardware-count comparison and HTML reporting. Includes an Ising-model demo and optional Qiskit bridge.
+
 ## Strategy IX archive
 
 Generic certified finite arithmetic, persistent adjoint contraction, and online resource admission.
