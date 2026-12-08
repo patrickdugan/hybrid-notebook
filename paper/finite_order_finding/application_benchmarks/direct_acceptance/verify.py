@@ -6,7 +6,7 @@ P=Path(__file__).resolve().parent
 p=argparse.ArgumentParser();p.add_argument('--fresh',type=Path);p.add_argument('--native',type=Path);a=p.parse_args()
 sha=lambda b:hashlib.sha256(b).hexdigest()
 assert sha((P/'direct.py').read_bytes())=='d528bdf9e220daacee7dfda2c47cdb4219741d05b9123d2780652cfd69ef5355'
-assert sha((P/'native.py').read_bytes())=='1a271fbbc06b248d397c70bec2a47b5248004b061d26a297047376ff5d75359e'
+assert sha((P/'native.py').read_bytes())=='2d5fb51ba54cdd2c82b97aa34606c2c7c55467a5524f00eed90c415724e5fae0'
 b=gzip.decompress(base64.b64decode((P/'receipt.json.gz.b64').read_bytes()))
 assert sha(b)=='31b40b8063a02ecdef8b9d0a7860afd6840bcab8902ad43a953f6a56ef5414d0'
 r=json.loads(b);s=r['statistics'];q=r['sector'];assert not r['hardware_ready'] and not s['hardware_ready'] and not q['hardware_ready']
