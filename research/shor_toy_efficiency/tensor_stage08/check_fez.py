@@ -24,7 +24,7 @@ from build_candidate import signature
 from verify_candidate import ck, jhash, sha, verify
 
 
-def local_wire(circuits, registry, backend, rep_delay):
+def prepare_wire(circuits, registry, backend, rep_delay, *, tags=None):
     options = SamplerOptions(max_execution_time=registry["proposed_cap_seconds"])
     options.execution.init_qubits = True
     options.execution.rep_delay = rep_delay
@@ -32,6 +32,8 @@ def local_wire(circuits, registry, backend, rep_delay):
     options.twirling.enable_gates = False
     options.twirling.enable_measure = False
     options.dynamical_decoupling.enable = False
+    if tags:
+        options.environment.job_tags = tags
     program, execution = prepare(circuits, options, shots=registry["shots_per_pub"], backend=backend)
     program._semantic_role = "sampler_v2"
     converter = QUANTUM_PROGRAM_PARAMS_CONVERTERS[runtime.Executor._SCHEMA_VERSION]
@@ -41,7 +43,7 @@ def local_wire(circuits, registry, backend, rep_delay):
     mock_session = Mock()
     Runtime(mock_session).program_run(
         "executor", backend.name, params, max_execution_time=execution.max_execution_time,
-        log_level=execution.environment.log_level,
+        log_level=execution.environment.log_level, job_tags=execution.environment.job_tags,
     )
     ck(mock_session.post.call_count == 1 and mock_session.post.call_args.args == ("/jobs",),
        "Local mock did not capture the job envelope")
@@ -49,7 +51,13 @@ def local_wire(circuits, registry, backend, rep_delay):
     envelope = json.loads(wire)
     ck(envelope["cost"] == 5 and envelope["backend"] == backend.name
        and envelope["params"]["options"]["scheduler_timing"] is True, "Outgoing option contract")
-    decoded, opts = converter.decoder(converter.model.model_validate(envelope["params"]))
+    decoder_value, fingerprints = verify_runtime_params(envelope["params"], circuits, registry, rep_delay)
+    return program, execution, wire, decoder_value, fingerprints
+
+
+def verify_runtime_params(params, circuits, registry, rep_delay):
+    converter = QUANTUM_PROGRAM_PARAMS_CONVERTERS[params["schema_version"]]
+    decoded, opts = converter.decoder(converter.model.model_validate(params))
     ck(decoded.shots == 256 and len(decoded.items) == 16
        and opts.execution.init_qubits is True and opts.execution.rep_delay == rep_delay, "Decoded job contract")
     fingerprints = []
@@ -68,7 +76,7 @@ def local_wire(circuits, registry, backend, rep_delay):
             "conditionals": [op for op in ordered if op["op"] == "if_else"],
             "measurement_map": [[op["q"][0], op["c"][0]] for op in ordered if op["op"] == "measure"],
         })
-    return wire, repr(opts.execution.scheduler_timing), fingerprints
+    return repr(opts.execution.scheduler_timing), fingerprints
 
 
 def screen_delays(target, dt):
@@ -169,7 +177,7 @@ def check(zip_path, out):
         for v in delays
     )
     rep_delay = config.default_rep_delay
-    wire, decoder_value, fingerprints = local_wire(circuits, registry, backend, rep_delay)
+    _, _, wire, decoder_value, fingerprints = prepare_wire(circuits, registry, backend, rep_delay)
     selected = {}
     rows = [circuit_components(c, r, backend, selected)
             for c, r in zip(circuits, registry["registry_rows"], strict=True)]
