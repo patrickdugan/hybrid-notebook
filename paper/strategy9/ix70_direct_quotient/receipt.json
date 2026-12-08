@@ -1,0 +1,3724 @@
+{
+  "schema": "ix70-direct-quotient-pilot-v1",
+  "audit": {
+    "coordinate": 8192,
+    "linear": 4096,
+    "partial": 64,
+    "cap": 20
+  },
+  "fixedExact": 12580,
+  "hybridExact": 480,
+  "reserveChecks": 96,
+  "fixedSessions": 224,
+  "hybridSessions": 16,
+  "aggregate": [
+    {
+      "cohort": "paired",
+      "name": "fresh",
+      "runs": 12,
+      "work": 4114620,
+      "visits": 376416,
+      "index": 0,
+      "basis": 0,
+      "group": 0,
+      "hits": 0,
+      "bytes": 0
+    },
+    {
+      "cohort": "paired",
+      "name": "orbit",
+      "runs": 12,
+      "work": 2665932,
+      "visits": 217440,
+      "index": 219408,
+      "basis": 696,
+      "group": 152640,
+      "hits": 4608,
+      "bytes": 2096
+    },
+    {
+      "cohort": "paired",
+      "name": "orbit-direct",
+      "runs": 12,
+      "work": 2762652,
+      "visits": 217440,
+      "index": 316128,
+      "basis": 4824,
+      "group": 245232,
+      "hits": 4608,
+      "bytes": 2358
+    },
+    {
+      "cohort": "paired",
+      "name": "orbit-lut",
+      "runs": 12,
+      "work": 2658924,
+      "visits": 217440,
+      "index": 212400,
+      "basis": 12120,
+      "group": 134208,
+      "hits": 4608,
+      "bytes": 2488
+    },
+    {
+      "cohort": "common",
+      "name": "fresh",
+      "runs": 12,
+      "work": 4114620,
+      "visits": 376416,
+      "index": 0,
+      "basis": 0,
+      "group": 0,
+      "hits": 0,
+      "bytes": 0
+    },
+    {
+      "cohort": "common",
+      "name": "orbit",
+      "runs": 12,
+      "work": 1287012,
+      "visits": 84960,
+      "index": 230568,
+      "basis": 696,
+      "group": 156480,
+      "hits": 8448,
+      "bytes": 2096
+    },
+    {
+      "cohort": "common",
+      "name": "orbit-direct",
+      "runs": 12,
+      "work": 1383732,
+      "visits": 84960,
+      "index": 327288,
+      "basis": 4824,
+      "group": 249072,
+      "hits": 8448,
+      "bytes": 2358
+    },
+    {
+      "cohort": "common",
+      "name": "orbit-lut",
+      "runs": 12,
+      "work": 1280004,
+      "visits": 84960,
+      "index": 223560,
+      "basis": 12120,
+      "group": 138048,
+      "hits": 8448,
+      "bytes": 2488
+    },
+    {
+      "cohort": "disjoint",
+      "name": "fresh",
+      "runs": 12,
+      "work": 4114620,
+      "visits": 376416,
+      "index": 0,
+      "basis": 0,
+      "group": 0,
+      "hits": 0,
+      "bytes": 0
+    },
+    {
+      "cohort": "disjoint",
+      "name": "orbit",
+      "runs": 12,
+      "work": 4320636,
+      "visits": 376416,
+      "index": 206016,
+      "basis": 696,
+      "group": 148032,
+      "hits": 0,
+      "bytes": 2096
+    },
+    {
+      "cohort": "disjoint",
+      "name": "orbit-direct",
+      "runs": 12,
+      "work": 4417356,
+      "visits": 376416,
+      "index": 302736,
+      "basis": 4824,
+      "group": 240624,
+      "hits": 0,
+      "bytes": 2358
+    },
+    {
+      "cohort": "disjoint",
+      "name": "orbit-lut",
+      "runs": 12,
+      "work": 4313628,
+      "visits": 376416,
+      "index": 199008,
+      "basis": 12120,
+      "group": 129600,
+      "hits": 0,
+      "bytes": 2488
+    },
+    {
+      "cohort": "alternating",
+      "name": "fresh",
+      "runs": 12,
+      "work": 4114620,
+      "visits": 376416,
+      "index": 0,
+      "basis": 0,
+      "group": 0,
+      "hits": 0,
+      "bytes": 0
+    },
+    {
+      "cohort": "alternating",
+      "name": "orbit",
+      "runs": 12,
+      "work": 3493284,
+      "visits": 296928,
+      "index": 212712,
+      "basis": 696,
+      "group": 150336,
+      "hits": 2304,
+      "bytes": 2096
+    },
+    {
+      "cohort": "alternating",
+      "name": "orbit-direct",
+      "runs": 12,
+      "work": 3590004,
+      "visits": 296928,
+      "index": 309432,
+      "basis": 4824,
+      "group": 242928,
+      "hits": 2304,
+      "bytes": 2358
+    },
+    {
+      "cohort": "alternating",
+      "name": "orbit-lut",
+      "runs": 12,
+      "work": 3486276,
+      "visits": 296928,
+      "index": 205704,
+      "basis": 12120,
+      "group": 131904,
+      "hits": 2304,
+      "bytes": 2488
+    },
+    {
+      "cohort": "generated",
+      "name": "fresh",
+      "runs": 8,
+      "work": 20714276,
+      "visits": 2027088,
+      "index": 0,
+      "basis": 0,
+      "group": 0,
+      "hits": 0,
+      "bytes": 0
+    },
+    {
+      "cohort": "generated",
+      "name": "orbit",
+      "runs": 8,
+      "work": 20735559,
+      "visits": 2026988,
+      "index": 22263,
+      "basis": 487,
+      "group": 11376,
+      "hits": 4,
+      "bytes": 2096
+    },
+    {
+      "cohort": "generated",
+      "name": "orbit-direct",
+      "runs": 8,
+      "work": 20743570,
+      "visits": 2026988,
+      "index": 30274,
+      "basis": 3281,
+      "group": 16593,
+      "hits": 4,
+      "bytes": 2359
+    },
+    {
+      "cohort": "generated",
+      "name": "orbit-lut",
+      "runs": 8,
+      "work": 20741249,
+      "visits": 2026988,
+      "index": 27953,
+      "basis": 7225,
+      "group": 10328,
+      "hits": 4,
+      "bytes": 2546
+    }
+  ],
+  "rows": [
+    {
+      "cohort": "paired",
+      "n": 8,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 182040,
+          "visits": 17160,
+          "traffic": 164880,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 141350,
+          "visits": 11016,
+          "traffic": 130334,
+          "index": 18062,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 149410,
+          "visits": 11016,
+          "traffic": 138394,
+          "index": 26122,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 140766,
+          "visits": 11016,
+          "traffic": 129750,
+          "index": 17478,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 8,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 182040,
+          "visits": 17160,
+          "traffic": 164880,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 93320,
+          "visits": 5896,
+          "traffic": 87424,
+          "index": 18992,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 101380,
+          "visits": 5896,
+          "traffic": 95484,
+          "index": 27052,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 92736,
+          "visits": 5896,
+          "traffic": 86840,
+          "index": 18408,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 8,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 182040,
+          "visits": 17160,
+          "traffic": 164880,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 198986,
+          "visits": 17160,
+          "traffic": 181826,
+          "index": 16946,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 207046,
+          "visits": 17160,
+          "traffic": 189886,
+          "index": 25006,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 198402,
+          "visits": 17160,
+          "traffic": 181242,
+          "index": 16362,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 8,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 182040,
+          "visits": 17160,
+          "traffic": 164880,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 170168,
+          "visits": 14088,
+          "traffic": 156080,
+          "index": 17504,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 178228,
+          "visits": 14088,
+          "traffic": 164140,
+          "index": 25564,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 169584,
+          "visits": 14088,
+          "traffic": 155496,
+          "index": 16920,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 8,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 292848,
+          "visits": 26376,
+          "traffic": 266472,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 197006,
+          "visits": 15624,
+          "traffic": 181382,
+          "index": 18206,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 205066,
+          "visits": 15624,
+          "traffic": 189442,
+          "index": 26266,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 196422,
+          "visits": 15624,
+          "traffic": 180798,
+          "index": 17622,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 8,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 292848,
+          "visits": 26376,
+          "traffic": 266472,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 102896,
+          "visits": 6664,
+          "traffic": 96232,
+          "index": 19136,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 110956,
+          "visits": 6664,
+          "traffic": 104292,
+          "index": 27196,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 102312,
+          "visits": 6664,
+          "traffic": 95648,
+          "index": 18552,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 8,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 292848,
+          "visits": 26376,
+          "traffic": 266472,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 309938,
+          "visits": 26376,
+          "traffic": 283562,
+          "index": 17090,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 317998,
+          "visits": 26376,
+          "traffic": 291622,
+          "index": 25150,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 309354,
+          "visits": 26376,
+          "traffic": 282978,
+          "index": 16506,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 8,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 292848,
+          "visits": 26376,
+          "traffic": 266472,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 253472,
+          "visits": 21000,
+          "traffic": 232472,
+          "index": 17648,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 261532,
+          "visits": 21000,
+          "traffic": 240532,
+          "index": 25708,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 252888,
+          "visits": 21000,
+          "traffic": 231888,
+          "index": 17064,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 8,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 403656,
+          "visits": 35592,
+          "traffic": 368064,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 252662,
+          "visits": 20232,
+          "traffic": 232430,
+          "index": 18350,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 260722,
+          "visits": 20232,
+          "traffic": 240490,
+          "index": 26410,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 252078,
+          "visits": 20232,
+          "traffic": 231846,
+          "index": 17766,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 8,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 403656,
+          "visits": 35592,
+          "traffic": 368064,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 112472,
+          "visits": 7432,
+          "traffic": 105040,
+          "index": 19280,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 120532,
+          "visits": 7432,
+          "traffic": 113100,
+          "index": 27340,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 111888,
+          "visits": 7432,
+          "traffic": 104456,
+          "index": 18696,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 8,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 403656,
+          "visits": 35592,
+          "traffic": 368064,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 420890,
+          "visits": 35592,
+          "traffic": 385298,
+          "index": 17234,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 428950,
+          "visits": 35592,
+          "traffic": 393358,
+          "index": 25294,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 420306,
+          "visits": 35592,
+          "traffic": 384714,
+          "index": 16650,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 8,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 403656,
+          "visits": 35592,
+          "traffic": 368064,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 336776,
+          "visits": 27912,
+          "traffic": 308864,
+          "index": 17792,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 344836,
+          "visits": 27912,
+          "traffic": 316924,
+          "index": 25852,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 336192,
+          "visits": 27912,
+          "traffic": 308280,
+          "index": 17208,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 10,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 212832,
+          "visits": 20232,
+          "traffic": 192600,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 156830,
+          "visits": 12552,
+          "traffic": 144278,
+          "index": 18110,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 164890,
+          "visits": 12552,
+          "traffic": 152338,
+          "index": 26170,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 156246,
+          "visits": 12552,
+          "traffic": 143694,
+          "index": 17526,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 10,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 212832,
+          "visits": 20232,
+          "traffic": 192600,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 96000,
+          "visits": 6152,
+          "traffic": 89848,
+          "index": 19040,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 104060,
+          "visits": 6152,
+          "traffic": 97908,
+          "index": 27100,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 95416,
+          "visits": 6152,
+          "traffic": 89264,
+          "index": 18456,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 10,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 212832,
+          "visits": 20232,
+          "traffic": 192600,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 229826,
+          "visits": 20232,
+          "traffic": 209594,
+          "index": 16994,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 237886,
+          "visits": 20232,
+          "traffic": 217654,
+          "index": 25054,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 229242,
+          "visits": 20232,
+          "traffic": 209010,
+          "index": 16410,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 10,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 212832,
+          "visits": 20232,
+          "traffic": 192600,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 193328,
+          "visits": 16392,
+          "traffic": 176936,
+          "index": 17552,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 201388,
+          "visits": 16392,
+          "traffic": 184996,
+          "index": 25612,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 192744,
+          "visits": 16392,
+          "traffic": 176352,
+          "index": 16968,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 10,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 323640,
+          "visits": 29448,
+          "traffic": 294192,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 212486,
+          "visits": 17160,
+          "traffic": 195326,
+          "index": 18254,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 220546,
+          "visits": 17160,
+          "traffic": 203386,
+          "index": 26314,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 211902,
+          "visits": 17160,
+          "traffic": 194742,
+          "index": 17670,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 10,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 323640,
+          "visits": 29448,
+          "traffic": 294192,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 105576,
+          "visits": 6920,
+          "traffic": 98656,
+          "index": 19184,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 113636,
+          "visits": 6920,
+          "traffic": 106716,
+          "index": 27244,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 104992,
+          "visits": 6920,
+          "traffic": 98072,
+          "index": 18600,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 10,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 323640,
+          "visits": 29448,
+          "traffic": 294192,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 340778,
+          "visits": 29448,
+          "traffic": 311330,
+          "index": 17138,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 348838,
+          "visits": 29448,
+          "traffic": 319390,
+          "index": 25198,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 340194,
+          "visits": 29448,
+          "traffic": 310746,
+          "index": 16554,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 10,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 323640,
+          "visits": 29448,
+          "traffic": 294192,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 276632,
+          "visits": 23304,
+          "traffic": 253328,
+          "index": 17696,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 284692,
+          "visits": 23304,
+          "traffic": 261388,
+          "index": 25756,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 276048,
+          "visits": 23304,
+          "traffic": 252744,
+          "index": 17112,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 10,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 434448,
+          "visits": 38664,
+          "traffic": 395784,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 268142,
+          "visits": 21768,
+          "traffic": 246374,
+          "index": 18398,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 276202,
+          "visits": 21768,
+          "traffic": 254434,
+          "index": 26458,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 267558,
+          "visits": 21768,
+          "traffic": 245790,
+          "index": 17814,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 10,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 434448,
+          "visits": 38664,
+          "traffic": 395784,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 115152,
+          "visits": 7688,
+          "traffic": 107464,
+          "index": 19328,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 123212,
+          "visits": 7688,
+          "traffic": 115524,
+          "index": 27388,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 114568,
+          "visits": 7688,
+          "traffic": 106880,
+          "index": 18744,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 10,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 434448,
+          "visits": 38664,
+          "traffic": 395784,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 451730,
+          "visits": 38664,
+          "traffic": 413066,
+          "index": 17282,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 459790,
+          "visits": 38664,
+          "traffic": 421126,
+          "index": 25342,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 451146,
+          "visits": 38664,
+          "traffic": 412482,
+          "index": 16698,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 10,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 434448,
+          "visits": 38664,
+          "traffic": 395784,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 359936,
+          "visits": 30216,
+          "traffic": 329720,
+          "index": 17840,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 367996,
+          "visits": 30216,
+          "traffic": 337780,
+          "index": 25900,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 359352,
+          "visits": 30216,
+          "traffic": 329136,
+          "index": 17256,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 12,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 243624,
+          "visits": 23304,
+          "traffic": 220320,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 172310,
+          "visits": 14088,
+          "traffic": 158222,
+          "index": 18158,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 180370,
+          "visits": 14088,
+          "traffic": 166282,
+          "index": 26218,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 171726,
+          "visits": 14088,
+          "traffic": 157638,
+          "index": 17574,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 12,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 243624,
+          "visits": 23304,
+          "traffic": 220320,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 98680,
+          "visits": 6408,
+          "traffic": 92272,
+          "index": 19088,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 106740,
+          "visits": 6408,
+          "traffic": 100332,
+          "index": 27148,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 98096,
+          "visits": 6408,
+          "traffic": 91688,
+          "index": 18504,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 12,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 243624,
+          "visits": 23304,
+          "traffic": 220320,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 260666,
+          "visits": 23304,
+          "traffic": 237362,
+          "index": 17042,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 268726,
+          "visits": 23304,
+          "traffic": 245422,
+          "index": 25102,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 260082,
+          "visits": 23304,
+          "traffic": 236778,
+          "index": 16458,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 12,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 243624,
+          "visits": 23304,
+          "traffic": 220320,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 216488,
+          "visits": 18696,
+          "traffic": 197792,
+          "index": 17600,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 224548,
+          "visits": 18696,
+          "traffic": 205852,
+          "index": 25660,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 215904,
+          "visits": 18696,
+          "traffic": 197208,
+          "index": 17016,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 12,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 354432,
+          "visits": 32520,
+          "traffic": 321912,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 227966,
+          "visits": 18696,
+          "traffic": 209270,
+          "index": 18302,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 236026,
+          "visits": 18696,
+          "traffic": 217330,
+          "index": 26362,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 227382,
+          "visits": 18696,
+          "traffic": 208686,
+          "index": 17718,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 12,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 354432,
+          "visits": 32520,
+          "traffic": 321912,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 108256,
+          "visits": 7176,
+          "traffic": 101080,
+          "index": 19232,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 116316,
+          "visits": 7176,
+          "traffic": 109140,
+          "index": 27292,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 107672,
+          "visits": 7176,
+          "traffic": 100496,
+          "index": 18648,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 12,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 354432,
+          "visits": 32520,
+          "traffic": 321912,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 371618,
+          "visits": 32520,
+          "traffic": 339098,
+          "index": 17186,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 379678,
+          "visits": 32520,
+          "traffic": 347158,
+          "index": 25246,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 371034,
+          "visits": 32520,
+          "traffic": 338514,
+          "index": 16602,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 12,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 354432,
+          "visits": 32520,
+          "traffic": 321912,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 299792,
+          "visits": 25608,
+          "traffic": 274184,
+          "index": 17744,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 307852,
+          "visits": 25608,
+          "traffic": 282244,
+          "index": 25804,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 299208,
+          "visits": 25608,
+          "traffic": 273600,
+          "index": 17160,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 12,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 465240,
+          "visits": 41736,
+          "traffic": 423504,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 283622,
+          "visits": 23304,
+          "traffic": 260318,
+          "index": 18446,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 291682,
+          "visits": 23304,
+          "traffic": 268378,
+          "index": 26506,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 283038,
+          "visits": 23304,
+          "traffic": 259734,
+          "index": 17862,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 12,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 465240,
+          "visits": 41736,
+          "traffic": 423504,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 117832,
+          "visits": 7944,
+          "traffic": 109888,
+          "index": 19376,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 125892,
+          "visits": 7944,
+          "traffic": 117948,
+          "index": 27436,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 117248,
+          "visits": 7944,
+          "traffic": 109304,
+          "index": 18792,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 12,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 465240,
+          "visits": 41736,
+          "traffic": 423504,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 482570,
+          "visits": 41736,
+          "traffic": 440834,
+          "index": 17330,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 490630,
+          "visits": 41736,
+          "traffic": 448894,
+          "index": 25390,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 481986,
+          "visits": 41736,
+          "traffic": 440250,
+          "index": 16746,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 12,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 465240,
+          "visits": 41736,
+          "traffic": 423504,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 383096,
+          "visits": 32520,
+          "traffic": 350576,
+          "index": 17888,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 391156,
+          "visits": 32520,
+          "traffic": 358636,
+          "index": 25948,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 382512,
+          "visits": 32520,
+          "traffic": 349992,
+          "index": 17304,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 15,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 289812,
+          "visits": 27912,
+          "traffic": 261900,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 195530,
+          "visits": 16392,
+          "traffic": 179138,
+          "index": 18230,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 203590,
+          "visits": 16392,
+          "traffic": 187198,
+          "index": 26290,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 194946,
+          "visits": 16392,
+          "traffic": 178554,
+          "index": 17646,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 15,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 289812,
+          "visits": 27912,
+          "traffic": 261900,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 102700,
+          "visits": 6792,
+          "traffic": 95908,
+          "index": 19160,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 110760,
+          "visits": 6792,
+          "traffic": 103968,
+          "index": 27220,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 102116,
+          "visits": 6792,
+          "traffic": 95324,
+          "index": 18576,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 15,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 289812,
+          "visits": 27912,
+          "traffic": 261900,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 306926,
+          "visits": 27912,
+          "traffic": 279014,
+          "index": 17114,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 314986,
+          "visits": 27912,
+          "traffic": 287074,
+          "index": 25174,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 306342,
+          "visits": 27912,
+          "traffic": 278430,
+          "index": 16530,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 15,
+      "id": 1,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 289812,
+          "visits": 27912,
+          "traffic": 261900,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 251228,
+          "visits": 22152,
+          "traffic": 229076,
+          "index": 17672,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 259288,
+          "visits": 22152,
+          "traffic": 237136,
+          "index": 25732,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 250644,
+          "visits": 22152,
+          "traffic": 228492,
+          "index": 17088,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 15,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 400620,
+          "visits": 37128,
+          "traffic": 363492,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 251186,
+          "visits": 21000,
+          "traffic": 230186,
+          "index": 18374,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 259246,
+          "visits": 21000,
+          "traffic": 238246,
+          "index": 26434,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 250602,
+          "visits": 21000,
+          "traffic": 229602,
+          "index": 17790,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 15,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 400620,
+          "visits": 37128,
+          "traffic": 363492,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 112276,
+          "visits": 7560,
+          "traffic": 104716,
+          "index": 19304,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 120336,
+          "visits": 7560,
+          "traffic": 112776,
+          "index": 27364,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 111692,
+          "visits": 7560,
+          "traffic": 104132,
+          "index": 18720,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 15,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 400620,
+          "visits": 37128,
+          "traffic": 363492,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 417878,
+          "visits": 37128,
+          "traffic": 380750,
+          "index": 17258,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 425938,
+          "visits": 37128,
+          "traffic": 388810,
+          "index": 25318,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 417294,
+          "visits": 37128,
+          "traffic": 380166,
+          "index": 16674,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 15,
+      "id": 2,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 400620,
+          "visits": 37128,
+          "traffic": 363492,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 334532,
+          "visits": 29064,
+          "traffic": 305468,
+          "index": 17816,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 342592,
+          "visits": 29064,
+          "traffic": 313528,
+          "index": 25876,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 333948,
+          "visits": 29064,
+          "traffic": 304884,
+          "index": 17232,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "paired",
+      "n": 15,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 511428,
+          "visits": 46344,
+          "traffic": 465084,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 306842,
+          "visits": 25608,
+          "traffic": 281234,
+          "index": 18518,
+          "bytes": 2096,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12720
+        },
+        {
+          "name": "orbit-direct",
+          "work": 314902,
+          "visits": 25608,
+          "traffic": 289294,
+          "index": 26578,
+          "bytes": 2358,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20436
+        },
+        {
+          "name": "orbit-lut",
+          "work": 306258,
+          "visits": 25608,
+          "traffic": 280650,
+          "index": 17934,
+          "bytes": 2488,
+          "hits": 384,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11184
+        }
+      ]
+    },
+    {
+      "cohort": "common",
+      "n": 15,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 511428,
+          "visits": 46344,
+          "traffic": 465084,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 121852,
+          "visits": 8328,
+          "traffic": 113524,
+          "index": 19448,
+          "bytes": 2096,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 13040
+        },
+        {
+          "name": "orbit-direct",
+          "work": 129912,
+          "visits": 8328,
+          "traffic": 121584,
+          "index": 27508,
+          "bytes": 2358,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 121268,
+          "visits": 8328,
+          "traffic": 112940,
+          "index": 18864,
+          "bytes": 2488,
+          "hits": 704,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 11504
+        }
+      ]
+    },
+    {
+      "cohort": "disjoint",
+      "n": 15,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 511428,
+          "visits": 46344,
+          "traffic": 465084,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 528830,
+          "visits": 46344,
+          "traffic": 482486,
+          "index": 17402,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12336
+        },
+        {
+          "name": "orbit-direct",
+          "work": 536890,
+          "visits": 46344,
+          "traffic": 490546,
+          "index": 25462,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20052
+        },
+        {
+          "name": "orbit-lut",
+          "work": 528246,
+          "visits": 46344,
+          "traffic": 481902,
+          "index": 16818,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10800
+        }
+      ]
+    },
+    {
+      "cohort": "alternating",
+      "n": 15,
+      "id": 3,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 511428,
+          "visits": 46344,
+          "traffic": 465084,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 417836,
+          "visits": 35976,
+          "traffic": 381860,
+          "index": 17960,
+          "bytes": 2096,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 12528
+        },
+        {
+          "name": "orbit-direct",
+          "work": 425896,
+          "visits": 35976,
+          "traffic": 389920,
+          "index": 26020,
+          "bytes": 2358,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 20244
+        },
+        {
+          "name": "orbit-lut",
+          "work": 417252,
+          "visits": 35976,
+          "traffic": 381276,
+          "index": 17376,
+          "bytes": 2488,
+          "hits": 192,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 10992
+        }
+      ]
+    },
+    {
+      "cohort": "generated",
+      "n": 8,
+      "id": 72,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 28884,
+          "visits": 2808,
+          "traffic": 26076,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 31184,
+          "visits": 2808,
+          "traffic": 28376,
+          "index": 2300,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 1180
+        },
+        {
+          "name": "orbit-direct",
+          "work": 32104,
+          "visits": 2808,
+          "traffic": 29296,
+          "index": 3220,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 1756
+        },
+        {
+          "name": "orbit-lut",
+          "work": 32126,
+          "visits": 2808,
+          "traffic": 29318,
+          "index": 3242,
+          "bytes": 2512,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1134,
+          "group": 1046
+        }
+      ]
+    },
+    {
+      "cohort": "generated",
+      "n": 8,
+      "id": 74,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 1293546,
+          "visits": 125050,
+          "traffic": 1168496,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 1296550,
+          "visits": 125050,
+          "traffic": 1171500,
+          "index": 3004,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 1496
+        },
+        {
+          "name": "orbit-direct",
+          "work": 1297395,
+          "visits": 125050,
+          "traffic": 1172345,
+          "index": 3849,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 1997
+        },
+        {
+          "name": "orbit-lut",
+          "work": 1297276,
+          "visits": 125050,
+          "traffic": 1172226,
+          "index": 3730,
+          "bytes": 2482,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 958,
+          "group": 1322
+        }
+      ]
+    },
+    {
+      "cohort": "generated",
+      "n": 8,
+      "id": 84,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 30716,
+          "visits": 2976,
+          "traffic": 27740,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 33348,
+          "visits": 2932,
+          "traffic": 30416,
+          "index": 3058,
+          "bytes": 2096,
+          "hits": 2,
+          "rank": 6,
+          "offset": 7,
+          "basis": 67,
+          "group": 1746
+        },
+        {
+          "name": "orbit-direct",
+          "work": 34400,
+          "visits": 2932,
+          "traffic": 31468,
+          "index": 4110,
+          "bytes": 2359,
+          "hits": 2,
+          "rank": 6,
+          "offset": 7,
+          "basis": 425,
+          "group": 2440
+        },
+        {
+          "name": "orbit-lut",
+          "work": 33950,
+          "visits": 2932,
+          "traffic": 31018,
+          "index": 3660,
+          "bytes": 2448,
+          "hits": 2,
+          "rank": 6,
+          "offset": 7,
+          "basis": 873,
+          "group": 1542
+        }
+      ]
+    },
+    {
+      "cohort": "generated",
+      "n": 8,
+      "id": 86,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 4003950,
+          "visits": 390630,
+          "traffic": 3613320,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 4006711,
+          "visits": 390630,
+          "traffic": 3616081,
+          "index": 2761,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 7,
+          "basis": 65,
+          "group": 1296
+        },
+        {
+          "name": "orbit-direct",
+          "work": 4007957,
+          "visits": 390630,
+          "traffic": 3617327,
+          "index": 4007,
+          "bytes": 2359,
+          "hits": 0,
+          "rank": 6,
+          "offset": 7,
+          "basis": 423,
+          "group": 2184
+        },
+        {
+          "name": "orbit-lut",
+          "work": 4007149,
+          "visits": 390630,
+          "traffic": 3616519,
+          "index": 3199,
+          "bytes": 2400,
+          "hits": 0,
+          "rank": 6,
+          "offset": 7,
+          "basis": 651,
+          "group": 1148
+        }
+      ]
+    },
+    {
+      "cohort": "generated",
+      "n": 10,
+      "id": 72,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 33416,
+          "visits": 3248,
+          "traffic": 30168,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 35312,
+          "visits": 3192,
+          "traffic": 32120,
+          "index": 2450,
+          "bytes": 2096,
+          "hits": 2,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 1270
+        },
+        {
+          "name": "orbit-direct",
+          "work": 36306,
+          "visits": 3192,
+          "traffic": 33114,
+          "index": 3444,
+          "bytes": 2358,
+          "hits": 2,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 1920
+        },
+        {
+          "name": "orbit-lut",
+          "work": 35832,
+          "visits": 3192,
+          "traffic": 32640,
+          "index": 2970,
+          "bytes": 2416,
+          "hits": 2,
+          "rank": 6,
+          "offset": 6,
+          "basis": 722,
+          "group": 1126
+        }
+      ]
+    },
+    {
+      "cohort": "generated",
+      "n": 10,
+      "id": 74,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 4439186,
+          "visits": 435426,
+          "traffic": 4003760,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 4441796,
+          "visits": 435426,
+          "traffic": 4006370,
+          "index": 2610,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 7,
+          "basis": 65,
+          "group": 1164
+        },
+        {
+          "name": "orbit-direct",
+          "work": 4442945,
+          "visits": 435426,
+          "traffic": 4007519,
+          "index": 3759,
+          "bytes": 2359,
+          "hits": 0,
+          "rank": 6,
+          "offset": 7,
+          "basis": 423,
+          "group": 1955
+        },
+        {
+          "name": "orbit-lut",
+          "work": 4443172,
+          "visits": 435426,
+          "traffic": 4007746,
+          "index": 3986,
+          "bytes": 2546,
+          "hits": 0,
+          "rank": 6,
+          "offset": 7,
+          "basis": 1309,
+          "group": 1296
+        }
+      ]
+    },
+    {
+      "cohort": "generated",
+      "n": 10,
+      "id": 84,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 42592,
+          "visits": 4170,
+          "traffic": 38422,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 45042,
+          "visits": 4170,
+          "traffic": 40872,
+          "index": 2450,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 1276
+        },
+        {
+          "name": "orbit-direct",
+          "work": 46012,
+          "visits": 4170,
+          "traffic": 41842,
+          "index": 3420,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 1902
+        },
+        {
+          "name": "orbit-lut",
+          "work": 45848,
+          "visits": 4170,
+          "traffic": 41678,
+          "index": 3256,
+          "bytes": 2488,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 1010,
+          "group": 1130
+        }
+      ]
+    },
+    {
+      "cohort": "generated",
+      "n": 10,
+      "id": 86,
+      "values": [
+        {
+          "name": "fresh",
+          "work": 10841986,
+          "visits": 1062780,
+          "traffic": 9779206,
+          "index": 0,
+          "bytes": 0,
+          "hits": 0,
+          "rank": 0,
+          "offset": null,
+          "basis": 0,
+          "group": 0
+        },
+        {
+          "name": "orbit",
+          "work": 10845616,
+          "visits": 1062780,
+          "traffic": 9782836,
+          "index": 3630,
+          "bytes": 2096,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 58,
+          "group": 1948
+        },
+        {
+          "name": "orbit-direct",
+          "work": 10846451,
+          "visits": 1062780,
+          "traffic": 9783671,
+          "index": 4465,
+          "bytes": 2358,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 402,
+          "group": 2439
+        },
+        {
+          "name": "orbit-lut",
+          "work": 10845896,
+          "visits": 1062780,
+          "traffic": 9783116,
+          "index": 3910,
+          "bytes": 2388,
+          "hits": 0,
+          "rank": 6,
+          "offset": 6,
+          "basis": 568,
+          "group": 1718
+        }
+      ]
+    }
+  ],
+  "hybrid": [
+    {
+      "n": 10,
+      "root": 72,
+      "name": "fresh",
+      "work": 33416,
+      "probe": 20124,
+      "bytes": 0,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 10,
+      "root": 72,
+      "name": "orbit",
+      "work": 35312,
+      "probe": 21546,
+      "bytes": 2096,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 10,
+      "root": 72,
+      "name": "orbit-direct",
+      "work": 36306,
+      "probe": 22540,
+      "bytes": 2358,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 10,
+      "root": 72,
+      "name": "orbit-lut",
+      "work": 35832,
+      "probe": 22066,
+      "bytes": 2416,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 10,
+      "root": 84,
+      "name": "fresh",
+      "work": 42592,
+      "probe": 25623,
+      "bytes": 0,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 10,
+      "root": 84,
+      "name": "orbit",
+      "work": 45042,
+      "probe": 27372,
+      "bytes": 2096,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 10,
+      "root": 84,
+      "name": "orbit-direct",
+      "work": 46012,
+      "probe": 28342,
+      "bytes": 2358,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 10,
+      "root": 84,
+      "name": "orbit-lut",
+      "work": 45848,
+      "probe": 28178,
+      "bytes": 2488,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 15,
+      "root": 72,
+      "name": "fresh",
+      "work": 34098,
+      "probe": 20544,
+      "bytes": 0,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 15,
+      "root": 72,
+      "name": "orbit",
+      "work": 36600,
+      "probe": 22312,
+      "bytes": 2096,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 15,
+      "root": 72,
+      "name": "orbit-direct",
+      "work": 37540,
+      "probe": 23252,
+      "bytes": 2358,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 15,
+      "root": 72,
+      "name": "orbit-lut",
+      "work": 37448,
+      "probe": 23160,
+      "bytes": 2366,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 15,
+      "root": 84,
+      "name": "fresh",
+      "work": 45626,
+      "probe": 27468,
+      "bytes": 0,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 15,
+      "root": 84,
+      "name": "orbit",
+      "work": 48115,
+      "probe": 29231,
+      "bytes": 2096,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 15,
+      "root": 84,
+      "name": "orbit-direct",
+      "work": 49129,
+      "probe": 30245,
+      "bytes": 2358,
+      "state": 0,
+      "demand": 6
+    },
+    {
+      "n": 15,
+      "root": 84,
+      "name": "orbit-lut",
+      "work": 48699,
+      "probe": 29815,
+      "bytes": 2432,
+      "state": 0,
+      "demand": 6
+    }
+  ]
+}
