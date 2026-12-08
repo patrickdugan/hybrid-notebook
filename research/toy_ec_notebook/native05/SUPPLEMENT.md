@@ -10,6 +10,15 @@ All arms use four-bit precision, the same encoding and verified-outcome rule, an
 
 NATIVE05 reused all fourteen NATIVE04 source circuits, with only their names allowed to change. For each wider arm and each case, the CPU study compared three exact synthesis policies at three fixed seeds and selected lexicographically by CZ count, conservative depth, seed and policy. It checked all 108 candidate distributions and all 30 selected distributions. Maximum ideal total variation was 1.26 × 10⁻¹⁴. Live calibration chose sites `[3, 4, 16, 2, 5, 23, 1, 6, 22, 0, 7]` from 1,374 valid ordered mappings. Two extend the prior four-site star. The four-site arms used the original star, and the seven-site circuits used the first seven sites.
 
+| Implementation | Active physical sites | Native CZ range | Conservative compact depth range |
+| --- | ---: | ---: | ---: |
+| Retained work | 4 | 465–483 | 1,813–1,864 |
+| Reset sham | 4 | 465–483 | 1,813–1,868 |
+| Sequential | 7 | 623–656 | 1,955–2,042 |
+| Fully coherent | 11 | 696 | 2,386–2,390 |
+
+Counts are per algorithm circuit across the six cases. Depth uses the registered conservative recursive count. Live target durations and provider execution timing are tracked separately.
+
 ## Registered analysis
 
 The protocol specifies two windows with 30 PUBs each and 1,024 shots per PUB. The second reverses the complete first-window order. Both windows use the same physical device mapping, conditional gates and readout identities. The analysis weights all six cases equally, pools only these fresh windows and counts six measurement and feedback controls per window. Each control requires at least 820 exact outcomes. These controls check nominal measurement or copying paths at each width. They do not isolate in-circuit noise.
