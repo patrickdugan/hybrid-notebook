@@ -1,0 +1,6 @@
+verified 416 case-arm records; 2 audit rosters
+wall ns sums {'forward': 68826530, 'guard': 67675992, 'four32': 55597358, 'mix32': 56030966, 'mix16': 61841620, 'update16': 51091176, 'cost16': 48256830, 'credit16': 47765618} target {'forward': 22638756, 'guard': 23120410, 'four32': 18447428, 'mix32': 18653227, 'mix16': 16756850, 'update16': 14650553, 'cost16': 14344500, 'credit16': 14443150} negative controls {'forward': 22604665, 'guard': 22428178, 'four32': 22134966, 'mix32': 22863964, 'mix16': 28305575, 'update16': 21460214, 'cost16': 19958844, 'credit16': 19610319}
+gate ratios [0.8524860699349713, 0.7829357024729952, 0.8261616691153951, 0.9137988558734782] gates [True, True, True, True]
+cpu ns sums {'forward': 68790386, 'guard': 67633452, 'four32': 55566572, 'mix32': 55987353, 'mix16': 61806676, 'update16': 51015093, 'cost16': 48223173, 'credit16': 47732167}
+exact scalar comparisons 399360 independent schoolbook coefficients 2129920 block-adjugate audit comparisons per invocation 48128
+PASS: frozen hashes, matched roster, all deterministic counters and digests, byte budget, exact update ledgers, capacity controls and timing gates
