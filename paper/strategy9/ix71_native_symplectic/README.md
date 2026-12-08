@@ -42,3 +42,24 @@ Fixed synthetic cohorts reuse IX-70 schedules; generated roots 72/74/84/86 and s
 ## Replay and timing
 
 Run `node paper/strategy9/ix71_native_symplectic/study.js > /tmp/ix71.json` then `cmp /tmp/ix71.json paper/strategy9/ix71_native_symplectic/receipt.json`. The receipt was generated from pinned parent sources in a V8 isolate. A dedicated hosted Node 22 job replays IX-70 and IX-71 and records 528 CPU timing samples (12 cases x 4 arms x 11 repetitions, rotating order after three warm-ups per arm, GC before each recorded run outside the timed interval); the job is not yet verified at initial commit. Native coordinates advance only after an exact matched CPU timing benefit, with setup and full workload cost disclosed. Timing results must be assessed per workload.
+
+## Hosted result and decision
+
+Both workflows passed at executable commit a7447c146a50f2427df8d9285236437be5cf596e, including the dedicated Node replay of IX-70 and IX-71. [Hosted job](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47965645465/job/147138700895); [original artifact](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47965645465/artifacts/16125566855). The downloaded ZIP matched the job SHA-256; all 528 samples were checked for consistent ledgers and correct medians. The compact checked-in timing receipt retains the 528 individual durations rounded to integer ns, with the 48 case/arm work, visit and byte totals checked against the deterministic receipt and all 48 medians checked against the hosted log.
+
+| Fixture | Fresh ms | IX-69 orbit ms | Weyl ms | Native ms |
+|---|---:|---:|---:|---:|
+| paired-10 | 2.828713 | 2.395913 | 2.582283 | 4.222710 |
+| common-10 | 3.719403 | 1.786266 | 2.523675 | 4.671174 |
+| alternating-10 | 2.962745 | 2.254921 | 2.357595 | 2.939520 |
+| disjoint-10 | 2.721993 | 3.174133 | 3.531019 | 7.393367 |
+| paired-15 | 3.232841 | 2.582984 | 3.585872 | 2.913611 |
+| common-15 | 3.338510 | 1.398282 | 2.062942 | 2.545468 |
+| alternating-15 | 3.164248 | 3.001994 | 4.625265 | 2.580981 |
+| disjoint-15 | 3.270528 | 4.498784 | 3.065450 | 3.247554 |
+| generated-8-72 | 2.051955 | 1.909140 | 2.000228 | 2.038405 |
+| generated-8-84 | 0.571850 | 0.773804 | 1.367076 | 1.568459 |
+| generated-10-72 | 0.552851 | 0.719231 | 0.694734 | 0.757355 |
+| generated-10-84 | 1.341056 | 1.404331 | 1.663351 | 1.459555 |
+
+Native wins against IX-69 in 2/12 cases (15q alternating and disjoint). Alternating also beats fresh, while disjoint is near fresh and behind the physical-key Weyl arm. Keep IX-69 as default and fresh for low overlap. Single hosted machine, 11 repetitions per case, substantial timing dispersion, no accelerator or process RSS measurements. IX-72 candidate: precompile the same bit-parallel Pauli phase kernel in the original Hermitian gauge, compare with native and physical-key Weyl, and use a charged amortization gate with a circuit-specific reuse horizon. Zero QPU use.
