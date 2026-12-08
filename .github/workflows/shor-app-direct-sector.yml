@@ -33,6 +33,11 @@ jobs:
         run: |
           python native.py --out /tmp/direct-native.json
           python verify.py --native /tmp/direct-native.json
+      - name: Verify original native archive and factorial power planning
+        working-directory: paper/finite_order_finding/application_benchmarks/direct_acceptance
+        run: |
+          python factorial_plan.py --out /tmp/factorial.json
+          python verify_factorial_hosted.py --native /tmp/direct-native.json --fresh /tmp/factorial.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -40,4 +45,5 @@ jobs:
           path: |
             /tmp/direct-acceptance.json
             /tmp/direct-native.json
+            /tmp/factorial.json
           if-no-files-found: warn
