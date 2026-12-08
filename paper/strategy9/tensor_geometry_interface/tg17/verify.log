@@ -1,0 +1,16 @@
+timed.csv verified trials 1080
+audit.csv verified trials 360
+ubsan.csv verified trials 360
+stable {'forward': 7741873, 'guard': 6919761, 'fixed2_64': 2465384, 'fixed2_32': 2531844, 'fixed3_64': 2587138, 'fixed4_64': 2436380, 'fixed4_32': 2466655, 'adaptive': 2581139, 'turn25_64': 2437641}
+switch {'forward': 7651476, 'guard': 8088177, 'fixed2_64': 6475619, 'fixed2_32': 6239614, 'fixed3_64': 6645797, 'fixed4_64': 3491835, 'fixed4_32': 3545015, 'adaptive': 3546096, 'turn25_64': 4933081}
+cold {'forward': 8002837, 'guard': 7493638, 'fixed2_64': 7624465, 'fixed2_32': 7535000, 'fixed3_64': 7555881, 'fixed4_64': 3435118, 'fixed4_32': 3430882, 'adaptive': 3575090, 'turn25_64': 4750706}
+return {'forward': 7769846, 'guard': 7856606, 'fixed2_64': 4883955, 'fixed2_32': 4955874, 'fixed3_64': 5014875, 'fixed4_64': 3445213, 'fixed4_32': 3537985, 'adaptive': 3624183, 'turn25_64': 6894914}
+alternating {'forward': 7750176, 'guard': 7571074, 'fixed2_64': 7629403, 'fixed2_32': 7161936, 'fixed3_64': 5533378, 'fixed4_64': 3556872, 'fixed4_32': 3471733, 'adaptive': 3594249, 'turn25_64': 6316902}
+early {'forward': 7782203, 'guard': 7322380, 'fixed2_64': 7276170, 'fixed2_32': 7414127, 'fixed3_64': 2921301, 'fixed4_64': 2993911, 'fixed4_32': 3249908, 'adaptive': 3040912, 'turn25_64': 3541989}
+sparse {'forward': 1424682, 'guard': 1467506, 'fixed2_64': 1554960, 'fixed2_32': 1513346, 'fixed3_64': 1597363, 'fixed4_64': 1915613, 'fixed4_32': 1856535, 'adaptive': 1925428, 'turn25_64': 1979099}
+full {'forward': 7307006, 'guard': 7449521, 'fixed2_64': 7433486, 'fixed2_32': 7768764, 'fixed3_64': 7263289, 'fixed4_64': 7531725, 'fixed4_32': 7505926, 'adaptive': 7363722, 'turn25_64': 7562392}
+overflow {'forward': 2499406, 'guard': 2350580, 'fixed2_64': 2511183, 'fixed2_32': 2561979, 'fixed3_64': 2232991, 'fixed4_64': 2196378, 'fixed4_32': 2475539, 'adaptive': 2340766, 'turn25_64': 2440326}
+mixedwidth {'forward': 2330230, 'guard': 2594929, 'fixed2_64': 2291382, 'fixed2_32': 2284590, 'fixed3_64': 2247495, 'fixed4_64': 2145070, 'fixed4_32': 2350401, 'adaptive': 2301646, 'turn25_64': 2445844}
+all {'forward': 60259735, 'guard': 59114172, 'fixed2_64': 50146007, 'fixed2_32': 49967074, 'fixed3_64': 43599508, 'fixed4_64': 33148115, 'fixed4_32': 33890579, 'adaptive': 33893231, 'turn25_64': 43302894} normal {'forward': 55430099, 'guard': 54168663, 'fixed2_64': 45343442, 'fixed2_32': 45120505, 'fixed3_64': 39119022, 'fixed4_64': 28806667, 'fixed4_32': 29064639, 'adaptive': 29250819, 'turn25_64': 38416724} target {'forward': 15520022, 'guard': 15427680, 'fixed2_64': 12513358, 'fixed2_32': 12117810, 'fixed3_64': 10548253, 'fixed4_64': 7002085, 'fixed4_32': 7009718, 'adaptive': 7218432, 'turn25_64': 13211816} CPU sums {'forward': 60184138, 'guard': 59031849, 'fixed2_64': 50116491, 'fixed2_32': 49937728, 'fixed3_64': 43573948, 'fixed4_64': 33122862, 'fixed4_32': 33866201, 'adaptive': 33870096, 'turn25_64': 43279461}
+gate ratios (0.5601788105159302, 1.008955288024123, 1.0000782518351192) gates [True, True, True]
+PASS: exact source/receipt hashes, 360 case-arm deterministic records, storage, convolution and prefix ledgers
