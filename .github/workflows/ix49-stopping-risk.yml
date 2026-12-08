@@ -224,3 +224,24 @@ jobs:
       - name: Time packed and object caches on hosted CPU
         run: |
           node --expose-gc paper/strategy9/ix67_weighted_admission/timing.js
+  ix68:
+    name: IX-68 fixed-schedule adaptive bypass
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay deterministic IX-68 receipts
+        run: |
+          p=paper/strategy9/ix68_adaptive_bypass
+          for mode in audit matched fresh generated-matched generated-fresh; do
+            node "$p/study.js" "$mode" > "/tmp/ix68-$mode.json"
+            cmp "/tmp/ix68-$mode.json" "$p/$mode.json"
+          done
+          node "$p/verify.js" > /tmp/ix68-summary.json
+          cmp /tmp/ix68-summary.json "$p/summary.json"
+      - name: Time fixed-schedule caches on hosted CPU
+        run: |
+          node --expose-gc paper/strategy9/ix68_adaptive_bypass/timing.js
