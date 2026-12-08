@@ -1,0 +1,279 @@
+{
+  "checked_at_utc": "2026-12-08T08:48:46.311574+00:00",
+  "backend": "ibm_fez",
+  "plan": "open",
+  "calibration_timestamp": "2026-12-08T16:30:10+08:00",
+  "usage_seconds": {
+    "usage_consumed_seconds": 534,
+    "usage_limit_seconds": 600,
+    "usage_remaining_seconds": 66
+  },
+  "verified_artifact": {
+    "zip_sha256": "4c777f1b3a69c8593c86710768a32a6cdfcce40d3b84b085e3c4c963df4fc11f",
+    "members": {
+      "compact.qpy": {
+        "name": "compact.qpy",
+        "bytes": 74367,
+        "sha256": "bd445da435718b5af9142b84175266ed99a0b4837d544b33ceee76793e0108a6",
+        "gitBlob": "8463d5fb2d3f2b09eeef4d23258337fc213bf98d"
+      },
+      "receipt.json": {
+        "name": "receipt.json",
+        "bytes": 221352,
+        "sha256": "f26c51a579e88bbe9b19481c97770d3e2c70b63adbfa62b03b01355291deb7d5",
+        "gitBlob": "c9f3259a3a03933d11d55afc8ef8fa9aab8d6dad"
+      },
+      "summary.json": {
+        "name": "summary.json",
+        "bytes": 1350,
+        "sha256": "390b6afafad74fa06f69f69702c3f1251f10d727481252add49ce387a9cb9abc",
+        "gitBlob": "7dad2d47d28bb41fa92fa29e8b2b45a9f8aa435a"
+      }
+    },
+    "roster": [
+      "selected",
+      "selected_readout_zero",
+      "selected_readout_one"
+    ]
+  },
+  "paths_scored": 3348,
+  "ranking": "selected instruction counts times calibrated errors for CZ, SX, X and measurement, summed; ties use maximum used CZ error then lexicographic site order",
+  "eligible_paths": "distinct, nonfaulty sites with calibrated reset, exact single-site native support across all three PUBs, and bidirectional calibrated CZ on every path edge",
+  "selected_path": [
+    105,
+    117,
+    125,
+    124,
+    123,
+    136,
+    143,
+    144,
+    145,
+    146
+  ],
+  "top_10_candidates": [
+    {
+      "path": [
+        105,
+        117,
+        125,
+        124,
+        123,
+        136,
+        143,
+        144,
+        145,
+        146
+      ],
+      "weighted_gate_error": 0.9240168718265788,
+      "weighted_error_by_operation": {
+        "sx": 0.16956879391689325,
+        "cz": 0.7031952439119296,
+        "x": 0.006575099622755919,
+        "measure": 0.044677734375
+      },
+      "max_used_cz_error": 0.002841506302508928
+    },
+    {
+      "path": [
+        117,
+        125,
+        124,
+        123,
+        136,
+        143,
+        144,
+        145,
+        146,
+        147
+      ],
+      "weighted_gate_error": 0.9395649733081433,
+      "weighted_error_by_operation": {
+        "sx": 0.16363900047858285,
+        "cz": 0.7278163698113684,
+        "x": 0.006117415518191935,
+        "measure": 0.0419921875
+      },
+      "max_used_cz_error": 0.00507271689064287
+    },
+    {
+      "path": [
+        105,
+        117,
+        125,
+        124,
+        123,
+        136,
+        143,
+        142,
+        141,
+        140
+      ],
+      "weighted_gate_error": 0.9398798315026929,
+      "weighted_error_by_operation": {
+        "sx": 0.16659305573442973,
+        "cz": 0.7232623396756677,
+        "x": 0.006445334530095537,
+        "measure": 0.0435791015625
+      },
+      "max_used_cz_error": 0.002841506302508928
+    },
+    {
+      "path": [
+        146,
+        145,
+        144,
+        143,
+        136,
+        123,
+        124,
+        125,
+        117,
+        105
+      ],
+      "weighted_gate_error": 0.9440284609577927,
+      "weighted_error_by_operation": {
+        "sx": 0.17095701433952315,
+        "cz": 0.7050907376154489,
+        "x": 0.006457271502820569,
+        "measure": 0.0615234375
+      },
+      "max_used_cz_error": 0.002841506302508928
+    },
+    {
+      "path": [
+        104,
+        105,
+        117,
+        125,
+        124,
+        123,
+        136,
+        143,
+        144,
+        145
+      ],
+      "weighted_gate_error": 0.9508599776901924,
+      "weighted_error_by_operation": {
+        "sx": 0.17705222793033054,
+        "cz": 0.7221553015194433,
+        "x": 0.006486432615418578,
+        "measure": 0.045166015625
+      },
+      "max_used_cz_error": 0.002841506302508928
+    },
+    {
+      "path": [
+        106,
+        105,
+        117,
+        125,
+        124,
+        123,
+        136,
+        143,
+        144,
+        145
+      ],
+      "weighted_gate_error": 0.9529006522304991,
+      "weighted_error_by_operation": {
+        "sx": 0.17595538451896062,
+        "cz": 0.7252928194711199,
+        "x": 0.006486432615418578,
+        "measure": 0.045166015625
+      },
+      "max_used_cz_error": 0.002841506302508928
+    },
+    {
+      "path": [
+        145,
+        144,
+        143,
+        136,
+        123,
+        124,
+        125,
+        117,
+        105,
+        104
+      ],
+      "weighted_gate_error": 0.9551995977992201,
+      "weighted_error_by_operation": {
+        "sx": 0.17662303351654518,
+        "cz": 0.7111071267498764,
+        "x": 0.006922562532798565,
+        "measure": 0.060546875
+      },
+      "max_used_cz_error": 0.002841506302508928
+    },
+    {
+      "path": [
+        140,
+        141,
+        142,
+        143,
+        136,
+        123,
+        124,
+        125,
+        117,
+        105
+      ],
+      "weighted_gate_error": 0.9553445850046618,
+      "weighted_error_by_operation": {
+        "sx": 0.1694037245278358,
+        "cz": 0.718108249563945,
+        "x": 0.006309173412881002,
+        "measure": 0.0615234375
+      },
+      "max_used_cz_error": 0.002841506302508928
+    },
+    {
+      "path": [
+        145,
+        144,
+        143,
+        136,
+        123,
+        124,
+        125,
+        117,
+        105,
+        106
+      ],
+      "weighted_gate_error": 0.9558473203694369,
+      "weighted_error_by_operation": {
+        "sx": 0.17552619010517528,
+        "cz": 0.713584114606463,
+        "x": 0.006922562532798565,
+        "measure": 0.059814453125
+      },
+      "max_used_cz_error": 0.002841506302508928
+    },
+    {
+      "path": [
+        104,
+        105,
+        117,
+        125,
+        124,
+        123,
+        136,
+        143,
+        142,
+        141
+      ],
+      "weighted_gate_error": 0.958226179880663,
+      "weighted_error_by_operation": {
+        "sx": 0.1749682540608309,
+        "cz": 0.7348780377643733,
+        "x": 0.006387700555458867,
+        "measure": 0.0419921875
+      },
+      "max_used_cz_error": 0.002841506302508928
+    }
+  ],
+  "outcomes_accessed": 0,
+  "probe_jobs": 0,
+  "execution_jobs": 0
+}

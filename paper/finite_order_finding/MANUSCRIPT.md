@@ -151,6 +151,8 @@ The limitations include the tiny special-form instance, limited dense-unitary co
 
 ## 6. Conclusion
 
+The ten-wire N=31 follow-up completed CPU verification and read-only Fez preparation. Its frozen circuit uses 372 CZ gates at depth 746. The paired compiler gate failed, so the registered follow-up permits only a single-arm feasibility test. Fez reported 66 seconds available against the 70 seconds required to protect the reserve, and the provider cost bound remained unverified. The follow-up contributed zero hardware shots and zero QPU seconds to the campaign. Hardware feasibility remains unmeasured. [Ten-wire evidence and admission receipt](../../research/shor_toy_efficiency/shor_final10/live_fez_gate/README.md)
+
 The finite exact-synthesis comparison passes; the recycling advancement gate fails. Matched-duration calibration resolves a transverse spectator response in both paths, with unresolved aggregate norm loss. These data motivate exposure-aware validation of dynamic circuits and explicit limits on calibration transfer. Provenance and negative results support independent review of the finite claims.
 
 ## Data and code availability
