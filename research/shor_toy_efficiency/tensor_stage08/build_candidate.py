@@ -168,12 +168,15 @@ def verify_runtime(circuits,reg):
     ck(params["options"]["scheduler_timing"] is True,"serialized scheduler request")
     ck(decoded.shots==SHOTS and len(decoded.items)==16,"decoded PUB contract")
     ck(opts.execution.init_qubits is True and opts.execution.rep_delay==.00025,"decoded execution options")
-    ck(opts.execution.scheduler_timing is True,"decoded scheduler timing request")
+    # Runtime 0.52's decoder does not reconstruct scheduler_timing from
+    # the wire schema. The encoded outbound field above is the contract.
+    decoded_scheduler_timing=opts.execution.scheduler_timing
+    print("TG08_LOCAL_OPTION_AUDIT "+json.dumps({"wire_scheduler_timing":params["options"]["scheduler_timing"],"decoded_scheduler_timing_repr":repr(decoded_scheduler_timing),"envelope_cap":execution.max_execution_time}),flush=True)
     for item,c,row in zip(decoded.items,circuits,reg["registry_rows"],strict=True):
         actual=item.circuit
         ck(actual.name==c.name and actual.num_qubits==156 and actual.cregs==c.cregs and actual.global_phase==c.global_phase and actual.data==c.data,"Executor circuit equality")
         ck(signature(actual)==row["ordered_with_barriers"],"Executor preserved delay and branches")
-    return {"local_only":True,"pubs":len(decoded.items),"scheduler_timing_requested":True,"max_execution_time":5,"shots_per_pub":SHOTS,"delay_instructions":sum(r["padding_ticks"]>0 for r in reg["registry_rows"])}
+    return {"local_only":True,"pubs":len(decoded.items),"scheduler_timing_requested_on_wire":True,"decoded_scheduler_timing_repr":repr(decoded_scheduler_timing),"max_execution_time":5,"shots_per_pub":SHOTS,"delay_instructions":sum(r["padding_ticks"]>0 for r in reg["registry_rows"])}
 def build(out):
     ck(qiskit.__version__=="2.6.2" and runtime.__version__=="0.52.0","pinned software")
     archive=PARENT/"live_fez_gate/tg-shor-07-original.zip"
