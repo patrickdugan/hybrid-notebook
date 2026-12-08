@@ -1,0 +1,297 @@
+=== build.log ===
+
+=== ubsan-build.log ===
+
+=== export.log ===
+	Command being timed: "node export.js fixtures"
+	User time (seconds): 9.53
+	System time (seconds): 0.44
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 116536
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36013
+	Voluntary context switches: 16747
+	Involuntary context switches: 34
+	Swaps: 0
+	File system inputs: 80
+	File system outputs: 24192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== export-replay.log ===
+	Command being timed: "node export.js fixtures-replay"
+	User time (seconds): 9.44
+	System time (seconds): 0.53
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 118648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36504
+	Voluntary context switches: 16511
+	Involuntary context switches: 62
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 24184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== timed128.log ===
+parser_rejects=126 valid_controls=21 signed128_boundaries=5
+dim=128 cpu=0 cases=31 schoolbook_coeff_checks=0 sizeof_service=7360 sizeof_run=448
+	Command being timed: "/tmp/tg21 3 timing 128 fixtures"
+	User time (seconds): 0.71
+	System time (seconds): 0.00
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3512
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 902
+	Voluntary context switches: 1
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== timed512.log ===
+parser_rejects=126 valid_controls=21 signed128_boundaries=5
+dim=512 cpu=0 cases=32 schoolbook_coeff_checks=0 sizeof_service=7360 sizeof_run=448
+	Command being timed: "/tmp/tg21 3 timing 512 fixtures"
+	User time (seconds): 6.54
+	System time (seconds): 0.01
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7064
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1837
+	Voluntary context switches: 2
+	Involuntary context switches: 57
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== timed1024.log ===
+parser_rejects=126 valid_controls=21 signed128_boundaries=5
+dim=1024 cpu=0 cases=24 schoolbook_coeff_checks=0 sizeof_service=7360 sizeof_run=448
+	Command being timed: "/tmp/tg21 3 timing 1024 fixtures"
+	User time (seconds): 16.52
+	System time (seconds): 0.03
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9816
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3202
+	Voluntary context switches: 2
+	Involuntary context switches: 45
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== audit128.log ===
+parser_rejects=126 valid_controls=21 signed128_boundaries=5
+dim=128 cpu=0 cases=31 schoolbook_coeff_checks=101376 sizeof_service=7360 sizeof_run=448
+	Command being timed: "/tmp/tg21 1 audit 128 fixtures"
+	User time (seconds): 0.29
+	System time (seconds): 0.00
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3412
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 900
+	Voluntary context switches: 3
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 72
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== audit512.log ===
+parser_rejects=126 valid_controls=21 signed128_boundaries=5
+dim=512 cpu=0 cases=32 schoolbook_coeff_checks=413696 sizeof_service=7360 sizeof_run=448
+	Command being timed: "/tmp/tg21 1 audit 512 fixtures"
+	User time (seconds): 3.25
+	System time (seconds): 0.01
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1837
+	Voluntary context switches: 2
+	Involuntary context switches: 34
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 80
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== audit1024.log ===
+parser_rejects=126 valid_controls=21 signed128_boundaries=5
+dim=1024 cpu=0 cases=24 schoolbook_coeff_checks=303104 sizeof_service=7360 sizeof_run=448
+	Command being timed: "/tmp/tg21 1 audit 1024 fixtures"
+	User time (seconds): 7.02
+	System time (seconds): 0.01
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2733
+	Voluntary context switches: 2
+	Involuntary context switches: 53
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== ubsan128.log ===
+parser_rejects=126 valid_controls=21 signed128_boundaries=5
+dim=128 cpu=0 cases=31 schoolbook_coeff_checks=101376 sizeof_service=7360 sizeof_run=448
+	Command being timed: "/tmp/tg21-ubsan 1 audit 128 fixtures"
+	User time (seconds): 0.82
+	System time (seconds): 0.00
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4244
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1003
+	Voluntary context switches: 2
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 80
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== ubsan512.log ===
+parser_rejects=126 valid_controls=21 signed128_boundaries=5
+dim=512 cpu=0 cases=32 schoolbook_coeff_checks=413696 sizeof_service=7360 sizeof_run=448
+	Command being timed: "/tmp/tg21-ubsan 1 audit 512 fixtures"
+	User time (seconds): 9.86
+	System time (seconds): 0.00
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7704
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1935
+	Voluntary context switches: 2
+	Involuntary context switches: 52
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 80
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== ubsan1024.log ===
+parser_rejects=126 valid_controls=21 signed128_boundaries=5
+dim=1024 cpu=0 cases=24 schoolbook_coeff_checks=303104 sizeof_service=7360 sizeof_run=448
+	Command being timed: "/tmp/tg21-ubsan 1 audit 1024 fixtures"
+	User time (seconds): 23.74
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2830
+	Voluntary context switches: 1
+	Involuntary context switches: 119
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
