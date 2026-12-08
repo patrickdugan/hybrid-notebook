@@ -1,0 +1,3373 @@
+{
+  "input_commit": "ff1d7e3b6e1a05f117f3ff9f2b5416c1dd7a5370",
+  "input_blobs": {
+    "tensor_stage08/hardware_execution/analysis-receipt.json": "354e28a86a62cdc433585886e5f857417faa6204",
+    "tensor_stage07/hardware_execution/analysis-receipt.json": "0021766858ff2469ce21069027482f0f84cc1d9b"
+  },
+  "id": "RAMSEY-RESPONSE-01",
+  "scope": "retrospective generic spectator-response modeling; no circuit generation, physical detuning identification, entangled-state transfer or QPU use",
+  "normalized_time_reference_ticks": 1024,
+  "normalized_time_reference_us": 4.096,
+  "source_cells": [
+    {
+      "mode": "static",
+      "command": 0,
+      "late": [
+        0.9921875,
+        -0.09375
+      ],
+      "early": [
+        0.4140625,
+        -0.6328125
+      ]
+    },
+    {
+      "mode": "static",
+      "command": 3,
+      "late": [
+        1,
+        0.0234375
+      ],
+      "early": [
+        0.3125,
+        -0.6796875
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "command": 0,
+      "late": [
+        0.984375,
+        -0.0390625
+      ],
+      "early": [
+        0.484375,
+        -0.65625
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "command": 3,
+      "late": [
+        0.9921875,
+        -0.125
+      ],
+      "early": [
+        0.2734375,
+        -0.734375
+      ]
+    }
+  ],
+  "full_fit": {
+    "pooled": {
+      "complex": [
+        0.411734819559059,
+        -0.6552377140041877
+      ],
+      "modulus": 0.7738617599356907,
+      "phase_deg": -57.855783964745825
+    },
+    "static": {
+      "complex": [
+        0.3845588685483377,
+        -0.6400232657809343
+      ],
+      "modulus": 0.7466694744798866,
+      "phase_deg": -59.000388539955104
+    },
+    "dynamic": {
+      "complex": [
+        0.4392306262776436,
+        -0.6706312333519173
+      ],
+      "modulus": 0.8016668848139885,
+      "phase_deg": -56.77716410883477
+    }
+  },
+  "cross_validation": [
+    {
+      "kind": "command",
+      "model": "identity",
+      "test_vectors": 4,
+      "component_rmse": 0.6235701417480535,
+      "component_mae": 0.619140625,
+      "component_clips": 0
+    },
+    {
+      "kind": "command",
+      "model": "radial_only",
+      "test_vectors": 4,
+      "component_rmse": 0.47701043146851996,
+      "component_mae": 0.4070592871227371,
+      "component_clips": 0
+    },
+    {
+      "kind": "command",
+      "model": "unit_rotation",
+      "test_vectors": 4,
+      "component_rmse": 0.21225358375563758,
+      "component_mae": 0.18782542809536823,
+      "component_clips": 0
+    },
+    {
+      "kind": "command",
+      "model": "complex_shared",
+      "test_vectors": 4,
+      "component_rmse": 0.12911110993212999,
+      "component_mae": 0.11573412453975346,
+      "component_clips": 0
+    },
+    {
+      "kind": "command",
+      "model": "direct_early_mean",
+      "test_vectors": 4,
+      "component_rmse": 0.12159673762713578,
+      "component_mae": 0.109375,
+      "component_clips": 0
+    },
+    {
+      "kind": "command",
+      "model": "complex_mode_specific",
+      "test_vectors": 4,
+      "component_rmse": 0.12825594916394448,
+      "component_mae": 0.11458776276713338,
+      "component_clips": 0
+    },
+    {
+      "kind": "mode",
+      "model": "identity",
+      "test_vectors": 4,
+      "component_rmse": 0.6235701417480535,
+      "component_mae": 0.619140625,
+      "component_clips": 0
+    },
+    {
+      "kind": "mode",
+      "model": "radial_only",
+      "test_vectors": 4,
+      "component_rmse": 0.46740189920233655,
+      "component_mae": 0.3714448795833336,
+      "component_clips": 0
+    },
+    {
+      "kind": "mode",
+      "model": "unit_rotation",
+      "test_vectors": 4,
+      "component_rmse": 0.1742782941629518,
+      "component_mae": 0.15351668370478722,
+      "component_clips": 0
+    },
+    {
+      "kind": "mode",
+      "model": "complex_shared",
+      "test_vectors": 4,
+      "component_rmse": 0.07782951098081205,
+      "component_mae": 0.0622648513185896,
+      "component_clips": 0
+    },
+    {
+      "kind": "mode",
+      "model": "direct_early_mean",
+      "test_vectors": 4,
+      "component_rmse": 0.06949393310412967,
+      "component_mae": 0.05859375,
+      "component_clips": 0
+    }
+  ],
+  "split_predictions": [
+    {
+      "split": "command_0_to_3",
+      "kind": "command",
+      "model": "identity",
+      "transfer": [
+        1,
+        0
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            1,
+            0.0234375
+          ],
+          "error": [
+            0.6875,
+            0.703125
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.9921875,
+            -0.125
+          ],
+          "error": [
+            0.71875,
+            0.609375
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.6809883385106532,
+      "mae": 0.6796875
+    },
+    {
+      "split": "command_0_to_3",
+      "kind": "command",
+      "model": "radial_only",
+      "transfer": [
+        0.49527568844408526,
+        0
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            0.49527568844408526,
+            0.011608023947908249
+          ],
+          "error": [
+            0.18277568844408526,
+            0.6912955239479083
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.4914063471281158,
+            -0.06190946105551066
+          ],
+          "error": [
+            0.21796884712811582,
+            0.6724655389444893
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.5027466491939266,
+      "mae": 0.4411263996161497
+    },
+    {
+      "split": "command_0_to_3",
+      "kind": "command",
+      "model": "unit_rotation",
+      "transfer": [
+        0.6245755426728208,
+        -0.7809643983530564
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            0.6428793957592206,
+            -0.7663259090716622
+          ],
+          "error": [
+            0.3303793957592206,
+            -0.0866384090716622
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.5220754964515574,
+            -0.8529350568250257
+          ],
+          "error": [
+            0.24863799645155737,
+            -0.11856005682502568
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.21939353877364662,
+      "mae": 0.19605396452686646
+    },
+    {
+      "split": "command_0_to_3",
+      "kind": "command",
+      "model": "complex_shared",
+      "transfer": [
+        0.49527568844408526,
+        -0.6192888667868465
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            0.509790271259402,
+            -0.6076808428389382
+          ],
+          "error": [
+            0.19729027125940202,
+            0.0720066571610618
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.41399523877976,
+            -0.6763601335705849
+          ],
+          "error": [
+            0.14055773877976002,
+            0.05801486642941511
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.12964433314536086,
+      "mae": 0.11696738340740974
+    },
+    {
+      "split": "command_0_to_3",
+      "kind": "command",
+      "model": "direct_early_mean",
+      "transfer": null,
+      "rows": [
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            0.44921875,
+            -0.64453125
+          ],
+          "error": [
+            0.13671875,
+            0.03515625
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.44921875,
+            -0.64453125
+          ],
+          "error": [
+            0.17578125,
+            0.08984375
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.12134550442975833,
+      "mae": 0.109375
+    },
+    {
+      "split": "command_0_to_3",
+      "kind": "command",
+      "model": "complex_mode_specific",
+      "transfer": {
+        "static": [
+          0.4733607816628772,
+          -0.5930682725987834
+        ],
+        "dynamic": [
+          0.5177032891013144,
+          -0.6461228853531223
+        ]
+      },
+      "rows": [
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            0.4872608193019112,
+            -0.5819738792785597
+          ],
+          "error": [
+            0.17476081930191117,
+            0.0977136207214403
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.43289337148607,
+            -0.7057879614489654
+          ],
+          "error": [
+            0.15945587148607,
+            0.028587038551034616
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.1287756667251903,
+      "mae": 0.11512933751511402
+    },
+    {
+      "split": "command_3_to_0",
+      "kind": "command",
+      "model": "identity",
+      "transfer": [
+        1,
+        0
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.9921875,
+            -0.09375
+          ],
+          "error": [
+            0.578125,
+            0.5390625
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.984375,
+            -0.0390625
+          ],
+          "error": [
+            0.5,
+            0.6171875
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.560298425994465,
+      "mae": 0.55859375
+    },
+    {
+      "split": "command_3_to_0",
+      "kind": "command",
+      "model": "radial_only",
+      "transfer": [
+        0.3297333577399475,
+        0
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.32715731588260416,
+            -0.030912502288120078
+          ],
+          "error": [
+            -0.08690518411739584,
+            0.60189999771188
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.3245812740252608,
+            -0.012880209286716699
+          ],
+          "error": [
+            -0.15979372597473918,
+            0.6433697907132833
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.4498040797767911,
+      "mae": 0.37299217462932455
+    },
+    {
+      "split": "command_3_to_0",
+      "kind": "command",
+      "model": "unit_rotation",
+      "transfer": [
+        0.43090522349517707,
+        -0.9023971899139378
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.3429390398821893,
+            -0.935744576570408
+          ],
+          "error": [
+            -0.07112346011781068,
+            -0.302932076570408
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.3889224391470517,
+            -0.9051294691143128
+          ],
+          "error": [
+            -0.09545256085294829,
+            -0.2488794691143128
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.20486493789470012,
+      "mae": 0.17959689166386994
+    },
+    {
+      "split": "command_3_to_0",
+      "kind": "command",
+      "model": "complex_shared",
+      "transfer": [
+        0.3297333577399475,
+        -0.6905241320397828
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.2624206785038745,
+            -0.716041914546342
+          ],
+          "error": [
+            -0.15164182149612548,
+            -0.08322941454634203
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.2976076751174568,
+            -0.6926149017633779
+          ],
+          "error": [
+            -0.18676732488254322,
+            -0.03636490176337792
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.12857567537877373,
+      "mae": 0.11450086567209716
+    },
+    {
+      "split": "command_3_to_0",
+      "kind": "command",
+      "model": "direct_early_mean",
+      "transfer": null,
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.29296875,
+            -0.70703125
+          ],
+          "error": [
+            -0.12109375,
+            -0.07421875
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.29296875,
+            -0.70703125
+          ],
+          "error": [
+            -0.19140625,
+            -0.05078125
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.12184745281626735,
+      "mae": 0.109375
+    },
+    {
+      "split": "command_3_to_0",
+      "kind": "command",
+      "model": "complex_mode_specific",
+      "transfer": {
+        "static": [
+          0.29640700298908074,
+          -0.6866345391325566
+        ],
+        "dynamic": [
+          0.3630759841318279,
+          -0.6944156240463839
+        ]
+      },
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.2297193352345514,
+            -0.7090583633258098
+          ],
+          "error": [
+            -0.1843431647654486,
+            -0.07624586332580985
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.3302773115654562,
+            -0.6977480355508087
+          ],
+          "error": [
+            -0.1540976884345438,
+            -0.041498035550808665
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.12773411702192697,
+      "mae": 0.11404618801915273
+    },
+    {
+      "split": "mode_static_to_dynamic",
+      "kind": "mode",
+      "model": "identity",
+      "transfer": [
+        1,
+        0
+      ],
+      "rows": [
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.984375,
+            -0.0390625
+          ],
+          "error": [
+            0.5,
+            0.6171875
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.9921875,
+            -0.125
+          ],
+          "error": [
+            0.71875,
+            0.609375
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.6162101636781988,
+      "mae": 0.611328125
+    },
+    {
+      "split": "mode_static_to_dynamic",
+      "kind": "mode",
+      "model": "radial_only",
+      "transfer": [
+        0.3845588685483377,
+        0
+      ],
+      "rows": [
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.3785501362272699,
+            -0.015021830802669441
+          ],
+          "error": [
+            -0.1058248637727301,
+            0.6412281691973306
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.3815545023878038,
+            -0.04806985856854221
+          ],
+          "error": [
+            0.1081170023878038,
+            0.6863051414314578
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.475677543122769,
+      "mae": 0.38536879419733056
+    },
+    {
+      "split": "mode_static_to_dynamic",
+      "kind": "mode",
+      "model": "unit_rotation",
+      "transfer": [
+        0.5150322621883169,
+        -0.8571707933108692
+      ],
+      "rows": [
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.47350164897791863,
+            -0.863895947407118
+          ],
+          "error": [
+            -0.010873351022081368,
+            -0.20764594740711795
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.403862223476112,
+            -0.9148531792616676
+          ],
+          "error": [
+            0.130424723476112,
+            -0.18047817926166765
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.1523302751593359,
+      "mae": 0.13235555029174473
+    },
+    {
+      "split": "mode_static_to_dynamic",
+      "kind": "mode",
+      "model": "complex_shared",
+      "transfer": [
+        0.3845588685483377,
+        -0.6400232657809343
+      ],
+      "rows": [
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.35354922740770217,
+            -0.6450447330557766
+          ],
+          "error": [
+            -0.13082577259229783,
+            0.011205266944223413
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.301551594165187,
+            -0.6830929425855629
+          ],
+          "error": [
+            0.02811409416518701,
+            0.05128205741443714
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.07187000849632891,
+      "mae": 0.05535679777903635
+    },
+    {
+      "split": "mode_static_to_dynamic",
+      "kind": "mode",
+      "model": "direct_early_mean",
+      "transfer": null,
+      "rows": [
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "test_late": [
+            0.984375,
+            -0.0390625
+          ],
+          "observed_early": [
+            0.484375,
+            -0.65625
+          ],
+          "prediction": [
+            0.36328125,
+            -0.65625
+          ],
+          "error": [
+            -0.12109375,
+            0
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "test_late": [
+            0.9921875,
+            -0.125
+          ],
+          "observed_early": [
+            0.2734375,
+            -0.734375
+          ],
+          "prediction": [
+            0.36328125,
+            -0.65625
+          ],
+          "error": [
+            0.08984375,
+            0.078125
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.08491041062220374,
+      "mae": 0.072265625
+    },
+    {
+      "split": "mode_dynamic_to_static",
+      "kind": "mode",
+      "model": "identity",
+      "transfer": [
+        1,
+        0
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.9921875,
+            -0.09375
+          ],
+          "error": [
+            0.578125,
+            0.5390625
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            1,
+            0.0234375
+          ],
+          "error": [
+            0.6875,
+            0.703125
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.6308442577523097,
+      "mae": 0.626953125
+    },
+    {
+      "split": "mode_dynamic_to_static",
+      "kind": "mode",
+      "model": "radial_only",
+      "transfer": [
+        0.4392306262776436,
+        0
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.4357991370098495,
+            -0.04117787121352909
+          ],
+          "error": [
+            0.021736637009849513,
+            0.5916346287864709
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            0.4392306262776436,
+            0.010294467803382272
+          ],
+          "error": [
+            0.1267306262776436,
+            0.6899819678033823
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.4589770644864389,
+      "mae": 0.35752096496933655
+    },
+    {
+      "split": "mode_dynamic_to_static",
+      "kind": "mode",
+      "model": "unit_rotation",
+      "transfer": [
+        0.54789668202343,
+        -0.8365460093908264
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.46519005081473197,
+            -0.8813758076321571
+          ],
+          "error": [
+            0.05112755081473197,
+            -0.24856330763215706
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            0.5675032291185275,
+            -0.8237046809059022
+          ],
+          "error": [
+            0.25500322911852746,
+            -0.1440171809059022
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.19375586417597204,
+      "mae": 0.17467781711782968
+    },
+    {
+      "split": "mode_dynamic_to_static",
+      "kind": "mode",
+      "model": "complex_shared",
+      "transfer": [
+        0.4392306262776436,
+        -0.6706312333519173
+      ],
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.3729274588831073,
+            -0.7065697980548846
+          ],
+          "error": [
+            -0.0411350411168927,
+            -0.07375729805488462
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            0.45494854580932914,
+            -0.660336765548535
+          ],
+          "error": [
+            0.14244854580932914,
+            0.019350734451464957
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.08336406562639744,
+      "mae": 0.06917290485814286
+    },
+    {
+      "split": "mode_dynamic_to_static",
+      "kind": "mode",
+      "model": "direct_early_mean",
+      "transfer": null,
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "test_late": [
+            0.9921875,
+            -0.09375
+          ],
+          "observed_early": [
+            0.4140625,
+            -0.6328125
+          ],
+          "prediction": [
+            0.37890625,
+            -0.6953125
+          ],
+          "error": [
+            -0.03515625,
+            -0.0625
+          ],
+          "component_clips": 0
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "test_late": [
+            1,
+            0.0234375
+          ],
+          "observed_early": [
+            0.3125,
+            -0.6796875
+          ],
+          "prediction": [
+            0.37890625,
+            -0.6953125
+          ],
+          "error": [
+            0.06640625,
+            -0.015625
+          ],
+          "component_clips": 0
+        }
+      ],
+      "rmse": 0.049487732262968466,
+      "mae": 0.044921875
+    }
+  ],
+  "families": [
+    "exponential",
+    "gaussian_quasistatic",
+    "binary_quasistatic",
+    "exponential_alias_plus1",
+    "exponential_alias_minus1",
+    "fixed_event_phase"
+  ],
+  "trajectories": [
+    {
+      "fit": "pooled",
+      "normalized_exposure": 0,
+      "predictions": {
+        "exponential": [
+          1,
+          0
+        ],
+        "gaussian_quasistatic": [
+          1,
+          0
+        ],
+        "binary_quasistatic": [
+          1,
+          0
+        ],
+        "exponential_alias_plus1": [
+          1,
+          0
+        ],
+        "exponential_alias_minus1": [
+          1,
+          0
+        ],
+        "fixed_event_phase": [
+          1,
+          0
+        ]
+      },
+      "max_vector_separation": 0,
+      "max_pair": null
+    },
+    {
+      "fit": "pooled",
+      "normalized_exposure": 0.25,
+      "predictions": {
+        "exponential": [
+          0.9081927328967054,
+          -0.23426499639873657
+        ],
+        "gaussian_quasistatic": [
+          0.9529138462256198,
+          -0.2458006441455868
+        ],
+        "binary_quasistatic": [
+          0.9541047988390812,
+          -0.24610784601981203
+        ],
+        "exponential_alias_plus1": [
+          0.23426499639873652,
+          0.9081927328967054
+        ],
+        "exponential_alias_minus1": [
+          -0.23426499639873644,
+          -0.9081927328967054
+        ],
+        "fixed_event_phase": [
+          0.4990224176212152,
+          -0.7941478170564746
+        ]
+      },
+      "max_vector_separation": 1.8758402156090872,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "pooled",
+      "normalized_exposure": 0.5,
+      "predictions": {
+        "exponential": [
+          0.7699339515486864,
+          -0.42551553460281083
+        ],
+        "gaussian_quasistatic": [
+          0.8208950262841958,
+          -0.4536799361289368
+        ],
+        "binary_quasistatic": [
+          0.8242646325274328,
+          -0.4555421995076434
+        ],
+        "exponential_alias_plus1": [
+          -0.7699339515486864,
+          0.4255155346028107
+        ],
+        "exponential_alias_minus1": [
+          -0.7699339515486865,
+          0.42551553460281055
+        ],
+        "fixed_event_phase": [
+          0.46804315973217403,
+          -0.7448472061863516
+        ]
+      },
+      "max_vector_separation": 1.8214642067046365,
+      "max_pair": [
+        "binary_quasistatic",
+        "exponential_alias_plus1"
+      ]
+    },
+    {
+      "fit": "pooled",
+      "normalized_exposure": 0.75,
+      "predictions": {
+        "exponential": [
+          0.599565024425627,
+          -0.5668186906477473
+        ],
+        "gaussian_quasistatic": [
+          0.629088730610624,
+          -0.5947299059473392
+        ],
+        "binary_quasistatic": [
+          0.6326287830869547,
+          -0.5980766120220979
+        ],
+        "exponential_alias_plus1": [
+          -0.5668186906477471,
+          -0.5995650244256271
+        ],
+        "exponential_alias_minus1": [
+          0.566818690647747,
+          0.5995650244256273
+        ],
+        "fixed_event_phase": [
+          0.43898709083317977,
+          -0.6986071719242158
+        ]
+      },
+      "max_vector_separation": 1.6501656239082538,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "pooled",
+      "normalized_exposure": 1,
+      "predictions": {
+        "exponential": [
+          0.41173481955905894,
+          -0.6552377140041877
+        ],
+        "gaussian_quasistatic": [
+          0.41173481955905894,
+          -0.6552377140041877
+        ],
+        "binary_quasistatic": [
+          0.41173481955905894,
+          -0.6552377140041877
+        ],
+        "exponential_alias_plus1": [
+          0.4117348195590591,
+          -0.6552377140041877
+        ],
+        "exponential_alias_minus1": [
+          0.41173481955905944,
+          -0.6552377140041875
+        ],
+        "fixed_event_phase": [
+          0.41173481955905894,
+          -0.6552377140041877
+        ]
+      },
+      "max_vector_separation": 5.4672143489065705e-16,
+      "max_pair": [
+        "exponential",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "pooled",
+      "normalized_exposure": 1.25,
+      "predictions": {
+        "exponential": [
+          0.22043531029256624,
+          -0.6915371861996905
+        ],
+        "gaussian_quasistatic": [
+          0.2034644183792859,
+          -0.6382970640730098
+        ],
+        "binary_quasistatic": [
+          0.19875763811686553,
+          -0.6235312192797486
+        ],
+        "exponential_alias_plus1": [
+          0.6915371861996904,
+          0.22043531029256636
+        ],
+        "exponential_alias_minus1": [
+          -0.6915371861996903,
+          -0.22043531029256677
+        ],
+        "fixed_event_phase": [
+          0.3861743663477168,
+          -0.6145606273564104
+        ]
+      },
+      "max_vector_separation": 1.4516410106093935,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "pooled",
+      "normalized_exposure": 1.5,
+      "predictions": {
+        "exponential": [
+          0.03819479044687601,
+          -0.6796893242062372
+        ],
+        "gaussian_quasistatic": [
+          0.031513865103907086,
+          -0.5607999788712825
+        ],
+        "binary_quasistatic": [
+          0.028941119730223296,
+          -0.5150170973857556
+        ],
+        "exponential_alias_plus1": [
+          -0.03819479044687621,
+          0.6796893242062372
+        ],
+        "exponential_alias_minus1": [
+          -0.0381947904468767,
+          0.6796893242062372
+        ],
+        "fixed_event_phase": [
+          0.3622007033162018,
+          -0.5764087698625523
+        ]
+      },
+      "max_vector_separation": 1.361523293164259,
+      "max_pair": [
+        "exponential",
+        "exponential_alias_plus1"
+      ]
+    },
+    {
+      "fit": "pooled",
+      "normalized_exposure": 2,
+      "predictions": {
+        "exponential": [
+          -0.2598109002161029,
+          -0.5395683638876091
+        ],
+        "gaussian_quasistatic": [
+          -0.15559088142837252,
+          -0.32312700220933477
+        ],
+        "binary_quasistatic": [
+          -0.08578079862403286,
+          -0.17814727991798546
+        ],
+        "exponential_alias_plus1": [
+          -0.25981090021610276,
+          -0.5395683638876092
+        ],
+        "exponential_alias_minus1": [
+          -0.2598109002161022,
+          -0.5395683638876095
+        ],
+        "fixed_event_phase": [
+          0.31862583209077744,
+          -0.5070634105355196
+        ]
+      },
+      "max_vector_separation": 0.5793493119649692,
+      "max_pair": [
+        "exponential",
+        "fixed_event_phase"
+      ]
+    },
+    {
+      "fit": "pooled",
+      "normalized_exposure": 3,
+      "predictions": {
+        "exponential": [
+          -0.4605187354226506,
+          -0.051921182614071984
+        ],
+        "gaussian_quasistatic": [
+          -0.09890713537075566,
+          -0.01115128450247881
+        ],
+        "binary_quasistatic": [
+          0.4648941965674317,
+          0.052414493959831804
+        ],
+        "exponential_alias_plus1": [
+          -0.46051873542265054,
+          -0.05192118261407226
+        ],
+        "exponential_alias_minus1": [
+          -0.4605187354226505,
+          -0.051921182614072935
+        ],
+        "fixed_event_phase": [
+          0.2465723471827429,
+          -0.3923969832760108
+        ]
+      },
+      "max_vector_separation": 0.9312760214354362,
+      "max_pair": [
+        "binary_quasistatic",
+        "exponential_alias_plus1"
+      ]
+    },
+    {
+      "fit": "static",
+      "normalized_exposure": 0,
+      "predictions": {
+        "exponential": [
+          1,
+          0
+        ],
+        "gaussian_quasistatic": [
+          1,
+          0
+        ],
+        "binary_quasistatic": [
+          1,
+          0
+        ],
+        "exponential_alias_plus1": [
+          1,
+          0
+        ],
+        "exponential_alias_minus1": [
+          1,
+          0
+        ],
+        "fixed_event_phase": [
+          1,
+          0
+        ]
+      },
+      "max_vector_separation": 0,
+      "max_pair": null
+    },
+    {
+      "fit": "static",
+      "normalized_exposure": 0.25,
+      "predictions": {
+        "exponential": [
+          0.8989364919896975,
+          -0.23667185692777465
+        ],
+        "gaussian_quasistatic": [
+          0.9495491217212533,
+          -0.24999714205003273
+        ],
+        "binary_quasistatic": [
+          0.9510841685646267,
+          -0.2504012889393065
+        ],
+        "exponential_alias_plus1": [
+          0.23667185692777465,
+          0.8989364919896975
+        ],
+        "exponential_alias_minus1": [
+          -0.23667185692777454,
+          -0.8989364919896975
+        ],
+        "fixed_event_phase": [
+          0.47875853984947314,
+          -0.7968002541500504
+        ]
+      },
+      "max_vector_separation": 1.8591399995615008,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "static",
+      "normalized_exposure": 0.5,
+      "predictions": {
+        "exponential": [
+          0.7520732487691024,
+          -0.4255059376386826
+        ],
+        "gaussian_quasistatic": [
+          0.8090549920355512,
+          -0.45774491188295985
+        ],
+        "binary_quasistatic": [
+          0.8133665540850172,
+          -0.46018429562057855
+        ],
+        "exponential_alias_plus1": [
+          -0.7520732487691024,
+          0.4255059376386826
+        ],
+        "exponential_alias_minus1": [
+          -0.7520732487691025,
+          0.42550593763868244
+        ],
+        "fixed_event_phase": [
+          0.4450395757829072,
+          -0.7406816120755643
+        ]
+      },
+      "max_vector_separation": 1.798624186885851,
+      "max_pair": [
+        "binary_quasistatic",
+        "exponential_alias_plus1"
+      ]
+    },
+    {
+      "fit": "static",
+      "normalized_exposure": 0.75,
+      "predictions": {
+        "exponential": [
+          0.5753608075730511,
+          -0.560497387233592
+        ],
+        "gaussian_quasistatic": [
+          0.6077552245037606,
+          -0.5920549521765482
+        ],
+        "binary_quasistatic": [
+          0.6122229217609051,
+          -0.5964072344429455
+        ],
+        "exponential_alias_plus1": [
+          -0.560497387233592,
+          -0.5753608075730511
+        ],
+        "exponential_alias_minus1": [
+          0.5604973872335921,
+          0.5753608075730511
+        ],
+        "fixed_event_phase": [
+          0.4136954383629423,
+          -0.6885154059746882
+        ]
+      },
+      "max_vector_separation": 1.6064835884462645,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "static",
+      "normalized_exposure": 1,
+      "predictions": {
+        "exponential": [
+          0.38455886854833776,
+          -0.6400232657809343
+        ],
+        "gaussian_quasistatic": [
+          0.38455886854833776,
+          -0.6400232657809343
+        ],
+        "binary_quasistatic": [
+          0.38455886854833776,
+          -0.6400232657809343
+        ],
+        "exponential_alias_plus1": [
+          0.38455886854833765,
+          -0.6400232657809343
+        ],
+        "exponential_alias_minus1": [
+          0.384558868548338,
+          -0.640023265780934
+        ],
+        "fixed_event_phase": [
+          0.38455886854833776,
+          -0.6400232657809343
+        ]
+      },
+      "max_vector_separation": 4.0029660424867215e-16,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "static",
+      "normalized_exposure": 1.25,
+      "predictions": {
+        "exponential": [
+          0.1942185054670176,
+          -0.6663545308502818
+        ],
+        "gaussian_quasistatic": [
+          0.17727326021610432,
+          -0.6082161937121
+        ],
+        "binary_quasistatic": [
+          0.17180645085760418,
+          -0.5894598286758655
+        ],
+        "exponential_alias_plus1": [
+          0.6663545308502818,
+          0.19421850546701788
+        ],
+        "exponential_alias_minus1": [
+          -0.6663545308502816,
+          -0.19421850546701824
+        ],
+        "fixed_event_phase": [
+          0.35747438735216397,
+          -0.5949464270316582
+        ]
+      },
+      "max_vector_separation": 1.3881630864571226,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "static",
+      "normalized_exposure": 1.5,
+      "predictions": {
+        "exponential": [
+          0.016882737795430286,
+          -0.6449764587226092
+        ],
+        "gaussian_quasistatic": [
+          0.013560920598200108,
+          -0.5180720479360306
+        ],
+        "binary_quasistatic": [
+          0.012063853427198465,
+          -0.460879127325496
+        ],
+        "exponential_alias_plus1": [
+          -0.016882737795430335,
+          0.6449764587226092
+        ],
+        "exponential_alias_minus1": [
+          -0.016882737795430234,
+          0.6449764587226092
+        ],
+        "fixed_event_phase": [
+          0.332297466172575,
+          -0.5530443500453769
+        ]
+      },
+      "max_vector_separation": 1.2903947599735934,
+      "max_pair": [
+        "exponential",
+        "exponential_alias_plus1"
+      ]
+    },
+    {
+      "fit": "static",
+      "normalized_exposure": 2,
+      "predictions": {
+        "exponential": [
+          -0.2617442573617147,
+          -0.49225324586665625
+        ],
+        "gaussian_quasistatic": [
+          -0.14592642924469826,
+          -0.2744387180734405
+        ],
+        "binary_quasistatic": [
+          -0.05400497691305961,
+          -0.10156526621201006
+        ],
+        "exponential_alias_plus1": [
+          -0.26174425736171475,
+          -0.49225324586665625
+        ],
+        "exponential_alias_minus1": [
+          -0.26174425736171425,
+          -0.4922532458666565
+        ],
+        "fixed_event_phase": [
+          0.28713836828556716,
+          -0.477885835515551
+        ]
+      },
+      "max_vector_separation": 0.5490706322666067,
+      "max_pair": [
+        "exponential",
+        "fixed_event_phase"
+      ]
+    },
+    {
+      "fit": "static",
+      "normalized_exposure": 3,
+      "predictions": {
+        "exponential": [
+          -0.4157096054708884,
+          -0.02177793687367795
+        ],
+        "gaussian_quasistatic": [
+          -0.07203779981364118,
+          -0.003773871558928869
+        ],
+        "binary_quasistatic": [
+          0.5741025323760189,
+          0.03007572724941316
+        ],
+        "exponential_alias_plus1": [
+          -0.41570960547088837,
+          -0.021777936873678013
+        ],
+        "exponential_alias_minus1": [
+          -0.4157096054708884,
+          -0.021777936873677888
+        ],
+        "fixed_event_phase": [
+          0.2143974545507966,
+          -0.356822765665778
+        ]
+      },
+      "max_vector_separation": 0.9911694460141796,
+      "max_pair": [
+        "exponential",
+        "binary_quasistatic"
+      ]
+    },
+    {
+      "fit": "dynamic",
+      "normalized_exposure": 0,
+      "predictions": {
+        "exponential": [
+          1,
+          0
+        ],
+        "gaussian_quasistatic": [
+          1,
+          0
+        ],
+        "binary_quasistatic": [
+          1,
+          0
+        ],
+        "exponential_alias_plus1": [
+          1,
+          0
+        ],
+        "exponential_alias_minus1": [
+          1,
+          0
+        ],
+        "fixed_event_phase": [
+          1,
+          0
+        ]
+      },
+      "max_vector_separation": 0,
+      "max_pair": null
+    },
+    {
+      "fit": "dynamic",
+      "normalized_exposure": 0.25,
+      "predictions": {
+        "exponential": [
+          0.9173451419644872,
+          -0.23202675184755836
+        ],
+        "gaussian_quasistatic": [
+          0.9561673301468648,
+          -0.24184615984516505
+        ],
+        "binary_quasistatic": [
+          0.9570592925417352,
+          -0.24207176646560097
+        ],
+        "exponential_alias_plus1": [
+          0.23202675184755844,
+          0.9173451419644872
+        ],
+        "exponential_alias_minus1": [
+          -0.23202675184755833,
+          -0.9173451419644872
+        ],
+        "fixed_event_phase": [
+          0.5184383938316738,
+          -0.7915681618534237
+        ]
+      },
+      "max_vector_separation": 1.8924677255464872,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "dynamic",
+      "normalized_exposure": 0.5,
+      "predictions": {
+        "exponential": [
+          0.7876856959129167,
+          -0.42569722722631453
+        ],
+        "gaussian_quasistatic": [
+          0.8324429371026204,
+          -0.44988585166321515
+        ],
+        "binary_quasistatic": [
+          0.8349841604957339,
+          -0.45125923162659926
+        ],
+        "exponential_alias_plus1": [
+          -0.7876856959129167,
+          0.4256972272263147
+        ],
+        "exponential_alias_minus1": [
+          -0.7876856959129168,
+          0.4256972272263145
+        ],
+        "fixed_event_phase": [
+          0.49056396400530083,
+          -0.7490085994388812
+        ]
+      },
+      "max_vector_separation": 1.8444809821792996,
+      "max_pair": [
+        "binary_quasistatic",
+        "exponential_alias_plus1"
+      ]
+    },
+    {
+      "fit": "dynamic",
+      "normalized_exposure": 0.75,
+      "predictions": {
+        "exponential": [
+          0.6238065016367969,
+          -0.5732754368432698
+        ],
+        "gaussian_quasistatic": [
+          0.6502060891945101,
+          -0.5975365419294137
+        ],
+        "binary_quasistatic": [
+          0.6529106800813876,
+          -0.6000220490828159
+        ],
+        "exponential_alias_plus1": [
+          -0.5732754368432701,
+          -0.6238065016367966
+        ],
+        "exponential_alias_minus1": [
+          0.5732754368432699,
+          0.6238065016367969
+        ],
+        "fixed_event_phase": [
+          0.4641882345980903,
+          -0.7087373002974299
+        ]
+      },
+      "max_vector_separation": 1.6944371076816998,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "dynamic",
+      "normalized_exposure": 1,
+      "predictions": {
+        "exponential": [
+          0.43923062627764353,
+          -0.6706312333519173
+        ],
+        "gaussian_quasistatic": [
+          0.43923062627764353,
+          -0.6706312333519173
+        ],
+        "binary_quasistatic": [
+          0.43923062627764353,
+          -0.6706312333519173
+        ],
+        "exponential_alias_plus1": [
+          0.4392306262776433,
+          -0.6706312333519174
+        ],
+        "exponential_alias_minus1": [
+          0.43923062627764364,
+          -0.6706312333519172
+        ],
+        "fixed_event_phase": [
+          0.43923062627764353,
+          -0.6706312333519173
+        ]
+      },
+      "max_vector_separation": 4.0029660424867215e-16,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "dynamic",
+      "normalized_exposure": 1.25,
+      "predictions": {
+        "exponential": [
+          0.24732169445564828,
+          -0.7171135594922041
+        ],
+        "gaussian_quasistatic": [
+          0.2308130292564241,
+          -0.669246397294657
+        ],
+        "binary_quasistatic": [
+          0.22694373385633262,
+          -0.6580273079090956
+        ],
+        "exponential_alias_plus1": [
+          0.7171135594922042,
+          0.24732169445564806
+        ],
+        "exponential_alias_minus1": [
+          -0.7171135594922041,
+          -0.2473216944556485
+        ],
+        "fixed_event_phase": [
+          0.4156148921510056,
+          -0.6345739824309693
+        ]
+      },
+      "max_vector_separation": 1.5171287061498668,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "exponential_alias_minus1"
+      ]
+    },
+    {
+      "fit": "dynamic",
+      "normalized_exposure": 1.5,
+      "predictions": {
+        "exponential": [
+          0.06048982499649725,
+          -0.7152258894630131
+        ],
+        "gaussian_quasistatic": [
+          0.051248102055618486,
+          -0.6059526437403895
+        ],
+        "binary_quasistatic": [
+          0.04825821969880814,
+          -0.5706005614990658
+        ],
+        "exponential_alias_plus1": [
+          -0.06048982499649651,
+          0.7152258894630131
+        ],
+        "exponential_alias_minus1": [
+          -0.060489824996497035,
+          0.7152258894630131
+        ],
+        "fixed_event_phase": [
+          0.3932688848261311,
+          -0.6004553906110565
+        ]
+      },
+      "max_vector_separation": 1.4355585559443615,
+      "max_pair": [
+        "exponential",
+        "exponential_alias_plus1"
+      ]
+    },
+    {
+      "fit": "dynamic",
+      "normalized_exposure": 2,
+      "predictions": {
+        "exponential": [
+          -0.2568227080868628,
+          -0.5891235532530222
+        ],
+        "gaussian_quasistatic": [
+          -0.1650521969539622,
+          -0.37861191273183126
+        ],
+        "binary_quasistatic": [
+          -0.11402696451829274,
+          -0.261565540695695
+        ],
+        "exponential_alias_plus1": [
+          -0.2568227080868632,
+          -0.5891235532530221
+        ],
+        "exponential_alias_minus1": [
+          -0.25682270808686264,
+          -0.5891235532530223
+        ],
+        "fixed_event_phase": [
+          0.3521166478828957,
+          -0.5376228517001945
+        ]
+      },
+      "max_vector_separation": 0.6111132967865273,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "fixed_event_phase"
+      ]
+    },
+    {
+      "fit": "dynamic",
+      "normalized_exposure": 3,
+      "predictions": {
+        "exponential": [
+          -0.5078890540300514,
+          -0.0865277777731635
+        ],
+        "gaussian_quasistatic": [
+          -0.13481323123026218,
+          -0.022967790347543145
+        ],
+        "binary_quasistatic": [
+          0.3392836394690327,
+          0.05780289833989912
+        ],
+        "exponential_alias_plus1": [
+          -0.5078890540300516,
+          -0.08652777777316245
+        ],
+        "exponential_alias_minus1": [
+          -0.5078890540300515,
+          -0.08652777777316319
+        ],
+        "fixed_event_phase": [
+          0.2822802561994251,
+          -0.43099443672730786
+        ]
+      },
+      "max_vector_separation": 0.8619888734546163,
+      "max_pair": [
+        "exponential_alias_plus1",
+        "fixed_event_phase"
+      ]
+    }
+  ],
+  "pooled_envelope": [
+    {
+      "normalized_exposure": 0,
+      "exponential": 1,
+      "gaussian_quasistatic": 1,
+      "binary_quasistatic": 1,
+      "binary_signed_envelope": 1
+    },
+    {
+      "normalized_exposure": 0.25,
+      "exponential": 0.9379201078045436,
+      "gaussian_quasistatic": 0.984105052822558,
+      "binary_quasistatic": 0.9853349882351053,
+      "binary_signed_envelope": 0.9853349882351052
+    },
+    {
+      "normalized_exposure": 0.5,
+      "exponential": 0.8796941286240866,
+      "gaussian_quasistatic": 0.9379201078045436,
+      "binary_quasistatic": 0.9417700780805501,
+      "binary_signed_envelope": 0.94177007808055
+    },
+    {
+      "normalized_exposure": 0.75,
+      "exponential": 0.825082811954127,
+      "gaussian_quasistatic": 0.8657114369173005,
+      "binary_quasistatic": 0.8705830293762407,
+      "binary_signed_envelope": 0.8705830293762407
+    },
+    {
+      "normalized_exposure": 1,
+      "exponential": 0.7738617599356907,
+      "gaussian_quasistatic": 0.7738617599356907,
+      "binary_quasistatic": 0.7738617599356907,
+      "binary_signed_envelope": 0.7738617599356907
+    },
+    {
+      "normalized_exposure": 1.25,
+      "exponential": 0.7258205053046968,
+      "gaussian_quasistatic": 0.669940976169278,
+      "binary_quasistatic": 0.6544431068674227,
+      "binary_signed_envelope": 0.6544431068674227
+    },
+    {
+      "normalized_exposure": 1.5,
+      "exponential": 0.6807616465821295,
+      "gaussian_quasistatic": 0.5616847336325052,
+      "binary_quasistatic": 0.5158296220758246,
+      "binary_signed_envelope": 0.5158296220758246
+    },
+    {
+      "normalized_exposure": 2,
+      "exponential": 0.5988620234907646,
+      "gaussian_quasistatic": 0.3586357231794531,
+      "binary_quasistatic": 0.19772404698152918,
+      "binary_signed_envelope": 0.19772404698152915
+    },
+    {
+      "normalized_exposure": 3,
+      "exponential": 0.4634364194572121,
+      "gaussian_quasistatic": 0.0995337760426289,
+      "binary_quasistatic": 0.46783960197822394,
+      "binary_signed_envelope": -0.467839601978224
+    }
+  ],
+  "exact_controls": {
+    "endpoint_checks": 36,
+    "all_families_share_two_observed_times": true,
+    "distinct_half_time_predictions": true,
+    "all_grid_transfers_in_unit_disk": true
+  },
+  "historical_X_only_stress_test": [
+    {
+      "family": "exponential",
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "normalized_exposure": 0.828125,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5,
+          "transfer": [
+            0.516532609947994,
+            -0.5912723332609336
+          ],
+          "zero_late_Y_prediction": 0.5145149044403846,
+          "zero_late_Y_error": 0.014514904440384613,
+          "conditional_X_range": [
+            0.4623043815415755,
+            0.5667254273391937
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "static",
+          "command": 1,
+          "normalized_exposure": 0.828125,
+          "late_X": 1,
+          "observed_early_X": 0.546875,
+          "transfer": [
+            0.516532609947994,
+            -0.5912723332609336
+          ],
+          "zero_late_Y_prediction": 0.516532609947994,
+          "zero_late_Y_error": -0.030342390052006007,
+          "conditional_X_range": [
+            0.516532609947994,
+            0.516532609947994
+          ],
+          "conditional_gap": 0.030342390052006007,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 2,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.44921875,
+          "transfer": [
+            0.5120783881286889,
+            -0.5933616174818471
+          ],
+          "zero_late_Y_prediction": 0.5080777757214335,
+          "zero_late_Y_error": 0.05885902572143353,
+          "conditional_X_range": [
+            0.4340525789577614,
+            0.5821029724851057
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5078125,
+          "transfer": [
+            0.5120783881286889,
+            -0.5933616174818471
+          ],
+          "zero_late_Y_prediction": 0.5100780819250612,
+          "zero_late_Y_error": 0.002265581925061211,
+          "conditional_X_range": [
+            0.4576830710745556,
+            0.5624730927755668
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "normalized_exposure": 0.994140625,
+          "late_X": 1,
+          "observed_early_X": 0.4296875,
+          "transfer": [
+            0.44369144761209445,
+            -0.6689355230703982
+          ],
+          "zero_late_Y_prediction": 0.44369144761209445,
+          "zero_late_Y_error": 0.014003947612094447,
+          "conditional_X_range": [
+            0.44369144761209445,
+            0.44369144761209445
+          ],
+          "conditional_gap": 0.014003947612094447,
+          "point_compatible": false
+        },
+        {
+          "mode": "dynamic",
+          "command": 1,
+          "normalized_exposure": 1,
+          "late_X": 0.984375,
+          "observed_early_X": 0.4140625,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.4323676477420553,
+          "zero_late_Y_error": 0.018305147742055328,
+          "conditional_X_range": [
+            0.31427967622293385,
+            0.5504556192611768
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 2,
+          "normalized_exposure": 1,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.42578125,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.43579913700984946,
+          "zero_late_Y_error": 0.010017887009849458,
+          "conditional_X_range": [
+            0.3521341213733121,
+            0.5194641526463868
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "normalized_exposure": 1,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.296875,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.43751488164374647,
+          "zero_late_Y_error": 0.14063988164374647,
+          "conditional_X_range": [
+            0.3782968100447074,
+            0.49673295324278555
+          ],
+          "conditional_gap": 0.08142181004470739,
+          "point_compatible": false
+        }
+      ],
+      "zero_late_Y_rmse": 0.05591509658268395,
+      "mean_conditional_gap": 0.01572101846360098,
+      "compatible_point_rows": 5
+    },
+    {
+      "family": "gaussian_quasistatic",
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "normalized_exposure": 0.828125,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5,
+          "transfer": [
+            0.5384630236391708,
+            -0.6163759697455018
+          ],
+          "zero_late_Y_prediction": 0.5363596524530803,
+          "zero_late_Y_error": 0.03635965245308026,
+          "conditional_X_range": [
+            0.48193242852871765,
+            0.5907868763774429
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "static",
+          "command": 1,
+          "normalized_exposure": 0.828125,
+          "late_X": 1,
+          "observed_early_X": 0.546875,
+          "transfer": [
+            0.5384630236391708,
+            -0.6163759697455018
+          ],
+          "zero_late_Y_prediction": 0.5384630236391708,
+          "zero_late_Y_error": -0.008411976360829243,
+          "conditional_X_range": [
+            0.5384630236391708,
+            0.5384630236391708
+          ],
+          "conditional_gap": 0.008411976360829243,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 2,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.44921875,
+          "transfer": [
+            0.5332150312258771,
+            -0.617853322320467
+          ],
+          "zero_late_Y_prediction": 0.5290492887944249,
+          "zero_late_Y_error": 0.07983053879442492,
+          "conditional_X_range": [
+            0.4519686141967621,
+            0.6061299633920877
+          ],
+          "conditional_gap": 0.0027498641967620974,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5078125,
+          "transfer": [
+            0.5332150312258771,
+            -0.617853322320467
+          ],
+          "zero_late_Y_prediction": 0.5311321600101511,
+          "zero_late_Y_error": 0.023319660010151066,
+          "conditional_X_range": [
+            0.4765744829153865,
+            0.5856898371049156
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "normalized_exposure": 0.994140625,
+          "late_X": 1,
+          "observed_early_X": 0.4296875,
+          "transfer": [
+            0.44426315544067846,
+            -0.669797463676681
+          ],
+          "zero_late_Y_prediction": 0.44426315544067846,
+          "zero_late_Y_error": 0.014575655440678459,
+          "conditional_X_range": [
+            0.44426315544067846,
+            0.44426315544067846
+          ],
+          "conditional_gap": 0.014575655440678459,
+          "point_compatible": false
+        },
+        {
+          "mode": "dynamic",
+          "command": 1,
+          "normalized_exposure": 1,
+          "late_X": 0.984375,
+          "observed_early_X": 0.4140625,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.4323676477420553,
+          "zero_late_Y_error": 0.018305147742055328,
+          "conditional_X_range": [
+            0.31427967622293385,
+            0.5504556192611768
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 2,
+          "normalized_exposure": 1,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.42578125,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.43579913700984946,
+          "zero_late_Y_error": 0.010017887009849458,
+          "conditional_X_range": [
+            0.3521341213733121,
+            0.5194641526463868
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "normalized_exposure": 1,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.296875,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.43751488164374647,
+          "zero_late_Y_error": 0.14063988164374647,
+          "conditional_X_range": [
+            0.3782968100447074,
+            0.49673295324278555
+          ],
+          "conditional_gap": 0.08142181004470739,
+          "point_compatible": false
+        }
+      ],
+      "zero_late_Y_rmse": 0.0599343074481283,
+      "mean_conditional_gap": 0.013394913255372148,
+      "compatible_point_rows": 4
+    },
+    {
+      "family": "binary_quasistatic",
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "normalized_exposure": 0.828125,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5,
+          "transfer": [
+            0.5419979028603661,
+            -0.6204223285709828
+          ],
+          "zero_late_Y_prediction": 0.5398807235523178,
+          "zero_late_Y_error": 0.039880723552317754,
+          "conditional_X_range": [
+            0.48509619809661264,
+            0.5946652490080229
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "static",
+          "command": 1,
+          "normalized_exposure": 0.828125,
+          "late_X": 1,
+          "observed_early_X": 0.546875,
+          "transfer": [
+            0.5419979028603661,
+            -0.6204223285709828
+          ],
+          "zero_late_Y_prediction": 0.5419979028603661,
+          "zero_late_Y_error": -0.0048770971396339124,
+          "conditional_X_range": [
+            0.5419979028603661,
+            0.5419979028603661
+          ],
+          "conditional_gap": 0.0048770971396339124,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 2,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.44921875,
+          "transfer": [
+            0.5366604940206894,
+            -0.621845690333447
+          ],
+          "zero_late_Y_prediction": 0.5324678339111527,
+          "zero_late_Y_error": 0.08324908391115271,
+          "conditional_X_range": [
+            0.4548890889648077,
+            0.6100465788574978
+          ],
+          "conditional_gap": 0.005670338964807675,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5078125,
+          "transfer": [
+            0.5366604940206894,
+            -0.621845690333447
+          ],
+          "zero_late_Y_prediction": 0.5345641639659211,
+          "zero_late_Y_error": 0.026751663965921102,
+          "conditional_X_range": [
+            0.4796539528359302,
+            0.5894743750959119
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "normalized_exposure": 0.994140625,
+          "late_X": 1,
+          "observed_early_X": 0.4296875,
+          "transfer": [
+            0.44435443188221185,
+            -0.6699350774496977
+          ],
+          "zero_late_Y_prediction": 0.44435443188221185,
+          "zero_late_Y_error": 0.014666931882211853,
+          "conditional_X_range": [
+            0.44435443188221185,
+            0.44435443188221185
+          ],
+          "conditional_gap": 0.014666931882211853,
+          "point_compatible": false
+        },
+        {
+          "mode": "dynamic",
+          "command": 1,
+          "normalized_exposure": 1,
+          "late_X": 0.984375,
+          "observed_early_X": 0.4140625,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.4323676477420553,
+          "zero_late_Y_error": 0.018305147742055328,
+          "conditional_X_range": [
+            0.31427967622293385,
+            0.5504556192611768
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 2,
+          "normalized_exposure": 1,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.42578125,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.43579913700984946,
+          "zero_late_Y_error": 0.010017887009849458,
+          "conditional_X_range": [
+            0.3521341213733121,
+            0.5194641526463868
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "normalized_exposure": 1,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.296875,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.43751488164374647,
+          "zero_late_Y_error": 0.14063988164374647,
+          "conditional_X_range": [
+            0.3782968100447074,
+            0.49673295324278555
+          ],
+          "conditional_gap": 0.08142181004470739,
+          "point_compatible": false
+        }
+      ],
+      "zero_late_Y_rmse": 0.06092049262990509,
+      "mean_conditional_gap": 0.013329522253920104,
+      "compatible_point_rows": 4
+    },
+    {
+      "family": "exponential_alias_plus1",
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "normalized_exposure": 0.828125,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5,
+          "transfer": [
+            -0.27796385692998465,
+            -0.7342649409171884
+          ],
+          "zero_late_Y_prediction": -0.2768780606138519,
+          "zero_late_Y_error": -0.7768780606138519,
+          "conditional_X_range": [
+            -0.34171511514018205,
+            -0.21204100608752177
+          ],
+          "conditional_gap": 0.7120410060875217,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 1,
+          "normalized_exposure": 0.828125,
+          "late_X": 1,
+          "observed_early_X": 0.546875,
+          "transfer": [
+            -0.27796385692998465,
+            -0.7342649409171884
+          ],
+          "zero_late_Y_prediction": -0.27796385692998465,
+          "zero_late_Y_error": -0.8248388569299847,
+          "conditional_X_range": [
+            -0.27796385692998465,
+            -0.27796385692998465
+          ],
+          "conditional_gap": 0.8248388569299847,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 2,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.44921875,
+          "transfer": [
+            -0.2547972074695249,
+            -0.7412021773813686
+          ],
+          "zero_late_Y_prediction": -0.25280660428616925,
+          "zero_late_Y_error": -0.7020253542861692,
+          "conditional_X_range": [
+            -0.34527574183363896,
+            -0.1603374667386995
+          ],
+          "conditional_gap": 0.6095562167386995,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5078125,
+          "transfer": [
+            -0.2547972074695249,
+            -0.7412021773813686
+          ],
+          "zero_late_Y_prediction": -0.25380190587784707,
+          "zero_late_Y_error": -0.7616144058778471,
+          "conditional_X_range": [
+            -0.3192515321801471,
+            -0.188352279575547
+          ],
+          "conditional_gap": 0.696164779575547,
+          "point_compatible": false
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "normalized_exposure": 0.994140625,
+          "late_X": 1,
+          "observed_early_X": 0.4296875,
+          "transfer": [
+            0.41876913651812814,
+            -0.6848132920799979
+          ],
+          "zero_late_Y_prediction": 0.41876913651812814,
+          "zero_late_Y_error": -0.010918363481871862,
+          "conditional_X_range": [
+            0.41876913651812814,
+            0.41876913651812814
+          ],
+          "conditional_gap": 0.010918363481871862,
+          "point_compatible": false
+        },
+        {
+          "mode": "dynamic",
+          "command": 1,
+          "normalized_exposure": 1,
+          "late_X": 0.984375,
+          "observed_early_X": 0.4140625,
+          "transfer": [
+            0.4392306262776433,
+            -0.6706312333519174
+          ],
+          "zero_late_Y_prediction": 0.43236764774205516,
+          "zero_late_Y_error": 0.01830514774205516,
+          "conditional_X_range": [
+            0.3142796762229337,
+            0.5504556192611767
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 2,
+          "normalized_exposure": 1,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.42578125,
+          "transfer": [
+            0.4392306262776433,
+            -0.6706312333519174
+          ],
+          "zero_late_Y_prediction": 0.43579913700984924,
+          "zero_late_Y_error": 0.010017887009849236,
+          "conditional_X_range": [
+            0.3521341213733119,
+            0.5194641526463866
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "normalized_exposure": 1,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.296875,
+          "transfer": [
+            0.4392306262776433,
+            -0.6706312333519174
+          ],
+          "zero_late_Y_prediction": 0.43751488164374625,
+          "zero_late_Y_error": 0.14063988164374625,
+          "conditional_X_range": [
+            0.3782968100447071,
+            0.4967329532427854
+          ],
+          "conditional_gap": 0.08142181004470711,
+          "point_compatible": false
+        }
+      ],
+      "zero_late_Y_rmse": 0.5451065246502147,
+      "mean_conditional_gap": 0.36686762910729154,
+      "compatible_point_rows": 2
+    },
+    {
+      "family": "exponential_alias_minus1",
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "normalized_exposure": 0.828125,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5,
+          "transfer": [
+            0.7649474305173847,
+            0.1768172439677931
+          ],
+          "zero_late_Y_prediction": 0.7619593546169261,
+          "zero_late_Y_error": 0.2619593546169261,
+          "conditional_X_range": [
+            0.7463460403355512,
+            0.777572668898301
+          ],
+          "conditional_gap": 0.2463460403355512,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 1,
+          "normalized_exposure": 0.828125,
+          "late_X": 1,
+          "observed_early_X": 0.546875,
+          "transfer": [
+            0.7649474305173847,
+            0.1768172439677931
+          ],
+          "zero_late_Y_prediction": 0.7649474305173847,
+          "zero_late_Y_error": 0.21807243051738467,
+          "conditional_X_range": [
+            0.7649474305173847,
+            0.7649474305173847
+          ],
+          "conditional_gap": 0.21807243051738467,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 2,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.44921875,
+          "transfer": [
+            0.7704994552679064,
+            0.14364147771799562
+          ],
+          "zero_late_Y_prediction": 0.7644799282736259,
+          "zero_late_Y_error": 0.3152611782736259,
+          "conditional_X_range": [
+            0.7465598465928714,
+            0.7824000099543803
+          ],
+          "conditional_gap": 0.29734109659287145,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5078125,
+          "transfer": [
+            0.7704994552679064,
+            0.14364147771799562
+          ],
+          "zero_late_Y_prediction": 0.7674896917707662,
+          "zero_late_Y_error": 0.2596771917707662,
+          "conditional_X_range": [
+            0.7548058636263761,
+            0.7801735199151563
+          ],
+          "conditional_gap": 0.24699336362637614,
+          "point_compatible": false
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "normalized_exposure": 0.994140625,
+          "late_X": 1,
+          "observed_early_X": 0.4296875,
+          "transfer": [
+            0.4680124543802216,
+            -0.6521511920211326
+          ],
+          "zero_late_Y_prediction": 0.4680124543802216,
+          "zero_late_Y_error": 0.0383249543802216,
+          "conditional_X_range": [
+            0.4680124543802216,
+            0.4680124543802216
+          ],
+          "conditional_gap": 0.0383249543802216,
+          "point_compatible": false
+        },
+        {
+          "mode": "dynamic",
+          "command": 1,
+          "normalized_exposure": 1,
+          "late_X": 0.984375,
+          "observed_early_X": 0.4140625,
+          "transfer": [
+            0.43923062627764364,
+            -0.6706312333519172
+          ],
+          "zero_late_Y_prediction": 0.43236764774205544,
+          "zero_late_Y_error": 0.01830514774205544,
+          "conditional_X_range": [
+            0.314279676222934,
+            0.5504556192611769
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 2,
+          "normalized_exposure": 1,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.42578125,
+          "transfer": [
+            0.43923062627764364,
+            -0.6706312333519172
+          ],
+          "zero_late_Y_prediction": 0.43579913700984957,
+          "zero_late_Y_error": 0.010017887009849569,
+          "conditional_X_range": [
+            0.35213412137331224,
+            0.5194641526463869
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "normalized_exposure": 1,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.296875,
+          "transfer": [
+            0.43923062627764364,
+            -0.6706312333519172
+          ],
+          "zero_late_Y_prediction": 0.4375148816437466,
+          "zero_late_Y_error": 0.14063988164374658,
+          "conditional_X_range": [
+            0.3782968100447075,
+            0.49673295324278566
+          ],
+          "conditional_gap": 0.0814218100447075,
+          "point_compatible": false
+        }
+      ],
+      "zero_late_Y_rmse": 0.19515505303684683,
+      "mean_conditional_gap": 0.14106246193713906,
+      "compatible_point_rows": 2
+    },
+    {
+      "family": "fixed_event_phase",
+      "rows": [
+        {
+          "mode": "static",
+          "command": 0,
+          "normalized_exposure": 0.828125,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5,
+          "transfer": [
+            0.4043606520059204,
+            -0.6729794739283376
+          ],
+          "zero_late_Y_prediction": 0.4027811182090223,
+          "zero_late_Y_error": -0.09721888179097771,
+          "conditional_X_range": [
+            0.34335569229710516,
+            0.4622065441209394
+          ],
+          "conditional_gap": 0.03779345587906058,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 1,
+          "normalized_exposure": 0.828125,
+          "late_X": 1,
+          "observed_early_X": 0.546875,
+          "transfer": [
+            0.4043606520059204,
+            -0.6729794739283376
+          ],
+          "zero_late_Y_prediction": 0.4043606520059204,
+          "zero_late_Y_error": -0.14251434799407958,
+          "conditional_X_range": [
+            0.4043606520059204,
+            0.4043606520059204
+          ],
+          "conditional_gap": 0.14251434799407958,
+          "point_compatible": false
+        },
+        {
+          "mode": "static",
+          "command": 2,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.44921875,
+          "transfer": [
+            0.4036690939298518,
+            -0.6718285103320657
+          ],
+          "zero_late_Y_prediction": 0.40051542913352484,
+          "zero_late_Y_error": -0.048703320866475164,
+          "conditional_X_range": [
+            0.31670104646443115,
+            0.4843298118026185
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "static",
+          "command": 3,
+          "normalized_exposure": 0.833984375,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.5078125,
+          "transfer": [
+            0.4036690939298518,
+            -0.6718285103320657
+          ],
+          "zero_late_Y_prediction": 0.4020922615316883,
+          "zero_late_Y_error": -0.10572023846831169,
+          "conditional_X_range": [
+            0.34276846799426,
+            0.46141605506911665
+          ],
+          "conditional_gap": 0.04639644493088335,
+          "point_compatible": false
+        },
+        {
+          "mode": "dynamic",
+          "command": 0,
+          "normalized_exposure": 0.994140625,
+          "late_X": 1,
+          "observed_early_X": 0.4296875,
+          "transfer": [
+            0.4397999241009353,
+            -0.6715004553017032
+          ],
+          "zero_late_Y_prediction": 0.4397999241009353,
+          "zero_late_Y_error": 0.010112424100935324,
+          "conditional_X_range": [
+            0.4397999241009353,
+            0.4397999241009353
+          ],
+          "conditional_gap": 0.010112424100935324,
+          "point_compatible": false
+        },
+        {
+          "mode": "dynamic",
+          "command": 1,
+          "normalized_exposure": 1,
+          "late_X": 0.984375,
+          "observed_early_X": 0.4140625,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.4323676477420553,
+          "zero_late_Y_error": 0.018305147742055328,
+          "conditional_X_range": [
+            0.31427967622293385,
+            0.5504556192611768
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 2,
+          "normalized_exposure": 1,
+          "late_X": 0.9921875,
+          "observed_early_X": 0.42578125,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.43579913700984946,
+          "zero_late_Y_error": 0.010017887009849458,
+          "conditional_X_range": [
+            0.3521341213733121,
+            0.5194641526463868
+          ],
+          "conditional_gap": 0,
+          "point_compatible": true
+        },
+        {
+          "mode": "dynamic",
+          "command": 3,
+          "normalized_exposure": 1,
+          "late_X": 0.99609375,
+          "observed_early_X": 0.296875,
+          "transfer": [
+            0.43923062627764353,
+            -0.6706312333519173
+          ],
+          "zero_late_Y_prediction": 0.43751488164374647,
+          "zero_late_Y_error": 0.14063988164374647,
+          "conditional_X_range": [
+            0.3782968100447074,
+            0.49673295324278555
+          ],
+          "conditional_gap": 0.08142181004470739,
+          "point_compatible": false
+        }
+      ],
+      "zero_late_Y_rmse": 0.08918233188954106,
+      "mean_conditional_gap": 0.03977981036870828,
+      "compatible_point_rows": 3
+    }
+  ],
+  "allocation": {
+    "last_recorded_seconds": 66,
+    "reserve_seconds": 64,
+    "additional_qpu_seconds": 0
+  }
+}
