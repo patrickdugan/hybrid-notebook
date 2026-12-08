@@ -1,0 +1,1816 @@
+{
+  "id": "TG-SHOR-08",
+  "scope": "CPU-only prospective statistical design for generic spectator Ramsey responses; no circuit export, QPU execution, or physical mechanism identification",
+  "parent_id": "TG-SHOR-07",
+  "roster": [
+    {
+      "name": "static_early_p0_X",
+      "mode": "static",
+      "timing": "early",
+      "command": 0,
+      "axis": "X"
+    },
+    {
+      "name": "static_early_p0_Y",
+      "mode": "static",
+      "timing": "early",
+      "command": 0,
+      "axis": "Y"
+    },
+    {
+      "name": "static_early_p3_X",
+      "mode": "static",
+      "timing": "early",
+      "command": 3,
+      "axis": "X"
+    },
+    {
+      "name": "static_early_p3_Y",
+      "mode": "static",
+      "timing": "early",
+      "command": 3,
+      "axis": "Y"
+    },
+    {
+      "name": "static_late_p0_X",
+      "mode": "static",
+      "timing": "late",
+      "command": 0,
+      "axis": "X"
+    },
+    {
+      "name": "static_late_p0_Y",
+      "mode": "static",
+      "timing": "late",
+      "command": 0,
+      "axis": "Y"
+    },
+    {
+      "name": "static_late_p3_X",
+      "mode": "static",
+      "timing": "late",
+      "command": 3,
+      "axis": "X"
+    },
+    {
+      "name": "static_late_p3_Y",
+      "mode": "static",
+      "timing": "late",
+      "command": 3,
+      "axis": "Y"
+    },
+    {
+      "name": "dynamic_early_p0_X",
+      "mode": "dynamic",
+      "timing": "early",
+      "command": 0,
+      "axis": "X"
+    },
+    {
+      "name": "dynamic_early_p0_Y",
+      "mode": "dynamic",
+      "timing": "early",
+      "command": 0,
+      "axis": "Y"
+    },
+    {
+      "name": "dynamic_early_p3_X",
+      "mode": "dynamic",
+      "timing": "early",
+      "command": 3,
+      "axis": "X"
+    },
+    {
+      "name": "dynamic_early_p3_Y",
+      "mode": "dynamic",
+      "timing": "early",
+      "command": 3,
+      "axis": "Y"
+    },
+    {
+      "name": "dynamic_late_p0_X",
+      "mode": "dynamic",
+      "timing": "late",
+      "command": 0,
+      "axis": "X"
+    },
+    {
+      "name": "dynamic_late_p0_Y",
+      "mode": "dynamic",
+      "timing": "late",
+      "command": 0,
+      "axis": "Y"
+    },
+    {
+      "name": "dynamic_late_p3_X",
+      "mode": "dynamic",
+      "timing": "late",
+      "command": 3,
+      "axis": "X"
+    },
+    {
+      "name": "dynamic_late_p3_Y",
+      "mode": "dynamic",
+      "timing": "late",
+      "command": 3,
+      "axis": "Y"
+    }
+  ],
+  "duration_plan": [
+    {
+      "name": "static_early_p0_X",
+      "mode": "static",
+      "timing": "early",
+      "command": 0,
+      "axis": "X",
+      "archived_gap_ticks": 848,
+      "target_gap_ticks": 1024,
+      "illustrative_padding_ticks": 176
+    },
+    {
+      "name": "static_early_p0_Y",
+      "mode": "static",
+      "timing": "early",
+      "command": 0,
+      "axis": "Y",
+      "archived_gap_ticks": 848,
+      "target_gap_ticks": 1024,
+      "illustrative_padding_ticks": 176
+    },
+    {
+      "name": "static_early_p3_X",
+      "mode": "static",
+      "timing": "early",
+      "command": 3,
+      "axis": "X",
+      "archived_gap_ticks": 854,
+      "target_gap_ticks": 1024,
+      "illustrative_padding_ticks": 170
+    },
+    {
+      "name": "static_early_p3_Y",
+      "mode": "static",
+      "timing": "early",
+      "command": 3,
+      "axis": "Y",
+      "archived_gap_ticks": 854,
+      "target_gap_ticks": 1024,
+      "illustrative_padding_ticks": 170
+    },
+    {
+      "name": "static_late_p0_X",
+      "mode": "static",
+      "timing": "late",
+      "command": 0,
+      "axis": "X",
+      "archived_gap_ticks": 0,
+      "target_gap_ticks": 0,
+      "illustrative_padding_ticks": 0
+    },
+    {
+      "name": "static_late_p0_Y",
+      "mode": "static",
+      "timing": "late",
+      "command": 0,
+      "axis": "Y",
+      "archived_gap_ticks": 0,
+      "target_gap_ticks": 0,
+      "illustrative_padding_ticks": 0
+    },
+    {
+      "name": "static_late_p3_X",
+      "mode": "static",
+      "timing": "late",
+      "command": 3,
+      "axis": "X",
+      "archived_gap_ticks": 0,
+      "target_gap_ticks": 0,
+      "illustrative_padding_ticks": 0
+    },
+    {
+      "name": "static_late_p3_Y",
+      "mode": "static",
+      "timing": "late",
+      "command": 3,
+      "axis": "Y",
+      "archived_gap_ticks": 0,
+      "target_gap_ticks": 0,
+      "illustrative_padding_ticks": 0
+    },
+    {
+      "name": "dynamic_early_p0_X",
+      "mode": "dynamic",
+      "timing": "early",
+      "command": 0,
+      "axis": "X",
+      "archived_gap_ticks": 1018,
+      "target_gap_ticks": 1024,
+      "illustrative_padding_ticks": 6
+    },
+    {
+      "name": "dynamic_early_p0_Y",
+      "mode": "dynamic",
+      "timing": "early",
+      "command": 0,
+      "axis": "Y",
+      "archived_gap_ticks": 1018,
+      "target_gap_ticks": 1024,
+      "illustrative_padding_ticks": 6
+    },
+    {
+      "name": "dynamic_early_p3_X",
+      "mode": "dynamic",
+      "timing": "early",
+      "command": 3,
+      "axis": "X",
+      "archived_gap_ticks": 1024,
+      "target_gap_ticks": 1024,
+      "illustrative_padding_ticks": 0
+    },
+    {
+      "name": "dynamic_early_p3_Y",
+      "mode": "dynamic",
+      "timing": "early",
+      "command": 3,
+      "axis": "Y",
+      "archived_gap_ticks": 1024,
+      "target_gap_ticks": 1024,
+      "illustrative_padding_ticks": 0
+    },
+    {
+      "name": "dynamic_late_p0_X",
+      "mode": "dynamic",
+      "timing": "late",
+      "command": 0,
+      "axis": "X",
+      "archived_gap_ticks": 0,
+      "target_gap_ticks": 0,
+      "illustrative_padding_ticks": 0
+    },
+    {
+      "name": "dynamic_late_p0_Y",
+      "mode": "dynamic",
+      "timing": "late",
+      "command": 0,
+      "axis": "Y",
+      "archived_gap_ticks": 0,
+      "target_gap_ticks": 0,
+      "illustrative_padding_ticks": 0
+    },
+    {
+      "name": "dynamic_late_p3_X",
+      "mode": "dynamic",
+      "timing": "late",
+      "command": 3,
+      "axis": "X",
+      "archived_gap_ticks": 0,
+      "target_gap_ticks": 0,
+      "illustrative_padding_ticks": 0
+    },
+    {
+      "name": "dynamic_late_p3_Y",
+      "mode": "dynamic",
+      "timing": "late",
+      "command": 3,
+      "axis": "Y",
+      "archived_gap_ticks": 0,
+      "target_gap_ticks": 0,
+      "illustrative_padding_ticks": 0
+    }
+  ],
+  "common_target_ticks": 1024,
+  "historical_early_gaps": {
+    "static_p0": 848,
+    "static_p3": 854,
+    "dynamic_p0": 1018,
+    "dynamic_p3": 1024
+  },
+  "planning": {
+    "seed": 431281,
+    "trials_per_scenario_per_shot_size": 2500,
+    "total_trials": 80000,
+    "alpha": 0.05,
+    "raw_means_family_size": 8,
+    "commands": [
+      0,
+      3
+    ],
+    "shot_sizes": [
+      128,
+      256,
+      512,
+      1024
+    ],
+    "prefix_match_probability": 0.98,
+    "selected_shots_per_pub": 256,
+    "last_reported_balance": 69,
+    "reserve": 64,
+    "available_discretionary_seconds": 5,
+    "proxy": "16*N*350us + 2.5s, single chunk illustration only; no guaranteed timing"
+  },
+  "cases": [
+    {
+      "name": "matched_null",
+      "rs": 0.98,
+      "rd": 0.98,
+      "ps": 0,
+      "pd": 0
+    },
+    {
+      "name": "shared_attenuation_0p48",
+      "rs": 0.5,
+      "rd": 0.5,
+      "ps": 0,
+      "pd": 0
+    },
+    {
+      "name": "shared_rotation_same_X",
+      "rs": 0.98,
+      "rd": 0.98,
+      "ps": 1.035374263716901,
+      "pd": 1.035374263716901
+    },
+    {
+      "name": "mixed_rotation_attenuation",
+      "rs": 0.65,
+      "rd": 0.65,
+      "ps": 0.65,
+      "pd": 0.65
+    },
+    {
+      "name": "opposite_command_phases_same_X",
+      "rs": 0.98,
+      "rd": 0.98,
+      "ps": 1.035374263716901,
+      "pd": 1.035374263716901,
+      "opposite": true
+    },
+    {
+      "name": "within_command_phase_mixture_same_X",
+      "rs": 0.98,
+      "rd": 0.98,
+      "ps": 1.035374263716901,
+      "pd": 1.035374263716901,
+      "randomPhase": true
+    },
+    {
+      "name": "extra_dynamic_attenuation_0p10",
+      "rs": 0.7,
+      "rd": 0.6,
+      "ps": 0,
+      "pd": 0
+    },
+    {
+      "name": "extra_dynamic_rotation_0p12",
+      "rs": 0.7,
+      "rd": 0.7,
+      "ps": 0,
+      "pd": 0.12
+    }
+  ],
+  "truths": {
+    "matched_null": {
+      "static_early": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "static_late": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "dynamic_early": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "dynamic_late": {
+        "X": 0.98,
+        "Y": 0
+      }
+    },
+    "shared_attenuation_0p48": {
+      "static_early": {
+        "X": 0.5,
+        "Y": 0
+      },
+      "static_late": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "dynamic_early": {
+        "X": 0.5,
+        "Y": 0
+      },
+      "dynamic_late": {
+        "X": 0.98,
+        "Y": 0
+      }
+    },
+    "shared_rotation_same_X": {
+      "static_early": {
+        "X": 0.5,
+        "Y": 0.8428523002282191
+      },
+      "static_late": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "dynamic_early": {
+        "X": 0.5,
+        "Y": 0.8428523002282191
+      },
+      "dynamic_late": {
+        "X": 0.98,
+        "Y": 0
+      }
+    },
+    "mixed_rotation_attenuation": {
+      "static_early": {
+        "X": 0.5174544690568863,
+        "Y": 0.39337116372842573
+      },
+      "static_late": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "dynamic_early": {
+        "X": 0.5174544690568863,
+        "Y": 0.39337116372842573
+      },
+      "dynamic_late": {
+        "X": 0.98,
+        "Y": 0
+      }
+    },
+    "opposite_command_phases_same_X": {
+      "static_early": {
+        "X": 0.5,
+        "Y": 0
+      },
+      "static_late": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "dynamic_early": {
+        "X": 0.5,
+        "Y": 0
+      },
+      "dynamic_late": {
+        "X": 0.98,
+        "Y": 0
+      }
+    },
+    "within_command_phase_mixture_same_X": {
+      "static_early": {
+        "X": 0.5,
+        "Y": 0
+      },
+      "static_late": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "dynamic_early": {
+        "X": 0.5,
+        "Y": 0
+      },
+      "dynamic_late": {
+        "X": 0.98,
+        "Y": 0
+      }
+    },
+    "extra_dynamic_attenuation_0p10": {
+      "static_early": {
+        "X": 0.7,
+        "Y": 0
+      },
+      "static_late": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "dynamic_early": {
+        "X": 0.6,
+        "Y": 0
+      },
+      "dynamic_late": {
+        "X": 0.98,
+        "Y": 0
+      }
+    },
+    "extra_dynamic_rotation_0p12": {
+      "static_early": {
+        "X": 0.7,
+        "Y": 0
+      },
+      "static_late": {
+        "X": 0.98,
+        "Y": 0
+      },
+      "dynamic_early": {
+        "X": 0.6949660450977063,
+        "Y": 0.08379854510224355
+      },
+      "dynamic_late": {
+        "X": 0.98,
+        "Y": 0
+      }
+    }
+  },
+  "exact_controls": {
+    "x_only_equivalence": true,
+    "coherent_rotation_Y_separation": 0.8428523002282191,
+    "within_command_random_phase_observational_equivalence": true,
+    "opposite_command_average_vector_equivalence": true,
+    "zero_radius_controls_pass": true
+  },
+  "results": [
+    {
+      "shots_per_pub": 128,
+      "total_shots": 2048,
+      "nominal_one_chunk_seconds": 3.2168,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.2122852038641385,
+      "scenario": "matched_null",
+      "truth": {
+        "static_early": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.998,
+        "quality_pass": 1,
+        "static_loss": 0,
+        "dynamic_loss": 0,
+        "any_loss": 0,
+        "both_loss": 0,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 128,
+      "total_shots": 2048,
+      "nominal_one_chunk_seconds": 3.2168,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.2122852038641385,
+      "scenario": "shared_attenuation_0p48",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9972,
+        "quality_pass": 1,
+        "static_loss": 0.5424,
+        "dynamic_loss": 0.532,
+        "any_loss": 0.7832,
+        "both_loss": 0.2912,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 128,
+      "total_shots": 2048,
+      "nominal_one_chunk_seconds": 3.2168,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.2122852038641385,
+      "scenario": "shared_rotation_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0.8428523002282191
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0.8428523002282191
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9976,
+        "quality_pass": 1,
+        "static_loss": 0,
+        "dynamic_loss": 0,
+        "any_loss": 0,
+        "both_loss": 0,
+        "static_transverse": 1,
+        "dynamic_transverse": 1,
+        "any_transverse": 1,
+        "both_transverse": 1,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 128,
+      "total_shots": 2048,
+      "nominal_one_chunk_seconds": 3.2168,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.2122852038641385,
+      "scenario": "mixed_rotation_attenuation",
+      "truth": {
+        "static_early": {
+          "X": 0.5174544690568863,
+          "Y": 0.39337116372842573
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5174544690568863,
+          "Y": 0.39337116372842573
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9984,
+        "quality_pass": 1,
+        "static_loss": 0.0012,
+        "dynamic_loss": 0.0012,
+        "any_loss": 0.0024,
+        "both_loss": 0,
+        "static_transverse": 0.3984,
+        "dynamic_transverse": 0.4004,
+        "any_transverse": 0.6472,
+        "both_transverse": 0.1516,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0.0012
+      }
+    },
+    {
+      "shots_per_pub": 128,
+      "total_shots": 2048,
+      "nominal_one_chunk_seconds": 3.2168,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.2122852038641385,
+      "scenario": "opposite_command_phases_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9992,
+        "quality_pass": 1,
+        "static_loss": 0.5972,
+        "dynamic_loss": 0.602,
+        "any_loss": 0.8312,
+        "both_loss": 0.368,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 128,
+      "total_shots": 2048,
+      "nominal_one_chunk_seconds": 3.2168,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.2122852038641385,
+      "scenario": "within_command_phase_mixture_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9992,
+        "quality_pass": 1,
+        "static_loss": 0.5572,
+        "dynamic_loss": 0.556,
+        "any_loss": 0.7972,
+        "both_loss": 0.316,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 128,
+      "total_shots": 2048,
+      "nominal_one_chunk_seconds": 3.2168,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.2122852038641385,
+      "scenario": "extra_dynamic_attenuation_0p10",
+      "truth": {
+        "static_early": {
+          "X": 0.7,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.6,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9976,
+        "quality_pass": 1,
+        "static_loss": 0,
+        "dynamic_loss": 0.042,
+        "any_loss": 0.042,
+        "both_loss": 0,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 128,
+      "total_shots": 2048,
+      "nominal_one_chunk_seconds": 3.2168,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.2122852038641385,
+      "scenario": "extra_dynamic_rotation_0p12",
+      "truth": {
+        "static_early": {
+          "X": 0.7,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.6949660450977063,
+          "Y": 0.08379854510224355
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.998,
+        "quality_pass": 1,
+        "static_loss": 0.0004,
+        "dynamic_loss": 0,
+        "any_loss": 0.0004,
+        "both_loss": 0,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 256,
+      "total_shots": 4096,
+      "nominal_one_chunk_seconds": 3.9336,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.15010830719790103,
+      "scenario": "matched_null",
+      "truth": {
+        "static_early": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9996,
+        "quality_pass": 1,
+        "static_loss": 0,
+        "dynamic_loss": 0,
+        "any_loss": 0,
+        "both_loss": 0,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 256,
+      "total_shots": 4096,
+      "nominal_one_chunk_seconds": 3.9336,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.15010830719790103,
+      "scenario": "shared_attenuation_0p48",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9984,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 256,
+      "total_shots": 4096,
+      "nominal_one_chunk_seconds": 3.9336,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.15010830719790103,
+      "scenario": "shared_rotation_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0.8428523002282191
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0.8428523002282191
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9984,
+        "quality_pass": 1,
+        "static_loss": 0,
+        "dynamic_loss": 0,
+        "any_loss": 0,
+        "both_loss": 0,
+        "static_transverse": 1,
+        "dynamic_transverse": 1,
+        "any_transverse": 1,
+        "both_transverse": 1,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 256,
+      "total_shots": 4096,
+      "nominal_one_chunk_seconds": 3.9336,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.15010830719790103,
+      "scenario": "mixed_rotation_attenuation",
+      "truth": {
+        "static_early": {
+          "X": 0.5174544690568863,
+          "Y": 0.39337116372842573
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5174544690568863,
+          "Y": 0.39337116372842573
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9972,
+        "quality_pass": 1,
+        "static_loss": 0.2036,
+        "dynamic_loss": 0.204,
+        "any_loss": 0.3684,
+        "both_loss": 0.0392,
+        "static_transverse": 0.9864,
+        "dynamic_transverse": 0.9888,
+        "any_transverse": 0.9996,
+        "both_transverse": 0.9756,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0.368
+      }
+    },
+    {
+      "shots_per_pub": 256,
+      "total_shots": 4096,
+      "nominal_one_chunk_seconds": 3.9336,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.15010830719790103,
+      "scenario": "opposite_command_phases_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9988,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 256,
+      "total_shots": 4096,
+      "nominal_one_chunk_seconds": 3.9336,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.15010830719790103,
+      "scenario": "within_command_phase_mixture_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9964,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 256,
+      "total_shots": 4096,
+      "nominal_one_chunk_seconds": 3.9336,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.15010830719790103,
+      "scenario": "extra_dynamic_attenuation_0p10",
+      "truth": {
+        "static_early": {
+          "X": 0.7,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.6,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9964,
+        "quality_pass": 1,
+        "static_loss": 0.0968,
+        "dynamic_loss": 0.9472,
+        "any_loss": 0.9532,
+        "both_loss": 0.0908,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 256,
+      "total_shots": 4096,
+      "nominal_one_chunk_seconds": 3.9336,
+      "within_five_second_proxy": true,
+      "halfwidth": 0.15010830719790103,
+      "scenario": "extra_dynamic_rotation_0p12",
+      "truth": {
+        "static_early": {
+          "X": 0.7,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.6949660450977063,
+          "Y": 0.08379854510224355
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9972,
+        "quality_pass": 1,
+        "static_loss": 0.1076,
+        "dynamic_loss": 0.0776,
+        "any_loss": 0.178,
+        "both_loss": 0.0072,
+        "static_transverse": 0,
+        "dynamic_transverse": 0.0008,
+        "any_transverse": 0.0008,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0.0004
+      }
+    },
+    {
+      "shots_per_pub": 512,
+      "total_shots": 8192,
+      "nominal_one_chunk_seconds": 5.3672,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.10614260193206924,
+      "scenario": "matched_null",
+      "truth": {
+        "static_early": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9972,
+        "quality_pass": 1,
+        "static_loss": 0,
+        "dynamic_loss": 0,
+        "any_loss": 0,
+        "both_loss": 0,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 512,
+      "total_shots": 8192,
+      "nominal_one_chunk_seconds": 5.3672,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.10614260193206924,
+      "scenario": "shared_attenuation_0p48",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.996,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 512,
+      "total_shots": 8192,
+      "nominal_one_chunk_seconds": 5.3672,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.10614260193206924,
+      "scenario": "shared_rotation_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0.8428523002282191
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0.8428523002282191
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9984,
+        "quality_pass": 1,
+        "static_loss": 0,
+        "dynamic_loss": 0,
+        "any_loss": 0,
+        "both_loss": 0,
+        "static_transverse": 1,
+        "dynamic_transverse": 1,
+        "any_transverse": 1,
+        "both_transverse": 1,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 512,
+      "total_shots": 8192,
+      "nominal_one_chunk_seconds": 5.3672,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.10614260193206924,
+      "scenario": "mixed_rotation_attenuation",
+      "truth": {
+        "static_early": {
+          "X": 0.5174544690568863,
+          "Y": 0.39337116372842573
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5174544690568863,
+          "Y": 0.39337116372842573
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9984,
+        "quality_pass": 1,
+        "static_loss": 0.9964,
+        "dynamic_loss": 0.9968,
+        "any_loss": 1,
+        "both_loss": 0.9932,
+        "static_transverse": 1,
+        "dynamic_transverse": 1,
+        "any_transverse": 1,
+        "both_transverse": 1,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 1
+      }
+    },
+    {
+      "shots_per_pub": 512,
+      "total_shots": 8192,
+      "nominal_one_chunk_seconds": 5.3672,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.10614260193206924,
+      "scenario": "opposite_command_phases_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9988,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 512,
+      "total_shots": 8192,
+      "nominal_one_chunk_seconds": 5.3672,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.10614260193206924,
+      "scenario": "within_command_phase_mixture_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9944,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 512,
+      "total_shots": 8192,
+      "nominal_one_chunk_seconds": 5.3672,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.10614260193206924,
+      "scenario": "extra_dynamic_attenuation_0p10",
+      "truth": {
+        "static_early": {
+          "X": 0.7,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.6,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9964,
+        "quality_pass": 1,
+        "static_loss": 0.9936,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 0.9936,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 512,
+      "total_shots": 8192,
+      "nominal_one_chunk_seconds": 5.3672,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.10614260193206924,
+      "scenario": "extra_dynamic_rotation_0p12",
+      "truth": {
+        "static_early": {
+          "X": 0.7,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.6949660450977063,
+          "Y": 0.08379854510224355
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.996,
+        "quality_pass": 1,
+        "static_loss": 0.9944,
+        "dynamic_loss": 0.9852,
+        "any_loss": 1,
+        "both_loss": 0.9796,
+        "static_transverse": 0,
+        "dynamic_transverse": 0.0036,
+        "any_transverse": 0.0036,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0.0036
+      }
+    },
+    {
+      "shots_per_pub": 1024,
+      "total_shots": 16384,
+      "nominal_one_chunk_seconds": 8.2344,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.07505415359895051,
+      "scenario": "matched_null",
+      "truth": {
+        "static_early": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9988,
+        "quality_pass": 1,
+        "static_loss": 0,
+        "dynamic_loss": 0,
+        "any_loss": 0,
+        "both_loss": 0,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 1024,
+      "total_shots": 16384,
+      "nominal_one_chunk_seconds": 8.2344,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.07505415359895051,
+      "scenario": "shared_attenuation_0p48",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.998,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 1024,
+      "total_shots": 16384,
+      "nominal_one_chunk_seconds": 8.2344,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.07505415359895051,
+      "scenario": "shared_rotation_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0.8428523002282191
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0.8428523002282191
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9992,
+        "quality_pass": 1,
+        "static_loss": 0,
+        "dynamic_loss": 0,
+        "any_loss": 0,
+        "both_loss": 0,
+        "static_transverse": 1,
+        "dynamic_transverse": 1,
+        "any_transverse": 1,
+        "both_transverse": 1,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 1024,
+      "total_shots": 16384,
+      "nominal_one_chunk_seconds": 8.2344,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.07505415359895051,
+      "scenario": "mixed_rotation_attenuation",
+      "truth": {
+        "static_early": {
+          "X": 0.5174544690568863,
+          "Y": 0.39337116372842573
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5174544690568863,
+          "Y": 0.39337116372842573
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9976,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 1,
+        "dynamic_transverse": 1,
+        "any_transverse": 1,
+        "both_transverse": 1,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 1
+      }
+    },
+    {
+      "shots_per_pub": 1024,
+      "total_shots": 16384,
+      "nominal_one_chunk_seconds": 8.2344,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.07505415359895051,
+      "scenario": "opposite_command_phases_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9984,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 1024,
+      "total_shots": 16384,
+      "nominal_one_chunk_seconds": 8.2344,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.07505415359895051,
+      "scenario": "within_command_phase_mixture_same_X",
+      "truth": {
+        "static_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.5,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9948,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 1024,
+      "total_shots": 16384,
+      "nominal_one_chunk_seconds": 8.2344,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.07505415359895051,
+      "scenario": "extra_dynamic_attenuation_0p10",
+      "truth": {
+        "static_early": {
+          "X": 0.7,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.6,
+          "Y": 0
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9988,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0,
+        "any_transverse": 0,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0
+      }
+    },
+    {
+      "shots_per_pub": 1024,
+      "total_shots": 16384,
+      "nominal_one_chunk_seconds": 8.2344,
+      "within_five_second_proxy": false,
+      "halfwidth": 0.07505415359895051,
+      "scenario": "extra_dynamic_rotation_0p12",
+      "truth": {
+        "static_early": {
+          "X": 0.7,
+          "Y": 0
+        },
+        "static_late": {
+          "X": 0.98,
+          "Y": 0
+        },
+        "dynamic_early": {
+          "X": 0.6949660450977063,
+          "Y": 0.08379854510224355
+        },
+        "dynamic_late": {
+          "X": 0.98,
+          "Y": 0
+        }
+      },
+      "frequencies": {
+        "all8_covered": 0.9976,
+        "quality_pass": 1,
+        "static_loss": 1,
+        "dynamic_loss": 1,
+        "any_loss": 1,
+        "both_loss": 1,
+        "static_transverse": 0,
+        "dynamic_transverse": 0.0256,
+        "any_transverse": 0.0256,
+        "both_transverse": 0,
+        "extra_dynamic_loss": 0,
+        "loss_and_transverse": 0.0256
+      }
+    }
+  ],
+  "planning_gate": {
+    "null_any_loss_below_0p05": true,
+    "null_any_transverse_below_0p05": true,
+    "large_loss_both_at_least_0p80": true,
+    "large_rotation_both_at_least_0p80": true,
+    "within_five_second_proxy": true
+  },
+  "planning_gate_pass": true,
+  "qpu_authorized": false,
+  "qpu_seconds": 0
+}

@@ -1,0 +1,35 @@
+name: TG-SHOR-08 receipt replay
+on:
+  pull_request:
+    paths:
+      - 'research/shor_toy_efficiency/tensor_stage08/**'
+      - '.github/workflows/tg-shor08-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node 'research/shor_toy_efficiency/tensor_stage08/plan.mjs' > "$RUNNER_TEMP/tg08-replay.json"
+          python - 'research/shor_toy_efficiency/tensor_stage08/receipt.json' "$RUNNER_TEMP/tg08-replay.json" <<'PY'
+          import json,math,sys
+          a,b=[json.load(open(p)) for p in sys.argv[1:]]
+          def eq(a,b):
+              if isinstance(a,bool) or isinstance(b,bool):return a==b
+              if isinstance(a,(int,float)) and isinstance(b,(int,float)):return math.isclose(a,b,rel_tol=1e-11,abs_tol=1e-12)
+              if isinstance(a,dict) and isinstance(b,dict):return a.keys()==b.keys() and all(eq(a[k],b[k]) for k in a)
+              if isinstance(a,list) and isinstance(b,list):return len(a)==len(b) and all(eq(x,y) for x,y in zip(a,b))
+              return a==b
+          assert eq(a,b),"receipt mismatch"
+          assert b["planning_gate_pass"] and b["planning"]["total_trials"]==80000 and not b["qpu_authorized"]
+          print(json.dumps({"receipt_replayed":True,"trials":80000,"settings":32,"planning_gate_pass":True,"qpu_seconds":0}))
+          PY
