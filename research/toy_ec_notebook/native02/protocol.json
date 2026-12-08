@@ -1,0 +1,115 @@
+{
+  "schema": "toy-ec-native02-v1",
+  "scope": "CPU-only fixed seven-point F5 toy; frozen coordinate encoding; no external inputs or hardware export",
+  "parent": {
+    "commit": "2b4d7fbe2d9080d671e9b35e71a0c6264e666a96",
+    "studyBlob": "f3c751ce280ce66b1ece7fd83e5d482e1db3af50",
+    "pilotBlob": "5b82676038987b466247a950096b18b48fa8bbcf"
+  },
+  "precisionBits": [
+    3,
+    4,
+    5
+  ],
+  "syntheticScalars": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "graphs": {
+    "path_end": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "path_inner": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "star_control": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "star_work": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ]
+  },
+  "policies": [
+    "native01_weighted",
+    "graph_priced_polarity"
+  ],
+  "seeds": [
+    431220,
+    431221,
+    431222
+  ],
+  "primitiveSeed": 431220,
+  "qiskit": "2.6.2",
+  "numpy": "2.3.5",
+  "basis": [
+    "rz",
+    "sx",
+    "x",
+    "cz"
+  ],
+  "optimizationLevel": 3,
+  "screen": {
+    "maxCZ": 500,
+    "maxConservativeDepth": 2500,
+    "minIdealRecovery": 0.65,
+    "allSixRequired": true
+  },
+  "selection": "Per instance choose min CZ/depth/seed for each frozen graph/policy/precision; evaluate 24 universal settings across all six keys; rank passing settings by maximum CZ then median CZ then worst recovery descending then fixed names. No per-key substitution, no hidden labels or outcome fitting.",
+  "expectedPrecisionMeans": {
+    "3": 0.54601787,
+    "4": 0.68128861,
+    "5": 0.76704438
+  },
+  "oracleTolerance": 1e-10,
+  "marginalTVTolerance": 1e-9,
+  "hardwareReady": false,
+  "qpuSeconds": 0
+}
