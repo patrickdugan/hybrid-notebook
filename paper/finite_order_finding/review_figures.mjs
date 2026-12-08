@@ -39,9 +39,10 @@ function make(I){
  h+=text(18,306,"Probability (%)",'font-size="13" font-weight="bold" transform="rotate(-90 18 306)" text-anchor="middle"')+text(490,609,"Five-bit counting-register outcome (integer)",'font-size="15" font-weight="bold" text-anchor="middle"')+'<circle cx="285" cy="634" r="4" fill="'+colors.teal+'"/>'+text(296,639,"Accepted bins",'font-size="14"')+line(492,634,532,634,colors.gray,2,'stroke-dasharray="5 3"')+text(542,639,"Uniform 1/32",'font-size="14"');
  return {"recovery.svg":recovery,"ten_wire_histograms.svg":svg(940,653,"Ten-wire output distributions",h)};
 }
+const stableSVG=s=>s.replace(/(=")(-?\d+\.\d+)(?=")/g,(_,prefix,value)=>prefix+Number(value).toFixed(6));
 const here=new URL("./",import.meta.url);
 const manifest=JSON.parse(readFileSync(new URL("sources.json",here),"utf8")),I={};
 for(const k of ["shorCounts","d4Counts","final10Counts","final10Analysis","periodConfirmCounts","periodConfirm"]){const s=manifest.inputs[k],b=readFileSync(new URL("../../"+s.path,here));const h=createHash("sha1").update(Buffer.concat([Buffer.from("blob "+b.length),Buffer.from([0])])).update(b).digest("hex");if(h!==s.git_blob)throw Error("figure source changed "+k);I[k]=JSON.parse(b.toString("utf8"))}
 mkdirSync(new URL("figures/",here),{recursive:true});
-for(const [name,content] of Object.entries(make(I))){const p=new URL("figures/"+name,here);if(process.argv.includes("--check")){if(readFileSync(p,"utf8")!==content)throw Error("figure replay "+name)}else writeFileSync(p,content)}
+for(const [name,raw] of Object.entries(make(I))){const content=stableSVG(raw);const p=new URL("figures/"+name,here);if(process.argv.includes("--check")){if(readFileSync(p,"utf8")!==content)throw Error("figure replay "+name)}else writeFileSync(p,content)}
 console.log(JSON.stringify({figures:2,source_blobs:6,deterministic:true,new_qpu_seconds:0}));
