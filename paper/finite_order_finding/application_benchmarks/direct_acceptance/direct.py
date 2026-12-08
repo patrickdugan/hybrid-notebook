@@ -79,7 +79,7 @@ def power(ns,ps,method,alpha=ALPHA,floor=FLOOR,ni=NI,eq=EQ):
     base=v['candidate']*d['allowed']*interval(v['coherent'],d['reflo'],d['refhi'])
     rescue=base*interval(v['uncorrected'],0,d['unc_hi'])*interval(v['sham'],0,d['sham_hi'])
     sub=rescue*interval(v['full'],d['full_lo'],d['full_hi'])
-    out=[float(x.sum()) for x in (base,rescue,sub)];assert -1e-12<=out[2]<=out[1]+1e-12<=out[0]+2e-12<=1+2e-12
+    out=[float(x.sum()) for x in (base,rescue,sub)];assert out[2]>=-1e-12 and out[2]<=out[1]+1e-12 and out[1]<=out[0]+1e-12 and out[0]<=1+1e-12
     return out
 
 def explicit(k,ns,method,alpha=ALPHA,floor=FLOOR,ni=NI,eq=EQ):
