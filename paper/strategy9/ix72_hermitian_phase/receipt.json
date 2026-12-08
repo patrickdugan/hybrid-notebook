@@ -1,0 +1,41 @@
+{
+  "schema": "ix72-hermitian-phase-v1",
+  "rows": [
+    {
+      "n": 1,
+      "mode": "exhaustive",
+      "pairs": 16
+    },
+    {
+      "n": 2,
+      "mode": "exhaustive",
+      "pairs": 256
+    },
+    {
+      "n": 3,
+      "mode": "exhaustive",
+      "pairs": 4096
+    },
+    {
+      "n": 4,
+      "mode": "exhaustive",
+      "pairs": 65536
+    },
+    {
+      "n": 8,
+      "mode": "seeded",
+      "pairs": 32768
+    },
+    {
+      "n": 15,
+      "mode": "seeded",
+      "pairs": 32768
+    }
+  ],
+  "phase": 270880,
+  "descriptor": 270880,
+  "bytesPerGate": {
+    "compact": 8,
+    "wide": 16
+  }
+}

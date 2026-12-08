@@ -1,0 +1,1198 @@
+{
+  "schema": "ix67-node-timing-v1",
+  "node": "v22.23.5",
+  "platform": "linux",
+  "arch": "x64",
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "logicalCpus": 4,
+  "reps": 7,
+  "cases": [
+    {
+      "n": 10,
+      "overlap": 0,
+      "group": 5,
+      "rounds": 2,
+      "seed": 2,
+      "reps": 7,
+      "results": [
+        {
+          "name": "state",
+          "medianMs": 2.2541,
+          "minMs": 1.9684,
+          "maxMs": 16.4061,
+          "work": 290989,
+          "retainedBytes": 0,
+          "samplesMs": [
+            16.1554,
+            2.2541,
+            1.9684,
+            1.9919,
+            1.9975,
+            11.7577,
+            16.4061
+          ]
+        },
+        {
+          "name": "fresh",
+          "medianMs": 2.6473,
+          "minMs": 2.0428,
+          "maxMs": 13.8341,
+          "work": 161820,
+          "retainedBytes": 0,
+          "samplesMs": [
+            3.4803,
+            2.157,
+            2.6473,
+            2.0428,
+            2.3035,
+            7.4304,
+            13.8341
+          ]
+        },
+        {
+          "name": "reuse",
+          "medianMs": 2.0182,
+          "minMs": 1.9072,
+          "maxMs": 14.2043,
+          "work": 161820,
+          "retainedBytes": 0,
+          "samplesMs": [
+            9.4556,
+            1.9072,
+            1.9184,
+            1.9287,
+            2.0182,
+            4.3588,
+            14.2043
+          ]
+        },
+        {
+          "name": "value-1024",
+          "medianMs": 5.4552,
+          "minMs": 3.4681,
+          "maxMs": 16.852,
+          "work": 190753,
+          "retainedBytes": 0,
+          "samplesMs": [
+            16.852,
+            5.1553,
+            12.9792,
+            5.2601,
+            3.4681,
+            7.195,
+            5.4552
+          ]
+        },
+        {
+          "name": "value-4096",
+          "medianMs": 3.9115,
+          "minMs": 3.3849,
+          "maxMs": 19.1531,
+          "work": 190185,
+          "retainedBytes": 0,
+          "samplesMs": [
+            17.6581,
+            3.3849,
+            19.1531,
+            3.4453,
+            3.9115,
+            5.9065,
+            3.6531
+          ]
+        },
+        {
+          "name": "packed-direct-1024",
+          "medianMs": 26.6411,
+          "minMs": 13.3557,
+          "maxMs": 45.2827,
+          "work": 363736,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            45.2827,
+            40.5125,
+            26.4293,
+            29.2737,
+            20.413,
+            13.3557,
+            26.6411
+          ]
+        },
+        {
+          "name": "packed-direct-depth-1024",
+          "medianMs": 12.2035,
+          "minMs": 6.1944,
+          "maxMs": 33.8158,
+          "work": 363735,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            21.1134,
+            7.4706,
+            11.5034,
+            17.5269,
+            33.8158,
+            6.1944,
+            12.2035
+          ]
+        },
+        {
+          "name": "packed-direct-tree-1024",
+          "medianMs": 14.4241,
+          "minMs": 5.0801,
+          "maxMs": 31.9283,
+          "work": 363733,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            15.8865,
+            13.5672,
+            14.4241,
+            5.0801,
+            17.9361,
+            31.9283,
+            10.5813
+          ]
+        },
+        {
+          "name": "packed-fifo-256",
+          "medianMs": 11.9843,
+          "minMs": 3.9576,
+          "maxMs": 29.8397,
+          "work": 363735,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            28.6373,
+            22.811,
+            29.8397,
+            3.9576,
+            6.7865,
+            11.9843,
+            10.2767
+          ]
+        },
+        {
+          "name": "packed-depth-256",
+          "medianMs": 17.4917,
+          "minMs": 3.42,
+          "maxMs": 22.0597,
+          "work": 363736,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            17.5131,
+            17.4917,
+            11.2183,
+            19.6009,
+            22.0597,
+            5.0017,
+            3.42
+          ]
+        },
+        {
+          "name": "packed-tree-256",
+          "medianMs": 15.3846,
+          "minMs": 4.0101,
+          "maxMs": 27.6097,
+          "work": 363736,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            27.6097,
+            5.8595,
+            4.0101,
+            11.841,
+            15.3846,
+            25.7692,
+            20.2733
+          ]
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "overlap": 0.5,
+      "group": 5,
+      "rounds": 2,
+      "seed": 2,
+      "reps": 7,
+      "results": [
+        {
+          "name": "state",
+          "medianMs": 16.1159,
+          "minMs": 2.1516,
+          "maxMs": 26.414,
+          "work": 290989,
+          "retainedBytes": 0,
+          "samplesMs": [
+            2.1516,
+            23.014,
+            2.5733,
+            3.1327,
+            22.7595,
+            16.1159,
+            26.414
+          ]
+        },
+        {
+          "name": "fresh",
+          "medianMs": 2.191,
+          "minMs": 2.0283,
+          "maxMs": 9.6958,
+          "work": 161820,
+          "retainedBytes": 0,
+          "samplesMs": [
+            2.2682,
+            2.191,
+            2.0518,
+            2.0283,
+            2.6534,
+            2.1098,
+            9.6958
+          ]
+        },
+        {
+          "name": "reuse",
+          "medianMs": 1.1668,
+          "minMs": 1.1106,
+          "maxMs": 5.4169,
+          "work": 83916,
+          "retainedBytes": 0,
+          "samplesMs": [
+            2.6739,
+            1.1322,
+            1.1668,
+            1.1114,
+            1.1876,
+            1.1106,
+            5.4169
+          ]
+        },
+        {
+          "name": "value-1024",
+          "medianMs": 11.8932,
+          "minMs": 2.9288,
+          "maxMs": 14.5631,
+          "work": 145990,
+          "retainedBytes": 0,
+          "samplesMs": [
+            8.9588,
+            2.9288,
+            11.8932,
+            14.2308,
+            7.418,
+            13.6638,
+            14.5631
+          ]
+        },
+        {
+          "name": "value-4096",
+          "medianMs": 8.2442,
+          "minMs": 4.0074,
+          "maxMs": 11.5337,
+          "work": 98687,
+          "retainedBytes": 0,
+          "samplesMs": [
+            11.5337,
+            8.3086,
+            8.2442,
+            10.5967,
+            4.0074,
+            6.2586,
+            5.3586
+          ]
+        },
+        {
+          "name": "packed-direct-1024",
+          "medianMs": 11.6612,
+          "minMs": 4.3821,
+          "maxMs": 14.5015,
+          "work": 126229,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            4.3821,
+            13.2849,
+            14.5015,
+            11.9261,
+            8.8946,
+            11.6612,
+            11.1389
+          ]
+        },
+        {
+          "name": "packed-direct-depth-1024",
+          "medianMs": 6.4835,
+          "minMs": 2.2692,
+          "maxMs": 11.2724,
+          "work": 130451,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            6.4835,
+            6.1246,
+            6.5099,
+            6.6883,
+            6.4608,
+            2.2692,
+            11.2724
+          ]
+        },
+        {
+          "name": "packed-direct-tree-1024",
+          "medianMs": 9.5045,
+          "minMs": 6.649,
+          "maxMs": 10.5106,
+          "work": 140806,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            6.649,
+            10.241,
+            7.5864,
+            9.5231,
+            8.413,
+            10.5106,
+            9.5045
+          ]
+        },
+        {
+          "name": "packed-fifo-256",
+          "medianMs": 23.2635,
+          "minMs": 19.4038,
+          "maxMs": 25.8857,
+          "work": 363736,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            22.5929,
+            22.1176,
+            23.2635,
+            25.1947,
+            25.8857,
+            24.0856,
+            19.4038
+          ]
+        },
+        {
+          "name": "packed-depth-256",
+          "medianMs": 15.9448,
+          "minMs": 6.5423,
+          "maxMs": 23.1718,
+          "work": 363732,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            14.2961,
+            22.3276,
+            15.3377,
+            23.1718,
+            20.0594,
+            6.5423,
+            15.9448
+          ]
+        },
+        {
+          "name": "packed-tree-256",
+          "medianMs": 7.9663,
+          "minMs": 4.325,
+          "maxMs": 24.7678,
+          "work": 363735,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            4.325,
+            7.5774,
+            9.6868,
+            7.9663,
+            7.9047,
+            24.7678,
+            14.2259
+          ]
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "overlap": 1,
+      "group": 5,
+      "rounds": 2,
+      "seed": 2,
+      "reps": 7,
+      "results": [
+        {
+          "name": "state",
+          "medianMs": 12.7616,
+          "minMs": 9.1834,
+          "maxMs": 14.2368,
+          "work": 290989,
+          "retainedBytes": 0,
+          "samplesMs": [
+            10.6763,
+            12.7616,
+            13.0463,
+            9.9711,
+            13.1934,
+            14.2368,
+            9.1834
+          ]
+        },
+        {
+          "name": "fresh",
+          "medianMs": 2.3361,
+          "minMs": 1.9561,
+          "maxMs": 8.0471,
+          "work": 161820,
+          "retainedBytes": 0,
+          "samplesMs": [
+            8.0471,
+            2.0293,
+            1.9561,
+            2.3361,
+            2.6041,
+            2.0175,
+            5.5087
+          ]
+        },
+        {
+          "name": "reuse",
+          "medianMs": 0.8045,
+          "minMs": 0.5254,
+          "maxMs": 2.1132,
+          "work": 29380,
+          "retainedBytes": 0,
+          "samplesMs": [
+            0.6083,
+            0.8045,
+            2.1132,
+            0.531,
+            1.1348,
+            0.5254,
+            1.4438
+          ]
+        },
+        {
+          "name": "value-1024",
+          "medianMs": 5.9024,
+          "minMs": 2.3303,
+          "maxMs": 10.0294,
+          "work": 116610,
+          "retainedBytes": 0,
+          "samplesMs": [
+            5.9024,
+            7.1639,
+            10.0294,
+            2.3303,
+            4.3734,
+            2.7315,
+            6.2038
+          ]
+        },
+        {
+          "name": "value-4096",
+          "medianMs": 2.602,
+          "minMs": 1.2339,
+          "maxMs": 5.0702,
+          "work": 34055,
+          "retainedBytes": 0,
+          "samplesMs": [
+            5.0702,
+            2.602,
+            1.3424,
+            3.9651,
+            1.2339,
+            3.095,
+            1.4958
+          ]
+        },
+        {
+          "name": "packed-direct-1024",
+          "medianMs": 2.9841,
+          "minMs": 1.1563,
+          "maxMs": 5.7607,
+          "work": 46645,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            2.9841,
+            2.4213,
+            1.4159,
+            5.7607,
+            1.1563,
+            3.2008,
+            3.4001
+          ]
+        },
+        {
+          "name": "packed-direct-depth-1024",
+          "medianMs": 4.0289,
+          "minMs": 1.2367,
+          "maxMs": 6.0928,
+          "work": 46674,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            5.0417,
+            1.454,
+            1.2367,
+            5.2213,
+            4.0289,
+            6.0928,
+            2.7078
+          ]
+        },
+        {
+          "name": "packed-direct-tree-1024",
+          "medianMs": 4.0224,
+          "minMs": 1.7924,
+          "maxMs": 5.8537,
+          "work": 49949,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            5.8537,
+            2.619,
+            1.7924,
+            4.0552,
+            5.4673,
+            2.228,
+            4.0224
+          ]
+        },
+        {
+          "name": "packed-fifo-256",
+          "medianMs": 19.5793,
+          "minMs": 14.3365,
+          "maxMs": 29.2044,
+          "work": 363736,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            24.0904,
+            15.3796,
+            14.4017,
+            14.3365,
+            29.2044,
+            19.5793,
+            22.9052
+          ]
+        },
+        {
+          "name": "packed-depth-256",
+          "medianMs": 1.2786,
+          "minMs": 1.1995,
+          "maxMs": 2.953,
+          "work": 63782,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            1.2812,
+            1.4643,
+            1.2786,
+            1.2009,
+            1.2644,
+            1.1995,
+            2.953
+          ]
+        },
+        {
+          "name": "packed-tree-256",
+          "medianMs": 1.9579,
+          "minMs": 1.2374,
+          "maxMs": 6.7258,
+          "work": 67054,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            3.255,
+            1.9958,
+            1.932,
+            1.6361,
+            1.9579,
+            1.2374,
+            6.7258
+          ]
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "overlap": 0,
+      "group": 5,
+      "rounds": 2,
+      "seed": 2,
+      "reps": 7,
+      "results": [
+        {
+          "name": "state",
+          "medianMs": 106.0113,
+          "minMs": 104.6838,
+          "maxMs": 112.1601,
+          "work": 10289330,
+          "retainedBytes": 0,
+          "samplesMs": [
+            112.1601,
+            105.769,
+            104.6838,
+            107.4108,
+            106.0113,
+            105.7158,
+            108.929
+          ]
+        },
+        {
+          "name": "fresh",
+          "medianMs": 2.8081,
+          "minMs": 2.4852,
+          "maxMs": 7.7355,
+          "work": 200310,
+          "retainedBytes": 0,
+          "samplesMs": [
+            7.7355,
+            5.7663,
+            2.7738,
+            2.4852,
+            7.1455,
+            2.8081,
+            2.5575
+          ]
+        },
+        {
+          "name": "reuse",
+          "medianMs": 5.9952,
+          "minMs": 2.3497,
+          "maxMs": 8.0279,
+          "work": 200310,
+          "retainedBytes": 0,
+          "samplesMs": [
+            2.3854,
+            5.9952,
+            8.0279,
+            6.3329,
+            5.9695,
+            6.6692,
+            2.3497
+          ]
+        },
+        {
+          "name": "value-1024",
+          "medianMs": 10.0356,
+          "minMs": 4.11,
+          "maxMs": 11.7759,
+          "work": 236860,
+          "retainedBytes": 0,
+          "samplesMs": [
+            4.11,
+            10.6452,
+            11.7759,
+            9.0523,
+            10.2536,
+            10.0356,
+            8.4867
+          ]
+        },
+        {
+          "name": "value-4096",
+          "medianMs": 8.1133,
+          "minMs": 4.4045,
+          "maxMs": 11.2069,
+          "work": 236142,
+          "retainedBytes": 0,
+          "samplesMs": [
+            8.8003,
+            5.7198,
+            11.2069,
+            9.1625,
+            4.4045,
+            6.3316,
+            8.1133
+          ]
+        },
+        {
+          "name": "packed-direct-1024",
+          "medianMs": 10.7543,
+          "minMs": 7.9121,
+          "maxMs": 13.205,
+          "work": 296208,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            13.205,
+            9.0483,
+            10.9973,
+            9.6354,
+            10.7979,
+            7.9121,
+            10.7543
+          ]
+        },
+        {
+          "name": "packed-direct-depth-1024",
+          "medianMs": 4.8641,
+          "minMs": 4.5484,
+          "maxMs": 10.305,
+          "work": 268348,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            4.8723,
+            4.7944,
+            5.074,
+            4.8641,
+            10.305,
+            4.5484,
+            4.5845
+          ]
+        },
+        {
+          "name": "packed-direct-tree-1024",
+          "medianMs": 16.1085,
+          "minMs": 13.3226,
+          "maxMs": 18.6759,
+          "work": 290434,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            13.3226,
+            15.8847,
+            15.8034,
+            18.6759,
+            17.5053,
+            16.8178,
+            16.1085
+          ]
+        },
+        {
+          "name": "packed-fifo-256",
+          "medianMs": 12.0037,
+          "minMs": 10.2719,
+          "maxMs": 17.5996,
+          "work": 433134,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            10.2719,
+            11.003,
+            10.4521,
+            15.2694,
+            12.0037,
+            16.7497,
+            17.5996
+          ]
+        },
+        {
+          "name": "packed-depth-256",
+          "medianMs": 7.9632,
+          "minMs": 7.0224,
+          "maxMs": 13.2994,
+          "work": 398194,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            8.2068,
+            7.9632,
+            7.9424,
+            7.0224,
+            7.572,
+            13.2994,
+            8.5476
+          ]
+        },
+        {
+          "name": "packed-tree-256",
+          "medianMs": 6.3956,
+          "minMs": 6.0789,
+          "maxMs": 16.0309,
+          "work": 420280,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            6.178,
+            6.3956,
+            6.0832,
+            6.5134,
+            6.0789,
+            11.7715,
+            16.0309
+          ]
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "overlap": 0.5,
+      "group": 5,
+      "rounds": 2,
+      "seed": 2,
+      "reps": 7,
+      "results": [
+        {
+          "name": "state",
+          "medianMs": 106.4784,
+          "minMs": 100.9561,
+          "maxMs": 114.4812,
+          "work": 10289330,
+          "retainedBytes": 0,
+          "samplesMs": [
+            106.5591,
+            103.0778,
+            114.4812,
+            106.4784,
+            100.9561,
+            113.7725,
+            103.4593
+          ]
+        },
+        {
+          "name": "fresh",
+          "medianMs": 2.5106,
+          "minMs": 2.4522,
+          "maxMs": 14.4944,
+          "work": 200310,
+          "retainedBytes": 0,
+          "samplesMs": [
+            14.4944,
+            2.5106,
+            2.4522,
+            2.5043,
+            2.6616,
+            2.5063,
+            2.565
+          ]
+        },
+        {
+          "name": "reuse",
+          "medianMs": 7.7924,
+          "minMs": 1.3304,
+          "maxMs": 9.5844,
+          "work": 103206,
+          "retainedBytes": 0,
+          "samplesMs": [
+            5.1403,
+            7.8718,
+            1.3304,
+            9.5844,
+            8.1183,
+            7.7924,
+            1.9826
+          ]
+        },
+        {
+          "name": "value-1024",
+          "medianMs": 15.9243,
+          "minMs": 3.2635,
+          "maxMs": 18.1754,
+          "work": 180355,
+          "retainedBytes": 0,
+          "samplesMs": [
+            16.4598,
+            18.1754,
+            17.2813,
+            15.9243,
+            15.7605,
+            15.8894,
+            3.2635
+          ]
+        },
+        {
+          "name": "value-4096",
+          "medianMs": 9.1151,
+          "minMs": 5.346,
+          "maxMs": 15.2378,
+          "work": 121585,
+          "retainedBytes": 0,
+          "samplesMs": [
+            9.845,
+            9.1151,
+            15.2378,
+            5.3639,
+            5.346,
+            6.001,
+            12.0223
+          ]
+        },
+        {
+          "name": "packed-direct-1024",
+          "medianMs": 10.1199,
+          "minMs": 2.6894,
+          "maxMs": 17.6886,
+          "work": 155065,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            2.6894,
+            10.1199,
+            9.5043,
+            14.1717,
+            10.4424,
+            9.1064,
+            17.6886
+          ]
+        },
+        {
+          "name": "packed-direct-depth-1024",
+          "medianMs": 4.9483,
+          "minMs": 2.9178,
+          "maxMs": 10.2293,
+          "work": 161568,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            2.9178,
+            4.9483,
+            5.7367,
+            4.7698,
+            8.967,
+            10.2293,
+            3.4176
+          ]
+        },
+        {
+          "name": "packed-direct-tree-1024",
+          "medianMs": 12.6522,
+          "minMs": 4.1083,
+          "maxMs": 16.451,
+          "work": 174251,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            4.1083,
+            9.8989,
+            16.451,
+            9.8632,
+            13.3024,
+            16.2195,
+            12.6522
+          ]
+        },
+        {
+          "name": "packed-fifo-256",
+          "medianMs": 9.6943,
+          "minMs": 4.9274,
+          "maxMs": 12.3353,
+          "work": 383609,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            4.9274,
+            12.3353,
+            8.1314,
+            12.2941,
+            9.6943,
+            7.7667,
+            10.3866
+          ]
+        },
+        {
+          "name": "packed-depth-256",
+          "medianMs": 8.1164,
+          "minMs": 4.1963,
+          "maxMs": 12.5484,
+          "work": 323227,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            4.6075,
+            12.5484,
+            8.8634,
+            9.4296,
+            7.9218,
+            8.1164,
+            4.1963
+          ]
+        },
+        {
+          "name": "packed-tree-256",
+          "medianMs": 6.9797,
+          "minMs": 5.7775,
+          "maxMs": 16.3164,
+          "work": 340888,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            5.7775,
+            6.9797,
+            7.9693,
+            7.3051,
+            6.4341,
+            6.9049,
+            16.3164
+          ]
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "overlap": 1,
+      "group": 5,
+      "rounds": 2,
+      "seed": 2,
+      "reps": 7,
+      "results": [
+        {
+          "name": "state",
+          "medianMs": 108.7044,
+          "minMs": 106.0094,
+          "maxMs": 111.7567,
+          "work": 10289330,
+          "retainedBytes": 0,
+          "samplesMs": [
+            108.7044,
+            111.7567,
+            107.0567,
+            107.3043,
+            106.0094,
+            110.5895,
+            111.6581
+          ]
+        },
+        {
+          "name": "fresh",
+          "medianMs": 2.6562,
+          "minMs": 2.4258,
+          "maxMs": 15.1472,
+          "work": 200310,
+          "retainedBytes": 0,
+          "samplesMs": [
+            2.4258,
+            2.4384,
+            15.1472,
+            2.9067,
+            2.7855,
+            2.6562,
+            2.5623
+          ]
+        },
+        {
+          "name": "reuse",
+          "medianMs": 0.9113,
+          "minMs": 0.6187,
+          "maxMs": 4.1757,
+          "work": 35870,
+          "retainedBytes": 0,
+          "samplesMs": [
+            3.3899,
+            0.9113,
+            4.1757,
+            0.6187,
+            0.6982,
+            0.8464,
+            0.9226
+          ]
+        },
+        {
+          "name": "value-1024",
+          "medianMs": 6.8262,
+          "minMs": 2.2035,
+          "maxMs": 12.4055,
+          "work": 99759,
+          "retainedBytes": 0,
+          "samplesMs": [
+            12.1091,
+            3.3666,
+            12.4055,
+            10.1072,
+            2.893,
+            6.8262,
+            2.2035
+          ]
+        },
+        {
+          "name": "value-4096",
+          "medianMs": 4.1218,
+          "minMs": 1.0456,
+          "maxMs": 6.099,
+          "work": 41613,
+          "retainedBytes": 0,
+          "samplesMs": [
+            6.099,
+            4.1218,
+            4.7564,
+            5.1613,
+            1.0456,
+            3.7805,
+            1.1185
+          ]
+        },
+        {
+          "name": "packed-direct-1024",
+          "medianMs": 5.7902,
+          "minMs": 3.3577,
+          "maxMs": 6.2294,
+          "work": 56385,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            5.7902,
+            6.2294,
+            5.7402,
+            3.3577,
+            6.0829,
+            4.6936,
+            5.8922
+          ]
+        },
+        {
+          "name": "packed-direct-depth-1024",
+          "medianMs": 6.1662,
+          "minMs": 3.5672,
+          "maxMs": 7.5477,
+          "work": 56326,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            5.4065,
+            6.3855,
+            5.9809,
+            3.5672,
+            7.5477,
+            7.4062,
+            6.1662
+          ]
+        },
+        {
+          "name": "packed-direct-tree-1024",
+          "medianMs": 6.5098,
+          "minMs": 3.9888,
+          "maxMs": 8.3454,
+          "work": 60244,
+          "retainedBytes": 24576,
+          "samplesMs": [
+            3.9888,
+            7.9288,
+            8.3454,
+            5.4341,
+            5.748,
+            7.4783,
+            6.5098
+          ]
+        },
+        {
+          "name": "packed-fifo-256",
+          "medianMs": 13.0603,
+          "minMs": 6.4486,
+          "maxMs": 19.2012,
+          "work": 291524,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            11.7327,
+            13.0603,
+            18.7423,
+            15.6637,
+            6.4486,
+            19.2012,
+            10.4207
+          ]
+        },
+        {
+          "name": "packed-depth-256",
+          "medianMs": 2.4485,
+          "minMs": 1.54,
+          "maxMs": 5.5338,
+          "work": 78187,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            2.6333,
+            2.4485,
+            1.54,
+            2.0889,
+            2.5953,
+            5.5338,
+            2.4048
+          ]
+        },
+        {
+          "name": "packed-tree-256",
+          "medianMs": 3.5596,
+          "minMs": 2.2461,
+          "maxMs": 4.5143,
+          "work": 82096,
+          "retainedBytes": 6144,
+          "samplesMs": [
+            3.0437,
+            3.9254,
+            3.5596,
+            3.4186,
+            4.2196,
+            2.2461,
+            4.5143
+          ]
+        }
+      ]
+    }
+  ],
+  "sourceCommit": "e408d8a7247b2b465a6fac46175a58e001b79109",
+  "workflowRun": 47944142218,
+  "jobId": 147065051406,
+  "samples": 462,
+  "verifiedAgainstDeterministicWork": true
+}

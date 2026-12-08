@@ -1,0 +1,51 @@
+{
+  "assertions": 25,
+  "ising": {
+    "qubits": 10,
+    "gates": 29,
+    "terms": 46,
+    "shots": 6144,
+    "flags": 3,
+    "energy": {
+      "ideal": -7.310399999999998,
+      "measured": -6.808984375000001,
+      "interval": [
+        -8.179889263258392,
+        -5.438079486741607
+      ],
+      "weightedTerms": 19,
+      "measuredTerms": 19
+    },
+    "flagged": [
+      "ZZ 0-1",
+      "X 0",
+      "YY 0-1"
+    ],
+    "engines": [
+      {
+        "engine": "state",
+        "work": 416004,
+        "demand": 0,
+        "state": 10,
+        "hits": 0,
+        "bytes": 0
+      },
+      {
+        "engine": "fresh",
+        "work": 151094,
+        "demand": 10,
+        "state": 0,
+        "hits": 0,
+        "bytes": 0
+      },
+      {
+        "engine": "orbit",
+        "work": 154602,
+        "demand": 10,
+        "state": 0,
+        "hits": 0,
+        "bytes": 2096
+      }
+    ]
+  }
+}

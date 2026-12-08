@@ -47,3 +47,281 @@ jobs:
           cmp /tmp/ix53-structural.json paper/strategy9/ix53_feature_transfer/structural.json
           node paper/strategy9/ix53_feature_transfer/feature.js latent > /tmp/ix53-latent.json
           cmp /tmp/ix53-latent.json paper/strategy9/ix53_feature_transfer/latent.json
+      - run: |
+          node paper/strategy9/ix54_credit_compression/credit.js > /tmp/ix54-audit.json
+          cmp /tmp/ix54-audit.json paper/strategy9/ix54_credit_compression/audit.json
+          node paper/strategy9/ix54_credit_compression/credit.js structural > /tmp/ix54-structural.json
+          cmp /tmp/ix54-structural.json paper/strategy9/ix54_credit_compression/structural.json
+          node paper/strategy9/ix54_credit_compression/credit.js latent > /tmp/ix54-latent.json
+          cmp /tmp/ix54-latent.json paper/strategy9/ix54_credit_compression/latent.json
+      - run: |
+          node paper/strategy9/ix55_retro_credit/retro.js > /tmp/ix55-audit.json
+          cmp /tmp/ix55-audit.json paper/strategy9/ix55_retro_credit/audit.json
+          node paper/strategy9/ix55_retro_credit/retro.js structural > /tmp/ix55-structural.json
+          cmp /tmp/ix55-structural.json paper/strategy9/ix55_retro_credit/structural.json
+          node paper/strategy9/ix55_retro_credit/retro.js latent > /tmp/ix55-latent.json
+          cmp /tmp/ix55-latent.json paper/strategy9/ix55_retro_credit/latent.json
+      - run: |
+          node paper/strategy9/ix56_quantum_observable_notebook/quantum.js > /tmp/ix56-audit.json
+          cmp /tmp/ix56-audit.json paper/strategy9/ix56_quantum_observable_notebook/audit.json
+          node paper/strategy9/ix56_quantum_observable_notebook/quantum.js replay > /tmp/ix56-replay.json
+          cmp /tmp/ix56-replay.json paper/strategy9/ix56_quantum_observable_notebook/replay.json
+      - run: |
+          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js > /tmp/ix57-audit.json
+          cmp /tmp/ix57-audit.json paper/strategy9/ix57_adaptive_quantum_budget/audit.json
+          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js historical write /tmp/ix57
+          node paper/strategy9/ix57_adaptive_quantum_budget/adaptive.js fresh write /tmp/ix57
+          for file in /tmp/ix57/*.json; do
+            cmp "$file" "paper/strategy9/ix57_adaptive_quantum_budget/$(basename "$file")"
+          done
+      - run: |
+          node paper/strategy9/ix58_resumable_heisenberg/frontier.js > /tmp/ix58-audit.json
+          cmp /tmp/ix58-audit.json paper/strategy9/ix58_resumable_heisenberg/audit.json
+          node paper/strategy9/ix58_resumable_heisenberg/frontier.js ladder > /tmp/ix58-ladder.json
+          cmp /tmp/ix58-ladder.json paper/strategy9/ix58_resumable_heisenberg/ladder.json
+          node paper/strategy9/ix58_resumable_heisenberg/frontier.js historical > /tmp/ix58-historical.json
+          cmp /tmp/ix58-historical.json paper/strategy9/ix58_resumable_heisenberg/historical.json
+          node paper/strategy9/ix58_resumable_heisenberg/frontier.js fresh > /tmp/ix58-fresh.json
+          cmp /tmp/ix58-fresh.json paper/strategy9/ix58_resumable_heisenberg/fresh.json
+      - run: |
+          node paper/strategy9/ix59_shared_prefix/engine.js > /tmp/ix59-audit.json
+          cmp /tmp/ix59-audit.json paper/strategy9/ix59_shared_prefix/audit.json
+          node paper/strategy9/ix59_shared_prefix/engine.js ladder > /tmp/ix59-ladder.json
+          cmp /tmp/ix59-ladder.json paper/strategy9/ix59_shared_prefix/ladder.json
+          node paper/strategy9/ix59_shared_prefix/engine.js exact > /tmp/ix59-exact.json
+          cmp /tmp/ix59-exact.json paper/strategy9/ix59_shared_prefix/exact.json
+          node paper/strategy9/ix59_shared_prefix/online.js > /tmp/ix59-online-audit.json
+          cmp /tmp/ix59-online-audit.json paper/strategy9/ix59_shared_prefix/online-audit.json
+          node paper/strategy9/ix59_shared_prefix/online.js historical > /tmp/ix59-historical.json
+          cmp /tmp/ix59-historical.json paper/strategy9/ix59_shared_prefix/historical.json
+          node paper/strategy9/ix59_shared_prefix/online.js fresh > /tmp/ix59-fresh.json
+          cmp /tmp/ix59-fresh.json paper/strategy9/ix59_shared_prefix/fresh.json
+      - name: Replay IX-60 bounded acquisition receipts
+        run: |
+          p=paper/strategy9/ix60_hit_aware
+          node "$p/online.js" audit > /tmp/ix60-audit.json
+          cmp /tmp/ix60-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix60-dev.json
+          cmp /tmp/ix60-dev.json "$p/dev.json"
+          node "$p/online.js" fresh > /tmp/ix60-fresh.json
+          cmp /tmp/ix60-fresh.json "$p/fresh.json"
+      - name: Replay IX-61 persistent DAG receipts
+        run: |
+          p=paper/strategy9/ix61_persistent_dag
+          node "$p/online.js" audit > /tmp/ix61-audit.json
+          cmp /tmp/ix61-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix61-dev.json
+          cmp /tmp/ix61-dev.json "$p/dev.json"
+          node "$p/online.js" matched > /tmp/ix61-matched.json
+          cmp /tmp/ix61-matched.json "$p/matched.json"
+          node "$p/online.js" fresh > /tmp/ix61-fresh.json
+          cmp /tmp/ix61-fresh.json "$p/fresh.json"
+          node "$p/fanout_symmetry.js" > /tmp/ix61-fanout.json
+          cmp /tmp/ix61-fanout.json "$p/fanout-symmetry.json"
+      - name: Replay IX-62 packed exact tensor receipts
+        run: |
+          p=paper/strategy9/ix62_packed_tensor
+          node "$p/online.js" audit > /tmp/ix62-audit.json
+          cmp /tmp/ix62-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix62-dev.json
+          cmp /tmp/ix62-dev.json "$p/dev.json"
+          node "$p/online.js" matched > /tmp/ix62-matched.json
+          cmp /tmp/ix62-matched.json "$p/matched.json"
+          node "$p/online.js" fresh > /tmp/ix62-fresh.json
+          cmp /tmp/ix62-fresh.json "$p/fresh.json"
+          node "$p/crossover.js" > /tmp/ix62-crossover.json
+          cmp /tmp/ix62-crossover.json "$p/crossover.json"
+      - name: Replay IX-63 compact demand and exact statevector receipts
+        run: |
+          p=paper/strategy9/ix63_demand_tensor
+          node "$p/online.js" audit > /tmp/ix63-audit.json
+          cmp /tmp/ix63-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix63-dev.json
+          cmp /tmp/ix63-dev.json "$p/dev.json"
+          node "$p/online.js" matched > /tmp/ix63-matched.json
+          cmp /tmp/ix63-matched.json "$p/matched.json"
+          node "$p/online.js" fresh > /tmp/ix63-fresh.json
+          cmp /tmp/ix63-fresh.json "$p/fresh.json"
+          node "$p/scale.js" > /tmp/ix63-scale.json
+          cmp /tmp/ix63-scale.json "$p/scale.json"
+  ix64:
+    name: IX-64 structure-aware batch selection
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay IX-64 and verify matched controls
+        run: |
+          p=paper/strategy9/ix64_structure_selector
+          node "$p/online.js" audit > /tmp/ix64-audit.json
+          cmp /tmp/ix64-audit.json "$p/audit.json"
+          node "$p/online.js" > /tmp/ix64-dev.json
+          cmp /tmp/ix64-dev.json "$p/dev.json"
+          node "$p/online.js" matched > /tmp/ix64-matched.json
+          cmp /tmp/ix64-matched.json "$p/matched.json"
+          node "$p/online.js" fresh > /tmp/ix64-fresh.json
+          cmp /tmp/ix64-fresh.json "$p/fresh.json"
+          node "$p/scale.js" > /tmp/ix64-scale.json
+          cmp /tmp/ix64-scale.json "$p/scale.json"
+          node "$p/verify.js" > /tmp/ix64-summary.json
+          cmp /tmp/ix64-summary.json "$p/summary.json"
+  ix65:
+    name: IX-65 predictive contraction and incremental arrivals
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay all IX-65 receipts
+        run: |
+          p=paper/strategy9/ix65_predictive_contraction
+          for arm in audit matched fresh arrivals-matched arrivals-fresh; do
+            node "$p/study.js" "$arm" > "/tmp/ix65-$arm.json"
+            cmp "/tmp/ix65-$arm.json" "$p/$arm.json"
+          done
+  ix66:
+    name: IX-66 overlap-controlled bounded cache
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay deterministic IX-66 receipts
+        run: |
+          p=paper/strategy9/ix66_overlap_cache
+          for mode in audit matched fresh; do
+            node "$p/study.js" "$mode" > "/tmp/ix66-$mode.json"
+            cmp "/tmp/ix66-$mode.json" "$p/$mode.json"
+          done
+      - name: Time exact engines on hosted CPU
+        run: |
+          node --expose-gc paper/strategy9/ix66_overlap_cache/timing.js
+  ix67:
+    name: IX-67 value-weighted packed admission
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay deterministic IX-67 receipts
+        run: |
+          p=paper/strategy9/ix67_weighted_admission
+          for mode in audit matched fresh natural-matched natural-fresh; do
+            node "$p/study.js" "$mode" > "/tmp/ix67-$mode.json"
+            cmp "/tmp/ix67-$mode.json" "$p/$mode.json"
+          done
+          node "$p/verify.js" > /tmp/ix67-summary.json
+          cmp /tmp/ix67-summary.json "$p/summary.json"
+      - name: Time packed and object caches on hosted CPU
+        run: |
+          node --expose-gc paper/strategy9/ix67_weighted_admission/timing.js
+  ix68:
+    name: IX-68 fixed-schedule adaptive bypass
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay deterministic IX-68 receipts
+        run: |
+          p=paper/strategy9/ix68_adaptive_bypass
+          for mode in audit matched fresh generated-matched generated-fresh; do
+            node "$p/study.js" "$mode" > "/tmp/ix68-$mode.json"
+            cmp "/tmp/ix68-$mode.json" "$p/$mode.json"
+          done
+          node "$p/verify.js" > /tmp/ix68-summary.json
+          cmp /tmp/ix68-summary.json "$p/summary.json"
+      - name: Time fixed-schedule caches on hosted CPU
+        run: |
+          node --expose-gc paper/strategy9/ix68_adaptive_bypass/timing.js
+  ix69:
+    name: IX-69 compact separator blocks
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay deterministic IX-69 receipts
+        run: |
+          p=paper/strategy9/ix69_separator_blocks
+          for mode in audit matched fresh generated-matched generated-fresh hybrid-matched hybrid-fresh; do
+            node "$p/study.js" "$mode" > "/tmp/ix69-$mode.json"
+            cmp "/tmp/ix69-$mode.json" "$p/$mode.json"
+          done
+          node "$p/verify.js" > /tmp/ix69-summary.json
+          cmp /tmp/ix69-summary.json "$p/summary.json"
+      - name: Time exact separator block policies on hosted CPU
+        run: |
+          node --expose-gc paper/strategy9/ix69_separator_blocks/timing.js
+
+  ix71:
+    name: IX-71 native symplectic coordinates
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay IX-70 and IX-71 deterministic receipts
+        run: |
+          p=paper/strategy9/ix70_direct_quotient
+          node "$p/study.js" > /tmp/ix70.json
+          cmp /tmp/ix70.json "$p/receipt.json"
+          node "$p/fallback.js" > /tmp/ix70-fallback.json
+          cmp /tmp/ix70-fallback.json "$p/fallback.json"
+          p=paper/strategy9/ix71_native_symplectic
+          node "$p/study.js" > /tmp/ix71.json
+          cmp /tmp/ix71.json "$p/receipt.json"
+      - name: Matched CPU timing
+        run: |
+          node --expose-gc paper/strategy9/ix71_native_symplectic/timing.js > /tmp/ix71-timing.json
+          node -e 'const j=require("/tmp/ix71-timing.json"); console.log(j.cpu,j.node); for(const r of j.rows)console.log(r.id,r.name,r.median)'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ix71-hosted-timing
+          path: /tmp/ix71-timing.json
+
+  ix72b:
+    name: IX-72b original-gauge integrated kernel
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay IX-72a and IX-72b deterministic receipts
+        run: |
+          p=paper/strategy9/ix72_hermitian_phase
+          node "$p/kernel.js" > /tmp/ix72a.json
+          cmp /tmp/ix72a.json "$p/receipt.json"
+          p=paper/strategy9/ix72b_integrated_phase
+          node "$p/study.js" > /tmp/ix72b.json
+          cmp /tmp/ix72b.json "$p/receipt.json"
+      - name: Integrated CPU timing and isolated process memory
+        run: |
+          node --expose-gc paper/strategy9/ix72b_integrated_phase/timing.js > /tmp/ix72b-timing.json
+          node -e 'const j=require("/tmp/ix72b-timing.json"); console.log(j.cpu,j.node); for(const r of j.rows)console.log(r.id,r.name,r.median); console.log(JSON.stringify(j.gates)); for(const m of j.memory)console.log(m.id,m.name,m.before.maxRssKiB,m.after.maxRssKiB)'
+          sha256sum /tmp/ix72b-timing.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ix72b-hosted-timing
+          path: /tmp/ix72b-timing.json

@@ -1,0 +1,277 @@
+"use strict";
+// IX-68: lean exact-value cache with charged depth-window admission.
+// Prior journal/cache controls retain their original cost schedules.
+const MAX=(1n<<63n)-1n;
+function assert(x,m){if(!x)throw Error(m)}
+function abs(x){return x<0n?-x:x}
+function product(p,q,n){let r=0,ph=0;for(let j=0;j<n;j++){const a=(p>>>(2*j))&3,b=(q>>>(2*j))&3;let c;if(!a)c=b;else if(!b)c=a;else if(a===b)c=0;else{c=6-a-b;ph+=(a===1&&b===2||a===2&&b===3||a===3&&b===1)?1:3}r|=c<<(2*j)}return [r,ph&3]}
+function zOnly(p,n){for(let j=0;j<n;j++){const x=(p>>>(2*j))&3;if(x===1||x===2)return false}return true}
+function meter(cap,fee){return {cap,fee,spent:0,visits:0,traffic:0,take(v,t){const c=v+fee*t;if(this.spent+c>cap)return false;this.spent+=c;this.visits+=v;this.traffic+=t;return true}}}
+function init(gates,n,limit=1000000){
+ assert(Number.isInteger(n)&&n>=1&&n<=15&&gates.length>0&&Number.isSafeInteger(limit)&&limit>0,"journal domain");
+ let D=1n;const den=[];
+ for(const g of gates){assert(Number.isInteger(g.p)&&g.p>0&&g.p<4**n&&[g.c,g.s,g.d].every(Number.isSafeInteger)&&g.d>0&&BigInt(g.c)**2n+BigInt(g.s)**2n===BigInt(g.d)**2n,"rotation");D*=BigInt(g.d);assert(D<=MAX,"journal integer range");den.push(D);Object.freeze(g)}
+ Object.freeze(gates);const tables=Array.from({length:gates.length},()=>new Map());
+ return {gates,n,den,tables,limit,entries:0,peakEntries:0,valueCount:0,peakValues:0}
+}
+function cache(cap,admit){
+ assert(Number.isSafeInteger(cap)&&cap>0&&["value","both"].includes(admit),"cache options");
+ const slots=new Map();return {cap,admit,slots,peak:0,hits:0,valueHits:0,descHits:0,lookups:0,writes:0,evictions:0,skips:0};
+}
+
+const SCORE_MAX=0xffffffff;
+function packedCache(n,cap,ways,rank){
+ assert(Number.isInteger(n)&&n>=1&&n<=15&&Number.isSafeInteger(cap)&&cap>0&&[1,4].includes(ways)&&cap%ways===0&&["fifo","depth","tree","tree-age"].includes(rank),"packed cache options");
+ return {n,cap,ways,rank,packed:true,admit:"value",slots:null,setupLeft:4*cap,setupWork:0,epoch:0,peak:0,entries:0,hits:0,valueHits:0,descHits:0,lookups:0,writes:0,evictions:0,skips:0,rejected:0,scanSlots:0,scoreOps:0,admissionReads:0,admissionWrites:0,lookupReads:0,scoreHitSum:0,bytes:0};
+}
+function keyOf(C,i,p){return 1+i*4**C.n+p}
+function bucket(C,i,p){
+ let x=(p^Math.imul(i+1,0x9e3779b1))>>>0;
+ x=Math.imul(x^(x>>>16),0x85ebca6b)>>>0;x=Math.imul(x^(x>>>13),0xc2b2ae35)>>>0;x^=x>>>16;
+ return ((x>>>0)%(C.cap/C.ways))*C.ways;
+}
+function initPacked(C,m){
+ if(C.slots)return true;
+ const a=m.fee===0?C.setupLeft:Math.min(C.setupLeft,Math.floor((m.cap-m.spent)/m.fee));
+ if(a){assert(m.take(0,a),"packed setup");C.setupLeft-=a;C.setupWork+=a}
+ if(C.setupLeft)return false;
+ C.slots={key:new Float64Array(C.cap),value:new BigInt64Array(C.cap),score:new Uint32Array(C.cap),age:new Uint32Array(C.cap)};
+ C.bytes=24*C.cap;return true;
+}
+function packedGet(C,i,p,m){
+ if(!initPacked(C,m))return false;
+ const b=bucket(C,i,p),key=keyOf(C,i,p),a=C.slots;
+ C.lookups++;
+ for(let j=b;j<b+C.ways;j++){
+  if(!m.take(0,1))return false;
+  C.scanSlots++;C.lookupReads++;
+  if(a.key[j]===key){
+   if(!m.take(0,2))return false;
+   C.lookupReads+=2;C.hits++;C.valueHits++;C.scoreHitSum+=a.score[j];
+   return {value:a.value[j],weight:a.score[j]}
+  }
+ }
+ return null
+}
+function packedPut(C,i,p,node,m){
+ if(node.value===undefined)return;
+ assert(C.slots,"packed admission before setup");
+ const b=bucket(C,i,p),key=keyOf(C,i,p),a=C.slots,weight=C.rank==="fifo"?1:C.rank==="depth"?i+1:node.weight;
+ assert(Number.isSafeInteger(weight)&&weight>=1&&weight<=SCORE_MAX,"packed score");
+ // Scan and rank every slot before accessing the corresponding data. Four
+ // slots per way cover key/score/epoch reads and the comparison/selection.
+ if(!m.take(0,4*C.ways)){C.skips++;return}
+ C.admissionReads+=4*C.ways;C.scanSlots+=C.ways;
+ let best=-1,worst=Infinity,oldest=Infinity,empty=-1,match=-1;
+ const priority=(w,age)=>C.rank==="fifo"?age:C.rank==="tree-age"?w/(1+C.epoch-age):w;
+ for(let j=b;j<b+C.ways;j++){
+  if(a.key[j]===key){match=j;continue}
+  if(!a.key[j]){if(empty<0)empty=j;continue}
+  const pri=priority(a.score[j],a.age[j]);
+  if(pri<worst||pri===worst&&a.age[j]<oldest){best=j;worst=pri;oldest=a.age[j]}
+ }
+ const j=match>=0?match:empty>=0?empty:best;
+ assert(j>=0,"packed victim");
+ if(match<0&&empty<0&&C.rank!=="fifo"&&priority(weight,C.epoch)<worst){C.rejected++;return}
+ const evict=a.key[j]!==0&&a.key[j]!==key,isNew=a.key[j]===0;
+ // No slot is changed until all writes and optional eviction are paid.
+ if(!m.take(0,4+ +evict)){C.skips++;return}
+ a.key[j]=key;a.value[j]=node.value;a.score[j]=weight;a.age[j]=C.epoch;
+ C.admissionWrites+=4+ +evict;C.writes++;C.evictions+=+evict;C.entries+=+isNew;C.peak=Math.max(C.peak,C.entries);
+ assert(C.entries<=C.cap,"packed capacity");
+}
+
+function leanCache(n,cap,depth,rank="depth",window=1,band=null){
+ assert(Number.isInteger(n)&&n>=1&&n<=15&&Number.isInteger(cap)&&cap>0&&Number.isInteger(depth)&&depth>0&&["fifo","depth"].includes(rank)&&window>0&&window<=1,"lean options");
+ return {n,cap,ways:1,rank,lean:true,admit:"value",slots:null,setupLeft:2*cap,setupWork:0,depth,minDepth:Math.floor(depth*(1-window)),band,layerChecks:0,peak:0,entries:0,hits:0,valueHits:0,descHits:0,lookups:0,writes:0,evictions:0,skips:0,rejected:0,filtered:0,scanSlots:0,scoreOps:0,admissionReads:0,admissionWrites:0,lookupReads:0,gateChecks:0,bytes:0};
+}
+function leanInit(C,m){
+ if(C.slots)return true;
+ const a=m.fee===0?C.setupLeft:Math.min(C.setupLeft,Math.floor((m.cap-m.spent)/m.fee));
+ if(a){assert(m.take(0,a),"lean setup");C.setupLeft-=a;C.setupWork+=a}
+ if(C.setupLeft)return false;
+ C.slots={key:new Float64Array(C.cap),value:new BigInt64Array(C.cap)};
+ C.bytes=16*C.cap;return true;
+}
+function leanGet(C,i,p,m){
+ if(!m.take(0,1))return false;
+ C.gateChecks++;
+ if(i<C.minDepth){C.filtered++;return null}
+ if(!leanInit(C,m))return false;
+ if(!m.take(0,1))return false;
+ C.lookups++;C.lookupReads++;C.scanSlots++;
+ const j=bucket(C,i,p),a=C.slots,key=keyOf(C,i,p);
+ if(a.key[j]!==key)return null;
+ if(!m.take(0,1))return false;
+ C.lookupReads++;C.hits++;C.valueHits++;
+ return {value:a.value[j]};
+}
+function leanPut(C,i,p,node,m){
+ if(node.value===undefined)return;
+ if(!m.take(0,1)){C.skips++;return}
+ C.gateChecks++;
+ if(i<C.minDepth){C.filtered++;return}
+ if(!leanInit(C,m)){C.skips++;return}
+ if(!m.take(0,1)){C.skips++;return}
+ C.admissionReads++;C.scanSlots++;
+ const j=bucket(C,i,p),a=C.slots,key=keyOf(C,i,p),old=a.key[j];
+ if(old!==0&&old!==key&&C.rank==="depth"){
+  if(!m.take(0,1)){C.skips++;return}
+  C.scoreOps++;
+  if(Math.floor((old-1)/4**C.n)>i){C.rejected++;return}
+ }
+ const evict=old!==0&&old!==key;
+ if(!m.take(0,2+ +evict)){C.skips++;return}
+ a.key[j]=key;a.value[j]=node.value;C.admissionWrites+=2+ +evict;C.writes++;C.evictions+=+evict;C.entries+=+(old===0);C.peak=Math.max(C.peak,C.entries);
+ assert(C.entries<=C.cap,"lean capacity");
+}
+function slot(C,i,p){return (Math.imul(p^Math.imul(i+1,0x9e3779b1),0x85ebca6b)>>>0)%C.cap}
+function get(C,i,p,m){
+ if(!C)return null;
+ if(C.lean)return leanGet(C,i,p,m);
+ if(C.packed)return packedGet(C,i,p,m);
+ if(!m.take(0,1))return false;
+ C.lookups++;const a=C.slots.get(slot(C,i,p));
+ if(!a||a.i!==i||a.p!==p)return null;
+ C.hits++;if(a.node.value!==undefined)C.valueHits++;else C.descHits++;
+ return a.node;
+}
+function put(C,i,p,node,m){
+ if(!C||node.value===undefined&&C.admit==="value")return;
+ if(C.lean){leanPut(C,i,p,node,m);return}
+ if(C.packed){packedPut(C,i,p,node,m);return}
+ const key=slot(C,i,p),old=C.slots.get(key),evict=!!old&&(old.i!==i||old.p!==p);
+ // A read of the slot, insertion of the tagged record, and replacement.
+ // No admitted record ever references scratch state. Failed optional admission
+ // leaves the existing slot untouched.
+ if(!m.take(0,2+ +evict)){C.skips++;return}
+ C.slots.set(key,{i,p,node:{...node}});C.writes++;C.evictions+=+evict;C.peak=Math.max(C.peak,C.slots.size);
+ assert(C.slots.size<=C.cap,"retained capacity");
+}
+function discover(J,labels,cap,fee,C=null){
+ const {gates,n,tables}=J,m=meter(cap,fee),layers=new Array(gates.length);
+ let current=labels.slice(),rows=0,edges=0,descHits=0,valueHits=0,peakPlan=0,planEntries=0,complete=false,reason="budget",leaf=[];
+ const result=()=>({complete,reason,spent:m.spent,visits:m.visits,traffic:m.traffic,rows,edges,descHits,valueHits,peakPlan,plan:complete?{layers,leaf,labels}:null});
+ if(!m.take(0,labels.length+1))return result();
+ if(C?.packed){if(!m.take(0,1))return result();C.epoch++}
+ peakPlan=current.length;
+ for(let depth=gates.length-1;depth>=0;depth--){
+  const table=tables[depth],next=new Set(),layer=[];layers[depth]=layer;
+  if(!m.take(0,1))return result();
+  if(C?.band!=null){if(!m.take(0,1))return result();C.layerChecks++}
+  const layerCache=C?.band!=null&&depth!==C.band?null:C;
+  for(const p of current){
+   if(!m.take(0,2))return result(); // requested key + journal lookup
+   let node=table.get(p);
+   if(!node&&layerCache){
+    const hit=get(layerCache,depth,p,m);if(hit===false)return result();
+    if(hit){if(J.entries>=J.limit){reason='journal-cap';return result()}if(!m.take(0,4+ +(hit.value!==undefined)))return result();node={...hit};table.set(p,node);J.entries++;J.peakEntries=Math.max(J.peakEntries,J.entries);if(node.value!==undefined){J.valueCount++;J.peakValues=Math.max(J.peakValues,J.valueCount)}}
+   }
+   if(node?.value!==undefined){valueHits++;continue}
+   if(node){if(!m.take(0,1))return result();descHits++}
+   else{
+    if(J.entries>=J.limit){reason="journal-cap";return result()}
+    if(!m.take(1,1))return result(); // structural row visit + gate read
+    const g=gates[depth],[r,ph]=product(g.p,p,n),comm=ph%2===0;
+    node={left:comm||g.c!==0?p:-1,right:!comm&&g.s!==0?r:-1,kind:comm?0:ph===1?-1:1};
+    if(!m.take(0,4))return result(); // three descriptor slots + map insert
+    table.set(p,node);J.entries++;J.peakEntries=Math.max(J.peakEntries,J.entries);put(layerCache,depth,p,node,m)
+   }
+   const children=+(node.left>=0)+ +(node.right>=0);
+   if(!m.take(0,1+3*children))return result(); // plan append, child reads, dedup+insert
+   layer.push(p);planEntries++;rows++;edges+=children;
+   if(node.left>=0)next.add(node.left);if(node.right>=0)next.add(node.right);
+   peakPlan=Math.max(peakPlan,planEntries+current.length+next.size);
+  }
+  if(!m.take(0,1))return result();
+  current=[...next];
+ }
+ leaf=current;complete=true;reason="complete";return result();
+}
+function evalQuote(p,fee,C=null){
+ let rows=0;for(const layer of p.layers)rows+=layer.length;
+ // Six slots: plan key, journal lookup, three descriptor reads, result write.
+ // Up to two child lookups (one per real child; leaf computed inline).
+ // A separate two slots per requested value for read and ledger publication.
+ const extra=C?.lean?6:C?.packed?4*C.ways+5+((C.rank==='tree'||C.rank==='tree-age')?3:0):C?3:0;
+ const indexed=C?.band!=null?p.layers[C.band].length:rows;
+ const q=rows+fee*(8*rows+extra*indexed+p.layers.length+2*p.labels.length+(C?.band!=null?p.layers.length:0));
+ assert(Number.isSafeInteger(q),"journal quote");return q;
+}
+function evaluate(J,p,cap,fee,C=null){
+ const m=meter(cap,fee),pay=(v,t)=>assert(m.take(v,t),"journal evaluation cap");
+ const {gates,n,tables,den}=J;assert(evalQuote(p,fee,C)<=cap,"journal admission");
+ for(let i=0;i<gates.length;i++){
+  const g=gates[i],d=BigInt(g.d),c=BigInt(g.c),s=BigInt(g.s),table=tables[i];
+  if(C?.band!=null){pay(0,1);C.layerChecks++}
+  const layerCache=C?.band!=null&&i!==C.band?null:C;
+  for(const k of p.layers[i]){
+   const a=table.get(k);assert(a&&a.value===undefined,"plan node invalid");
+   const ct=+(a.left>=0)+ +(a.right>=0);pay(1,6+ct);
+   function val(x){if(x<0)return 0n;if(i===0)return zOnly(x,n)?1n:0n;const v=tables[i-1].get(x)?.value;assert(v!==undefined,"missing child");return v}
+   const x=val(a.left),y=val(a.right),v=a.kind===0?d*x:c*x+(a.kind===1?s:-s)*y;
+   if(C?.packed&&(C.rank==='tree'||C.rank==='tree-age')){
+    // A tree-size proxy: one node plus each child proxy. Repeated shared
+    // subgraphs can be counted twice; this is a ranking, not a cost bound.
+    pay(0,1+ct);C.scoreOps+=1+ct;
+    function weight(k){if(k<0||i===0)return 0;const u=tables[i-1].get(k)?.weight;assert(Number.isInteger(u)&&u>=1,'missing tree proxy');return u}
+    a.weight=Math.min(SCORE_MAX,1+weight(a.left)+weight(a.right));
+   }
+   assert(abs(v)<=den[i],"journal norm");a.value=v;J.valueCount++;J.peakValues=Math.max(J.peakValues,J.valueCount);put(layerCache,i,k,a,m)
+  }
+  pay(0,1)
+ }
+ const values=p.labels.map(k=>{pay(0,2);const v=tables.at(-1).get(k)?.value;assert(v!==undefined,"publication missing");return String(v)});
+ assert(m.spent<=evalQuote(p,fee,C),"journal quote");return {...m,values};
+}
+function session(E,B,gates,n,total,opt){
+ const fee=opt.fee??1,alpha=opt.alpha??.25,K=total,full=B.stateQuote(gates,n,K,fee),prep=B.stateQuote(gates,n,0,fee),read=B.stateQuote(gates,n,1,fee)-prep;
+ const limit=Math.min(opt.cap??24000000,full+Math.floor(alpha*full));assert(full<=limit,"full-state reserve unavailable");
+ assert(["state","fresh","reuse","bounded","packed"].includes(opt.policy)&&alpha>=0&&alpha<=1,"arrival policy");
+ let state=null,registered=[],revealed=new Set(),done=0,paid=0,visits=0,traffic=0,probeWork=0,stateBuys=0,demandBuys=0,descHits=0,valueHits=0,peakEntries=0,peakValues=0,peakPlan=0,peakStateBytes=0;
+ let J=opt.policy==="reuse"?init(gates,n,opt.journalCap??1000000):null;
+ const C=opt.policy==="bounded"?cache(opt.capacity??1024,opt.admit??"value"):opt.policy==="packed"?packedCache(n,opt.capacity??1024,opt.ways??4,opt.rank??"tree"):null;
+ const trace=[];
+ const reserve=()=> (state?0:prep)+(K-done)*read;
+ function add(v,t){const work=v+fee*t;paid+=work;visits+=v;traffic+=t;return work}
+ function arrive(labels){
+  assert(labels.length>0&&done+labels.length<=K&&labels.every(p=>Number.isInteger(p)&&p>0&&p<4**n&&!revealed.has(p))&&new Set(labels).size===labels.length,"arrival domain");
+  for(const p of labels)revealed.add(p);
+  const before=paid,priorReserve=reserve(),k=labels.length,st=(state?0:prep)+k*read,slack=limit-paid-priorReserve;
+  assert(slack>=0,"arrival reserve");
+  let p=null,decision="state",values=null,cap=0,quote=null,planEval=0;
+  // Prior knowledge is only number of terms, never future labels.
+  if(opt.policy!=="state"&&n>=(opt.minN??8)){
+   cap=Math.min(Math.floor(alpha*st),slack);
+   if(cap>0){
+    const journal=J??init(gates,n,opt.journalCap??1000000);
+    p=discover(journal,labels,cap,fee,C);probeWork+=add(p.visits,p.traffic);descHits+=p.descHits;valueHits+=p.valueHits;
+    peakPlan=Math.max(peakPlan,p.peakPlan);
+    if(p.complete){
+     quote=evalQuote(p.plan,fee,C);
+     // If state is not built yet, its preparation stays reserved for a later
+     // arrival. Only current-group read costs are released after publication.
+     const available=limit-paid-(priorReserve-k*read);
+     if(quote<=st&&quote<=available){
+      const out=evaluate(journal,p.plan,quote,fee,C);planEval=add(out.visits,out.traffic);values=out.values;decision="demand";demandBuys++
+     }
+    }
+    peakEntries=Math.max(peakEntries,journal.peakEntries);peakValues=Math.max(peakValues,journal.peakValues)
+   }
+  }
+  if(!values){
+   const offset=registered.length;registered.push(...labels);
+   if(!state)state=E.createState(gates,n,registered);
+   const s0=state.snapshot();let work=0;values=[];
+   for(let i=0;i<k;i++){const r=state.advance(offset+i,st-work,fee);assert(r.done,"reserved state read");work+=r.spent;values.push(r.value)}
+   const s=state.snapshot(),v=s.visits-s0.visits,t=(s.graphOps-s0.graphOps)+(s.lookups-s0.lookups)+k;
+   work+=fee*k;assert(work===st&&work===v+fee*t,"persistent state quote");add(v,t);stateBuys++;
+   peakStateBytes=Math.max(peakStateBytes,s.stateBytes)
+  }
+  done+=k;assert(values.length===k&&paid+reserve()<=limit&&paid===visits+fee*traffic,"post-arrival reserve");
+  trace.push({k,decision,spent:paid-before,paid,priorReserve,reserve:reserve(),stateQuote:st,probeCap:cap,probeSpent:p?.spent??0,probeReason:p?.reason??"skipped",evalQuote:quote,evalSpent:planEval,descHits:p?.descHits??0,valueHits:p?.valueHits??0});
+  return values;
+ }
+ return {arrive,snapshot:()=>({limit,full,prep,read,done,paid,visits,traffic,probeWork,stateBuys,demandBuys,descHits,valueHits,peakEntries,peakValues,peakPlan,peakStateBytes,retained:C?{cap:C.cap,admit:C.admit,peak:C.peak,hits:C.hits,valueHits:C.valueHits,descHits:C.descHits,lookups:C.lookups,writes:C.writes,evictions:C.evictions,skips:C.skips,...(C.packed?{rank:C.rank,ways:C.ways,bytes:C.bytes,setupWork:C.setupWork,scanSlots:C.scanSlots,scoreOps:C.scoreOps,rejected:C.rejected,admissionReads:C.admissionReads,admissionWrites:C.admissionWrites,lookupReads:C.lookupReads,scoreHitSum:C.scoreHitSum}: {})}:null,reserve:reserve(),trace})}
+}
+module.exports={init,discover,evalQuote,evaluate,session,cache,packedCache,packedGet,packedPut,leanCache,leanGet,leanPut};

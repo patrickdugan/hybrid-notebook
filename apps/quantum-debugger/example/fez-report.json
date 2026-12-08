@@ -1,0 +1,3017 @@
+{
+  "schema": "hybrid-debugger-hardware-series-v1",
+  "title": "IBM Fez: measurement protocol and phase diagnostics",
+  "sourceCommit": "451f4b6971d76f2572f5d5ea3ae72dfcfc6616b5",
+  "summary": {
+    "jobs": 3,
+    "circuits": 47,
+    "shots": 24064,
+    "comparisons": 51,
+    "disagreements": 15,
+    "historicalQpuSeconds": 12,
+    "newQpuSeconds": 0
+  },
+  "audit": {
+    "checks": 326,
+    "maxError": 4.440892098500626e-16
+  },
+  "jobs": [
+    {
+      "schema": "hybrid-debugger-scored-report-v1",
+      "id": "IX-41q",
+      "title": "Fez: independent protocols for a diagonal observable",
+      "source": {
+        "kind": "hardware",
+        "label": "Archived IBM Fez job dcb413q47qes73bm4b4g",
+        "backend": "ibm_fez",
+        "jobId": "dcb413q47qes73bm4b4g",
+        "createdUtc": "2026-12-07T05:13:51.118829Z",
+        "historicalQpuSeconds": 4
+      },
+      "referenceSource": "https://github.com/patrickdugan/hybrid-notebook/tree/451f4b6971d76f2572f5d5ea3ae72dfcfc6616b5/paper/strategy9/ix41q_fez_observable",
+      "alpha": 0.05,
+      "totalShots": 7680,
+      "circuitCount": 15,
+      "comparisonCount": 21,
+      "intersections": 19,
+      "rows": [
+        {
+          "id": "product__basis",
+          "estimate": 0.1401662826538086,
+          "halfwidth": 0.16225552730194298,
+          "interval": [
+            -0.022089244648134387,
+            0.3024218099557516
+          ],
+          "reference": {
+            "lo": 0.15625,
+            "hi": 0.15625,
+            "kind": "certified ideal"
+          },
+          "residual": -0.016083717346191406,
+          "intersects": true,
+          "allowance": 0.0000755311865475244,
+          "zeroIntersects": true
+        },
+        {
+          "id": "product__char0",
+          "estimate": 0.23828125,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            0.07610125388460454,
+            0.40046124611539546
+          ],
+          "reference": {
+            "lo": 0.25,
+            "hi": 0.25,
+            "kind": "certified ideal"
+          },
+          "residual": -0.01171875,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "product__char1",
+          "estimate": 0.23046875,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            0.06828875388460454,
+            0.39264874611539546
+          ],
+          "reference": {
+            "lo": 0.25,
+            "hi": 0.25,
+            "kind": "certified ideal"
+          },
+          "residual": -0.01953125,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "product__char2",
+          "estimate": 0.04296875,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            -0.11921124611539546,
+            0.20514874611539546
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "residual": 0.04296875,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        },
+        {
+          "id": "product__char3",
+          "estimate": 0.03125,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            -0.13092999611539546,
+            0.19342999611539546
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "residual": 0.03125,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        },
+        {
+          "id": "product__weighted_hadamard",
+          "estimate": 0.16162109375,
+          "halfwidth": 0.08600893126950304,
+          "interval": [
+            0.07561216248049696,
+            0.24763002501950304
+          ],
+          "reference": {
+            "lo": 0.15625,
+            "hi": 0.15625,
+            "kind": "certified ideal"
+          },
+          "residual": 0.00537109375,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "product__basis_minus_hadamard",
+          "estimate": -0.021454811096191406,
+          "halfwidth": 0.18365082200236452,
+          "interval": [
+            -0.20510563309855592,
+            0.1621960109061731
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "protocol agreement"
+          },
+          "residual": -0.021454811096191406,
+          "intersects": true,
+          "allowance": 0.0000755311865475244,
+          "zeroIntersects": true
+        },
+        {
+          "id": "correlated__basis",
+          "estimate": 0.13902950286865234,
+          "halfwidth": 0.16225552730194298,
+          "interval": [
+            -0.023226024433290637,
+            0.3012850301705953
+          ],
+          "reference": {
+            "lo": 0.125,
+            "hi": 0.125,
+            "kind": "certified ideal"
+          },
+          "residual": 0.014029502868652344,
+          "intersects": true,
+          "allowance": 0.0000755311865475244,
+          "zeroIntersects": true
+        },
+        {
+          "id": "correlated__char0",
+          "estimate": 0.12109375,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            -0.041086246115395464,
+            0.28327374611539546
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "residual": 0.12109375,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        },
+        {
+          "id": "correlated__char1",
+          "estimate": -0.00390625,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            -0.16608624611539546,
+            0.15827374611539546
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "residual": -0.00390625,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        },
+        {
+          "id": "correlated__char2",
+          "estimate": 0.08203125,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            -0.08014874611539546,
+            0.24421124611539546
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "residual": 0.08203125,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        },
+        {
+          "id": "correlated__char3",
+          "estimate": 0.86328125,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            0.7011012538846045,
+            1.0254612461153956
+          ],
+          "reference": {
+            "lo": 1,
+            "hi": 1,
+            "kind": "certified ideal"
+          },
+          "residual": -0.13671875,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "correlated__weighted_hadamard",
+          "estimate": 0.1728515625,
+          "halfwidth": 0.08600893126950304,
+          "interval": [
+            0.08684263123049696,
+            0.25886049376950304
+          ],
+          "reference": {
+            "lo": 0.125,
+            "hi": 0.125,
+            "kind": "certified ideal"
+          },
+          "residual": 0.0478515625,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "correlated__basis_minus_hadamard",
+          "estimate": -0.033822059631347656,
+          "halfwidth": 0.18365082200236452,
+          "interval": [
+            -0.21747288163371217,
+            0.14982876237101686
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "protocol agreement"
+          },
+          "residual": -0.033822059631347656,
+          "intersects": true,
+          "allowance": 0.0000755311865475244,
+          "zeroIntersects": true
+        },
+        {
+          "id": "singleton__basis",
+          "estimate": -0.27219676971435547,
+          "halfwidth": 0.16225552730194298,
+          "interval": [
+            -0.43445229701629845,
+            -0.10994124241241249
+          ],
+          "reference": {
+            "lo": -0.28661165235168157,
+            "hi": -0.28661165235168157,
+            "kind": "certified ideal"
+          },
+          "residual": 0.014414882637326099,
+          "intersects": true,
+          "allowance": 0.0000755311865475244,
+          "zeroIntersects": false
+        },
+        {
+          "id": "singleton__char0",
+          "estimate": 0.64453125,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            0.48235125388460454,
+            0.8067112461153955
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "certified ideal"
+          },
+          "residual": -0.06257553118654757,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "singleton__char1",
+          "estimate": -0.34765625,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            -0.5098362461153955,
+            -0.18547625388460454
+          ],
+          "reference": {
+            "lo": -0.7071067811865476,
+            "hi": -0.7071067811865476,
+            "kind": "certified ideal"
+          },
+          "residual": 0.3594505311865476,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "singleton__char2",
+          "estimate": -0.9375,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            -1.0996799961153956,
+            -0.7753200038846045
+          ],
+          "reference": {
+            "lo": -1,
+            "hi": -1,
+            "kind": "certified ideal"
+          },
+          "residual": 0.0625,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "singleton__char3",
+          "estimate": -0.92578125,
+          "halfwidth": 0.16217999611539546,
+          "interval": [
+            -1.0879612461153956,
+            -0.7636012538846045
+          ],
+          "reference": {
+            "lo": -1,
+            "hi": -1,
+            "kind": "certified ideal"
+          },
+          "residual": 0.07421875,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "singleton__weighted_hadamard",
+          "estimate": -0.1953125,
+          "halfwidth": 0.08600893126950304,
+          "interval": [
+            -0.28132143126950304,
+            -0.10930356873049696
+          ],
+          "reference": {
+            "lo": -0.28661165235168157,
+            "hi": -0.28661165235168157,
+            "kind": "certified ideal"
+          },
+          "residual": 0.09129915235168157,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "singleton__basis_minus_hadamard",
+          "estimate": -0.07688426971435547,
+          "halfwidth": 0.18365082200236452,
+          "interval": [
+            -0.26053509171671996,
+            0.10676655228800905
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "protocol agreement"
+          },
+          "residual": -0.07688426971435547,
+          "intersects": true,
+          "allowance": 0.0000755311865475244,
+          "zeroIntersects": true
+        }
+      ],
+      "means": [
+        {
+          "id": "product__basis",
+          "shots": 512,
+          "mean": 0.1401662826538086,
+          "numerator": "587900",
+          "denominator": "4194304"
+        },
+        {
+          "id": "product__char0",
+          "shots": 512,
+          "mean": 0.23828125,
+          "numerator": "122",
+          "denominator": "512"
+        },
+        {
+          "id": "product__char1",
+          "shots": 512,
+          "mean": 0.23046875,
+          "numerator": "118",
+          "denominator": "512"
+        },
+        {
+          "id": "product__char2",
+          "shots": 512,
+          "mean": 0.04296875,
+          "numerator": "22",
+          "denominator": "512"
+        },
+        {
+          "id": "product__char3",
+          "shots": 512,
+          "mean": 0.03125,
+          "numerator": "16",
+          "denominator": "512"
+        },
+        {
+          "id": "correlated__basis",
+          "shots": 512,
+          "mean": 0.13902950286865234,
+          "numerator": "583132",
+          "denominator": "4194304"
+        },
+        {
+          "id": "correlated__char0",
+          "shots": 512,
+          "mean": 0.12109375,
+          "numerator": "62",
+          "denominator": "512"
+        },
+        {
+          "id": "correlated__char1",
+          "shots": 512,
+          "mean": -0.00390625,
+          "numerator": "-2",
+          "denominator": "512"
+        },
+        {
+          "id": "correlated__char2",
+          "shots": 512,
+          "mean": 0.08203125,
+          "numerator": "42",
+          "denominator": "512"
+        },
+        {
+          "id": "correlated__char3",
+          "shots": 512,
+          "mean": 0.86328125,
+          "numerator": "442",
+          "denominator": "512"
+        },
+        {
+          "id": "singleton__basis",
+          "shots": 512,
+          "mean": -0.27219676971435547,
+          "numerator": "-1141676",
+          "denominator": "4194304"
+        },
+        {
+          "id": "singleton__char0",
+          "shots": 512,
+          "mean": 0.64453125,
+          "numerator": "330",
+          "denominator": "512"
+        },
+        {
+          "id": "singleton__char1",
+          "shots": 512,
+          "mean": -0.34765625,
+          "numerator": "-178",
+          "denominator": "512"
+        },
+        {
+          "id": "singleton__char2",
+          "shots": 512,
+          "mean": -0.9375,
+          "numerator": "-480",
+          "denominator": "512"
+        },
+        {
+          "id": "singleton__char3",
+          "shots": 512,
+          "mean": -0.92578125,
+          "numerator": "-474",
+          "denominator": "512"
+        }
+      ],
+      "method": "Fixed family two-sided Hoeffding union bound, independent shots and circuit batches, optional deterministic bias allowance. Reference intervals are supplied, not calculated by the Pauli journal. No across-family confidence guarantee. Historical prediction uncertainty, device drift, and correlated or reused shots are outside the model."
+    },
+    {
+      "schema": "hybrid-debugger-scored-report-v1",
+      "id": "IX-42q",
+      "title": "Fez: matched phase tomography and shallow controls",
+      "source": {
+        "kind": "hardware",
+        "label": "Archived IBM Fez job dcb4qvq47qes73bm5oo0",
+        "backend": "ibm_fez",
+        "jobId": "dcb4qvq47qes73bm5oo0",
+        "createdUtc": "2026-12-07T06:09:03.921418Z",
+        "historicalQpuSeconds": 4
+      },
+      "referenceSource": "https://github.com/patrickdugan/hybrid-notebook/tree/451f4b6971d76f2572f5d5ea3ae72dfcfc6616b5/paper/strategy9/ix42q_matched_phase",
+      "alpha": 0.05,
+      "totalShots": 8192,
+      "circuitCount": 16,
+      "comparisonCount": 25,
+      "intersections": 14,
+      "rows": [
+        {
+          "id": "matched_p1_X",
+          "estimate": 0.69140625,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.5271399446950958,
+            0.8556725553049042
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          },
+          "residual": -0.015700531186547573,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_p1_Y",
+          "estimate": 0.39453125,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.23026494469509587,
+            0.5587975553049042
+          ],
+          "reference": {
+            "lo": 0.7071067811865475,
+            "hi": 0.7071067811865475,
+            "kind": "ideal"
+          },
+          "residual": -0.31257553118654746,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_p3_X",
+          "estimate": -0.3984375,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            -0.5627038053049042,
+            -0.23417119469509587
+          ],
+          "reference": {
+            "lo": -0.7071067811865475,
+            "hi": -0.7071067811865475,
+            "kind": "ideal"
+          },
+          "residual": 0.30866928118654746,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_p3_Y",
+          "estimate": 0.66796875,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.5037024446950958,
+            0.8322350553049042
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          },
+          "residual": -0.03913803118654757,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_p0_X",
+          "estimate": 0.77734375,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.6130774446950958,
+            0.9416100553049042
+          ],
+          "reference": {
+            "lo": 1,
+            "hi": 1,
+            "kind": "ideal"
+          },
+          "residual": -0.22265625,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_p0_Y",
+          "estimate": -0.2734375,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            -0.43770380530490416,
+            -0.10917119469509587
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal"
+          },
+          "residual": -0.2734375,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_p4_X",
+          "estimate": -0.7421875,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            -0.9064538053049042,
+            -0.5779211946950958
+          ],
+          "reference": {
+            "lo": -1,
+            "hi": -1,
+            "kind": "ideal"
+          },
+          "residual": 0.2578125,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_p4_Y",
+          "estimate": 0.16796875,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.003702444695095869,
+            0.33223505530490416
+          ],
+          "reference": {
+            "lo": 1.2246467991473532e-16,
+            "hi": 1.2246467991473532e-16,
+            "kind": "ideal"
+          },
+          "residual": 0.1679687499999999,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "shallow_p1_X",
+          "estimate": 0.765625,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.6013586946950958,
+            0.9298913053049042
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          },
+          "residual": 0.05851821881345243,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "shallow_p1_Y",
+          "estimate": 0.6875,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.5232336946950958,
+            0.8517663053049042
+          ],
+          "reference": {
+            "lo": 0.7071067811865475,
+            "hi": 0.7071067811865475,
+            "kind": "ideal"
+          },
+          "residual": -0.01960678118654746,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "shallow_p3_X",
+          "estimate": -0.6796875,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            -0.8439538053049042,
+            -0.5154211946950958
+          ],
+          "reference": {
+            "lo": -0.7071067811865475,
+            "hi": -0.7071067811865475,
+            "kind": "ideal"
+          },
+          "residual": 0.02741928118654746,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "shallow_p3_Y",
+          "estimate": 0.7421875,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.5779211946950958,
+            0.9064538053049042
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          },
+          "residual": 0.03508071881345243,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "replay_p1_X",
+          "estimate": 0.64453125,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.48026494469509584,
+            0.8087975553049042
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          },
+          "residual": -0.06257553118654757,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "replay_p3_X",
+          "estimate": -0.3828125,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            -0.5470788053049042,
+            -0.21854619469509587
+          ],
+          "reference": {
+            "lo": -0.7071067811865475,
+            "hi": -0.7071067811865475,
+            "kind": "ideal"
+          },
+          "residual": 0.32429428118654746,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "readout_z0",
+          "estimate": 1,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            0.8357336946950958,
+            1.164266305304904
+          ],
+          "reference": {
+            "lo": 1,
+            "hi": 1,
+            "kind": "ideal"
+          },
+          "residual": 0,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "readout_z1",
+          "estimate": -0.97265625,
+          "halfwidth": 0.16426630530490413,
+          "interval": [
+            -1.136922555304904,
+            -0.8083899446950958
+          ],
+          "reference": {
+            "lo": -1,
+            "hi": -1,
+            "kind": "ideal"
+          },
+          "residual": 0.02734375,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_minus_shallow_p1_X",
+          "estimate": -0.07421875,
+          "halfwidth": 0.2323076368031149,
+          "interval": [
+            -0.3065263868031149,
+            0.1580888868031149
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          },
+          "residual": -0.07421875,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        },
+        {
+          "id": "matched_minus_shallow_p1_Y",
+          "estimate": -0.29296875,
+          "halfwidth": 0.2323076368031149,
+          "interval": [
+            -0.525276386803115,
+            -0.06066111319688511
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          },
+          "residual": -0.29296875,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_minus_shallow_p3_X",
+          "estimate": 0.28125,
+          "halfwidth": 0.2323076368031149,
+          "interval": [
+            0.04894236319688511,
+            0.513557636803115
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          },
+          "residual": 0.28125,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_minus_shallow_p3_Y",
+          "estimate": -0.07421875,
+          "halfwidth": 0.2323076368031149,
+          "interval": [
+            -0.3065263868031149,
+            0.1580888868031149
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          },
+          "residual": -0.07421875,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        },
+        {
+          "id": "matched_X_sum",
+          "estimate": 0.29296875,
+          "halfwidth": 0.2323076368031149,
+          "interval": [
+            0.06066111319688511,
+            0.525276386803115
+          ],
+          "reference": {
+            "lo": 1.1102230246251565e-16,
+            "hi": 1.1102230246251565e-16,
+            "kind": "ideal contrast"
+          },
+          "residual": 0.2929687499999999,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "matched_Y_difference",
+          "estimate": 0.2734375,
+          "halfwidth": 0.2323076368031149,
+          "interval": [
+            0.04112986319688511,
+            0.505745136803115
+          ],
+          "reference": {
+            "lo": 1.1102230246251565e-16,
+            "hi": 1.1102230246251565e-16,
+            "kind": "ideal contrast"
+          },
+          "residual": 0.2734374999999999,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "replay_minus_matched_p1_X",
+          "estimate": -0.046875,
+          "halfwidth": 0.2323076368031149,
+          "interval": [
+            -0.2791826368031149,
+            0.1854326368031149
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          },
+          "residual": -0.046875,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        },
+        {
+          "id": "replay_minus_matched_p3_X",
+          "estimate": 0.015625,
+          "halfwidth": 0.2323076368031149,
+          "interval": [
+            -0.2166826368031149,
+            0.2479326368031149
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          },
+          "residual": 0.015625,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        },
+        {
+          "id": "common_rotation_residual_readout_adjusted",
+          "estimate": -0.0078125,
+          "halfwidth": 0.4023686299292526,
+          "interval": [
+            -0.4101811299292526,
+            0.3945561299292526
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          },
+          "residual": -0.0078125,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        }
+      ],
+      "means": [
+        {
+          "id": "matched_p1_X",
+          "shots": 512,
+          "mean": 0.69140625,
+          "numerator": "354",
+          "denominator": "512"
+        },
+        {
+          "id": "matched_p1_Y",
+          "shots": 512,
+          "mean": 0.39453125,
+          "numerator": "202",
+          "denominator": "512"
+        },
+        {
+          "id": "matched_p3_X",
+          "shots": 512,
+          "mean": -0.3984375,
+          "numerator": "-204",
+          "denominator": "512"
+        },
+        {
+          "id": "matched_p3_Y",
+          "shots": 512,
+          "mean": 0.66796875,
+          "numerator": "342",
+          "denominator": "512"
+        },
+        {
+          "id": "matched_p0_X",
+          "shots": 512,
+          "mean": 0.77734375,
+          "numerator": "398",
+          "denominator": "512"
+        },
+        {
+          "id": "matched_p0_Y",
+          "shots": 512,
+          "mean": -0.2734375,
+          "numerator": "-140",
+          "denominator": "512"
+        },
+        {
+          "id": "matched_p4_X",
+          "shots": 512,
+          "mean": -0.7421875,
+          "numerator": "-380",
+          "denominator": "512"
+        },
+        {
+          "id": "matched_p4_Y",
+          "shots": 512,
+          "mean": 0.16796875,
+          "numerator": "86",
+          "denominator": "512"
+        },
+        {
+          "id": "shallow_p1_X",
+          "shots": 512,
+          "mean": 0.765625,
+          "numerator": "392",
+          "denominator": "512"
+        },
+        {
+          "id": "shallow_p1_Y",
+          "shots": 512,
+          "mean": 0.6875,
+          "numerator": "352",
+          "denominator": "512"
+        },
+        {
+          "id": "shallow_p3_X",
+          "shots": 512,
+          "mean": -0.6796875,
+          "numerator": "-348",
+          "denominator": "512"
+        },
+        {
+          "id": "shallow_p3_Y",
+          "shots": 512,
+          "mean": 0.7421875,
+          "numerator": "380",
+          "denominator": "512"
+        },
+        {
+          "id": "replay_p1_X",
+          "shots": 512,
+          "mean": 0.64453125,
+          "numerator": "330",
+          "denominator": "512"
+        },
+        {
+          "id": "replay_p3_X",
+          "shots": 512,
+          "mean": -0.3828125,
+          "numerator": "-196",
+          "denominator": "512"
+        },
+        {
+          "id": "readout_z0",
+          "shots": 512,
+          "mean": 1,
+          "numerator": "512",
+          "denominator": "512"
+        },
+        {
+          "id": "readout_z1",
+          "shots": 512,
+          "mean": -0.97265625,
+          "numerator": "-498",
+          "denominator": "512"
+        }
+      ],
+      "method": "Fixed family two-sided Hoeffding union bound, independent shots and circuit batches, optional deterministic bias allowance. Reference intervals are supplied, not calculated by the Pauli journal. No across-family confidence guarantee. Historical prediction uncertainty, device drift, and correlated or reused shots are outside the model."
+    },
+    {
+      "schema": "hybrid-debugger-scored-report-v1",
+      "id": "IX-43q",
+      "title": "Fez: phase-depth model transfer",
+      "source": {
+        "kind": "hardware",
+        "label": "Archived IBM Fez job dcb7ddko36ts73d59d50",
+        "backend": "ibm_fez",
+        "jobId": "dcb7ddko36ts73d59d50",
+        "createdUtc": "2026-12-07T09:04:54.832695Z",
+        "historicalQpuSeconds": 4
+      },
+      "referenceSource": "https://github.com/patrickdugan/hybrid-notebook/tree/451f4b6971d76f2572f5d5ea3ae72dfcfc6616b5/paper/strategy9/ix43q_phase_depth",
+      "alpha": 0.05,
+      "totalShots": 8192,
+      "circuitCount": 16,
+      "comparisonCount": 5,
+      "intersections": 3,
+      "rows": [
+        {
+          "id": "T1",
+          "estimate": 0.29337543211774014,
+          "halfwidth": 0.10172647691992058,
+          "interval": [
+            0.19164895519781955,
+            0.39510190903766074
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "historical model prediction; conditional on frozen fit"
+          },
+          "residual": 0.29337543211774014,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "R1",
+          "estimate": 0.8026903934846984,
+          "halfwidth": 0.10172647691992058,
+          "interval": [
+            0.7009639165647779,
+            0.9044168704046189
+          ],
+          "reference": {
+            "lo": 0.7830201281417033,
+            "hi": 0.7830201281417033,
+            "kind": "historical model prediction; conditional on frozen fit"
+          },
+          "residual": 0.019670265342995097,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "T2",
+          "estimate": 0.21482656543024528,
+          "halfwidth": 0.10172647691992058,
+          "interval": [
+            0.1131000885103247,
+            0.31655304235016585
+          ],
+          "reference": {
+            "lo": -0.1632563908249717,
+            "hi": -0.1632563908249717,
+            "kind": "historical model prediction; conditional on frozen fit"
+          },
+          "residual": 0.378082956255217,
+          "intersects": false,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "R2",
+          "estimate": 0.6479665069652334,
+          "halfwidth": 0.10172647691992058,
+          "interval": [
+            0.5462400300453129,
+            0.7496929838851539
+          ],
+          "reference": {
+            "lo": 0.599798138733309,
+            "hi": 0.599798138733309,
+            "kind": "historical model prediction; conditional on frozen fit"
+          },
+          "residual": 0.048168368231924386,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": false
+        },
+        {
+          "id": "T2_minus_T1",
+          "estimate": -0.07854886668749486,
+          "halfwidth": 0.1438629633125853,
+          "interval": [
+            -0.22241183000008016,
+            0.06531409662509044
+          ],
+          "reference": {
+            "lo": -0.1632563908249717,
+            "hi": -0.1632563908249717,
+            "kind": "historical model prediction; conditional on frozen fit"
+          },
+          "residual": 0.08470752413747684,
+          "intersects": true,
+          "allowance": 0,
+          "zeroIntersects": true
+        }
+      ],
+      "means": [
+        {
+          "id": "depth1_p0_X",
+          "shots": 512,
+          "mean": 0.8671875,
+          "numerator": "444",
+          "denominator": "512"
+        },
+        {
+          "id": "depth1_p0_Y",
+          "shots": 512,
+          "mean": 0.0703125,
+          "numerator": "36",
+          "denominator": "512"
+        },
+        {
+          "id": "depth2_p0_X",
+          "shots": 512,
+          "mean": 0.765625,
+          "numerator": "392",
+          "denominator": "512"
+        },
+        {
+          "id": "depth2_p0_Y",
+          "shots": 512,
+          "mean": 0.02734375,
+          "numerator": "14",
+          "denominator": "512"
+        },
+        {
+          "id": "depth1_p4_X",
+          "shots": 512,
+          "mean": -0.8359375,
+          "numerator": "-428",
+          "denominator": "512"
+        },
+        {
+          "id": "depth1_p4_Y",
+          "shots": 512,
+          "mean": -0.07421875,
+          "numerator": "-38",
+          "denominator": "512"
+        },
+        {
+          "id": "depth2_p4_X",
+          "shots": 512,
+          "mean": -0.59765625,
+          "numerator": "-306",
+          "denominator": "512"
+        },
+        {
+          "id": "depth2_p4_Y",
+          "shots": 512,
+          "mean": -0.046875,
+          "numerator": "-24",
+          "denominator": "512"
+        },
+        {
+          "id": "depth0_p3_X",
+          "shots": 512,
+          "mean": -0.72265625,
+          "numerator": "-370",
+          "denominator": "512"
+        },
+        {
+          "id": "depth0_p3_Y",
+          "shots": 512,
+          "mean": 0.6796875,
+          "numerator": "348",
+          "denominator": "512"
+        },
+        {
+          "id": "depth1_p3_X",
+          "shots": 512,
+          "mean": -0.56640625,
+          "numerator": "-290",
+          "denominator": "512"
+        },
+        {
+          "id": "depth1_p3_Y",
+          "shots": 512,
+          "mean": 0.55859375,
+          "numerator": "286",
+          "denominator": "512"
+        },
+        {
+          "id": "depth2_p3_X",
+          "shots": 512,
+          "mean": -0.359375,
+          "numerator": "-184",
+          "denominator": "512"
+        },
+        {
+          "id": "depth2_p3_Y",
+          "shots": 512,
+          "mean": 0.39453125,
+          "numerator": "202",
+          "denominator": "512"
+        },
+        {
+          "id": "readout_z0",
+          "shots": 512,
+          "mean": 1,
+          "numerator": "512",
+          "denominator": "512"
+        },
+        {
+          "id": "readout_z1",
+          "shots": 512,
+          "mean": -0.99609375,
+          "numerator": "-510",
+          "denominator": "512"
+        }
+      ],
+      "method": "Fixed family two-sided Hoeffding union bound, independent shots and circuit batches, optional deterministic bias allowance. Reference intervals are supplied, not calculated by the Pauli journal. No across-family confidence guarantee. Historical prediction uncertainty, device drift, and correlated or reused shots are outside the model."
+    }
+  ],
+  "diagnostics": {
+    "phaseReplay": [
+      {
+        "name": "Original full",
+        "estimate": -0.34765625
+      },
+      {
+        "name": "Historical sequence replay",
+        "estimate": -0.3828125
+      },
+      {
+        "name": "Matched full",
+        "estimate": -0.3984375
+      },
+      {
+        "name": "Shallow control",
+        "estimate": -0.6796875
+      }
+    ],
+    "readout": {
+      "offset": 0.013671875,
+      "gain": 0.986328125
+    },
+    "phasePairs": [
+      {
+        "arm": "matched",
+        "phaseDegrees": 45,
+        "x": 0.69140625,
+        "y": 0.39453125,
+        "visibility": 0.7960511979550217,
+        "phaseResidualDegrees": -15.289991358223995
+      },
+      {
+        "arm": "matched",
+        "phaseDegrees": 135,
+        "x": -0.3984375,
+        "y": 0.66796875,
+        "visibility": 0.7777754768458649,
+        "phaseResidualDegrees": -14.184294248270804
+      },
+      {
+        "arm": "shallow",
+        "phaseDegrees": 45,
+        "x": 0.765625,
+        "y": 0.6875,
+        "visibility": 1.0289984891266848,
+        "phaseResidualDegrees": -3.0774553994243745
+      },
+      {
+        "arm": "shallow",
+        "phaseDegrees": 135,
+        "x": -0.6796875,
+        "y": 0.7421875,
+        "visibility": 1.0063882863052909,
+        "phaseResidualDegrees": -2.516875656939504
+      }
+    ],
+    "anchors": [
+      {
+        "blocks": 1,
+        "x": 0.8515625,
+        "y": 0.072265625,
+        "visibility": 0.8546233158315368,
+        "angleDegrees": 4.850634646483321
+      },
+      {
+        "blocks": 2,
+        "x": 0.681640625,
+        "y": 0.037109375,
+        "visibility": 0.6826500182108555,
+        "angleDegrees": 3.1161782722853566
+      }
+    ],
+    "depthGate": false
+  },
+  "specs": [
+    {
+      "schema": "hybrid-debugger-scored-v1",
+      "id": "IX-41q",
+      "title": "Fez: independent protocols for a diagonal observable",
+      "referenceSource": "https://github.com/patrickdugan/hybrid-notebook/tree/451f4b6971d76f2572f5d5ea3ae72dfcfc6616b5/paper/strategy9/ix41q_fez_observable",
+      "alpha": 0.05,
+      "circuits": [
+        {
+          "id": "product__basis",
+          "bits": 6,
+          "shots": 512,
+          "score": {
+            "kind": "table",
+            "denominator": 8192,
+            "values": [
+              8192,
+              -2348,
+              3072,
+              -3796,
+              -2048,
+              -3796,
+              3072,
+              -2348,
+              -300,
+              1024,
+              -1748,
+              -4096,
+              -1748,
+              1024,
+              -300,
+              6144,
+              -1024,
+              300,
+              -6144,
+              300,
+              -1024,
+              1748,
+              4096,
+              1748,
+              -1748,
+              -4096,
+              -1748,
+              1024,
+              -300,
+              6144,
+              -300,
+              1024,
+              -2048,
+              -3796,
+              3072,
+              -2348,
+              8192,
+              -2348,
+              3072,
+              -3796,
+              -1748,
+              1024,
+              -300,
+              6144,
+              -300,
+              1024,
+              -1748,
+              -4096,
+              -1024,
+              1748,
+              4096,
+              1748,
+              -1024,
+              300,
+              -6144,
+              300,
+              -300,
+              6144,
+              -300,
+              1024,
+              -1748,
+              -4096,
+              -1748,
+              1024
+            ]
+          }
+        },
+        {
+          "id": "product__char0",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "product__char1",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "product__char2",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "product__char3",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "correlated__basis",
+          "bits": 6,
+          "shots": 512,
+          "score": {
+            "kind": "table",
+            "denominator": 8192,
+            "values": [
+              8192,
+              -2348,
+              3072,
+              -3796,
+              -2048,
+              -3796,
+              3072,
+              -2348,
+              -300,
+              1024,
+              -1748,
+              -4096,
+              -1748,
+              1024,
+              -300,
+              6144,
+              -1024,
+              300,
+              -6144,
+              300,
+              -1024,
+              1748,
+              4096,
+              1748,
+              -1748,
+              -4096,
+              -1748,
+              1024,
+              -300,
+              6144,
+              -300,
+              1024,
+              -2048,
+              -3796,
+              3072,
+              -2348,
+              8192,
+              -2348,
+              3072,
+              -3796,
+              -1748,
+              1024,
+              -300,
+              6144,
+              -300,
+              1024,
+              -1748,
+              -4096,
+              -1024,
+              1748,
+              4096,
+              1748,
+              -1024,
+              300,
+              -6144,
+              300,
+              -300,
+              6144,
+              -300,
+              1024,
+              -1748,
+              -4096,
+              -1748,
+              1024
+            ]
+          }
+        },
+        {
+          "id": "correlated__char0",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "correlated__char1",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "correlated__char2",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "correlated__char3",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "singleton__basis",
+          "bits": 6,
+          "shots": 512,
+          "score": {
+            "kind": "table",
+            "denominator": 8192,
+            "values": [
+              8192,
+              -2348,
+              3072,
+              -3796,
+              -2048,
+              -3796,
+              3072,
+              -2348,
+              -300,
+              1024,
+              -1748,
+              -4096,
+              -1748,
+              1024,
+              -300,
+              6144,
+              -1024,
+              300,
+              -6144,
+              300,
+              -1024,
+              1748,
+              4096,
+              1748,
+              -1748,
+              -4096,
+              -1748,
+              1024,
+              -300,
+              6144,
+              -300,
+              1024,
+              -2048,
+              -3796,
+              3072,
+              -2348,
+              8192,
+              -2348,
+              3072,
+              -3796,
+              -1748,
+              1024,
+              -300,
+              6144,
+              -300,
+              1024,
+              -1748,
+              -4096,
+              -1024,
+              1748,
+              4096,
+              1748,
+              -1024,
+              300,
+              -6144,
+              300,
+              -300,
+              6144,
+              -300,
+              1024,
+              -1748,
+              -4096,
+              -1748,
+              1024
+            ]
+          }
+        },
+        {
+          "id": "singleton__char0",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "singleton__char1",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "singleton__char2",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "singleton__char3",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "product__basis",
+          "weights": [
+            {
+              "circuit": "product__basis",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.15625,
+            "hi": 0.15625,
+            "kind": "certified ideal"
+          },
+          "allowance": 0.0000755311865475244
+        },
+        {
+          "id": "product__char0",
+          "weights": [
+            {
+              "circuit": "product__char0",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.25,
+            "hi": 0.25,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "product__char1",
+          "weights": [
+            {
+              "circuit": "product__char1",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.25,
+            "hi": 0.25,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "product__char2",
+          "weights": [
+            {
+              "circuit": "product__char2",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "product__char3",
+          "weights": [
+            {
+              "circuit": "product__char3",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "product__weighted_hadamard",
+          "weights": [
+            {
+              "circuit": "product__char0",
+              "weight": 0.375
+            },
+            {
+              "circuit": "product__char1",
+              "weight": 0.25
+            },
+            {
+              "circuit": "product__char2",
+              "weight": 0.25
+            },
+            {
+              "circuit": "product__char3",
+              "weight": 0.125
+            }
+          ],
+          "reference": {
+            "lo": 0.15625,
+            "hi": 0.15625,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "product__basis_minus_hadamard",
+          "weights": [
+            {
+              "circuit": "product__basis",
+              "weight": 1
+            },
+            {
+              "circuit": "product__char0",
+              "weight": -0.375
+            },
+            {
+              "circuit": "product__char1",
+              "weight": -0.25
+            },
+            {
+              "circuit": "product__char2",
+              "weight": -0.25
+            },
+            {
+              "circuit": "product__char3",
+              "weight": -0.125
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "protocol agreement"
+          },
+          "allowance": 0.0000755311865475244
+        },
+        {
+          "id": "correlated__basis",
+          "weights": [
+            {
+              "circuit": "correlated__basis",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.125,
+            "hi": 0.125,
+            "kind": "certified ideal"
+          },
+          "allowance": 0.0000755311865475244
+        },
+        {
+          "id": "correlated__char0",
+          "weights": [
+            {
+              "circuit": "correlated__char0",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "correlated__char1",
+          "weights": [
+            {
+              "circuit": "correlated__char1",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "correlated__char2",
+          "weights": [
+            {
+              "circuit": "correlated__char2",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "correlated__char3",
+          "weights": [
+            {
+              "circuit": "correlated__char3",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 1,
+            "hi": 1,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "correlated__weighted_hadamard",
+          "weights": [
+            {
+              "circuit": "correlated__char0",
+              "weight": 0.375
+            },
+            {
+              "circuit": "correlated__char1",
+              "weight": 0.25
+            },
+            {
+              "circuit": "correlated__char2",
+              "weight": 0.25
+            },
+            {
+              "circuit": "correlated__char3",
+              "weight": 0.125
+            }
+          ],
+          "reference": {
+            "lo": 0.125,
+            "hi": 0.125,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "correlated__basis_minus_hadamard",
+          "weights": [
+            {
+              "circuit": "correlated__basis",
+              "weight": 1
+            },
+            {
+              "circuit": "correlated__char0",
+              "weight": -0.375
+            },
+            {
+              "circuit": "correlated__char1",
+              "weight": -0.25
+            },
+            {
+              "circuit": "correlated__char2",
+              "weight": -0.25
+            },
+            {
+              "circuit": "correlated__char3",
+              "weight": -0.125
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "protocol agreement"
+          },
+          "allowance": 0.0000755311865475244
+        },
+        {
+          "id": "singleton__basis",
+          "weights": [
+            {
+              "circuit": "singleton__basis",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": -0.28661165235168157,
+            "hi": -0.28661165235168157,
+            "kind": "certified ideal"
+          },
+          "allowance": 0.0000755311865475244
+        },
+        {
+          "id": "singleton__char0",
+          "weights": [
+            {
+              "circuit": "singleton__char0",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "singleton__char1",
+          "weights": [
+            {
+              "circuit": "singleton__char1",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": -0.7071067811865476,
+            "hi": -0.7071067811865476,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "singleton__char2",
+          "weights": [
+            {
+              "circuit": "singleton__char2",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": -1,
+            "hi": -1,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "singleton__char3",
+          "weights": [
+            {
+              "circuit": "singleton__char3",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": -1,
+            "hi": -1,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "singleton__weighted_hadamard",
+          "weights": [
+            {
+              "circuit": "singleton__char0",
+              "weight": 0.375
+            },
+            {
+              "circuit": "singleton__char1",
+              "weight": 0.25
+            },
+            {
+              "circuit": "singleton__char2",
+              "weight": 0.25
+            },
+            {
+              "circuit": "singleton__char3",
+              "weight": 0.125
+            }
+          ],
+          "reference": {
+            "lo": -0.28661165235168157,
+            "hi": -0.28661165235168157,
+            "kind": "certified ideal"
+          },
+          "allowance": 0
+        },
+        {
+          "id": "singleton__basis_minus_hadamard",
+          "weights": [
+            {
+              "circuit": "singleton__basis",
+              "weight": 1
+            },
+            {
+              "circuit": "singleton__char0",
+              "weight": -0.375
+            },
+            {
+              "circuit": "singleton__char1",
+              "weight": -0.25
+            },
+            {
+              "circuit": "singleton__char2",
+              "weight": -0.25
+            },
+            {
+              "circuit": "singleton__char3",
+              "weight": -0.125
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "protocol agreement"
+          },
+          "allowance": 0.0000755311865475244
+        }
+      ]
+    },
+    {
+      "schema": "hybrid-debugger-scored-v1",
+      "id": "IX-42q",
+      "title": "Fez: matched phase tomography and shallow controls",
+      "referenceSource": "https://github.com/patrickdugan/hybrid-notebook/tree/451f4b6971d76f2572f5d5ea3ae72dfcfc6616b5/paper/strategy9/ix42q_matched_phase",
+      "alpha": 0.05,
+      "circuits": [
+        {
+          "id": "matched_p1_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "matched_p1_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "matched_p3_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "matched_p3_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "matched_p0_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "matched_p0_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "matched_p4_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "matched_p4_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "shallow_p1_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "shallow_p1_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "shallow_p3_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "shallow_p3_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "replay_p1_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "replay_p3_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "readout_z0",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "readout_z1",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "matched_p1_X",
+          "weights": [
+            {
+              "circuit": "matched_p1_X",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "matched_p1_Y",
+          "weights": [
+            {
+              "circuit": "matched_p1_Y",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.7071067811865475,
+            "hi": 0.7071067811865475,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "matched_p3_X",
+          "weights": [
+            {
+              "circuit": "matched_p3_X",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": -0.7071067811865475,
+            "hi": -0.7071067811865475,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "matched_p3_Y",
+          "weights": [
+            {
+              "circuit": "matched_p3_Y",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "matched_p0_X",
+          "weights": [
+            {
+              "circuit": "matched_p0_X",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 1,
+            "hi": 1,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "matched_p0_Y",
+          "weights": [
+            {
+              "circuit": "matched_p0_Y",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "matched_p4_X",
+          "weights": [
+            {
+              "circuit": "matched_p4_X",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": -1,
+            "hi": -1,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "matched_p4_Y",
+          "weights": [
+            {
+              "circuit": "matched_p4_Y",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 1.2246467991473532e-16,
+            "hi": 1.2246467991473532e-16,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "shallow_p1_X",
+          "weights": [
+            {
+              "circuit": "shallow_p1_X",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "shallow_p1_Y",
+          "weights": [
+            {
+              "circuit": "shallow_p1_Y",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.7071067811865475,
+            "hi": 0.7071067811865475,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "shallow_p3_X",
+          "weights": [
+            {
+              "circuit": "shallow_p3_X",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": -0.7071067811865475,
+            "hi": -0.7071067811865475,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "shallow_p3_Y",
+          "weights": [
+            {
+              "circuit": "shallow_p3_Y",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "replay_p1_X",
+          "weights": [
+            {
+              "circuit": "replay_p1_X",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 0.7071067811865476,
+            "hi": 0.7071067811865476,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "replay_p3_X",
+          "weights": [
+            {
+              "circuit": "replay_p3_X",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": -0.7071067811865475,
+            "hi": -0.7071067811865475,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "readout_z0",
+          "weights": [
+            {
+              "circuit": "readout_z0",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 1,
+            "hi": 1,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "readout_z1",
+          "weights": [
+            {
+              "circuit": "readout_z1",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": -1,
+            "hi": -1,
+            "kind": "ideal"
+          }
+        },
+        {
+          "id": "matched_minus_shallow_p1_X",
+          "weights": [
+            {
+              "circuit": "matched_p1_X",
+              "weight": 1
+            },
+            {
+              "circuit": "shallow_p1_X",
+              "weight": -1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          }
+        },
+        {
+          "id": "matched_minus_shallow_p1_Y",
+          "weights": [
+            {
+              "circuit": "matched_p1_Y",
+              "weight": 1
+            },
+            {
+              "circuit": "shallow_p1_Y",
+              "weight": -1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          }
+        },
+        {
+          "id": "matched_minus_shallow_p3_X",
+          "weights": [
+            {
+              "circuit": "matched_p3_X",
+              "weight": 1
+            },
+            {
+              "circuit": "shallow_p3_X",
+              "weight": -1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          }
+        },
+        {
+          "id": "matched_minus_shallow_p3_Y",
+          "weights": [
+            {
+              "circuit": "matched_p3_Y",
+              "weight": 1
+            },
+            {
+              "circuit": "shallow_p3_Y",
+              "weight": -1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          }
+        },
+        {
+          "id": "matched_X_sum",
+          "weights": [
+            {
+              "circuit": "matched_p1_X",
+              "weight": 1
+            },
+            {
+              "circuit": "matched_p3_X",
+              "weight": 1
+            }
+          ],
+          "reference": {
+            "lo": 1.1102230246251565e-16,
+            "hi": 1.1102230246251565e-16,
+            "kind": "ideal contrast"
+          }
+        },
+        {
+          "id": "matched_Y_difference",
+          "weights": [
+            {
+              "circuit": "matched_p3_Y",
+              "weight": 1
+            },
+            {
+              "circuit": "matched_p1_Y",
+              "weight": -1
+            }
+          ],
+          "reference": {
+            "lo": 1.1102230246251565e-16,
+            "hi": 1.1102230246251565e-16,
+            "kind": "ideal contrast"
+          }
+        },
+        {
+          "id": "replay_minus_matched_p1_X",
+          "weights": [
+            {
+              "circuit": "replay_p1_X",
+              "weight": 1
+            },
+            {
+              "circuit": "matched_p1_X",
+              "weight": -1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          }
+        },
+        {
+          "id": "replay_minus_matched_p3_X",
+          "weights": [
+            {
+              "circuit": "replay_p3_X",
+              "weight": 1
+            },
+            {
+              "circuit": "matched_p3_X",
+              "weight": -1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          }
+        },
+        {
+          "id": "common_rotation_residual_readout_adjusted",
+          "weights": [
+            {
+              "circuit": "matched_p1_X",
+              "weight": 1
+            },
+            {
+              "circuit": "matched_p3_X",
+              "weight": 1
+            },
+            {
+              "circuit": "matched_p3_Y",
+              "weight": -1
+            },
+            {
+              "circuit": "matched_p1_Y",
+              "weight": 1
+            },
+            {
+              "circuit": "readout_z0",
+              "weight": -1
+            },
+            {
+              "circuit": "readout_z1",
+              "weight": -1
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "ideal contrast"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "hybrid-debugger-scored-v1",
+      "id": "IX-43q",
+      "title": "Fez: phase-depth model transfer",
+      "referenceSource": "https://github.com/patrickdugan/hybrid-notebook/tree/451f4b6971d76f2572f5d5ea3ae72dfcfc6616b5/paper/strategy9/ix43q_phase_depth",
+      "alpha": 0.05,
+      "circuits": [
+        {
+          "id": "depth1_p0_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth1_p0_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth2_p0_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth2_p0_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth1_p4_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth1_p4_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth2_p4_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth2_p4_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth0_p3_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth0_p3_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth1_p3_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth1_p3_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth2_p3_X",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "depth2_p3_Y",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "readout_z0",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        },
+        {
+          "id": "readout_z1",
+          "bits": 1,
+          "shots": 512,
+          "score": {
+            "kind": "parity",
+            "mask": "1"
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "T1",
+          "weights": [
+            {
+              "circuit": "depth1_p0_X",
+              "weight": 0.13131543010036623
+            },
+            {
+              "circuit": "depth1_p4_X",
+              "weight": -0.13131543010036623
+            },
+            {
+              "circuit": "depth1_p0_Y",
+              "weight": 0.48244819184815674
+            },
+            {
+              "circuit": "depth1_p4_Y",
+              "weight": -0.48244819184815674
+            }
+          ],
+          "reference": {
+            "lo": 0,
+            "hi": 0,
+            "kind": "historical model prediction; conditional on frozen fit"
+          }
+        },
+        {
+          "id": "R1",
+          "weights": [
+            {
+              "circuit": "depth1_p0_X",
+              "weight": 0.48244819184815674
+            },
+            {
+              "circuit": "depth1_p4_X",
+              "weight": -0.48244819184815674
+            },
+            {
+              "circuit": "depth1_p0_Y",
+              "weight": -0.13131543010036623
+            },
+            {
+              "circuit": "depth1_p4_Y",
+              "weight": 0.13131543010036623
+            }
+          ],
+          "reference": {
+            "lo": 0.7830201281417033,
+            "hi": 0.7830201281417033,
+            "kind": "historical model prediction; conditional on frozen fit"
+          }
+        },
+        {
+          "id": "T2",
+          "weights": [
+            {
+              "circuit": "depth2_p0_X",
+              "weight": 0.13131543010036623
+            },
+            {
+              "circuit": "depth2_p4_X",
+              "weight": -0.13131543010036623
+            },
+            {
+              "circuit": "depth2_p0_Y",
+              "weight": 0.48244819184815674
+            },
+            {
+              "circuit": "depth2_p4_Y",
+              "weight": -0.48244819184815674
+            }
+          ],
+          "reference": {
+            "lo": -0.1632563908249717,
+            "hi": -0.1632563908249717,
+            "kind": "historical model prediction; conditional on frozen fit"
+          }
+        },
+        {
+          "id": "R2",
+          "weights": [
+            {
+              "circuit": "depth2_p0_X",
+              "weight": 0.48244819184815674
+            },
+            {
+              "circuit": "depth2_p4_X",
+              "weight": -0.48244819184815674
+            },
+            {
+              "circuit": "depth2_p0_Y",
+              "weight": -0.13131543010036623
+            },
+            {
+              "circuit": "depth2_p4_Y",
+              "weight": 0.13131543010036623
+            }
+          ],
+          "reference": {
+            "lo": 0.599798138733309,
+            "hi": 0.599798138733309,
+            "kind": "historical model prediction; conditional on frozen fit"
+          }
+        },
+        {
+          "id": "T2_minus_T1",
+          "weights": [
+            {
+              "circuit": "depth2_p0_X",
+              "weight": 0.13131543010036623
+            },
+            {
+              "circuit": "depth2_p4_X",
+              "weight": -0.13131543010036623
+            },
+            {
+              "circuit": "depth2_p0_Y",
+              "weight": 0.48244819184815674
+            },
+            {
+              "circuit": "depth2_p4_Y",
+              "weight": -0.48244819184815674
+            },
+            {
+              "circuit": "depth1_p0_X",
+              "weight": -0.13131543010036623
+            },
+            {
+              "circuit": "depth1_p4_X",
+              "weight": 0.13131543010036623
+            },
+            {
+              "circuit": "depth1_p0_Y",
+              "weight": -0.48244819184815674
+            },
+            {
+              "circuit": "depth1_p4_Y",
+              "weight": 0.48244819184815674
+            }
+          ],
+          "reference": {
+            "lo": -0.1632563908249717,
+            "hi": -0.1632563908249717,
+            "kind": "historical model prediction; conditional on frozen fit"
+          }
+        }
+      ]
+    }
+  ]
+}
