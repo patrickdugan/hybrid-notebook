@@ -23,4 +23,25 @@ Pinned source e208b65c4d676e5836b2d84ebba7a02b23ccf989. Three fixture rewrites c
 
 ## Verification status
 
-The deterministic discovery receipt records all 12 fixture outcomes and 96 seeded random cancellation/phase checks. Lean hosted compilation and per-fixture certificate checks are required before calling these kernel-certified. The local runtime has no Lean installation. The independent exact matrix checks in the discovery stage pass, but do not substitute for the Lean kernel.
+The deterministic discovery receipt records all 12 fixture outcomes and 96 seeded random cancellation/phase checks. Both hosted workflows passed at executable commit 6dcb1c26af53a2c2fc3975d06e12e7abb772278d. [Lean job](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48001085559/job/147256073950) · [offline replay](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48001085574) · [original CI artifact](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48001085559/artifacts/16141033947).
+
+| Fixture | Lean-gated result |
+|---|---|
+| Clifford cancellation | EQUIVALENT |
+| Valid commutation | EQUIVALENT |
+| X/Z global phase | EQUIVALENT |
+| CNOT/CZ transformation | EQUIVALENT |
+| Dropped Z | NOT_EQUIVALENT: plus-state X expectations -1 / +1 |
+| Reversed CNOT | NOT_EQUIVALENT |
+| Dropped S | NOT_EQUIVALENT |
+| T gate | UNSUPPORTED |
+| Noninteger quarter turn | UNSUPPORTED |
+| Toy m=3 prep reorder | EQUIVALENT |
+| Toy native H helper | EQUIVALENT |
+| Toy unitary Y-readout suffix | EQUIVALENT |
+
+[Exact hosted kernel receipt](ci/kernel-receipt.json) and [verification manifest](ci/verification.json) are archived here. The downloaded artifact ZIP matched the published SHA-256; every generated Lean certificate matched its committed Git blob. All seven positive logs are byte-identical to the archived positive log; all three negative logs match the archived negative log. The bridge log is also archived byte-for-byte. The ten fixture proofs print 60 declaration-level axiom reports; the bridge adds four. Axioms used are limited to propext, Classical.choice and Quot.sound. Two deprecation warnings remain in the bridge. No admitted proof or native-reduction axiom.
+
+The initial hosted workflow failed because Lake required its manifest; the next build exposed a tactic unavailable in Std. Both were corrected and the final executable replay passed. The local runtime lacks Lean; the kernel results come from hosted CI. The current domain is capped at five qubits by the finite matrix checker; hosted fixtures exercise at most four qubits. The primitive alias normalization is part of the trusted input convention; exact matrix checks cover the normalized gate lists. The abstract commutant theorem proves the relative coefficient argument; the application does not claim a general formalized complex-matrix semantics library or polynomial certificate runtime.
+
+The archive-only commit does not alter the executable sources, proof fixtures, or CI workflow.

@@ -1,0 +1,74 @@
+{
+  "schema": "clifford-hosted-verification-v1",
+  "executableCommit": "6dcb1c26af53a2c2fc3975d06e12e7abb772278d",
+  "lean": "4.35.0",
+  "leanReleaseCommit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "workflows": [
+    {
+      "name": "Clifford Lean verifier",
+      "id": 48001085559,
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48001085574,
+      "conclusion": "success"
+    }
+  ],
+  "kernelJob": 147256073950,
+  "artifact": {
+    "id": 16141033947,
+    "sha256": "1e1671047ae967de70d98976a186677aec99da1c42b5554094661808c9881857",
+    "sizeBytes": 10695,
+    "downloadVerified": true
+  },
+  "kernelReceipt": {
+    "path": "kernel-receipt.json",
+    "sha256": "8a1da74f4f63f47d21ce9144f7044a7a6cdf8aa356ac2839e943aa9c2ddc2caf",
+    "gitBlob": "a25af07145d09739263cf5ea1325fd6270411f9d"
+  },
+  "fixtures": {
+    "equivalent": 7,
+    "counterexamples": 3,
+    "unsupported": 2,
+    "generatedSourcesMatched": 10,
+    "axiomReports": 60
+  },
+  "proofAudit": {
+    "allowed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "forbiddenFound": [],
+    "positiveLogBlob": "3b92ebd6135b77947822b4a505c4a8e4fe7a3e50",
+    "negativeLogBlob": "ed1be1f6a3ff0f3e2076b535a50bcf3feba2cafb",
+    "bridgeLogBlob": "6c95236d712435cff96d4ef49a433c3b07c5e22b"
+  },
+  "toyScope": {
+    "sourceCommit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+    "sourceFiles": [
+      {
+        "path": "research/shor_toy_efficiency/shor01/build.py",
+        "blob": "2dd02fa59c2ed71cef701ab7af66efe29b8e02dc",
+        "lines": "95-98"
+      },
+      {
+        "path": "research/shor_toy_efficiency/tensor_stage08/build_candidate.py",
+        "blob": "cfa38638ef0b9cc99e1cb70f886c31662ff3913d",
+        "lines": "80-81,108-110"
+      }
+    ],
+    "certifiedFixtures": [
+      "shor01-preparation-m3",
+      "shor-stage08-native-h",
+      "shor-stage08-y-readout"
+    ],
+    "endToEnd": false
+  },
+  "randomAudit": {
+    "circuits": 96,
+    "signedMatrixColumnChecks": 4704
+  },
+  "qpuSeconds": 0
+}
