@@ -1,0 +1,389 @@
+{
+  "schema": "shor-final10-hosted-verification-v1",
+  "executableCommit": "58494e9e023ba4e2cdb13b299772b651f329ad51",
+  "workflows": [
+    {
+      "name": "SHOR final ten-wire CPU gate",
+      "id": 48016576797,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Finite order-finding paper evidence audit",
+      "id": 48016576689,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48016576638,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "job": 147306964589,
+  "artifact": {
+    "id": 16148435464,
+    "name": "shor-final10-cpu.zip",
+    "sizeBytes": 10241,
+    "sha256": "4c777f1b3a69c8593c86710768a32a6cdfcce40d3b84b085e3c4c963df4fc11f",
+    "verifiedZipCRC": true,
+    "members": [
+      {
+        "name": "compact.qpy",
+        "bytes": 74367,
+        "sha256": "bd445da435718b5af9142b84175266ed99a0b4837d544b33ceee76793e0108a6",
+        "gitBlob": "8463d5fb2d3f2b09eeef4d23258337fc213bf98d"
+      },
+      {
+        "name": "receipt.json",
+        "bytes": 221352,
+        "sha256": "f26c51a579e88bbe9b19481c97770d3e2c70b63adbfa62b03b01355291deb7d5",
+        "gitBlob": "c9f3259a3a03933d11d55afc8ef8fa9aab8d6dad"
+      },
+      {
+        "name": "summary.json",
+        "bytes": 1350,
+        "sha256": "390b6afafad74fa06f69f69702c3f1251f10d727481252add49ce387a9cb9abc",
+        "gitBlob": "7dad2d47d28bb41fa92fa29e8b2b45a9f8aa435a"
+      }
+    ]
+  },
+  "protocolSha256": "a5d2b59bc2a25e3ca7f3a1fe6ed7e42be862201369f41c2d21879f10ffefd87a",
+  "trials": [
+    {
+      "id": "layout0_seed431220",
+      "layout": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "layoutIndex": 0,
+      "seed": 431220,
+      "cz": 383,
+      "depth": 761,
+      "sx": 693,
+      "rz": 376,
+      "x": 26,
+      "compileMs": 59.466280999998844,
+      "maxMarginalError": 7.771561172376096e-16,
+      "readoutMap": [
+        8,
+        9,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "id": "layout0_seed431221",
+      "layout": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "layoutIndex": 0,
+      "seed": 431221,
+      "cz": 372,
+      "depth": 746,
+      "sx": 685,
+      "rz": 382,
+      "x": 26,
+      "compileMs": 17.50135399999664,
+      "maxMarginalError": 8.326672684688674e-16,
+      "readoutMap": [
+        9,
+        8,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "id": "layout0_seed431222",
+      "layout": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "layoutIndex": 0,
+      "seed": 431222,
+      "cz": 383,
+      "depth": 761,
+      "sx": 693,
+      "rz": 376,
+      "x": 26,
+      "compileMs": 17.128462000002287,
+      "maxMarginalError": 7.771561172376096e-16,
+      "readoutMap": [
+        8,
+        9,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "id": "layout1_seed431220",
+      "layout": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "layoutIndex": 1,
+      "seed": 431220,
+      "cz": 396,
+      "depth": 749,
+      "sx": 704,
+      "rz": 346,
+      "x": 24,
+      "compileMs": 18.97522200000168,
+      "maxMarginalError": 9.020562075079397e-16,
+      "readoutMap": [
+        1,
+        0,
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "layout1_seed431221",
+      "layout": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "layoutIndex": 1,
+      "seed": 431221,
+      "cz": 391,
+      "depth": 745,
+      "sx": 702,
+      "rz": 352,
+      "x": 24,
+      "compileMs": 18.9218520000054,
+      "maxMarginalError": 7.494005416219807e-16,
+      "readoutMap": [
+        0,
+        2,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "layout1_seed431222",
+      "layout": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "layoutIndex": 1,
+      "seed": 431222,
+      "cz": 409,
+      "depth": 781,
+      "sx": 713,
+      "rz": 335,
+      "x": 24,
+      "compileMs": 19.530726999995807,
+      "maxMarginalError": 9.853229343548264e-16,
+      "readoutMap": [
+        1,
+        0,
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "layout2_seed431220",
+      "layout": [
+        9,
+        7,
+        5,
+        3,
+        1,
+        8,
+        6,
+        4,
+        2,
+        0
+      ],
+      "layoutIndex": 2,
+      "seed": 431220,
+      "cz": 391,
+      "depth": 750,
+      "sx": 702,
+      "rz": 350,
+      "x": 25,
+      "compileMs": 19.18956400000127,
+      "maxMarginalError": 5.342948306008566e-16,
+      "readoutMap": [
+        9,
+        8,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "id": "layout2_seed431221",
+      "layout": [
+        9,
+        7,
+        5,
+        3,
+        1,
+        8,
+        6,
+        4,
+        2,
+        0
+      ],
+      "layoutIndex": 2,
+      "seed": 431221,
+      "cz": 391,
+      "depth": 745,
+      "sx": 702,
+      "rz": 352,
+      "x": 24,
+      "compileMs": 19.829065999999784,
+      "maxMarginalError": 7.632783294297951e-16,
+      "readoutMap": [
+        9,
+        7,
+        8,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "layout2_seed431222",
+      "layout": [
+        9,
+        7,
+        5,
+        3,
+        1,
+        8,
+        6,
+        4,
+        2,
+        0
+      ],
+      "layoutIndex": 2,
+      "seed": 431222,
+      "cz": 404,
+      "depth": 782,
+      "sx": 711,
+      "rz": 339,
+      "x": 25,
+      "compileMs": 19.61427300000196,
+      "maxMarginalError": 7.771561172376096e-16,
+      "readoutMap": [
+        9,
+        8,
+        5,
+        7,
+        6
+      ]
+    }
+  ],
+  "logicalMarginalError": 7.355227538141662e-16,
+  "maxCompiledMarginalError": 9.853229343548264e-16,
+  "compilerGridTotalMs": 210.15680100000367,
+  "analyzerSelftests": 6,
+  "independentLocalCheck": {
+    "method": "NumPy simulation of five full 32-entry controlled permutations followed by FFT",
+    "tableEntriesChecked": 160,
+    "idealRecovery": 0.6849552150719298
+  },
+  "registry": [
+    {
+      "name": "selected",
+      "readoutMap": [
+        9,
+        8,
+        5,
+        7,
+        6
+      ],
+      "nativeInstructionCount": 1470
+    },
+    {
+      "name": "selected_readout_zero",
+      "readoutMap": [
+        9,
+        8,
+        5,
+        7,
+        6
+      ],
+      "nativeInstructionCount": 5
+    },
+    {
+      "name": "selected_readout_one",
+      "readoutMap": [
+        9,
+        8,
+        5,
+        7,
+        6
+      ],
+      "nativeInstructionCount": 10
+    }
+  ],
+  "hardware": {
+    "mode": "single",
+    "status": "BLOCKED_PENDING_LIVE_ALLOCATION_AND_AUTHORIZATION",
+    "lastHistoricalRemaining": 66,
+    "reserve": 64,
+    "proposedCap": 6,
+    "requiredRemaining": 70,
+    "shots": 3072,
+    "livePreparationExecuted": false
+  },
+  "qpuSeconds": 0
+}
