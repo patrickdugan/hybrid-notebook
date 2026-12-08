@@ -255,12 +255,16 @@ theorem scalar_commutant (n : Nat) (W : List Bool → List Bool → Int)
     exact hx x x q hlen hlen hq
   · rw [if_neg he]
     have ex : ∃ q, q<n ∧ coord q a ≠ coord q b := by
-      by_contra hn
-      apply he
-      apply coord_ext a b (ha.trans hb.symm)
-      intro q hq
-      by_contra hd
-      exact hn ⟨q,by omega,hd⟩
+      classical
+      by_cases hExists : ∃ q, q<n ∧ coord q a ≠ coord q b
+      · exact hExists
+      · apply False.elim
+        apply he
+        apply coord_ext a b (ha.trans hb.symm)
+        intro q hq
+        by_cases hEq : coord q a = coord q b
+        · exact hEq
+        · exact False.elim (hExists ⟨q,by omega,hEq⟩)
     obtain ⟨q,hq,hd⟩ := ex
     exact opposite_Z_entry_zero _ (hz a b q ha hb hq hd)
 
