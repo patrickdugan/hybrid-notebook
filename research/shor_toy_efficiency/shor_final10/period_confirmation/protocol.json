@@ -53,6 +53,14 @@
         "shots": 1024
       }
     ],
+    "wirePubs": [
+      {"id": "selected_1", "circuit": "selected", "shots": 1024},
+      {"id": "selected_2", "circuit": "selected", "shots": 1024},
+      {"id": "selected_3", "circuit": "selected", "shots": 1024},
+      {"id": "selected_4", "circuit": "selected", "shots": 1024},
+      {"id": "selected_readout_zero", "circuit": "selected_readout_zero", "shots": 1024},
+      {"id": "selected_readout_one", "circuit": "selected_readout_one", "shots": 1024}
+    ],
     "totalShots": 6144,
     "cz": 372,
     "depth": 746,
@@ -98,13 +106,14 @@
     "backend": "ibm_fez",
     "jobs": 1,
     "proposedCapSeconds": 7,
-    "protectedReserveSeconds": 60,
+    "protectedReserveSeconds": null,
     "lastRecordedRemainingSeconds": 63,
-    "requiredRemainingSeconds": 67,
+    "requiredRemainingSeconds": 7,
     "nominalOneSubjobSeconds": 4.6504,
     "nominalTwoSubjobsSeconds": 6.6504,
-    "authorized": false,
+    "authorized": true,
+    "authorizedTimingOverride": true,
     "providerBoundEstablished": false,
-    "submissionInBundle": false
+    "submissionInBundle": true
   }
 }

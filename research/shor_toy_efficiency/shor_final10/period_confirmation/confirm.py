@@ -20,6 +20,9 @@ TOL = 1e-10
 T = scan.templates()
 NAMES = [x["name"] for x in P["payload"]["pubs"]]
 SHOTS = {x["name"]: x["shots"] for x in P["payload"]["pubs"]}
+WIRE_PUBS = P["payload"]["wirePubs"]
+WIRE_ORDER = [pub["circuit"] for pub in WIRE_PUBS]
+WIRE_SHOTS = {pub["id"]: pub["shots"] for pub in WIRE_PUBS}
 
 
 def ck(ok, msg):
@@ -37,6 +40,10 @@ def blob(path):
 
 
 def payload_check():
+    ck(WIRE_ORDER == ["selected"] * 4 + NAMES[1:] and len(WIRE_SHOTS) == 6
+       and set(WIRE_SHOTS.values()) == {1024}
+       and sum(WIRE_SHOTS.values()) == P["payload"]["totalShots"] == sum(SHOTS.values()),
+       "six-PUB amending protocol")
     d = P["discovery"]
     ck(blob(PARENT / "scan.py") == d["scanBlob"], "discovery implementation changed")
     ck(blob(HERE.parent / "hardware_execution" / "counts.json") == d["countsBlob"], "pilot counts changed")
@@ -55,7 +62,8 @@ def payload_check():
        and old["physical_path"] == P["payload"]["path"]
        and old["readout_map"]["selected"] == P["payload"]["readoutMap"], "prior execution binding")
     return {"physical_qpy_sha256": sha(q), "original_zip_sha256": sha(z),
-            "shots_per_pub": SHOTS, "total_shots": sum(SHOTS.values()), "provider_calls": 0}
+            "shots_per_pub": SHOTS, "executed_pubs": WIRE_PUBS,
+            "total_shots": sum(SHOTS.values()), "provider_calls": 0}
 
 
 def conditional_inputs():
@@ -117,12 +125,27 @@ def verify_power(actual, expected):
                f"power row {key} {got['shots']} {got['alpha']}")
 
 
-def validate_counts(data):
-    ck(isinstance(data, dict) and set(data) == set(NAMES), "fresh PUB roster")
+def validate_histograms(data, expected_shots):
+    ck(isinstance(data, dict) and set(data) == set(expected_shots), "fresh PUB roster")
     for k, v in data.items():
         ck(isinstance(v, dict) and all(isinstance(b, str) and len(b) == 5 and set(b) <= {"0","1"}
            and type(n) is int and n >= 0 for b,n in v.items()), "count format")
-        ck(sum(v.values()) == SHOTS[k], f"shot total {k}")
+        ck(sum(v.values()) == expected_shots[k], f"shot total {k}")
+
+
+def combine_wire_counts(data):
+    validate_histograms(data, WIRE_SHOTS)
+    combined = {name: {} for name in NAMES}
+    for pub in WIRE_PUBS:
+        counts = combined[pub["circuit"]]
+        for bits, n in data[pub["id"]].items():
+            counts[bits] = counts.get(bits, 0) + n
+    validate_histograms(combined, SHOTS)
+    return combined
+
+
+def validate_counts(data):
+    validate_histograms(data, SHOTS)
     return np.array([data["selected"].get(f"{y:05b}", 0) for y in range(32)])
 
 
@@ -132,12 +155,17 @@ def validate_execution(e, count_path):
     ck(e.get("backend") == "ibm_fez" and e.get("status") == "DONE", "provider status")
     ck(e.get("physical_qpy_sha256") == P["payload"]["physicalQpySha256"]
        and e.get("physical_path") == P["payload"]["path"], "frozen physical payload")
-    ck(e.get("pub_order") == NAMES and e.get("shots_per_pub") == SHOTS
-       and e.get("total_shots") == sum(SHOTS.values()), "provider shots")
+    ck(e.get("pub_order") == WIRE_ORDER and e.get("executed_pubs") == WIRE_PUBS
+       and e.get("shots_per_pub") == WIRE_SHOTS and e.get("total_shots") == sum(WIRE_SHOTS.values()),
+       "provider shots")
     ck(e.get("provider_fingerprints_verified") is True and
        e.get("provider_parameters_equal_submitted") is True and
        e.get("counts_verified") is True, "provider verification")
     ck(e.get("counts_sha256") == sha(count_path), "counts/receipt binding")
+    raw = count_path.with_name("pub-counts.json")
+    ck(e.get("pub_counts_sha256") == sha(raw), "raw PUB counts/receipt binding")
+    ck(combine_wire_counts(json.loads(raw.read_bytes())) == json.loads(count_path.read_bytes()),
+       "pooled counts differ from the six fresh PUBs")
 
 
 def test_scan(c, mode, draws, seed):
@@ -215,7 +243,15 @@ def selftest():
     try:validate_execution({"job_id":P["discovery"]["job"]},HERE/"protocol.json")
     except ValueError:pass
     else:raise ValueError("pilot job accepted")
-    return {"checks":7,"qpu_seconds":0}
+    pubs={p["id"]:{"00110":1024} for p in WIRE_PUBS if p["circuit"]=="selected"}
+    pubs.update({"selected_readout_zero":{"00000":1024},"selected_readout_one":{"11111":1024}})
+    ck(combine_wire_counts(pubs)=={"selected":{"00110":4096},"selected_readout_zero":{"00000":1024},
+       "selected_readout_one":{"11111":1024}}, "combine only fresh selected PUBs")
+    for bad in ({**pubs,"selected_1":{"00110":1023}}, {**pubs,"pilot":{"00110":1024}}):
+        try:combine_wire_counts(bad)
+        except ValueError:pass
+        else:raise ValueError("invalid fresh wire counts accepted")
+    return {"checks":10,"qpu_seconds":0}
 
 
 if __name__ == "__main__":
@@ -241,5 +277,5 @@ if __name__ == "__main__":
         result["counts_sha256"]=sha(args.counts)
         result["execution_receipt_sha256"]=sha(args.execution)
     if args.out:
-        args.out.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
+        args.out.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n", encoding="utf-8", newline="\n")
     print(json.dumps(result,allow_nan=False))

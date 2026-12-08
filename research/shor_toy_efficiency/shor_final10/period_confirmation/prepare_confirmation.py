@@ -139,7 +139,7 @@ def check(out):
                      "cost_component_s": SHOTS[circuit.name] * max(0.00035, serial + init + rep)})
     floor_components = sum(row["cost_component_s"] for row in rows)
     cap = P["hardware"]["proposedCapSeconds"]
-    reserve = P["hardware"]["protectedReserveSeconds"]
+    reserve = json.loads((HERE / "ci-verification.json").read_bytes())["hardware"]["reserve"]
     remaining = usage["usage_remaining_seconds"]
     receipt = {
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
