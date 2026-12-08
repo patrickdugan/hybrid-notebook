@@ -1,0 +1,34 @@
+name: TG-SHOR-08 matched XY planning
+on:
+  pull_request:
+    paths:
+      - 'research/shor_toy_efficiency/tensor_stage08/**'
+      - '.github/workflows/tg-shor08.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Execute frozen CPU power and ambiguity controls
+        run: |
+          node 'research/shor_toy_efficiency/tensor_stage08/plan.mjs' > "$RUNNER_TEMP/tg08.json"
+          python - "$RUNNER_TEMP/tg08.json" <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1]))
+          print("TG08_RECEIPT "+json.dumps(r,separators=(",",":"),allow_nan=False))
+          assert r["planning_gate_pass"],r["planning_gate"]
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tg-shor08-cpu
+          path: ${{ runner.temp }}/tg08.json

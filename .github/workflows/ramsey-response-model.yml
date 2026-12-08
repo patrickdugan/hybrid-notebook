@@ -1,0 +1,46 @@
+name: Ramsey response model replay
+on:
+  pull_request:
+    paths:
+      - 'research/shor_toy_efficiency/ramsey_response_models/**'
+      - '.github/workflows/ramsey-response-model.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node 'research/shor_toy_efficiency/ramsey_response_models/study.mjs' > "$RUNNER_TEMP/ramsey-response.json"
+          python - 'research/shor_toy_efficiency/ramsey_response_models/receipt.json' "$RUNNER_TEMP/ramsey-response.json" <<'PY'
+          import json,math,sys
+          a,b=[json.load(open(x)) for x in sys.argv[1:]]
+          a.pop("input_commit");a.pop("input_blobs")
+          def eq(a,b):
+              if isinstance(a,bool) or isinstance(b,bool):return a==b
+              if isinstance(a,(float,int)) and isinstance(b,(float,int)):return math.isclose(a,b,rel_tol=1e-11,abs_tol=1e-12)
+              if isinstance(a,dict) and isinstance(b,dict):return a.keys()==b.keys() and all(eq(a[k],b[k]) for k in a)
+              if isinstance(a,list) and isinstance(b,list):return len(a)==len(b) and all(eq(x,y) for x,y in zip(a,b))
+              return a==b
+          def differences(a,b,path="root"):
+              if eq(a,b):return []
+              if isinstance(a,dict) and isinstance(b,dict) and a.keys()==b.keys():
+                  return [d for k in a for d in differences(a[k],b[k],path+"."+k)]
+              if isinstance(a,list) and isinstance(b,list) and len(a)==len(b):
+                  return [d for i,(x,y) in enumerate(zip(a,b)) for d in differences(x,y,path+"["+str(i)+"]")]
+              return [(path,a,b)]
+          d=differences(a,b)
+          if d: print(json.dumps({"first_mismatches":d[:10],"mismatch_count":len(d)},default=str))
+          assert not d,"receipt mismatch"
+          assert b["exact_controls"]["endpoint_checks"]==36
+          assert len(b["split_predictions"])==22 and b["allocation"]["additional_qpu_seconds"]==0
+          print(json.dumps({"receipt_replay":True,"endpoint_checks":36,"split_models":22,"historical_models":6,"additional_qpu_seconds":0}))
+          PY

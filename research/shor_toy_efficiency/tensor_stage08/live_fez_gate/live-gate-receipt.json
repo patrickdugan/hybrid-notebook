@@ -1,0 +1,1365 @@
+{
+  "allocation_sufficient_at_full_cap": true,
+  "backend": "ibm_fez",
+  "backend_config_dt_s": 4e-09,
+  "backend_config_timing_constraints": {
+    "acquire_alignment": 1,
+    "granularity": 1,
+    "min_length": 2,
+    "pulse_alignment": 1
+  },
+  "backend_dt_s": 4e-09,
+  "backend_operational": true,
+  "calibration_timestamp": "2026-12-08T10:11:13+08:00",
+  "checked_at_utc": "2026-12-08T03:01:41.045426+00:00",
+  "configuration": {
+    "backend_version": "1.3.37",
+    "clbit_write_latency": null,
+    "conditional_latency": null,
+    "default_rep_delay": 0.00025,
+    "feedback_latency": null,
+    "mid_circuit_measurement_latency": null,
+    "supported_features": [
+      "qobj",
+      "qasm3",
+      "dynamic_circuits",
+      "parameters"
+    ],
+    "supported_instructions": [
+      "cz",
+      "id",
+      "delay",
+      "measure",
+      "measure_reset",
+      "measure_2",
+      "measure_reset_2",
+      "reset",
+      "reset_2",
+      "rz",
+      "sx",
+      "x",
+      "if_else",
+      "store",
+      "xslow"
+    ]
+  },
+  "conservative_five_second_bound_established": false,
+  "decoded_scheduler_timing_repr": "False",
+  "dynamic_events_per_roster_sweep": {
+    "explicit_resets": 32,
+    "feedforward_evaluations": 16,
+    "intermediate_measurements": 32
+  },
+  "exact_delay_checks": [
+    {
+      "acquire_alignment_remainder_ticks": 0,
+      "duration_s": 2.4000000000000003e-08,
+      "granularity_remainder_ticks": 0,
+      "meets_min_length": true,
+      "pulse_alignment_remainder_ticks": 0,
+      "site": 143,
+      "target_operation_supported": true,
+      "ticks": 6
+    },
+    {
+      "acquire_alignment_remainder_ticks": 0,
+      "duration_s": 6.800000000000001e-07,
+      "granularity_remainder_ticks": 0,
+      "meets_min_length": true,
+      "pulse_alignment_remainder_ticks": 0,
+      "site": 143,
+      "target_operation_supported": true,
+      "ticks": 170
+    },
+    {
+      "acquire_alignment_remainder_ticks": 0,
+      "duration_s": 7.040000000000001e-07,
+      "granularity_remainder_ticks": 0,
+      "meets_min_length": true,
+      "pulse_alignment_remainder_ticks": 0,
+      "site": 143,
+      "target_operation_supported": true,
+      "ticks": 176
+    }
+  ],
+  "existing_tagged_jobs": {},
+  "historical_dt_s": 4e-09,
+  "job_timing_components_s": {
+    "delay": 0.0007208960000000001,
+    "intermediate_measure": 0.01359872,
+    "measure": 0.01359872,
+    "repetition_delay": 1.024,
+    "reset": 0.013795328,
+    "rz": 0.0,
+    "shot_initialization": 0.006897664,
+    "sx": 0.000393216,
+    "x": 9.8304e-05
+  },
+  "live_delay_duration_arithmetic_passed": true,
+  "live_dt_matches_historical": true,
+  "live_dynamic_filter": true,
+  "live_isa_gate_passed": true,
+  "local_envelope_sha256": "9d1d2a0e45a28c2035bbc1a35a11a1ab5c721877dc27bb4a7fd558f33062e479",
+  "local_outgoing_scheduler_timing": true,
+  "local_wire_fingerprints": [
+    {
+      "barrier_aware_sha256": "9ab5d4c479515b6bfb7990a6157802d88b50f222a3b126aa7a1c7a3147f0cfd7",
+      "barrier_indices": [
+        0,
+        16,
+        20
+      ],
+      "conditionals": [],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "static_late_p3_X",
+      "native_sha256": "59bda4aa6ab8206693cb62fa6b87b1aa2222a7776da5f993c32e92291914786c"
+    },
+    {
+      "barrier_aware_sha256": "bdf7ef58299f642c9570b47a2c566d1a5da2c59f606f05d2fc057b20ac16a001",
+      "barrier_indices": [
+        3,
+        17,
+        19
+      ],
+      "conditionals": [
+        {
+          "bit": 0,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -0.7853981633974483
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -1.5707963267948966
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        }
+      ],
+      "delay_instructions": [
+        {
+          "c": [],
+          "op": "delay",
+          "params": [
+            6
+          ],
+          "q": [
+            143
+          ],
+          "unit": "dt"
+        }
+      ],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "dynamic_early_p0_Y",
+      "native_sha256": "acd7bc2c3e1677573ce70a32b22589fa9a1bb296d4602ffbd27f401428364489"
+    },
+    {
+      "barrier_aware_sha256": "d771f7a98fb7e2d8b2934ff030099e709dd5d6f24213097bf9a411c81dc4605b",
+      "barrier_indices": [
+        0,
+        14,
+        18
+      ],
+      "conditionals": [
+        {
+          "bit": 0,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -0.7853981633974483
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -1.5707963267948966
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        }
+      ],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "dynamic_late_p0_Y",
+      "native_sha256": "ed703aab86ee055f8f427be42feabb647d55c9c1041269b39e1d4905e81959bd"
+    },
+    {
+      "barrier_aware_sha256": "818e7b0e5afcee8a4879531d91c63db800cbc56d5d852675e162f6eeb3eb9005",
+      "barrier_indices": [
+        3,
+        19,
+        21
+      ],
+      "conditionals": [],
+      "delay_instructions": [
+        {
+          "c": [],
+          "op": "delay",
+          "params": [
+            170
+          ],
+          "q": [
+            143
+          ],
+          "unit": "dt"
+        }
+      ],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "static_early_p3_Y",
+      "native_sha256": "5ea5695a678d47858fe7cac18e34d10379b3374cc0ffccba531cb7b75c09b68e"
+    },
+    {
+      "barrier_aware_sha256": "02893d6e45d8999931c97f180cb1abae37c3aaa789c68f096a32f32ecc20e18e",
+      "barrier_indices": [
+        3,
+        19,
+        20
+      ],
+      "conditionals": [
+        {
+          "bit": 0,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -0.7853981633974483
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -1.5707963267948966
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        }
+      ],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "dynamic_early_p3_Y",
+      "native_sha256": "ac8ee7ed2007166863f5105c922f158baf96762388660b078f4c30c8617eada0"
+    },
+    {
+      "barrier_aware_sha256": "437247046395cf5b5e0aac7d71c94479352d3b5aab7a43dbe397ce5e0cbd5a17",
+      "barrier_indices": [
+        0,
+        14,
+        18
+      ],
+      "conditionals": [
+        {
+          "bit": 0,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -0.7853981633974483
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -1.5707963267948966
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        }
+      ],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "dynamic_late_p0_X",
+      "native_sha256": "7e6f4cee226e74a8fd4307cb810275d6a1ef623c128d8ece019b42a9a2b728bc"
+    },
+    {
+      "barrier_aware_sha256": "0ac83b2b2f1123f2b8b859efdc0b7a94643dd99a1fa8dbb61a1e1043b32b2259",
+      "barrier_indices": [
+        3,
+        17,
+        19
+      ],
+      "conditionals": [],
+      "delay_instructions": [
+        {
+          "c": [],
+          "op": "delay",
+          "params": [
+            176
+          ],
+          "q": [
+            143
+          ],
+          "unit": "dt"
+        }
+      ],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "static_early_p0_Y",
+      "native_sha256": "cf9e01db6f1d10c4e4e0c3dfb4443ee43e2a4cb567868b37c7a716432a3ad394"
+    },
+    {
+      "barrier_aware_sha256": "56d6e456b6aab3082d44913403ada372c4e0710cf07279120c6cc257f38e4dc6",
+      "barrier_indices": [
+        3,
+        17,
+        19
+      ],
+      "conditionals": [],
+      "delay_instructions": [
+        {
+          "c": [],
+          "op": "delay",
+          "params": [
+            176
+          ],
+          "q": [
+            143
+          ],
+          "unit": "dt"
+        }
+      ],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "static_early_p0_X",
+      "native_sha256": "d24a463ff8aa958e30c91ff067b31bb05123edfdf5d237cacb901853653d3ece"
+    },
+    {
+      "barrier_aware_sha256": "697b6d69bcb09641d479d14b3543784247a00b0909a47a42237287f692b43afd",
+      "barrier_indices": [
+        3,
+        17,
+        19
+      ],
+      "conditionals": [
+        {
+          "bit": 0,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -0.7853981633974483
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -1.5707963267948966
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        }
+      ],
+      "delay_instructions": [
+        {
+          "c": [],
+          "op": "delay",
+          "params": [
+            6
+          ],
+          "q": [
+            143
+          ],
+          "unit": "dt"
+        }
+      ],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "dynamic_early_p0_X",
+      "native_sha256": "c033846c865f9fcf2cd54586adb0f1f31668b6a1733560542079150553b755db"
+    },
+    {
+      "barrier_aware_sha256": "4a44382f3798a7045515f5fc7266dfabe40044bc15b36a1b39043f1d079b7ee5",
+      "barrier_indices": [
+        0,
+        16,
+        20
+      ],
+      "conditionals": [],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "static_late_p3_Y",
+      "native_sha256": "1e67aab475ec0457e0aa60b4de0f266c5844d6d32f29bdb0c37904437907bf14"
+    },
+    {
+      "barrier_aware_sha256": "1de9fcbd2f75aad3b59d203f7d6c5834b85dab9a8d0e9efc4a5801d8a34ec07c",
+      "barrier_indices": [
+        0,
+        14,
+        18
+      ],
+      "conditionals": [],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "static_late_p0_Y",
+      "native_sha256": "4d06ed9e998a959b3d6fe1e71b8305c8e2024dbce086a480b1531bb2772caf21"
+    },
+    {
+      "barrier_aware_sha256": "f7c401b7842f35e11ad822aa477c7031c01d534bff4c00569dd40653b616e252",
+      "barrier_indices": [
+        0,
+        16,
+        20
+      ],
+      "conditionals": [
+        {
+          "bit": 0,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -0.7853981633974483
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -1.5707963267948966
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        }
+      ],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "dynamic_late_p3_X",
+      "native_sha256": "cadf9a05f9522717e497515b528b5719f1d0ff42c155232deeab9d544859a47d"
+    },
+    {
+      "barrier_aware_sha256": "d790178bdae74a8f6db3b3b65c0568b9ec521a75f582e97590f7b63f494b1416",
+      "barrier_indices": [
+        0,
+        14,
+        18
+      ],
+      "conditionals": [],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "static_late_p0_X",
+      "native_sha256": "4cb46daed20749887d715318b87dae00dee43a50b9ca6e3265eb6e58cbc209de"
+    },
+    {
+      "barrier_aware_sha256": "77f75e69e759a5763a91ff07c8853da17243d62dff2444f9b016b73c5e12f635",
+      "barrier_indices": [
+        0,
+        16,
+        20
+      ],
+      "conditionals": [
+        {
+          "bit": 0,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -0.7853981633974483
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -1.5707963267948966
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        }
+      ],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "dynamic_late_p3_Y",
+      "native_sha256": "0b8f71a0ab6218b4c54c1b47ec0975a4f5b9efd1f064e70715057ca02473f8b2"
+    },
+    {
+      "barrier_aware_sha256": "9fda0a4eac4d6d92f0c35b68475b8665ed96940e816c1986d67eb81ca6690f34",
+      "barrier_indices": [
+        3,
+        19,
+        21
+      ],
+      "conditionals": [],
+      "delay_instructions": [
+        {
+          "c": [],
+          "op": "delay",
+          "params": [
+            170
+          ],
+          "q": [
+            143
+          ],
+          "unit": "dt"
+        }
+      ],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "static_early_p3_X",
+      "native_sha256": "3f66f62e4429d1a4c2435601ac6df63a689369f1d073cc8328dca43026cbe03b"
+    },
+    {
+      "barrier_aware_sha256": "96b7b534a88f70460a5efb1035bbcc5a22d5d0965c27bf5c206bd59c901eda7f",
+      "barrier_indices": [
+        3,
+        19,
+        20
+      ],
+      "conditionals": [
+        {
+          "bit": 0,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -0.7853981633974483
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        },
+        {
+          "bit": 1,
+          "body": [
+            {
+              "c": [],
+              "op": "rz",
+              "params": [
+                -1.5707963267948966
+              ],
+              "q": [
+                136
+              ]
+            }
+          ],
+          "op": "if_else",
+          "value": 1
+        }
+      ],
+      "delay_instructions": [],
+      "measurement_map": [
+        [
+          123,
+          0
+        ],
+        [
+          136,
+          1
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          143,
+          3
+        ]
+      ],
+      "name": "dynamic_early_p3_X",
+      "native_sha256": "206397737c71328b9f8bf6da61711a17e87f5df6ca956d135128c5763ded8a3d"
+    }
+  ],
+  "per_pub_timing_components": [
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 4.8e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "static_late_p3_X"
+    },
+    {
+      "calibrated_serial_s": {
+        "delay": 2.4000000000000003e-08,
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "feedforward_evaluations": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "dynamic_early_p0_Y"
+    },
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "feedforward_evaluations": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "dynamic_late_p0_Y"
+    },
+    {
+      "calibrated_serial_s": {
+        "delay": 6.800000000000001e-07,
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 4.8e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "static_early_p3_Y"
+    },
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 4.8e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "feedforward_evaluations": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "dynamic_early_p3_Y"
+    },
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "feedforward_evaluations": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "dynamic_late_p0_X"
+    },
+    {
+      "calibrated_serial_s": {
+        "delay": 7.040000000000001e-07,
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "static_early_p0_Y"
+    },
+    {
+      "calibrated_serial_s": {
+        "delay": 7.040000000000001e-07,
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "static_early_p0_X"
+    },
+    {
+      "calibrated_serial_s": {
+        "delay": 2.4000000000000003e-08,
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "feedforward_evaluations": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "dynamic_early_p0_X"
+    },
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 4.8e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "static_late_p3_Y"
+    },
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "static_late_p0_Y"
+    },
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 4.8e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "feedforward_evaluations": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "dynamic_late_p3_X"
+    },
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "static_late_p0_X"
+    },
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 4.8e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "feedforward_evaluations": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "dynamic_late_p3_Y"
+    },
+    {
+      "calibrated_serial_s": {
+        "delay": 6.800000000000001e-07,
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 4.8e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "static_early_p3_X"
+    },
+    {
+      "calibrated_serial_s": {
+        "intermediate_measure": 3.32e-06,
+        "measure": 3.32e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 4.8e-08
+      },
+      "events": {
+        "explicit_resets": 2,
+        "feedforward_evaluations": 2,
+        "intermediate_measurements": 2
+      },
+      "init_s": 1.684e-06,
+      "name": "dynamic_early_p3_X"
+    }
+  ],
+  "plan": "open",
+  "probe_jobs": 0,
+  "proposed_cap_s": 5,
+  "provider_dynamic_latency_bound_s": null,
+  "provider_scheduled_alignment_verified": false,
+  "provider_verified_chunk_count": null,
+  "pub_order": [
+    "static_late_p3_X",
+    "dynamic_early_p0_Y",
+    "dynamic_late_p0_Y",
+    "static_early_p3_Y",
+    "dynamic_early_p3_Y",
+    "dynamic_late_p0_X",
+    "static_early_p0_Y",
+    "static_early_p0_X",
+    "dynamic_early_p0_X",
+    "static_late_p3_Y",
+    "static_late_p0_Y",
+    "dynamic_late_p3_X",
+    "static_late_p0_X",
+    "dynamic_late_p3_Y",
+    "static_early_p3_X",
+    "dynamic_early_p3_X"
+  ],
+  "qpu_seconds_spent": 0,
+  "qpy_sha256": "8fb5e5624a4ac6c8bd8f6425c11664ee7b3479e09238818079445c4078d7196a",
+  "remaining_at_full_cap_s": 64,
+  "reserve_s": 64,
+  "selected_calibration": [
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.005615234375,
+      "instruction": "measure",
+      "operands": [
+        123
+      ]
+    },
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.0091552734375,
+      "instruction": "measure",
+      "operands": [
+        136
+      ]
+    },
+    {
+      "duration_s": 1.66e-06,
+      "error": 0.00390625,
+      "instruction": "measure",
+      "operands": [
+        143
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        123
+      ]
+    },
+    {
+      "duration_s": 1.684e-06,
+      "error": null,
+      "instruction": "reset",
+      "operands": [
+        136
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        136
+      ]
+    },
+    {
+      "duration_s": 0.0,
+      "error": 0.0,
+      "instruction": "rz",
+      "operands": [
+        143
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00022112627339767818,
+      "instruction": "sx",
+      "operands": [
+        136
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.0002147041864640046,
+      "instruction": "sx",
+      "operands": [
+        143
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00023998616032262028,
+      "instruction": "x",
+      "operands": [
+        123
+      ]
+    },
+    {
+      "duration_s": 2.4e-08,
+      "error": 0.00022112627339767818,
+      "instruction": "x",
+      "operands": [
+        136
+      ]
+    }
+  ],
+  "serial_calibrated_components_s": 1.073102848,
+  "shots_per_pub": 256,
+  "software": {
+    "qiskit": "2.6.2",
+    "qiskit_ibm_runtime": "0.52.0"
+  },
+  "submission_attempts": 0,
+  "target_dt_s": 4e-09,
+  "target_timing_constraints_ticks": {
+    "acquire_alignment": 1,
+    "granularity": 1,
+    "min_length": 2,
+    "pulse_alignment": 1
+  },
+  "timing_scenarios": [
+    {
+      "assumed_chunks": 1,
+      "calibrated_components_plus_nominal_overhead_s": 3.073102848,
+      "equal_unmeasured_latency_budget_us": 94.086775
+    },
+    {
+      "assumed_chunks": 2,
+      "calibrated_components_plus_nominal_overhead_s": 5.0731028479999996,
+      "equal_unmeasured_latency_budget_us": -3.5694749999999997
+    },
+    {
+      "assumed_chunks": 3,
+      "calibrated_components_plus_nominal_overhead_s": 7.0731028479999996,
+      "equal_unmeasured_latency_budget_us": -101.225725
+    }
+  ],
+  "usage_seconds": {
+    "usage_consumed_seconds": 531,
+    "usage_limit_seconds": 600,
+    "usage_remaining_seconds": 69
+  },
+  "verified_archive": {
+    "barriers": 48,
+    "cpu_candidate_ready": true,
+    "delays": 6,
+    "hardware_ready": false,
+    "new_execution_authorized": false,
+    "original_archive_verified": true,
+    "recursive_signatures": 32
+  }
+}

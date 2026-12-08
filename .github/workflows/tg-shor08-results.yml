@@ -1,0 +1,22 @@
+name: TG-SHOR-08 registered hardware replay
+on:
+  pull_request:
+    paths:
+      - 'research/shor_toy_efficiency/tensor_stage08/**'
+      - '.github/workflows/tg-shor08-results.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'qiskit==2.6.2' 'qiskit-ibm-runtime==0.52.0' 'numpy==2.3.5'
+      - run: python 'research/shor_toy_efficiency/tensor_stage08/verify_results.py'
