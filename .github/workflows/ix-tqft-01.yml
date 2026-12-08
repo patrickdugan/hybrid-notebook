@@ -1,0 +1,26 @@
+name: IX-TQFT-01 exact receipt replay
+on:
+  push:
+    branches:
+      - research/ix-tqft-01
+    paths:
+      - 'research/ix_tqft_01/**'
+      - '.github/workflows/ix-tqft-01.yml'
+  pull_request:
+    paths:
+      - 'research/ix_tqft_01/**'
+      - '.github/workflows/ix-tqft-01.yml'
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node research/ix_tqft_01/pilot.js > /tmp/ix-tqft-01.json
+          diff -u research/ix_tqft_01/receipt.json /tmp/ix-tqft-01.json
