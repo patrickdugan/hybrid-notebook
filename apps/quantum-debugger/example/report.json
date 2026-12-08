@@ -1,0 +1,1344 @@
+{
+  "schema": "hybrid-debugger-report-v1",
+  "title": "Open-chain transverse-field Ising ansatz (10 qubits)",
+  "qubits": 10,
+  "gates": 29,
+  "circuit": {
+    "qubits": 10,
+    "initialState": "zero",
+    "gates": [
+      {
+        "pauli": "IIIIIIIIIY",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIIIIYI",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIIIYII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIIYIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIYIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIYIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIYIIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIYIIIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IYIIIIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "YIIIIIIIII",
+        "c": 0,
+        "s": 1,
+        "d": 1
+      },
+      {
+        "pauli": "IIIIIIIIZZ",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIIZZI",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIZZII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIZZIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIZZIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIZZIIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIZZIIIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IZZIIIIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "ZZIIIIIIII",
+        "c": 3,
+        "s": 4,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIIIIX",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIIIXI",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIIXII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIIXIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIIXIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIIXIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIIXIIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IIXIIIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "IXIIIIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      },
+      {
+        "pauli": "XIIIIIIIII",
+        "c": 4,
+        "s": 3,
+        "d": 5
+      }
+    ]
+  },
+  "source": {
+    "kind": "synthetic",
+    "label": "Seeded statevector samples with 25% classical readout bit-flip on logical q0 in every basis"
+  },
+  "totalShots": 6144,
+  "confidence": 0.95,
+  "method": "Fixed-roster two-sided Hoeffding intervals with Bonferroni allocation; assumes independent bounded shots and a common mean for each pooled observable. Intervals are not time-uniform. Hardware context dependence, drift and duplicate shots can invalidate inference. Flags indicate discrepancies, not causes.",
+  "reference": {
+    "engine": "auto",
+    "policy": "fresh",
+    "denominator": "19073486328125",
+    "numerators": [
+      "11718750000000",
+      "8789062500000",
+      "8789062500000",
+      "8789062500000",
+      "8789062500000",
+      "8789062500000",
+      "8789062500000",
+      "8789062500000",
+      "11718750000000",
+      "11444091796875",
+      "6866455078125",
+      "6866455078125",
+      "6866455078125",
+      "6866455078125",
+      "6866455078125",
+      "6866455078125",
+      "6866455078125",
+      "6866455078125",
+      "11444091796875",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "2636718750000",
+      "1582031250000",
+      "1582031250000",
+      "1582031250000",
+      "1582031250000",
+      "1582031250000",
+      "1582031250000",
+      "2636718750000",
+      "-11718750000000",
+      "-8789062500000",
+      "-8789062500000",
+      "-8789062500000",
+      "-8789062500000",
+      "-8789062500000",
+      "-8789062500000",
+      "-8789062500000",
+      "-11718750000000"
+    ],
+    "work": 151094,
+    "fullStateWork": 416004,
+    "limit": 520005,
+    "unusedReserve": 180254,
+    "visits": 14834,
+    "statePurchases": 0,
+    "demandPurchases": 10,
+    "retainedBytes": 0,
+    "cacheHits": 0,
+    "batch": 5,
+    "peakScratchEntries": 1840
+  },
+  "energy": {
+    "ideal": -7.310399999999998,
+    "measured": -6.808984375000001,
+    "interval": [
+      -8.179889263258392,
+      -5.438079486741607
+    ],
+    "weightedTerms": 19,
+    "measuredTerms": 19
+  },
+  "observables": [
+    {
+      "id": "ZZ 0-1",
+      "pauli": "IIIIIIIIZZ",
+      "weight": -1,
+      "numerator": "11718750000000",
+      "denominator": "19073486328125",
+      "ideal": 0.6144,
+      "shots": 2048,
+      "plus": 1390,
+      "measured": 0.357421875,
+      "interval": [
+        0.2717403194838504,
+        0.4431034305161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.25697812499999995,
+      "status": "discrepancy",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 1-2",
+      "pauli": "IIIIIIIZZI",
+      "weight": -1,
+      "numerator": "8789062500000",
+      "denominator": "19073486328125",
+      "ideal": 0.4608,
+      "shots": 2048,
+      "plus": 1491,
+      "measured": 0.4560546875,
+      "interval": [
+        0.3703731319838504,
+        0.5417362430161495
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.004745312499999987,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 2-3",
+      "pauli": "IIIIIIZZII",
+      "weight": -1,
+      "numerator": "8789062500000",
+      "denominator": "19073486328125",
+      "ideal": 0.4608,
+      "shots": 2048,
+      "plus": 1500,
+      "measured": 0.46484375,
+      "interval": [
+        0.3791621944838504,
+        0.5505253055161495
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.004043750000000013,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 3-4",
+      "pauli": "IIIIIZZIII",
+      "weight": -1,
+      "numerator": "8789062500000",
+      "denominator": "19073486328125",
+      "ideal": 0.4608,
+      "shots": 2048,
+      "plus": 1498,
+      "measured": 0.462890625,
+      "interval": [
+        0.3772090694838504,
+        0.5485721805161495
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.0020906250000000126,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 4-5",
+      "pauli": "IIIIZZIIII",
+      "weight": -1,
+      "numerator": "8789062500000",
+      "denominator": "19073486328125",
+      "ideal": 0.4608,
+      "shots": 2048,
+      "plus": 1454,
+      "measured": 0.419921875,
+      "interval": [
+        0.3342403194838504,
+        0.5056034305161495
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.04087812499999999,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 5-6",
+      "pauli": "IIIZZIIIII",
+      "weight": -1,
+      "numerator": "8789062500000",
+      "denominator": "19073486328125",
+      "ideal": 0.4608,
+      "shots": 2048,
+      "plus": 1501,
+      "measured": 0.4658203125,
+      "interval": [
+        0.3801387569838504,
+        0.5515018680161495
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.005020312500000013,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 6-7",
+      "pauli": "IIZZIIIIII",
+      "weight": -1,
+      "numerator": "8789062500000",
+      "denominator": "19073486328125",
+      "ideal": 0.4608,
+      "shots": 2048,
+      "plus": 1496,
+      "measured": 0.4609375,
+      "interval": [
+        0.3752559444838504,
+        0.5466190555161495
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.0001375000000000126,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 7-8",
+      "pauli": "IZZIIIIIII",
+      "weight": -1,
+      "numerator": "8789062500000",
+      "denominator": "19073486328125",
+      "ideal": 0.4608,
+      "shots": 2048,
+      "plus": 1480,
+      "measured": 0.4453125,
+      "interval": [
+        0.3596309444838504,
+        0.5309940555161495
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.015487499999999987,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 8-9",
+      "pauli": "ZZIIIIIIII",
+      "weight": -1,
+      "numerator": "11718750000000",
+      "denominator": "19073486328125",
+      "ideal": 0.6144,
+      "shots": 2048,
+      "plus": 1675,
+      "measured": 0.6357421875,
+      "interval": [
+        0.5500606319838505,
+        0.7214237430161495
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.021342187500000054,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "X 0",
+      "pauli": "IIIIIIIIIX",
+      "weight": -0.7,
+      "numerator": "11444091796875",
+      "denominator": "19073486328125",
+      "ideal": 0.6,
+      "shots": 2048,
+      "plus": 1307,
+      "measured": 0.2763671875,
+      "interval": [
+        0.1906856319838504,
+        0.3620487430161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.3236328125,
+      "status": "discrepancy",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "X 1",
+      "pauli": "IIIIIIIIXI",
+      "weight": -0.7,
+      "numerator": "6866455078125",
+      "denominator": "19073486328125",
+      "ideal": 0.36,
+      "shots": 2048,
+      "plus": 1392,
+      "measured": 0.359375,
+      "interval": [
+        0.2736934444838504,
+        0.4450565555161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.0006249999999999867,
+      "status": "within-interval",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "X 2",
+      "pauli": "IIIIIIIXII",
+      "weight": -0.7,
+      "numerator": "6866455078125",
+      "denominator": "19073486328125",
+      "ideal": 0.36,
+      "shots": 2048,
+      "plus": 1373,
+      "measured": 0.3408203125,
+      "interval": [
+        0.2551387569838504,
+        0.4265018680161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.019179687499999987,
+      "status": "within-interval",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "X 3",
+      "pauli": "IIIIIIXIII",
+      "weight": -0.7,
+      "numerator": "6866455078125",
+      "denominator": "19073486328125",
+      "ideal": 0.36,
+      "shots": 2048,
+      "plus": 1405,
+      "measured": 0.3720703125,
+      "interval": [
+        0.2863887569838504,
+        0.4577518680161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.012070312500000013,
+      "status": "within-interval",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "X 4",
+      "pauli": "IIIIIXIIII",
+      "weight": -0.7,
+      "numerator": "6866455078125",
+      "denominator": "19073486328125",
+      "ideal": 0.36,
+      "shots": 2048,
+      "plus": 1387,
+      "measured": 0.3544921875,
+      "interval": [
+        0.2688106319838504,
+        0.4401737430161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.005507812499999987,
+      "status": "within-interval",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "X 5",
+      "pauli": "IIIIXIIIII",
+      "weight": -0.7,
+      "numerator": "6866455078125",
+      "denominator": "19073486328125",
+      "ideal": 0.36,
+      "shots": 2048,
+      "plus": 1403,
+      "measured": 0.3701171875,
+      "interval": [
+        0.2844356319838504,
+        0.4557987430161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.010117187500000013,
+      "status": "within-interval",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "X 6",
+      "pauli": "IIIXIIIIII",
+      "weight": -0.7,
+      "numerator": "6866455078125",
+      "denominator": "19073486328125",
+      "ideal": 0.36,
+      "shots": 2048,
+      "plus": 1395,
+      "measured": 0.3623046875,
+      "interval": [
+        0.2766231319838504,
+        0.4479862430161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.0023046875000000133,
+      "status": "within-interval",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "X 7",
+      "pauli": "IIXIIIIIII",
+      "weight": -0.7,
+      "numerator": "6866455078125",
+      "denominator": "19073486328125",
+      "ideal": 0.36,
+      "shots": 2048,
+      "plus": 1397,
+      "measured": 0.3642578125,
+      "interval": [
+        0.2785762569838504,
+        0.4499393680161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.004257812500000013,
+      "status": "within-interval",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "X 8",
+      "pauli": "IXIIIIIIII",
+      "weight": -0.7,
+      "numerator": "6866455078125",
+      "denominator": "19073486328125",
+      "ideal": 0.36,
+      "shots": 2048,
+      "plus": 1411,
+      "measured": 0.3779296875,
+      "interval": [
+        0.2922481319838504,
+        0.4636112430161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.017929687500000013,
+      "status": "within-interval",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "X 9",
+      "pauli": "XIIIIIIIII",
+      "weight": -0.7,
+      "numerator": "11444091796875",
+      "denominator": "19073486328125",
+      "ideal": 0.6,
+      "shots": 2048,
+      "plus": 1632,
+      "measured": 0.59375,
+      "interval": [
+        0.5080684444838505,
+        0.6794315555161495
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.006249999999999978,
+      "status": "within-interval",
+      "groups": [
+        "basis-2"
+      ]
+    },
+    {
+      "id": "Z 0",
+      "pauli": "IIIIIIIIIZ",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1019,
+      "measured": -0.0048828125,
+      "interval": [
+        -0.09056436801614957,
+        0.08079874301614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.0048828125,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "Z 1",
+      "pauli": "IIIIIIIIZI",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1029,
+      "measured": 0.0048828125,
+      "interval": [
+        -0.08079874301614957,
+        0.09056436801614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.0048828125,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "Z 2",
+      "pauli": "IIIIIIIZII",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1014,
+      "measured": -0.009765625,
+      "interval": [
+        -0.09544718051614957,
+        0.07591593051614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.009765625,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "Z 3",
+      "pauli": "IIIIIIZIII",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1004,
+      "measured": -0.01953125,
+      "interval": [
+        -0.10521280551614957,
+        0.06615030551614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.01953125,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "Z 4",
+      "pauli": "IIIIIZIIII",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1022,
+      "measured": -0.001953125,
+      "interval": [
+        -0.08763468051614957,
+        0.08372843051614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.001953125,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "Z 5",
+      "pauli": "IIIIZIIIII",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1022,
+      "measured": -0.001953125,
+      "interval": [
+        -0.08763468051614957,
+        0.08372843051614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.001953125,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "Z 6",
+      "pauli": "IIIZIIIIII",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1023,
+      "measured": -0.0009765625,
+      "interval": [
+        -0.08665811801614957,
+        0.08470499301614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.0009765625,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "Z 7",
+      "pauli": "IIZIIIIIII",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1013,
+      "measured": -0.0107421875,
+      "interval": [
+        -0.09642374301614957,
+        0.07493936801614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.0107421875,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "Z 8",
+      "pauli": "IZIIIIIIII",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1019,
+      "measured": -0.0048828125,
+      "interval": [
+        -0.09056436801614957,
+        0.08079874301614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.0048828125,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "Z 9",
+      "pauli": "ZIIIIIIIII",
+      "numerator": "0",
+      "denominator": "19073486328125",
+      "ideal": 0,
+      "shots": 2048,
+      "plus": 1022,
+      "measured": -0.001953125,
+      "interval": [
+        -0.08763468051614957,
+        0.08372843051614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.001953125,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 0-2",
+      "pauli": "IIIIIIIZIZ",
+      "numerator": "2636718750000",
+      "denominator": "19073486328125",
+      "ideal": 0.13824,
+      "shots": 2048,
+      "plus": 1109,
+      "measured": 0.0830078125,
+      "interval": [
+        -0.002673743016149574,
+        0.1686893680161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.0552321875,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 1-3",
+      "pauli": "IIIIIIZIZI",
+      "numerator": "1582031250000",
+      "denominator": "19073486328125",
+      "ideal": 0.082944,
+      "shots": 2048,
+      "plus": 1153,
+      "measured": 0.1259765625,
+      "interval": [
+        0.040295006983850426,
+        0.2116581180161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.043032562499999996,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 2-4",
+      "pauli": "IIIIIZIZII",
+      "numerator": "1582031250000",
+      "denominator": "19073486328125",
+      "ideal": 0.082944,
+      "shots": 2048,
+      "plus": 1110,
+      "measured": 0.083984375,
+      "interval": [
+        -0.001697180516149574,
+        0.1696659305161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.0010403749999999962,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 3-5",
+      "pauli": "IIIIZIZIII",
+      "numerator": "1582031250000",
+      "denominator": "19073486328125",
+      "ideal": 0.082944,
+      "shots": 2048,
+      "plus": 1078,
+      "measured": 0.052734375,
+      "interval": [
+        -0.032947180516149574,
+        0.1384159305161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.030209625000000004,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 4-6",
+      "pauli": "IIIZIZIIII",
+      "numerator": "1582031250000",
+      "denominator": "19073486328125",
+      "ideal": 0.082944,
+      "shots": 2048,
+      "plus": 1077,
+      "measured": 0.0517578125,
+      "interval": [
+        -0.033923743016149574,
+        0.1374393680161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.031186187500000004,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 5-7",
+      "pauli": "IIZIZIIIII",
+      "numerator": "1582031250000",
+      "denominator": "19073486328125",
+      "ideal": 0.082944,
+      "shots": 2048,
+      "plus": 1091,
+      "measured": 0.0654296875,
+      "interval": [
+        -0.020251868016149574,
+        0.1511112430161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.017514312500000004,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 6-8",
+      "pauli": "IZIZIIIIII",
+      "numerator": "1582031250000",
+      "denominator": "19073486328125",
+      "ideal": 0.082944,
+      "shots": 2048,
+      "plus": 1052,
+      "measured": 0.02734375,
+      "interval": [
+        -0.058337805516149574,
+        0.11302530551614957
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.055600250000000004,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "ZZ 7-9",
+      "pauli": "ZIZIIIIIII",
+      "numerator": "2636718750000",
+      "denominator": "19073486328125",
+      "ideal": 0.13824,
+      "shots": 2048,
+      "plus": 1167,
+      "measured": 0.1396484375,
+      "interval": [
+        0.053966881983850426,
+        0.2253299930161496
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.0014084374999999982,
+      "status": "within-interval",
+      "groups": [
+        "basis-1"
+      ]
+    },
+    {
+      "id": "YY 0-1",
+      "pauli": "IIIIIIIIYY",
+      "numerator": "-11718750000000",
+      "denominator": "19073486328125",
+      "ideal": -0.6144,
+      "shots": 2048,
+      "plus": 714,
+      "measured": -0.302734375,
+      "interval": [
+        -0.3884159305161496,
+        -0.2170528194838504
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.31166562499999995,
+      "status": "discrepancy",
+      "groups": [
+        "basis-3"
+      ]
+    },
+    {
+      "id": "YY 1-2",
+      "pauli": "IIIIIIIYYI",
+      "numerator": "-8789062500000",
+      "denominator": "19073486328125",
+      "ideal": -0.4608,
+      "shots": 2048,
+      "plus": 529,
+      "measured": -0.4833984375,
+      "interval": [
+        -0.5690799930161495,
+        -0.3977168819838504
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.022598437500000013,
+      "status": "within-interval",
+      "groups": [
+        "basis-3"
+      ]
+    },
+    {
+      "id": "YY 2-3",
+      "pauli": "IIIIIIYYII",
+      "numerator": "-8789062500000",
+      "denominator": "19073486328125",
+      "ideal": -0.4608,
+      "shots": 2048,
+      "plus": 552,
+      "measured": -0.4609375,
+      "interval": [
+        -0.5466190555161495,
+        -0.3752559444838504
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.0001375000000000126,
+      "status": "within-interval",
+      "groups": [
+        "basis-3"
+      ]
+    },
+    {
+      "id": "YY 3-4",
+      "pauli": "IIIIIYYIII",
+      "numerator": "-8789062500000",
+      "denominator": "19073486328125",
+      "ideal": -0.4608,
+      "shots": 2048,
+      "plus": 528,
+      "measured": -0.484375,
+      "interval": [
+        -0.5700565555161495,
+        -0.3986934444838504
+      ],
+      "radius": 0.08568155551614957,
+      "delta": -0.023575000000000013,
+      "status": "within-interval",
+      "groups": [
+        "basis-3"
+      ]
+    },
+    {
+      "id": "YY 4-5",
+      "pauli": "IIIIYYIIII",
+      "numerator": "-8789062500000",
+      "denominator": "19073486328125",
+      "ideal": -0.4608,
+      "shots": 2048,
+      "plus": 555,
+      "measured": -0.4580078125,
+      "interval": [
+        -0.5436893680161495,
+        -0.3723262569838504
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.0027921874999999874,
+      "status": "within-interval",
+      "groups": [
+        "basis-3"
+      ]
+    },
+    {
+      "id": "YY 5-6",
+      "pauli": "IIIYYIIIII",
+      "numerator": "-8789062500000",
+      "denominator": "19073486328125",
+      "ideal": -0.4608,
+      "shots": 2048,
+      "plus": 569,
+      "measured": -0.4443359375,
+      "interval": [
+        -0.5300174930161495,
+        -0.3586543819838504
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.016464062499999987,
+      "status": "within-interval",
+      "groups": [
+        "basis-3"
+      ]
+    },
+    {
+      "id": "YY 6-7",
+      "pauli": "IIYYIIIIII",
+      "numerator": "-8789062500000",
+      "denominator": "19073486328125",
+      "ideal": -0.4608,
+      "shots": 2048,
+      "plus": 561,
+      "measured": -0.4521484375,
+      "interval": [
+        -0.5378299930161495,
+        -0.3664668819838504
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.008651562499999987,
+      "status": "within-interval",
+      "groups": [
+        "basis-3"
+      ]
+    },
+    {
+      "id": "YY 7-8",
+      "pauli": "IYYIIIIIII",
+      "numerator": "-8789062500000",
+      "denominator": "19073486328125",
+      "ideal": -0.4608,
+      "shots": 2048,
+      "plus": 592,
+      "measured": -0.421875,
+      "interval": [
+        -0.5075565555161495,
+        -0.3361934444838504
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.03892499999999999,
+      "status": "within-interval",
+      "groups": [
+        "basis-3"
+      ]
+    },
+    {
+      "id": "YY 8-9",
+      "pauli": "YYIIIIIIII",
+      "numerator": "-11718750000000",
+      "denominator": "19073486328125",
+      "ideal": -0.6144,
+      "shots": 2048,
+      "plus": 397,
+      "measured": -0.6123046875,
+      "interval": [
+        -0.6979862430161495,
+        -0.5266231319838505
+      ],
+      "radius": 0.08568155551614957,
+      "delta": 0.002095312499999946,
+      "status": "within-interval",
+      "groups": [
+        "basis-3"
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "qubit": 0,
+      "measured": 5,
+      "flagged": [
+        "ZZ 0-1",
+        "X 0",
+        "YY 0-1"
+      ]
+    },
+    {
+      "qubit": 1,
+      "measured": 7,
+      "flagged": [
+        "ZZ 0-1",
+        "YY 0-1"
+      ]
+    },
+    {
+      "qubit": 2,
+      "measured": 8,
+      "flagged": []
+    },
+    {
+      "qubit": 3,
+      "measured": 8,
+      "flagged": []
+    },
+    {
+      "qubit": 4,
+      "measured": 8,
+      "flagged": []
+    },
+    {
+      "qubit": 5,
+      "measured": 8,
+      "flagged": []
+    },
+    {
+      "qubit": 6,
+      "measured": 8,
+      "flagged": []
+    },
+    {
+      "qubit": 7,
+      "measured": 8,
+      "flagged": []
+    },
+    {
+      "qubit": 8,
+      "measured": 7,
+      "flagged": []
+    },
+    {
+      "qubit": 9,
+      "measured": 5,
+      "flagged": []
+    }
+  ],
+  "suggestions": [
+    {
+      "basis": "XXXXXXXXXX",
+      "terms": [
+        "X 0",
+        "X 1",
+        "X 2",
+        "X 3",
+        "X 4",
+        "X 5",
+        "X 6",
+        "X 7",
+        "X 8",
+        "X 9"
+      ],
+      "missing": 0,
+      "worstRadius": 0.08568155551614957,
+      "additionalShots": 3967
+    },
+    {
+      "basis": "YYYYYYYYYY",
+      "terms": [
+        "YY 0-1",
+        "YY 1-2",
+        "YY 2-3",
+        "YY 3-4",
+        "YY 4-5",
+        "YY 5-6",
+        "YY 6-7",
+        "YY 7-8",
+        "YY 8-9"
+      ],
+      "missing": 0,
+      "worstRadius": 0.08568155551614957,
+      "additionalShots": 3967
+    },
+    {
+      "basis": "ZZZZZZZZZZ",
+      "terms": [
+        "ZZ 0-1",
+        "ZZ 1-2",
+        "ZZ 2-3",
+        "ZZ 3-4",
+        "ZZ 4-5",
+        "ZZ 5-6",
+        "ZZ 6-7",
+        "ZZ 7-8",
+        "ZZ 8-9",
+        "Z 0",
+        "Z 1",
+        "Z 2",
+        "Z 3",
+        "Z 4",
+        "Z 5",
+        "Z 6",
+        "Z 7",
+        "Z 8",
+        "Z 9",
+        "ZZ 0-2",
+        "ZZ 1-3",
+        "ZZ 2-4",
+        "ZZ 3-5",
+        "ZZ 4-6",
+        "ZZ 5-7",
+        "ZZ 6-8",
+        "ZZ 7-9"
+      ],
+      "missing": 0,
+      "worstRadius": 0.08568155551614957,
+      "additionalShots": 3967
+    }
+  ],
+  "summary": {
+    "total": 46,
+    "measured": 46,
+    "flagged": 3
+  }
+}
