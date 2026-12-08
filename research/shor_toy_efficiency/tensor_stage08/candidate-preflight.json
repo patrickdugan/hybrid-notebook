@@ -1,0 +1,71 @@
+{
+  "tested_commit": "d079e052689d29fb68e24fd9d36a05703e10d43c",
+  "workflow_run": 47965831432,
+  "artifact": {
+    "id": 16125832522,
+    "name": "tg-shor08-native-candidate",
+    "bytes": 12166,
+    "sha256": "dcb078d8e5370e4e67fae25ff27cd331401bdaa9c6cf38a16dd9502fbac78741",
+    "expires_at": "2027-03-08T01:49:51Z"
+  },
+  "files": {
+    "analyzer-controls.json": {
+      "bytes": 87,
+      "sha256": "401aadbd12dafd85bded470c5841fec801cfc50464955a21b4d05e29c82d683f"
+    },
+    "job1.qpy": {
+      "bytes": 37460,
+      "sha256": "8fb5e5624a4ac6c8bd8f6425c11664ee7b3479e09238818079445c4078d7196a"
+    },
+    "registry.json": {
+      "bytes": 182813,
+      "sha256": "aa9257e6d3dfa9a9d1d48d5f06ca204dd606b9b51ccd6828f5fba14d08f83209"
+    },
+    "summary.json": {
+      "bytes": 14093,
+      "sha256": "92143c7bd1c88900604b76535a9354da5252bf8255bc453af5cdf676e2d30ea6"
+    },
+    "timing-audit.json": {
+      "bytes": 21102,
+      "sha256": "8677f46bbdab1dfcf6119a4077525ea1eee12877e21eac264ddb611ae7aef0fc"
+    }
+  },
+  "verification": {
+    "download_sha256": true,
+    "zip_crc": true,
+    "member_hashes": 5,
+    "recursive_signatures": 32,
+    "barriers": 48,
+    "delay_instructions": 6,
+    "summary_consistency": true
+  },
+  "cpu_workflows": [
+    {
+      "name": "TG-SHOR-08 native candidate CPU preflight",
+      "id": 47965831432,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "TG-SHOR-08 receipt replay",
+      "id": 47965831318,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 47965831549,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "TG-SHOR-08 matched XY planning",
+      "id": 47965831495,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "hardware_ready": false,
+  "new_execution_authorized": false,
+  "qpu_seconds": 0
+}
