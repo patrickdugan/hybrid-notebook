@@ -10,6 +10,8 @@ The public import excludes private recovery fixtures, unrelated cryptographic ma
 
 [Quantum Experiment Debugger](apps/quantum-debugger/README.md): local circuit reference, measurement planning, hardware-count comparison and HTML reporting. Includes an Ising-model demo and optional Qiskit bridge.
 
+[Spin Materials Lab](apps/spin-lab/README.md): exact finite variational spin-chain sweeps, correlation maps, independent ground-state reference and export to the quantum experiment debugger.
+
 ## Strategy IX archive
 
 Generic certified finite arithmetic, persistent adjoint contraction, and online resource admission.

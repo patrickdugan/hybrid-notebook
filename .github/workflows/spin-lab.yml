@@ -1,0 +1,46 @@
+name: Spin Materials Lab
+on:
+  pull_request:
+    paths:
+      - 'apps/spin-lab/**'
+      - '.github/workflows/spin-lab.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exact grid, reweighting and export
+        run: |
+          node apps/spin-lab/test.js > /tmp/spin-test.json
+          cmp /tmp/spin-test.json apps/spin-lab/example/test-receipt.json
+          node apps/spin-lab/cli.js sweep --out-dir /tmp/spin-demo
+          cmp /tmp/spin-demo/sweep.json apps/spin-lab/example/sweep.json
+          cmp /tmp/spin-demo/report.html apps/spin-lab/example/report.html
+          node apps/spin-lab/cli.js reweight --sweep /tmp/spin-demo/sweep.json --fields 375,875,1375 --out-dir /tmp/spin-demo/reweighted
+          node apps/spin-lab/cli.js export --sweep /tmp/spin-demo/sweep.json --field 1000 --out-dir /tmp/spin-demo/selected
+          node apps/quantum-debugger/cli.js analyze --experiment /tmp/spin-demo/selected/experiment.json --out-dir /tmp/spin-demo/selected/debugger
+          node -e 'const r=require("/tmp/spin-demo/selected/debugger/report.json");if(Math.abs(r.energy.ideal+8.7808)>1e-10)throw Error("export energy mismatch")'
+          node --expose-gc apps/spin-lab/cli.js benchmark --out /tmp/spin-demo/benchmark.json --repetitions 3
+          node -e 'console.log(JSON.stringify(require("/tmp/spin-demo/benchmark.json")))'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Independent Qiskit and sparse ground-state reference
+        run: |
+          python -m pip install qiskit==2.2.3 scipy==1.16.3
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python apps/spin-lab/independent.py --sweep /tmp/spin-demo/sweep.json --out /tmp/spin-demo/ground.json
+          node apps/spin-lab/cli.js report --sweep /tmp/spin-demo/sweep.json --ground /tmp/spin-demo/ground.json --out /tmp/spin-demo/report.html
+          sha256sum /tmp/spin-demo/{ground.json,benchmark.json,report.html}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spin-materials-lab
+          path: /tmp/spin-demo
