@@ -49,3 +49,11 @@ node --expose-gc apps/quantum-debugger/cli.js demo --out-dir /tmp/debugger-demo
 Independent V8 execution passed 25 assertions on analytic asymmetric circuits, invalid inputs, budgets, exact three-engine Ising parity, readout counts and HTML escaping. The committed example uses the auto engine, 10 qubits, 2,048 shots per basis and seed 72123. Hosted CI verifies CLI operation, deterministic replay and independent Qiskit parity. No real hardware result was consumed.
 
 On the example, all 46 exact expectations agree across the three engines. Fresh demand costs 151094 logical units versus 416004 statevector; orbit costs 154602 and has zero retained hits. Three synthetic discrepancies involve q0. The initial completion test incorrectly required the unused state preparation reserve to vanish even if all observables were answered via demand; it now checks the actual completed roster and budget invariant.
+
+## Hosted application result
+
+The [application workflow](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47987979889) and offline regression both passed at executable commit 33d3c7d4f69a77f8ad38917a62d5c51c326bc338. The Node demo and test files replayed byte for byte; Qiskit 2.2.3 independently checked all 46 ideal expectations with maximum absolute error 9.99e-16, exported three measurement circuits and produced 6144 ideal simulated shots. The imported clean control had zero discrepancy flags. The injected readout-error demo had three.
+
+Matched full-reference CPU medians (seven recorded repetitions after three warmups, GC before timing, Intel Xeon Platinum 8370C): state 29.072 ms, fresh 3.169 ms, orbit 7.512 ms. Fresh is 9.17x faster on this single small workload, with substantial timing dispersion. No cache-hit benefit was observed. This is not a comparison against Qiskit's floating-point runtime or a hardware demonstration.
+
+The [hosted benchmark](example/benchmark-hosted.json) and [Qiskit receipt](example/qiskit-parity.json) preserve the original files from the verified [demo artifact](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47987979889/artifacts/16134918134). Artifact ZIP SHA-256: 85243c96aadde9b54005e807621cd37737ade5ecef82b399a243d835f0563d53. The executable files and deterministic fixtures are unchanged by the archive commit.
