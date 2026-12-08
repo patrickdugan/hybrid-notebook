@@ -40,7 +40,7 @@ function dictionary(e,b,c,mode){let rs=[],seen=[],prob=[],P=null,repaired=false;
  if(proposal){let {j,h,T,w}=proposal;let old=rs[1-j].q;rs=[rs[j]];let s=contract(h,e,b,c,true);c.rebuilds++;c.replacements++;rs.push(s);P=T;prob=prob.filter(x=>x!==h);prob.push(old);prob=prob.slice(-history);c.spanHits++;c.repairHits++;repaired=true;a=combine(rs,w,P,b,c);}
  else{a=contract(q,e,b,c).a;if(history){prob.push(q);prob=prob.slice(-history);}}}}}
  c.peakVectors=Math.max(c.peakVectors,rs.length);c.peakProbation=Math.max(c.peakProbation,prob.length);seen.push({q,a});return a;});}
-const gcd=(a,b)=>{while(b){let t=a%b;a=b;b=t}return a;};
+const gcd=(a,b)=>{while(b){let t=a%b;a=b;b=t;}return a;};
 function key(q,c){let g=0;for(const [,x] of q.hn){c.keyVisits++;g=gcd(g,Math.abs(x));}if(!g)return 'zero';g*=Math.sign(q.hn[0][1]);return q.hn.map(([j,x])=>j+':'+x/g).join(',');}
 function wide(d){return d<=16?9*d*d+2*d:3*wide(d/2)+32*d;}
 const Bquote=(d,k)=>(3*k*d+d<=kscore(d)+3*d?9*k*d+d:wide(d)+6*d)+6*d+2*k;
