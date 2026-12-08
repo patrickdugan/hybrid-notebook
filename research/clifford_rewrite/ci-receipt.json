@@ -1,0 +1,46 @@
+{
+  "tested_source_commit": "d40a87e80bfba5a496d2100625ec9ef776b03a57",
+  "workflow_run": 48001409988,
+  "job_id": 147257159850,
+  "workflow_conclusion": "success",
+  "artifact": {
+    "id": 16141052630,
+    "name": "signed-clifford-receipt",
+    "reported_zip_sha256": "sha256:c13246e111e937e048fa67e5937b6c164fadb17b842740bf03fa3b8f64738d34",
+    "bytes": 4102,
+    "expires_at": "2027-03-08T06:20:27Z"
+  },
+  "provenance": "Structured receipt from completed hosted job log; fixture theorem file reconstructed deterministically, to be compared byte-for-byte on replay. ZIP digest is provider metadata, archive bytes not independently downloaded.",
+  "lean_axiom_lines": [
+    "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "'MathCan.Pregeometry.QuantumDiamond.target_pullback' does not depend on any axioms",
+    "'MathCan.Pregeometry.QuantumDiamond.target_pullback_source_identity' does not depend on any axioms",
+    "'SignedClifford.signed_support_bridge' does not depend on any axioms",
+    "'SignedClifford.signed_target_pullback' does not depend on any axioms",
+    "'SignedClifford.cx_signed_matrix' depends on axioms: [propext, Quot.sound]",
+    "'SignedClifford.cx_negative_y_pair' depends on axioms: [propext]",
+    "'SignedClifford.accepted_global_phase' depends on axioms: [propext, Quot.sound]",
+    "'SignedClifford.dropped_z_plus_witness' depends on axioms: [propext, Quot.sound]",
+    "'SignedClifford.unequal_bit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedClifford.flip_invariant_constant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedClifford.commuting_generators_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SignedClifford.cx_signed_matrix_both' depends on axioms: [propext, Quot.sound]",
+    "'SignedClifford.dropped_z_unsigned_image_rejected' depends on axioms: [propext, Quot.sound]",
+    "'SignedClifford.wrong_dropped_z_expectation_rejected' depends on axioms: [propext]"
+  ],
+  "related_workflows": [
+    {
+      "name": "Signed Clifford rewrite certificate",
+      "id": 48001409988,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48001410021,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "additional_qpu_seconds": 0
+}
