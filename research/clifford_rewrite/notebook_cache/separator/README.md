@@ -10,4 +10,8 @@ Arms: fresh journal per arrival, direct-mapped syntactic endpoint records, direc
 
 Work ledger retains original journal visits/traffic and charges block preparation, root setup/reads/writes, each query, pullback words/gate steps and state amplitude loops. Units are illustrative logical operations, not equal instruction cost. Three interleaved full cold-session timings include all cache/setup and evaluation work; independent oracle and equality checks are outside timed section. Single host, small fixed grid, no claim of broad performance superiority. No device access or arithmetic targets.
 
-Run `node study.cjs /tmp/signed-separator` from this directory. Hosted CI uses Node 22. Preserve all negative results.
+Run `node verify_archive.cjs && node study.cjs /tmp/signed-separator --replay` from this directory. Hosted CI uses Node 22. Preserve all negative results.
+
+## Executed result
+
+[RESULTS.md](RESULTS.md), [receipt.json](receipt.json), [timing.json](timing.json), [CI provenance](ci-receipt.json). All 7,488 exact session comparisons and 640 local pullback checks passed. Signed roots and orbit blocks capture distinct forms of reuse; fixed splitting loses in the small-cap ten-wire cone case. This is a retained typed-storage comparison, not a process-memory comparison. Advance demand-aware selection as a research pilot; no default policy change, no hardware use.

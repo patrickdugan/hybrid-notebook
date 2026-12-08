@@ -22,7 +22,9 @@ jobs:
         with:
           node-version: '22'
       - name: Matched retained-storage exact comparison
-        run: node study.cjs "$RUNNER_TEMP/signed-separator"
+        run: |
+          node verify_archive.cjs
+          node study.cjs "$RUNNER_TEMP/signed-separator" --replay
       - uses: actions/upload-artifact@v4
         if: always()
         with:
