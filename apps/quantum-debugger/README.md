@@ -57,3 +57,22 @@ The [application workflow](https://github.com/patrickdugan/hybrid-notebook/actio
 Matched full-reference CPU medians (seven recorded repetitions after three warmups, GC before timing, Intel Xeon Platinum 8370C): state 29.072 ms, fresh 3.169 ms, orbit 7.512 ms. Fresh is 9.17x faster on this single small workload, with substantial timing dispersion. No cache-hit benefit was observed. This is not a comparison against Qiskit's floating-point runtime or a hardware demonstration.
 
 The [hosted benchmark](example/benchmark-hosted.json) and [Qiskit receipt](example/qiskit-parity.json) preserve the original files from the verified [demo artifact](https://github.com/patrickdugan/hybrid-notebook/actions/runs/47987979889/artifacts/16134918134). Artifact ZIP SHA-256: 85243c96aadde9b54005e807621cd37737ade5ecef82b399a243d835f0563d53. The executable files and deterministic fixtures are unchanged by the archive commit.
+
+## Archived hardware analysis
+
+```sh
+node apps/quantum-debugger/hardware.js archived-fez --out-dir fez-review
+```
+
+Open `fez-review/report.html`. The report independently re-scores the original IBM Fez counts from three archived jobs on December 7, 2026 and replays all 51 registered comparisons (24,064 shots, 47 circuits). It preserves each original family's confidence allocation and does not claim combined 95% coverage. Three example specifications and count bundles are exported to demonstrate the generic scored interface. All source files are pinned to 451f4b6971d76f2572f5d5ea3ae72dfcfc6616b5. The analyzer never loads a provider credential or submits a job.
+
+For a new measurement experiment, define a JSON specification with schema `hybrid-debugger-scored-v1`, id, title, referenceSource, alpha, circuits and comparisons. Each circuit has a unique id, prespecified shots, measured bits (1–15) and either a parity score with a binary mask or a complete integer score table indexed by bitstring, divided by its positive integer denominator. Scores must lie in [-1,1]. The counts file has schema `hybrid-debugger-scored-counts-v1`, experimentId, source and counts mapping circuit IDs to raw bitstrings/frequencies. Each comparison has id, weights (a list of unique circuit/weight pairs), an externally supplied reference {lo,hi,kind} and optional deterministic allowance for scoring error. See the exported specifications for concrete examples.
+
+```sh
+node apps/quantum-debugger/hardware.js analyze --spec my-spec.json --counts my-counts.json --out-dir review
+node apps/quantum-debugger/hardware-test.js
+```
+
+The independent bounded-shot contrast radius is sqrt(2 log(2m/alpha) sum(w_i²/N_i)) plus the registered deterministic allowance. This assumes independent circuit batches and draws, and treats supplied reference intervals or historical model predictions as fixed. Repeated weights for one circuit are rejected; combine them before declaring a comparison. No postselection. Counts are matched to the exact declared IDs and sizes, not independently attested to a provider or verified against a circuit binary. The external reference's mathematical validity is the user's responsibility; for the archived character case, exact certified bounds and quantization allowance are imported from its manifest. For phase-depth, the historical model prediction is explicitly distinct from an ideal quantum expectation. None of these arbitrary-angle circuits is represented as an exact rational-angle Pauli-journal circuit.
+
+The 51 historical estimates, halfwidths, reference endpoints and flags match the prior Python analysis within 1e-12 (see the deterministic receipt). There are 15 disagreements across three separately registered families. The repeated full-circuit phase deviation is visible against the shallow control, but the proposed depth-dependent rotation fails its registered criterion. This application reports diagnostic evidence; it does not establish a physical fault mechanism or prove an advantage over a QPU. Zero new QPU seconds.
