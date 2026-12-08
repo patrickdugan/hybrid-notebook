@@ -59,6 +59,6 @@ def main():
         by={(x['width'],x['arm'],x['bind'],x['encoded']):x for x in compiled}
         gate3=all(x['cz']<=by[x['width'],x['arm'],x['bind'],False]['cz'] for x in compiled if x['encoded'])
         gates=[gate1,gate2,gate3]
-    r={'schema':'app-parity-native-v1','scope':'historical offline local topology only; known invariant sector, no device or arbitrary physical leakage equivalence','compiled':compiled,'isolated':isolated,'failures':failures,'matrix_and_probability_checks':checks,'qpy_roundtrips':roundtrips,'maximum_error':maxerr,'gates':gates,'hardware_ready':False}
+    r={'schema':'app-parity-native-v1','qiskit':__version__,'scope':'historical offline local topology only; known invariant sector, no device or arbitrary physical leakage equivalence','compiled':compiled,'isolated':isolated,'failures':failures,'matrix_and_probability_checks':checks,'qpy_roundtrips':roundtrips,'maximum_error':maxerr,'gates':gates,'hardware_ready':False}
     a.out.write_text(json.dumps(r,sort_keys=True,separators=(',',':'),allow_nan=False)+'\n');print(json.dumps({k:v for k,v in r.items() if k not in ('compiled','isolated')},sort_keys=True));assert not failures
 if __name__=='__main__':main()
