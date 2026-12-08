@@ -162,7 +162,13 @@ def verify_runtime(circuits,reg):
     converter=QUANTUM_PROGRAM_PARAMS_CONVERTERS[runtime.Executor._SCHEMA_VERSION]
     params=converter.encoder(program,execution).model_dump(mode="json")
     decoded,opts=converter.decoder(converter.model.model_validate_json(json.dumps(params)))
-    ck(decoded.shots==SHOTS and len(decoded.items)==16 and opts.max_execution_time==5 and opts.execution.scheduler_timing is True,"local Executor options")
+    # max_execution_time is an outer job-envelope cost, not part of the
+    # decoder's Sampler options. Verify it before serializing the wire params.
+    ck(execution.max_execution_time==5,"local execution envelope cap")
+    ck(params["options"]["scheduler_timing"] is True,"serialized scheduler request")
+    ck(decoded.shots==SHOTS and len(decoded.items)==16,"decoded PUB contract")
+    ck(opts.execution.init_qubits is True and opts.execution.rep_delay==.00025,"decoded execution options")
+    ck(opts.execution.scheduler_timing is True,"decoded scheduler timing request")
     for item,c,row in zip(decoded.items,circuits,reg["registry_rows"],strict=True):
         actual=item.circuit
         ck(actual.name==c.name and actual.num_qubits==156 and actual.cregs==c.cregs and actual.global_phase==c.global_phase and actual.data==c.data,"Executor circuit equality")

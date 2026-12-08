@@ -26,6 +26,7 @@ jobs:
         run: |
           python 'research/shor_toy_efficiency/tensor_stage08/build_candidate.py' --out "$RUNNER_TEMP/tg08-candidate"
           python 'research/shor_toy_efficiency/tensor_stage08/schedule_gate.py' "$RUNNER_TEMP/tg08-candidate/registry.json" --selftest
+          python 'research/shor_toy_efficiency/tensor_stage08/analyze_candidate.py' "$RUNNER_TEMP/tg08-candidate/registry.json" --selftest --out "$RUNNER_TEMP/tg08-candidate/analyzer-controls.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
