@@ -53,8 +53,16 @@ ck(len(chunks)==ex["chunks"]==1 and sorted(v["idx_item"] for v in chunks[0]["par
 node=next(x for x in ast.parse((HERE/"check_schedule.py").read_text()).body if isinstance(x,ast.FunctionDef) and x.name=="audit")
 env={"csv":csv,"StringIO":StringIO}
 exec(compile(ast.fix_missing_locations(ast.Module(body=[node],type_ignores=[])),"check_schedule.py","exec"),env)
-ordering=env["audit"](schedule)
-ck(equal(ordering,load(R/"scheduler-ordering.json")) and ordering["ordering_verified_pubs"]==16,"schedule audit")
+# The original auditor returns tuple-valued pulse windows. JSON archives them as
+# arrays. Normalize through JSON before comparing, retaining exact integer ticks.
+ordering=json.loads(json.dumps(env["audit"](schedule),allow_nan=False))
+stored_ordering=load(R/"scheduler-ordering.json")
+ck(equal(ordering,stored_ordering) and ordering["ordering_verified_pubs"]==16,"schedule audit")
+# Negative control: perturb one archived scheduler tick and require rejection.
+tampered=json.loads(json.dumps(stored_ordering))
+first=reg["order"][0]
+tampered["pubs"][first]["spectator_sx_windows_ticks"][0][0]+=1
+ck(not equal(ordering,tampered),"scheduler tick mutation rejected")
 ck(intent["shots_per_pub"]==ex["shots_per_pub"]==reg["shots_per_pub"]==512 and intent["requested_max_execution_time_s"]==ex["requested_limit_seconds"]==9 and intent["reserve_seconds"]==ex["authorized_reserve_seconds"]==64,"authorized contract")
 ck(intent["additional_jobs"]==0 and intent["scheduler_timing_requested"] is True and load(R/"transport.json")=={"posts":1,"status_code":200},"single submission")
 ck(intent["balance_before_seconds"]==ex["remaining_before_seconds"]==73 and intent["balance_at_full_requested_limit"]==64 and bill["actual_billed_qpu_seconds"]==ex["actual_billed_qpu_seconds"]==4 and bill["remaining_account_seconds"]==ex["remaining_after_seconds"]==69,"billing and reserve")
