@@ -86,12 +86,13 @@ def oracle(point,synthesis,table):
     ck(err<P["tolerance"]["oracleMatrix"],"all-column oracle check")
     return c,err
 
-def coherent_round(c,point,ctrl,work,offset,oracles):
+def coherent_round(c,point,ctrl,work,offset,oracles,measure=True):
     c.h(ctrl)
     for j,q in enumerate(ctrl):
         c.compose(oracles[S.mul(2**j,point)],[q]+work,inplace=True)
     c.compose(synth_qft_full(S.BITS,do_swaps=True,inverse=True),ctrl,inplace=True)
-    for j,q in enumerate(ctrl):c.measure(q,offset+j)
+    if measure:
+        for j,q in enumerate(ctrl):c.measure(q,offset+j)
 
 def recycled_round(c,point,work,offset,oracles):
     for l in range(S.BITS):
@@ -105,11 +106,12 @@ def recycled_round(c,point,work,offset,oracles):
 def logical(public,arm,oracles):
     c=QuantumCircuit(P["widths"][arm],2*S.BITS,name=arm)
     if arm=="two_register":
-        # Commuting point translations, disjoint controls. The measurement
-        # placement commutes with the other control register's operations.
+        # Preserve both coherent control registers until the end. Deferred
+        # measurements prevent the transpiler from recycling their sites.
         work=list(range(10,13))
-        coherent_round(c,S.G,list(range(5)),work,0,oracles)
-        coherent_round(c,public,list(range(5,10)),work,5,oracles)
+        coherent_round(c,S.G,list(range(5)),work,0,oracles,measure=False)
+        coherent_round(c,public,list(range(5,10)),work,5,oracles,measure=False)
+        for j in range(10):c.measure(j,j)
     elif arm=="sequential_coherent":
         work=list(range(5,8));ctrl=list(range(5))
         coherent_round(c,S.G,ctrl,work,0,oracles)
