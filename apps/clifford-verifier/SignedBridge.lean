@@ -6,6 +6,9 @@ The generator order is X_0..X_(n-1), Z_0..Z_(n-1).
 All phases refer to pullback U† P U. -/
 namespace HybridClifford
 
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
 inductive Gate where
   | h (q : Nat)
   | s (q : Nat)
@@ -92,21 +95,21 @@ def ipow (k : Nat) : GI :=
   | _ => (0,-1)
 
 abbrev Vec := List GI
-def at (v : Vec) (i : Nat) : GI := v.getD i gzero
+def amp (v : Vec) (i : Nat) : GI := v.getD i gzero
 
 def gateApply (n : Nat) (g : Gate) (v : Vec) : Vec :=
   (List.range (2^n)).map fun i =>
     match g with
     | .h q =>
-      let here := at v i
-      let other := at v (Nat.xor i (2^q))
+      let here := amp v i
+      let other := amp v (Nat.xor i (2^q))
       if i.testBit q then gadd other (gneg here) else gadd here other
-    | .s q => if i.testBit q then gmul (0,1) (at v i) else at v i
-    | .sdg q => if i.testBit q then gmul (0,-1) (at v i) else at v i
-    | .x q => at v (Nat.xor i (2^q))
-    | .z q => if i.testBit q then gneg (at v i) else at v i
-    | .y q => gmul (if i.testBit q then (0,1) else (0,-1)) (at v (Nat.xor i (2^q)))
-    | .cx c t => at v (if i.testBit c then Nat.xor i (2^t) else i)
+    | .s q => if i.testBit q then gmul (0,1) (amp v i) else amp v i
+    | .sdg q => if i.testBit q then gmul (0,-1) (amp v i) else amp v i
+    | .x q => amp v (Nat.xor i (2^q))
+    | .z q => if i.testBit q then gneg (amp v i) else amp v i
+    | .y q => gmul (if i.testBit q then (0,1) else (0,-1)) (amp v (Nat.xor i (2^q)))
+    | .cx c t => amp v (if i.testBit c then Nat.xor i (2^t) else i)
 
 def basis (n j : Nat) : Vec := (List.range (2^n)).map (fun i => if i=j then gone else gzero)
 def state (n : Nat) (gs : List Gate) (j : Nat) : Vec := gs.foldl (fun v g => gateApply n g v) (basis n j)
@@ -120,10 +123,10 @@ def dotParity (n z j : Nat) : Nat :=
 def pauliApply (n : Nat) (p : Pauli) (v : Vec) : Vec :=
   (List.range (2^n)).map fun i =>
     let j := Nat.xor i p.x
-    gmul (ipow (p.k+2*dotParity n p.z j)) (at v j)
+    gmul (ipow (p.k+2*dotParity n p.z j)) (amp v j)
 
 def col (m : List Vec) (j : Nat) : Vec := m.getD j []
-def entry (m : List Vec) (j i : Nat) : GI := at (col m j) i
+def entry (m : List Vec) (j i : Nat) : GI := amp (col m j) i
 
 /-- Independently check P U e_j = U P' e_j on every computational column.
 No unsigned equivalence test is used for certification. -/
