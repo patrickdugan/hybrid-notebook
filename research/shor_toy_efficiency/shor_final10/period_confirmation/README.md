@@ -43,3 +43,7 @@ python confirm.py analyze --counts counts.json --execution execution.json --out 
 ```
 
 The primary result stands as a separate follow-up experiment. Preserve a failed or partial result. Never overwrite the historical registered analysis or claim ledger. Update manuscript and campaign accounting only after actual new execution and review.
+
+## Hosted verification
+
+All five workflows passed at executable commit `c4b8799f45bd8a097b318bd66442545d8aa96b81`, including seven analyzer self-tests, the frozen payload hash gate, and reproduction of every one of the 20,480 CPU planning histograms' aggregate decisions and thresholds within the registered tolerance. [Hosted preflight](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48030379778) · [Power artifact](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48030379778/artifacts/16154680535) · [Verification manifest](ci-verification.json). The downloaded artifact and its JSON member both match their logged SHA-256 digests and the ZIP CRC. The final archive commit changes documentation and the receipt only. No live provider access or QPU execution.

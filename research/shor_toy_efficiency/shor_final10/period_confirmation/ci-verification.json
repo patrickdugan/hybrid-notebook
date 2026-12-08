@@ -1,0 +1,78 @@
+{
+  "schema": "shor-final10-period-confirmation-verification-v1",
+  "executableCommit": "c4b8799f45bd8a097b318bd66442545d8aa96b81",
+  "workflows": [
+    {
+      "name": "SHOR final ten-wire period diagnostic",
+      "id": 48030379589,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "SHOR final ten-wire CPU gate",
+      "id": 48030379551,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Finite order-finding paper evidence audit",
+      "id": 48030379752,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48030379517,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "FINAL10 period confirmation CPU preflight",
+      "id": 48030379778,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "preflightJob": 147353558965,
+  "testsPassed": 7,
+  "simulatedHistograms": 20480,
+  "powerSelectedShots": 4096,
+  "pilotLikeMixturePower": {
+    "passed": 965,
+    "draws": 1024,
+    "mixture": 0.04
+  },
+  "weakMixturePower": {
+    "passed": 328,
+    "draws": 1024,
+    "mixture": 0.02
+  },
+  "expectedPowerBlob": "6c63ececb2e79e5eb02a72227df5dec2d4c50dbb",
+  "artifact": {
+    "id": 16154680535,
+    "zipSha256": "3074c581e07a92e4034e9692681ba7c452c29ee2f3a7a64551db6516ec2d8872",
+    "zipBytes": 813,
+    "zipCrcVerified": true,
+    "member": "final10-confirm-power.json",
+    "memberSha256": "a5816410dd3be007a5d3273c145fcc4e2450a21b3455da8a734539af8d6fe39e",
+    "memberGitBlob": "1f98caff489db62fa717d42ce01e2311c9e7a405",
+    "memberBytes": 4140,
+    "downloadVerified": true
+  },
+  "payload": {
+    "physicalQpySha256": "55b498da42198d2f05e2fce4a171215fa12120b56e4ecf4a0c6e7becff0c0276",
+    "orderShots": 4096,
+    "controlShotsEach": 1024,
+    "totalShots": 6144
+  },
+  "hardware": {
+    "authorized": false,
+    "providerCalls": 0,
+    "qpuSeconds": 0,
+    "lastRecordedBalance": 63,
+    "reserve": 60,
+    "proposedCap": 7,
+    "liveRequired": 67,
+    "liveAdmission": false
+  }
+}
