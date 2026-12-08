@@ -1,0 +1,34 @@
+name: SHOR reviewer permutation comparator
+on:
+  pull_request:
+    paths:
+      - 'paper/finite_order_finding/review_comparator.py'
+      - 'paper/finite_order_finding/COMPARATOR.md'
+      - '.github/workflows/shor-review-comparator.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install qiskit==2.6.2
+      - name: Matched exact permutation comparator
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          python paper/finite_order_finding/review_comparator.py | tee /tmp/review-comparator.json
+          sha256sum /tmp/review-comparator.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shor-review-comparator
+          path: /tmp/review-comparator.json
