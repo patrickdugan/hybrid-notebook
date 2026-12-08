@@ -19,3 +19,11 @@ node paper/strategy9/ix72_hermitian_phase/kernel.js --timing > /tmp/ix72-timing.
 ```
 
 Timing harness compares parent descriptors with both table layouts across n=4,8,15, dense/single-site generators and three demand horizons (8,128,2048 labels per gate), including setup and nine rotating-order repetitions. All checksums must match. Timing is exploratory: same process, no independent host, no full journal. Next gate: demonstrate setup-inclusive speedup, integrate the original-gauge kernel with IX-69 under exact same schedules and charge its setup before publication, then test reserve and full process timing. The table layouts and test grid are experimental choices.
+
+## Local Node 22 timing and replay
+
+The local runtime had no DNS for raw.githubusercontent.com. The kernel was copied into the runtime and checked against Git blob 9838a9c3a821fee18f40b75684a333eb18e7318f; its parent product function was extracted verbatim from the fetched IX-71 journal (only that function is required for this pilot). Native Node 22.16.0 replay produced Git blob 2771cbfd9f2973aab1fbb0f6d87f1ad3b2b46c11, matching the committed receipt. Independent V8 replay used the complete pinned parent module. These are kernel tests, not a full journal replay.
+
+On one AMD EPYC 9V74 host, 486 recorded samples across 18 fixtures (three layouts, nine repetitions) had matching descriptor checksums. The compact and wide layouts each won 15/18 fixtures, including all six 15q fixtures. Dense 15q at 2,048 labels/gate: parent 8.886747 ms, compact 2.283197 ms, wide 2.233793 ms (3.89x/3.98x). At four qubits there are regressions. Timing includes compilation and descriptor generation plus checksum hashing; small-case dispersion and JIT effects are present. The archived timing-ns.json retains every measured duration and setup duration in integer nanoseconds and each fixture checksum. SHA-256 b4281c15c394da84a48c2f8401d1402ace755ea9ec111e7d026c2b3894fd2861.
+
+Decision: advance compact to an integrated matched-schedule pilot, retain wide as ablation. No change to default IX-69. Charge setup, preserve visits/hits and exact values, test interrupted probes and fallback reserve, and measure complete journal wall time and peak process memory. No dedicated hosted CI for IX-72a or hardware acceleration measurement yet. Zero QPU time.
