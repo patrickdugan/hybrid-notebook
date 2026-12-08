@@ -81,9 +81,9 @@ function packedPut(C,i,p,node,m){
  assert(C.entries<=C.cap,"packed capacity");
 }
 
-function leanCache(n,cap,depth,rank="depth",window=1){
+function leanCache(n,cap,depth,rank="depth",window=1,band=null){
  assert(Number.isInteger(n)&&n>=1&&n<=15&&Number.isInteger(cap)&&cap>0&&Number.isInteger(depth)&&depth>0&&["fifo","depth"].includes(rank)&&window>0&&window<=1,"lean options");
- return {n,cap,ways:1,rank,lean:true,admit:"value",slots:null,setupLeft:2*cap,setupWork:0,depth,minDepth:Math.floor(depth*(1-window)),peak:0,entries:0,hits:0,valueHits:0,descHits:0,lookups:0,writes:0,evictions:0,skips:0,rejected:0,filtered:0,scanSlots:0,scoreOps:0,admissionReads:0,admissionWrites:0,lookupReads:0,gateChecks:0,bytes:0};
+ return {n,cap,ways:1,rank,lean:true,admit:"value",slots:null,setupLeft:2*cap,setupWork:0,depth,minDepth:Math.floor(depth*(1-window)),band,layerChecks:0,peak:0,entries:0,hits:0,valueHits:0,descHits:0,lookups:0,writes:0,evictions:0,skips:0,rejected:0,filtered:0,scanSlots:0,scoreOps:0,admissionReads:0,admissionWrites:0,lookupReads:0,gateChecks:0,bytes:0};
 }
 function leanInit(C,m){
  if(C.slots)return true;
@@ -158,11 +158,13 @@ function discover(J,labels,cap,fee,C=null){
  for(let depth=gates.length-1;depth>=0;depth--){
   const table=tables[depth],next=new Set(),layer=[];layers[depth]=layer;
   if(!m.take(0,1))return result();
+  if(C?.band!=null){if(!m.take(0,1))return result();C.layerChecks++}
+  const layerCache=C?.band!=null&&depth!==C.band?null:C;
   for(const p of current){
    if(!m.take(0,2))return result(); // requested key + journal lookup
    let node=table.get(p);
-   if(!node&&C){
-    const hit=get(C,depth,p,m);if(hit===false)return result();
+   if(!node&&layerCache){
+    const hit=get(layerCache,depth,p,m);if(hit===false)return result();
     if(hit){if(J.entries>=J.limit){reason='journal-cap';return result()}if(!m.take(0,4+ +(hit.value!==undefined)))return result();node={...hit};table.set(p,node);J.entries++;J.peakEntries=Math.max(J.peakEntries,J.entries);if(node.value!==undefined){J.valueCount++;J.peakValues=Math.max(J.peakValues,J.valueCount)}}
    }
    if(node?.value!==undefined){valueHits++;continue}
@@ -173,7 +175,7 @@ function discover(J,labels,cap,fee,C=null){
     const g=gates[depth],[r,ph]=product(g.p,p,n),comm=ph%2===0;
     node={left:comm||g.c!==0?p:-1,right:!comm&&g.s!==0?r:-1,kind:comm?0:ph===1?-1:1};
     if(!m.take(0,4))return result(); // three descriptor slots + map insert
-    table.set(p,node);J.entries++;J.peakEntries=Math.max(J.peakEntries,J.entries);put(C,depth,p,node,m)
+    table.set(p,node);J.entries++;J.peakEntries=Math.max(J.peakEntries,J.entries);put(layerCache,depth,p,node,m)
    }
    const children=+(node.left>=0)+ +(node.right>=0);
    if(!m.take(0,1+3*children))return result(); // plan append, child reads, dedup+insert
@@ -192,7 +194,8 @@ function evalQuote(p,fee,C=null){
  // Up to two child lookups (one per real child; leaf computed inline).
  // A separate two slots per requested value for read and ledger publication.
  const extra=C?.lean?6:C?.packed?4*C.ways+5+((C.rank==='tree'||C.rank==='tree-age')?3:0):C?3:0;
- const q=rows+fee*((8+extra)*rows+p.layers.length+2*p.labels.length);
+ const indexed=C?.band!=null?p.layers[C.band].length:rows;
+ const q=rows+fee*(8*rows+extra*indexed+p.layers.length+2*p.labels.length+(C?.band!=null?p.layers.length:0));
  assert(Number.isSafeInteger(q),"journal quote");return q;
 }
 function evaluate(J,p,cap,fee,C=null){
@@ -200,6 +203,8 @@ function evaluate(J,p,cap,fee,C=null){
  const {gates,n,tables,den}=J;assert(evalQuote(p,fee,C)<=cap,"journal admission");
  for(let i=0;i<gates.length;i++){
   const g=gates[i],d=BigInt(g.d),c=BigInt(g.c),s=BigInt(g.s),table=tables[i];
+  if(C?.band!=null){pay(0,1);C.layerChecks++}
+  const layerCache=C?.band!=null&&i!==C.band?null:C;
   for(const k of p.layers[i]){
    const a=table.get(k);assert(a&&a.value===undefined,"plan node invalid");
    const ct=+(a.left>=0)+ +(a.right>=0);pay(1,6+ct);
@@ -212,7 +217,7 @@ function evaluate(J,p,cap,fee,C=null){
     function weight(k){if(k<0||i===0)return 0;const u=tables[i-1].get(k)?.weight;assert(Number.isInteger(u)&&u>=1,'missing tree proxy');return u}
     a.weight=Math.min(SCORE_MAX,1+weight(a.left)+weight(a.right));
    }
-   assert(abs(v)<=den[i],"journal norm");a.value=v;J.valueCount++;J.peakValues=Math.max(J.peakValues,J.valueCount);put(C,i,k,a,m)
+   assert(abs(v)<=den[i],"journal norm");a.value=v;J.valueCount++;J.peakValues=Math.max(J.peakValues,J.valueCount);put(layerCache,i,k,a,m)
   }
   pay(0,1)
  }

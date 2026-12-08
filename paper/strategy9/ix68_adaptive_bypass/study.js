@@ -15,7 +15,10 @@ const arms=[
  {name:"lean-quarter-1024",kind:"lean",capacity:1024,rank:"depth",window:.25},
  {name:"adaptive-depth-1024",kind:"lean",capacity:1024,rank:"depth",window:1,adaptive:true,cooldown:2},
  {name:"adaptive-half-1024",kind:"lean",capacity:1024,rank:"depth",window:.5,adaptive:true,cooldown:2},
- {name:"adaptive-half-1024-fast",kind:"lean",capacity:1024,rank:"depth",window:.5,adaptive:true,cooldown:1}
+ {name:"adaptive-half-1024-fast",kind:"lean",capacity:1024,rank:"depth",window:.5,adaptive:true,cooldown:1},
+ {name:"separator-3-1024",kind:"lean",capacity:1024,rank:"fifo",window:1,bandOffset:3},
+ {name:"separator-6-1024",kind:"lean",capacity:1024,rank:"fifo",window:1,bandOffset:6},
+ {name:"sketch-half-1024",kind:"lean",capacity:1024,rank:"depth",window:.5,sketch:true}
 ];
 function fixture(n,rounds,mode,seed){
  assert(n>=8&&n<=15&&MODES.includes(mode),"fixture");
@@ -39,16 +42,44 @@ function fixture(n,rounds,mode,seed){
 function coldWork(rows,edges,d,k,fee=1){
  return rows*(2+14*fee)+4*fee*edges+fee*(3*d+3*k+1);
 }
+// Exact structural prefix sketch of at most six backward layers. The sketch
+// knows only current labels. Stop before an operation would exceed its cap.
+function sketch(gates,n,labels,history){
+ const cap=4096,limit=256;let work=0,current=new Set(labels),complete=true;
+ const take=x=>{if(work+x>cap){complete=false;return false}work+=x;return true};
+ if(!take(labels.length+1))return {work,complete:false,match:false,keys:null};
+ for(let i=gates.length-1;i>=Math.max(0,gates.length-6);i--){
+  const g=gates[i],next=new Set();
+  for(const p of current){
+   if(!take(2))break;
+   let anti=0;for(let j=0;j<n;j++){const a=(g.p>>>(2*j))&3,b=(p>>>(2*j))&3;if(a&&b&&a!==b)anti^=1}
+   const deps=anti?[...(g.c?[p]:[]),...(g.s?[p^g.p]:[])]:[p];
+   if(!take(2*deps.length))break;
+   for(const q of deps)next.add(q);
+   if(next.size>limit){complete=false;break}
+  }
+  if(!complete)return {work,complete:false,match:false,keys:null};
+  current=next;
+ }
+ let match=false;
+ for(const p of current){
+  for(const h of history){if(!take(1))return {work,complete:false,match:false,keys:null};if(h.has(p))match=true}
+ }
+ // Charge retained-key publication and metadata before storing the sketch.
+ if(!take(current.size+2))return {work,complete:false,match:false,keys:null};
+ return {work,complete:true,match,keys:current};
+}
 function cacheStats(C){
- const names=["hits","valueHits","descHits","lookups","writes","evictions","skips","rejected","filtered","scanSlots","scoreOps","admissionReads","admissionWrites","lookupReads","setupWork","gateChecks"];
+ const names=["hits","valueHits","descHits","lookups","writes","evictions","skips","rejected","filtered","scanSlots","scoreOps","admissionReads","admissionWrites","lookupReads","setupWork","gateChecks","layerChecks"];
  return Object.fromEntries(names.map(k=>[k,C?.[k]??0]));
 }
-function cacheTraffic(C){return ["scoreOps","admissionReads","admissionWrites","lookupReads","setupWork","gateChecks"].reduce((s,k)=>s+(C?.[k]??0),0)}
+function cacheTraffic(C){return ["scoreOps","admissionReads","admissionWrites","lookupReads","setupWork","gateChecks","layerChecks"].reduce((s,k)=>s+(C?.[k]??0),0)}
 function run(I,f,a){
  const fee=1,d=f.gates.length,cap=CAP;
  const J=a.kind==="reuse"?I.init(f.gates,f.n):null;
- const C=a.kind==="object"?I.cache(a.capacity,"value"):a.kind==="packed"?I.packedCache(f.n,a.capacity,a.ways,a.rank):a.kind==="lean"?I.leanCache(f.n,a.capacity,d,a.rank,a.window):null;
- let paid=0,visits=0,traffic=0,peakScratch=0,peakRetained=0,peakPlan=0,controller=0,active=0,bypassed=0,cool=0,streak=0,baseline=null,checks=0,calibrationChecks=0;
+ const C=a.kind==="object"?I.cache(a.capacity,"value"):a.kind==="packed"?I.packedCache(f.n,a.capacity,a.ways,a.rank):a.kind==="lean"?I.leanCache(f.n,a.capacity,d,a.rank,a.window,a.bandOffset==null?null:Math.max(0,d-1-a.bandOffset)):null;
+ let paid=0,visits=0,traffic=0,peakScratch=0,peakRetained=0,peakPlan=0,controller=0,active=0,bypassed=0,cool=0,streak=0,baseline=null,checks=0,calibrationChecks=0,sketchMatches=0,sketchComplete=0,peakSketch=0;
+ const history=[];
  const trace=[],values=[];
  for(let start=0;start<f.labels.length;start+=f.group){
   const labels=f.labels.slice(start,start+f.group),k=labels.length;
@@ -56,6 +87,8 @@ function run(I,f,a){
   // labels and previous measured costs. No oracle or fresh shadow enters it.
   let use=!!C;
   if(a.adaptive){controller+=6;traffic+=6;paid+=6;if(cool>0){use=false;cool--;streak=0}else streak++}
+  let controlCost=a.adaptive?6:0;
+  if(a.sketch){const z=sketch(f.gates,f.n,labels,history);controlCost=z.work;controller+=z.work;traffic+=z.work;paid+=z.work;use=start===0||!z.complete||z.match;sketchComplete+=+z.complete;sketchMatches+=+z.match;if(z.keys){history.push(z.keys);if(history.length>2)history.shift();peakSketch=Math.max(peakSketch,history.reduce((s,h)=>s+h.size,0))}}
   const cache=use?C:null,j=J??I.init(f.gates,f.n),before=cacheStats(C),indexBefore=cacheTraffic(C);
   const p=I.discover(j,labels,cap,fee,cache);assert(p.complete,"fixed discovery cap");
   const q=I.evalQuote(p.plan,fee,cache);assert(p.spent+q<=cap,"fixed batch cap");
@@ -80,10 +113,10 @@ function run(I,f,a){
   active+=+use;bypassed+=+(!!C&&!use);paid+=work;visits+=p.visits+v.visits;traffic+=p.traffic+v.traffic;
   peakScratch=Math.max(peakScratch,j.peakEntries);peakPlan=Math.max(peakPlan,p.peakPlan);peakRetained=Math.max(peakRetained,C?.peak??0);
   values.push(...v.values);
-  trace.push({start,k,active:use,work,rows:p.rows,edges:p.edges,hits,descHits:p.descHits,index,controller:a.adaptive?6:0,baseline,cool,cacheWrites:now.writes-before.writes,evictions:now.evictions-before.evictions,probe:p.spent,eval:v.spent});
+  trace.push({start,k,active:use,work,rows:p.rows,edges:p.edges,hits,descHits:p.descHits,index,controller:controlCost,baseline,cool,cacheWrites:now.writes-before.writes,evictions:now.evictions-before.evictions,probe:p.spent,eval:v.spent});
  }
  assert(paid===visits+traffic&&values.length===f.labels.length,"session ledger");
- return {values,paid,visits,traffic,peakScratch,peakPlan,peakRetained,retainedBytes:C?.bytes??0,controller,active,bypassed,checks,calibrationChecks,cache:cacheStats(C),indexTraffic:cacheTraffic(C),trace};
+ return {values,paid,visits,traffic,peakScratch,peakPlan,peakRetained,retainedBytes:C?.bytes??0,controller,active,bypassed,checks,calibrationChecks,sketchMatches,sketchComplete,peakSketch,cache:cacheStats(C),indexTraffic:cacheTraffic(C),trace};
 }
 function compare(E,B,I,f,selected=arms){
  const reference=B.state(E,f.gates,f.n,f.labels,B.stateQuote(f.gates,f.n,f.labels.length),1),results=[];
@@ -102,26 +135,27 @@ function aggregate(rows,groups){
   const sub=rows.filter(x=>x.mode===mode);
   return arms.filter(a=>sub[0]?.results.some(x=>x.name===a.name)).map(a=>{
    const r=sub.map(x=>x.results.find(y=>y.name===a.name)),sum=k=>r.reduce((s,x)=>s+x[k],0),cache=k=>r.reduce((s,x)=>s+x.cache[k],0);
-   return {mode,name:a.name,runs:r.length,work:sum("paid"),netSaving:sum("netSaving"),avoidedRows:sum("avoidedRows"),indexTraffic:sum("indexTraffic"),controller:sum("controller"),active:sum("active"),bypassed:sum("bypassed"),hits:cache("hits"),evictions:cache("evictions"),peakScratch:Math.max(...r.map(x=>x.peakScratch)),peakRetained:Math.max(...r.map(x=>x.peakRetained)),retainedBytes:Math.max(...r.map(x=>x.retainedBytes))};
+   return {mode,name:a.name,runs:r.length,work:sum("paid"),netSaving:sum("netSaving"),avoidedRows:sum("avoidedRows"),indexTraffic:sum("indexTraffic"),controller:sum("controller"),active:sum("active"),bypassed:sum("bypassed"),hits:cache("hits"),evictions:cache("evictions"),sketchMatches:sum("sketchMatches"),sketchComplete:sum("sketchComplete"),peakSketch:Math.max(...r.map(x=>x.peakSketch)),peakScratch:Math.max(...r.map(x=>x.peakScratch)),peakRetained:Math.max(...r.map(x=>x.peakRetained)),retainedBytes:Math.max(...r.map(x=>x.retainedBytes))};
   });
  });
 }
+function compact(results){return results.map(x=>({...x,trace:x.trace.map(t=>[t.start,+t.active,t.work,t.coldWork,t.avoidedRows,t.netSaving,t.hits,t.index,t.controller,t.cool])}))}
 function study(E,B,I,seed,dims){
  const rows=[];let exact=0,checks=0,calibrationChecks=0;
  for(const n of dims)for(const rounds of [1,2,3])for(const mode of MODES){
   const f=fixture(n,rounds,mode,seed),results=compare(E,B,I,f);
   exact+=f.labels.length*results.length;checks+=results.reduce((s,x)=>s+x.checks,0);calibrationChecks+=results.reduce((s,x)=>s+x.calibrationChecks,0);
-  rows.push({n,rounds,mode,seed,cosets:f.cosets,results});
+  rows.push({n,rounds,mode,seed,cosets:f.cosets,results:compact(results)});
  }
  return {schema:"ix68-fixed-v1",seed,dims,exact,checks,calibrationChecks,aggregates:aggregate(rows,MODES),rows};
 }
 function generated(E,B,I,P,S,roots){
  const rows=[];let exact=0,checks=0,calibrationChecks=0;
- const selected=arms.filter(a=>["fresh","reuse","object-1024","object-4096","packed-depth-256","packed-direct-1024","lean-depth-1024","lean-half-1024","adaptive-depth-1024","adaptive-half-1024"].includes(a.name));
+ const selected=arms.filter(a=>["fresh","reuse","object-1024","object-4096","packed-depth-256","packed-direct-1024","lean-depth-1024","lean-half-1024","adaptive-depth-1024","adaptive-half-1024","separator-6-1024","sketch-half-1024"].includes(a.name));
  for(const n of [8,10])for(const root of roots){
   const f={n,gates:P.circuit(root,n).gates,labels:S.labels(P,n),group:GROUP},results=compare(E,B,I,f,selected);
   exact+=f.labels.length*results.length;checks+=results.reduce((s,x)=>s+x.checks,0);calibrationChecks+=results.reduce((s,x)=>s+x.calibrationChecks,0);
-  rows.push({n,root,mode:"generated",results});
+  rows.push({n,root,mode:"generated",results:compact(results)});
  }
  return {schema:"ix68-generated-v1",roots,exact,checks,calibrationChecks,aggregates:aggregate(rows,["generated"]),rows};
 }
@@ -139,7 +173,7 @@ function audit(E,B,I){
  assert(results.every(x=>x.trace.length===ARRIVALS),"fixed schedule");
  return {schema:"ix68-audit-v1",exact:f.labels.length*results.length,rankChecks:8,results:results.map(x=>({name:x.name,paid:x.paid,active:x.active,bypassed:x.bypassed,bytes:x.retainedBytes}))};
 }
-module.exports={fixture,arms,run,compare,study,generated,audit,coldWork};
+module.exports={fixture,arms,run,compare,study,generated,audit,coldWork,sketch};
 if(require.main===module){
  const E=require("../ix63_demand_tensor/engine"),B=require("../ix64_structure_selector/batch"),I=require("./journal"),arg=process.argv[2];
  const v=arg==="audit"?audit(E,B,I):arg==="generated-matched"||arg==="generated-fresh"?generated(E,B,I,require("../ix56_quantum_observable_notebook/quantum"),require("../ix63_demand_tensor/scale"),arg==="generated-matched"?[72,73,74]:[84,85,86]):arg==="fresh"?study(E,B,I,2,[10,15]):study(E,B,I,0,[8,12]);console.log(JSON.stringify(v));
