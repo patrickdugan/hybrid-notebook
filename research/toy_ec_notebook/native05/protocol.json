@@ -1,0 +1,239 @@
+{
+  "schema": "toy-ec-native05-v1",
+  "scope": "Fixed seven-point synthetic group only; matched logical-width comparison and independent replication. No external keys, curves or ciphertexts.",
+  "parent": {
+    "commit": "35393e0b9618022fc1e19d17e68ca2170f40cecf",
+    "native04Archive": "../native04/live_fez_gate/native04-original.zip",
+    "archiveSHA256": "c109ae2cae7d68db35aaab5eb41e2246ffda4fa91c6e951926dfb9c584d4f19a",
+    "native04AnalysisBlob": "7fa00e82606ddeed55933090b78f790f30936c75",
+    "historicalProperties": "research/toy_ec_notebook/native04/hardware_execution/fez-backend-properties.json.gz",
+    "historicalPropertiesBlob": "cbd89a45f26ec7238e9347df84123da08884009e"
+  },
+  "qiskit": "2.6.2",
+  "numpy": "2.3.5",
+  "runtime": "0.52.0",
+  "bitsPerEstimate": 4,
+  "classicalBits": 10,
+  "unusedBits": [
+    4,
+    9
+  ],
+  "scalars": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "widths": {
+    "retained4": 4,
+    "reset4": 4,
+    "sequential7": 7,
+    "coherent11": 11
+  },
+  "graphs": {
+    "4": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "7": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "11": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        10
+      ]
+    ]
+  },
+  "initialWorkSites": [
+    1,
+    2,
+    3
+  ],
+  "firstControlSites": [
+    0,
+    4,
+    5,
+    6
+  ],
+  "secondCoherentControlSites": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "seeds": [
+    431220,
+    431221,
+    431222
+  ],
+  "synthesis": [
+    "dense_controlled",
+    "reversible_weighted",
+    "graph_priced_polarity"
+  ],
+  "selection": "For each fixed wider case and width, min CZ then conservative depth then seed then policy. All trial distributions must pass. Frozen 4-wire arms copied from NATIVE04, renamed only.",
+  "shotsPerPub": 1024,
+  "window1": [
+    "control_copy_zero",
+    "control_7_zero",
+    "control_11_zero",
+    "toy1_retained4",
+    "toy1_reset4",
+    "toy1_sequential7",
+    "toy1_coherent11",
+    "toy2_reset4",
+    "toy2_sequential7",
+    "toy2_coherent11",
+    "toy2_retained4",
+    "toy3_sequential7",
+    "toy3_coherent11",
+    "toy3_retained4",
+    "toy3_reset4",
+    "toy4_coherent11",
+    "toy4_retained4",
+    "toy4_reset4",
+    "toy4_sequential7",
+    "toy5_retained4",
+    "toy5_reset4",
+    "toy5_sequential7",
+    "toy5_coherent11",
+    "toy6_reset4",
+    "toy6_sequential7",
+    "toy6_coherent11",
+    "toy6_retained4",
+    "control_11_one",
+    "control_7_one",
+    "control_copy_one"
+  ],
+  "window2": [
+    "control_copy_one",
+    "control_7_one",
+    "control_11_one",
+    "toy6_retained4",
+    "toy6_coherent11",
+    "toy6_sequential7",
+    "toy6_reset4",
+    "toy5_coherent11",
+    "toy5_sequential7",
+    "toy5_reset4",
+    "toy5_retained4",
+    "toy4_sequential7",
+    "toy4_reset4",
+    "toy4_retained4",
+    "toy4_coherent11",
+    "toy3_reset4",
+    "toy3_retained4",
+    "toy3_coherent11",
+    "toy3_sequential7",
+    "toy2_retained4",
+    "toy2_coherent11",
+    "toy2_sequential7",
+    "toy2_reset4",
+    "toy1_coherent11",
+    "toy1_sequential7",
+    "toy1_reset4",
+    "toy1_retained4",
+    "control_11_zero",
+    "control_7_zero",
+    "control_copy_zero"
+  ],
+  "shotsPerWindow": 30720,
+  "maxWindows": 2,
+  "primary": {
+    "familySize": 4,
+    "alpha": 0.05,
+    "estimands": [
+      "retained4-minus-reset4",
+      "retained4-minus-uniform",
+      "retained4-minus-sequential7",
+      "retained4-minus-coherent11"
+    ],
+    "decision": "Independent replication if both retained4 reference lower endpoints >0, with all feedback/readout controls >=0.8. Width superiority only when relevant lower endpoint >0; equivalence unestablished without explicit margin. No practical effect floor imposed, all point estimates and intervals reported. Two new windows pooled; incomplete campaign descriptive only."
+  },
+  "hardware": {
+    "backend": "ibm_fez",
+    "lastRecordedBalance": 53,
+    "capEachSeconds": 25,
+    "contingencySeconds": 3,
+    "totalMaximumSeconds": 50,
+    "requiredInitialBalance": 53,
+    "requiredBeforeSecond": 28,
+    "authorizationRequired": true,
+    "providerBoundEstablished": false,
+    "noExtraJobs": true
+  },
+  "hardwareReady": false,
+  "qpuSeconds": 0
+}
