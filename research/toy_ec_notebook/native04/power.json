@@ -1,0 +1,112 @@
+{
+  "schema": "toy-ec-native04-power-v1",
+  "rows": [
+    {
+      "model": "optimistic",
+      "shotsPerPub": 256,
+      "totalShots": 3584,
+      "minRetainedCount": 304,
+      "minDifferenceCount": 159,
+      "conditionalPower": 0.9999999999999993
+    },
+    {
+      "model": "optimistic",
+      "shotsPerPub": 512,
+      "totalShots": 7168,
+      "minRetainedCount": 574,
+      "minDifferenceCount": 270,
+      "conditionalPower": 0.9999999999999993
+    },
+    {
+      "model": "optimistic",
+      "shotsPerPub": 768,
+      "totalShots": 10752,
+      "minRetainedCount": 838,
+      "minDifferenceCount": 373,
+      "conditionalPower": 1.0
+    },
+    {
+      "model": "optimistic",
+      "shotsPerPub": 1024,
+      "totalShots": 14336,
+      "minRetainedCount": 1100,
+      "minDifferenceCount": 472,
+      "conditionalPower": 0.9999999999999998
+    },
+    {
+      "model": "archived_median",
+      "shotsPerPub": 256,
+      "totalShots": 3584,
+      "minRetainedCount": 304,
+      "minDifferenceCount": 159,
+      "conditionalPower": 0.9366808781388438
+    },
+    {
+      "model": "archived_median",
+      "shotsPerPub": 512,
+      "totalShots": 7168,
+      "minRetainedCount": 574,
+      "minDifferenceCount": 270,
+      "conditionalPower": 0.9999274040480822
+    },
+    {
+      "model": "archived_median",
+      "shotsPerPub": 768,
+      "totalShots": 10752,
+      "minRetainedCount": 838,
+      "minDifferenceCount": 373,
+      "conditionalPower": 0.9999999855564997
+    },
+    {
+      "model": "archived_median",
+      "shotsPerPub": 1024,
+      "totalShots": 14336,
+      "minRetainedCount": 1100,
+      "minDifferenceCount": 472,
+      "conditionalPower": 0.9999999999988981
+    },
+    {
+      "model": "archived_plus_wait",
+      "shotsPerPub": 256,
+      "totalShots": 3584,
+      "minRetainedCount": 304,
+      "minDifferenceCount": 159,
+      "conditionalPower": 0.1674806422505186
+    },
+    {
+      "model": "archived_plus_wait",
+      "shotsPerPub": 512,
+      "totalShots": 7168,
+      "minRetainedCount": 574,
+      "minDifferenceCount": 270,
+      "conditionalPower": 0.6422787681152673
+    },
+    {
+      "model": "archived_plus_wait",
+      "shotsPerPub": 768,
+      "totalShots": 10752,
+      "minRetainedCount": 838,
+      "minDifferenceCount": 373,
+      "conditionalPower": 0.9161490117771134
+    },
+    {
+      "model": "archived_plus_wait",
+      "shotsPerPub": 1024,
+      "totalShots": 14336,
+      "minRetainedCount": 1100,
+      "minDifferenceCount": 472,
+      "conditionalPower": 0.9871674288251647
+    }
+  ],
+  "selected": {
+    "model": "archived_plus_wait",
+    "shotsPerPub": 768,
+    "totalShots": 10752,
+    "minRetainedCount": 838,
+    "minDifferenceCount": 373,
+    "conditionalPower": 0.9161490117771134
+  },
+  "uniformMean": 0.11002604166666667,
+  "conditionalOnControls": true,
+  "qpuSeconds": 0
+}
