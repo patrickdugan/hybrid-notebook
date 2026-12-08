@@ -8,4 +8,8 @@ Use U=(a I-i b P)/d, exact a²+b²=d², as the generic base model. The recurrenc
 
 Compare six arms: fresh recursion, endpoint syntax cache, certified endpoint cache, positive signed-pullback cache, the latter with recursive base memoization, and independently prepared exact statevector plus positive pulled root records. For the pulled arms the returned sign is applied on retrieval, so distinct circuits can safely share a root value even when their full Clifford action differs. State preparation, all requested operations and cache overhead are within each timing; oracle and checks outside. Proof book setup is measured separately, and charged in the certified end-to-end figure. Three interleaved repetitions, one hosted CPU process. Root capacity applies only to the endpoint/pulled table; memo and state stores are separately counted or noted, not equal-byte baselines. No unmeasured speed or memory claim.
 
-Run `python study.py --out /tmp/contextual-cache` from this folder, with Python 3.12 and Lean 4.35.0.
+Run `python verify_archive.py && python study.py --out /tmp/contextual-cache --replay` from this folder, with Python 3.12 and Lean 4.35.0.
+
+## Executed result
+
+[RESULTS.md](RESULTS.md) records the exact and negative timing outcomes. Six local aliases and one distinguishing pair passed Lean; 10,080 exact trace comparisons and 1,024 additional directional-wire comparisons passed. The local proof book cost 4.923 s. A prepared-state control wins all seven traces, and ordinary signed-pullback keys require fewer root calls than endpoint aliases. Preserve the certificate as an opt-in correctness interface. The original five artifact members, hashes, raw timing samples and source pins are archived here. No production journal or hardware change.
