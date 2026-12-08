@@ -138,9 +138,9 @@ function blockCache(n,capacity,d,layout,offset){
 }
 function bindPhase(C,gates,n){
  if(!C?.phaseMode)return;
+ if(C.phaseGates){assert(C.phaseGates===gates&&C.n===n,"phase circuit identity");return}
  assert(C.n===n&&C.depth===gates.length&&Object.isFrozen(gates)&&gates.every(Object.isFrozen),"phase circuit domain");
- if(C.phaseGates)assert(C.phaseGates===gates,"phase circuit identity");
- else C.phaseGates=gates;
+ C.phaseGates=gates;
 }
 function phaseQuote(C){
  if(!C.phaseMode)return 0;

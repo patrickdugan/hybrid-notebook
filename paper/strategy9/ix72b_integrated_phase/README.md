@@ -20,3 +20,9 @@ cmp /tmp/ix72b.json "$p/receipt.json"
 ```
 
 The setup cost model, capacities and grid are experimental choices. Physical timing, process memory and accelerator performance are not measured by the deterministic receipt. Zero QPU seconds.
+
+## Physical benchmark protocol
+
+The final source checks frozen gate records only on initial circuit binding; subsequent checks compare the same gate-array identity. A dedicated hosted Node 22 job replays both IX-72 receipts and runs 528 full-journal timing samples (12 fixed cases, four arms, 11 interleaved repetitions, three warm-ups per arm). Garbage collection occurs before the timer. Statevector reference computation and exact value/ledger checks are outside the timer. Each sample's work, visits, typed bytes and hits must match the fixed receipt. Four cases also run each arm in a fresh Node subprocess with a checked output hash and before/after RSS, heap, arrayBuffers and whole-process maximum RSS; the high-water mark includes process startup and fixture/module construction. It is not an allocation-level scratch peak.
+
+Run `node --expose-gc paper/strategy9/ix72b_integrated_phase/timing.js > /tmp/ix72b-timing.json`. The exploratory performance gate is at least a 20% reduction in setup-inclusive median elapsed time relative to IX-69 on **both** 15q paired and common round-2 cases. Timing gate is reported, not enforced as a CI failure. Generated/disjoint results and memory are diagnostics. No physical speed claim before verified timing; no TPU/GPU or QPU run.

@@ -296,3 +296,32 @@ jobs:
         with:
           name: ix71-hosted-timing
           path: /tmp/ix71-timing.json
+
+  ix72b:
+    name: IX-72b original-gauge integrated kernel
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay IX-72a and IX-72b deterministic receipts
+        run: |
+          p=paper/strategy9/ix72_hermitian_phase
+          node "$p/kernel.js" > /tmp/ix72a.json
+          cmp /tmp/ix72a.json "$p/receipt.json"
+          p=paper/strategy9/ix72b_integrated_phase
+          node "$p/study.js" > /tmp/ix72b.json
+          cmp /tmp/ix72b.json "$p/receipt.json"
+      - name: Integrated CPU timing and isolated process memory
+        run: |
+          node --expose-gc paper/strategy9/ix72b_integrated_phase/timing.js > /tmp/ix72b-timing.json
+          node -e 'const j=require("/tmp/ix72b-timing.json"); console.log(j.cpu,j.node); for(const r of j.rows)console.log(r.id,r.name,r.median); console.log(JSON.stringify(j.gates)); for(const m of j.memory)console.log(m.id,m.name,m.before.maxRssKiB,m.after.maxRssKiB)'
+          sha256sum /tmp/ix72b-timing.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ix72b-hosted-timing
+          path: /tmp/ix72b-timing.json
