@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-08",
-  "scope": "Targeted related-work review of bibliographic records, abstracts and official release summaries; not systematic review or independent proof verification.",
+  "scope": "Targeted metadata and source-scope review; all six OpenAI README hashes verified, six historical additions checked, not a systematic full-text review.",
   "openai_math_snapshot": "231fff3d84657fd4e36282e32c099d048bbe6b68",
   "references": [
     {
@@ -32,6 +32,18 @@
     },
     {
       "number": 3,
+      "key": "beauregard2003",
+      "author": "Beauregard, Stéphane",
+      "title": "Circuit for Shor's algorithm using 2n+3 qubits",
+      "year": 2003,
+      "type": "article",
+      "venue": "Quantum Information and Computation 3(2), 175–185",
+      "url": "https://arxiv.org/abs/quant-ph/0205095",
+      "status": "Publisher paper and arXiv abstract verified",
+      "relation": "General register economy and explicit arithmetic; not a special-case circuit."
+    },
+    {
+      "number": 4,
       "key": "shor1997",
       "author": "Shor, Peter W.",
       "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer",
@@ -44,7 +56,33 @@
       "relation": "Original algorithmic setting; our small prime-modulus fixture is a narrower order-finding test."
     },
     {
-      "number": 4,
+      "number": 5,
+      "key": "vandersypen2001",
+      "author": "Vandersypen, Lieven M. K. and Steffen, Matthias and Breyta, Gregory and Yannoni, Costantino S. and Sherwood, Mark H. and Chuang, Isaac L.",
+      "title": "Experimental realization of Shor's quantum factoring algorithm using nuclear magnetic resonance",
+      "year": 2001,
+      "type": "article",
+      "venue": "Nature 414, 883–887",
+      "doi": "10.1038/414883a",
+      "url": "https://doi.org/10.1038/414883a",
+      "status": "Publisher metadata and PubMed abstract verified",
+      "relation": "Early NMR implementation for N=15."
+    },
+    {
+      "number": 6,
+      "key": "martinlopez2012",
+      "author": "Martín-López, Enrique and Laing, Anthony and Lawson, Thomas and Alvarez, Roberto and Zhou, Xiao-Qi and O'Brien, Jeremy L.",
+      "title": "Experimental realization of Shor's quantum factoring algorithm using qubit recycling",
+      "year": 2012,
+      "type": "article",
+      "venue": "Nature Photonics 6, 773–776",
+      "doi": "10.1038/nphoton.2012.259",
+      "url": "https://doi.org/10.1038/nphoton.2012.259",
+      "status": "Publisher metadata and abstract verified",
+      "relation": "Prior photonic recycling demonstration."
+    },
+    {
+      "number": 7,
       "key": "monz2016",
       "author": "Monz, Thomas and others",
       "title": "Realization of a scalable Shor algorithm",
@@ -57,7 +95,33 @@
       "relation": "Historical experimental comparison."
     },
     {
-      "number": 5,
+      "number": 8,
+      "key": "amico2019",
+      "author": "Amico, Mirko and Saleem, Zain H. and Kumph, Muir",
+      "title": "Experimental study of Shor's factoring algorithm using the IBM Q Experience",
+      "year": 2019,
+      "type": "article",
+      "venue": "Physical Review A 100, 012305",
+      "doi": "10.1103/PhysRevA.100.012305",
+      "url": "https://doi.org/10.1103/PhysRevA.100.012305",
+      "status": "Publisher metadata and abstract verified",
+      "relation": "Prior period inference via distribution overlap; semiclassical compiled circuits."
+    },
+    {
+      "number": 9,
+      "key": "skosana2021",
+      "author": "Skosana, Unathi and Tame, Mark",
+      "title": "Demonstration of Shor’s factoring algorithm for N = 21 on IBM quantum processors",
+      "year": 2021,
+      "type": "article",
+      "venue": "Scientific Reports 11, 16599",
+      "doi": "10.1038/s41598-021-95973-w",
+      "url": "https://doi.org/10.1038/s41598-021-95973-w",
+      "status": "Publisher metadata and abstract verified; publisher lists corrections",
+      "relation": "Compiled IBM N=21 proof of concept."
+    },
+    {
+      "number": 10,
       "key": "openai2026geometry",
       "author": "{OpenAI}",
       "title": "Euclidean geometry in the asymptotic spectrum of tensors",
@@ -68,102 +132,34 @@
       "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
       "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md",
       "readme_git_blob": "be4db1541e858fefe0545a95d303a6dbf0e10ec0",
-      "status": "Author-issued preprint; official repository summary checked, proof not independently audited",
-      "relation": "Principal inspiration: placed tensor indices and mean-width prices. Algebraic price is distinct from hardware duration and physical cost."
-    },
-    {
-      "number": 6,
-      "key": "hashim2025",
-      "author": "Hashim, Akel and Yuan, Ming and Gokhale, Pranav and Chen, Larry and Juenger, Christian and Fruitwala, Neelay and Xu, Yilun and Huang, Gang and Nowrouzi, Kasra and Jiang, Liang and Siddiqi, Irfan",
-      "title": "Efficient generation of multi-partite entanglement between non-local superconducting qubits using classical feedback",
-      "year": 2025,
-      "type": "article",
-      "venue": "APL Quantum 2, 046108",
-      "doi": "10.1063/5.0291637",
-      "url": "https://doi.org/10.1063/5.0291637",
-      "status": "Published reference; metadata/abstract reviewed where newly added",
-      "relation": "Appendix E provides spectator-dephasing context for TG07/08.",
-      "date": "2025-11-10"
-    },
-    {
-      "number": 7,
-      "key": "gao2021",
-      "author": "Gao, Yvonne Y. and Rol, M. Adriaan and Touzard, Steven and Wang, Chen",
-      "title": "Practical Guide for Building Superconducting Quantum Devices",
-      "year": 2021,
-      "type": "article",
-      "venue": "PRX Quantum 2, 040202",
-      "doi": "10.1103/PRXQuantum.2.040202",
-      "url": "https://doi.org/10.1103/PRXQuantum.2.040202",
-      "status": "Published reference; metadata/abstract reviewed where newly added",
-      "relation": "Standard Ramsey and device characterization context."
-    },
-    {
-      "number": 8,
-      "key": "hoeffding1963",
-      "author": "Hoeffding, Wassily",
-      "title": "Probability Inequalities for Sums of Bounded Random Variables",
-      "year": 1963,
-      "type": "article",
-      "venue": "Journal of the American Statistical Association 58, 13–30",
-      "doi": "10.1080/01621459.1963.10500830",
-      "url": "https://doi.org/10.1080/01621459.1963.10500830",
-      "status": "Existing manuscript reference retained",
-      "relation": "Frozen independent bounded-shot interval calculations."
-    },
-    {
-      "number": 9,
-      "key": "ibmTiming",
-      "author": "{IBM Quantum}",
-      "title": "Visualize circuit timing",
-      "year": 2026,
-      "type": "misc",
-      "venue": "IBM Quantum documentation",
-      "url": "https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute/qiskit-runtime-circuit-timing",
-      "status": "Living documentation; accessed 2026-12-08",
-      "relation": "Returned scheduler traces and their distinction from billed time."
-    },
-    {
-      "number": 10,
-      "key": "ibmUsage",
-      "author": "{IBM Quantum}",
-      "title": "Workload usage",
-      "year": 2026,
-      "type": "misc",
-      "venue": "IBM Quantum documentation",
-      "url": "https://qiskit.qotlabs.org/docs/guides/estimate-job-run-time",
-      "status": "Living documentation mirror; accessed 2026-12-08",
-      "relation": "Job-level usage and approximate overhead accounting."
+      "status": "Institutional author and release citation confirmed from pinned README; proof audit not performed.",
+      "relation": "Principal inspiration: placed tensor indices and mean-width prices. Algebraic price is distinct from hardware duration and physical cost.",
+      "release_id": "OAI:Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026"
     },
     {
       "number": 11,
-      "key": "openai2026fourier",
-      "author": "{OpenAI}",
-      "title": "The logarithmic exponent of finite Fourier transforms",
+      "key": "strategyix66",
+      "author": "{Hybrid Notebook project}",
+      "title": "IX-66: overlap-aware exact prefix caching (research archive)",
       "year": 2026,
-      "date": "2026-11-24",
       "type": "misc",
-      "venue": "OpenAI Math Release preprint",
-      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf",
-      "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/README.md",
-      "readme_git_blob": "54e20057ce2bff8bc652bd8508d68cbcdfce458b",
-      "status": "Author-issued preprint; official repository summary checked, proof not independently audited",
-      "relation": "TG01 finite Fourier interfaces, TG02 distribution checks; classical binary linear-gate model, distinct from QFT depth."
+      "venue": "Commit-pinned companion research",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/tree/2f5cb4af389336beb7b23f23c90f3be3256220bc/paper/strategy9/ix66_overlap_cache",
+      "status": "Pinned README and hosted timing table checked",
+      "relation": "Fresh versus retained discovery ablation, separate CPU workload."
     },
     {
       "number": 12,
-      "key": "openai2026matmul",
-      "author": "{OpenAI}",
-      "title": "The matrix multiplication exponent is nine fourths",
-      "year": 2026,
-      "date": "2026-11-24",
-      "type": "misc",
-      "venue": "OpenAI Math Release preprint",
-      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-      "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md",
-      "readme_git_blob": "c9b902564933531951aac69de94d638f92a723f7",
-      "status": "Author-issued preprint; official repository summary checked, proof not independently audited",
-      "relation": "Algebraic complexity context for contraction and batched score computations. The claimed exponent is not a throughput prediction."
+      "key": "strassen1988",
+      "author": "Strassen, Volker",
+      "title": "The asymptotic spectrum of tensors",
+      "year": 1988,
+      "type": "article",
+      "venue": "Journal für die reine und angewandte Mathematik 384, 102–152",
+      "doi": "10.1515/crll.1988.384.102",
+      "url": "https://doi.org/10.1515/crll.1988.384.102",
+      "status": "Bibliographic citation checked against reference record",
+      "relation": "Original asymptotic spectrum framework."
     },
     {
       "number": 13,
@@ -181,6 +177,54 @@
     },
     {
       "number": 14,
+      "key": "openai2026fourier",
+      "author": "{OpenAI}",
+      "title": "The logarithmic exponent of finite Fourier transforms",
+      "year": 2026,
+      "date": "2026-11-24",
+      "type": "misc",
+      "venue": "OpenAI Math Release preprint",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf",
+      "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/README.md",
+      "readme_git_blob": "54e20057ce2bff8bc652bd8508d68cbcdfce458b",
+      "status": "Institutional author and release citation confirmed from pinned README; proof audit not performed.",
+      "relation": "TG01 finite Fourier interfaces, TG02 distribution checks; classical binary linear-gate model, distinct from QFT depth.",
+      "release_id": "OAI:The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026"
+    },
+    {
+      "number": 15,
+      "key": "openai2026matmul",
+      "author": "{OpenAI}",
+      "title": "The matrix multiplication exponent is nine fourths",
+      "year": 2026,
+      "date": "2026-11-24",
+      "type": "misc",
+      "venue": "OpenAI Math Release preprint",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md",
+      "readme_git_blob": "c9b902564933531951aac69de94d638f92a723f7",
+      "status": "Institutional author and release citation confirmed from pinned README; proof audit not performed.",
+      "relation": "Algebraic complexity context for contraction and batched score computations. The claimed exponent is not a throughput prediction.",
+      "release_id": "OAI:The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026"
+    },
+    {
+      "number": 16,
+      "key": "openai2026hierarchy",
+      "author": "{OpenAI}",
+      "title": "Paths, trees and grids separate Valiant's hierarchy",
+      "year": 2026,
+      "date": "2026-11-24",
+      "type": "misc",
+      "venue": "OpenAI Math Release preprint",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf",
+      "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md",
+      "readme_git_blob": "b06a455ea63327314174fbebdb7d593648bf5ac0",
+      "status": "Institutional author and release citation confirmed from pinned README; proof audit not performed.",
+      "relation": "Topology and algebraic circuit models; reported hierarchy separations are outside experimental claims.",
+      "release_id": "OAI:Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026"
+    },
+    {
+      "number": 17,
       "key": "vrana2026",
       "author": "Vrana, Péter and Zuiddam, Jeroen",
       "title": "The asymptotic spectrum of tensors is connected",
@@ -194,22 +238,7 @@
       "relation": "Recent structural result relating spectral points and flattening ranks; finite notebook rank checks do not test it."
     },
     {
-      "number": 15,
-      "key": "openai2026hierarchy",
-      "author": "{OpenAI}",
-      "title": "Paths, trees and grids separate Valiant's hierarchy",
-      "year": 2026,
-      "date": "2026-11-24",
-      "type": "misc",
-      "venue": "OpenAI Math Release preprint",
-      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf",
-      "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/README.md",
-      "readme_git_blob": "b06a455ea63327314174fbebdb7d593648bf5ac0",
-      "status": "Author-issued preprint; official repository summary checked, proof not independently audited",
-      "relation": "Topology and algebraic circuit models; reported hierarchy separations are outside experimental claims."
-    },
-    {
-      "number": 16,
+      "number": 18,
       "key": "markov2008",
       "author": "Markov, Igor L. and Shi, Yaoyun",
       "title": "Simulating Quantum Computation by Contracting Tensor Networks",
@@ -222,7 +251,7 @@
       "relation": "Foundational geometry-sensitive contraction complexity."
     },
     {
-      "number": 17,
+      "number": 19,
       "key": "gray2021",
       "author": "Gray, Johnnie and Kourtis, Stefanos",
       "title": "Hyper-optimized tensor network contraction",
@@ -235,7 +264,7 @@
       "relation": "Contraction planning and cost comparisons for classical evaluation."
     },
     {
-      "number": 18,
+      "number": 20,
       "key": "geerts2026",
       "author": "Geerts, Floris and Hai, Rihan and Lanzinger, Matthias and Pichler, Reinhard and Sallinger, Emanuel and Unterberger, Daniel",
       "title": "Unifying and Extending Strong Simulation of Quantum Circuits",
@@ -249,7 +278,7 @@
       "relation": "Representation-aware exact simulation and separator symmetry; context for companion contraction studies."
     },
     {
-      "number": 19,
+      "number": 21,
       "key": "liu2026arctn",
       "author": "Liu, Zhengyi and Liu, Li and Liu, Songtao and Liu, Xianglong and Zhou, Xiangzhen and Huang, Mingyu and Gao, Dingchao and Ying, Shenggang and Guan, Ji and Chen, Bolong",
       "title": "ArcTN: Efficient Tensor-Network Contraction Planning for Quantum Circuit Simulation",
@@ -263,7 +292,7 @@
       "relation": "Planning, execution and intermediate-space costs; no matched notebook comparison."
     },
     {
-      "number": 20,
+      "number": 22,
       "key": "tornow2026qtpu",
       "author": "Tornow, Nathaniel and Giortamis, Emmanouil and Sprokholt, Dennis and Mendl, Christian and Bhatotia, Pramod",
       "title": "qTPU: Hybrid Tensor Networks for Quantum-Classical Acceleration",
@@ -276,7 +305,7 @@
       "relation": "Closest architectural comparator: integrated hybrid tensor-network programming, compiler and runtime."
     },
     {
-      "number": 21,
+      "number": 23,
       "key": "piveteau2025",
       "author": "Piveteau, Christophe and Schmitt, Lukas and Sutter, David",
       "title": "Circuit cutting with classical side information",
@@ -290,7 +319,20 @@
       "date": "2025-07-15"
     },
     {
-      "number": 22,
+      "number": 24,
+      "key": "smolin2013",
+      "author": "Smolin, John A. and Smith, Graeme and Vargo, Alexander",
+      "title": "Oversimplifying quantum factoring",
+      "year": 2013,
+      "type": "article",
+      "venue": "Nature 499, 163–165",
+      "doi": "10.1038/nature12290",
+      "url": "https://doi.org/10.1038/nature12290",
+      "status": "Publisher metadata and abstract verified",
+      "relation": "Avoid compiling the answer into the circuit; limits of special-form demonstrations."
+    },
+    {
+      "number": 25,
       "key": "dossantos2026",
       "author": "Gomes dos Santos, Fábio and Kowada, Luis Antonio and Fontoura, Guilherme da Hora Andrade and Silva, Vitor Pio and Pinheiro, Gabriela and Scursulim, Jose Victor Soares and others",
       "title": "Factoring some integers using Shor’s algorithm on real quantum hardware",
@@ -305,7 +347,7 @@
       "source": "https://www.nature.com/articles/s41598-026-69823-6"
     },
     {
-      "number": 23,
+      "number": 26,
       "key": "li2026",
       "author": "Li, Guihui and Yang, Yadong and Lin, Haibo and Zhang, Jing and Zheng, Shijian and Zhou, Xiancun",
       "title": "Experimental demonstration of Shor’s algorithm for factoring N=21 on Tianyan-176 superconducting processor via Fredkin gate synthesis",
@@ -320,7 +362,7 @@
       "source": "https://www.jstage.jst.go.jp/article/elex/advpub/0/advpub_23.20260366/_article"
     },
     {
-      "number": 24,
+      "number": 27,
       "key": "wu2026",
       "author": "Wu, Hongbo and Hu, Ling and Mai, Jiasheng and Zhang, Munan and Zhang, Libo and Cai, Yanyan and Deng, Xiaowei and Zheng, Pan and Ni, Zhongchu and Liu, Song and Fang, Kun and Yu, Dapeng and Xu, Yuan",
       "title": "Demonstrating advantages of dynamic quantum circuits on a hybrid superconducting qubit-cavity processor",
@@ -334,7 +376,7 @@
       "relation": "Recent dynamic-circuit demonstrations on a distinct hardware architecture; no direct ranking."
     },
     {
-      "number": 25,
+      "number": 28,
       "key": "markidis2026",
       "author": "Markidis, Stefano and Yang, Qingxin and Åsgrim, Erik and Peng, Ivy",
       "title": "Theory-Informed Quantum Error Mitigation for Shor Order Finding with Fourier Neural Operators",
@@ -348,7 +390,21 @@
       "relation": "Contemporary learning-based inference from noisy order-finding outcomes; our retrospective transfer models did not reproduce this method."
     },
     {
-      "number": 26,
+      "number": 29,
+      "key": "ekera2024",
+      "author": "Ekerå, Martin",
+      "title": "On the Success Probability of Quantum Order Finding",
+      "year": 2024,
+      "type": "article",
+      "venue": "ACM Transactions on Quantum Computing 5(2), Article 11",
+      "doi": "10.1145/3655026",
+      "url": "https://doi.org/10.1145/3655026",
+      "status": "Published reference; metadata/abstract reviewed where newly added",
+      "relation": "Need to specify the classical recovery rule; our fixed-bin metric differs from end-to-end theoretical guarantees.",
+      "source": "https://kth.diva-portal.org/smash/person.jsf?faces-redirect=true&language=sv&pid=authority-person%3A79831&searchType=LIST_LATEST"
+    },
+    {
+      "number": 30,
       "key": "shirgure2026",
       "author": "Shirgure, Sumeet and Kökcü, Efekan and Mitra, Anupam and de Jong, Wibe Albert and Iancu, Costin and Niu, Siyuan",
       "title": "Characterizing and Benchmarking Dynamic Quantum Circuits",
@@ -362,7 +418,7 @@
       "relation": "dynamarq feature and application-level fidelity prediction; broader benchmark framework."
     },
     {
-      "number": 27,
+      "number": 31,
       "key": "hothem2025",
       "author": "Hothem, Daniel and Hines, Jordan and Baldwin, Charles and Gresh, Dan and Blume-Kohout, Robin and Proctor, Timothy",
       "title": "Measuring error rates of mid-circuit measurements",
@@ -377,7 +433,21 @@
       "source": "https://www.nature.com/articles/s41467-025-60923-x"
     },
     {
-      "number": 28,
+      "number": 32,
+      "key": "hashim2025",
+      "author": "Hashim, Akel and Yuan, Ming and Gokhale, Pranav and Chen, Larry and Juenger, Christian and Fruitwala, Neelay and Xu, Yilun and Huang, Gang and Nowrouzi, Kasra and Jiang, Liang and Siddiqi, Irfan",
+      "title": "Efficient generation of multi-partite entanglement between non-local superconducting qubits using classical feedback",
+      "year": 2025,
+      "type": "article",
+      "venue": "APL Quantum 2, 046108",
+      "doi": "10.1063/5.0291637",
+      "url": "https://doi.org/10.1063/5.0291637",
+      "status": "Published reference; metadata/abstract reviewed where newly added",
+      "relation": "Appendix E provides spectator-dephasing context for TG07/08.",
+      "date": "2025-11-10"
+    },
+    {
+      "number": 33,
       "key": "koh2026",
       "author": "Koh, Jin Ming and Koh, Dax Enshan and Thompson, Jayne",
       "title": "Readout Error Mitigation for Mid-Circuit Measurements and Feedforward",
@@ -391,7 +461,7 @@
       "date": "2026-01-26"
     },
     {
-      "number": 29,
+      "number": 34,
       "key": "pollock2018",
       "author": "Pollock, Felix A. and Rodríguez-Rosario, César and Frauenheim, Thomas and Paternostro, Mauro and Modi, Kavan",
       "title": "Operational Markov Condition for Quantum Processes",
@@ -404,7 +474,7 @@
       "relation": "Operational temporal memory; classical feedback fits do not establish quantum non-Markovianity."
     },
     {
-      "number": 30,
+      "number": 35,
       "key": "jorgensen2019",
       "author": "Jørgensen, Mathias R. and Pollock, Felix A.",
       "title": "Exploiting the Causal Tensor Network Structure of Quantum Processes to Efficiently Simulate Non-Markovian Path Integrals",
@@ -417,21 +487,7 @@
       "relation": "Multitime tensor representations; no process-tensor identification from single-time Ramsey data."
     },
     {
-      "number": 31,
-      "key": "ekera2024",
-      "author": "Ekerå, Martin",
-      "title": "On the Success Probability of Quantum Order Finding",
-      "year": 2024,
-      "type": "article",
-      "venue": "ACM Transactions on Quantum Computing 5(2), Article 11",
-      "doi": "10.1145/3655026",
-      "url": "https://doi.org/10.1145/3655026",
-      "status": "Published reference; metadata/abstract reviewed where newly added",
-      "relation": "Need to specify the classical recovery rule; our fixed-bin metric differs from end-to-end theoretical guarantees.",
-      "source": "https://kth.diva-portal.org/smash/person.jsf?faces-redirect=true&language=sv&pid=authority-person%3A79831&searchType=LIST_LATEST"
-    },
-    {
-      "number": 32,
+      "number": 36,
       "key": "openai2026hadamardcert",
       "author": "{OpenAI}",
       "title": "Exact Fourier certificates for complex Hadamard matrices of order six",
@@ -442,11 +498,28 @@
       "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026.pdf",
       "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026/README.md",
       "readme_git_blob": "75b80b9a5ce2dcae27ad1aea2ea3ff0b249fa12b",
-      "status": "Author-issued preprint; official repository summary checked, proof not independently audited",
-      "relation": "Related finite algebraic verification methodology for companion Hadamard studies."
+      "status": "Institutional author and release citation confirmed from pinned README; proof audit not performed.",
+      "relation": "Related finite algebraic verification methodology for companion Hadamard studies.",
+      "release_id": "OAI:Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026"
     },
     {
-      "number": 33,
+      "number": 37,
+      "key": "openai2026circulant",
+      "author": "{OpenAI}",
+      "title": "The circulant Hadamard conjecture",
+      "year": 2026,
+      "date": "2026-09-23",
+      "type": "misc",
+      "venue": "OpenAI Math Release preprint",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-circulant-Hadamard-conjecture-September-23-2026/paper.pdf",
+      "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-circulant-Hadamard-conjecture-September-23-2026/README.md",
+      "readme_git_blob": "15924ab6153c3bb3c43e9cd2e4a833ce2b4f51e3",
+      "status": "Institutional author and release citation confirmed from pinned README; proof audit not performed.",
+      "relation": "Restricted circulant conjecture and autocorrelations; distinct from general existence.",
+      "release_id": "OAI:The-circulant-Hadamard-conjecture-September-23-2026"
+    },
+    {
+      "number": 38,
       "key": "egan2026",
       "author": "Egan, Ronan and Kotsireas, Ilias and London, Stephen and Ó Catháin, Pádraig",
       "title": "Recent progress in the construction of Hadamard matrices",
@@ -460,32 +533,66 @@
       "relation": "Construction survey and outstanding orders for the general Hadamard problem."
     },
     {
-      "number": 34,
-      "key": "openai2026circulant",
-      "author": "{OpenAI}",
-      "title": "The circulant Hadamard conjecture",
+      "number": 39,
+      "key": "ibmSchedulerTiming",
+      "author": "{IBM Quantum}",
+      "title": "SchedulerTiming",
       "year": 2026,
-      "date": "2026-09-23",
       "type": "misc",
-      "venue": "OpenAI Math Release preprint",
-      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-circulant-Hadamard-conjecture-September-23-2026/paper.pdf",
-      "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-circulant-Hadamard-conjecture-September-23-2026/README.md",
-      "readme_git_blob": "15924ab6153c3bb3c43e9cd2e4a833ce2b4f51e3",
-      "status": "Author-issued preprint; official repository summary checked, proof not independently audited",
-      "relation": "Restricted circulant conjecture and autocorrelations; distinct from general existence."
+      "venue": "IBM Quantum API documentation",
+      "url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit-ibm-runtime/dev/results-scheduler-timing",
+      "status": "Official API documentation verified",
+      "relation": "Provider scheduler timing in units of dt; actual device value from the receipt."
     },
     {
-      "number": 35,
-      "key": "strassen1988",
-      "author": "Strassen, Volker",
-      "title": "The asymptotic spectrum of tensors",
-      "year": 1988,
+      "number": 40,
+      "key": "gao2021",
+      "author": "Gao, Yvonne Y. and Rol, M. Adriaan and Touzard, Steven and Wang, Chen",
+      "title": "Practical Guide for Building Superconducting Quantum Devices",
+      "year": 2021,
       "type": "article",
-      "venue": "Journal für die reine und angewandte Mathematik 384, 102–152",
-      "doi": "10.1515/crll.1988.384.102",
-      "url": "https://doi.org/10.1515/crll.1988.384.102",
-      "status": "Bibliographic citation checked against reference record",
-      "relation": "Original asymptotic spectrum framework."
+      "venue": "PRX Quantum 2, 040202",
+      "doi": "10.1103/PRXQuantum.2.040202",
+      "url": "https://doi.org/10.1103/PRXQuantum.2.040202",
+      "status": "Published reference; metadata/abstract reviewed where newly added",
+      "relation": "Standard Ramsey and device characterization context."
+    },
+    {
+      "number": 41,
+      "key": "hoeffding1963",
+      "author": "Hoeffding, Wassily",
+      "title": "Probability Inequalities for Sums of Bounded Random Variables",
+      "year": 1963,
+      "type": "article",
+      "venue": "Journal of the American Statistical Association 58, 13–30",
+      "doi": "10.1080/01621459.1963.10500830",
+      "url": "https://doi.org/10.1080/01621459.1963.10500830",
+      "status": "Existing manuscript reference retained",
+      "relation": "Frozen independent bounded-shot interval calculations."
+    },
+    {
+      "number": 42,
+      "key": "ibmTiming",
+      "author": "{IBM Quantum}",
+      "title": "Visualize circuit timing",
+      "year": 2026,
+      "type": "misc",
+      "venue": "IBM Quantum documentation",
+      "url": "https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute/qiskit-runtime-circuit-timing",
+      "status": "Living documentation; accessed 2026-12-08",
+      "relation": "Returned scheduler traces and their distinction from billed time."
+    },
+    {
+      "number": 43,
+      "key": "ibmUsage",
+      "author": "{IBM Quantum}",
+      "title": "Workload usage",
+      "year": 2026,
+      "type": "misc",
+      "venue": "IBM Quantum documentation",
+      "url": "https://qiskit.qotlabs.org/docs/guides/estimate-job-run-time",
+      "status": "Living documentation mirror; accessed 2026-12-08",
+      "relation": "Job-level usage and approximate overhead accounting."
     }
   ]
 }

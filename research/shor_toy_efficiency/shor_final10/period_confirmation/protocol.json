@@ -1,0 +1,119 @@
+{
+  "schema": "shor-final10-period-confirmation-v1",
+  "scope": "independent confirmation of a post-hoc residual period-template alignment for the fixed public prime toy circuit; not an unknown-order or factoring benchmark",
+  "discovery": {
+    "commit": "35f89a206c1066cbbbbaa3d3d2a81c15fa5282af",
+    "job": "dcbsfdko36ts73d69h4g",
+    "countsBlob": "c324d37d9c15954ee7e96caa9c91d16b7373d04f",
+    "scanBlob": "87bcb1ef9ab780a2fdc6389022a4761190440c7f",
+    "registeredFeasibilityPassed": false,
+    "conditionalMixtureEstimate": 0.04159109480679035
+  },
+  "case": {
+    "modulus": 31,
+    "base": 2,
+    "phaseBits": 5,
+    "workBits": 5,
+    "periodForEvaluation": 5
+  },
+  "payload": {
+    "physicalQpy": "../live_fez_gate/physical.qpy",
+    "physicalQpySha256": "55b498da42198d2f05e2fce4a171215fa12120b56e4ecf4a0c6e7becff0c0276",
+    "originalZipSha256": "4c777f1b3a69c8593c86710768a32a6cdfcce40d3b84b085e3c4c963df4fc11f",
+    "path": [
+      105,
+      117,
+      125,
+      124,
+      123,
+      136,
+      143,
+      144,
+      145,
+      146
+    ],
+    "readoutMap": [
+      146,
+      145,
+      136,
+      144,
+      143
+    ],
+    "pubs": [
+      {
+        "name": "selected",
+        "shots": 4096
+      },
+      {
+        "name": "selected_readout_zero",
+        "shots": 1024
+      },
+      {
+        "name": "selected_readout_one",
+        "shots": 1024
+      }
+    ],
+    "wirePubs": [
+      {"id": "selected_1", "circuit": "selected", "shots": 1024},
+      {"id": "selected_2", "circuit": "selected", "shots": 1024},
+      {"id": "selected_3", "circuit": "selected", "shots": 1024},
+      {"id": "selected_4", "circuit": "selected", "shots": 1024},
+      {"id": "selected_readout_zero", "circuit": "selected_readout_zero", "shots": 1024},
+      {"id": "selected_readout_one", "circuit": "selected_readout_one", "shots": 1024}
+    ],
+    "totalShots": 6144,
+    "cz": 372,
+    "depth": 746,
+    "qiskit": "2.6.2",
+    "runtime": "0.52.0"
+  },
+  "statistics": {
+    "candidatePeriods": [
+      2,
+      31
+    ],
+    "conditionOnNonzero": true,
+    "minNonzeroShots": 3072,
+    "background": "conditional independent-bit exponential family matched to fresh sample marginals; held fixed in alternative fit; refit for each bootstrap draw",
+    "templateMixture": "(1-alpha)*background + alpha*conditional ideal period template, alpha in [0,1]",
+    "ranking": "twice log likelihood gain; period five must strictly exceed every competitor by 1e-10",
+    "primary": "unique period-five top rank AND max-of-30 fitted-null bootstrap tail <= 0.05, after identity and quality checks",
+    "draws": 8192,
+    "seed": 26061210,
+    "alpha": 0.05,
+    "secondary": "fixed-period tail, conditional uniform full scan and all-shot registered recovery interval; descriptive only, cannot rescue the primary",
+    "noPooling": true,
+    "noSequentialLooks": true
+  },
+  "power": {
+    "drawsPerCondition": 1024,
+    "shots": [
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "mixtures": [
+      0,
+      0.02,
+      0.04,
+      0.06
+    ],
+    "seedBase": 26061209,
+    "selection": "smallest tested N with >=90% modeled full-scan-and-unique-target power at alpha=0.04; 4096"
+  },
+  "hardware": {
+    "backend": "ibm_fez",
+    "jobs": 1,
+    "proposedCapSeconds": 7,
+    "protectedReserveSeconds": null,
+    "lastRecordedRemainingSeconds": 63,
+    "requiredRemainingSeconds": 7,
+    "nominalOneSubjobSeconds": 4.6504,
+    "nominalTwoSubjobsSeconds": 6.6504,
+    "authorized": true,
+    "authorizedTimingOverride": true,
+    "providerBoundEstablished": false,
+    "submissionInBundle": true
+  }
+}

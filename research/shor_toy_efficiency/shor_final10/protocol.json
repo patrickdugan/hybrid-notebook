@@ -1,0 +1,133 @@
+{
+  "schema": "shor-final10-protocol-v1",
+  "scope": "public prime toy order finding; finite compiler resource comparison and hardware feasibility only",
+  "case": {
+    "modulus": 31,
+    "base": 2,
+    "phaseBits": 5,
+    "workBits": 5,
+    "logicalQubits": 10
+  },
+  "parent": {
+    "commit": "604e84a083bce28a64015fa36a2400f95920beaf",
+    "path": "research/shor_toy_efficiency/shor01/build.py",
+    "gitBlob": "2dd02fa59c2ed71cef701ab7af66efe29b8e02dc"
+  },
+  "qiskit": "2.6.2",
+  "runtime": "0.52.0",
+  "basis": [
+    "rz",
+    "sx",
+    "x",
+    "cz"
+  ],
+  "compactPath": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      9
+    ]
+  ],
+  "seeds": [
+    431220,
+    431221,
+    431222
+  ],
+  "layouts": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    [
+      0,
+      2,
+      4,
+      6,
+      8,
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    [
+      9,
+      7,
+      5,
+      3,
+      1,
+      8,
+      6,
+      4,
+      2,
+      0
+    ]
+  ],
+  "optimizationLevel": 3,
+  "baseline": {
+    "layout": 0,
+    "seed": 431220
+  },
+  "maxCZ": 500,
+  "maxDepth": 2500,
+  "minCZReduction": 0.1,
+  "shotsPerPub": 1024,
+  "alpha": 0.05,
+  "hardware": {
+    "backend": "ibm_fez",
+    "jobs": 1,
+    "maxExecutionSeconds": 6,
+    "reserveSeconds": 64,
+    "lastRecordedRemainingSeconds": 66,
+    "lastRecordedBalanceSource": "TG-SHOR-08 finalized usage; historical only",
+    "noSubmissionInThisBundle": true
+  },
+  "controls": [
+    "selected_readout_zero",
+    "selected_readout_one"
+  ],
+  "gates": {
+    "paired": "both exact arms within resource ceilings; selected reduces CZ at least 10% with no depth increase",
+    "single": "only if selected exact circuit is within ceilings and paired gate fails; feasibility claim only",
+    "primary": "selected lower recovery bound above uniform; paired improvement additionally requires lower difference bound above zero"
+  }
+}

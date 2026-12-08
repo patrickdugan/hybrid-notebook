@@ -11,7 +11,7 @@ permissions:
 jobs:
   evidence:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
@@ -19,5 +19,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node 'paper/finite_order_finding/audit.mjs'
-      - run: node 'paper/finite_order_finding/check_literature.mjs'
+      - name: Evidence, citations and figure replay
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/hybrid-review
+          node paper/finite_order_finding/audit.mjs | tee /tmp/hybrid-review/evidence.json
+          node paper/finite_order_finding/check_literature.mjs | tee /tmp/hybrid-review/citations.json
+          node paper/finite_order_finding/review_figures.mjs --check | tee /tmp/hybrid-review/figures.json
+          cp -r paper/finite_order_finding /tmp/hybrid-review/source
+          git rev-parse HEAD > /tmp/hybrid-review/checkout-commit.txt
+          (cd /tmp/hybrid-review; find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-notebook-review-source
+          path: /tmp/hybrid-review

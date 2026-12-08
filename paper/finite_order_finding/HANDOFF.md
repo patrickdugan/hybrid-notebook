@@ -1,11 +1,21 @@
-# The Hybrid Notebook: paper closeout and continuation
+# Hybrid Notebook: closed evidence and publication review
 
-Read MANUSCRIPT.md, CLAIMS.md and sources.json. Run `node paper/finite_order_finding/audit.mjs` from the repository root. This hashes 20 pinned inputs, independently replays raw count estimates and registered contrasts, and checks evidence tables and selected CPU receipts. Original circuit/provider replay workflows are separate. Last recorded balance 66 seconds, reserve 64. Preserve allocation; no hardware action authorized or requested.
+The campaign closed at nine jobs, 74,752 shots, 39 billed QPU seconds; last reported account balance 59 seconds. All five workflows passed on the frozen evidence head `62558ac67a74a1cf2cc6e9bac2a9f0d06bc0b220`. The confirmation job was separately authorized with a waived reserve and timing override. No new experiment, account action or additional QPU use is authorized by this handoff.
 
-Next priority: human scientific and literature review, including novelty relative to prior semiclassical readout and spectator studies; author/affiliation, contribution, funding, AI assistance and data-release declarations; publication-quality layout and figures. Inspect the shot amendment, timing overrides, multiplicity, independent-shot assumption and calibration-transfer limitations. The finite claims stand independently of the companion Hadamard work. Keep raw data and past gates unchanged. No extra experiment is required to preserve these claims.
+Read MANUSCRIPT.md, CLAIMS.md, TABLES.md, sources.json and RELEASE_REVIEW.md. Run from repository root:
 
-Continuation prompt: Review and polish the commit-pinned paper and claim ledger. Rerun the evidence audit, correct provenance and presentation, prepare a referee packet and publication layout, and commit/push corrections with verified remote CI. Preserve the original negative results and QPU reserve. No hardware submissions.
+```sh
+node paper/finite_order_finding/audit.mjs
+node paper/finite_order_finding/check_literature.mjs
+```
 
-Working title: The Hybrid Notebook: Benchmarking a New Paradigm of Classical-Quantum Computing Through Tensor Geometry-Inspired Shor Experiments. Preserve the architecture-level framing while keeping empirical claims tied to the finite benchmark. The term paradigm denotes the proposed research architecture; comparative general advantage is unestablished.
+The evidence audit checks 32 pinned blobs, raw counts, registered intervals, decisions and complete campaign accounting; the original Python replay checks the confirmation bootstrap. The publication review consolidates the later negative results into the abstract, methods, results and table. The underlying experiments and decisions remain frozen.
 
-Literature update v0.3: read LITERATURE_MAP.md, literature.json, references.bib and the related-work section. Run `node paper/finite_order_finding/check_literature.mjs` after the evidence audit. The 35 references pin the November 24 OpenAI papers at 231fff3d84657fd4e36282e32c099d048bbe6b68. Metadata, abstracts and official summaries were checked for the new sources; mathematical proofs were not independently reverified. Review complete texts, author lists and novelty before release. Evidence tables and numerical claims are unchanged.
+Review author metadata, funding, conflicts, contributions, AI assistance, bibliography/full text, publication rights and data disclosures before submission. Keep the user-approved architecture title and finite evidence scope. See RELEASE_REVIEW.md for the reviewer packet and outstanding gates. No journal or preprint submission has been made.
+
+
+## Layout
+
+Verify the two vector figures with `node paper/finite_order_finding/review_figures.mjs --check` from the repository root. Build the review PDF with `bash paper/finite_order_finding/render_review.sh /tmp/hybrid-review` using Pandoc and WeasyPrint. The hosted paper workflow archives the review source and evidence, citation and figure replay logs. Author metadata remains pending.
+
+Referee revision: read REFEREE_RESPONSE.md, COMPARATOR.md and review-comparator.json. The stronger CPU comparator and the additional raw-count diagnostics are included; no new QPU jobs. The revised title is proposed for author approval. The original v0.4 PDF build receipt remains historical; render v0.5 separately.

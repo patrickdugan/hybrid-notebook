@@ -1,0 +1,85 @@
+{
+  "schema": "hybrid-notebook-review-render-v1",
+  "revision": "v0.5",
+  "auditedSourceCommit": "9e71f2ed67e7f24a0e57edbceeea65a073b4c9a1",
+  "sourceArtifact": {
+    "id": 16158109491,
+    "sha256": "1f6b19a486d5aa6e652ee5c41c1cd4e937178c7284bae79b36c77f2675de5720",
+    "archiveCRCVerified": true,
+    "internalSHA256SUMSVerified": true
+  },
+  "comparatorArtifact": {
+    "id": 16159431862,
+    "sha256": "049e20d98cfd0bcd6c96efa1e6f13687f3d3fc45d863fc070e48f3246a174fd2",
+    "memberSha256": "880c4876a0574bfffcaaab7d0a31f0b61f0bcd75eb9c034dca3b408d188095e3",
+    "gitBlob": "d6d4fa69e8063b6418e28ca43781a468743bd262",
+    "archiveCRCVerified": true
+  },
+  "renderSourceBlobs": {
+    "MANUSCRIPT.md": "59e8d8162b087788cb8993958dbc7f80bb75c90c",
+    "review.css": "b1b97a870febdc74a578807f804e82402f2e3a93"
+  },
+  "layoutCorrections": [
+    "Remove punctuation outside Figure 2 Markdown caption so Pandoc emits a figure rather than oversized inline SVG.",
+    "Allow reference section to flow rather than leaving a mostly empty page.",
+    "Allocate widths to seven-column follow-up table."
+  ],
+  "render": {
+    "pandoc": "3.1.11.1",
+    "weasyprint": "68.0",
+    "pages": 15,
+    "pdfSha256": "d2c3840751890e528c86ce55516bbdc44692657000786482be30a50838bd4a7f",
+    "pdfBytes": 131819,
+    "htmlSha256": "a0931fdbbf5a45af950ea11d9621988df04bbed52cb8f07fe0c944c04268425b",
+    "allPageTextBoundsPassed": true,
+    "figurePages": [
+      8,
+      11
+    ],
+    "visualReview": "Rendered pages reviewed; both figure pages inspected at full resolution. Corrected figure clipping, restored caption and widened table labels.",
+    "warnings": [
+      "Optional responsive gap and horizontal scrolling CSS ignored by print renderer."
+    ]
+  },
+  "hostedWorkflows": [
+    {
+      "name": "SHOR final ten-wire period diagnostic",
+      "id": 48042562650,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48042562572,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "SHOR final ten-wire CPU gate",
+      "id": 48042562807,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Finite order-finding paper evidence audit",
+      "id": 48042562489,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "SHOR reviewer permutation comparator",
+      "id": 48042562623,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "FINAL10 period confirmation CPU preflight",
+      "id": 48042562526,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "authorApprovalPending": true,
+  "externalSubmission": false,
+  "newQpuSeconds": 0
+}

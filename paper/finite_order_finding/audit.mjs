@@ -11,7 +11,7 @@ for(const [k,s] of Object.entries(manifest.inputs)){
 }
 const ck=(b,m)=>{if(!b)throw Error(m)},sum=a=>a.reduce((x,y)=>x+y,0),avg=a=>sum(a)/a.length;
 const eq=(a,b,m)=>ck(typeof a==="number"&&typeof b==="number"&&Math.abs(a-b)<1e-11,m+": "+a+" "+b),pair=(a,b,m)=>{eq(a[0],b[0],m);eq(a[1],b[1],m)};
-const raw=(c,p,n)=>{ck(Object.keys(c).length===p,"PUB roster");for(const [k,v] of Object.entries(c))ck(Object.keys(v).every(x=>/^[01]{4}$/.test(x))&&Object.values(v).every(x=>Number.isInteger(x)&&x>=0)&&sum(Object.values(v))===n,"raw counts "+k);return p*n};
+const raw=(c,p,n,width=4)=>{ck(Object.keys(c).length===p,"PUB roster");for(const [k,v] of Object.entries(c))ck(Object.keys(v).every(x=>x.length===width&&/^[01]+$/.test(x))&&Object.values(v).every(x=>Number.isInteger(x)&&x>=0)&&sum(Object.values(v))===n,"raw counts "+k);return p*n};
 const accepted=c=>sum(Object.entries(c).filter(([k])=>[5,6,10,11].includes(parseInt(k,2))).map(([,v])=>v));
 const table=readFileSync(new URL("TABLES.md",here),"utf8").trim();
 const paper=readFileSync(new URL("MANUSCRIPT.md",here),"utf8");
@@ -83,7 +83,7 @@ const totals=[
  ["TG-SHOR-08",1,raw(I.d8Counts,16,256),I.d8.execution.actual_billed_qpu_seconds,"Both transverse responses resolved; norm loss unresolved"]
 ];
 for(const r of totals)row(r);
-const T=[1,2,3].map(k=>sum(totals.map(r=>r[k])));ck(T.join(",")==="7,65536,32","campaign totals");row(["**Total**",...T.map(x=>"**"+x+"**"),"Selected campaign only"]);
+const T=[1,2,3].map(k=>sum(totals.map(r=>r[k])));ck(T.join(",")==="7,65536,32","campaign totals");
 ck(I.t1.exact_cosine_interface["16"].exact_rational_rank===9&&I.t1.exact_cosine_interface["64"].exact_rational_rank===30&&I.t1.direct_DFT_checks===2400,"finite rank receipts");
 ck(I.t2.case_count===390&&I.t2.probability_checks===149760&&I.t2.max_total_variation<5.54e-13,"finite distribution receipt");
 ck(I.t3.tpu_measured===false&&I.t3.rows.filter(x=>x.batch===2048&&x.dtype==="bfloat16").every(x=>x.reduction_ns>x.numpy_best_ns),"CPU timing negative");
@@ -93,4 +93,130 @@ ck(I.cond.aggregate.find(x=>x.mode==="prefix_local3").mean_test_tv>I.cond.aggreg
 ck(I.d6.aggregate.find(x=>x.name==="calibrated_uniform_refresh").mean_tv>I.d6.aggregate.find(x=>x.name==="empirical").mean_tv,"calibration baseline");
 ck(I.model.exact_controls.endpoint_checks===36&&I.model.cross_validation.filter(x=>x.model==="complex_shared").every(x=>x.component_rmse>I.model.cross_validation.find(y=>y.kind===x.kind&&y.model==="direct_early_mean").component_rmse),"endpoint model checks");
 ck(I.d8.execution.remaining_after_seconds===66&&I.d8.execution.authorized_reserve_seconds===64,"recorded reserve");
-console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],registered_studies:5,additional_qpu_seconds:0}));
+const final10 = I.final10Analysis;
+const final10Total = raw(I.final10Counts, 3, 1024, 5);
+const final10Counts = I.final10Counts.selected;
+const finalBins = [6, 7, 13, 19, 25, 26];
+const finalCount = sum(finalBins.map(y => final10Counts[y.toString(2).padStart(5, "0")] ?? 0));
+const finalRecovery = finalCount / 1024;
+const finalRadius = Math.sqrt(Math.log(2 / .05) / (2 * 1024));
+const finalInterval = [finalRecovery - finalRadius, finalRecovery + finalRadius];
+// The reduced counting state retains coherence between exponents of the same residue mod 5.
+const finalIdeal = Array.from({length: 32}, (_, y) => {
+ let probability = 0;
+ for (let residue = 0; residue < 5; residue++) {
+  let real = 0, imaginary = 0;
+  for (let exponent = residue; exponent < 32; exponent += 5) {
+   const angle = 2 * Math.PI * y * exponent / 32;
+   real += Math.cos(angle);
+   imaginary += Math.sin(angle);
+  }
+  probability += (real * real + imaginary * imaginary) / 32 ** 2;
+ }
+ return probability;
+});
+const finalTV = sum(finalIdeal.map((v, y) => Math.abs((final10Counts[y.toString(2).padStart(5, "0")] ?? 0) / 1024 - v))) / 2;
+eq(sum(finalBins.map(y => finalIdeal[y])), I.final10Cpu.idealRecovery, "final10 independent ideal recovery");
+eq(finalRecovery, final10.raw.selected.recovery, "final10 recovery");
+pair(finalInterval, final10.raw.selected.interval, "final10 interval");
+eq(finalTV, final10.raw.selected.tvToIdeal, "final10 total variation");
+eq((I.final10Counts.selected_readout_zero["00000"] ?? 0) / 1024, final10.descriptiveReadoutControls.selected_readout_zero, "final10 zero control");
+eq((I.final10Counts.selected_readout_one["11111"] ?? 0) / 1024, final10.descriptiveReadoutControls.selected_readout_one, "final10 one control");
+ck(final10.mode === "single" && I.final10Cpu.evaluatorOrder === 5 && I.final10Cpu.pairedGate === false
+   && finalCount === final10.raw.selected.accepted && finalCount === 210
+   && finalInterval[0] < .1875 && final10.feasibilityGate === false, "final10 registered negative");
+const finalExecution = I.final10Execution;
+ck(finalExecution.total_shots === final10Total && finalExecution.provider_fingerprints_verified
+   && finalExecution.actual_billed_qpu_seconds === 3 && finalExecution.balance_after_seconds === 63,
+   "final10 finalized receipt");
+ck(paper.includes("210 of 1,024") && paper.includes("[16.26%, 24.75%]") && paper.includes("0.62636"),
+   "final10 manuscript metrics");
+
+const confirmation = I.periodConfirm;
+const confirmationExecution = I.periodConfirmExecution;
+const confirmationTotal = raw(I.periodConfirmPubs, 6, 1024, 5);
+const confirmationPubs = confirmationExecution.executed_pubs;
+ck(confirmationPubs.map(pub => pub.circuit).join(",") ===
+   "selected,selected,selected,selected,selected_readout_zero,selected_readout_one", "confirmation PUB order");
+ck(new Set(confirmationPubs.map(pub => pub.id)).size === 6
+   && confirmationPubs.every(pub => pub.shots === 1024 && pub.id in I.periodConfirmPubs),
+   "confirmation distinct PUB receipts");
+const freshSelected = I.periodConfirmCounts.selected;
+for (let y = 0; y < 32; y++) {
+ const bits = y.toString(2).padStart(5, "0");
+ const pooled = sum(confirmationPubs.slice(0, 4).map(pub => I.periodConfirmPubs[pub.id][bits] ?? 0));
+ ck(pooled === (freshSelected[bits] ?? 0), "confirmation fresh-only aggregation");
+}
+for (const name of ["selected_readout_zero", "selected_readout_one"]) {
+ const pooled = I.periodConfirmCounts[name];
+ const rawControl = I.periodConfirmPubs[name];
+ ck(Object.keys(pooled).length === Object.keys(rawControl).length
+    && Object.entries(rawControl).every(([bits, n]) => pooled[bits] === n), "confirmation control identity");
+}
+const primary = confirmation.primary;
+ck(confirmation.job_id === confirmationExecution.job_id && confirmation.job_id !== finalExecution.job_id
+   && confirmation.raw_shots === 4096 && confirmation.conditional_shots === 4096 - freshSelected["00000"]
+   && confirmation.conditional_shots === 3974 && confirmation.quality_passed, "confirmation independence and quality");
+ck(primary.rankings.length === 30 && new Set(primary.rankings.map(row => row.period)).size === 30
+   && primary.draws === 8192 && primary.target_rank === 14 && !primary.unique_target_winner
+   && !confirmation.primary_passed, "confirmation registered decision");
+eq(primary.scan_tail, (primary.scan_hits + 1) / 8193, "confirmation full-scan correction");
+eq(primary.scan_tail, 0.6453069693640913, "confirmation full-scan result");
+const freshRecovery = sum(finalBins.map(y => freshSelected[y.toString(2).padStart(5, "0")] ?? 0)) / 4096;
+eq(confirmation.new_recovery.rate, freshRecovery, "confirmation ordinary recovery");
+eq(confirmation.new_recovery.tv_to_ideal,
+   sum(finalIdeal.map((v, y) => Math.abs((freshSelected[y.toString(2).padStart(5, "0")] ?? 0) / 4096 - v))) / 2,
+   "confirmation total variation");
+eq(confirmation.readout_controls.zero, I.periodConfirmPubs.selected_readout_zero["00000"] / 1024, "confirmation zero control");
+eq(confirmation.readout_controls.one, I.periodConfirmPubs.selected_readout_one["11111"] / 1024, "confirmation one control");
+ck(confirmationExecution.shots_total === confirmationTotal && confirmationExecution.provider_fingerprints_verified
+   && confirmationExecution.actual_billed_qpu_seconds === 4 && confirmationExecution.remaining_after_seconds === 59
+   && paper.includes("0.6453") && paper.includes("74,752"), "confirmation accounting and manuscript");
+const finalCampaign=[T[0]+2,T[1]+final10Total+confirmationTotal,T[2]+finalExecution.actual_billed_qpu_seconds+confirmationExecution.actual_billed_qpu_seconds];
+ck(finalCampaign.join(",")==="9,74752,39","closed campaign totals");
+row(["SHOR-FINAL10",1,final10Total,finalExecution.actual_billed_qpu_seconds,"Ten-wire feasibility fails"]);
+row(["FINAL10 confirmation",1,confirmationTotal,confirmationExecution.actual_billed_qpu_seconds,"Residual period-five confirmation fails"]);
+row(["**Total**",...finalCampaign.map(x=>"**"+x+"**"),"Complete campaign"]);
+const freshCount=sum(finalBins.map(y=>freshSelected[y.toString(2).padStart(5,"0")]??0));
+const freshRadius=Math.sqrt(Math.log(40)/(2*4096));
+const freshInterval=[freshRecovery-freshRadius,freshRecovery+freshRadius];
+pair(freshInterval,confirmation.new_recovery.interval,"fresh interval");
+ck(freshCount===746&&confirmation.new_recovery.accepted===freshCount,"fresh accepted");
+const uniformTV=(c,n)=>sum(Array.from({length:32},(_,i)=>Math.abs((c[i.toString(2).padStart(5,"0")]??0)/n-1/32)))/2;
+const tv0=uniformTV(final10Counts,1024),tv1=uniformTV(freshSelected,4096);
+eq(tv0,.0927734375,"initial TV uniform");eq(tv1,.042236328125,"fresh TV uniform");
+row(["Feasibility",finalCount+" / 1024",p(finalRecovery),ci(finalInterval,p),finalTV.toFixed(5),tv0.toFixed(5),"Feasibility fails"]);
+row(["Confirmation",freshCount+" / 4096",p(freshRecovery),ci(freshInterval,p),confirmation.new_recovery.tv_to_ideal.toFixed(5),tv1.toFixed(5),"Period replication fails"]);
+ck(primary.target_lr===0&&confirmation.uniform_sensitivity.target_rank===15&&confirmation.uniform_sensitivity.rankings[0].period===8,"secondary period diagnostic");
+eq(confirmation.uniform_sensitivity.scan_tail,(confirmation.uniform_sensitivity.scan_hits+1)/8193,"secondary full scan");
+const abstract=paper.split("## Abstract\n")[1].split("## 1. Introduction")[0];
+ck(abstract.includes("74,752 shots and 39 billed QPU seconds")&&abstract.includes("failed to replicate"),"abstract covers complete campaign");
+ck(I.final10Intent.reserve_seconds===60&&I.final10Intent.requested_limit_seconds===6,"feasibility authorization receipt");
+ck(I.confirmIntent.protected_reserve_seconds===null&&I.confirmIntent.timing_override===true&&I.confirmIntent.requested_limit_seconds===7,"confirmation authorization receipt");
+ck(I.confirmProtocol.statistics.draws===8192&&I.confirmProtocol.statistics.minNonzeroShots===3072&&I.confirmProtocol.statistics.noPooling&&I.confirmProtocol.payload.wirePubs.length===6,"confirmation protocol");
+ck(I.periodDiscovery.cases.find(x=>x.mode==="nonzero_bit").target_rank===1,"discovery receipt");
+ck([I.d8LiveTiming.backend_dt_s,I.d8LiveTiming.backend_config_dt_s,I.d8LiveTiming.target_dt_s].every(v=>v===4e-9),"live scheduler dt");
+const jobDelta=[1,2].map(j=>accepted(I.shorCounts["j"+j+"_structured_exact"])-accepted(I.shorCounts["j"+j+"_generic_exact"]));
+ck(jobDelta.join(",")==="118,175","job-level synthesis differences");
+ck(primary.rankings.filter(x=>x.lr<=1e-10).length===17,"zero gain ties");
+const bitCounts=Array.from({length:5},(_,i)=>sum(Object.entries(freshSelected).map(([k,v])=>((parseInt(k,2)>>i)&1)*v)));
+ck(bitCounts.join(",")==="1974,1978,2066,2044,2079","fresh bit marginals");
+const div4=sum(Object.entries(freshSelected).filter(([k])=>parseInt(k,2)>0&&parseInt(k,2)%4===0).map(([,v])=>v));
+ck(div4===976,"conditional multiples of four");
+eq(sum(primary.background.map((v,i)=>(i+1)%4===0?v:0)),.2445305617764093,"period 8 background mass");
+eq(primary.rankings.find(x=>x.period===8).lr,.02806978921093184,"period 8 fitted background gain");
+const compBytes=readFileSync(new URL("review-comparator.json",here));
+ck(createHash("sha256").update(compBytes).digest("hex")==="880c4876a0574bfffcaaab7d0a31f0b61f0bcd75eb9c034dca3b408d188095e3","comparator artifact hash");
+const comp=JSON.parse(compBytes);
+ck(comp.qpu_seconds===0&&comp.rows.length===4&&comp.rows.every(x=>x.trials.length===3&&x.max_oracle_matrix_error<1e-10&&x.trials.every(t=>t.max_distribution_error<1e-9)),"review comparator");
+const display=["Dense unitary","Original structured","Generic basis permutation","Stock wire permutation"];
+for(let i=0;i<4;i++){const x=comp.rows[i].selected;ck(paper.includes("| "+display[i]+" | "+x.cz+" | "+x.depth+" |"),"comparator table");}
+console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,
+ jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],registered_studies:5,
+ additional_qpu_seconds:finalExecution.actual_billed_qpu_seconds+confirmationExecution.actual_billed_qpu_seconds,
+ final10:{jobs:1,shots:final10Total,accepted:finalCount,feasibility_gate:final10.feasibilityGate},
+ campaign_including_final10:{jobs:T[0]+1,shots:T[1]+final10Total,billed_qpu_seconds:T[2]+finalExecution.actual_billed_qpu_seconds},
+ period_confirmation:{jobs:1,shots:confirmationTotal,primary_passed:confirmation.primary_passed,
+  billed_qpu_seconds:confirmationExecution.actual_billed_qpu_seconds},
+ campaign_closed:{jobs:T[0]+2,shots:T[1]+final10Total+confirmationTotal,
+  billed_qpu_seconds:T[2]+finalExecution.actual_billed_qpu_seconds+confirmationExecution.actual_billed_qpu_seconds}}));
