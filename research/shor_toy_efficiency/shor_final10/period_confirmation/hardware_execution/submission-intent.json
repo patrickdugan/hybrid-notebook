@@ -1,0 +1,83 @@
+{
+  "authorization": "User authorized one six-PUB job, waived the reserve, and explicitly approved the timing override at seven seconds.",
+  "backend": "ibm_fez",
+  "balance_before_seconds": 63,
+  "created_at_utc": "2026-12-08T09:58:28.519671+00:00",
+  "executed_pubs": [
+    {
+      "circuit": "selected",
+      "id": "selected_1",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected",
+      "id": "selected_2",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected",
+      "id": "selected_3",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected",
+      "id": "selected_4",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected_readout_zero",
+      "id": "selected_readout_zero",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected_readout_one",
+      "id": "selected_readout_one",
+      "shots": 1024
+    }
+  ],
+  "physical_path": [
+    105,
+    117,
+    125,
+    124,
+    123,
+    136,
+    143,
+    144,
+    145,
+    146
+  ],
+  "physical_qpy_sha256": "55b498da42198d2f05e2fce4a171215fa12120b56e4ecf4a0c6e7becff0c0276",
+  "protected_reserve_seconds": null,
+  "protocol_sha256": "e84087be7fcd930bbfef36989aa79008198cd70067a65e21d20ef605a2b111ac",
+  "pub_order": [
+    "selected",
+    "selected",
+    "selected",
+    "selected",
+    "selected_readout_zero",
+    "selected_readout_one"
+  ],
+  "rep_delay_s": 0.00025,
+  "requested_limit_seconds": 7,
+  "scheduler_timing_requested": true,
+  "shots_per_pub": {
+    "selected_1": 1024,
+    "selected_2": 1024,
+    "selected_3": 1024,
+    "selected_4": 1024,
+    "selected_readout_one": 1024,
+    "selected_readout_zero": 1024
+  },
+  "tag": "final10-period-confirm-55b498da42198d2f-6pub",
+  "timing_override": true,
+  "total_shots": 6144,
+  "wire_fingerprints": {
+    "selected_1": "a86d7e330764271e823175d639899384f09a443836bf8e90aa071c8acecad808",
+    "selected_2": "a86d7e330764271e823175d639899384f09a443836bf8e90aa071c8acecad808",
+    "selected_3": "a86d7e330764271e823175d639899384f09a443836bf8e90aa071c8acecad808",
+    "selected_4": "a86d7e330764271e823175d639899384f09a443836bf8e90aa071c8acecad808",
+    "selected_readout_one": "eaa9e7af0914e2a21410dd9c23e8e25b44198efc0ab0b1f538ca0e48ac27ecf9",
+    "selected_readout_zero": "4d6aa61cd9c152d7d63d5c4d287e97fceda5fb95a9adf02841eb9c6f64718f2b"
+  }
+}

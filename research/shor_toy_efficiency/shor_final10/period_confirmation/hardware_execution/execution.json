@@ -1,0 +1,102 @@
+{
+  "physical_qpy_sha256": "55b498da42198d2f05e2fce4a171215fa12120b56e4ecf4a0c6e7becff0c0276",
+  "physical_path": [
+    105,
+    117,
+    125,
+    124,
+    123,
+    136,
+    143,
+    144,
+    145,
+    146
+  ],
+  "pub_order": [
+    "selected",
+    "selected",
+    "selected",
+    "selected",
+    "selected_readout_zero",
+    "selected_readout_one"
+  ],
+  "executed_pubs": [
+    {
+      "circuit": "selected",
+      "id": "selected_1",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected",
+      "id": "selected_2",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected",
+      "id": "selected_3",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected",
+      "id": "selected_4",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected_readout_zero",
+      "id": "selected_readout_zero",
+      "shots": 1024
+    },
+    {
+      "circuit": "selected_readout_one",
+      "id": "selected_readout_one",
+      "shots": 1024
+    }
+  ],
+  "shots_per_pub": {
+    "selected_1": 1024,
+    "selected_2": 1024,
+    "selected_3": 1024,
+    "selected_4": 1024,
+    "selected_readout_one": 1024,
+    "selected_readout_zero": 1024
+  },
+  "total_shots": 6144,
+  "job_id": "dcbt9h247qes73bnbe1g",
+  "backend": "ibm_fez",
+  "status": "DONE",
+  "checked_at_utc": "2026-12-08T09:59:13.308382+00:00",
+  "job_metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.0,qiskit-2.6.2*,qiskit_aer-0.18.2",
+    "timestamps": {
+      "created": "2026-12-08T09:58:28.975504Z",
+      "finished": "2026-12-08T09:58:36.399817Z",
+      "running": "2026-12-08T09:58:30.475449Z"
+    },
+    "usage": {
+      "qpu_charge_time_seconds": 4,
+      "value": 0.05669,
+      "unit": "resource_units",
+      "status": "complete",
+      "details": [
+        {
+          "value": 0.05669,
+          "unit": "resource_units",
+          "metric": {
+            "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+            "value": 4
+          }
+        }
+      ]
+    },
+    "circuits_execution_time_ns": 1689300480
+  },
+  "actual_billed_qpu_seconds": 4,
+  "remaining_account_seconds": 59,
+  "provider_fingerprints_verified": true,
+  "provider_parameters_equal_submitted": true,
+  "counts_verified": true,
+  "pub_counts_sha256": "4bdfd7b25cfdb6f538f2fc69e26d299f88d5817619fc73d9b4be44b1fc21a894",
+  "counts_sha256": "1b35988c0d4daeeea53c98661092e3fd39da46bfc8e4c5c6fcfa1c635bf4b8c8",
+  "pubs_with_scheduler_timing": 6
+}
