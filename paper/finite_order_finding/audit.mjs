@@ -131,8 +131,53 @@ ck(finalExecution.total_shots === final10Total && finalExecution.provider_finger
    "final10 finalized receipt");
 ck(paper.includes("210 of 1,024") && paper.includes("[16.26%, 24.75%]") && paper.includes("0.62636"),
    "final10 manuscript metrics");
+
+const confirmation = I.periodConfirm;
+const confirmationExecution = I.periodConfirmExecution;
+const confirmationTotal = raw(I.periodConfirmPubs, 6, 1024, 5);
+const confirmationPubs = confirmationExecution.executed_pubs;
+ck(confirmationPubs.map(pub => pub.circuit).join(",") ===
+   "selected,selected,selected,selected,selected_readout_zero,selected_readout_one", "confirmation PUB order");
+ck(new Set(confirmationPubs.map(pub => pub.id)).size === 6
+   && confirmationPubs.every(pub => pub.shots === 1024 && pub.id in I.periodConfirmPubs),
+   "confirmation distinct PUB receipts");
+const freshSelected = I.periodConfirmCounts.selected;
+for (let y = 0; y < 32; y++) {
+ const bits = y.toString(2).padStart(5, "0");
+ const pooled = sum(confirmationPubs.slice(0, 4).map(pub => I.periodConfirmPubs[pub.id][bits] ?? 0));
+ ck(pooled === (freshSelected[bits] ?? 0), "confirmation fresh-only aggregation");
+}
+for (const name of ["selected_readout_zero", "selected_readout_one"]) {
+ const pooled = I.periodConfirmCounts[name];
+ const rawControl = I.periodConfirmPubs[name];
+ ck(Object.keys(pooled).length === Object.keys(rawControl).length
+    && Object.entries(rawControl).every(([bits, n]) => pooled[bits] === n), "confirmation control identity");
+}
+const primary = confirmation.primary;
+ck(confirmation.job_id === confirmationExecution.job_id && confirmation.job_id !== finalExecution.job_id
+   && confirmation.raw_shots === 4096 && confirmation.conditional_shots === 4096 - freshSelected["00000"]
+   && confirmation.conditional_shots === 3974 && confirmation.quality_passed, "confirmation independence and quality");
+ck(primary.rankings.length === 30 && new Set(primary.rankings.map(row => row.period)).size === 30
+   && primary.draws === 8192 && primary.target_rank === 14 && !primary.unique_target_winner
+   && !confirmation.primary_passed, "confirmation registered decision");
+eq(primary.scan_tail, (primary.scan_hits + 1) / 8193, "confirmation full-scan correction");
+eq(primary.scan_tail, 0.6453069693640913, "confirmation full-scan result");
+const freshRecovery = sum(finalBins.map(y => freshSelected[y.toString(2).padStart(5, "0")] ?? 0)) / 4096;
+eq(confirmation.new_recovery.rate, freshRecovery, "confirmation ordinary recovery");
+eq(confirmation.new_recovery.tv_to_ideal,
+   sum(finalIdeal.map((v, y) => Math.abs((freshSelected[y.toString(2).padStart(5, "0")] ?? 0) / 4096 - v))) / 2,
+   "confirmation total variation");
+eq(confirmation.readout_controls.zero, I.periodConfirmPubs.selected_readout_zero["00000"] / 1024, "confirmation zero control");
+eq(confirmation.readout_controls.one, I.periodConfirmPubs.selected_readout_one["11111"] / 1024, "confirmation one control");
+ck(confirmationExecution.shots_total === confirmationTotal && confirmationExecution.provider_fingerprints_verified
+   && confirmationExecution.actual_billed_qpu_seconds === 4 && confirmationExecution.remaining_after_seconds === 59
+   && paper.includes("0.6453") && paper.includes("74,752"), "confirmation accounting and manuscript");
 console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,
  jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],registered_studies:5,
- additional_qpu_seconds:finalExecution.actual_billed_qpu_seconds,
+ additional_qpu_seconds:finalExecution.actual_billed_qpu_seconds+confirmationExecution.actual_billed_qpu_seconds,
  final10:{jobs:1,shots:final10Total,accepted:finalCount,feasibility_gate:final10.feasibilityGate},
- campaign_including_final10:{jobs:T[0]+1,shots:T[1]+final10Total,billed_qpu_seconds:T[2]+finalExecution.actual_billed_qpu_seconds}}));
+ campaign_including_final10:{jobs:T[0]+1,shots:T[1]+final10Total,billed_qpu_seconds:T[2]+finalExecution.actual_billed_qpu_seconds},
+ period_confirmation:{jobs:1,shots:confirmationTotal,primary_passed:confirmation.primary_passed,
+  billed_qpu_seconds:confirmationExecution.actual_billed_qpu_seconds},
+ campaign_closed:{jobs:T[0]+2,shots:T[1]+final10Total+confirmationTotal,
+  billed_qpu_seconds:T[2]+finalExecution.actual_billed_qpu_seconds+confirmationExecution.actual_billed_qpu_seconds}}));
