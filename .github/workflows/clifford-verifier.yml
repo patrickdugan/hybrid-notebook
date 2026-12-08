@@ -1,0 +1,48 @@
+name: Clifford Lean verifier
+on:
+  pull_request:
+    paths:
+      - 'apps/clifford-verifier/**'
+      - '.github/workflows/clifford-verifier.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: apps/clifford-verifier
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: false
+      - name: Compile Lean signed semantics and bridge
+        working-directory: apps/clifford-verifier
+        run: |
+          set -euo pipefail
+          lake build | tee /tmp/bridge.log
+          lake env lean SignedBridge.lean | tee /tmp/bridge-axioms.log
+          if grep -Eq 'sorryAx|ofReduceBool|uses .sorry.' /tmp/bridge-axioms.log /tmp/bridge.log; then exit 1; fi
+      - name: Deterministic signed matrix and certificate generator tests
+        run: node apps/clifford-verifier/test.js
+      - name: Kernel check every positive and negative fixture
+        run: |
+          set -euo pipefail
+          node apps/clifford-verifier/cli.js fixtures /tmp/clifford-certificates
+          node -e 'const r=require("/tmp/clifford-certificates/kernel-receipt.json"); if(r.kernelChecked!==10||r.unsupported!==2||r.qpuSeconds!==0)throw Error("gate")'
+          cp /tmp/bridge-axioms.log /tmp/clifford-certificates/
+          cp /tmp/bridge.log /tmp/clifford-certificates/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clifford-kernel-receipts
+          path: /tmp/clifford-certificates

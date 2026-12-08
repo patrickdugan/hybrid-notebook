@@ -1,0 +1,932 @@
+{
+  "schema": "clifford-verifier-v1",
+  "kernelStatus": "pending",
+  "fixtures": [
+    {
+      "id": "clifford-cancellation",
+      "status": "EQUIVALENT_CANDIDATE",
+      "n": 2,
+      "original": [
+        [
+          "h",
+          0
+        ],
+        [
+          "h",
+          0
+        ],
+        [
+          "cx",
+          0,
+          1
+        ],
+        [
+          "cx",
+          0,
+          1
+        ],
+        [
+          "s",
+          1
+        ],
+        [
+          "sdg",
+          1
+        ]
+      ],
+      "rewritten": [],
+      "originalImages": [
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 2,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 2,
+          "k": 0
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 2,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 2,
+          "k": 0
+        }
+      ],
+      "generators": 4,
+      "matrixColumnChecks": 32,
+      "pivot": {
+        "column": 0,
+        "row": 0,
+        "originalPivot": [
+          "2",
+          "0"
+        ],
+        "rewrittenPivot": [
+          "1",
+          "0"
+        ],
+        "originalScale": "4",
+        "rewrittenScale": "1"
+      }
+    },
+    {
+      "id": "valid-commutation",
+      "status": "EQUIVALENT_CANDIDATE",
+      "n": 2,
+      "original": [
+        [
+          "h",
+          0
+        ],
+        [
+          "z",
+          1
+        ]
+      ],
+      "rewritten": [
+        [
+          "z",
+          1
+        ],
+        [
+          "h",
+          0
+        ]
+      ],
+      "originalImages": [
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 2,
+          "z": 0,
+          "k": 2
+        },
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 2,
+          "k": 0
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 2,
+          "z": 0,
+          "k": 2
+        },
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 2,
+          "k": 0
+        }
+      ],
+      "generators": 4,
+      "matrixColumnChecks": 32,
+      "pivot": {
+        "column": 0,
+        "row": 0,
+        "originalPivot": [
+          "1",
+          "0"
+        ],
+        "rewrittenPivot": [
+          "1",
+          "0"
+        ],
+        "originalScale": "2",
+        "rewrittenScale": "2"
+      }
+    },
+    {
+      "id": "global-phase",
+      "status": "EQUIVALENT_CANDIDATE",
+      "n": 1,
+      "original": [
+        [
+          "x",
+          0
+        ],
+        [
+          "z",
+          0
+        ]
+      ],
+      "rewritten": [
+        [
+          "z",
+          0
+        ],
+        [
+          "x",
+          0
+        ]
+      ],
+      "originalImages": [
+        {
+          "x": 1,
+          "z": 0,
+          "k": 2
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 2
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 1,
+          "z": 0,
+          "k": 2
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 2
+        }
+      ],
+      "generators": 2,
+      "matrixColumnChecks": 8,
+      "pivot": {
+        "column": 0,
+        "row": 1,
+        "originalPivot": [
+          "-1",
+          "0"
+        ],
+        "rewrittenPivot": [
+          "1",
+          "0"
+        ],
+        "originalScale": "1",
+        "rewrittenScale": "1"
+      }
+    },
+    {
+      "id": "cnot-cz-rewrite",
+      "status": "EQUIVALENT_CANDIDATE",
+      "n": 2,
+      "original": [
+        [
+          "h",
+          1
+        ],
+        [
+          "cx",
+          0,
+          1
+        ],
+        [
+          "h",
+          1
+        ]
+      ],
+      "rewritten": [
+        [
+          "h",
+          1
+        ],
+        [
+          "cx",
+          0,
+          1
+        ],
+        [
+          "h",
+          1
+        ]
+      ],
+      "originalImages": [
+        {
+          "x": 1,
+          "z": 2,
+          "k": 0
+        },
+        {
+          "x": 2,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 2,
+          "k": 0
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 1,
+          "z": 2,
+          "k": 0
+        },
+        {
+          "x": 2,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 2,
+          "k": 0
+        }
+      ],
+      "generators": 4,
+      "matrixColumnChecks": 32,
+      "pivot": {
+        "column": 0,
+        "row": 0,
+        "originalPivot": [
+          "2",
+          "0"
+        ],
+        "rewrittenPivot": [
+          "2",
+          "0"
+        ],
+        "originalScale": "4",
+        "rewrittenScale": "4"
+      }
+    },
+    {
+      "id": "dropped-z",
+      "status": "COUNTEREXAMPLE_CANDIDATE",
+      "n": 1,
+      "original": [
+        [
+          "z",
+          0
+        ]
+      ],
+      "rewritten": [],
+      "originalImages": [
+        {
+          "x": 1,
+          "z": 0,
+          "k": 2
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        }
+      ],
+      "generators": 2,
+      "matrixColumnChecks": 8,
+      "witness": {
+        "generatorIndex": 0,
+        "observable": "X",
+        "inputProductStateQ0First": [
+          {
+            "axis": "X",
+            "eigenvalue": 1
+          }
+        ],
+        "preparation": [
+          [
+            "h",
+            0
+          ]
+        ],
+        "originalExpectation": -1,
+        "rewrittenExpectation": 1,
+        "originalImage": {
+          "axes": [
+            "X"
+          ],
+          "sign": -1,
+          "pauli": "X"
+        },
+        "rewrittenImage": {
+          "axes": [
+            "X"
+          ],
+          "sign": 1,
+          "pauli": "X"
+        }
+      }
+    },
+    {
+      "id": "wrong-cnot",
+      "status": "COUNTEREXAMPLE_CANDIDATE",
+      "n": 2,
+      "original": [
+        [
+          "cx",
+          0,
+          1
+        ]
+      ],
+      "rewritten": [
+        [
+          "cx",
+          1,
+          0
+        ]
+      ],
+      "originalImages": [
+        {
+          "x": 3,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 2,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 3,
+          "k": 0
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 3,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 3,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 2,
+          "k": 0
+        }
+      ],
+      "generators": 4,
+      "matrixColumnChecks": 32,
+      "witness": {
+        "generatorIndex": 0,
+        "observable": "IX",
+        "inputProductStateQ0First": [
+          {
+            "axis": "X",
+            "eigenvalue": 1
+          },
+          {
+            "axis": "X",
+            "eigenvalue": -1
+          }
+        ],
+        "preparation": [
+          [
+            "h",
+            0
+          ],
+          [
+            "x",
+            1
+          ],
+          [
+            "h",
+            1
+          ]
+        ],
+        "originalExpectation": -1,
+        "rewrittenExpectation": 1,
+        "originalImage": {
+          "axes": [
+            "X",
+            "X"
+          ],
+          "sign": 1,
+          "pauli": "XX"
+        },
+        "rewrittenImage": {
+          "axes": [
+            "X",
+            "I"
+          ],
+          "sign": 1,
+          "pauli": "IX"
+        }
+      }
+    },
+    {
+      "id": "dropped-s",
+      "status": "COUNTEREXAMPLE_CANDIDATE",
+      "n": 1,
+      "original": [
+        [
+          "s",
+          0
+        ]
+      ],
+      "rewritten": [],
+      "originalImages": [
+        {
+          "x": 1,
+          "z": 1,
+          "k": 3
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        }
+      ],
+      "generators": 2,
+      "matrixColumnChecks": 8,
+      "witness": {
+        "generatorIndex": 0,
+        "observable": "X",
+        "inputProductStateQ0First": [
+          {
+            "axis": "Y",
+            "eigenvalue": 1
+          }
+        ],
+        "preparation": [
+          [
+            "h",
+            0
+          ],
+          [
+            "s",
+            0
+          ]
+        ],
+        "originalExpectation": -1,
+        "rewrittenExpectation": 0,
+        "originalImage": {
+          "axes": [
+            "Y"
+          ],
+          "sign": -1,
+          "pauli": "Y"
+        },
+        "rewrittenImage": {
+          "axes": [
+            "X"
+          ],
+          "sign": 1,
+          "pauli": "X"
+        }
+      }
+    },
+    {
+      "id": "non-clifford-t",
+      "status": "UNSUPPORTED",
+      "reason": "unsupported operation: t"
+    },
+    {
+      "id": "non-clifford-angle",
+      "status": "UNSUPPORTED",
+      "reason": "rz90 requires integer quarter turns"
+    },
+    {
+      "id": "shor01-preparation-m3",
+      "status": "EQUIVALENT_CANDIDATE",
+      "n": 4,
+      "original": [
+        [
+          "x",
+          3
+        ],
+        [
+          "h",
+          0
+        ],
+        [
+          "h",
+          1
+        ],
+        [
+          "h",
+          2
+        ]
+      ],
+      "rewritten": [
+        [
+          "h",
+          0
+        ],
+        [
+          "h",
+          1
+        ],
+        [
+          "h",
+          2
+        ],
+        [
+          "x",
+          3
+        ]
+      ],
+      "originalImages": [
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 2,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 4,
+          "k": 0
+        },
+        {
+          "x": 8,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 2,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 4,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 8,
+          "k": 2
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 2,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 4,
+          "k": 0
+        },
+        {
+          "x": 8,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 2,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 4,
+          "z": 0,
+          "k": 0
+        },
+        {
+          "x": 0,
+          "z": 8,
+          "k": 2
+        }
+      ],
+      "generators": 8,
+      "matrixColumnChecks": 256,
+      "pivot": {
+        "column": 0,
+        "row": 8,
+        "originalPivot": [
+          "1",
+          "0"
+        ],
+        "rewrittenPivot": [
+          "1",
+          "0"
+        ],
+        "originalScale": "8",
+        "rewrittenScale": "8"
+      },
+      "source": {
+        "commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+        "path": "research/shor_toy_efficiency/shor01/build.py",
+        "lines": "95-98",
+        "scope": "m=3 preparation only on q0..q3; other work wires untouched; reorder commuting X and H gates"
+      }
+    },
+    {
+      "id": "shor-stage08-native-h",
+      "status": "EQUIVALENT_CANDIDATE",
+      "n": 1,
+      "original": [
+        [
+          "s",
+          0
+        ],
+        [
+          "h",
+          0
+        ],
+        [
+          "s",
+          0
+        ],
+        [
+          "h",
+          0
+        ],
+        [
+          "s",
+          0
+        ]
+      ],
+      "rewritten": [
+        [
+          "h",
+          0
+        ]
+      ],
+      "originalImages": [
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 1,
+          "z": 0,
+          "k": 0
+        }
+      ],
+      "generators": 2,
+      "matrixColumnChecks": 8,
+      "pivot": {
+        "column": 0,
+        "row": 0,
+        "originalPivot": [
+          "1",
+          "1"
+        ],
+        "rewrittenPivot": [
+          "1",
+          "0"
+        ],
+        "originalScale": "4",
+        "rewrittenScale": "2"
+      },
+      "source": {
+        "commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+        "path": "research/shor_toy_efficiency/tensor_stage08/build_candidate.py",
+        "lines": "80-81",
+        "scope": "native H helper only, logical operand remapped to q0; exact pi/2 RZ and SX interpreted up to scalar"
+      }
+    },
+    {
+      "id": "shor-stage08-y-readout",
+      "status": "EQUIVALENT_CANDIDATE",
+      "n": 1,
+      "original": [
+        [
+          "sdg",
+          0
+        ],
+        [
+          "s",
+          0
+        ],
+        [
+          "h",
+          0
+        ],
+        [
+          "s",
+          0
+        ],
+        [
+          "h",
+          0
+        ],
+        [
+          "s",
+          0
+        ]
+      ],
+      "rewritten": [
+        [
+          "sdg",
+          0
+        ],
+        [
+          "h",
+          0
+        ]
+      ],
+      "originalImages": [
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 1,
+          "z": 1,
+          "k": 1
+        }
+      ],
+      "rewrittenImages": [
+        {
+          "x": 0,
+          "z": 1,
+          "k": 0
+        },
+        {
+          "x": 1,
+          "z": 1,
+          "k": 1
+        }
+      ],
+      "generators": 2,
+      "matrixColumnChecks": 8,
+      "pivot": {
+        "column": 0,
+        "row": 0,
+        "originalPivot": [
+          "1",
+          "1"
+        ],
+        "rewrittenPivot": [
+          "1",
+          "0"
+        ],
+        "originalScale": "4",
+        "rewrittenScale": "2"
+      },
+      "source": {
+        "commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+        "path": "research/shor_toy_efficiency/tensor_stage08/build_candidate.py",
+        "lines": "80-81,108-110",
+        "scope": "unitary Y-basis readout suffix only; before measurement; no timing, barriers, feedforward or reset certified"
+      }
+    }
+  ],
+  "randomAudit": {
+    "circuits": 96,
+    "signedMatrixColumnChecks": 4704
+  },
+  "qpuSeconds": 0,
+  "mathcan": {
+    "commit": "8664c6bac3ddbd96582542653f3833b3477f8422",
+    "blob": "495a64d2c0db4b61ae5ee6f1cbd0460d935651ba"
+  }
+}

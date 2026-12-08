@@ -1,0 +1,303 @@
+[
+  {
+    "id": "clifford-cancellation",
+    "n": 2,
+    "original": [
+      [
+        "h",
+        0
+      ],
+      [
+        "h",
+        0
+      ],
+      [
+        "cx",
+        0,
+        1
+      ],
+      [
+        "cx",
+        0,
+        1
+      ],
+      [
+        "s",
+        1
+      ],
+      [
+        "sdg",
+        1
+      ]
+    ],
+    "rewritten": [],
+    "expect": "EQUIVALENT_CANDIDATE"
+  },
+  {
+    "id": "valid-commutation",
+    "n": 2,
+    "original": [
+      [
+        "h",
+        0
+      ],
+      [
+        "z",
+        1
+      ]
+    ],
+    "rewritten": [
+      [
+        "z",
+        1
+      ],
+      [
+        "h",
+        0
+      ]
+    ],
+    "expect": "EQUIVALENT_CANDIDATE"
+  },
+  {
+    "id": "global-phase",
+    "n": 1,
+    "original": [
+      [
+        "x",
+        0
+      ],
+      [
+        "z",
+        0
+      ]
+    ],
+    "rewritten": [
+      [
+        "z",
+        0
+      ],
+      [
+        "x",
+        0
+      ]
+    ],
+    "expect": "EQUIVALENT_CANDIDATE"
+  },
+  {
+    "id": "cnot-cz-rewrite",
+    "n": 2,
+    "original": [
+      [
+        "h",
+        1
+      ],
+      [
+        "cx",
+        0,
+        1
+      ],
+      [
+        "h",
+        1
+      ]
+    ],
+    "rewritten": [
+      [
+        "cz",
+        0,
+        1
+      ]
+    ],
+    "expect": "EQUIVALENT_CANDIDATE"
+  },
+  {
+    "id": "dropped-z",
+    "n": 1,
+    "original": [
+      [
+        "z",
+        0
+      ]
+    ],
+    "rewritten": [],
+    "expect": "COUNTEREXAMPLE_CANDIDATE"
+  },
+  {
+    "id": "wrong-cnot",
+    "n": 2,
+    "original": [
+      [
+        "cx",
+        0,
+        1
+      ]
+    ],
+    "rewritten": [
+      [
+        "cx",
+        1,
+        0
+      ]
+    ],
+    "expect": "COUNTEREXAMPLE_CANDIDATE"
+  },
+  {
+    "id": "dropped-s",
+    "n": 1,
+    "original": [
+      [
+        "s",
+        0
+      ]
+    ],
+    "rewritten": [],
+    "expect": "COUNTEREXAMPLE_CANDIDATE"
+  },
+  {
+    "id": "non-clifford-t",
+    "n": 1,
+    "original": [
+      [
+        "t",
+        0
+      ]
+    ],
+    "rewritten": [],
+    "expect": "UNSUPPORTED"
+  },
+  {
+    "id": "non-clifford-angle",
+    "n": 1,
+    "original": [
+      [
+        "rz90",
+        0,
+        0.5
+      ]
+    ],
+    "rewritten": [],
+    "expect": "UNSUPPORTED"
+  },
+  {
+    "id": "shor01-preparation-m3",
+    "n": 4,
+    "original": [
+      [
+        "x",
+        3
+      ],
+      [
+        "h",
+        0
+      ],
+      [
+        "h",
+        1
+      ],
+      [
+        "h",
+        2
+      ]
+    ],
+    "rewritten": [
+      [
+        "h",
+        0
+      ],
+      [
+        "h",
+        1
+      ],
+      [
+        "h",
+        2
+      ],
+      [
+        "x",
+        3
+      ]
+    ],
+    "expect": "EQUIVALENT_CANDIDATE",
+    "source": {
+      "commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+      "path": "research/shor_toy_efficiency/shor01/build.py",
+      "lines": "95-98",
+      "scope": "m=3 preparation only on q0..q3; other work wires untouched; reorder commuting X and H gates"
+    }
+  },
+  {
+    "id": "shor-stage08-native-h",
+    "n": 1,
+    "original": [
+      [
+        "rz90",
+        0,
+        1
+      ],
+      [
+        "sx",
+        0
+      ],
+      [
+        "rz90",
+        0,
+        1
+      ]
+    ],
+    "rewritten": [
+      [
+        "h",
+        0
+      ]
+    ],
+    "expect": "EQUIVALENT_CANDIDATE",
+    "source": {
+      "commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+      "path": "research/shor_toy_efficiency/tensor_stage08/build_candidate.py",
+      "lines": "80-81",
+      "scope": "native H helper only, logical operand remapped to q0; exact pi/2 RZ and SX interpreted up to scalar"
+    }
+  },
+  {
+    "id": "shor-stage08-y-readout",
+    "n": 1,
+    "original": [
+      [
+        "rz90",
+        0,
+        -1
+      ],
+      [
+        "rz90",
+        0,
+        1
+      ],
+      [
+        "sx",
+        0
+      ],
+      [
+        "rz90",
+        0,
+        1
+      ]
+    ],
+    "rewritten": [
+      [
+        "sdg",
+        0
+      ],
+      [
+        "h",
+        0
+      ]
+    ],
+    "expect": "EQUIVALENT_CANDIDATE",
+    "source": {
+      "commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+      "path": "research/shor_toy_efficiency/tensor_stage08/build_candidate.py",
+      "lines": "80-81,108-110",
+      "scope": "unitary Y-basis readout suffix only; before measurement; no timing, barriers, feedforward or reset certified"
+    }
+  }
+]
