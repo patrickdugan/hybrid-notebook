@@ -29,6 +29,12 @@ jobs:
           python "$p/analyze.py" selftest
           python "$p/build.py" --out /tmp/native05-cpu
           sha256sum /tmp/native05-cpu/*
+      - name: Replay the published campaign receipts offline
+        if: ${{ hashFiles('research/toy_ec_notebook/native05/artifacts/artifact-sha256.json') != '' }}
+        run: |
+          python -m pip install qiskit-ibm-runtime==0.52.0
+          p=research/toy_ec_notebook/native05
+          python "$p/replay_receipts.py" --bundle "$p/artifacts"
       - uses: actions/upload-artifact@v4
         with:
           name: toy-ec-native05-cpu

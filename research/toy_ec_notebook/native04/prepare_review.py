@@ -136,7 +136,7 @@ def embed(circuits,receipt,backend,sites,*,qpy_output=None):
         qpy_output.write_bytes(raw)
     return restored,digest(raw)
 
-def prepare_wire(circuits,backend,rep,*,tags=None):
+def prepare_wire(circuits,backend,rep,*,tags=None,shots=SHOTS,cap=CAP):
     # No Runtime service, authenticated session, or actual POST.
     from qiskit_ibm_runtime import Executor
     from qiskit_ibm_runtime.api.rest.runtime import Runtime
@@ -144,7 +144,7 @@ def prepare_wire(circuits,backend,rep,*,tags=None):
     from qiskit_ibm_runtime.options_models import SamplerOptions
     from qiskit_ibm_runtime.quantum_program.params_converters import QUANTUM_PROGRAM_PARAMS_CONVERTERS
 
-    opts=SamplerOptions(max_execution_time=CAP)
+    opts=SamplerOptions(max_execution_time=cap)
     opts.execution.init_qubits=True
     opts.execution.rep_delay=rep
     opts.execution.scheduler_timing=True
@@ -153,7 +153,7 @@ def prepare_wire(circuits,backend,rep,*,tags=None):
     opts.dynamical_decoupling.enable=False
     if tags:
         opts.environment.job_tags=tags
-    program,execution=prepare(circuits,opts,shots=SHOTS,backend=backend)
+    program,execution=prepare(circuits,opts,shots=shots,backend=backend)
     program._semantic_role="sampler_v2"
     converter=QUANTUM_PROGRAM_PARAMS_CONVERTERS[Executor._SCHEMA_VERSION]
     params=converter.encoder(program,execution).model_dump(mode="json")
@@ -164,20 +164,20 @@ def prepare_wire(circuits,backend,rep,*,tags=None):
     ck(session.post.call_count==1 and session.post.call_args.args==("/jobs",),"mock serializer")
     raw=session.post.call_args.kwargs["data"].encode()
     envelope=json.loads(raw)
-    ck(envelope["backend"]==backend.name and envelope["cost"]==CAP,"mock envelope cap/backend")
+    ck(envelope["backend"]==backend.name and envelope["cost"]==cap,"mock envelope cap/backend")
     params=envelope["params"]
-    verify_runtime_params(params,circuits,rep)
+    verify_runtime_params(params,circuits,rep,shots=shots)
     return program,execution,raw
 
 
-def verify_runtime_params(params,circuits,rep):
+def verify_runtime_params(params,circuits,rep,*,shots=SHOTS):
     from qiskit_ibm_runtime.quantum_program.params_converters import QUANTUM_PROGRAM_PARAMS_CONVERTERS
 
     ck(params["options"]["scheduler_timing"] is True and params["options"]["init_qubits"] is True and params["options"]["rep_delay"]==rep,"wire options")
     ck(all(x["item_type"]=="circuit" for x in params["quantum_program"]["items"]),"unexpected samplex/extra items")
     converter=QUANTUM_PROGRAM_PARAMS_CONVERTERS[params["schema_version"]]
     decoded,_=converter.decoder(converter.model.model_validate(params))
-    ck(decoded.shots==SHOTS and len(decoded.items)==14,"wire shot contract")
+    ck(decoded.shots==shots and len(decoded.items)==len(circuits),"wire shot contract")
     for item,c in zip(decoded.items,circuits,strict=True):
         ck(signature(item.circuit)==signature(c),"wire signature "+c.name)
     return {c.name:fingerprint(item.circuit) for item,c in zip(decoded.items,circuits,strict=True)}
