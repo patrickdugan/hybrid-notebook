@@ -31,7 +31,7 @@ def verify_sequence(circuit, row, sites):
     # Locate the first and final spectator SX in relation to the three directives.
     pulses = [i for i, op in enumerate(recorded) if op["op"] == "sx" and op["q"] == [143]]
     ck(len(pulses) == 2 and pulses[1] > barriers[2], "spectator final pulse")
-    prefix = [(i, op["q"][0], op["c"][0]) for i, op in enumerate(recorded) if op["op"] == "measure"]
+    prefix = [[i, op["q"][0], op["c"][0]] for i, op in enumerate(recorded) if op["op"] == "measure"]
     ck([(site, bit) for _, site, bit in prefix] == [(123, 0), (136, 1), (136, 2), (143, 3)], "measurement map")
     ck(all(barriers[0] < i < barriers[1] for i, _, _ in prefix[:2]), "prefix order")
     if row["timing"] == "early":
@@ -50,10 +50,13 @@ def verify_sequence(circuit, row, sites):
     }
 
 
-def serialize(circuits, registry, backend, rep_delay):
+def prepare_executor(circuits, registry, backend, rep_delay, *, tags=None, scheduler_timing=False):
     options = SamplerOptions(max_execution_time=registry["proposed_cap_seconds"])
     options.execution.init_qubits = True
     options.execution.rep_delay = rep_delay
+    options.execution.scheduler_timing = scheduler_timing
+    if tags:
+        options.environment.job_tags = tags
     options.twirling.enable_gates = False
     options.twirling.enable_measure = False
     options.dynamical_decoupling.enable = False
@@ -62,6 +65,12 @@ def serialize(circuits, registry, backend, rep_delay):
     converter = QUANTUM_PROGRAM_PARAMS_CONVERTERS[runtime.Executor._SCHEMA_VERSION]
     params = converter.encoder(program, execution).model_dump(mode="json")
     payload = json.dumps(params, cls=RuntimeEncoder, separators=(",", ":")).encode()
+    rows = verify_runtime_params(payload, circuits, registry, rep_delay)
+    return program, execution, payload, rows
+
+
+def verify_runtime_params(payload, circuits, registry, rep_delay):
+    converter = QUANTUM_PROGRAM_PARAMS_CONVERTERS[json.loads(payload)["schema_version"]]
     decoded, decoded_options = converter.decoder(converter.model.model_validate_json(payload))
     ck(decoded.shots == registry["shots_per_pub"] and len(decoded.items) == 16, "Runtime PUB contract")
     ck(decoded_options.execution.init_qubits is True and decoded_options.execution.rep_delay == rep_delay,
@@ -73,7 +82,7 @@ def serialize(circuits, registry, backend, rep_delay):
            and actual.cregs == circuit.cregs and actual.global_phase == circuit.global_phase
            and actual.data == circuit.data, f"Runtime changed {circuit.name}")
         rows.append(verify_sequence(actual, row, registry["physical_sites"]))
-    return payload, rows
+    return rows
 
 
 def inspect_live(circuit, row, backend, calibration):
@@ -147,7 +156,7 @@ def check(archive_path, out):
     ck(config.max_shots >= registry["shots_per_pub"] and
        (config.max_experiments is None or config.max_experiments >= len(circuits)), "Live job size limits")
     rep_delay = config.default_rep_delay
-    payload, fingerprints = serialize(circuits, registry, backend, rep_delay)
+    _, _, payload, fingerprints = prepare_executor(circuits, registry, backend, rep_delay)
     calibration = {}
     reviews = [
         inspect_live(c, row, backend, calibration)
