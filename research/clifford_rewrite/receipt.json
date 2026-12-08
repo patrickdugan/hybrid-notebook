@@ -1,0 +1,1758 @@
+{
+  "id": "SIGNED-CLIFFORD-01",
+  "status": "passed",
+  "qpu_seconds": 0,
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "local_signed_matrix_oracle_checks": 160,
+  "signed_generator_comparisons": 66,
+  "kernel_checked_cases": 19,
+  "archive_slices": 6,
+  "totals": {
+    "DISTINGUISHABLE": 4,
+    "EQUIVALENT": 15,
+    "INVALID": 2,
+    "RESOURCE_LIMIT": 1,
+    "UNSUPPORTED": 3
+  },
+  "fixture_sha256": "fd217cf2e5cc6fffbc216138cf0b51bba94e24e2e98d63e33ad1475996f80f5d",
+  "results": [
+    {
+      "id": "cancel_h",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "h",
+            0
+          ],
+          [
+            "h",
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 1,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "X"
+          },
+          {
+            "negative": false,
+            "letters": "Z"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "X"
+          },
+          {
+            "negative": false,
+            "letters": "Z"
+          }
+        ],
+        "comparison_count": 2,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cancel_cx",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "cx",
+            0,
+            1
+          ],
+          [
+            "cx",
+            0,
+            1
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IZ"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IZ"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cancel_s",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "s",
+            0
+          ],
+          [
+            "sdg",
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 1,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "X"
+          },
+          {
+            "negative": false,
+            "letters": "Z"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "X"
+          },
+          {
+            "negative": false,
+            "letters": "Z"
+          }
+        ],
+        "comparison_count": 2,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "sx_squared",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "sx",
+            0
+          ],
+          [
+            "sx",
+            0
+          ]
+        ],
+        "rewritten": [
+          [
+            "x",
+            0
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 1,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "X"
+          },
+          {
+            "negative": true,
+            "letters": "Z"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "X"
+          },
+          {
+            "negative": true,
+            "letters": "Z"
+          }
+        ],
+        "comparison_count": 2,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "commute_disjoint",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "h",
+            0
+          ],
+          [
+            "z",
+            1
+          ]
+        ],
+        "rewritten": [
+          [
+            "z",
+            1
+          ],
+          [
+            "h",
+            0
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": true,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IZ"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": true,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IZ"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "commute_control_z",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "cx",
+            0,
+            1
+          ],
+          [
+            "z",
+            0
+          ]
+        ],
+        "rewritten": [
+          [
+            "z",
+            0
+          ],
+          [
+            "cx",
+            0,
+            1
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": true,
+            "letters": "XX"
+          },
+          {
+            "negative": false,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "ZZ"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": true,
+            "letters": "XX"
+          },
+          {
+            "negative": false,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "ZZ"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cz_via_cx",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "h",
+            1
+          ],
+          [
+            "cx",
+            0,
+            1
+          ],
+          [
+            "h",
+            1
+          ]
+        ],
+        "rewritten": [
+          [
+            "cz",
+            0,
+            1
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "XZ"
+          },
+          {
+            "negative": false,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "ZX"
+          },
+          {
+            "negative": false,
+            "letters": "IZ"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "XZ"
+          },
+          {
+            "negative": false,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "ZX"
+          },
+          {
+            "negative": false,
+            "letters": "IZ"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "swap_via_cx",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "cx",
+            0,
+            1
+          ],
+          [
+            "cx",
+            1,
+            0
+          ],
+          [
+            "cx",
+            0,
+            1
+          ]
+        ],
+        "rewritten": [
+          [
+            "swap",
+            0,
+            1
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IZ"
+          },
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "ZI"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IZ"
+          },
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "ZI"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "global_phase_xz",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "x",
+            0
+          ],
+          [
+            "z",
+            0
+          ]
+        ],
+        "rewritten": [
+          [
+            "z",
+            0
+          ],
+          [
+            "x",
+            0
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 1,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "original_images": [
+          {
+            "negative": true,
+            "letters": "X"
+          },
+          {
+            "negative": true,
+            "letters": "Z"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": true,
+            "letters": "X"
+          },
+          {
+            "negative": true,
+            "letters": "Z"
+          }
+        ],
+        "comparison_count": 2,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "dropped_z",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "z",
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "DISTINGUISHABLE",
+      "result": {
+        "status": "DISTINGUISHABLE",
+        "n": 1,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "original_images": [
+          {
+            "negative": true,
+            "letters": "X"
+          },
+          {
+            "negative": false,
+            "letters": "Z"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "X"
+          },
+          {
+            "negative": false,
+            "letters": "Z"
+          }
+        ],
+        "comparison_count": 2,
+        "lean_verified": true,
+        "witness": {
+          "generator_index": 0,
+          "observable": "X",
+          "input_axes": "X",
+          "input_states": [
+            "|+>"
+          ],
+          "original_expectation": -1,
+          "rewritten_expectation": 1,
+          "original_image": {
+            "negative": true,
+            "letters": "X"
+          },
+          "rewritten_image": {
+            "negative": false,
+            "letters": "X"
+          }
+        }
+      }
+    },
+    {
+      "id": "dropped_h",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "h",
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "DISTINGUISHABLE",
+      "result": {
+        "status": "DISTINGUISHABLE",
+        "n": 1,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "Z"
+          },
+          {
+            "negative": false,
+            "letters": "X"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "X"
+          },
+          {
+            "negative": false,
+            "letters": "Z"
+          }
+        ],
+        "comparison_count": 2,
+        "lean_verified": true,
+        "witness": {
+          "generator_index": 0,
+          "observable": "X",
+          "input_axes": "X",
+          "input_states": [
+            "|+>"
+          ],
+          "original_expectation": 0,
+          "rewritten_expectation": 1,
+          "original_image": {
+            "negative": false,
+            "letters": "Z"
+          },
+          "rewritten_image": {
+            "negative": false,
+            "letters": "X"
+          }
+        }
+      }
+    },
+    {
+      "id": "wrong_s_direction",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "s",
+            0
+          ]
+        ],
+        "rewritten": [
+          [
+            "sdg",
+            0
+          ]
+        ]
+      },
+      "expected": "DISTINGUISHABLE",
+      "result": {
+        "status": "DISTINGUISHABLE",
+        "n": 1,
+        "generators": [
+          "X",
+          "Z"
+        ],
+        "original_images": [
+          {
+            "negative": true,
+            "letters": "Y"
+          },
+          {
+            "negative": false,
+            "letters": "Z"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "Y"
+          },
+          {
+            "negative": false,
+            "letters": "Z"
+          }
+        ],
+        "comparison_count": 2,
+        "lean_verified": true,
+        "witness": {
+          "generator_index": 0,
+          "observable": "X",
+          "input_axes": "Y",
+          "input_states": [
+            "|+i>"
+          ],
+          "original_expectation": -1,
+          "rewritten_expectation": 1,
+          "original_image": {
+            "negative": true,
+            "letters": "Y"
+          },
+          "rewritten_image": {
+            "negative": false,
+            "letters": "Y"
+          }
+        }
+      }
+    },
+    {
+      "id": "invalid_commute",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "cx",
+            0,
+            1
+          ],
+          [
+            "x",
+            0
+          ]
+        ],
+        "rewritten": [
+          [
+            "x",
+            0
+          ],
+          [
+            "cx",
+            0,
+            1
+          ]
+        ]
+      },
+      "expected": "DISTINGUISHABLE",
+      "result": {
+        "status": "DISTINGUISHABLE",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "XX"
+          },
+          {
+            "negative": true,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "ZZ"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "XX"
+          },
+          {
+            "negative": true,
+            "letters": "ZI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": true,
+            "letters": "ZZ"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "witness": {
+          "generator_index": 3,
+          "observable": "IZ",
+          "input_axes": "ZZ",
+          "input_states": [
+            "|0>",
+            "|0>"
+          ],
+          "original_expectation": 1,
+          "rewritten_expectation": -1,
+          "original_image": {
+            "negative": false,
+            "letters": "ZZ"
+          },
+          "rewritten_image": {
+            "negative": true,
+            "letters": "ZZ"
+          }
+        }
+      }
+    },
+    {
+      "id": "nonclifford_t",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "t",
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "UNSUPPORTED",
+      "result": {
+        "status": "UNSUPPORTED",
+        "reason": "Unsupported gate t",
+        "lean_verified": false
+      }
+    },
+    {
+      "id": "nonclifford_rz",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "rz",
+            0,
+            0.7853981633974483
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "UNSUPPORTED",
+      "result": {
+        "status": "UNSUPPORTED",
+        "reason": "Unsupported gate rz",
+        "lean_verified": false
+      }
+    },
+    {
+      "id": "measurement",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "measure",
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "UNSUPPORTED",
+      "result": {
+        "status": "UNSUPPORTED",
+        "reason": "Unsupported gate measure",
+        "lean_verified": false
+      }
+    },
+    {
+      "id": "bad_wire",
+      "input": {
+        "n": 1,
+        "original": [
+          [
+            "x",
+            1
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "INVALID",
+      "result": {
+        "status": "INVALID",
+        "reason": "Invalid operands for x",
+        "lean_verified": false
+      }
+    },
+    {
+      "id": "same_wire_cx",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "cx",
+            0,
+            0
+          ]
+        ],
+        "rewritten": []
+      },
+      "expected": "INVALID",
+      "result": {
+        "status": "INVALID",
+        "reason": "Invalid operands for cx",
+        "lean_verified": false
+      }
+    },
+    {
+      "id": "bounded_kernel",
+      "input": {
+        "n": 5,
+        "original": [],
+        "rewritten": []
+      },
+      "expected": "RESOURCE_LIMIT",
+      "result": {
+        "status": "RESOURCE_LIMIT",
+        "reason": "Kernel matrix certificate limits: n<=4, gates/circuit<=64",
+        "lean_verified": false
+      }
+    },
+    {
+      "id": "shor01_generic_sx_commute",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "sx",
+            0
+          ],
+          [
+            "sx",
+            1
+          ]
+        ],
+        "rewritten": [
+          [
+            "sx",
+            1
+          ],
+          [
+            "sx",
+            0
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "YI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IY"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "YI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IY"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      },
+      "provenance": {
+        "source_commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+        "source_path": "research/shor_toy_efficiency/shor01/results/frozen/registry.json.gz",
+        "source_blob": "353e13d57a3c7bae5615c477f4a098154a42f3b3",
+        "pub": "j1_generic_exact",
+        "top_level_indices_half_open": [
+          21,
+          23
+        ],
+        "physical_sites_in_local_order": [
+          145,
+          146
+        ],
+        "original_ops": [
+          {
+            "op": "sx",
+            "q": [
+              145
+            ],
+            "c": [],
+            "params": []
+          },
+          {
+            "op": "sx",
+            "q": [
+              146
+            ],
+            "c": [],
+            "params": []
+          }
+        ],
+        "rewrite": "exchange two disjoint native gates",
+        "scope": "only this contiguous unitary slice; no parameter normalization, no circuit replacement"
+      }
+    },
+    {
+      "id": "shor01_structured_sx_commute",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "sx",
+            0
+          ],
+          [
+            "sx",
+            1
+          ]
+        ],
+        "rewritten": [
+          [
+            "sx",
+            1
+          ],
+          [
+            "sx",
+            0
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "YI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IY"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "YI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IY"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      },
+      "provenance": {
+        "source_commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+        "source_path": "research/shor_toy_efficiency/shor01/results/frozen/registry.json.gz",
+        "source_blob": "353e13d57a3c7bae5615c477f4a098154a42f3b3",
+        "pub": "j1_structured_exact",
+        "top_level_indices_half_open": [
+          10,
+          12
+        ],
+        "physical_sites_in_local_order": [
+          142,
+          144
+        ],
+        "original_ops": [
+          {
+            "op": "sx",
+            "q": [
+              142
+            ],
+            "c": [],
+            "params": []
+          },
+          {
+            "op": "sx",
+            "q": [
+              144
+            ],
+            "c": [],
+            "params": []
+          }
+        ],
+        "rewrite": "exchange two disjoint native gates",
+        "scope": "only this contiguous unitary slice; no parameter normalization, no circuit replacement"
+      }
+    },
+    {
+      "id": "shor01_structured_sx_cz_commute",
+      "input": {
+        "n": 3,
+        "original": [
+          [
+            "sx",
+            0
+          ],
+          [
+            "cz",
+            2,
+            1
+          ]
+        ],
+        "rewritten": [
+          [
+            "cz",
+            2,
+            1
+          ],
+          [
+            "sx",
+            0
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 3,
+        "generators": [
+          "XII",
+          "ZII",
+          "IXI",
+          "IZI",
+          "IIX",
+          "IIZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "XII"
+          },
+          {
+            "negative": false,
+            "letters": "YII"
+          },
+          {
+            "negative": false,
+            "letters": "IXZ"
+          },
+          {
+            "negative": false,
+            "letters": "IZI"
+          },
+          {
+            "negative": false,
+            "letters": "IZX"
+          },
+          {
+            "negative": false,
+            "letters": "IIZ"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "XII"
+          },
+          {
+            "negative": false,
+            "letters": "YII"
+          },
+          {
+            "negative": false,
+            "letters": "IXZ"
+          },
+          {
+            "negative": false,
+            "letters": "IZI"
+          },
+          {
+            "negative": false,
+            "letters": "IZX"
+          },
+          {
+            "negative": false,
+            "letters": "IIZ"
+          }
+        ],
+        "comparison_count": 6,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      },
+      "provenance": {
+        "source_commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+        "source_path": "research/shor_toy_efficiency/shor01/results/frozen/registry.json.gz",
+        "source_blob": "353e13d57a3c7bae5615c477f4a098154a42f3b3",
+        "pub": "j1_structured_exact",
+        "top_level_indices_half_open": [
+          58,
+          60
+        ],
+        "physical_sites_in_local_order": [
+          136,
+          143,
+          144
+        ],
+        "original_ops": [
+          {
+            "op": "sx",
+            "q": [
+              136
+            ],
+            "c": [],
+            "params": []
+          },
+          {
+            "op": "cz",
+            "q": [
+              144,
+              143
+            ],
+            "c": [],
+            "params": []
+          }
+        ],
+        "rewrite": "exchange two disjoint native gates",
+        "scope": "only this contiguous unitary slice; no parameter normalization, no circuit replacement"
+      }
+    },
+    {
+      "id": "tg04_coherent_sx_commute",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "sx",
+            0
+          ],
+          [
+            "sx",
+            1
+          ]
+        ],
+        "rewritten": [
+          [
+            "sx",
+            1
+          ],
+          [
+            "sx",
+            0
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "YI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IY"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "YI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IY"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      },
+      "provenance": {
+        "source_commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+        "source_path": "research/shor_toy_efficiency/tensor_stage04/live_fez_gate/tg-shor-04-original.zip",
+        "source_blob": "a4ec8453eedd605f12db017e01238979ccf03581",
+        "pub": "j1_coherent4",
+        "top_level_indices_half_open": [
+          41,
+          43
+        ],
+        "physical_sites_in_local_order": [
+          136,
+          143
+        ],
+        "original_ops": [
+          {
+            "op": "sx",
+            "q": [
+              136
+            ],
+            "c": [],
+            "params": []
+          },
+          {
+            "op": "sx",
+            "q": [
+              143
+            ],
+            "c": [],
+            "params": []
+          }
+        ],
+        "rewrite": "exchange two disjoint native gates",
+        "scope": "only this contiguous unitary slice; no parameter normalization, no circuit replacement"
+      }
+    },
+    {
+      "id": "tg04_block2_sx_commute",
+      "input": {
+        "n": 2,
+        "original": [
+          [
+            "sx",
+            0
+          ],
+          [
+            "sx",
+            1
+          ]
+        ],
+        "rewritten": [
+          [
+            "sx",
+            1
+          ],
+          [
+            "sx",
+            0
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 2,
+        "generators": [
+          "XI",
+          "ZI",
+          "IX",
+          "IZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "YI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IY"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "XI"
+          },
+          {
+            "negative": false,
+            "letters": "YI"
+          },
+          {
+            "negative": false,
+            "letters": "IX"
+          },
+          {
+            "negative": false,
+            "letters": "IY"
+          }
+        ],
+        "comparison_count": 4,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      },
+      "provenance": {
+        "source_commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+        "source_path": "research/shor_toy_efficiency/tensor_stage04/live_fez_gate/tg-shor-04-original.zip",
+        "source_blob": "a4ec8453eedd605f12db017e01238979ccf03581",
+        "pub": "j1_block2",
+        "top_level_indices_half_open": [
+          41,
+          43
+        ],
+        "physical_sites_in_local_order": [
+          136,
+          143
+        ],
+        "original_ops": [
+          {
+            "op": "sx",
+            "q": [
+              136
+            ],
+            "c": [],
+            "params": []
+          },
+          {
+            "op": "sx",
+            "q": [
+              143
+            ],
+            "c": [],
+            "params": []
+          }
+        ],
+        "rewrite": "exchange two disjoint native gates",
+        "scope": "only this contiguous unitary slice; no parameter normalization, no circuit replacement"
+      }
+    },
+    {
+      "id": "tg04_recycle1_cz_sx_commute",
+      "input": {
+        "n": 3,
+        "original": [
+          [
+            "cz",
+            1,
+            0
+          ],
+          [
+            "sx",
+            2
+          ]
+        ],
+        "rewritten": [
+          [
+            "sx",
+            2
+          ],
+          [
+            "cz",
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": "EQUIVALENT",
+      "result": {
+        "status": "EQUIVALENT",
+        "n": 3,
+        "generators": [
+          "XII",
+          "ZII",
+          "IXI",
+          "IZI",
+          "IIX",
+          "IIZ"
+        ],
+        "original_images": [
+          {
+            "negative": false,
+            "letters": "XZI"
+          },
+          {
+            "negative": false,
+            "letters": "ZII"
+          },
+          {
+            "negative": false,
+            "letters": "ZXI"
+          },
+          {
+            "negative": false,
+            "letters": "IZI"
+          },
+          {
+            "negative": false,
+            "letters": "IIX"
+          },
+          {
+            "negative": false,
+            "letters": "IIY"
+          }
+        ],
+        "rewritten_images": [
+          {
+            "negative": false,
+            "letters": "XZI"
+          },
+          {
+            "negative": false,
+            "letters": "ZII"
+          },
+          {
+            "negative": false,
+            "letters": "ZXI"
+          },
+          {
+            "negative": false,
+            "letters": "IZI"
+          },
+          {
+            "negative": false,
+            "letters": "IIX"
+          },
+          {
+            "negative": false,
+            "letters": "IIY"
+          }
+        ],
+        "comparison_count": 6,
+        "lean_verified": true,
+        "pivot": [
+          0,
+          0
+        ]
+      },
+      "provenance": {
+        "source_commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+        "source_path": "research/shor_toy_efficiency/tensor_stage04/live_fez_gate/tg-shor-04-original.zip",
+        "source_blob": "a4ec8453eedd605f12db017e01238979ccf03581",
+        "pub": "j1_recycle1",
+        "top_level_indices_half_open": [
+          20,
+          22
+        ],
+        "physical_sites_in_local_order": [
+          123,
+          136,
+          143
+        ],
+        "original_ops": [
+          {
+            "op": "cz",
+            "q": [
+              136,
+              123
+            ],
+            "c": [],
+            "params": []
+          },
+          {
+            "op": "sx",
+            "q": [
+              143
+            ],
+            "c": [],
+            "params": []
+          }
+        ],
+        "rewrite": "exchange two disjoint native gates",
+        "scope": "only this contiguous unitary slice; no parameter normalization, no circuit replacement"
+      }
+    }
+  ]
+}

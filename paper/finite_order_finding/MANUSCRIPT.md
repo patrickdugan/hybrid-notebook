@@ -143,6 +143,10 @@ TG01's synthetic periodic Fourier dictionary has exact ranks 9 and 30 at two tes
 
 TG03's compact CPU score reduction improves on its original implementation but remains slower than the strongest matched NumPy baseline. At batch 2,048 the BF16 compact timings are 0.447 ms versus 0.214 ms (periodic) and 6.788 ms versus 2.034 ms (generic dense). No TPU timing was measured. Numerical controls pass; the CPU performance gate fails. A compact classical representation alone does not establish end-to-end efficiency.
 
+### Signed Clifford subcircuit certificates (CPU-only)
+
+A local rewrite checker extends MathCan's unsigned CNOT support pullback to signed Hermitian Pauli images. It compares all 2n signed output-generator pullbacks and independently checks exact Gaussian-integer matrix proportionality with normalized pivot modulus in Lean 4.35.0. The negative control distinguishes dropping Z on the positive X eigenstate with an X measurement (expectations -1 and +1). Six contiguous unparameterized Clifford slices from the original SHOR-01 and TG04 frozen registries are checked by exchanging pairs of disjoint native gates. The [certificate report](../../research/clifford_rewrite/PAPER_CERTIFICATES.md) lists exact registry row names, zero-based half-open native index ranges, sites and local operations. The certificates cover only those slices; no circuit was changed or executed. The full order-finding circuit, non-Clifford operations, dynamic control flow, physical schedule and any performance improvement are outside this certificate. All existing hardware results and registered decisions remain unchanged.
+
 ## 5. Discussion and limitations
 
 A reduced resource count is insufficient to certify hardware advantage. The finite synthesis comparison succeeds while recycling fails its registered performance gate. A phase-sensitive, schedule-verified experiment resolves a response without identifying its cause. The notebook allows independent review of these distinctions by retaining frozen decisions, raw evidence and retrospective fits.
