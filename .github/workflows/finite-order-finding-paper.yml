@@ -20,3 +20,4 @@ jobs:
         with:
           node-version: '22'
       - run: node 'paper/finite_order_finding/audit.mjs'
+      - run: node 'paper/finite_order_finding/check_literature.mjs'
