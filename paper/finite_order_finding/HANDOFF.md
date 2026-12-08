@@ -13,3 +13,7 @@ The evidence audit checks 32 pinned blobs, raw counts, registered intervals, dec
 
 Review author metadata, funding, conflicts, contributions, AI assistance, bibliography/full text, publication rights and data disclosures before submission. Keep the user-approved architecture title and finite evidence scope. See RELEASE_REVIEW.md for the reviewer packet and outstanding gates. No journal or preprint submission has been made.
 
+
+## Layout
+
+Verify the two vector figures with `node paper/finite_order_finding/review_figures.mjs --check` from the repository root. Build the review PDF with `bash paper/finite_order_finding/render_review.sh /tmp/hybrid-review` using Pandoc and WeasyPrint. The hosted paper workflow archives the review source and evidence, citation and figure replay logs. Author metadata remains pending.
