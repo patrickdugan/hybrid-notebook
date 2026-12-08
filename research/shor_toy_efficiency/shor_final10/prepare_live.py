@@ -14,7 +14,7 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def write(p,x):p.write_text(json.dumps(x,indent=2,allow_nan=False)+"\n",encoding="utf-8",newline="\n")
 
 
-def validate_wire(physical, backend, cap, rep):
+def prepare_wire(physical, backend, cap, rep, *, tags=None, scheduler_timing=False):
     from qiskit_ibm_runtime import Executor
     from qiskit_ibm_runtime.api.rest.runtime import Runtime
     from qiskit_ibm_runtime.executor_sampler.prepare import prepare
@@ -24,6 +24,9 @@ def validate_wire(physical, backend, cap, rep):
     options = SamplerOptions(max_execution_time=cap)
     options.execution.init_qubits = True
     options.execution.rep_delay = rep
+    options.execution.scheduler_timing = scheduler_timing
+    if tags:
+        options.environment.job_tags = tags
     options.twirling.enable_gates = False
     options.twirling.enable_measure = False
     options.dynamical_decoupling.enable = False
@@ -35,22 +38,33 @@ def validate_wire(physical, backend, cap, rep):
     session = Mock()
     Runtime(session).program_run(
         "executor", backend.name, params, log_level=execution.environment.log_level,
-        max_execution_time=execution.max_execution_time,
+        max_execution_time=execution.max_execution_time, job_tags=execution.environment.job_tags,
     )
     ck(session.post.call_count == 1 and session.post.call_args.args == ("/jobs",), "Mock REST envelope")
     wire = session.post.call_args.kwargs["data"].encode()
     envelope = json.loads(wire)
     ck(envelope["backend"] == backend.name and envelope["cost"] == cap
-       and envelope["params"]["options"]["rep_delay"] == rep
-       and envelope["params"]["options"]["init_qubits"] is True, "Wire execution options")
-    decoded, _ = converter.decoder(converter.model.model_validate(envelope["params"]))
+       and envelope["params"]["options"]["scheduler_timing"] is scheduler_timing, "Wire execution options")
+    verify_runtime_params(envelope["params"], physical, rep)
+    return program, execution, wire
+
+
+def verify_runtime_params(params, physical, rep):
+    from qiskit_ibm_runtime.quantum_program.params_converters import QUANTUM_PROGRAM_PARAMS_CONVERTERS
+    from build import fingerprint
+
+    converter = QUANTUM_PROGRAM_PARAMS_CONVERTERS[params["schema_version"]]
+    ck(params["options"]["rep_delay"] == rep and params["options"]["init_qubits"] is True,
+       "Wire initialization and repetition delay")
+    ck(all(i["item_type"] == "circuit" for i in params["quantum_program"]["items"]), "Wire circuit items")
+    decoded, _ = converter.decoder(converter.model.model_validate(params))
     ck(decoded.shots == P["shotsPerPub"] and len(decoded.items) == len(physical), "Wire PUB contract")
     for item, circuit in zip(decoded.items, physical, strict=True):
         actual = item.circuit
         ck(actual.name == circuit.name and actual.cregs == circuit.cregs and actual.data == circuit.data
            and actual.num_qubits == circuit.num_qubits and actual.global_phase == circuit.global_phase,
            f"Wire circuit identity: {circuit.name}")
-    return wire
+    return [fingerprint(item.circuit) for item in decoded.items]
 
 def prepare(bundle,out,sites):
     import qiskit
@@ -124,7 +138,7 @@ def prepare(bundle,out,sites):
     # The 350 us floor is from the previous public experiment and is explicitly
     # a model, with measured live operation lengths and reset/repetition included.
     model=2+0.5+sum(P["shotsPerPub"]*max(.00035,row["serialCircuitSeconds"]+rep+init) for row in serial)
-    wire=validate_wire(physical,backend,cap,rep)
+    _,_,wire=prepare_wire(physical,backend,cap,rep)
     (out/"local-executor-envelope.json.gz").write_bytes(gzip.compress(wire,mtime=0))
     receipt.update({"serialDurations":serial,"defaultRepDelaySeconds":rep,"initSeconds":init,
                     "modeledOneSubjobSeconds":model,"estimateFitsCap":model<=cap,
