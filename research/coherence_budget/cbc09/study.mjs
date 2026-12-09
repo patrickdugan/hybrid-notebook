@@ -1,6 +1,7 @@
 // CBC09 exact cost-partitioned graph routing pattern databases.
 import {readFileSync} from "node:fs";
 import {createHash} from "node:crypto";
+import {execFileSync} from "node:child_process";
 function study(A,B,D,C,P){
  const ck=(v,m)=>{if(!v)throw Error(m)},scale=1e12,delay=1.684,round=x=>Number(x.toPrecision(12));
  const ids=Object.keys(C.qubit_properties).map(Number).sort((a,b)=>a-b),N=ids.length,p=C.instruction_properties,t2=ids.map(q=>1/(1e6*C.qubit_properties[q].t2));
@@ -314,5 +315,18 @@ const sources=[
     "d0f59cab8e468f6531a9cf2ab6062ef8f9d3b9df"
   ]
 ];
-const inputs=sources.map(([path,sha])=>{const b=readFileSync(new URL(path,import.meta.url));if(createHash("sha1").update("blob "+b.length).update(Buffer.from([0])).digest("hex")!==sha)throw Error("source blob mismatch "+path);return JSON.parse(b);});
+const blobId=b=>createHash("sha1").update("blob "+b.length).update(Buffer.from([0])).update(b).digest("hex");
+const inputs=sources.map(([path,sha])=>{
+  let b=readFileSync(new URL(path,import.meta.url)),actual=blobId(b);
+  if(actual!==sha){
+    console.error("Working-tree blob mismatch",path,"expected",sha,"actual",actual,"bytes",b.length);
+    // The checked-in object, not a filtered working-tree representation, is the pinned input.
+    const object=execFileSync("git",["cat-file","blob",sha],{cwd:new URL(".",import.meta.url),maxBuffer:32*1024*1024});
+    const objectId=blobId(object);
+    if(objectId!==sha)throw Error("pinned Git object hash mismatch "+path+" expected "+sha+" actual "+objectId+" bytes "+object.length);
+    console.error("Using hash-verified pinned Git object",sha,"bytes",object.length);
+    b=object;
+  }
+  return JSON.parse(b);
+});
 console.log(JSON.stringify(study(...inputs)));

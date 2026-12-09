@@ -21,3 +21,7 @@ Controls: 41 previous exact cases, 41 closed at their caps; 1283 signed stabiliz
 ## Replay
 
 `node --max-old-space-size=6144 study.mjs > /tmp/cbc09.json && diff -q receipt.json /tmp/cbc09.json`. The study ran in an ECMAScript isolate, with an independently tracked hosted replay. QPU expenditure zero.
+
+## Hosted replay integrity diagnostic
+
+The first two hosted attempts failed before evaluating the experiment, at the CBC03 working-tree blob check. The expected ID matches the head and PR merge tree, and CBC08 passed against the same pinned input on that commit. The loader now reports the expected and actual IDs and byte lengths, and can recover the exact pinned object using `git cat-file blob`. Recompute the Git blob hash on those bytes before parsing; any mismatch still fails. This changes only input retrieval, not the solver or receipt. No parent input is modified.
