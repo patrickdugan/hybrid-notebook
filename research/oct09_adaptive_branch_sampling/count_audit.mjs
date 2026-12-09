@@ -21,7 +21,7 @@ function grouping(d){
   }return [...m.values()];
 }
 function source(A,p,k,id,mode){return A[k].get(id)-(mode==="raw"?0:sum(p.control[k].map((x,d)=>x[key(id,d+1)])));}
-export function auditFamily(L,parent,confirmation,D,R,raw,trial,stress=null,stressRaw=[]){
+export function auditFamily(L,parent,confirmation,D,R,raw,trial,stress=null,stressRaw=[],stressOnly=false){
   let checks=0,scoreChecks=0,pathEntries=0,preparations=0,operations=0,stressPreparations=0,stressOperations=0,suffixPreparations=0,suffixOperations=0;
   function check(v,m){ck(v,m);checks++;}const same=(a,b,m)=>check(JSON.stringify(a)===JSON.stringify(b),m),geo=L.geometry(L.ar);
   function parentFor(root){return parent.rows.find(x=>x.root===root);}
@@ -98,11 +98,11 @@ export function auditFamily(L,parent,confirmation,D,R,raw,trial,stress=null,stre
   }
   for(const a of raw)armAudit(a,R.rows.find(x=>x.root===a.root),false);
   if(stress)for(const a of stressRaw)armAudit(a,stress.rows.find(x=>x.root===a.root),true);
-  check(raw.length===8&&(!stress||stressRaw.length===4),"arm totals");
+  check((stressOnly?raw.length===0&&!!stress:raw.length===8)&&(!stress||stressRaw.length===4),"arm totals");
   // Independent restart receipt audit. Charge all prefix trials, including
   // the full prefix-frequency experiment and each rejected prefix.
-  let restart={aborted:trial.aborted};
-  if(!trial.aborted){
+  let restart=trial?{aborted:trial.aborted}:null;
+  if(trial&&!trial.aborted){
     const p=parentFor(trial.root),A=letters(trial.root),G=grouping(trial.depth),m=trial.prefix_samples_per_group,n=trial.conditional_samples;
     let prep=0,work=0,accepted=0,rejected=0,mean=q(0);
     for(const [i,t] of trial.rows.entries()){
