@@ -1,0 +1,1942 @@
+{
+  "circuits": [
+    {
+      "id": "a7",
+      "shots": 1024,
+      "counts": {
+        "x": 1,
+        "sx": 292,
+        "rz": 231,
+        "cz": 169,
+        "measure": 4
+      },
+      "conditions": [],
+      "measurement_mapping": [
+        {
+          "qubit": 144,
+          "bit": 0
+        },
+        {
+          "qubit": 123,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 136,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "x": 2.4e-08,
+        "sx": 7.008000000000019e-06,
+        "rz": 0.0,
+        "cz": 1.1492000000000003e-05,
+        "measure": 6.64e-06
+      },
+      "serial_all_branch_seconds": 2.5164000000000022e-05
+    },
+    {
+      "id": "b6_0",
+      "shots": 256,
+      "counts": {
+        "measure": 4
+      },
+      "conditions": [],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 145,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 144,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "measure": 6.64e-06
+      },
+      "serial_all_branch_seconds": 6.64e-06
+    },
+    {
+      "id": "a4",
+      "shots": 1024,
+      "counts": {
+        "x": 1,
+        "cz": 103,
+        "sx": 191,
+        "rz": 192,
+        "measure": 4,
+        "barrier": 2,
+        "reset": 2,
+        "if_else": 4
+      },
+      "conditions": [
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "6.086835766330224",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-0.39269908169872414"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "5.890486225480862",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "5.890486225480862",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "5.497787143782138",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-1.5707963267948966"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 142,
+          "bit": 2
+        },
+        {
+          "qubit": 143,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        143,
+        142
+      ],
+      "barriers": [
+        [
+          136,
+          123,
+          142,
+          143
+        ],
+        [
+          136,
+          123,
+          142,
+          143
+        ]
+      ],
+      "serial_operation_seconds": {
+        "x": 2.4e-08,
+        "cz": 7.004000000000002e-06,
+        "sx": 4.584000000000008e-06,
+        "rz": 0.0,
+        "measure": 6.64e-06,
+        "reset": 3.368e-06
+      },
+      "serial_all_branch_seconds": 2.162000000000001e-05
+    },
+    {
+      "id": "b5_3",
+      "shots": 256,
+      "counts": {
+        "reset": 2,
+        "x": 4,
+        "measure": 4,
+        "if_else": 2
+      },
+      "conditions": [
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            136
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "x",
+                "qubits": [
+                  136
+                ],
+                "bits": [],
+                "params": []
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "x",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": []
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 136,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        136,
+        143
+      ],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "reset": 3.368e-06,
+        "x": 9.6e-08,
+        "measure": 6.64e-06
+      },
+      "serial_all_branch_seconds": 1.0104e-05
+    },
+    {
+      "id": "p4_1",
+      "shots": 256,
+      "counts": {
+        "x": 1,
+        "measure": 4,
+        "reset": 2,
+        "rz": 10,
+        "sx": 2,
+        "barrier": 6,
+        "if_else": 4
+      },
+      "conditions": [
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-0.39269908169872414"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-1.5707963267948966"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 142,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        142,
+        143
+      ],
+      "barriers": [
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ]
+      ],
+      "serial_operation_seconds": {
+        "x": 2.4e-08,
+        "measure": 6.64e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08
+      },
+      "serial_all_branch_seconds": 1.008e-05
+    },
+    {
+      "id": "b7_3",
+      "shots": 256,
+      "counts": {
+        "x": 4,
+        "measure": 4
+      },
+      "conditions": [],
+      "measurement_mapping": [
+        {
+          "qubit": 144,
+          "bit": 0
+        },
+        {
+          "qubit": 123,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 136,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "x": 9.6e-08,
+        "measure": 6.64e-06
+      },
+      "serial_all_branch_seconds": 6.7359999999999995e-06
+    },
+    {
+      "id": "p5_2",
+      "shots": 256,
+      "counts": {
+        "rz": 14,
+        "sx": 4,
+        "x": 1,
+        "measure": 4,
+        "reset": 2,
+        "barrier": 6,
+        "if_else": 4
+      },
+      "conditions": [
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            144
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  144
+                ],
+                "bits": [],
+                "params": [
+                  "-0.39269908169872414"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            136
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  136
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            144
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  144
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            136
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  136
+                ],
+                "bits": [],
+                "params": [
+                  "-1.5707963267948966"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 144,
+          "bit": 2
+        },
+        {
+          "qubit": 136,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        142,
+        143
+      ],
+      "barriers": [
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ]
+      ],
+      "serial_operation_seconds": {
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 2.4e-08,
+        "measure": 6.64e-06,
+        "reset": 3.368e-06
+      },
+      "serial_all_branch_seconds": 1.0128e-05
+    },
+    {
+      "id": "a6",
+      "shots": 1024,
+      "counts": {
+        "x": 1,
+        "cz": 129,
+        "sx": 241,
+        "rz": 219,
+        "measure": 4
+      },
+      "conditions": [],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 145,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 144,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "x": 2.4e-08,
+        "cz": 8.772000000000002e-06,
+        "sx": 5.7840000000000136e-06,
+        "rz": 0.0,
+        "measure": 6.64e-06
+      },
+      "serial_all_branch_seconds": 2.1220000000000014e-05
+    },
+    {
+      "id": "b4_0",
+      "shots": 256,
+      "counts": {
+        "measure": 4,
+        "reset": 2,
+        "if_else": 2,
+        "x": 2
+      },
+      "conditions": [
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            142
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "x",
+                "qubits": [
+                  142
+                ],
+                "bits": [],
+                "params": []
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "x",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": []
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 142,
+          "bit": 2
+        },
+        {
+          "qubit": 143,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        142,
+        143
+      ],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "measure": 6.64e-06,
+        "reset": 3.368e-06,
+        "x": 4.8e-08
+      },
+      "serial_all_branch_seconds": 1.0056e-05
+    },
+    {
+      "id": "b7_0",
+      "shots": 256,
+      "counts": {
+        "measure": 4
+      },
+      "conditions": [],
+      "measurement_mapping": [
+        {
+          "qubit": 144,
+          "bit": 0
+        },
+        {
+          "qubit": 123,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 136,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "measure": 6.64e-06
+      },
+      "serial_all_branch_seconds": 6.64e-06
+    },
+    {
+      "id": "p5_1",
+      "shots": 256,
+      "counts": {
+        "rz": 14,
+        "sx": 4,
+        "x": 1,
+        "measure": 4,
+        "reset": 2,
+        "barrier": 6,
+        "if_else": 4
+      },
+      "conditions": [
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            144
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  144
+                ],
+                "bits": [],
+                "params": [
+                  "-0.39269908169872414"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            136
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  136
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            144
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  144
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            136
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  136
+                ],
+                "bits": [],
+                "params": [
+                  "-1.5707963267948966"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 144,
+          "bit": 2
+        },
+        {
+          "qubit": 136,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        142,
+        143
+      ],
+      "barriers": [
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ],
+        [
+          136,
+          123,
+          143,
+          142,
+          144
+        ]
+      ],
+      "serial_operation_seconds": {
+        "rz": 0.0,
+        "sx": 9.6e-08,
+        "x": 2.4e-08,
+        "measure": 6.64e-06,
+        "reset": 3.368e-06
+      },
+      "serial_all_branch_seconds": 1.0128e-05
+    },
+    {
+      "id": "b6_3",
+      "shots": 256,
+      "counts": {
+        "x": 4,
+        "measure": 4
+      },
+      "conditions": [],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 145,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 144,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "x": 9.6e-08,
+        "measure": 6.64e-06
+      },
+      "serial_all_branch_seconds": 6.7359999999999995e-06
+    },
+    {
+      "id": "a5",
+      "shots": 1024,
+      "counts": {
+        "x": 1,
+        "sx": 236,
+        "rz": 208,
+        "cz": 140,
+        "measure": 4,
+        "barrier": 2,
+        "reset": 2,
+        "if_else": 4
+      },
+      "conditions": [
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            144
+          ],
+          "body": {
+            "phase": "6.086835766330224",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  144
+                ],
+                "bits": [],
+                "params": [
+                  "-0.39269908169872414"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            136
+          ],
+          "body": {
+            "phase": "5.890486225480862",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  136
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            144
+          ],
+          "body": {
+            "phase": "5.890486225480862",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  144
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            136
+          ],
+          "body": {
+            "phase": "5.497787143782138",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  136
+                ],
+                "bits": [],
+                "params": [
+                  "-1.5707963267948966"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 136,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        143,
+        142
+      ],
+      "barriers": [
+        [
+          123,
+          144,
+          136,
+          142,
+          143
+        ],
+        [
+          123,
+          144,
+          136,
+          142,
+          143
+        ]
+      ],
+      "serial_operation_seconds": {
+        "x": 2.4e-08,
+        "sx": 5.664000000000013e-06,
+        "rz": 0.0,
+        "cz": 9.520000000000002e-06,
+        "measure": 6.64e-06,
+        "reset": 3.368e-06
+      },
+      "serial_all_branch_seconds": 2.5216000000000014e-05
+    },
+    {
+      "id": "b4_3",
+      "shots": 256,
+      "counts": {
+        "x": 4,
+        "measure": 4,
+        "reset": 2,
+        "if_else": 2
+      },
+      "conditions": [
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            142
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "x",
+                "qubits": [
+                  142
+                ],
+                "bits": [],
+                "params": []
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "x",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": []
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 142,
+          "bit": 2
+        },
+        {
+          "qubit": 143,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        142,
+        143
+      ],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "x": 9.6e-08,
+        "measure": 6.64e-06,
+        "reset": 3.368e-06
+      },
+      "serial_all_branch_seconds": 1.0104e-05
+    },
+    {
+      "id": "p4_2",
+      "shots": 256,
+      "counts": {
+        "x": 1,
+        "measure": 4,
+        "reset": 2,
+        "rz": 10,
+        "sx": 2,
+        "barrier": 6,
+        "if_else": 4
+      },
+      "conditions": [
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-0.39269908169872414"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-0.7853981633974483"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "rz",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": [
+                  "-1.5707963267948966"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 142,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        142,
+        143
+      ],
+      "barriers": [
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ],
+        [
+          136,
+          123,
+          143,
+          142
+        ]
+      ],
+      "serial_operation_seconds": {
+        "x": 2.4e-08,
+        "measure": 6.64e-06,
+        "reset": 3.368e-06,
+        "rz": 0.0,
+        "sx": 4.8e-08
+      },
+      "serial_all_branch_seconds": 1.008e-05
+    },
+    {
+      "id": "b5_0",
+      "shots": 256,
+      "counts": {
+        "reset": 2,
+        "measure": 4,
+        "if_else": 2,
+        "x": 2
+      },
+      "conditions": [
+        {
+          "condition": [
+            1,
+            1
+          ],
+          "qubits": [
+            136
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "x",
+                "qubits": [
+                  136
+                ],
+                "bits": [],
+                "params": []
+              }
+            ]
+          }
+        },
+        {
+          "condition": [
+            0,
+            1
+          ],
+          "qubits": [
+            143
+          ],
+          "body": {
+            "phase": "0.0",
+            "operations": [
+              {
+                "op": "x",
+                "qubits": [
+                  143
+                ],
+                "bits": [],
+                "params": []
+              }
+            ]
+          }
+        }
+      ],
+      "measurement_mapping": [
+        {
+          "qubit": 142,
+          "bit": 0
+        },
+        {
+          "qubit": 143,
+          "bit": 1
+        },
+        {
+          "qubit": 143,
+          "bit": 2
+        },
+        {
+          "qubit": 136,
+          "bit": 3
+        }
+      ],
+      "reset_sites": [
+        136,
+        143
+      ],
+      "barriers": [],
+      "serial_operation_seconds": {
+        "reset": 3.368e-06,
+        "measure": 6.64e-06,
+        "x": 4.8e-08
+      },
+      "serial_all_branch_seconds": 1.0056e-05
+    }
+  ],
+  "calibrated_operands": [
+    {
+      "op": "x",
+      "qubits": [
+        136
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.00021465120820454267
+    },
+    {
+      "op": "sx",
+      "qubits": [
+        123
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.0003115967574511964
+    },
+    {
+      "op": "rz",
+      "qubits": [
+        143
+      ],
+      "duration_seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "op": "sx",
+      "qubits": [
+        143
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.00021782270359857735
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        136,
+        143
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0017157689321358749
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        143,
+        136
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0017157689321358749
+    },
+    {
+      "op": "rz",
+      "qubits": [
+        136
+      ],
+      "duration_seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "op": "sx",
+      "qubits": [
+        136
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.00021465120820454267
+    },
+    {
+      "op": "rz",
+      "qubits": [
+        142
+      ],
+      "duration_seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "op": "sx",
+      "qubits": [
+        142
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.00024162627040851824
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        142,
+        143
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0020246984391031064
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        136,
+        123
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0021145363265777095
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        123,
+        136
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0021145363265777095
+    },
+    {
+      "op": "rz",
+      "qubits": [
+        123
+      ],
+      "duration_seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "op": "rz",
+      "qubits": [
+        144
+      ],
+      "duration_seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "op": "sx",
+      "qubits": [
+        144
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.0002909923003883735
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        143,
+        144
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0018915515893453971
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        144,
+        143
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0018915515893453971
+    },
+    {
+      "op": "rz",
+      "qubits": [
+        145
+      ],
+      "duration_seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "op": "sx",
+      "qubits": [
+        145
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.00015345929470187198
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        144,
+        145
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0014470474958203638
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        145,
+        144
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0014470474958203638
+    },
+    {
+      "op": "rz",
+      "qubits": [
+        146
+      ],
+      "duration_seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "op": "sx",
+      "qubits": [
+        146
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.00022307516785863765
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        145,
+        146
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0019190283718267531
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        143,
+        142
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0020246984391031064
+    },
+    {
+      "op": "cz",
+      "qubits": [
+        146,
+        145
+      ],
+      "duration_seconds": 6.8e-08,
+      "error": 0.0019190283718267531
+    },
+    {
+      "op": "measure",
+      "qubits": [
+        144
+      ],
+      "duration_seconds": 1.66e-06,
+      "error": 0.0023193359375
+    },
+    {
+      "op": "measure",
+      "qubits": [
+        123
+      ],
+      "duration_seconds": 1.66e-06,
+      "error": 0.008544921875
+    },
+    {
+      "op": "measure",
+      "qubits": [
+        143
+      ],
+      "duration_seconds": 1.66e-06,
+      "error": 0.0052490234375
+    },
+    {
+      "op": "measure",
+      "qubits": [
+        136
+      ],
+      "duration_seconds": 1.66e-06,
+      "error": 0.0108642578125
+    },
+    {
+      "op": "measure",
+      "qubits": [
+        142
+      ],
+      "duration_seconds": 1.66e-06,
+      "error": 0.00537109375
+    },
+    {
+      "op": "measure",
+      "qubits": [
+        145
+      ],
+      "duration_seconds": 1.66e-06,
+      "error": 0.012451171875
+    },
+    {
+      "op": "x",
+      "qubits": [
+        123
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.0003115967574511964
+    },
+    {
+      "op": "reset",
+      "qubits": [
+        143
+      ],
+      "duration_seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "op": "reset",
+      "qubits": [
+        142
+      ],
+      "duration_seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "op": "reset",
+      "qubits": [
+        136
+      ],
+      "duration_seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "op": "x",
+      "qubits": [
+        143
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.00021782270359857735
+    },
+    {
+      "op": "x",
+      "qubits": [
+        142
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.00024162627040851824
+    },
+    {
+      "op": "x",
+      "qubits": [
+        144
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.0002909923003883735
+    },
+    {
+      "op": "x",
+      "qubits": [
+        145
+      ],
+      "duration_seconds": 2.4e-08,
+      "error": 0.00015345929470187198
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "pub_roster": [
+    {
+      "id": "a7",
+      "shots": 1024
+    },
+    {
+      "id": "b6_0",
+      "shots": 256
+    },
+    {
+      "id": "a4",
+      "shots": 1024
+    },
+    {
+      "id": "b5_3",
+      "shots": 256
+    },
+    {
+      "id": "p4_1",
+      "shots": 256
+    },
+    {
+      "id": "b7_3",
+      "shots": 256
+    },
+    {
+      "id": "p5_2",
+      "shots": 256
+    },
+    {
+      "id": "a6",
+      "shots": 1024
+    },
+    {
+      "id": "b4_0",
+      "shots": 256
+    },
+    {
+      "id": "b7_0",
+      "shots": 256
+    },
+    {
+      "id": "p5_1",
+      "shots": 256
+    },
+    {
+      "id": "b6_3",
+      "shots": 256
+    },
+    {
+      "id": "a5",
+      "shots": 1024
+    },
+    {
+      "id": "b4_3",
+      "shots": 256
+    },
+    {
+      "id": "p4_2",
+      "shots": 256
+    },
+    {
+      "id": "b5_0",
+      "shots": 256
+    }
+  ],
+  "total_shots": 7168,
+  "sdk_checks": {
+    "executor_sampler": {
+      "passed": false,
+      "type": "IBMInputValueError",
+      "error": "'All pubs must have the same number of shots. Found: {1024, 256}'"
+    },
+    "server_side_sampler": {
+      "passed": false,
+      "type": "ValueError",
+      "error": "Specifying different 'shots' across pubs is not supported. Submit one job for each desired shot count instead. To reduce overhead, Consider submitting these jobs inside a Batch execution mode.",
+      "mock_transport_calls": 0
+    }
+  },
+  "execution_envelope_created": false,
+  "execution_envelope_sha256": null,
+  "submission_attempts": 0
+}
