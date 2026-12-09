@@ -1,0 +1,10 @@
+import {readFileSync} from "node:fs";
+import {library} from "../oct04_instrument_tomography/tomography.mjs";
+import {run} from "./oct05.mjs";
+import {physicalRatios} from "./physical.mjs";
+import {rationalAudit} from "./rational.mjs";
+const read=n=>JSON.parse(readFileSync(new URL("../oct04_instrument_tomography/"+n,import.meta.url),"utf8"));
+const calibration=read("calibration.json");
+const result=run(library(),read("receipt.json"),calibration,physicalRatios);
+const exact=rationalAudit(library,result,calibration);
+console.log(JSON.stringify({...result,exact_audit:exact},null,2));

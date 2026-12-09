@@ -1,0 +1,32 @@
+name: OCT-05 cancellation tomography
+on:
+  push:
+    paths:
+      - 'research/oct05_cancellation_tomography/**'
+      - '.github/workflows/oct05.yml'
+  pull_request:
+    paths:
+      - 'research/oct05_cancellation_tomography/**'
+      - '.github/workflows/oct05.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/oct05_cancellation_tomography
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node replay.mjs > actual.json
+      - run: node compare.mjs actual.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oct05-receipt
+          path: research/oct05_cancellation_tomography/actual.json
