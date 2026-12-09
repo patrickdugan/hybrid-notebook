@@ -1,7 +1,37 @@
-import {sum,avg,ck,rng,multinomial,q,qa,qm,neg,sub,le,sqrtUp,ceilDyadic,num,fromDouble,combined} from "../oct06_joint_precision/statistics.mjs";
+import {sum,avg,ck,rng,q,qa,qm,neg,sub,le,sqrtUp,ceilDyadic,num,fromDouble,combined} from "../oct06_joint_precision/statistics.mjs";
 import {dist,trueModel,roots} from "../oct06_joint_precision/model.mjs";
-import {allocate,projected} from "../oct06_joint_precision/planning.mjs";
+import {allocate} from "../oct06_joint_precision/planning.mjs";
 const SCALE=4096,UNIT=262144,FLOOR=8192,PLAN_TARGET=.043,THRESHOLD=1408/15625/2;
+function projected(settings,ns){
+  const v=sum(settings.map((s,i)=>Math.max(0,s.variance)/ns[i])),H=sum(settings.map((s,i)=>s.range**4/(2*ns[i]**3))),b=Math.max(...settings.map((s,i)=>s.range/ns[i]));
+  return Math.sqrt(20*(v+Math.sqrt(5*H)))+20*b/3;
+}
+// Mode-centered binomial sampler with Bernstein tail truncation. Ideal
+// omitted mass <=2 exp(-80) per call; floating probabilities and deterministic
+// PRNG remain approximate synthetic sampling. Width is variance-adaptive.
+function binomial(n,p,r){
+  ck(Number.isSafeInteger(n)&&n>=0&&p>=0&&p<=1,"binomial args");if(!n||!p)return 0;if(p===1)return n;
+  const m=Math.min(n,Math.floor((n+1)*p)),h=Math.ceil(Math.sqrt(160*n*p*(1-p))+160/3)+4,lo=Math.max(0,m-h),hi=Math.min(n,m+h),w=new Float64Array(hi-lo+1);w[m-lo]=1;
+  let t=1,s=1;
+  for(let k=m;k>lo;k--){t*=k/(n-k+1)*(1-p)/p;w[k-1-lo]=t;s+=t;}
+  t=1;for(let k=m;k<hi;k++){t*=(n-k)/(k+1)*p/(1-p);w[k+1-lo]=t;s+=t;}
+  ck(Number.isFinite(s)&&s>=1,"binomial normalization");let u=r()*s;
+  for(let j=0;j<w.length;j++){u-=w[j];if(u<0)return lo+j;}return hi;
+}
+function multinomial(n,prob,r){
+  ck(prob.every(x=>x>=-1e-10),"multinomial probability");const p=prob.map(x=>Math.max(0,x)),total=sum(p);ck(Math.abs(total-1)<1e-9,"multinomial mass");
+  // Suffix sums avoid cancellation of the remaining probability mass.
+  const tail=Array(p.length+1).fill(0);for(let i=p.length-1;i>=0;i--)tail[i]=tail[i+1]+p[i];
+  let left=n;const out=[];for(let i=0;i<p.length-1;i++){const c=binomial(left,tail[i]===0?0:Math.min(1,p[i]/tail[i]),r);out.push(c);left-=c;}out.push(left);ck(sum(out)===n&&out.every(x=>Number.isSafeInteger(x)&&x>=0),"multinomial counts");return out;
+}
+export function samplerAudit(){
+  const r=rng(0xc7700aa),cases=[];
+  for(const [n,p] of [[10,.1],[32,.5],[100,.9],[1000000,.000001],[1000000,.003],[1000000,.47]]){
+    const k=2048,a=Array.from({length:k},()=>binomial(n,p,r)),mean=avg(a),v=n*p*(1-p),vh=avg(a.map(x=>(x-n*p)**2));
+    ck(Math.abs(mean-n*p)<=6*Math.sqrt(v/k)&&Math.abs(vh-v)<=.25*v,"synthetic sampler moments");cases.push({n,p,repetitions:k,mean,variance:vh,expected_mean:n*p,expected_variance:v});
+  }return cases;
+}
+
 const add=(a,b)=>a.map((x,i)=>x+b[i]),sc=(a,b)=>a.map(x=>x*b),dot=(a,b)=>sum(a.map((x,i)=>x*b[i])),mv=(A,x)=>A.map(r=>dot(r,x)),mm=(A,B)=>A.map(r=>B[0].map((_,i)=>dot(r,B.map(x=>x[i]))));
 const groups=Array.from({length:3},(_,d)=>{
   const m=new Map();
@@ -11,9 +41,6 @@ const groups=Array.from({length:3},(_,d)=>{
     if(!m.has(key))m.set(key,[]);m.get(key).push(k);
   }return [...m.values()];
 });
-export function prefix(id,d){
-  const k=id.indexOf("L");return k>=0&&k<d+1&&k<=d?id.slice(0,k+1):id.slice(0,d);
-}
 // A leak after branch d has d digits then L; it must be included in prefix d.
 function pref(id,d){const i=id.indexOf("L");return i>=0&&i<=d?id.slice(0,i+1):id.slice(0,d);}
 function moments(joint,depth){
@@ -84,7 +111,7 @@ function budgetSearch(pilot,old,cal,mode){
   const start=old.sampling.draws;let lo=2,hi=Math.ceil(start/UNIT)*2;
   function at(k){
     const budget=k*UNIT,ns=scaledBudget(old.allocations,budget);
-    if(mode==="raw"){const n=allocate(pilot.settings,budget,.002);return {budget,ns:n,radius:projected(pilot.settings,n)};}
+    if(mode==="raw"){const b=[0,.0005,.002,.01,.02].map(reg=>{const n=allocate(pilot.settings,budget,reg);return {budget,ns:n,reg,radius:projected(pilot.settings,n)};}).sort((a,b)=>a.radius-b.radius||a.reg-b.reg)[0];return b;}
     const c=choose(pilot,budget,ns);return {budget,...c};
   }
   const cache=new Map();function test(k){if(!cache.has(k))cache.set(k,at(k));return cache.get(k);}
@@ -94,7 +121,7 @@ function budgetSearch(pilot,old,cal,mode){
   return test(lo);
 }
 // Exact sampling inference on integer scores in units 1/SCALE. The two
-// designs share .025 sampling alpha over 48 arms and two events each.
+// designs use a conservative .025 sampling alpha over 48 arms and two events each.
 // exp(10)>7680 follows from the finite integer Taylor sum.
 function logAudit(){let n=1n,p=1n,f=1n;for(let i=1n;i<=20n;i++){p*=10n;f*=i;n=n*i+p;}ck(n>7680n*f,"log 10 confidence bound");}
 logAudit();
@@ -170,7 +197,7 @@ function mismatchExample(){
   const s=q(9,10),old=q(11,10),direct=s;ck(sub(old,direct)[0]===1n&&sub(old,direct)[1]===5n,"exact survival counterexample");
   return {survival:"9/10",original_diagonal:"11/10",direct_diagonal:"9/10",difference:"1/5"};
 }
-export function run(L,parent,prior,archive,scenario){
+export function run(L,parent,prior,archive,scenario,selectedRoot=null){
   const S=L.scenarios.find(x=>x.name===scenario),a=archive.find(x=>x.scenario===scenario),ctx=prior.conditional_counts.find(x=>x.scenario===scenario);
   const ratios=L.ratios(a.data,a.read),context=L.ratios([...a.data.filter(x=>x.g<3),...ctx.counts],a.read);
   const p=L.fitRat(ratios,(n,d)=>n/d),h=L.fitRat(context,(n,d)=>n/d),pilot={maps:[...p.maps,...h.maps.slice(3)],read:p.read};
@@ -178,6 +205,7 @@ export function run(L,parent,prior,archive,scenario){
   const ideal={maps:Array.from({length:11},()=>L.eye(4)),read:L.eye(3)};
   const dephase={maps:Array.from({length:11},(_,g)=>{const t=1-[.025,.06,.48,.60,.52,.77,.71][g<7?g:g-4];return [[1,0,0,0],[0,t,0,0],[0,0,t,0],[0,0,0,1]];}),read:L.eye(3)};
   for(const [i,r] of R.entries()){
+    if(selectedRoot!==null&&selectedRoot!==r.seed)continue;
     const old=parent.rows.find(x=>x.root===r.seed),pred=dist(r,pilot),budget=old.sampling.draws;
     const frozen=choose(pred,budget,old.allocations),tenthBudget=Math.max(2*UNIT,Math.floor(budget/(10*UNIT))*UNIT),tenth=choose(pred,tenthBudget,scaledBudget(old.allocations,tenthBudget));
     // Budget planning uses the parent projected calibration radius (frozen
