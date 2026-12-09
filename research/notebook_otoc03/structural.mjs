@@ -1,0 +1,40 @@
+function audit(receipt){
+ const assert=(x,m)=>{if(!x)throw Error(m)},pop=x=>{let n=0;while(x){x&=x-1;n++}return n},bits=d=>Math.ceil(Math.log2(d));
+ function rng(seed){let s=seed>>>0;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296}}
+ function shuffle(a,r){for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+ function gates(n,w,d,seed,top){const r=rng(seed),gs=[],add=(a,b)=>{gs.push({a,b});for(let k=0;k<6;k++)r()};for(let i=0;i<d;i++){if(top==="mixed"){const a=shuffle(Array.from({length:n},(_,k)=>k),r);for(let j=0;j<n;j+=2)add(a[j],a[j+1])}else{for(let k=0;k<n;k+=w){const a=shuffle(Array.from({length:w},(_,j)=>k+j),r);for(let j=0;j<w;j+=2)add(a[j],a[j+1])}if(top==="sparse"&&i%3===1){const k=Math.floor(i/3)%(n/w-1);add(k*w+Math.floor(r()*w),(k+1)*w+Math.floor(r()*w))}}}return gs}
+ function componentGroups(n,w,gs,mode){let rs=Array.from({length:n/w},(_,k)=>Array.from({length:w},(_,j)=>k*w+j));if(mode==="global")return [rs.flat()];for(const g of gs){const a=rs.findIndex(s=>s.includes(g.a)),b=rs.findIndex(s=>s.includes(g.b));if(a!==b){const c=[...rs[a],...rs[b]].sort((x,y)=>x-y);rs=rs.filter((_,i)=>i!==a&&i!==b);rs.push(c)}}return rs.sort((a,b)=>a[0]-b[0])}
+ function initial(n,w,holes){const h=new Set(Array.from({length:holes},(_,k)=>k*w+w-1));return Array.from({length:n},(_,i)=>h.has(i)?0:1)}
+ function local(sites,qs){const mask=sites.reduce((s,i)=>s|(1<<i),0),set=new Set(qs),a=[];for(let x=mask;;x=(x-1)&mask){if(set.has(pop(x)))a.push(x);if(!x)break}a.reverse();return {sites,mask,qs,a,idx:new Map(a.map((x,i)=>[x,i])),b:bits(a.length)}}
+ const expand=(qs,k)=>[...new Set(qs.flatMap(q=>[q-1,q+1]).filter(q=>q>=0&&q<=k))].sort((a,b)=>a-b);
+ function permutation(a,b){const width=Math.max(a.b,b.b),size=1<<width,p=new Int32Array(size).fill(-1),pred=new Int32Array(size).fill(-1);for(let i=0;i<a.a.length;i++){const j=b.idx.get(a.a[i]^1);assert(j!==undefined&&pred[j]===-1,"X injection");p[i]=j;pred[j]=i}
+ for(let i=0;i<size;i++)if(p[i]!==-1&&pred[i]===-1){let j=i;while(p[j]!==-1)j=p[j];p[j]=i;pred[i]=j}
+ for(let i=0;i<size;i++)if(p[i]===-1){assert(pred[i]===-1,"chain");p[i]=i;pred[i]=i}
+ const seen=new Uint8Array(size);let c=0;for(let i=0;i<size;i++)if(!seen[i]){seen[i]=1;for(let j=p[i];j!==i;j=p[j]){assert(!seen[j],"cycle");seen[j]=1;c+=2*pop(i^j)-1}}return c}
+ function cost(r,g){const a=1<<g.a,b=1<<g.b;let c=0;for(let i=0;i<r.a.length;i++){const x=r.a[i],v=Number(!!(x&a))+2*Number(!!(x&b));if(v===0||v===3)c++;else if(v===1){const j=r.idx.get(x^a^b);assert(j!==undefined,"closure");c+=2*pop(i^j)-1}}return c}
+ function staticSmall(row,mode){const {n,w,depth,seed,top,M}=row,gs=gates(n,w,depth,seed,top),x=initial(n,w,n/w),groups=componentGroups(n,w,gs,mode);let rs=groups.map(s=>local(s,[s.reduce((a,i)=>a+x[i],0)])),peak=0,total=0,widthSteps=0,recoding=0,toggle=0,z=0;
+ for(let stage=0;stage<3;stage++){const width=rs.reduce((s,r)=>s+r.b,0);peak=Math.max(peak,width);const mult=stage===1?2:1;for(const g of gs){const r=rs.find(r=>r.mask&(1<<g.a));assert(r.mask&(1<<g.b),"component closure");total+=mult*cost(r,g)}widthSteps+=mult*gs.length*width;
+ if(stage===1){z=rs.find(r=>r.mask&(1<<M)).a.filter(y=>y&(1<<M)).length;toggle=rs.reduce((s,r)=>s+r.a.filter(y=>pop(y)%4!==0).length,0)}
+ if(stage<2){const a=rs.find(r=>r.mask&1),b=local(a.sites,expand(a.qs,a.sites.length));recoding+=permutation(a,b);rs=rs.map(r=>r===a?b:r)}
+ }return {peak,cost:2*(total+z+recoding)+toggle,recoding:2*recoding,widthSteps:2*widthSteps,regions:groups.length}}
+ const small=receipt.rows.map(row=>{const g=staticSmall(row,"global"),c=staticSmall(row,"components");assert(g.cost===row.globalTotalPrimitives&&g.peak===row.globalPeak&&g.widthSteps===row.globalWidthSteps,"matched global control");assert(c.peak===row.adaptivePeak,"component/adaptive peak equality in tested fixtures");return {n:row.n,w:row.w,depth:row.depth,seed:row.seed,top:row.top,split:row.split,adaptiveCost:row.adaptiveTotalPrimitives,componentCost:c.cost,globalCost:g.cost,peak:c.peak,adaptiveWidthSteps:row.adaptiveWidthSteps,componentWidthSteps:c.widthSteps,componentRegions:c.regions,adaptiveRecoding:row.adaptiveRecodingPrimitives,componentRecoding:c.recoding}});
+ function summarize(a){const s=k=>a.reduce((v,r)=>v+r[k],0);return {cases:a.length,adaptiveBeatsComponents:a.filter(r=>r.adaptiveCost<r.componentCost).length,adaptiveTiesComponents:a.filter(r=>r.adaptiveCost===r.componentCost).length,adaptiveLosesComponents:a.filter(r=>r.adaptiveCost>r.componentCost).length,adaptiveToComponentCost:s("adaptiveCost")/s("componentCost"),adaptiveToComponentWidthSteps:s("adaptiveWidthSteps")/s("componentWidthSteps"),componentToGlobalCost:s("componentCost")/s("globalCost")}}
+ const smallSummary=[];for(const split of ["replay","confirmation"])for(const top of ["local","sparse","mixed"])smallSummary.push({split,top,...summarize(small.filter(r=>r.top===top&&r.split===split))});
+ function C(n,k){if(k<0||k>n)return 0n;let v=1n;for(let i=1;i<=k;i++)v=v*BigInt(n-i+1)/BigInt(i);return v}
+ function R(sites,qs){const q=[...new Set(qs)].filter(x=>x>=0&&x<=sites.length).sort((a,b)=>a-b),d=q.reduce((s,x)=>s+C(sites.length,x),0n);assert(d>0n,"empty");return {sites,qs:q,b:d===1n?0:(d-1n).toString(2).length}}
+ function large(n,w,depth,seed,top,mode){const gs=gates(n,w,depth,seed,top),x=initial(n,w,14);const groups=mode==="adaptive"?Array.from({length:n/w},(_,k)=>Array.from({length:w},(_,j)=>k*w+j)):componentGroups(n,w,gs,mode);
+ let rs=groups.map(s=>R(s,[s.reduce((a,i)=>a+x[i],0)])),peak=0,steps=0,wireSteps=0,firstFullRegionGate=null,merges=0,largestTable=0n,tableEntries=0n,gateTerms=0n,grayBound=0n;
+ const width=()=>rs.reduce((s,r)=>s+r.b,0),initialWidth=width();peak=initialWidth;
+ function chargeTable(b){const d=1n<<BigInt(b);tableEntries+=d;if(d>largestTable)largestTable=d}
+ function step(g){let a=rs.find(r=>r.sites.includes(g.a)),b=rs.find(r=>r.sites.includes(g.b));if(a!==b){const c=R([...a.sites,...b.sites],a.qs.flatMap(x=>b.qs.map(y=>x+y)));chargeTable(Math.max(a.b+b.b,c.b));rs=rs.filter(r=>r!==a&&r!==b);rs.push(c);merges++;a=c;if(c.sites.length===n&&firstFullRegionGate===null)firstFullRegionGate=steps+1}
+ const k=a.sites.length;let p=0n,f=0n;for(const q of a.qs){p+=C(k-2,q-1);f+=C(k-2,q)+C(k-2,q-2)}gateTerms+=p+f;grayBound+=f+BigInt(Math.max(1,2*a.b-1))*p;peak=Math.max(peak,width());wireSteps+=width();steps++}
+ let before=null;
+ for(let e=0;e<2;e++){for(const g of gs)step(g);if(e===0)before=width();const a=rs.find(r=>r.sites.includes(0)),b=R(a.sites,expand(a.qs,a.sites.length));chargeTable(Math.max(a.b,b.b));rs=rs.map(r=>r===a?b:r);peak=Math.max(peak,width());for(let i=gs.length-1;i>=0;i--)step(gs[i])}
+ return {mode,initialWidth,peak,finalWidth:width(),regions:rs.length,beforeFirstButterfly:before,firstFullRegionGate,merges,wireSteps:2*wireSteps,originalTwoQubitGatesPerSetting:steps,recodingTableEntriesBothSettings:String(2n*tableEntries),largestSingleTableEntries:String(largestTable),unitaryBlockTermsBothSettings:String(2n*gateTerms),grayUpperBoundUnitaryPrimitivesBothSettings:String(2n*grayBound)}}
+ const wide=[];for(const d of [3,7,37])for(const seed of [303,404])for(const top of ["local","sparse","mixed"]){const arms=["adaptive","components","global"].map(m=>large(64,4,d,seed,top,m));assert(arms[2].peak===49,"global headline capacity");wide.push({n:64,q:50,w:4,depth:d,seed,top,arms})}
+ return {protocol:{small:"exact constructive cost count; no amplitudes in this supplement; global counts cross-checked against OTOC-03 receipt",wide:"synthetic structural only; 14 holes in first 14 four-site regions; charge-binomial counts and table sizes, no 64-qubit simulation; both phase settings; gate terms not optimal lower bound; recoding tables are explicit construction scale, not required storage for an implicit algorithm"},smallSummary,small,wide};
+}
+
+import {readFileSync} from 'node:fs';
+const receipt = JSON.parse(readFileSync(new URL('./receipt.json',import.meta.url),'utf8'));
+console.log(JSON.stringify(audit(receipt),null,2));
