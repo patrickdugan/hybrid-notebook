@@ -1,0 +1,21 @@
+name: CBC09 additive graph routing pattern databases
+on:
+  pull_request:
+    paths:
+      - 'research/coherence_budget/**'
+      - 'paper/strategy9/ix43q_phase_depth/results/calibration.json'
+      - '.github/workflows/cbc09.yml'
+  push:
+    paths:
+      - 'research/coherence_budget/**'
+      - 'paper/strategy9/ix43q_phase_depth/results/calibration.json'
+      - '.github/workflows/cbc09.yml'
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --max-old-space-size=6144 research/coherence_budget/cbc09/study.mjs > /tmp/cbc09.json && diff -q research/coherence_budget/cbc09/receipt.json /tmp/cbc09.json
