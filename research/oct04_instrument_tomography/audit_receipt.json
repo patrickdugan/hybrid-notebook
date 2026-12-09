@@ -1,0 +1,481 @@
+{
+  "schema": "oct04-independent-audit/v1",
+  "checks": 12539,
+  "calibration_shots": 101449728,
+  "witness_shots": 100663296,
+  "total_synthetic_shots": 202113024,
+  "strict_cp_fits": 21,
+  "tni_fits": 21,
+  "fit_count": 21,
+  "physical_fits": [
+    {
+      "scenario": "matched_joint",
+      "cell": "A_not_plus@0",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "18855",
+      "trace_effect_squared_margin_numerator": "355476024"
+    },
+    {
+      "scenario": "matched_joint",
+      "cell": "A_not_minus@0",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "28311",
+      "trace_effect_squared_margin_numerator": "801322056"
+    },
+    {
+      "scenario": "matched_joint",
+      "cell": "C_pm@1",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "165644",
+      "trace_effect_squared_margin_numerator": "27437538898"
+    },
+    {
+      "scenario": "matched_joint",
+      "cell": "A_pm@2",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "141711",
+      "trace_effect_squared_margin_numerator": "20081417796"
+    },
+    {
+      "scenario": "matched_joint",
+      "cell": "B_pm@2",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "118061",
+      "trace_effect_squared_margin_numerator": "13937859118"
+    },
+    {
+      "scenario": "matched_joint",
+      "cell": "A_pm@3",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "235431",
+      "trace_effect_squared_margin_numerator": "55425476502"
+    },
+    {
+      "scenario": "matched_joint",
+      "cell": "B_pm@3",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "188563",
+      "trace_effect_squared_margin_numerator": "35555039764"
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "cell": "A_not_plus@0",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "18903",
+      "trace_effect_squared_margin_numerator": "357098508"
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "cell": "A_not_minus@0",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "28301",
+      "trace_effect_squared_margin_numerator": "800923624"
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "cell": "C_pm@1",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "164791",
+      "trace_effect_squared_margin_numerator": "27155954296"
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "cell": "A_pm@2",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "141636",
+      "trace_effect_squared_margin_numerator": "20060047134"
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "cell": "B_pm@2",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "118332",
+      "trace_effect_squared_margin_numerator": "14001973794"
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "cell": "A_pm@3",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "236766",
+      "trace_effect_squared_margin_numerator": "56051562906"
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "cell": "B_pm@3",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "189609",
+      "trace_effect_squared_margin_numerator": "35951358636"
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "cell": "A_not_plus@0",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "18936",
+      "trace_effect_squared_margin_numerator": "358436016"
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "cell": "A_not_minus@0",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "28499",
+      "trace_effect_squared_margin_numerator": "811679416"
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "cell": "C_pm@1",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "165294",
+      "trace_effect_squared_margin_numerator": "27321389802"
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "cell": "A_pm@2",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "141450",
+      "trace_effect_squared_margin_numerator": "20006110314"
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "cell": "B_pm@2",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "117951",
+      "trace_effect_squared_margin_numerator": "13911800652"
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "cell": "A_pm@3",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "236243",
+      "trace_effect_squared_margin_numerator": "55810014520"
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "cell": "B_pm@3",
+      "strict_cp": true,
+      "trace_nonincreasing": true,
+      "choi_leading_minor_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_effect_slack_numerator": "188883",
+      "trace_effect_squared_margin_numerator": "35676018918"
+    }
+  ],
+  "sampling_coverage": 12,
+  "precision_passes": 0,
+  "zero_exclusions": 0,
+  "arms": 12,
+  "details": [
+    {
+      "scenario": "matched_joint",
+      "root": 208929793,
+      "shots": 8388608,
+      "leakage": 244218,
+      "halfwidth": 0.26243932820072574
+    },
+    {
+      "scenario": "matched_joint",
+      "root": 208929794,
+      "shots": 8388608,
+      "leakage": 224331,
+      "halfwidth": 0.1647094622505699
+    },
+    {
+      "scenario": "matched_joint",
+      "root": 208929795,
+      "shots": 8388608,
+      "leakage": 229479,
+      "halfwidth": 0.13820423119132336
+    },
+    {
+      "scenario": "matched_joint",
+      "root": 208929796,
+      "shots": 8388608,
+      "leakage": 236926,
+      "halfwidth": 0.15138564088830012
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "root": 208929793,
+      "shots": 8388608,
+      "leakage": 244302,
+      "halfwidth": 0.2622168521859657
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "root": 208929794,
+      "shots": 8388608,
+      "leakage": 224295,
+      "halfwidth": 0.16459560166221904
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "root": 208929795,
+      "shots": 8388608,
+      "leakage": 230238,
+      "halfwidth": 0.13864292032944303
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "root": 208929796,
+      "shots": 8388608,
+      "leakage": 236447,
+      "halfwidth": 0.15159500157161734
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "root": 208929793,
+      "shots": 8388608,
+      "leakage": 243205,
+      "halfwidth": 0.26219793945835307
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "root": 208929794,
+      "shots": 8388608,
+      "leakage": 224123,
+      "halfwidth": 0.16453298236259045
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "root": 208929795,
+      "shots": 8388608,
+      "leakage": 229564,
+      "halfwidth": 0.13716324835244892
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "root": 208929796,
+      "shots": 8388608,
+      "leakage": 236266,
+      "halfwidth": 0.1510922050601724
+    }
+  ],
+  "scope": "Independent exact integer Choi/Sylvester and trace-effect checks, fit and count audit; no physical experiment."
+}
