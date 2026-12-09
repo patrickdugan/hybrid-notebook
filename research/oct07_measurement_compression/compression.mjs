@@ -143,11 +143,11 @@ function sampleExact(D,ns,seed){
       for(let j=0;j<ids.length;j++)paths[ids[j]]=c[j];
     }
     ck(sum(Object.values(paths))===n,"full path marginal");
-    const N=BigInt(n),D=BigInt(SCALE),rr=BigInt(R);
-    mean=qa(mean,q(labels.reduce((a,x,i)=>a+BigInt(x)*BigInt(counts[i]),0n),D*N));
-    V=qa(V,q(diff,D*D*N*N));
-    H=qa(H,q(rr**4n,2n*D**4n*N**3n));
-    const bi=q(rr,D*N);if(le(b,bi))b=bi;
+    const N=BigInt(n),Q=BigInt(SCALE),rr=BigInt(R);
+    mean=qa(mean,q(labels.reduce((a,x,i)=>a+BigInt(x)*BigInt(counts[i]),0n),Q*N));
+    V=qa(V,q(diff,Q*Q*N*N));
+    H=qa(H,q(rr**4n,2n*Q**4n*N**3n));
+    const bi=q(rr,Q*N);if(le(b,bi))b=bi;
     rows.push({setting:k,shots:n,labels,counts,pairs,paths});
   }
   const U=qa(V,sqrtUp(qm(H,q(5)))),rad=ceilDyadic(qa(sqrtUp(qm(U,q(20))),qm(b,q(20,3))));
