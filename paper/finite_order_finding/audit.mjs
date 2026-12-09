@@ -1,4 +1,6 @@
 import {readFileSync} from "node:fs";
+import {execFileSync} from "node:child_process";
+import {fileURLToPath} from "node:url";
 import {createHash} from "node:crypto";
 const here=new URL("./",import.meta.url);
 const manifest=JSON.parse(readFileSync(new URL("sources.json",here),"utf8"));
@@ -140,3 +142,9 @@ ck(I.d6.aggregate.find(x=>x.name==="calibrated_uniform_refresh").mean_tv>I.d6.ag
 ck(I.model.exact_controls.endpoint_checks===36&&I.model.cross_validation.filter(x=>x.model==="complex_shared").every(x=>x.component_rmse>I.model.cross_validation.find(y=>y.kind===x.kind&&y.model==="direct_early_mean").component_rmse),"endpoint model checks");
 ck(I.d8.execution.remaining_after_seconds===66&&I.d8.execution.authorized_reserve_seconds===64,"recorded reserve");
 console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],original_studies:5,exploratory_studies:1,total_studies:6,original_campaign:{jobs:oldT[0],shots:oldT[1],billed_qpu_seconds:oldT[2]},pilot_histogram_bins:256,pilot_rate_intervals:16,pilot_contrasts:6,pilot_tv_checks:4,pilot_confirmatory_claim:false,additional_qpu_seconds:0}));
+
+const boundaryReceipt=readFileSync(new URL("distributed_boundary/receipt.json",here),"utf8");
+const boundaryReplay=execFileSync(process.execPath,[fileURLToPath(new URL("distributed_boundary/audit.mjs",here))],{encoding:"utf8"});
+ck(boundaryReplay===boundaryReceipt,"distributed boundary exact replay");
+const boundary=JSON.parse(boundaryReceipt);
+ck(boundary.cases===18&&boundary.outcome_checks===229320&&boundary.reduced_matrix_entry_checks===32760&&boundary.normalization_checks===252,"distributed boundary accounting");
