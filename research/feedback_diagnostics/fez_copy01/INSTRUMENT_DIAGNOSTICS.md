@@ -9,7 +9,29 @@ FEZ-COPY01 compared three eight-measurement sequences on physical sites `[3, 4, 
 
 The focal copy-minus-reprepare estimates were +10.22 and +10.74 points at site 16 in the two windows, and +11.00 and +12.34 points at position 7. All ten intervals that excluded zero favored reprepare over conditional copy for prepared one. They included the second visit to each site and positions 4–8. All prepared-zero and reprepare-minus-repeat-read intervals included zero. [All 64 contrasts, pooled and window-specific absolute rates](artifacts/contrasts.csv)
 
-The fresh diagnostic resolved excess copy-one error at the historical focal site and position, with a broader pattern across sites and later positions. In the original rotation specifically, new position-7 errors among shots with a correct previous recorded bit were 22/666 (3.30%) and 20/671 (2.98%). The corresponding previous NATIVE05 values were 20/902 (2.22%) and 201/894 (22.48%). Thus the large historical conditional spike did not recur in these windows. The fresh pooled per-bit error rates are a separate observable and include shots that entered a copy step with the wrong recorded bit. The pattern is consistent with propagation of recorded errors in the copy chain. Preparation, measurement backaction, feedforward and time-dependent noise remain unresolved. Historical shots were excluded from every fresh estimate. [Per-PUB transition and error counts](artifacts/analysis.json)
+## Copy-one error by previous recorded bit
+
+For copy-one, a correct recorded bit is `1`. Each conditional rate is the fraction of current bits recorded as `0` among shots with the indicated preceding bit. The original rotation `[3, 4, 16, 2]` puts site 16's second visit at measurement seven in both experiments.
+
+| Original rotation | Window | Error after correct previous bit | Error after wrong previous bit | Total error |
+| --- | ---: | ---: | ---: | ---: |
+| NATIVE05 | 1 | 20/902 (2.22%) | 120/122 (98.36%) | 140/1,024 (13.67%) |
+| NATIVE05 | 2 | 201/894 (22.48%) | 109/130 (83.85%) | 310/1,024 (30.27%) |
+| FEZ-COPY01 | 1 | 22/666 (3.30%) | 102/102 (100.00%) | 124/768 (16.15%) |
+| FEZ-COPY01 | 2 | 20/671 (2.98%) | 96/97 (98.97%) | 116/768 (15.10%) |
+
+The second NATIVE05 window had 170 more position-seven errors than the first at the same shot count. Errors after a correct preceding bit increased by 181, while errors after a wrong preceding bit fell by 11. The 22.48% historical conditional spike did not recur in either fresh window. [NATIVE05 raw counts](../../toy_ec_notebook/native05/artifacts/live)
+
+The fresh site-specific analysis pools the second visit to site 16 across positions 5–8. The position-specific analysis pools measurement seven across all four sites.
+
+| FEZ-COPY01 stratum, all rotations | Window | Error after correct previous bit | Error after wrong previous bit | Total error |
+| --- | ---: | ---: | ---: | ---: |
+| Site 16, second visit | 1 | 91/2,740 (3.32%) | 328/332 (98.80%) | 419/3,072 (13.64%) |
+| Site 16, second visit | 2 | 92/2,739 (3.36%) | 331/333 (99.40%) | 423/3,072 (13.77%) |
+| Measurement seven | 1 | 80/2,711 (2.95%) | 356/361 (98.61%) | 436/3,072 (14.19%) |
+| Measurement seven | 2 | 93/2,684 (3.46%) | 377/388 (97.16%) | 470/3,072 (15.30%) |
+
+Across the four fresh stratum-window pairs, 78–82% of current errors followed a wrong preceding record. This descriptive breakdown is consistent with propagation through the copy chain. The individual contributions of preparation, measurement backaction, feedforward and time-dependent noise remain unresolved. Historical shots and fresh shots were counted separately. [FEZ-COPY01 raw counts](artifacts/live) · [Per-PUB transition and error counts](artifacts/analysis.json)
 
 The observations concern these finite instrument circuits on the four Fez sites. NATIVE04's registered practical threshold failed despite a positive retention contrast. NATIVE05's registered replication and width-superiority gates failed on control quality. The instrument diagnostics leave those decisions in place.
 
