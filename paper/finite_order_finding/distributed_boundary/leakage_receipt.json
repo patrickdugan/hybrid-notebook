@@ -1,0 +1,141 @@
+{
+  "scope": "Generic density-state fidelity diagnostics only; stipulated populations, correlated-support projection, synthetic phase mixtures and leakage into an orthogonal level. No network, device, cryptographic computation or resource estimates.",
+  "counts": {
+    "cases": 1440,
+    "projection_entry_checks": 466920,
+    "trace_checks": 1440,
+    "fidelity_equalities": 1440,
+    "ceiling_checks": 1440,
+    "interval_checks": 1440,
+    "naive_applicable": 648,
+    "naive_false_lower": 283,
+    "naive_false_upper": 8,
+    "naive_zero_loss_false_pass": 92,
+    "zero_survival_cases": 360,
+    "missing_label_cases": 576,
+    "corrected_violations": 0
+  },
+  "groups": {
+    "matched": {
+      "cases": 288,
+      "naive_applicable": 216,
+      "naive_false_lower": 72,
+      "naive_false_upper": 0,
+      "naive_zero_loss_false_pass": 24
+    },
+    "reversed": {
+      "cases": 288,
+      "naive_applicable": 216,
+      "naive_false_lower": 109,
+      "naive_false_upper": 0,
+      "naive_zero_loss_false_pass": 32
+    },
+    "shifted": {
+      "cases": 288,
+      "naive_applicable": 216,
+      "naive_false_lower": 102,
+      "naive_false_upper": 8,
+      "naive_zero_loss_false_pass": 36
+    },
+    "drop_anchor": {
+      "cases": 288,
+      "naive_applicable": 0,
+      "naive_false_lower": 0,
+      "naive_false_upper": 0,
+      "naive_zero_loss_false_pass": 0
+    },
+    "single_tail": {
+      "cases": 288,
+      "naive_applicable": 0,
+      "naive_false_lower": 0,
+      "naive_false_upper": 0,
+      "naive_zero_loss_false_pass": 0
+    }
+  },
+  "examples": [
+    {
+      "R": 64,
+      "profile": "flat",
+      "pop": "matched",
+      "model": "ideal",
+      "survival": 0.75,
+      "anchor": 0,
+      "fidelity": 0.75,
+      "population_ceiling": 0.75,
+      "lower": 0.75,
+      "upper": 0.75,
+      "naive_lower": 1,
+      "naive_upper": 1
+    },
+    {
+      "R": 64,
+      "profile": "flat",
+      "pop": "drop_anchor",
+      "model": "ideal",
+      "survival": 1,
+      "anchor": 1,
+      "fidelity": 0.984375,
+      "population_ceiling": 0.984375,
+      "lower": 0.984375,
+      "upper": 0.984375,
+      "naive_lower": null,
+      "naive_upper": null
+    },
+    {
+      "R": 64,
+      "profile": "flat",
+      "pop": "single_tail",
+      "model": "ideal",
+      "survival": 1,
+      "anchor": 63,
+      "fidelity": 0.015625,
+      "population_ceiling": 0.015625,
+      "lower": 0.015625,
+      "upper": 0.015625,
+      "naive_lower": null,
+      "naive_upper": null
+    },
+    {
+      "R": 64,
+      "profile": "ramp",
+      "pop": "matched",
+      "model": "ideal",
+      "survival": 0,
+      "anchor": null,
+      "fidelity": 0,
+      "population_ceiling": 0,
+      "lower": 0,
+      "upper": 0,
+      "naive_lower": null,
+      "naive_upper": null
+    },
+    {
+      "R": 64,
+      "profile": "ramp",
+      "pop": "reversed",
+      "model": "ideal",
+      "survival": 1,
+      "anchor": 0,
+      "fidelity": 0.26176311519740403,
+      "population_ceiling": 0.26176311519740403,
+      "lower": 0.26176311519740403,
+      "upper": 0.26176311519740403,
+      "naive_lower": 1,
+      "naive_upper": 1
+    },
+    {
+      "R": 64,
+      "profile": "concentrated",
+      "pop": "matched",
+      "model": "dephase100",
+      "survival": 0.75,
+      "anchor": 0,
+      "fidelity": 0.7274530170377644,
+      "population_ceiling": 0.75,
+      "lower": 0.7272781918730464,
+      "upper": 0.7276223789160852,
+      "naive_lower": 0.9697042558307285,
+      "naive_upper": 0.9701631718881135
+    }
+  ]
+}
