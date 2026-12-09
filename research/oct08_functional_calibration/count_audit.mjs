@@ -4,7 +4,7 @@ import {N0,probes,ratiosFrom,gradient,scores,dotGrad,functionalMean,correctedCen
 import {diagnosticTests} from "./diagnostics.mjs";
 const SCALE=4096,eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],abs=a=>a[0]<0n?neg(a):a;
 const key=(id,d)=>{const i=id.indexOf("L");return i>=0&&i<=d?id.slice(0,i+1):id.slice(0,d);};
-export function auditFamily(L,D,C,S,raw,stress=null,stressRaw=[]){
+export function auditFamily(L,D,C,S,raw,stress=null,stressRaw=[],stressOnly=false){
  let checks=0,pairCells=0,pathEntries=0,draws=0,stressDraws=0,suffixDraws=0;
  const check=(v,m)=>{ck(v,m);checks++;},same=(a,b,m)=>check(JSON.stringify(a)===JSON.stringify(b),m);
  const ns=D.plan.selected.ns,pilotNs=probes.map(()=>N0),geo=L.geometry(L.ar);
@@ -80,6 +80,6 @@ export function auditFamily(L,D,C,S,raw,stress=null,stressRaw=[]){
  }
  for(const a of raw)checkArm(a,S.rows.find(x=>x.root===a.root),false);
  if(stress)for(const a of stressRaw)checkArm(a,stress.rows.find(x=>x.root===a.root),true);
- check(raw.length===8&&draws===D.plan.selected.witness&&(!stress||stressRaw.length===4),"total witness cost");
+ check((stressOnly?raw.length===0&&draws===0&&!!stress:raw.length===8&&draws===D.plan.selected.witness)&&(!stress||stressRaw.length===4),"total witness cost");
  return {schema:"oct08-count-audit/v1",scenario:D.scenario,checks,pairCells,pathEntries,confirmationDraws:C.shots,witnessDraws:draws,stressDraws,suffixDraws};
 }
