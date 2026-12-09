@@ -54,18 +54,22 @@ function oct02(){
     const i=2*(f.g+(history&&h?5:0)),s=theta[i],b=theta[i+1],co=U(sum(f.P),x),fine=sum(f.P.map(p=>U(p,x)));
     return {y:add(scale(co,s),scale(sub(fine,co),b)),loss:(1-s)*tr(co)};
  }
- function exactDist(root,theta,history){
+ function exactDist(root,theta,history,retainPaths=false){
     const result=[];let witness=0,variance=0,loss=0,m2sum=0,rangeSq=0,sqRangeSq=0;
     for(let setting=0;setting<64;setting++){
-      const s=stages(root,setting),bins=new Map();let leak=0;
+      const s=stages(root,setting),bins=new Map(),joint=[];let leak=0;
       function inc(k,p){ck(p>=-2e-13&&p<=1+2e-13,"branch probability");bins.set(k,(bins.get(k)||0)+Math.max(0,p));}
-      function visit(x,w,i){
-         if(i===4){for(let j=0;j<3;j++)inc(w*(1-j),ip(s.C.P[j],x));return;}
+      function visit(x,w,i,path){
+         if(i===4){for(let j=0;j<3;j++){const score=w*(1-j),p=ip(s.C.P[j],x);inc(score,p);if(retainPaths)joint.push({id:path+j,score,p:Math.max(0,p),leak:false});}return;}
          let mass=0;
-         for(const f of s.stages[i]){const z=coeffMap(f,x,i!==0,theta,history);leak+=z.loss;mass+=tr(z.y)+z.loss;visit(z.y,w*f.w,i+1);}
+         for(let j=0;j<s.stages[i].length;j++){
+           const f=s.stages[i][j],z=coeffMap(f,x,i!==0,theta,history);leak+=z.loss;mass+=tr(z.y)+z.loss;
+           if(retainPaths&&f.g>=0){ck(z.loss>=-2e-13,"nonnegative leak path");joint.push({id:path+j+"L",score:0,p:Math.max(0,z.loss),leak:true});}
+           visit(z.y,w*f.w,i+1,path+j);
+         }
          near(mass,tr(x),1e-12,"CP instrument trace with leakage");
       }
-      visit(s.x,s.sign,0);
+      visit(s.x,s.sign,0,"");
       ck(leak>=-1e-13&&leak<=1+1e-13,"leakage mass");
       const ordered=[...bins].sort((a,b)=>a[0]-b[0]).map(([score,p])=>({score,p,leak:false}));
       ordered.push({score:0,p:Math.max(0,leak),leak:true});
@@ -73,7 +77,13 @@ function oct02(){
       const m=ordered.reduce((s,x)=>s+x.score*x.p,0),m2=ordered.reduce((s,x)=>s+x.score*x.score*x.p,0);
       const lo=Math.min(...ordered.map(x=>x.score)),hi=Math.max(...ordered.map(x=>x.score)),maxAbs=Math.max(-lo,hi);
       witness+=m;variance+=m2-m*m;m2sum+=m2;loss+=leak;rangeSq+=(hi-lo)**2;sqRangeSq+=maxAbs**4;
-      result.push({setting,bins:ordered,mean:m,m2,variance:m2-m*m,leakage:leak,lo,hi});
+      if(retainPaths){
+        near(joint.reduce((s,p)=>s+p.p,0),1,2e-12,"joint normalization");
+        near(joint.reduce((s,p)=>s+p.score*p.p,0),m,2e-12,"joint score moment");
+        near(joint.filter(p=>p.leak).reduce((s,p)=>s+p.p,0),leak,2e-12,"joint leakage");
+        ck(new Set(joint.map(p=>p.id)).size===joint.length,"joint path IDs");
+      }
+      result.push({setting,bins:ordered,mean:m,m2,variance:m2-m*m,leakage:leak,lo,hi,...(retainPaths?{joint}:{})});
     }
     near(rangeSq,1000,0,"score range sum");
     return {witness,variance,m2sum,mean_leakage:loss/64,rangeSq,sqRangeSq,settings:result};
@@ -138,15 +148,47 @@ function oct02(){
  near(devIdeal.variance,91.57132213064676,1e-10,"OCT01 variance");
  const devNoise=exactDist(dev,Array.from({length:10},()=>[1,.1]).flat(),true);
  near(devNoise.witness,.023841119754864127,1e-12,"OCT01 noisy");
- const modelRows=[],raw=[],calibration=[];
+ const modelRows=[],raw=[],calibration=[],jointRaw=[],jointIndex=[];
+ const NJoint=4096;
+ function jointTV(actual,fit){
+   return actual.settings.map((s,i)=>{
+     const p=fit.settings[i].joint;
+     ck(s.joint.length===p.length,"joint support length");
+     return s.joint.reduce((v,x,j)=>{ck(x.id===p[j].id&&x.leak===p[j].leak&&x.score===p[j].score,"joint support parity");return v+Math.abs(x.p-p[j].p);},0)/2;
+   });
+ }
+ function jointShots(actual,seed){
+   const r=rng(seed),settings=[];let empiricalTV=0,paths=0,leak=0,mean=0;
+   for(const s of actual.settings){
+     const cdf=[];let acc=0;
+     for(const p of s.joint){acc+=p.p;cdf.push(acc);}
+     near(acc,1,2e-12,"joint sample mass");cdf[cdf.length-1]=1;
+     const counts=Array(cdf.length).fill(0);
+     for(let n=0;n<NJoint;n++){
+       const u=r();let lo=0,hi=cdf.length-1;while(lo<hi){const mid=(lo+hi)>>1;if(u<cdf[mid])hi=mid;else lo=mid+1;}counts[lo]++;
+     }
+     ck(counts.reduce((s,x)=>s+x,0)===NJoint,"joint shot conservation");
+     const idx=s.joint.map(({id,score,leak})=>({id,score,leak}));
+     if(jointIndex.length<=s.setting)jointIndex.push({setting:s.setting,paths:idx});
+     else ck(JSON.stringify(jointIndex[s.setting].paths)===JSON.stringify(idx),"common joint path index");
+     paths+=counts.length;
+     empiricalTV+=s.joint.reduce((v,p,i)=>v+Math.abs(p.p-counts[i]/NJoint),0)/2;
+     mean+=s.joint.reduce((v,p,i)=>v+p.score*counts[i]/NJoint,0);
+     leak+=s.joint.reduce((v,p,i)=>v+(p.leak?counts[i]:0),0);
+     settings.push({setting:s.setting,shots:NJoint,counts});
+   }
+   return {settings,paths,empirical_mean_tv:empiricalTV/64,observed_witness:mean,observed_leakage:leak/(64*NJoint)};
+ }
  for(const scenario of scenarios){
     const cal=calibrate(scenario);calibration.push({scenario:scenario.name,covered:cal.covered,counts:cal.counts});
     for(let j=0;j<holdout.length;j++){
-       const root=holdout[j],actual=exactDist(root,scenario.theta,true);
+       const root=holdout[j],actual=exactDist(root,scenario.theta,true,true);
        const observed=shots(actual,(scenario.shotSeed^(root.root*2654435761))>>>0);
+       const joint=jointShots(actual,(scenario.shotSeed^root.root^0x07c40001)>>>0);
+       jointRaw.push({scenario:scenario.name,root:root.root,settings:joint.settings});
        const predictions={};
        for(const [name,hist] of [["fresh_only",false],["history_calibrated",true]]){
-          const fit=exactDist(root,cal.fit,hist),poly=polynomial(root,cal.fit,hist);
+          const fit=exactDist(root,cal.fit,hist,true),poly=polynomial(root,cal.fit,hist);
           near(poly.center,fit.witness,2e-12,"centered polynomial");
           const delta=scenario.theta.map((v,i)=>v-cal.fit[i]),truthPred=poly.val(delta),independent=exactDist(root,scenario.theta,hist).witness;
           near(truthPred,independent,2e-12,"polynomial truth");
@@ -156,7 +198,7 @@ function oct02(){
           for(let z=0;z<8;z++){const d=cal.fit.map((_,i)=>(2*rand()-1)*(i%2?epsB:epsS));const pred=poly.val(d);
             ck(Math.abs(pred-poly.center)<=poly.radius,"local polynomial bound");
           }
-          const d=tv(actual,fit);
+          const d=tv(actual,fit),jd=jointTV(actual,fit);
           const residual=actual.witness-fit.witness,shotResidual=observed.mean-fit.witness;
           const combined=poly.radius+observed.radius;
           predictions[name]={predicted:fit.witness,predicted_leakage:fit.mean_leakage,
@@ -164,21 +206,23 @@ function oct02(){
              expectation_residual:residual,observed_residual:shotResidual,
              residual_interval:[shotResidual-combined,shotResidual+combined],excludes_zero:Math.abs(shotResidual)>combined,
              expected_inside_calibration:Math.abs(residual)<=poly.radius,
-             mean_score_distribution_tv:d.reduce((s,x)=>s+x,0)/64,max_score_distribution_tv:Math.max(...d)};
+             mean_score_distribution_tv:d.reduce((s,x)=>s+x,0)/64,max_score_distribution_tv:Math.max(...d),
+             mean_joint_distribution_tv:jd.reduce((s,x)=>s+x,0)/64,max_joint_distribution_tv:Math.max(...jd)};
        }
        modelRows.push({scenario:scenario.name,root:root.root,params:root.params,oracle_witness:actual.witness,
            oracle_variance:actual.variance,oracle_leakage:actual.mean_leakage,
            observed_witness:observed.mean,observed_leakage:observed.mean_leakage,shot_radius:observed.radius,
-           shot_interval_covers_oracle:observed.covered,second_moment_upper:observed.vUpper,predictions});
+           shot_interval_covers_oracle:observed.covered,second_moment_upper:observed.vUpper,
+           joint_path_sample:{paths:joint.paths,shots_per_setting:NJoint,empirical_mean_tv:joint.empirical_mean_tv,observed_witness:joint.observed_witness,observed_leakage:joint.observed_leakage},predictions});
        raw.push({scenario:scenario.name,root:root.root,settings:observed.records});
     }
  }
  const summary=[];
  for(const {name} of scenarios)for(const model of ["fresh_only","history_calibrated"]){
    const rs=modelRows.filter(r=>r.scenario===name).map(r=>r.predictions[model]),mae=rs.reduce((s,x)=>s+Math.abs(x.expectation_residual),0)/rs.length;
-   summary.push({scenario:name,model,holdouts:rs.length,mae,max_abs_residual:Math.max(...rs.map(x=>Math.abs(x.expectation_residual))),max_calibration_radius:Math.max(...rs.map(x=>x.calibration_radius)),expected_coverage:rs.filter(x=>x.expected_inside_calibration).length,zero_exclusions:rs.filter(x=>x.excludes_zero).length});
+   summary.push({scenario:name,model,holdouts:rs.length,mae,max_abs_residual:Math.max(...rs.map(x=>Math.abs(x.expectation_residual))),max_calibration_radius:Math.max(...rs.map(x=>x.calibration_radius)),expected_coverage:rs.filter(x=>x.expected_inside_calibration).length,zero_exclusions:rs.filter(x=>x.excludes_zero).length,mean_joint_tv:rs.reduce((s,x)=>s+x.mean_joint_distribution_tv,0)/rs.length,max_joint_tv:Math.max(...rs.map(x=>x.max_joint_distribution_tv))});
  }
- const report={schema:"hybrid-notebook-oct02/v1",checks,max_error:maxErr,source_oct01:"605da42bec1416580531fda4d39465488299040e",registered:{roots,settings:64,calibration_shots_per_cell:Ncal,shots_per_setting:N,calibration_cells:20,holdout_arms:8,calibration_shots:20*Ncal,holdout_shots:8*64*N,alpha_calibration:alphaCal,alpha_test:alphaTest,eps_s:epsS,eps_b:epsB,target_witness:target},development:{ideal_witness:devIdeal.witness,ideal_variance:devIdeal.variance,noisy_witness:devNoise.witness},calibration_covered:calibration.every(c=>c.covered),summary,rows:modelRows,scope:"Synthetic real qutrit CP instruments with flagged absorbing leakage, ideal calibration and readout, fresh/later context. Numeric centered polynomial bounds (not directed-rounded). Conditional finite-sample concentration for independent draws; reproducible PRNG simulation only. No physical octonionic access or general quantum-instrument exclusion."};
- return {report,calibration,raw};
+ const report={schema:"hybrid-notebook-oct02/v1",checks,max_error:maxErr,source_oct01:"605da42bec1416580531fda4d39465488299040e",registered:{roots,settings:64,calibration_shots_per_cell:Ncal,shots_per_setting:N,calibration_cells:20,holdout_arms:8,calibration_shots:20*Ncal,holdout_shots:8*64*N,joint_shots:8*64*NJoint,joint_shots_per_setting:NJoint,alpha_calibration:alphaCal,alpha_test:alphaTest,eps_s:epsS,eps_b:epsB,target_witness:target},development:{ideal_witness:devIdeal.witness,ideal_variance:devIdeal.variance,noisy_witness:devNoise.witness},calibration_covered:calibration.every(c=>c.covered),summary,rows:modelRows,scope:"Synthetic real qutrit CP instruments with flagged absorbing leakage, ideal calibration and readout, fresh/later context. Numeric centered polynomial bounds (not directed-rounded). Conditional finite-sample concentration for independent draws; reproducible PRNG simulation only. No physical octonionic access or general quantum-instrument exclusion."};
+ return {report,calibration,raw,joint:{index:jointIndex,arms:jointRaw}};
 }
-const r=oct02();if(process.argv[2]){mkdirSync(process.argv[2],{recursive:true});writeFileSync(process.argv[2]+"/calibration.json",JSON.stringify(r.calibration,null,2)+"\n");writeFileSync(process.argv[2]+"/shots.json",JSON.stringify(r.raw)+"\n");}console.log(JSON.stringify(r.report,null,2));
+const r=oct02();if(process.argv[2]){mkdirSync(process.argv[2],{recursive:true});writeFileSync(process.argv[2]+"/calibration.json",JSON.stringify(r.calibration,null,2)+"\n");writeFileSync(process.argv[2]+"/shots.json",JSON.stringify(r.raw)+"\n");writeFileSync(process.argv[2]+"/joint_shots.json",JSON.stringify(r.joint)+"\n");}console.log(JSON.stringify(r.report,null,2));
