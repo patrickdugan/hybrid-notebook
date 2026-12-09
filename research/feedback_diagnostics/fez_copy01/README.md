@@ -33,3 +33,16 @@ python analyze.py analyze --bundle /tmp/fez-copy01 --counts window1/counts.json 
 ```
 
 Execution receipt fields: backend, status, job_id, physical_sites, compact_qpy_sha256, counts_sha256, pub_order, shots_per_pub, total_shots, actual_billed_qpu_seconds, provider_fingerprints_verified, provider_parameters_equal_submitted, counts_verified, one_guarded_submission. These are operator-verified claims; the analyzer cannot authenticate a provider independently. Publish the diagnostic separately as device-specific instrument evidence. It cannot retroactively repair the failed NATIVE05 quality gate.
+
+## Archived replay
+
+From this directory, verify the original archive and replay the full campaign offline. The replay checks the archive and receipt hashes, both ordered Runtime payloads, provider input fingerprints, raw count decoding and every registered statistical result.
+
+```sh
+python -m pip install qiskit==2.6.2 numpy==2.3.5 qiskit-ibm-runtime==0.52.0
+python analyze.py selftest
+python audit_archive.py artifacts/fez-copy01-original.zip
+python replay_receipts.py --bundle artifacts
+```
+
+The [instrument diagnostics](INSTRUMENT_DIAGNOSTICS.md) accompany the [complete registered contrasts](artifacts/contrasts.csv), [window-specific estimates and transitions](artifacts/analysis.json) and [provider receipts](artifacts/live).

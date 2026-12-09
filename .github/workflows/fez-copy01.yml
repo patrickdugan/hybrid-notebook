@@ -27,6 +27,12 @@ jobs:
           python "$p/build.py" --out /tmp/fez-copy01
           python "$p/historical.py" --out /tmp/fez-copy01/historical.json
           sha256sum /tmp/fez-copy01/*
+      - name: Audit archived provider windows and replay registered contrasts offline
+        if: ${{ hashFiles('research/feedback_diagnostics/fez_copy01/artifacts/artifact-sha256.json') != '' }}
+        run: |
+          python -m pip install qiskit-ibm-runtime==0.52.0
+          p=research/feedback_diagnostics/fez_copy01
+          python "$p/replay_receipts.py" --bundle "$p/artifacts"
       - uses: actions/upload-artifact@v4
         with:
           name: fez-copy01-cpu

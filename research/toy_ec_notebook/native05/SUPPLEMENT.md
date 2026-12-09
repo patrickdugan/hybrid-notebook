@@ -74,3 +74,5 @@ The 25-second requested limit was applied to each of the two guarded submissions
 ## Interpretation limits
 
 The experiment addresses these finite compiled circuits on one Fez device and one nested layout. Results do not isolate physical width from the differing gate sequences, timing, routing, readout locations or dynamic circuit operations. A confidence interval crossing zero leaves a range of potential recovery losses. A positive retained-versus-sham effect measures the cost of deliberately breaking coherence on this fixture. It cannot establish an advantage over an optimized classical or quantum alternative.
+
+The [FEZ-COPY01 instrument diagnostics](../../feedback_diagnostics/fez_copy01/INSTRUMENT_DIAGNOSTICS.md) tested the original four sites afterward. The registered NATIVE05 decisions stand.

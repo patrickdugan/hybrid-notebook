@@ -1,0 +1,76 @@
+{
+  "job_id": "dccbobco4aoc73ffnn40",
+  "backend": "ibm_fez",
+  "status": "DONE",
+  "checked_at_utc": "2026-12-09T02:26:20.876480+00:00",
+  "job_metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.0,qiskit-2.6.2*,qiskit_aer-0.18.2",
+    "timestamps": {
+      "created": "2026-12-09T02:25:49.600811Z",
+      "finished": "2026-12-09T02:26:01.387355Z",
+      "running": "2026-12-09T02:25:50.816317Z"
+    },
+    "usage": {
+      "qpu_charge_time_seconds": 7,
+      "value": 0.112431,
+      "unit": "resource_units",
+      "status": "complete",
+      "details": [
+        {
+          "value": 0.112431,
+          "unit": "resource_units",
+          "metric": {
+            "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+            "value": 7
+          }
+        }
+      ]
+    },
+    "circuits_execution_time_ns": 4997690368
+  },
+  "actual_billed_qpu_seconds": 7,
+  "remaining_account_seconds": 15,
+  "physical_sites": [
+    3,
+    4,
+    16,
+    2
+  ],
+  "physical_qpy_sha256": "e0b97a53dc1a03ac5ec6314e6f03aff40624560877390f32dd56274159ffa762",
+  "pub_order": [
+    "rot3_bit1_repeat_read",
+    "rot3_bit1_reprepare",
+    "rot3_bit1_copy",
+    "rot3_bit0_copy",
+    "rot3_bit0_reprepare",
+    "rot3_bit0_repeat_read",
+    "rot2_bit1_copy",
+    "rot2_bit1_reprepare",
+    "rot2_bit1_repeat_read",
+    "rot2_bit0_repeat_read",
+    "rot2_bit0_reprepare",
+    "rot2_bit0_copy",
+    "rot1_bit1_repeat_read",
+    "rot1_bit1_reprepare",
+    "rot1_bit1_copy",
+    "rot1_bit0_copy",
+    "rot1_bit0_reprepare",
+    "rot1_bit0_repeat_read",
+    "rot0_bit1_copy",
+    "rot0_bit1_reprepare",
+    "rot0_bit1_repeat_read",
+    "rot0_bit0_repeat_read",
+    "rot0_bit0_reprepare",
+    "rot0_bit0_copy"
+  ],
+  "shots_per_pub": 768,
+  "total_shots": 18432,
+  "compact_qpy_sha256": "14b5c17e597b8183d536716e809751d6145dc5428b144736af44b34768b3875b",
+  "one_guarded_submission": true,
+  "provider_fingerprints_verified": true,
+  "provider_parameters_equal_submitted": true,
+  "counts_verified": true,
+  "counts_sha256": "1cbcab2d8439daf4108b1d2c4332202a2f078b1db019c33295f6f451abc7c0da",
+  "pubs_with_scheduler_timing": 24
+}
