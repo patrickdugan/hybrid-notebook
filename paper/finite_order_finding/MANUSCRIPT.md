@@ -228,6 +228,34 @@ The [executable audit](distributed_boundary/audit.mjs) independently sums real a
 The all-X distributions attain the trace distance in each fixture. The fully local product is an exact positive control. The shared states show that even exact local marginals and one matching global basis do not certify coherent continuation. A classical description may reproduce the chosen observables; that possibility does not establish preservation of a live quantum state or efficient execution of an arbitrary continuation. The supplied entanglement, preparation cost and actual network operations remain unmeasured. This appendix leaves the six-study hardware campaign and its decisions unchanged, with zero new QPU seconds.
 
 
+### A.2 Nonuniform Schmidt spectra and sparse coherence witnesses
+
+Let p_i > 0 sum to one. For this extension the reference is the normalized pure state sum_i sqrt(p_i)|a_i b_i>. Restrict the comparison state to the same correlated support, with matrix entries sqrt(p_i p_j) C_ij, where C is a positive semidefinite correlation matrix with unit diagonal. This is a fixed-population, no-leakage hypothesis. All local marginals coincide. Uniform partial dephasing of strength lambda replaces C by (1-lambda)J + lambda I, so the squared fidelity is F = sum_ij p_i p_j Re(C_ij) = 1-lambda(1-sum_i p_i^2). In particular complete dephasing gives the reduced-state purity, which need not be close to the reciprocal rank.
+
+There is also a sparse witness bound without assuming uniform dephasing. Fix a reference label 0 and define S = sum_i p_i (1-Re(C_0i)). Then
+
+    2 p_0 S <= 1-F <= min(1, 2 S).
+
+For the lower bound expand the fidelity loss as a sum of nonnegative ordered-pair contributions and retain only pairs containing label 0. For the upper bound take unit Gram vectors v_i for C and let mu = sum_i p_i v_i. The variance identity gives 1-F = sum_i p_i ||v_i-mu||^2 = sum_i p_i ||v_i-v_0||^2 - ||mu-v_0||^2 <= 2 S. The observable count is R-1 real coherence entries, versus R(R-1)/2 for the entire real off-diagonal matrix. This count is neither a count of physical measurement settings nor a shot-complexity bound. It can itself grow exponentially with subsystem width. It does not certify arbitrary leakage or population errors.
+
+The [nonuniform audit](distributed_boundary/nonuniform_audit.mjs) uses ranks 2, 4, 8, 16, 32, 64; weights proportional to 1, i+1, or (R^2,1,...,1); and nine mixtures of ideal, complete or partial dephasing, phase flips and quadrature phases. Each matrix is constructed from convex combinations of phase Gram matrices and the identity. It checks exact integer coherence entries, Hermiticity, unit diagonals, two independent fidelity expressions (entry contraction and squared weighted phase sums), and witness inequalities. Integer products fit within JavaScript's exact safe-integer range for this roster. The deterministic [receipt](distributed_boundary/nonuniform_receipt.json) records 162 cases, 147,420 entry-magnitude checks, 147,420 Hermiticity checks, 3,402 diagonal checks, 162 fidelity equalities, 324 witness inequalities and 77 model checks. The two same-code executions in the initial CPU run agree byte-for-byte.
+
+| Rank-64 spectrum | Fidelity at lambda=0.25 | Fidelity at lambda=1 | Star-certified infidelity interval at lambda=1 |
+|---|---:|---:|---:|
+| Uniform | 0.75390625 | 0.01562500 | [0.03076172, 1] |
+| Ramp | 0.75516827 | 0.02067308 | [0.00096108, 1] |
+| Concentrated | 0.99248434 | 0.96993736 | [0.02983683, 0.03029574] |
+
+The intervals are deterministic bounds, not confidence intervals. A single (0,1) pair reports zero loss despite positive actual loss in 45 of the synthetic cases. In particular a uniform rank-64 reference with half its Schmidt labels phase-flipped is orthogonal to the reference while C_01 = 1. Both local marginals still agree. The complete star bound catches every zero-witness false pass in this roster, as also follows from the bound. It can be loose: for uniform rank-64 full dephasing the upper bound is trivial. The concentrated fixture gives a much tighter interval because its reference label carries almost all population. These are diagnostics of specified finite states, not evidence of an efficient arbitrary-state simulation, a hardware measurement protocol, or a cryptographic resource saving.
+
+Reproduce from the manuscript directory:
+
+    node distributed_boundary/nonuniform_audit.mjs > /tmp/nonuniform-boundary.json
+    cmp /tmp/nonuniform-boundary.json distributed_boundary/nonuniform_receipt.json
+
+The hardware campaign is unchanged. No physical device, network or credentials were used.
+
+
 ## Data and code availability
 
 The [original source snapshot](https://github.com/patrickdugan/hybrid-notebook/tree/e208b65c4d676e5836b2d84ebba7a02b23ccf989/research/shor_toy_efficiency) preserves the initial five studies (seven jobs, 65,536 shots, 32 billed seconds). The [uniform-448 execution archive](https://github.com/patrickdugan/hybrid-notebook/blob/ebd39732b7a7f5dca4d64fd760919ba80f154dc3/paper/finite_order_finding/application_benchmarks/nine_second_pilot/UNIFORM_448.md) adds one job, 7,168 shots and four billed seconds. Its native and provider replay is preserved at the [exact execution head](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48247901184). Five immutable public pilot receipts are copied into this paper's evidence tree with original Git blob hashes. The [claim ledger](CLAIMS.md), [source manifest](sources.json), [evidence tables](TABLES.md) and [audit](audit.mjs) verify the six-study accounting and raw count arithmetic, with original registered decisions unchanged. The paper audit is a CPU replay of the archived receipts, not a new SDK execution or provider query. Additional CPU and native compiler sources are pinned in the text and [supplement](SUPPLEMENT.md). External release requires human author, data and literature review.
