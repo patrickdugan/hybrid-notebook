@@ -1,0 +1,774 @@
+[
+  {
+    "scenario": "matched_history",
+    "fit": [
+      0.9961280822753906,
+      0.0247650146484375,
+      0.9938697814941406,
+      0.0596923828125,
+      0.9968910217285156,
+      0.039337158203125,
+      0.991912841796875,
+      0.0793304443359375,
+      0.9950523376464844,
+      0.05443572998046875,
+      0.9797706604003906,
+      0.44237518310546875,
+      0.9850502014160156,
+      0.372711181640625,
+      0.970611572265625,
+      0.5822296142578125,
+      0.9747314453125,
+      0.5068817138671875,
+      0.9648628234863281,
+      0.46250152587890625
+    ],
+    "counts": [
+      {
+        "group": "A_not_plus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1015,
+        "minus": 3246,
+        "plus": 257883,
+        "calibration_s": 0.996,
+        "calibration_b": 0.024900000000000002,
+        "fit_s": 0.9961280822753906,
+        "fit_b": 0.0247650146484375
+      },
+      {
+        "group": "A_not_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1607,
+        "minus": 7824,
+        "plus": 252713,
+        "calibration_s": 0.994,
+        "calibration_b": 0.05964,
+        "fit_s": 0.9938697814941406,
+        "fit_b": 0.0596923828125
+      },
+      {
+        "group": "A_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 815,
+        "minus": 5156,
+        "plus": 256173,
+        "calibration_s": 0.997,
+        "calibration_b": 0.03988,
+        "fit_s": 0.9968910217285156,
+        "fit_b": 0.039337158203125
+      },
+      {
+        "group": "B_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 2120,
+        "minus": 10398,
+        "plus": 249626,
+        "calibration_s": 0.992,
+        "calibration_b": 0.07936,
+        "fit_s": 0.991912841796875,
+        "fit_b": 0.0793304443359375
+      },
+      {
+        "group": "C_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1297,
+        "minus": 7135,
+        "plus": 253712,
+        "calibration_s": 0.995,
+        "calibration_b": 0.054725,
+        "fit_s": 0.9950523376464844,
+        "fit_b": 0.05443572998046875
+      },
+      {
+        "group": "A_not_plus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 5303,
+        "minus": 57983,
+        "plus": 198858,
+        "calibration_s": 0.98,
+        "calibration_b": 0.441,
+        "fit_s": 0.9797706604003906,
+        "fit_b": 0.44237518310546875
+      },
+      {
+        "group": "A_not_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 3919,
+        "minus": 48852,
+        "plus": 209373,
+        "calibration_s": 0.985,
+        "calibration_b": 0.3743,
+        "fit_s": 0.9850502014160156,
+        "fit_b": 0.372711181640625
+      },
+      {
+        "group": "A_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 7704,
+        "minus": 76314,
+        "plus": 178126,
+        "calibration_s": 0.97,
+        "calibration_b": 0.582,
+        "fit_s": 0.970611572265625,
+        "fit_b": 0.5822296142578125
+      },
+      {
+        "group": "B_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 6624,
+        "minus": 66438,
+        "plus": 189082,
+        "calibration_s": 0.975,
+        "calibration_b": 0.507,
+        "fit_s": 0.9747314453125,
+        "fit_b": 0.5068817138671875
+      },
+      {
+        "group": "C_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 9211,
+        "minus": 60621,
+        "plus": 192312,
+        "calibration_s": 0.965,
+        "calibration_b": 0.46319999999999995,
+        "fit_s": 0.9648628234863281,
+        "fit_b": 0.46250152587890625
+      }
+    ],
+    "covered": true,
+    "diagnostics": {
+      "coherent_plus_to_z": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_readout_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "late_gamma": [
+        0.45,
+        0.38,
+        0.6,
+        0.52,
+        0.48
+      ],
+      "late_leakage": [
+        0.02,
+        0.015,
+        0.03,
+        0.025,
+        0.035
+      ]
+    }
+  },
+  {
+    "scenario": "coherent_rotation",
+    "fit": [
+      0.9961280822753906,
+      0.03424072265625,
+      0.994140625,
+      0.07318115234375,
+      0.9970626831054688,
+      0.0671539306640625,
+      0.9920082092285156,
+      0.092987060546875,
+      0.9951057434082031,
+      0.07700347900390625,
+      0.9798202514648438,
+      0.4467315673828125,
+      0.9849586486816406,
+      0.38489532470703125,
+      0.9698410034179688,
+      0.5918121337890625,
+      0.9747886657714844,
+      0.512176513671875,
+      0.9651908874511719,
+      0.4731292724609375
+    ],
+    "counts": [
+      {
+        "group": "A_not_plus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1015,
+        "minus": 4488,
+        "plus": 256641,
+        "calibration_s": 0.996,
+        "calibration_b": 0.03439350666248364,
+        "fit_s": 0.9961280822753906,
+        "fit_b": 0.03424072265625
+      },
+      {
+        "group": "A_not_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1536,
+        "minus": 9592,
+        "plus": 251016,
+        "calibration_s": 0.994,
+        "calibration_b": 0.07471551434786017,
+        "fit_s": 0.994140625,
+        "fit_b": 0.07318115234375
+      },
+      {
+        "group": "A_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 770,
+        "minus": 8802,
+        "plus": 252572,
+        "calibration_s": 0.997,
+        "calibration_b": 0.06724765420492618,
+        "fit_s": 0.9970626831054688,
+        "fit_b": 0.0671539306640625
+      },
+      {
+        "group": "B_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 2095,
+        "minus": 12188,
+        "plus": 247861,
+        "calibration_s": 0.992,
+        "calibration_b": 0.0910044997907502,
+        "fit_s": 0.9920082092285156,
+        "fit_b": 0.092987060546875
+      },
+      {
+        "group": "C_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1283,
+        "minus": 10093,
+        "plus": 250768,
+        "calibration_s": 0.995,
+        "calibration_b": 0.07734261148523336,
+        "fit_s": 0.9951057434082031,
+        "fit_b": 0.07700347900390625
+      },
+      {
+        "group": "A_not_plus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 5290,
+        "minus": 58554,
+        "plus": 198300,
+        "calibration_s": 0.98,
+        "calibration_b": 0.44626928235102337,
+        "fit_s": 0.9798202514648438,
+        "fit_b": 0.4467315673828125
+      },
+      {
+        "group": "A_not_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 3943,
+        "minus": 50449,
+        "plus": 207752,
+        "calibration_s": 0.985,
+        "calibration_b": 0.38415339335185383,
+        "fit_s": 0.9849586486816406,
+        "fit_b": 0.38489532470703125
+      },
+      {
+        "group": "A_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 7906,
+        "minus": 77570,
+        "plus": 176668,
+        "calibration_s": 0.97,
+        "calibration_b": 0.5930943767046047,
+        "fit_s": 0.9698410034179688,
+        "fit_b": 0.5918121337890625
+      },
+      {
+        "group": "B_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 6609,
+        "minus": 67132,
+        "plus": 188403,
+        "calibration_s": 0.975,
+        "calibration_b": 0.5129712766283212,
+        "fit_s": 0.9747886657714844,
+        "fit_b": 0.512176513671875
+      },
+      {
+        "group": "C_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 9125,
+        "minus": 62014,
+        "plus": 191005,
+        "calibration_s": 0.965,
+        "calibration_b": 0.47527042348599086,
+        "fit_s": 0.9651908874511719,
+        "fit_b": 0.4731292724609375
+      }
+    ],
+    "covered": true,
+    "diagnostics": {
+      "coherent_plus_to_z": [
+        -0.13545538738317053,
+        0.16716651590339696,
+        -0.22724275541490246,
+        0.1453233573885617,
+        -0.20499266554991277,
+        -0.07518324971633088,
+        0.10926044700351527,
+        -0.09212030790390147,
+        0.07452153232144862,
+        -0.109399185954052
+      ],
+      "final_readout_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "late_gamma": [
+        0.45,
+        0.38,
+        0.6,
+        0.52,
+        0.48
+      ],
+      "late_leakage": [
+        0.02,
+        0.015,
+        0.03,
+        0.025,
+        0.035
+      ]
+    }
+  },
+  {
+    "scenario": "readout_confusion",
+    "fit": [
+      0.9961280822753906,
+      0.02414703369140625,
+      0.9939804077148438,
+      0.059356689453125,
+      0.9969673156738281,
+      0.0388641357421875,
+      0.9920234680175781,
+      0.07787322998046875,
+      0.9949913024902344,
+      0.05455780029296875,
+      0.9804191589355469,
+      0.44197845458984375,
+      0.9852294921875,
+      0.3732452392578125,
+      0.9697647094726562,
+      0.5803146362304688,
+      0.9748916625976562,
+      0.505615234375,
+      0.9644355773925781,
+      0.46193695068359375
+    ],
+    "counts": [
+      {
+        "group": "A_not_plus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1015,
+        "minus": 3165,
+        "plus": 257964,
+        "calibration_s": 0.996,
+        "calibration_b": 0.024900000000000002,
+        "fit_s": 0.9961280822753906,
+        "fit_b": 0.02414703369140625
+      },
+      {
+        "group": "A_not_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1578,
+        "minus": 7780,
+        "plus": 252786,
+        "calibration_s": 0.994,
+        "calibration_b": 0.05964,
+        "fit_s": 0.9939804077148438,
+        "fit_b": 0.059356689453125
+      },
+      {
+        "group": "A_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 795,
+        "minus": 5094,
+        "plus": 256255,
+        "calibration_s": 0.997,
+        "calibration_b": 0.03988,
+        "fit_s": 0.9969673156738281,
+        "fit_b": 0.0388641357421875
+      },
+      {
+        "group": "B_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 2091,
+        "minus": 10207,
+        "plus": 249846,
+        "calibration_s": 0.992,
+        "calibration_b": 0.07936,
+        "fit_s": 0.9920234680175781,
+        "fit_b": 0.07787322998046875
+      },
+      {
+        "group": "C_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1313,
+        "minus": 7151,
+        "plus": 253680,
+        "calibration_s": 0.995,
+        "calibration_b": 0.054725,
+        "fit_s": 0.9949913024902344,
+        "fit_b": 0.05455780029296875
+      },
+      {
+        "group": "A_not_plus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 5133,
+        "minus": 57931,
+        "plus": 199080,
+        "calibration_s": 0.98,
+        "calibration_b": 0.441,
+        "fit_s": 0.9804191589355469,
+        "fit_b": 0.44197845458984375
+      },
+      {
+        "group": "A_not_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 3872,
+        "minus": 48922,
+        "plus": 209350,
+        "calibration_s": 0.985,
+        "calibration_b": 0.3743,
+        "fit_s": 0.9852294921875,
+        "fit_b": 0.3732452392578125
+      },
+      {
+        "group": "A_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 7926,
+        "minus": 76063,
+        "plus": 178155,
+        "calibration_s": 0.97,
+        "calibration_b": 0.582,
+        "fit_s": 0.9697647094726562,
+        "fit_b": 0.5803146362304688
+      },
+      {
+        "group": "B_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 6582,
+        "minus": 66272,
+        "plus": 189290,
+        "calibration_s": 0.975,
+        "calibration_b": 0.507,
+        "fit_s": 0.9748916625976562,
+        "fit_b": 0.505615234375
+      },
+      {
+        "group": "C_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 9323,
+        "minus": 60547,
+        "plus": 192274,
+        "calibration_s": 0.965,
+        "calibration_b": 0.46319999999999995,
+        "fit_s": 0.9644355773925781,
+        "fit_b": 0.46193695068359375
+      }
+    ],
+    "covered": true,
+    "diagnostics": {
+      "coherent_plus_to_z": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_readout_matrix": [
+        [
+          0.96,
+          0.015,
+          0.025
+        ],
+        [
+          0.012,
+          0.976,
+          0.012
+        ],
+        [
+          0.008,
+          0.032,
+          0.96
+        ]
+      ],
+      "late_gamma": [
+        0.45,
+        0.38,
+        0.6,
+        0.52,
+        0.48
+      ],
+      "late_leakage": [
+        0.02,
+        0.015,
+        0.03,
+        0.025,
+        0.035
+      ]
+    }
+  },
+  {
+    "scenario": "long_memory",
+    "fit": [
+      0.9961051940917969,
+      0.02419281005859375,
+      0.9940948486328125,
+      0.059295654296875,
+      0.9967193603515625,
+      0.03891754150390625,
+      0.9923591613769531,
+      0.08106231689453125,
+      0.9951629638671875,
+      0.0544281005859375,
+      0.9803543090820312,
+      0.43811798095703125,
+      0.9849472045898438,
+      0.37566375732421875,
+      0.9704360961914062,
+      0.5810546875,
+      0.9747962951660156,
+      0.50921630859375,
+      0.9647789001464844,
+      0.46170806884765625
+    ],
+    "counts": [
+      {
+        "group": "A_not_plus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1021,
+        "minus": 3171,
+        "plus": 257952,
+        "calibration_s": 0.996,
+        "calibration_b": 0.024900000000000002,
+        "fit_s": 0.9961051940917969,
+        "fit_b": 0.02419281005859375
+      },
+      {
+        "group": "A_not_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1548,
+        "minus": 7772,
+        "plus": 252824,
+        "calibration_s": 0.994,
+        "calibration_b": 0.05964,
+        "fit_s": 0.9940948486328125,
+        "fit_b": 0.059295654296875
+      },
+      {
+        "group": "A_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 860,
+        "minus": 5101,
+        "plus": 256183,
+        "calibration_s": 0.997,
+        "calibration_b": 0.03988,
+        "fit_s": 0.9967193603515625,
+        "fit_b": 0.03891754150390625
+      },
+      {
+        "group": "B_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 2003,
+        "minus": 10625,
+        "plus": 249516,
+        "calibration_s": 0.992,
+        "calibration_b": 0.07936,
+        "fit_s": 0.9923591613769531,
+        "fit_b": 0.08106231689453125
+      },
+      {
+        "group": "C_plus_minus",
+        "history": "fresh",
+        "shots": 262144,
+        "leak": 1268,
+        "minus": 7134,
+        "plus": 253742,
+        "calibration_s": 0.995,
+        "calibration_b": 0.054725,
+        "fit_s": 0.9951629638671875,
+        "fit_b": 0.0544281005859375
+      },
+      {
+        "group": "A_not_plus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 5150,
+        "minus": 57425,
+        "plus": 199569,
+        "calibration_s": 0.98,
+        "calibration_b": 0.441,
+        "fit_s": 0.9803543090820312,
+        "fit_b": 0.43811798095703125
+      },
+      {
+        "group": "A_not_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 3946,
+        "minus": 49239,
+        "plus": 208959,
+        "calibration_s": 0.985,
+        "calibration_b": 0.3743,
+        "fit_s": 0.9849472045898438,
+        "fit_b": 0.37566375732421875
+      },
+      {
+        "group": "A_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 7750,
+        "minus": 76160,
+        "plus": 178234,
+        "calibration_s": 0.97,
+        "calibration_b": 0.582,
+        "fit_s": 0.9704360961914062,
+        "fit_b": 0.5810546875
+      },
+      {
+        "group": "B_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 6607,
+        "minus": 66744,
+        "plus": 188793,
+        "calibration_s": 0.975,
+        "calibration_b": 0.507,
+        "fit_s": 0.9747962951660156,
+        "fit_b": 0.50921630859375
+      },
+      {
+        "group": "C_plus_minus",
+        "history": "later",
+        "shots": 262144,
+        "leak": 9233,
+        "minus": 60517,
+        "plus": 192394,
+        "calibration_s": 0.965,
+        "calibration_b": 0.46319999999999995,
+        "fit_s": 0.9647789001464844,
+        "fit_b": 0.46170806884765625
+      }
+    ],
+    "covered": true,
+    "diagnostics": {
+      "coherent_plus_to_z": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_readout_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "late_gamma": [
+        0.78,
+        0.64,
+        0.85,
+        0.72,
+        0.8
+      ],
+      "late_leakage": [
+        0.04,
+        0.035,
+        0.05,
+        0.04,
+        0.055
+      ]
+    }
+  }
+]
