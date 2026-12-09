@@ -1,0 +1,88 @@
+name: OCT-01 exceptional Jordan witness
+on:
+  push:
+    paths:
+      - 'research/oct01_exceptional_jordan/**'
+      - '.github/workflows/oct01.yml'
+  pull_request:
+    paths:
+      - 'research/oct01_exceptional_jordan/**'
+      - '.github/workflows/oct01.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-and-encoded:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: research/oct01_exceptional_jordan
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce all exact probabilities and registered noise controls
+        run: |
+          mkdir -p actual
+          node oct01.mjs actual/settings.json > actual/receipt.json
+          diff -u settings.json actual/settings.json
+          diff -u receipt.json actual/receipt.json
+      - name: Independently simulate encoded qutrit controls
+        run: |
+          node encoded_control.mjs > actual/encoded_control_receipt.json
+          node --input-type=module <<'EOF'
+          import {readFileSync} from 'node:fs';
+          const a=JSON.parse(readFileSync('encoded_control_receipt.json','utf8'));
+          const b=JSON.parse(readFileSync('actual/encoded_control_receipt.json','utf8'));
+          function check(a,b,path='root'){
+            if(typeof a==='number'){
+              if(!Number.isFinite(b)||typeof b!=='number'||Math.abs(a-b)>1e-11*Math.max(1,Math.abs(a)))throw Error(path);
+            }else if(a!==null&&typeof a==='object'){
+              if(b===null||typeof b!=='object'||Object.keys(a).join()!==Object.keys(b).join())throw Error(path);
+              for(const k of Object.keys(a))check(a[k],b[k],path+'.'+k);
+            }else if(a!==b)throw Error(path);
+          }
+          check(a,b);
+          EOF
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oct01-cpu-receipts
+          path: research/oct01_exceptional_jordan/actual/
+  lean-associative-null:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: research/oct01_exceptional_jordan/lean
+          build: 'true'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'true'
+      - name: Inspect exact null theorem and kernel dependencies
+        working-directory: research/oct01_exceptional_jordan/lean
+        run: |
+          set -o pipefail
+          lake env lean Oct01.lean | tee axioms.txt
+          grep 'OCT01.associative_trace_null' axioms.txt
+          if grep -E 'sorryAx|Lean.ofReduceBool|declaration uses .sorry.' axioms.txt; then exit 1; fi
+          python3 - <<'PY'
+          import re
+          s=open('axioms.txt').read()
+          m=re.search(r"depends on axioms: \[(.*?)\]",s,re.S)
+          if m:
+              assert set(x.strip() for x in m[1].split(',') if x.strip()) <= {'propext','Classical.choice','Quot.sound'},s
+          else:
+              assert 'does not depend on any axioms' in s,s
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oct01-lean-axioms
+          path: |
+            research/oct01_exceptional_jordan/lean/axioms.txt
+            research/oct01_exceptional_jordan/lean/lake-manifest.json
