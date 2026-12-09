@@ -1,6 +1,6 @@
 import {q,qa,qm,neg,sub,le,sqrtUp,ceilDyadic,num,fromDouble,ck,sum,radii} from "../oct06_joint_precision/statistics.mjs";
 export const G=1n<<30n,DEN=18n*G,N0=262144,FLOOR=8192;
-export const probes=[...Array.from({length:11},(_,g)=>[1,2,3].flatMap(input=>[-1,1].flatMap(sign=>[1,2,3].map(measure=>({g,input,sign,measure})))) .flat(),...Array.from({length:3},(_,j)=>({g:11,input:j}))];
+export const probes=[...Array.from({length:11},(_,g)=>[1,2,3].flatMap(input=>[-1,1].flatMap(sign=>[1,2,3].map(measure=>({g,input,sign,measure}))))).flat(),...Array.from({length:3},(_,j)=>({g:11,input:j}))];
 ck(probes.length===201,"probe count");
 // Exact exp lower bounds; calibration pilot log12, functional log9,
 // witness log10, diagnostics log14. Union budget < .05.
