@@ -1,0 +1,1530 @@
+{
+  "scope": "Generic density-state measurement identifiability only, ideal exact expectation inputs, no device or cryptographic operations",
+  "threshold": 0.9,
+  "counts": {
+    "matched_fixtures": 63,
+    "extra_fixtures": 25,
+    "oracle_checks": 88,
+    "endpoint_checks": 176,
+    "endpoint_population_checks": 2416,
+    "endpoint_star_checks": 2240,
+    "endpoint_overlap_checks": 176
+  },
+  "max_endpoint_error_rounded": 0,
+  "matched_summary": {
+    "old": {
+      "accept": 15,
+      "reject": 36,
+      "ambiguous": 12,
+      "high_accept": 15,
+      "low_reject": 36,
+      "mean_width": 0.18499069
+    },
+    "sharp": {
+      "accept": 15,
+      "reject": 38,
+      "ambiguous": 10,
+      "high_accept": 15,
+      "low_reject": 38,
+      "mean_width": 0.12828168
+    }
+  },
+  "rows": [
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "ideal",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "dephase25",
+      "matched": true,
+      "truth": 0.8125,
+      "old": [
+        0.66015625,
+        0.90625
+      ],
+      "sharp": [
+        0.66015625,
+        0.90625
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "leakage25",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0.75,
+        0.75
+      ],
+      "sharp": [
+        0.75,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "reversed",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "split_flip",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0.5
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "missing_anchor",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0,
+        0.75
+      ],
+      "sharp": [
+        0,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "full_leakage",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "ramp",
+      "fixture": "ideal",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 4,
+      "profile": "ramp",
+      "fixture": "dephase25",
+      "matched": true,
+      "truth": 0.84833333,
+      "old": [
+        0.57506944,
+        0.98388889
+      ],
+      "sharp": [
+        0.57944444,
+        0.98388889
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 4,
+      "profile": "ramp",
+      "fixture": "leakage25",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0.75,
+        0.75
+      ],
+      "sharp": [
+        0.75,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "ramp",
+      "fixture": "reversed",
+      "matched": true,
+      "truth": 0.44444444,
+      "old": [
+        0.44444444,
+        0.44444444
+      ],
+      "sharp": [
+        0.44444444,
+        0.44444444
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "ramp",
+      "fixture": "split_flip",
+      "matched": true,
+      "truth": 0.44444444,
+      "old": [
+        0.44444444,
+        0.88888889
+      ],
+      "sharp": [
+        0.44444444,
+        0.44444444
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "ramp",
+      "fixture": "missing_anchor",
+      "matched": true,
+      "truth": 0.96666667,
+      "old": [
+        0,
+        0.96666667
+      ],
+      "sharp": [
+        0.01034483,
+        0.96666667
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 4,
+      "profile": "ramp",
+      "fixture": "full_leakage",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "concentrated",
+      "fixture": "ideal",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 4,
+      "profile": "concentrated",
+      "fixture": "dephase25",
+      "matched": true,
+      "truth": 0.92936288,
+      "old": [
+        0.9226108,
+        0.93351801
+      ],
+      "sharp": [
+        0.9226108,
+        0.93351801
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 4,
+      "profile": "concentrated",
+      "fixture": "leakage25",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0.75,
+        0.75
+      ],
+      "sharp": [
+        0.75,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "concentrated",
+      "fixture": "reversed",
+      "matched": true,
+      "truth": 0.27700831,
+      "old": [
+        0.27700831,
+        0.27700831
+      ],
+      "sharp": [
+        0.27700831,
+        0.27700831
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "concentrated",
+      "fixture": "split_flip",
+      "matched": true,
+      "truth": 0.6232687,
+      "old": [
+        0.6232687,
+        0.64542936
+      ],
+      "sharp": [
+        0.6232687,
+        0.6232687
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "concentrated",
+      "fixture": "missing_anchor",
+      "matched": true,
+      "truth": 0.15789474,
+      "old": [
+        0,
+        0.15789474
+      ],
+      "sharp": [
+        0,
+        0.15789474
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "concentrated",
+      "fixture": "full_leakage",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "ideal",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "dephase25",
+      "matched": true,
+      "truth": 0.78125,
+      "old": [
+        0.61035156,
+        0.9453125
+      ],
+      "sharp": [
+        0.61035156,
+        0.9453125
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "leakage25",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0.75,
+        0.75
+      ],
+      "sharp": [
+        0.75,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "reversed",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "split_flip",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0.75
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "missing_anchor",
+      "matched": true,
+      "truth": 0.875,
+      "old": [
+        0,
+        0.875
+      ],
+      "sharp": [
+        0,
+        0.875
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "full_leakage",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "ramp",
+      "fixture": "ideal",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 8,
+      "profile": "ramp",
+      "fixture": "dephase25",
+      "matched": true,
+      "truth": 0.80269608,
+      "old": [
+        0.56433974,
+        0.99756103
+      ],
+      "sharp": [
+        0.56433974,
+        0.99756103
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 8,
+      "profile": "ramp",
+      "fixture": "leakage25",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0.75,
+        0.75
+      ],
+      "sharp": [
+        0.75,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "ramp",
+      "fixture": "reversed",
+      "matched": true,
+      "truth": 0.34602076,
+      "old": [
+        0.34602076,
+        0.34602076
+      ],
+      "sharp": [
+        0.34602076,
+        0.34602076
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "ramp",
+      "fixture": "split_flip",
+      "matched": true,
+      "truth": 0.4982699,
+      "old": [
+        0.4982699,
+        0.98327566
+      ],
+      "sharp": [
+        0.4982699,
+        0.4982699
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "ramp",
+      "fixture": "missing_anchor",
+      "matched": true,
+      "truth": 0.99509804,
+      "old": [
+        0,
+        0.99509804
+      ],
+      "sharp": [
+        0,
+        0.99509804
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 8,
+      "profile": "ramp",
+      "fixture": "full_leakage",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "concentrated",
+      "fixture": "ideal",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 8,
+      "profile": "concentrated",
+      "fixture": "dephase25",
+      "matched": true,
+      "truth": 0.95348145,
+      "old": [
+        0.95131174,
+        0.95556437
+      ],
+      "sharp": [
+        0.95131174,
+        0.95556437
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 8,
+      "profile": "concentrated",
+      "fixture": "leakage25",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0.75,
+        0.75
+      ],
+      "sharp": [
+        0.75,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "concentrated",
+      "fixture": "reversed",
+      "matched": true,
+      "truth": 0.0960127,
+      "old": [
+        0.0960127,
+        0.0960127
+      ],
+      "sharp": [
+        0.0960127,
+        0.0960127
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "concentrated",
+      "fixture": "split_flip",
+      "matched": true,
+      "truth": 0.78734378,
+      "old": [
+        0.78734378,
+        0.7968657
+      ],
+      "sharp": [
+        0.78734378,
+        0.78734378
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "concentrated",
+      "fixture": "missing_anchor",
+      "matched": true,
+      "truth": 0.09859155,
+      "old": [
+        0,
+        0.09859155
+      ],
+      "sharp": [
+        0,
+        0.09859155
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "concentrated",
+      "fixture": "full_leakage",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "ideal",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "dephase25",
+      "matched": true,
+      "truth": 0.765625,
+      "old": [
+        0.58618164,
+        0.97070313
+      ],
+      "sharp": [
+        0.58618164,
+        0.97070313
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "leakage25",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0.75,
+        0.75
+      ],
+      "sharp": [
+        0.75,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "reversed",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "split_flip",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0.875
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "missing_anchor",
+      "matched": true,
+      "truth": 0.9375,
+      "old": [
+        0,
+        0.9375
+      ],
+      "sharp": [
+        0,
+        0.9375
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "full_leakage",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "ramp",
+      "fixture": "ideal",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 16,
+      "profile": "ramp",
+      "fixture": "dephase25",
+      "matched": true,
+      "truth": 0.7772393,
+      "old": [
+        0.5627507,
+        0.999666
+      ],
+      "sharp": [
+        0.5627507,
+        0.999666
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 16,
+      "profile": "ramp",
+      "fixture": "leakage25",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0.75,
+        0.75
+      ],
+      "sharp": [
+        0.75,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "ramp",
+      "fixture": "reversed",
+      "matched": true,
+      "truth": 0.29752066,
+      "old": [
+        0.29752066,
+        0.29752066
+      ],
+      "sharp": [
+        0.29752066,
+        0.29752066
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "ramp",
+      "fixture": "split_flip",
+      "matched": true,
+      "truth": 0.52892562,
+      "old": [
+        0.52892562,
+        0.99769081
+      ],
+      "sharp": [
+        0.52892562,
+        0.52892562
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "ramp",
+      "fixture": "missing_anchor",
+      "matched": true,
+      "truth": 0.99933155,
+      "old": [
+        0,
+        0.99933155
+      ],
+      "sharp": [
+        0,
+        0.99933155
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 16,
+      "profile": "ramp",
+      "fixture": "full_leakage",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "concentrated",
+      "fixture": "ideal",
+      "matched": true,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 16,
+      "profile": "concentrated",
+      "fixture": "dephase25",
+      "matched": true,
+      "truth": 0.97314171,
+      "old": [
+        0.9725162,
+        0.97385657
+      ],
+      "sharp": [
+        0.9725162,
+        0.97385657
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 16,
+      "profile": "concentrated",
+      "fixture": "leakage25",
+      "matched": true,
+      "truth": 0.75,
+      "old": [
+        0.75,
+        0.75
+      ],
+      "sharp": [
+        0.75,
+        0.75
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "concentrated",
+      "fixture": "reversed",
+      "matched": true,
+      "truth": 0.02881224,
+      "old": [
+        0.02881224,
+        0.02881224
+      ],
+      "sharp": [
+        0.02881224,
+        0.02881224
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "concentrated",
+      "fixture": "split_flip",
+      "matched": true,
+      "truth": 0.88540461,
+      "old": [
+        0.88540461,
+        0.88845468
+      ],
+      "sharp": [
+        0.88540461,
+        0.88540461
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "concentrated",
+      "fixture": "missing_anchor",
+      "matched": true,
+      "truth": 0.05535055,
+      "old": [
+        0,
+        0.05535055
+      ],
+      "sharp": [
+        0,
+        0.05535055
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "concentrated",
+      "fixture": "full_leakage",
+      "matched": true,
+      "truth": 0,
+      "old": [
+        0,
+        0
+      ],
+      "sharp": [
+        0,
+        0
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0",
+      "matched": false,
+      "truth": 0.25,
+      "old": [
+        0.0625,
+        0.625
+      ],
+      "sharp": [
+        0.0625,
+        0.625
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.25",
+      "matched": false,
+      "truth": 0.3671875,
+      "old": [
+        0.19140625,
+        0.71875
+      ],
+      "sharp": [
+        0.19140625,
+        0.71875
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.5",
+      "matched": false,
+      "truth": 0.53125,
+      "old": [
+        0.390625,
+        0.8125
+      ],
+      "sharp": [
+        0.390625,
+        0.8125
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.75",
+      "matched": false,
+      "truth": 0.7421875,
+      "old": [
+        0.66015625,
+        0.90625
+      ],
+      "sharp": [
+        0.66015625,
+        0.90625
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 4,
+      "profile": "flat",
+      "fixture": "anchor_correlation_1",
+      "matched": false,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0",
+      "matched": false,
+      "truth": 0.125,
+      "old": [
+        0.015625,
+        0.78125
+      ],
+      "sharp": [
+        0.015625,
+        0.78125
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.25",
+      "matched": false,
+      "truth": 0.22070313,
+      "old": [
+        0.11816406,
+        0.8359375
+      ],
+      "sharp": [
+        0.11816406,
+        0.8359375
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.5",
+      "matched": false,
+      "truth": 0.3984375,
+      "old": [
+        0.31640625,
+        0.890625
+      ],
+      "sharp": [
+        0.31640625,
+        0.890625
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.75",
+      "matched": false,
+      "truth": 0.65820313,
+      "old": [
+        0.61035156,
+        0.9453125
+      ],
+      "sharp": [
+        0.61035156,
+        0.9453125
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 8,
+      "profile": "flat",
+      "fixture": "anchor_correlation_1",
+      "matched": false,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0",
+      "matched": false,
+      "truth": 0.0625,
+      "old": [
+        0.00390625,
+        0.8828125
+      ],
+      "sharp": [
+        0.00390625,
+        0.8828125
+      ],
+      "old_decision": "reject",
+      "sharp_decision": "reject"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.25",
+      "matched": false,
+      "truth": 0.14306641,
+      "old": [
+        0.08813477,
+        0.91210938
+      ],
+      "sharp": [
+        0.08813477,
+        0.91210938
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.5",
+      "matched": false,
+      "truth": 0.32617188,
+      "old": [
+        0.28222656,
+        0.94140625
+      ],
+      "sharp": [
+        0.28222656,
+        0.94140625
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.75",
+      "matched": false,
+      "truth": 0.61181641,
+      "old": [
+        0.58618164,
+        0.97070313
+      ],
+      "sharp": [
+        0.58618164,
+        0.97070313
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 16,
+      "profile": "flat",
+      "fixture": "anchor_correlation_1",
+      "matched": false,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 32,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0",
+      "matched": false,
+      "truth": 0.03125,
+      "old": [
+        0.00097656,
+        0.93945313
+      ],
+      "sharp": [
+        0.00097656,
+        0.93945313
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 32,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.25",
+      "matched": false,
+      "truth": 0.10314941,
+      "old": [
+        0.07476807,
+        0.95458984
+      ],
+      "sharp": [
+        0.07476807,
+        0.95458984
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 32,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.5",
+      "matched": false,
+      "truth": 0.28857422,
+      "old": [
+        0.26586914,
+        0.96972656
+      ],
+      "sharp": [
+        0.26586914,
+        0.96972656
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 32,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.75",
+      "matched": false,
+      "truth": 0.58752441,
+      "old": [
+        0.57427979,
+        0.98486328
+      ],
+      "sharp": [
+        0.57427979,
+        0.98486328
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 32,
+      "profile": "flat",
+      "fixture": "anchor_correlation_1",
+      "matched": false,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    },
+    {
+      "R": 64,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0",
+      "matched": false,
+      "truth": 0.015625,
+      "old": [
+        0.00024414,
+        0.96923828
+      ],
+      "sharp": [
+        0.00024414,
+        0.96923828
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 64,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.25",
+      "matched": false,
+      "truth": 0.08291626,
+      "old": [
+        0.0684967,
+        0.97692871
+      ],
+      "sharp": [
+        0.0684967,
+        0.97692871
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 64,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.5",
+      "matched": false,
+      "truth": 0.26940918,
+      "old": [
+        0.25787354,
+        0.98461914
+      ],
+      "sharp": [
+        0.25787354,
+        0.98461914
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 64,
+      "profile": "flat",
+      "fixture": "anchor_correlation_0.75",
+      "matched": false,
+      "truth": 0.57510376,
+      "old": [
+        0.56837463,
+        0.99230957
+      ],
+      "sharp": [
+        0.56837463,
+        0.99230957
+      ],
+      "old_decision": "ambiguous",
+      "sharp_decision": "ambiguous"
+    },
+    {
+      "R": 64,
+      "profile": "flat",
+      "fixture": "anchor_correlation_1",
+      "matched": false,
+      "truth": 1,
+      "old": [
+        1,
+        1
+      ],
+      "sharp": [
+        1,
+        1
+      ],
+      "old_decision": "accept",
+      "sharp_decision": "accept"
+    }
+  ]
+}

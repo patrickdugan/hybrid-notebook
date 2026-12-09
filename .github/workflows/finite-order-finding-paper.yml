@@ -1,0 +1,23 @@
+name: Finite order-finding paper evidence audit
+on:
+  pull_request:
+    paths:
+      - 'paper/finite_order_finding/**'
+      - '.github/workflows/finite-order-finding-paper.yml'
+      - 'research/shor_toy_efficiency/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node 'paper/finite_order_finding/audit.mjs'
+      - run: node 'paper/finite_order_finding/check_literature.mjs'
