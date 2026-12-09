@@ -1,0 +1,37 @@
+name: OCT-10 statistical efficiency
+on:
+  push:
+    paths:
+      - 'research/oct10_statistical_efficiency/**'
+      - '.github/workflows/oct10.yml'
+  pull_request:
+    paths:
+      - 'research/oct10_statistical_efficiency/**'
+      - '.github/workflows/oct10.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-replay:
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [matched_joint, matched_phase_flip, hidden_branch_memory]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: research/oct10_statistical_efficiency
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node replay.mjs ${{ matrix.family }} actual
+      - run: node compare.mjs ${{ matrix.family }} actual
+      - run: node audit.mjs ${{ matrix.family }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oct10-${{ matrix.family }}
+          path: research/oct10_statistical_efficiency/actual/
