@@ -1,0 +1,121 @@
+{
+  "schema": "oct02-independent-count-audit/v1",
+  "assertions": 9554,
+  "calibrationTotal": 5242880,
+  "scoreTotal": 134217728,
+  "jointTotal": 2097152,
+  "total": 141557760,
+  "jointPathsPerArm": 6688,
+  "precisionGate_half_target": {
+    "passes": 0,
+    "arms": 8,
+    "threshold": 0.045056
+  },
+  "details": [
+    {
+      "scenario": "stationary",
+      "root": 208798209,
+      "matched_halfwidth": 0.05091343958655626,
+      "fresh_interval": [
+        -0.07608320220905981,
+        0.02574162426074611
+      ],
+      "matched_interval": [
+        -0.07613782161510069,
+        0.025689057558011825
+      ]
+    },
+    {
+      "scenario": "stationary",
+      "root": 208798210,
+      "matched_halfwidth": 0.05236640279294415,
+      "fresh_interval": [
+        -0.040216921425054994,
+        0.06451799638553012
+      ],
+      "matched_interval": [
+        -0.04024991357946263,
+        0.06448289200642567
+      ]
+    },
+    {
+      "scenario": "stationary",
+      "root": 208798211,
+      "matched_halfwidth": 0.09833227632270714,
+      "fresh_interval": [
+        -0.08978279253760746,
+        0.10687265825685718
+      ],
+      "matched_interval": [
+        -0.08986657732450284,
+        0.10679797532091143
+      ]
+    },
+    {
+      "scenario": "stationary",
+      "root": 208798212,
+      "matched_halfwidth": 0.08349344314953662,
+      "fresh_interval": [
+        -0.10101731334150017,
+        0.06596608880202319
+      ],
+      "matched_interval": [
+        -0.1009470195240348,
+        0.06603986677503844
+      ]
+    },
+    {
+      "scenario": "history_stress",
+      "root": 208798209,
+      "matched_halfwidth": 0.04866339629401337,
+      "fresh_interval": [
+        -0.063685813613891,
+        0.03462940386533907
+      ],
+      "matched_interval": [
+        -0.04153420869878957,
+        0.05579258388923716
+      ]
+    },
+    {
+      "scenario": "history_stress",
+      "root": 208798210,
+      "matched_halfwidth": 0.049168795307121246,
+      "fresh_interval": [
+        -0.040147679718717716,
+        0.05807322136628912
+      ],
+      "matched_interval": [
+        -0.059239112085961124,
+        0.03909847852828137
+      ]
+    },
+    {
+      "scenario": "history_stress",
+      "root": 208798211,
+      "matched_halfwidth": 0.09405028575380943,
+      "fresh_interval": [
+        0.030275714038336565,
+        0.225242015280601
+      ],
+      "matched_interval": [
+        -0.1224199493211774,
+        0.06568062218644145
+      ]
+    },
+    {
+      "scenario": "history_stress",
+      "root": 208798212,
+      "matched_halfwidth": 0.08241181068246983,
+      "fresh_interval": [
+        -0.14481057373780956,
+        0.02045940088373264
+      ],
+      "matched_interval": [
+        -0.09532045816992527,
+        0.0695031631950144
+      ]
+    }
+  ],
+  "scope": "Independent receipt count and interval arithmetic audit; no physical data."
+}
