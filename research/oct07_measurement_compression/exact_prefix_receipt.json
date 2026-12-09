@@ -1,0 +1,32 @@
+{
+  "schema": "oct07-exact-prefix/v1",
+  "checks": 13323,
+  "details": [
+    {
+      "law": "binary_memory",
+      "root": 209061377,
+      "probabilities": 1728,
+      "cancellations": 612,
+      "expectation_correction": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "law": "longer_memory",
+      "root": 209061377,
+      "probabilities": 1728,
+      "cancellations": 612,
+      "expectation_correction": [
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "future_context_counterexample": {
+    "prefix_probability_0": "3/4",
+    "prefix_probability_1": "1/4",
+    "correction": "1/2"
+  },
+  "scope": "Exact rational physical prefix propagation for two specified memory laws and one root; general unbiasedness follows from the pointwise cancellation identity conditional on common prefix marginals."
+}
