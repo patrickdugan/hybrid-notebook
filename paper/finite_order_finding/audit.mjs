@@ -82,8 +82,54 @@ const totals=[
  ["TG-SHOR-07",1,raw(I.d7Counts,16,512),I.d7.execution.actual_billed_qpu_seconds,"Both X exposure losses resolved"],
  ["TG-SHOR-08",1,raw(I.d8Counts,16,256),I.d8.execution.actual_billed_qpu_seconds,"Both transverse responses resolved; norm loss unresolved"]
 ];
+// Uniform-448 exploratory physical parity-sector comparison, separate from all original gates.
+const pc=I.pilotCounts,pa=I.pilotAnalysis,pe=I.pilotExecution,pp=I.pilotPacket,pr=I.pilotResources;
+const pilotN=448,pilotH=Math.sqrt(Math.log(32/.05)/(2*pilotN));
+const expectedPilotIds=["a7","b6_0","a4","b5_3","p4_1","b7_3","p5_2","a6","b4_0","b7_0","p5_1","b6_3","a5","b4_3","p4_2","b5_0"];
+ck(pp.roster.length===16&&pp.roster.every((x,i)=>x.id===expectedPilotIds[i]&&x.shots===pilotN),"pilot frozen order and denominators");
+ck(JSON.stringify(pe.pub_roster)===JSON.stringify(pp.roster),"executed roster");
+ck(raw(pc,16,pilotN)===7168&&Object.keys(pa.rows).length===16&&pa.shots_per_pub===pilotN&&pa.shots_total===7168&&pa.confirmatory_claim===false,"pilot acquisition and scope");
+ck(pe.status==="DONE"&&pe.one_guarded_submission===true&&pe.provider_fingerprints_verified===true&&pe.provider_parameters_equal_submitted===true&&pe.counts_verified===true&&pe.pubs_with_scheduler_timing===16,"pilot execution receipt");
+ck(pe.actual_billed_qpu_seconds===4&&pe.job_metrics.usage.qpu_charge_time_seconds===4&&pe.job_metrics.usage.status==="complete"&&pe.balance_before_seconds===9&&pe.remaining_account_seconds===5&&pe.requested_runtime_limit_seconds===8,"pilot finalized billing");
+ck(pp.total_shots===7168&&pp.proposed_complete_charge_cap_s===8&&pp.minimum_post_job_reserve_s===1&&pp.physical_qpy_sha256===pe.physical_qpy_sha256,"pilot packet");
+const pilotIdeal=Array.from({length:16},(_,y)=>{let re=[0,0,0],im=[0,0,0];for(let x=0;x<16;x++){const t=-2*Math.PI*x*y/16;re[x%3]+=Math.cos(t);im[x%3]+=Math.sin(t)}return sum(re.map((a,i)=>a*a+im[i]*im[i]))/256});
+eq(sum(pilotIdeal),1,"independent ideal normalization");
+eq(sum([5,6,10,11].map(i=>pilotIdeal[i])),.5767677536661794,"pilot ideal acceptance");
+for(let i=0;i<16;i++)eq(pilotIdeal[i],ideal[i],"pilot ideal distribution vs first study");
+const pilotRows={},pilotControls=[];
+const pilotNames={a7:"Full coherent",a6:"Sector coherent",a5:"Full block-two",a4:"Sector block-two"};
+const pilotCZ={a7:169,a6:129,a5:140,a4:103};
+const pilotExpectedCounts={a7:107,a6:125,a5:158,a4:167};
+for(const id of expectedPilotIds){
+ const h=Array.from({length:16},(_,i)=>pc[id][i.toString(2).padStart(4,"0")]??0);
+ const q=pa.rows[id];ck(q.shots===pilotN&&h.every((x,i)=>x===q.counts[i]),"pilot raw bin check "+id);
+ const alg=Object.hasOwn(pilotNames,id),target=id.startsWith("p")?Number(id.slice(-1)):id.endsWith("_3")?15:0;
+ const n=alg?accepted(pc[id]):h[target],r=n/pilotN,inter=[Math.max(0,r-pilotH),Math.min(1,r+pilotH)];
+ ck(q.success_count===n,"pilot count "+id);eq(r,q.raw_rate,"pilot mean "+id);pair(inter,q.simultaneous_95_interval,"pilot simultaneous CI "+id);
+ if(alg){
+  const w=Number(id[1]),cz=pr.circuits.find(x=>x.id===id).counts.cz,tv=sum(h.map((x,i)=>Math.abs(x/pilotN-pilotIdeal[i])))/2;
+  ck(n===pilotExpectedCounts[id]&&new Set(pp.physical_fingerprints[id].physical_layout).size===w&&cz===pilotCZ[id],"pilot native width/resource "+id);
+  eq(tv,q.tv_to_ideal,"pilot TV "+id);
+  row([pilotNames[id],w,cz,n,p(r),ci(inter,p),f(tv)]);
+  pilotRows[id]={r,inter,tv,n};
+ }else pilotControls.push({id,r,inter,n});
+}
+ck(pilotControls.length===12&&pilotControls.every(c=>c.r>.9)&&pilotControls.filter(c=>c.inter[0]>.9).length===1&&pa.controls_below_90_percent.length===0,"pilot descriptive control screen; no confidence-qualified all-control claim");
+ck(pilotRows.a4.inter[0]>.25&&pilotRows.a5.inter[0]>.25&&pilotRows.a6.inter[0]<.25&&pilotRows.a7.inter[0]<.25,"pilot absolute reference bounds");
+ck(Object.keys(pa.contrasts).length===6,"pilot pairwise roster");
+for(const [id,q] of Object.entries(pa.contrasts)){
+ const [a,b]=id.split("-").map(k=>pilotRows[k]),v=a.r-b.r,inter=[a.inter[0]-b.inter[1],a.inter[1]-b.inter[0]];
+ eq(v,q.difference,"pilot contrast "+id);pair(inter,q.simultaneous_rectangle_interval,"pilot contrast CI "+id);
+ ck(inter[0]<=0&&inter[1]>=0,"pilot relative result unresolved");
+}
+eq(pilotRows.a4.r-pilotRows.a7.r,60/448,"four minus seven");
+ck(pilotRows.a4.r===Math.max(...Object.values(pilotRows).map(x=>x.r))&&pilotRows.a5.tv===Math.min(...Object.values(pilotRows).map(x=>x.tv)),"pilot descriptive rank");
+const oldT=[1,2,3].map(k=>sum(totals.map(r=>r[k])));
+ck(oldT.join(",")==="7,65536,32","original campaign totals unchanged");
+totals.push(["HYBRID-SHOR-PILOT-01",1,raw(pc,16,pilotN),pe.actual_billed_qpu_seconds,"Exploratory width comparison; relative recovery unresolved"]);
 for(const r of totals)row(r);
-const T=[1,2,3].map(k=>sum(totals.map(r=>r[k])));ck(T.join(",")==="7,65536,32","campaign totals");row(["**Total**",...T.map(x=>"**"+x+"**"),"Selected campaign only"]);
+const T=[1,2,3].map(k=>sum(totals.map(r=>r[k])));ck(T.join(",")==="8,72704,36","expanded campaign totals");
+row(["**Total**",...T.map(x=>"**"+x+"**"),"Selected campaign only"]);
 ck(I.t1.exact_cosine_interface["16"].exact_rational_rank===9&&I.t1.exact_cosine_interface["64"].exact_rational_rank===30&&I.t1.direct_DFT_checks===2400,"finite rank receipts");
 ck(I.t2.case_count===390&&I.t2.probability_checks===149760&&I.t2.max_total_variation<5.54e-13,"finite distribution receipt");
 ck(I.t3.tpu_measured===false&&I.t3.rows.filter(x=>x.batch===2048&&x.dtype==="bfloat16").every(x=>x.reduction_ns>x.numpy_best_ns),"CPU timing negative");
@@ -93,4 +139,4 @@ ck(I.cond.aggregate.find(x=>x.mode==="prefix_local3").mean_test_tv>I.cond.aggreg
 ck(I.d6.aggregate.find(x=>x.name==="calibrated_uniform_refresh").mean_tv>I.d6.aggregate.find(x=>x.name==="empirical").mean_tv,"calibration baseline");
 ck(I.model.exact_controls.endpoint_checks===36&&I.model.cross_validation.filter(x=>x.model==="complex_shared").every(x=>x.component_rmse>I.model.cross_validation.find(y=>y.kind===x.kind&&y.model==="direct_early_mean").component_rmse),"endpoint model checks");
 ck(I.d8.execution.remaining_after_seconds===66&&I.d8.execution.authorized_reserve_seconds===64,"recorded reserve");
-console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],registered_studies:5,additional_qpu_seconds:0}));
+console.log(JSON.stringify({paper_evidence_verified:true,source_blobs:Object.keys(manifest.inputs).length,jobs:T[0],shots:T[1],billed_qpu_seconds:T[2],original_studies:5,exploratory_studies:1,total_studies:6,original_campaign:{jobs:oldT[0],shots:oldT[1],billed_qpu_seconds:oldT[2]},pilot_histogram_bins:256,pilot_rate_intervals:16,pilot_contrasts:6,pilot_tv_checks:4,pilot_confirmatory_claim:false,additional_qpu_seconds:0}));
