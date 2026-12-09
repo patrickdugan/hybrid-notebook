@@ -168,3 +168,10 @@ const fsr=JSON.parse(finiteShotReceipt),fsc=fsr.counts;
 ck(fsr.cell_count===189&&fsc.trials===18144&&fsc.population_draws===16257024&&fsc.pair_draws===135475200&&fsc.projector_equivalent_draws===151732224&&fsc.fixture_checks===126&&fsc.joint_event_failures===6&&fsc.conditional_bound_failures===0&&fsc.fallbacks===0,"finite-shot accounting");
 ck(Object.values(fsr.summary).every(x=>x.star.covered===6048&&x.star.accept===0&&x.star.high_truth===1824&&x.star.false_accept===0&&x.star.false_reject===0),"finite-shot sparse validity and utility");
 ck(fsr.summary["2048"].star.reject===2241&&fsr.summary["2048"].projector.accept===1824&&fsr.summary["2048"].projector.reject===4224,"finite-shot negative comparison");
+
+const identReceipt=readFileSync(new URL("distributed_boundary/identifiability_receipt.json",here),"utf8");
+const identReplay=execFileSync(process.execPath,[fileURLToPath(new URL("distributed_boundary/identifiability_audit.mjs",here))],{encoding:"utf8"});
+ck(identReplay===identReceipt,"identifiability boundary replay");
+const idr=JSON.parse(identReceipt),ic=idr.counts;
+ck(ic.matched_fixtures===63&&ic.extra_fixtures===25&&ic.oracle_checks===88&&ic.endpoint_checks===176&&ic.endpoint_population_checks===2416&&ic.endpoint_star_checks===2240&&ic.endpoint_overlap_checks===176,"identifiability accounting");
+ck(idr.matched_summary.old.accept===15&&idr.matched_summary.old.reject===36&&idr.matched_summary.old.ambiguous===12&&idr.matched_summary.sharp.accept===15&&idr.matched_summary.sharp.reject===38&&idr.matched_summary.sharp.ambiguous===10,"identifiability decision frontier");
