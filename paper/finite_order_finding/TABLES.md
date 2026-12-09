@@ -1,14 +1,15 @@
 <!-- BEGIN EVIDENCE TABLES -->
 ### Table 1. Hardware campaign, including controls
 
-| Study | Jobs | Shots | Billed QPU s | Registered result |
+| Study | Jobs | Shots | Billed QPU s | Study result |
 |---|---:|---:|---:|---|
 | SHOR-01 | 2 | 8192 | 6 | Synthesis comparison passes |
 | TG-SHOR-04 | 2 | 12288 | 8 | Recycling advancement fails |
 | TG-SHOR-05 | 1 | 32768 | 11 | Both aggregate contrasts unresolved |
 | TG-SHOR-07 | 1 | 8192 | 4 | Both X exposure losses resolved |
 | TG-SHOR-08 | 1 | 4096 | 3 | Both transverse responses resolved; norm loss unresolved |
-| **Total** | **7** | **65536** | **32** | Selected campaign only |
+| HYBRID-SHOR-PILOT-01 | 1 | 7168 | 4 | Exploratory width comparison; relative recovery unresolved |
+| **Total** | **8** | **72704** | **36** | Selected campaign only |
 
 ### Table 2. Finite structural synthesis comparison
 
@@ -38,4 +39,13 @@
 | TG08 | Dynamic transverse | -0.6561 | [-0.8814, -0.3342] | Resolved |
 | TG08 | Static late minus early norm | 0.2466 | [-0.1099, 0.4678] | Unresolved |
 | TG08 | Dynamic late minus early norm | 0.1998 | [-0.1591, 0.4353] | Unresolved |
+### Table 5. Exploratory parity-sector pilot on IBM Fez (uniform 448 shots)
+
+| Arm | Active sites | Native CZ | Accepted / 448 | Recovery | Simultaneous 95% interval | TV to ideal |
+|---|---:|---:|---:|---:|---|---:|
+| Full coherent | 7 | 169 | 107 | 23.88% | [15.39%, 32.38%] | 0.5154 |
+| Sector coherent | 6 | 129 | 125 | 27.90% | [19.41%, 36.39%] | 0.4682 |
+| Full block-two | 5 | 140 | 158 | 35.27% | [26.78%, 43.76%] | 0.3457 |
+| Sector block-two | 4 | 103 | 167 | 37.28% | [28.78%, 45.77%] | 0.3530 |
+
 <!-- END EVIDENCE TABLES -->
