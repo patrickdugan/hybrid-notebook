@@ -160,3 +160,11 @@ const leakageReplay=execFileSync(process.execPath,[fileURLToPath(new URL("distri
 ck(leakageReplay===leakageReceipt,"leakage boundary exact replay");
 const lc=JSON.parse(leakageReceipt).counts;
 ck(lc.cases===1440&&lc.projection_entry_checks===466920&&lc.trace_checks===1440&&lc.fidelity_equalities===1440&&lc.ceiling_checks===1440&&lc.interval_checks===1440&&lc.naive_applicable===648&&lc.naive_false_lower===283&&lc.naive_false_upper===8&&lc.naive_zero_loss_false_pass===92&&lc.zero_survival_cases===360&&lc.missing_label_cases===576&&lc.corrected_violations===0,"leakage boundary accounting");
+
+const finiteShotReceipt=readFileSync(new URL("distributed_boundary/finite_shot_receipt.json",here),"utf8");
+const finiteShotReplay=execFileSync(process.execPath,[fileURLToPath(new URL("distributed_boundary/finite_shot_audit.mjs",here))],{encoding:"utf8"});
+ck(finiteShotReplay===finiteShotReceipt,"finite-shot boundary seeded replay");
+const fsr=JSON.parse(finiteShotReceipt),fsc=fsr.counts;
+ck(fsr.cell_count===189&&fsc.trials===18144&&fsc.population_draws===16257024&&fsc.pair_draws===135475200&&fsc.projector_equivalent_draws===151732224&&fsc.fixture_checks===126&&fsc.joint_event_failures===6&&fsc.conditional_bound_failures===0&&fsc.fallbacks===0,"finite-shot accounting");
+ck(Object.values(fsr.summary).every(x=>x.star.covered===6048&&x.star.accept===0&&x.star.high_truth===1824&&x.star.false_accept===0&&x.star.false_reject===0),"finite-shot sparse validity and utility");
+ck(fsr.summary["2048"].star.reject===2241&&fsr.summary["2048"].projector.accept===1824&&fsr.summary["2048"].projector.reject===4224,"finite-shot negative comparison");
