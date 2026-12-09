@@ -1,0 +1,657 @@
+{
+  "scope": "generic bipartite stabilizer states; exact integer probability arithmetic; no cryptographic operations, distributed execution, or hardware forecasts",
+  "cases": 18,
+  "outcome_checks": 229320,
+  "reduced_matrix_entry_checks": 32760,
+  "normalization_checks": 252,
+  "rows": [
+    {
+      "family": "local_ghz_product",
+      "total_qubits": 2,
+      "sites_per_party": 1,
+      "schmidt_rank": 1,
+      "entropy_ebits": 0,
+      "classicalized_fidelity": 1,
+      "trace_distance": 0,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0
+        },
+        {
+          "y_mask": 3,
+          "tv": 0
+        },
+        {
+          "y_mask": 2,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 3,
+          "tv": 0
+        }
+      ]
+    },
+    {
+      "family": "shared_ghz",
+      "total_qubits": 2,
+      "sites_per_party": 1,
+      "schmidt_rank": 2,
+      "entropy_ebits": 1,
+      "classicalized_fidelity": 0.5,
+      "trace_distance": 0.5,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 3,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 2,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 3,
+          "tv": 0.5
+        }
+      ]
+    },
+    {
+      "family": "crossing_bell_product",
+      "total_qubits": 2,
+      "sites_per_party": 1,
+      "schmidt_rank": 2,
+      "entropy_ebits": 1,
+      "classicalized_fidelity": 0.5,
+      "trace_distance": 0.5,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 3,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 2,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 3,
+          "tv": 0.5
+        }
+      ]
+    },
+    {
+      "family": "local_ghz_product",
+      "total_qubits": 4,
+      "sites_per_party": 2,
+      "schmidt_rank": 1,
+      "entropy_ebits": 0,
+      "classicalized_fidelity": 1,
+      "trace_distance": 0,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0
+        },
+        {
+          "y_mask": 15,
+          "tv": 0
+        },
+        {
+          "y_mask": 10,
+          "tv": 0
+        },
+        {
+          "y_mask": 3,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 5,
+          "tv": 0
+        }
+      ]
+    },
+    {
+      "family": "shared_ghz",
+      "total_qubits": 4,
+      "sites_per_party": 2,
+      "schmidt_rank": 2,
+      "entropy_ebits": 1,
+      "classicalized_fidelity": 0.5,
+      "trace_distance": 0.5,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 15,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 10,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 3,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 5,
+          "tv": 0.5
+        }
+      ]
+    },
+    {
+      "family": "crossing_bell_product",
+      "total_qubits": 4,
+      "sites_per_party": 2,
+      "schmidt_rank": 4,
+      "entropy_ebits": 2,
+      "classicalized_fidelity": 0.25,
+      "trace_distance": 0.75,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.75
+        },
+        {
+          "y_mask": 15,
+          "tv": 0.75
+        },
+        {
+          "y_mask": 10,
+          "tv": 0.75
+        },
+        {
+          "y_mask": 3,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 5,
+          "tv": 0.75
+        }
+      ]
+    },
+    {
+      "family": "local_ghz_product",
+      "total_qubits": 6,
+      "sites_per_party": 3,
+      "schmidt_rank": 1,
+      "entropy_ebits": 0,
+      "classicalized_fidelity": 1,
+      "trace_distance": 0,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0
+        },
+        {
+          "y_mask": 63,
+          "tv": 0
+        },
+        {
+          "y_mask": 42,
+          "tv": 0
+        },
+        {
+          "y_mask": 7,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 9,
+          "tv": 0
+        }
+      ]
+    },
+    {
+      "family": "shared_ghz",
+      "total_qubits": 6,
+      "sites_per_party": 3,
+      "schmidt_rank": 2,
+      "entropy_ebits": 1,
+      "classicalized_fidelity": 0.5,
+      "trace_distance": 0.5,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 63,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 42,
+          "tv": 0
+        },
+        {
+          "y_mask": 7,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 9,
+          "tv": 0.5
+        }
+      ]
+    },
+    {
+      "family": "crossing_bell_product",
+      "total_qubits": 6,
+      "sites_per_party": 3,
+      "schmidt_rank": 8,
+      "entropy_ebits": 3,
+      "classicalized_fidelity": 0.125,
+      "trace_distance": 0.875,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.875
+        },
+        {
+          "y_mask": 63,
+          "tv": 0.875
+        },
+        {
+          "y_mask": 42,
+          "tv": 0
+        },
+        {
+          "y_mask": 7,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0.75
+        },
+        {
+          "y_mask": 9,
+          "tv": 0.875
+        }
+      ]
+    },
+    {
+      "family": "local_ghz_product",
+      "total_qubits": 8,
+      "sites_per_party": 4,
+      "schmidt_rank": 1,
+      "entropy_ebits": 0,
+      "classicalized_fidelity": 1,
+      "trace_distance": 0,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0
+        },
+        {
+          "y_mask": 255,
+          "tv": 0
+        },
+        {
+          "y_mask": 170,
+          "tv": 0
+        },
+        {
+          "y_mask": 15,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 17,
+          "tv": 0
+        }
+      ]
+    },
+    {
+      "family": "shared_ghz",
+      "total_qubits": 8,
+      "sites_per_party": 4,
+      "schmidt_rank": 2,
+      "entropy_ebits": 1,
+      "classicalized_fidelity": 0.5,
+      "trace_distance": 0.5,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 255,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 170,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 15,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 17,
+          "tv": 0.5
+        }
+      ]
+    },
+    {
+      "family": "crossing_bell_product",
+      "total_qubits": 8,
+      "sites_per_party": 4,
+      "schmidt_rank": 16,
+      "entropy_ebits": 4,
+      "classicalized_fidelity": 0.0625,
+      "trace_distance": 0.9375,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.9375
+        },
+        {
+          "y_mask": 255,
+          "tv": 0.9375
+        },
+        {
+          "y_mask": 170,
+          "tv": 0.9375
+        },
+        {
+          "y_mask": 15,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0.875
+        },
+        {
+          "y_mask": 17,
+          "tv": 0.9375
+        }
+      ]
+    },
+    {
+      "family": "local_ghz_product",
+      "total_qubits": 10,
+      "sites_per_party": 5,
+      "schmidt_rank": 1,
+      "entropy_ebits": 0,
+      "classicalized_fidelity": 1,
+      "trace_distance": 0,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0
+        },
+        {
+          "y_mask": 1023,
+          "tv": 0
+        },
+        {
+          "y_mask": 682,
+          "tv": 0
+        },
+        {
+          "y_mask": 31,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 33,
+          "tv": 0
+        }
+      ]
+    },
+    {
+      "family": "shared_ghz",
+      "total_qubits": 10,
+      "sites_per_party": 5,
+      "schmidt_rank": 2,
+      "entropy_ebits": 1,
+      "classicalized_fidelity": 0.5,
+      "trace_distance": 0.5,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 1023,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 682,
+          "tv": 0
+        },
+        {
+          "y_mask": 31,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 33,
+          "tv": 0.5
+        }
+      ]
+    },
+    {
+      "family": "crossing_bell_product",
+      "total_qubits": 10,
+      "sites_per_party": 5,
+      "schmidt_rank": 32,
+      "entropy_ebits": 5,
+      "classicalized_fidelity": 0.03125,
+      "trace_distance": 0.96875,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.96875
+        },
+        {
+          "y_mask": 1023,
+          "tv": 0.96875
+        },
+        {
+          "y_mask": 682,
+          "tv": 0
+        },
+        {
+          "y_mask": 31,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0.9375
+        },
+        {
+          "y_mask": 33,
+          "tv": 0.96875
+        }
+      ]
+    },
+    {
+      "family": "local_ghz_product",
+      "total_qubits": 12,
+      "sites_per_party": 6,
+      "schmidt_rank": 1,
+      "entropy_ebits": 0,
+      "classicalized_fidelity": 1,
+      "trace_distance": 0,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0
+        },
+        {
+          "y_mask": 4095,
+          "tv": 0
+        },
+        {
+          "y_mask": 2730,
+          "tv": 0
+        },
+        {
+          "y_mask": 63,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 65,
+          "tv": 0
+        }
+      ]
+    },
+    {
+      "family": "shared_ghz",
+      "total_qubits": 12,
+      "sites_per_party": 6,
+      "schmidt_rank": 2,
+      "entropy_ebits": 1,
+      "classicalized_fidelity": 0.5,
+      "trace_distance": 0.5,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 4095,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 2730,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 63,
+          "tv": 0.5
+        },
+        {
+          "y_mask": 1,
+          "tv": 0
+        },
+        {
+          "y_mask": 65,
+          "tv": 0.5
+        }
+      ]
+    },
+    {
+      "family": "crossing_bell_product",
+      "total_qubits": 12,
+      "sites_per_party": 6,
+      "schmidt_rank": 64,
+      "entropy_ebits": 6,
+      "classicalized_fidelity": 0.015625,
+      "trace_distance": 0.984375,
+      "computational_basis_tv": 0,
+      "xy_patterns": [
+        {
+          "y_mask": 0,
+          "tv": 0.984375
+        },
+        {
+          "y_mask": 4095,
+          "tv": 0.984375
+        },
+        {
+          "y_mask": 2730,
+          "tv": 0.984375
+        },
+        {
+          "y_mask": 63,
+          "tv": 0
+        },
+        {
+          "y_mask": 1,
+          "tv": 0.96875
+        },
+        {
+          "y_mask": 65,
+          "tv": 0.984375
+        }
+      ]
+    }
+  ]
+}
