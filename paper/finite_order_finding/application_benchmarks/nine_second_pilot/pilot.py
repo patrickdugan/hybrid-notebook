@@ -67,7 +67,10 @@ def load_counts(path):
     return json.loads(path.read_text(),object_pairs_hook=unique)
 
 def analyze(counts):
-    p=plan();require(isinstance(counts,dict) and set(counts)==set(ORDER),'missing/extra PUBs')
+    return analyze_plan(counts, plan())
+
+def analyze_plan(counts, p):
+    require(isinstance(counts,dict) and set(counts)==set(ORDER),'missing/extra PUBs')
     result={};alpha=.05;family=len(ORDER);ideal_p=p['ideal_distribution']
     for row in p['rows']:
         key=row['id'];d=counts[key];require(isinstance(d,dict),'count map')
