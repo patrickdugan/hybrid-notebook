@@ -289,6 +289,46 @@ Reproduce from the manuscript directory:
 The [receipt](distributed_boundary/leakage_receipt.json) retains the scope, case accounting and selected examples. Two executions of the same CPU implementation agree byte-for-byte. No hardware, network, cryptographic computation or new resource estimate is involved. The existing six-study hardware evidence remains unchanged.
 
 
+### A.4 Finite-shot confidence bounds and a negative certification result
+
+Retain the generic pure target and correlated support of A.3. In this diagnostic the available measurements are stipulated ideal projective measurements on independent identical copies of an unknown positive trace-one state rho. Write a_i = sqrt(p_i), d_i = <i|rho|i> for the unconditional target-support populations, with |i> denoting the correlated basis vector. An additional population outcome records everything outside the support. Fix anchor 0 before acquisition, including when its population vanishes. For each i > 0 define c_i = 2 Re(<0|rho|i>), the expectation of the Hermitian observable |0><i| + |i><0|. Its outcomes are +1, -1, 0, with probabilities (d_0+d_i+c_i)/2, (d_0+d_i-c_i)/2, and 1-d_0-d_i. These are abstract joint observables; their physical compilation cost is unspecified.
+
+Let T = sum_i a_i sqrt(d_i) and B = a_0 d_0 + sum_{i>0} a_i c_i/2. Positivity gives the two exact inequalities
+
+    B^2/d_0 <= F <= T^2 - 2 sum_{i>0} a_0 a_i (sqrt(d_0 d_i)-c_i/2),
+
+when d_0 > 0. The lower inequality follows by Cauchy-Schwarz in the positive semidefinite form induced by rho. For d_0 = 0 use lower bound zero. The upper inequality expands T^2-F as a sum of nonnegative pair deficits and retains only terms containing 0. The upper bound remains valid if the anchor vanishes. The population-only ceiling is T^2 <= 1. This is a different lower bound from A.3, selected here to avoid dividing by an estimated small conditional population without accounting for uncertainty.
+
+Use n independent shots in one population setting and n in each of R-1 pair settings. For a nominal per-trial joint confidence of 1-alpha, put k=2R-1 and e=sqrt(log(2k/alpha)/(2n)). Hoeffding's inequality and the union bound give simultaneous intervals D_i=[l_i,u_i] for d_i using radius e, and C_i=[v_i,w_i] for c_i using radius 2e, clipped to [0,1] and [-1,1] respectively. Independence across different settings or population coordinates is unnecessary for the union bound; the shots within a setting must satisfy the stated concentration assumptions. Form
+
+    T_U = min(1, sum_i a_i sqrt(u_i))
+    B_L = a_0 l_0 + sum_{i>0} a_i v_i/2
+    B_U = a_0 u_0 + sum_{i>0} a_i w_i/2
+    L = dist(0,[B_L,B_U])^2/u_0
+    U = T_U^2 - 2 sum_{i>0} a_0 a_i max(0,sqrt(l_0 l_i)-w_i/2).
+
+Take L=0 when u_0=0, intersect [L,U] with [0,1], and return [0,1] if the bounds are inconsistent. On the joint input-coverage event the interval contains F, so the nominal coverage is at least 1-alpha for each trial under the acquisition model. This is not a simultaneous confidence guarantee for the entire simulation roster. The population-only comparator uses [0,T_U^2]. A statistical reference assumes an ideal global two-outcome projector onto the target state, with Rn Bernoulli shots and a two-sided Hoeffding interval at the same nominal confidence. The projector may be inaccessible or costly in practice; matched shot counts do not establish matched gate, communication, time, or hardware costs.
+
+The [finite-shot diagnostic](distributed_boundary/finite_shot_audit.mjs) uses ranks 4, 8, 16; target amplitude profiles flat, ramp and concentrated (as in A.3); seven fixtures (ideal, 25% dephasing, 25% leakage, reversed populations, split phase flip, missing anchor, and full leakage); and n in {128,512,2048}. Reversed flat populations duplicate the ideal state, which is retained in the factorial roster. For each of 189 cells, 96 seeded trials were run with alpha=0.05. A certificate accepts if its lower endpoint is at least 0.9 and rejects if its upper endpoint is below 0.9. These are exploratory diagnostic decisions, not a registered confirmatory study. The ideal projector count is sampled from its binomial distribution using a mode-centered numerical CDF; population and pair outcomes use the fixed xorshift32 generator directly. All probability arithmetic here is floating point. The [receipt](distributed_boundary/finite_shot_receipt.json) preserves the full cell accounting and seed. Two same-code CPU runs produced identical receipts.
+
+| n per sparse setting | Trials | Sparse mean width | Population-only width | Ideal projector width | Sparse accept / reject | Ideal projector accept / reject |
+|---:|---:|---:|---:|---:|---:|---:|
+| 128 | 6048 | 0.85490930 | 0.93098180 | 0.06985459 | 0 / 1152 | 1708 / 3964 |
+| 512 | 6048 | 0.72470673 | 0.86689956 | 0.03525189 | 0 / 1548 | 1769 / 4149 |
+| 2048 | 6048 | 0.59324949 | 0.80818677 | 0.01767400 | 0 / 2241 | 1824 / 4224 |
+
+All 18,144 sparse fidelity intervals cover the stipulated truth, including six trials where the simultaneous input event fails. The code checks that no joint input-coverage event is followed by a missed fidelity interval. There are no inconsistent-bound fallbacks or false threshold decisions. The ideal projector covers 18,129 of 18,144 trials; its 15 coverage misses do not cause threshold decision errors in this roster. The sparse method certifies none of the 5,472 high-fidelity trials (truth at least 0.9). At the largest budget it rejects 2,241 of 4,224 low-fidelity trials; the ideal projector classifies all 6,048 trials. The sparse acquisition simulates 16,257,024 population outcomes and 135,475,200 pair outcomes, totaling 151,732,224, with the same number of projector-equivalent outcomes represented by binomial counts. These are synthetic sample counts, not actual device shots or costs.
+
+This negative result separates validity from decision utility. Even an ideal flat rank-16 state at n=2048 has a mean sparse interval width of 0.93309170. The concentrated ideal fixture has width 0.19029212 at the same budget; neither yields an acceptance. A missing anchor further weakens the fixed-anchor witness. The nominal concentration guarantee requires ideal calibrated measurements of the specified observables and an identical-state shot model. Hardware drift, systematic bias, and the actual realization of the global projector or the sparse joint observables remain outside this study. The finite diagnostic establishes no cryptographic computation, distributed execution, or hardware resource reduction.
+
+Reproduce from the manuscript directory:
+
+    node distributed_boundary/finite_shot_audit.mjs > /tmp/finite-shot-boundary.json
+    cmp /tmp/finite-shot-boundary.json distributed_boundary/finite_shot_receipt.json
+
+No new QPU work was performed. The original six-study hardware campaign remains unchanged.
+
+
 ## Data and code availability
 
 The [original source snapshot](https://github.com/patrickdugan/hybrid-notebook/tree/e208b65c4d676e5836b2d84ebba7a02b23ccf989/research/shor_toy_efficiency) preserves the initial five studies (seven jobs, 65,536 shots, 32 billed seconds). The [uniform-448 execution archive](https://github.com/patrickdugan/hybrid-notebook/blob/ebd39732b7a7f5dca4d64fd760919ba80f154dc3/paper/finite_order_finding/application_benchmarks/nine_second_pilot/UNIFORM_448.md) adds one job, 7,168 shots and four billed seconds. Its native and provider replay is preserved at the [exact execution head](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48247901184). Five immutable public pilot receipts are copied into this paper's evidence tree with original Git blob hashes. The [claim ledger](CLAIMS.md), [source manifest](sources.json), [evidence tables](TABLES.md) and [audit](audit.mjs) verify the six-study accounting and raw count arithmetic, with original registered decisions unchanged. The paper audit is a CPU replay of the archived receipts, not a new SDK execution or provider query. Additional CPU and native compiler sources are pinned in the text and [supplement](SUPPLEMENT.md). External release requires human author, data and literature review.
