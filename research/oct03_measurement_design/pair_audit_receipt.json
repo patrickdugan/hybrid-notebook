@@ -1,0 +1,308 @@
+{
+  "schema": "oct03-paired-count-audit/v1",
+  "assertions": 14911,
+  "calibration_shots": 10485760,
+  "measurement_shots": 268435456,
+  "total_synthetic_shots": 278921216,
+  "precision_passes": 0,
+  "sampled_arms": 32,
+  "zero_exclusions": 1,
+  "oracle_sampling_coverage": 32,
+  "matched_required_robust_budgets": [
+    16443352,
+    28242120,
+    52801390,
+    26315084
+  ],
+  "details": [
+    {
+      "scenario": "matched_history",
+      "root": 208864001,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 269043,
+      "halfwidth": 0.07211988653585097,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "matched_history",
+      "root": 208864001,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 192176,
+      "halfwidth": 0.06282059369090745,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "matched_history",
+      "root": 208864002,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 268628,
+      "halfwidth": 0.09731786067253866,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "matched_history",
+      "root": 208864002,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 204280,
+      "halfwidth": 0.08042877505766886,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "matched_history",
+      "root": 208864003,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 294515,
+      "halfwidth": 0.12284193405436057,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "matched_history",
+      "root": 208864003,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 204714,
+      "halfwidth": 0.10448702389458253,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "matched_history",
+      "root": 208864004,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 282435,
+      "halfwidth": 0.09361164283848986,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "matched_history",
+      "root": 208864004,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 199962,
+      "halfwidth": 0.07953411139417021,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "coherent_rotation",
+      "root": 208864001,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 270713,
+      "halfwidth": 0.07273821689989468,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "coherent_rotation",
+      "root": 208864001,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 193072,
+      "halfwidth": 0.0632636614318989,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "coherent_rotation",
+      "root": 208864002,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 269399,
+      "halfwidth": 0.09768811925521069,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "coherent_rotation",
+      "root": 208864002,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 205589,
+      "halfwidth": 0.08065835293168691,
+      "zero_excluded": true
+    },
+    {
+      "scenario": "coherent_rotation",
+      "root": 208864003,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 296025,
+      "halfwidth": 0.12309290862715934,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "coherent_rotation",
+      "root": 208864003,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 206508,
+      "halfwidth": 0.10476968392118473,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "coherent_rotation",
+      "root": 208864004,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 281955,
+      "halfwidth": 0.09398055956714489,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "coherent_rotation",
+      "root": 208864004,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 199536,
+      "halfwidth": 0.07985877206812182,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "readout_confusion",
+      "root": 208864001,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 269738,
+      "halfwidth": 0.07206108036267446,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "readout_confusion",
+      "root": 208864001,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 191853,
+      "halfwidth": 0.06279188541599162,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "readout_confusion",
+      "root": 208864002,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 268574,
+      "halfwidth": 0.09660068581156878,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "readout_confusion",
+      "root": 208864002,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 204802,
+      "halfwidth": 0.07986535241655797,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "readout_confusion",
+      "root": 208864003,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 294027,
+      "halfwidth": 0.12188532524418991,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "readout_confusion",
+      "root": 208864003,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 205483,
+      "halfwidth": 0.10363596111012008,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "readout_confusion",
+      "root": 208864004,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 281313,
+      "halfwidth": 0.09304918900307838,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "readout_confusion",
+      "root": 208864004,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 199650,
+      "halfwidth": 0.07894830789818169,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "long_memory",
+      "root": 208864001,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 375302,
+      "halfwidth": 0.07067418833950653,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "long_memory",
+      "root": 208864001,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 264610,
+      "halfwidth": 0.06094922588497579,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "long_memory",
+      "root": 208864002,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 363018,
+      "halfwidth": 0.0966797507572311,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "long_memory",
+      "root": 208864002,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 269967,
+      "halfwidth": 0.0795755279761346,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "long_memory",
+      "root": 208864003,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 394132,
+      "halfwidth": 0.12240784805658886,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "long_memory",
+      "root": 208864003,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 272545,
+      "halfwidth": 0.10393624709718004,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "long_memory",
+      "root": 208864004,
+      "design": "uniform",
+      "shots": 8388608,
+      "leakage_count": 381847,
+      "halfwidth": 0.09322026239778511,
+      "zero_excluded": false
+    },
+    {
+      "scenario": "long_memory",
+      "root": 208864004,
+      "design": "robust",
+      "shots": 8388608,
+      "leakage_count": 267652,
+      "halfwidth": 0.07866661639341851,
+      "zero_excluded": false
+    }
+  ],
+  "scope": "Independent raw paired-count and uncertainty arithmetic audit. Expected budget planning is model-conditional."
+}
