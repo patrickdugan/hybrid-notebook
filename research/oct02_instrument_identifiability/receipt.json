@@ -1,0 +1,613 @@
+{
+  "schema": "hybrid-notebook-oct02/v1",
+  "checks": 319074,
+  "max_error": 2.2737367544323206e-13,
+  "source_oct01": "605da42bec1416580531fda4d39465488299040e",
+  "registered": {
+    "roots": [
+      208798209,
+      208798210,
+      208798211,
+      208798212
+    ],
+    "settings": 64,
+    "calibration_shots_per_cell": 262144,
+    "shots_per_setting": 262144,
+    "calibration_cells": 20,
+    "holdout_arms": 8,
+    "calibration_shots": 5242880,
+    "holdout_shots": 134217728,
+    "alpha_calibration": 0.025,
+    "alpha_test": 0.025,
+    "eps_s": 0.003923522867781903,
+    "eps_b": 0.007847045735563806,
+    "target_witness": 0.090112
+  },
+  "development": {
+    "ideal_witness": -2.0816681711721685e-16,
+    "ideal_variance": 91.57132213064654,
+    "noisy_witness": 0.02384111975486404
+  },
+  "calibration_covered": true,
+  "summary": [
+    {
+      "scenario": "stationary",
+      "model": "fresh_only",
+      "holdouts": 4,
+      "mae": 0.00018179873186032446,
+      "max_abs_residual": 0.00046497601646344755,
+      "max_calibration_radius": 0.01095970174194115,
+      "expected_coverage": 4,
+      "zero_exclusions": 0
+    },
+    {
+      "scenario": "stationary",
+      "model": "history_calibrated",
+      "holdouts": 4,
+      "mae": 0.00013530285649104336,
+      "max_abs_residual": 0.0003857421550428758,
+      "max_calibration_radius": 0.010964252667415969,
+      "expected_coverage": 4,
+      "zero_exclusions": 0
+    },
+    {
+      "scenario": "history_stress",
+      "model": "fresh_only",
+      "holdouts": 4,
+      "mae": 0.061698229755541206,
+      "max_abs_residual": 0.15679874768303026,
+      "max_calibration_radius": 0.01096108570619514,
+      "expected_coverage": 0,
+      "zero_exclusions": 1
+    },
+    {
+      "scenario": "history_stress",
+      "model": "history_calibrated",
+      "holdouts": 4,
+      "mae": 0.0002341992161859572,
+      "max_abs_residual": 0.0006702194561934993,
+      "max_calibration_radius": 0.0075282208388723505,
+      "expected_coverage": 4,
+      "zero_exclusions": 0
+    }
+  ],
+  "rows": [
+    {
+      "scenario": "stationary",
+      "root": 208798209,
+      "params": [
+        [
+          0.6,
+          0.5,
+          0.6
+        ],
+        [
+          -0.8,
+          0.8,
+          0.5
+        ],
+        [
+          -0.5,
+          0.2,
+          -0.2
+        ]
+      ],
+      "oracle_witness": -0.0009251286346192572,
+      "oracle_variance": 43.567094361127126,
+      "oracle_leakage": 0.008553652563587562,
+      "observed_witness": -0.026123046875,
+      "observed_leakage": 0.008521795272827148,
+      "shot_radius": 0.0493109460093329,
+      "shot_interval_covers_oracle": true,
+      "second_moment_upper": 44.283559733722,
+      "predictions": {
+        "fresh_only": {
+          "predicted": -0.0009522579008431481,
+          "predicted_leakage": 0.008593777439860487,
+          "truth_family_prediction": -0.0009251286346192572,
+          "calibration_radius": 0.001601467225570067,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.00002712926622389089,
+          "observed_residual": -0.025170788974156852,
+          "residual_interval": [
+            -0.07608320220905981,
+            0.02574162426074611
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.00009528519843507402,
+          "max_score_distribution_tv": 0.00024846039504016013
+        },
+        "history_calibrated": {
+          "predicted": -0.0008986648464555658,
+          "predicted_leakage": 0.008448520304797051,
+          "truth_family_prediction": -0.0009251286346192572,
+          "calibration_radius": 0.0016024935772233609,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": -0.000026463788163691437,
+          "observed_residual": -0.025224382028544434,
+          "residual_interval": [
+            -0.07613782161510069,
+            0.025689057558011825
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.00013131656738968507,
+          "max_score_distribution_tv": 0.00030876225615024486
+        }
+      }
+    },
+    {
+      "scenario": "stationary",
+      "root": 208798210,
+      "params": [
+        [
+          0.6,
+          0.5,
+          -0.1
+        ],
+        [
+          0,
+          0,
+          0.7
+        ],
+        [
+          0.9,
+          0.6,
+          -0.3
+        ]
+      ],
+      "oracle_witness": 0.003146105319832268,
+      "oracle_variance": 46.45732845384528,
+      "oracle_leakage": 0.008850462881289808,
+      "observed_witness": 0.01523590087890625,
+      "observed_leakage": 0.008852660655975342,
+      "shot_radius": 0.05147349212581717,
+      "shot_interval_covers_oracle": true,
+      "second_moment_upper": 48.264871531817704,
+      "predictions": {
+        "fresh_only": {
+          "predicted": 0.003085363398668689,
+          "predicted_leakage": 0.008879262543977876,
+          "truth_family_prediction": 0.003146105319832268,
+          "calibration_radius": 0.0008939667794753826,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.000060741921163579016,
+          "observed_residual": 0.012150537480237561,
+          "residual_interval": [
+            -0.040216921425054994,
+            0.06451799638553012
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.0001817678892965819,
+          "max_score_distribution_tv": 0.0004994767919556812
+        },
+        "history_calibrated": {
+          "predicted": 0.0031194116654247317,
+          "predicted_leakage": 0.008744729150159551,
+          "truth_family_prediction": 0.003146105319832268,
+          "calibration_radius": 0.000892910667126976,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.00002669365440753635,
+          "observed_residual": 0.012116489213481518,
+          "residual_interval": [
+            -0.04024991357946263,
+            0.06448289200642567
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.00016364476737454185,
+          "max_score_distribution_tv": 0.0004960077959401078
+        }
+      }
+    },
+    {
+      "scenario": "stationary",
+      "root": 208798211,
+      "params": [
+        [
+          0.6,
+          0.5,
+          0.8
+        ],
+        [
+          -0.1,
+          -0.9,
+          0.8
+        ],
+        [
+          0.6,
+          0.5,
+          -0.7
+        ]
+      ],
+      "oracle_witness": 0.04391245953867452,
+      "oracle_variance": 123.62505365710757,
+      "oracle_leakage": 0.008988415605261278,
+      "observed_witness": 0.05199241638183594,
+      "observed_leakage": 0.008982062339782715,
+      "shot_radius": 0.08736802365529117,
+      "shot_interval_covers_oracle": true,
+      "second_moment_upper": 139.3735379518006,
+      "predictions": {
+        "fresh_only": {
+          "predicted": 0.043447483522211075,
+          "predicted_leakage": 0.009029011974147245,
+          "truth_family_prediction": 0.04391245953867452,
+          "calibration_radius": 0.01095970174194115,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.00046497601646344755,
+          "observed_residual": 0.008544932859624862,
+          "residual_interval": [
+            -0.08978279253760746,
+            0.10687265825685718
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.00009896922538209884,
+          "max_score_distribution_tv": 0.0002465453003040732
+        },
+        "history_calibrated": {
+          "predicted": 0.04352671738363165,
+          "predicted_leakage": 0.008867251969510203,
+          "truth_family_prediction": 0.04391245953867452,
+          "calibration_radius": 0.010964252667415969,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.0003857421550428758,
+          "observed_residual": 0.00846569899820429,
+          "residual_interval": [
+            -0.08986657732450284,
+            0.10679797532091143
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.00018909334072516533,
+          "max_score_distribution_tv": 0.00042953492444882703
+        }
+      }
+    },
+    {
+      "scenario": "stationary",
+      "root": 208798212,
+      "params": [
+        [
+          0.6,
+          0.7,
+          -0.9
+        ],
+        [
+          0.7,
+          0.2,
+          0.1
+        ],
+        [
+          0.7,
+          0.8,
+          0
+        ]
+      ],
+      "oracle_witness": -0.013334160258539389,
+      "oracle_variance": 46.15360023592977,
+      "oracle_leakage": 0.00880849107594929,
+      "observed_witness": -0.0306854248046875,
+      "observed_leakage": 0.008808255195617676,
+      "shot_radius": 0.08083151165292186,
+      "shot_interval_covers_oracle": true,
+      "second_moment_upper": 119.26677506575325,
+      "predictions": {
+        "fresh_only": {
+          "predicted": -0.013159812534949009,
+          "predicted_leakage": 0.008844841740952875,
+          "truth_family_prediction": -0.013334160258539389,
+          "calibration_radius": 0.002660189418839818,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": -0.00017434772359038037,
+          "observed_residual": -0.01752561226973849,
+          "residual_interval": [
+            -0.10101731334150017,
+            0.06596608880202319
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.00008351047228351734,
+          "max_score_distribution_tv": 0.00024734587700068686
+        },
+        "history_calibrated": {
+          "predicted": -0.013231848430189319,
+          "predicted_leakage": 0.008694213285554631,
+          "truth_family_prediction": -0.013334160258539389,
+          "calibration_radius": 0.0026619314966147573,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": -0.00010231182835006986,
+          "observed_residual": -0.01745357637449818,
+          "residual_interval": [
+            -0.1009470195240348,
+            0.06603986677503844
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.000146237920549942,
+          "max_score_distribution_tv": 0.0004243309443775394
+        }
+      }
+    },
+    {
+      "scenario": "history_stress",
+      "root": 208798209,
+      "params": [
+        [
+          0.6,
+          0.5,
+          0.6
+        ],
+        [
+          -0.8,
+          0.8,
+          0.5
+        ],
+        [
+          -0.5,
+          0.2,
+          -0.2
+        ]
+      ],
+      "oracle_witness": -0.02250003860446642,
+      "oracle_variance": 40.754957353090326,
+      "oracle_leakage": 0.03338192029759477,
+      "observed_witness": -0.015485763549804688,
+      "observed_leakage": 0.03342932462692261,
+      "shot_radius": 0.04755615048079864,
+      "shot_interval_covers_oracle": true,
+      "second_moment_upper": 41.17886250624397,
+      "predictions": {
+        "fresh_only": {
+          "predicted": -0.0009575586755287205,
+          "predicted_leakage": 0.008627105217609001,
+          "truth_family_prediction": -0.0009251286346192572,
+          "calibration_radius": 0.0016014582588163896,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": -0.0215424799289377,
+          "observed_residual": -0.014528204874275967,
+          "residual_interval": [
+            -0.063685813613891,
+            0.03462940386533907
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": false,
+          "mean_score_distribution_tv": 0.04136906046525329,
+          "max_score_distribution_tv": 0.12257637367302855
+        },
+        "history_calibrated": {
+          "predicted": -0.022614951145028483,
+          "predicted_leakage": 0.03346608943480574,
+          "truth_family_prediction": -0.02250003860446642,
+          "calibration_radius": 0.0011072458132147251,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.00011491254056206213,
+          "observed_residual": 0.007129187595223796,
+          "residual_interval": [
+            -0.04153420869878957,
+            0.05579258388923716
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.00020693035188916055,
+          "max_score_distribution_tv": 0.0004999807289000138
+        }
+      }
+    },
+    {
+      "scenario": "history_stress",
+      "root": 208798210,
+      "params": [
+        [
+          0.6,
+          0.5,
+          -0.1
+        ],
+        [
+          0,
+          0,
+          0.7
+        ],
+        [
+          0.9,
+          0.6,
+          -0.3
+        ]
+      ],
+      "oracle_witness": 0.022193517979836923,
+      "oracle_variance": 41.17899463620724,
+      "oracle_leakage": 0.030672803720204977,
+      "observed_witness": 0.012104034423828125,
+      "observed_leakage": 0.03063178062438965,
+      "shot_radius": 0.04821839097213398,
+      "shot_interval_covers_oracle": true,
+      "second_moment_upper": 42.33728593001106,
+      "predictions": {
+        "fresh_only": {
+          "predicted": 0.0031412636000424238,
+          "predicted_leakage": 0.008946546315786383,
+          "truth_family_prediction": 0.003146105319832268,
+          "calibration_radius": 0.0008920595703694386,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.0190522543797945,
+          "observed_residual": 0.008962770823785701,
+          "residual_interval": [
+            -0.040147679718717716,
+            0.05807322136628912
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": false,
+          "mean_score_distribution_tv": 0.07018601185917843,
+          "max_score_distribution_tv": 0.23452723688147167
+        },
+        "history_calibrated": {
+          "predicted": 0.022174351202668002,
+          "predicted_leakage": 0.030774373437489202,
+          "truth_family_prediction": 0.022193517979836923,
+          "calibration_radius": 0.0009504043349872723,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.000019166777168920512,
+          "observed_residual": -0.010070316778839877,
+          "residual_interval": [
+            -0.059239112085961124,
+            0.03909847852828137
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.00029583037918021654,
+          "max_score_distribution_tv": 0.000727535003038203
+        }
+      }
+    },
+    {
+      "scenario": "history_stress",
+      "root": 208798211,
+      "params": [
+        [
+          0.6,
+          0.5,
+          0.8
+        ],
+        [
+          -0.1,
+          -0.9,
+          0.8
+        ],
+        [
+          0.6,
+          0.5,
+          -0.7
+        ]
+      ],
+      "oracle_witness": 0.20049908102160835,
+      "oracle_variance": 125.91644022732382,
+      "oracle_leakage": 0.036998149538611094,
+      "observed_witness": 0.17145919799804688,
+      "observed_leakage": 0.03701978921890259,
+      "shot_radius": 0.08652206491493708,
+      "shot_interval_covers_oracle": true,
+      "second_moment_upper": 136.6831187547181,
+      "predictions": {
+        "fresh_only": {
+          "predicted": 0.043700333338578104,
+          "predicted_leakage": 0.009069329128708507,
+          "truth_family_prediction": 0.04391245953867452,
+          "calibration_radius": 0.01096108570619514,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.15679874768303026,
+          "observed_residual": 0.12775886465946878,
+          "residual_interval": [
+            0.030275714038336565,
+            0.225242015280601
+          ],
+          "excludes_zero": true,
+          "expected_inside_calibration": false,
+          "mean_score_distribution_tv": 0.06810185036665599,
+          "max_score_distribution_tv": 0.19921421276685175
+        },
+        "history_calibrated": {
+          "predicted": 0.19982886156541485,
+          "predicted_leakage": 0.03709420739394796,
+          "truth_family_prediction": 0.20049908102160835,
+          "calibration_radius": 0.0075282208388723505,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": 0.0006702194561934993,
+          "observed_residual": -0.028369663567367975,
+          "residual_interval": [
+            -0.1224199493211774,
+            0.06568062218644145
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.0003734806558043747,
+          "max_score_distribution_tv": 0.0010533841366924673
+        }
+      }
+    },
+    {
+      "scenario": "history_stress",
+      "root": 208798212,
+      "params": [
+        [
+          0.6,
+          0.7,
+          -0.9
+        ],
+        [
+          0.7,
+          0.2,
+          0.1
+        ],
+        [
+          0.7,
+          0.8,
+          0
+        ]
+      ],
+      "oracle_witness": -0.06268046986605923,
+      "oracle_variance": 49.00839998724648,
+      "oracle_leakage": 0.034710875697667946,
+      "observed_witness": -0.07545661926269531,
+      "observed_leakage": 0.03475606441497803,
+      "shot_radius": 0.07997381774308407,
+      "shot_interval_covers_oracle": true,
+      "second_moment_upper": 116.74463360914925,
+      "predictions": {
+        "fresh_only": {
+          "predicted": -0.013281032835656854,
+          "predicted_leakage": 0.008891141170191318,
+          "truth_family_prediction": -0.013334160258539389,
+          "calibration_radius": 0.0026611695676870308,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": -0.04939943703040237,
+          "observed_residual": -0.06217558642703846,
+          "residual_interval": [
+            -0.14481057373780956,
+            0.02045940088373264
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": false,
+          "mean_score_distribution_tv": 0.04233416112314199,
+          "max_score_distribution_tv": 0.11307547575337581
+        },
+        "history_calibrated": {
+          "predicted": -0.06254797177523988,
+          "predicted_leakage": 0.034810184726920344,
+          "truth_family_prediction": -0.06268046986605923,
+          "calibration_radius": 0.002437992939385763,
+          "polynomial_terms": 135,
+          "degree": 4,
+          "expectation_residual": -0.00013249809081934683,
+          "observed_residual": -0.012908647487455432,
+          "residual_interval": [
+            -0.09532045816992527,
+            0.0695031631950144
+          ],
+          "excludes_zero": false,
+          "expected_inside_calibration": true,
+          "mean_score_distribution_tv": 0.00021120154735937871,
+          "max_score_distribution_tv": 0.0006130901189653724
+        }
+      }
+    }
+  ],
+  "scope": "Synthetic real qutrit CP instruments with flagged absorbing leakage, ideal calibration and readout, fresh/later context. Numeric centered polynomial bounds (not directed-rounded). Conditional finite-sample concentration for independent draws; reproducible PRNG simulation only. No physical octonionic access or general quantum-instrument exclusion."
+}
