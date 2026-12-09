@@ -1,9 +1,10 @@
 import {N0,target,planTarget,sum,ck,radii,fitRatios,samplerAudit,sample,sampleCertificate,combined} from "./statistics.mjs";
 import {trueModel,dist,calibrate,roots,floatBox} from "./model.mjs";
 import {allocate,makePlan,levels,regs} from "./planning.mjs";
-export function run(L,prior,archived,certifier,physical){
+export function run(L,prior,archived,certifier,physical,selected=null){
   const allRoots=roots(L),C=certifier(L),rows=[],plans=[],counts=[],audit=samplerAudit(),baseNs=Array(12).fill(N0),baseRad=radii(baseNs);
   for(const [s,S] of L.scenarios.entries()){
+    if(selected!==null&&selected!==S.name)continue;
     const a=archived.find(x=>x.scenario===S.name),ctx=prior.conditional_counts.find(x=>x.scenario===S.name);
     const pilotRat=fitRatios([...a.data,...ctx.counts.map(x=>({...x,g:x.g+4}))],a.read,baseNs),pilot=L.fitRat(pilotRat,(n,d)=>n/d);
     const pilots=allRoots.map(R=>{const p=dist(R,pilot),cert=C.certify(R,pilotRat,baseRad,p.witness);ck(p.minPath>=-1e-10,"pilot physical paths");return {root:R.seed,settings:p.settings,cert};});
