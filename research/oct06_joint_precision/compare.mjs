@@ -1,0 +1,5 @@
+import {readFileSync} from "node:fs";
+import {join} from "node:path";
+const family=process.argv[2],actual=process.argv[3]||"actual";const exact=new Set(["counts","pairs","allocations","ns","shots","seed","root","params","input","sign","measure","g","f","mean_exact","radius_exact"]);
+function ck(a,b,key="",strict=false){if(typeof a==="number"){if(typeof b!=="number"||!Number.isFinite(b)||(strict?a!==b:Math.abs(a-b)>1e-10*Math.max(1,Math.abs(a))))throw Error(key);}else if(a!==null&&typeof a==="object"){if(b===null||typeof b!=="object"||Object.keys(a).join()!==Object.keys(b).join())throw Error(key);for(const k of Object.keys(a))ck(a[k],b[k],key+"."+k,strict||exact.has(k));}else if(a!==b)throw Error(key);}
+const read=p=>JSON.parse(readFileSync(p,"utf8"));for(const prefix of ["receipt_","counts_"]){const n=prefix+family+".json";ck(read(n),read(join(actual,n)),n);}const b=read(join(actual,"receipt_"+family+".json"));if(b.rows.length!==8||b.box_probes!==96||b.qpu_seconds!==0||b.physical_fits!==11||b.precision_passes!==8||b.sampling_coverage!==8)throw Error("registered gate");console.log("OCT-06 replay matched: "+family);

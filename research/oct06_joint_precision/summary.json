@@ -1,0 +1,112 @@
+{
+  "schema": "oct06-summary/v1",
+  "families": [
+    {
+      "scenario": "matched_joint",
+      "uniform": 1221591040,
+      "uniform_optimized": 1217658880,
+      "selected": 1102577664,
+      "factors": [
+        6,
+        6,
+        6,
+        16,
+        12,
+        16,
+        16,
+        6,
+        6,
+        12,
+        16,
+        16
+      ],
+      "calibration": 569376768,
+      "witness": 533200896,
+      "passes": 8,
+      "mean_halfwidth": 0.04289373210852698
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "uniform": 1239416832,
+      "uniform_optimized": 1236271104,
+      "selected": 1118830592,
+      "factors": [
+        6,
+        6,
+        6,
+        16,
+        12,
+        16,
+        16,
+        6,
+        6,
+        12,
+        16,
+        16
+      ],
+      "calibration": 569376768,
+      "witness": 549453824,
+      "passes": 8,
+      "mean_halfwidth": 0.04286669925886377
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "uniform": 1315962880,
+      "uniform_optimized": 1311768576,
+      "selected": 1183055872,
+      "factors": [
+        6,
+        6,
+        8,
+        16,
+        16,
+        16,
+        16,
+        6,
+        6,
+        12,
+        16,
+        16
+      ],
+      "calibration": 597688320,
+      "witness": 585367552,
+      "passes": 8,
+      "mean_halfwidth": 0.04291042032381798
+    }
+  ],
+  "uniform": 3776970752,
+  "uniform_optimized": 3765698560,
+  "selected": 3404464128,
+  "calibration": 1736441856,
+  "witness": 1668022272,
+  "precision_passes": 24,
+  "coverage": 24,
+  "calibration_coverage": 24,
+  "physical_fits": 33,
+  "physical_arms": 24,
+  "zero_exclusions": 0,
+  "mean_halfwidth": 0.04289028389706958,
+  "min_halfwidth": 0.042796380123323985,
+  "max_halfwidth": 0.042967435270107046,
+  "mean_cal_radius": 0.011071103519795447,
+  "mean_sampling_radius": 0.03181918037726872,
+  "variance_vs_parent": 0.9826283876781545,
+  "variance_vs_uniform": 0.6701703515386287,
+  "fresh_joint_tv": [
+    {
+      "scenario": "matched_joint",
+      "mean": 0.0002202814992674631
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "mean": 0.00021813501004522092
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "mean": 0.00028915016104291854
+    }
+  ],
+  "box_probes": 288,
+  "exact_checks": 6,
+  "qpu_seconds": 0
+}

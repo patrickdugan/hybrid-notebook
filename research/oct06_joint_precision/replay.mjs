@@ -1,8 +1,10 @@
-import {readFileSync} from "node:fs";
+import {readFileSync,mkdirSync,writeFileSync} from "node:fs";
+import {join} from "node:path";
 import {library} from "../oct04_instrument_tomography/tomography.mjs";
 import {physicalRatios} from "../oct05_cancellation_tomography/physical.mjs";
 import {historyCertifier} from "./history_certificate.mjs";
 import {run} from "./oct06.mjs";
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),"utf8"));
-const r=run(library(),read("../oct05_cancellation_tomography/receipt.json"),read("../oct04_instrument_tomography/calibration.json"),historyCertifier,physicalRatios);
-console.log(JSON.stringify(r));
+const family=process.argv[2];if(!["matched_joint","matched_phase_flip","hidden_branch_memory"].includes(family))throw Error("family required");const root=process.argv[3]||"actual";
+const r=run(library(),read("../oct05_cancellation_tomography/receipt.json"),read("../oct04_instrument_tomography/calibration.json"),historyCertifier,physicalRatios,family);
+mkdirSync(root,{recursive:true});const c=r.counts[0];delete r.counts;writeFileSync(join(root,"counts_"+family+".json"),JSON.stringify(c)+"\n");writeFileSync(join(root,"receipt_"+family+".json"),JSON.stringify(r)+"\n");console.log("OCT-06 CPU replay complete: "+family);
