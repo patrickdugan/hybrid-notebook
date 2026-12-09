@@ -1,0 +1,32 @@
+name: OCT-12 robust terminal tests
+on:
+  push:
+    paths:
+      - 'research/oct12_robust_terminal_tests/**'
+      - '.github/workflows/oct12.yml'
+  pull_request:
+    paths:
+      - 'research/oct12_robust_terminal_tests/**'
+      - '.github/workflows/oct12.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: research/oct12_robust_terminal_tests
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node replay.mjs actual.json
+      - run: node audit.mjs actual.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oct12-replay
+          path: research/oct12_robust_terminal_tests/actual.json
