@@ -199,6 +199,35 @@ Limitations include the tiny special-form public instance, the dense-unitary com
 
 The Hybrid Notebook supplies a finite experimental framework for composing certified representations, persistent classical side information and quantum measurements. On the public order-finding fixture, exact invariant-sector encoding and within-shot recycling reduce seven active sites to four and the matched native CZ count from 169 to 103. The new four-site Fez pilot reaches 37.28% raw acceptance, with a simultaneous lower bound above uniform and unresolved pairwise recovery contrasts. The prior registered recycling failure and the calibration-transfer limitations motivate prospective replication. The independently verified synthesis improvement, representation identities and matched-exposure spectator results provide complementary evidence. Together they establish a scoped starting point for investigating quantum resource economy in broader hybrid workloads.
 
+## Appendix A. Distributed coherent boundaries and classical records (CPU-only)
+
+Khattar, Zalcman, Ekerå, Babbush and Gidney, [arXiv:2612.13694v1](https://arxiv.org/abs/2612.13694v1) (8 December 2026), motivate distinguishing distributed computation latency from local coherent register width. The present appendix examines a narrower information-interface question on generic bipartite states. It does not implement the paper's discrete-logarithm construction, simulate distributed arithmetic, or infer cryptographic resource requirements.
+
+For two parties A and B with m sites each (m = 1,...,6), compare a product of local GHZ states, a single shared GHZ state, and a product of m Bell pairs crossing the partition. The equal-coefficient Schmidt ranks R are 1, 2 and 2^m respectively. Supply the exact state as a mathematical input; its preparation, distribution, communication latency, ancilla costs and error correction are outside the experiment.
+
+Define the classical-record surrogate by dephasing the shared Schmidt label and retaining the conditional local states. For a flat Schmidt spectrum, the pure reference and the surrogate are
+
+    |psi> = R^(-1/2) sum_j |a_j>|b_j>
+    rho_record = R^(-1) sum_j |a_j b_j><a_j b_j|.
+
+The two reduced density matrices are unchanged by orthogonality, and the computational-basis distributions coincide for these fixtures. With squared Uhlmann fidelity (pure reference overlap), F = 1/R. The trace distance is 1 - 1/R: in the R-dimensional correlated support, the difference has eigenvalues 1 - 1/R (once) and -1/R (R - 1 times). This tests a particular dephasing substitution, not an arbitrary distributed measurement estimator. The initial entropy across this partition is log2(R) ebits. These quantities are information diagnostics, not a physical resource ledger.
+
+### Appendix Table A1. Twelve-site boundary audit
+
+| Family | Sites per party | Schmidt rank | Entropy (ebits) | Fidelity | All-X total variation | All-Z total variation |
+|---|---:|---:|---:|---:|---:|---:|
+| Product of local GHZ states | 6 | 1 | 0 | 1 | 0 | 0 |
+| Shared GHZ | 6 | 2 | 1 | 0.5 | 0.5 | 0 |
+| Crossing Bell pairs | 6 | 64 | 6 | 0.015625 | 0.984375 | 0 |
+
+The [executable audit](distributed_boundary/audit.mjs) independently sums real and imaginary integer amplitudes and evaluates closed-form parity probabilities for six fixed X/Y measurement patterns and a computational-basis control, across 18 family-size cases. For the coherent and dephased distributions, 229,320 outcome comparisons, 252 normalization checks, and 32,760 reduced-matrix entry comparisons pass exactly. Repeated patterns at the smallest size are counted as executed, not as distinct settings. Two executions of the same JavaScript implementation reproduce the [receipt](distributed_boundary/receipt.json) byte-for-byte. Run from the paper directory:
+
+    node distributed_boundary/audit.mjs > /tmp/distributed-boundary.json
+    cmp /tmp/distributed-boundary.json distributed_boundary/receipt.json
+
+The all-X distributions attain the trace distance in each fixture. The fully local product is an exact positive control. The shared states show that even exact local marginals and one matching global basis do not certify coherent continuation. A classical description may reproduce the chosen observables; that possibility does not establish preservation of a live quantum state or efficient execution of an arbitrary continuation. The supplied entanglement, preparation cost and actual network operations remain unmeasured. This appendix leaves the six-study hardware campaign and its decisions unchanged, with zero new QPU seconds.
+
+
 ## Data and code availability
 
 The [original source snapshot](https://github.com/patrickdugan/hybrid-notebook/tree/e208b65c4d676e5836b2d84ebba7a02b23ccf989/research/shor_toy_efficiency) preserves the initial five studies (seven jobs, 65,536 shots, 32 billed seconds). The [uniform-448 execution archive](https://github.com/patrickdugan/hybrid-notebook/blob/ebd39732b7a7f5dca4d64fd760919ba80f154dc3/paper/finite_order_finding/application_benchmarks/nine_second_pilot/UNIFORM_448.md) adds one job, 7,168 shots and four billed seconds. Its native and provider replay is preserved at the [exact execution head](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48247901184). Five immutable public pilot receipts are copied into this paper's evidence tree with original Git blob hashes. The [claim ledger](CLAIMS.md), [source manifest](sources.json), [evidence tables](TABLES.md) and [audit](audit.mjs) verify the six-study accounting and raw count arithmetic, with original registered decisions unchanged. The paper audit is a CPU replay of the archived receipts, not a new SDK execution or provider query. Additional CPU and native compiler sources are pinned in the text and [supplement](SUPPLEMENT.md). External release requires human author, data and literature review.
