@@ -1,0 +1,17 @@
+# CBC04: archived Fez hardware-cost reranking
+
+CPU-only study of the CBC02/03 public graph-state certificates. Uses the archived seven-site Fez calibration read 2026-12-07T09:04:53.017623+00:00; input blob IDs are pinned in study.mjs. The calibrated physical links, SX/CZ error and duration, and per-site T1/T2 are read from the snapshot. No live provider access.
+
+## Model
+
+Serial execution; H and either RX quarter-turn use one SX plus virtual RZ as applicable; RZ has zero duration/error; CX is H(target), CZ, H(target); SWAP is three CX. Route along a shortest path inside the selected connected site subset, swap the first operand toward the second and undo the swaps afterward. Direct-edge H allocates the first free site; suffix memory slots preserve their index at stage boundaries. The external receiver ideally accepts an arbitrary physical output and leaves a fresh zero slot; modeled release latency is a sensitivity parameter, not a Fez operation. No measurement/reset is substituted for coherent transfer. Receiver storage remains n and receiver exposure is reported separately as qubit-microseconds, without a receiver error model. T1 exposure is reported separately; the objective adds native gate negative-log error to live-site time/T2, with optional weighting. This is a ranking proxy, not a fidelity prediction (calibrated gate infidelity and lifetime effects overlap). Live-time charge during primitive operations includes participants; SWAP occupancy changes after the complete SWAP. No parallel pulse schedule, crosstalk, coherent-error, drift or emission noise model.
+
+Connected subsets of the seven-site graph are enumerated. All permutations of subsets of size <=4 are tried; larger subsets use deterministic rooted breadth-first orders and their reversals. Each physical budget admits all smaller placements. The available logical portfolio includes both CBC02 suffix arms in free order, matched suffix in fixed order, and every retained CBC03 certificate; CBC03 discarded representations are outside this study. The old portfolio and CBC03 logical selector both receive identical placement search. Five deterministic scenarios include zero release delay, assumed 1.684/5 microsecond release delay, gate penalty x4 and memory penalty x4. No claim of global hardware optimum.
+
+## Results
+
+368 placement orders, 51822 arm/placement evaluations, 1345 budget/scenario comparisons. All ledger, native-edge, route restoration, physical-budget monotonicity and baseline dominance checks passed. Adjacent/routed CZ controls yield 1/7 native CZ; missing emission rejected. Nominal (1.684 us hypothetical release) free-order results: {"cells":138,"priorBetter":48,"logicalBetter":15,"idChanged":15,"graphsPrior":10,"graphsLogical":5,"maxFrozenRegret":0}. Fixed-order: {"cells":131,"priorBetter":58,"logicalBetter":2,"idChanged":2,"graphsPrior":14,"graphsLogical":1,"maxFrozenRegret":0}. The receipt records winning candidates, calibrated proxy terms, receiver exposure and frozen nominal selector regret under all scenarios. The 1.684 us number is a reset-duration-scale sensitivity point, not a measured transfer latency. No new quantum algorithm or demonstrated hardware memory compression.
+
+## Replay
+
+From this directory: `node study.mjs > /tmp/cbc04.json && diff -u receipt.json /tmp/cbc04.json`. The study function was executed in an ECMAScript isolate against the exact fetched JSON inputs. No QPU expenditure. A dedicated hosted replay workflow is included; its result is separate from this CPU execution.
