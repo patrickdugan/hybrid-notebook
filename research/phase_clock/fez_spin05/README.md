@@ -34,3 +34,15 @@ python analyze.py analyze --bundle /tmp/fez-spin05 --counts counts.json --execut
 ```
 
 Preserve the earlier NATIVE04, NATIVE05 and FEZ-COPY01 registered results unchanged. Publish this larger-width fixture separately and describe the known-period limitation. Commit and push all receipts and any negative results. Do not claim a larger cryptographic Shor computation. No QPU use in CPU preparation.
+
+## Archived replay
+
+Use Python 3.12 and the pinned SDK versions to verify the archived payload and reproduce the registered analysis offline when hardware results are present.
+
+```sh
+python -m pip install qiskit==2.6.2 numpy==2.3.5 qiskit-ibm-runtime==0.52.0
+python analyze.py selftest
+python replay_receipts.py --bundle artifacts
+```
+
+The [publication supplement](SUPPLEMENT.md) documents the exact CPU reference, live preparation and campaign evidence. The [receipt archive](artifacts) includes the verified original hosted CPU payload and the local CPU rebuild.

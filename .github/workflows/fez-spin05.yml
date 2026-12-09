@@ -29,6 +29,12 @@ jobs:
           python "$p/analyze.py" selftest
           python "$p/build.py" --out /tmp/fez-spin05
           sha256sum /tmp/fez-spin05/*
+      - name: Verify the frozen artifact and replay provider receipts offline
+        if: ${{ hashFiles('research/phase_clock/fez_spin05/artifacts/artifact-sha256.json') != '' }}
+        run: |
+          python -m pip install qiskit-ibm-runtime==0.52.0
+          p=research/phase_clock/fez_spin05
+          python "$p/replay_receipts.py" --bundle "$p/artifacts"
       - uses: actions/upload-artifact@v4
         with:
           name: fez-spin05-cpu
