@@ -58,7 +58,8 @@ function study(A,B,C) {
  let mutation=false;try{execute({...fixture,events:fixture.events.slice(0,-1)},mk([123,136]));}catch{mutation=true}ck(mutation,"missing emission mutation");
  const rows=[];let evaluations=0,comparisons=0;
  const choose=(arr,s)=>arr.reduce((best,x)=>!best||cmp(score(x,s),score(best,s))<0||(score(x,s)===score(best,s)&&cmp(x.id+"|"+x.sites.join(","),best.id+"|"+best.sites.join(","))<0)?x:best,null);
- const compact=(x,s)=>x?{...x,score:Number(score(x,s).toPrecision(12)),serialUs:Number((x.durationUs+x.sites.length*0+x.t2ReleasePerUs*0+s.latencyUs*0).toPrecision(12))}:null;
+ const compact=(x,s,n)=>x?{...x,score:Number(score(x,s).toPrecision(12)),serialUs:Number((x.durationUs+n*s.latencyUs).toPrecision(12))}:null;
+ ck(Math.abs(compact(near,scenarios[1],fixture.n).serialUs-(near.durationUs+2*1.684))<1e-10,"release duration ledger");
  for(const row of A.rows){
    const b=B.rows.find(x=>x.name===row.name);ck(b&&row.n===b.n,"graph pairing");
    const modes={};
@@ -75,7 +76,7 @@ function study(A,B,C) {
        ck(logical,"logical budget");const logicalPool=pool.filter(x=>x.id===logical.id);ck(logicalPool.length>0,"missing selected certificate");
        const results={};
        for(const s of scenarios){const prior=choose(priorPool,s),best=choose(pool,s),logicalBest=choose(logicalPool,s);ck(best&&prior&&logicalBest,"feasible baseline");ck(score(best,s)<=score(prior,s)+1e-12&&score(best,s)<=score(logicalBest,s)+1e-12,"dominance");comparisons++;
-          results[s.id]={prior:compact(prior,s),logical:compact(logicalBest,s),selected:compact(best,s)};}
+          results[s.id]={prior:compact(prior,s,row.n),logical:compact(logicalBest,s,row.n),selected:compact(best,s,row.n)};}
        const nominal=choose(pool,scenarios[1]);
        const frozen=scenarios.map(s=>({scenario:s.id,score:Number(score(nominal,s).toPrecision(12)),regret:Number((score(nominal,s)-score(choose(pool,s),s)).toPrecision(12))}));
        budgets.push({physicalBudget:w,logicalId:logical.id,results,frozenNominal:frozen});
