@@ -1,0 +1,48 @@
+name: OCT-07 measurement compression
+on:
+  push:
+    paths:
+      - 'research/oct07_measurement_compression/**'
+      - '.github/workflows/oct07.yml'
+  pull_request:
+    paths:
+      - 'research/oct07_measurement_compression/**'
+      - '.github/workflows/oct07.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-replay:
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [matched_joint, matched_phase_flip, hidden_branch_memory]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: research/oct07_measurement_compression
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node replay.mjs ${{ matrix.family }} actual
+      - run: node compare.mjs ${{ matrix.family }} actual
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oct07-${{ matrix.family }}
+          path: research/oct07_measurement_compression/actual/
+  exact-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/oct07_measurement_compression
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node audit.mjs

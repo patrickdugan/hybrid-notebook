@@ -1,0 +1,11 @@
+import {readFileSync} from "node:fs";
+import {library} from "../oct04_instrument_tomography/tomography.mjs";
+import {countAudit} from "./count_audit.mjs";
+import {exactPrefixAudit} from "./exact_prefix_audit.mjs";
+import {samplerAudit} from "./compression.mjs";
+const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),"utf8")),families=["matched_joint","matched_phase_flip","hidden_branch_memory"],roots=[209061377,209061378,209061379,209061380];
+const receipts=families.map(s=>read("receipt_"+s+".json"));
+const counts=receipts.map(r=>countAudit(library(),r,roots.map(x=>read("raw_"+r.scenario+"_"+x+".json"))));
+const exact=exactPrefixAudit(library(),receipts[2]),sampler=samplerAudit();
+for(const [a,b,n] of [[counts,read("count_audit_receipt.json"),"counts"],[exact,read("exact_prefix_receipt.json"),"exact"],[sampler,read("sampler_audit.json"),"sampler"]])if(JSON.stringify(a)!==JSON.stringify(b))throw Error(n);
+console.log(JSON.stringify({counts,exact_checks:exact.checks,sampler_cases:sampler.length},null,2));
