@@ -1,0 +1,624 @@
+{
+  "accept_bins": [
+    5,
+    6,
+    10,
+    11
+  ],
+  "hardware_ready": false,
+  "ideal_distribution": [
+    0.3359375,
+    0.0028167157329138373,
+    0.00362864135990048,
+    0.005972916367407857,
+    0.015625000000000003,
+    0.22951251819299,
+    0.05887135864009965,
+    0.011697849706688085,
+    0.0078125,
+    0.011697849706688144,
+    0.058871358640099354,
+    0.22951251819299034,
+    0.015625000000000014,
+    0.005972916367407889,
+    0.003628641359900548,
+    0.0028167157329138585
+  ],
+  "live_balance_verified": false,
+  "parent_archive_sha256": "69e126d9b9e951a9e0d33ac3b7c67a37cd291caefd7302f6906d455d63316e1c",
+  "physical_site_order": [
+    136,
+    123,
+    143,
+    142,
+    144,
+    145,
+    146
+  ],
+  "proposed_cap_s": 8,
+  "proposed_reserve_s": 1,
+  "purpose": "exploratory raw performance of public N7 a2 Q16; no confirmatory decision or new hardware authorization",
+  "rows": [
+    {
+      "branches": [],
+      "cz": 169,
+      "depth": 489,
+      "design": 7,
+      "encoded": false,
+      "id": "a7",
+      "kind": "algorithm",
+      "measurement_map": [
+        4,
+        1,
+        2,
+        0
+      ],
+      "reset_sites": [],
+      "seed": 431241,
+      "shots": 1024,
+      "width": 4
+    },
+    {
+      "cmd": 0,
+      "design": 6,
+      "expected_word": 0,
+      "id": "b6_0",
+      "kind": "basic",
+      "ops": [
+        [
+          "m",
+          3,
+          0
+        ],
+        [
+          "m",
+          5,
+          1
+        ],
+        [
+          "m",
+          2,
+          2
+        ],
+        [
+          "m",
+          4,
+          3
+        ]
+      ],
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "branches": [
+        {
+          "bit": 0,
+          "ops": [
+            {
+              "name": "rz",
+              "sites": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "bit": 1,
+          "ops": [
+            {
+              "name": "rz",
+              "sites": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "bit": 0,
+          "ops": [
+            {
+              "name": "rz",
+              "sites": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "bit": 1,
+          "ops": [
+            {
+              "name": "rz",
+              "sites": [
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "cz": 103,
+      "depth": 373,
+      "design": 4,
+      "encoded": true,
+      "id": "a4",
+      "kind": "algorithm",
+      "measurement_map": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "reset_sites": [
+        2,
+        3
+      ],
+      "seed": 431240,
+      "shots": 1024,
+      "width": 2
+    },
+    {
+      "cmd": 3,
+      "design": 5,
+      "expected_word": 15,
+      "id": "b5_3",
+      "kind": "basic",
+      "ops": [
+        [
+          "x",
+          3
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "m",
+          3,
+          0
+        ],
+        [
+          "m",
+          2,
+          1
+        ],
+        [
+          "reset",
+          2
+        ],
+        [
+          "reset",
+          0
+        ],
+        [
+          "if_x",
+          2,
+          0
+        ],
+        [
+          "if_x",
+          0,
+          1
+        ],
+        [
+          "m",
+          2,
+          2
+        ],
+        [
+          "m",
+          0,
+          3
+        ]
+      ],
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "cmd": 1,
+      "design": 4,
+      "expected_word": 1,
+      "id": "p4_1",
+      "kind": "mixed_phase",
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "cmd": 3,
+      "design": 7,
+      "expected_word": 15,
+      "id": "b7_3",
+      "kind": "basic",
+      "ops": [
+        [
+          "x",
+          4
+        ],
+        [
+          "x",
+          1
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "x",
+          0
+        ],
+        [
+          "m",
+          4,
+          0
+        ],
+        [
+          "m",
+          1,
+          1
+        ],
+        [
+          "m",
+          2,
+          2
+        ],
+        [
+          "m",
+          0,
+          3
+        ]
+      ],
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "cmd": 2,
+      "design": 5,
+      "expected_word": 2,
+      "id": "p5_2",
+      "kind": "mixed_phase",
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "branches": [],
+      "cz": 129,
+      "depth": 430,
+      "design": 6,
+      "encoded": true,
+      "id": "a6",
+      "kind": "algorithm",
+      "measurement_map": [
+        3,
+        5,
+        2,
+        4
+      ],
+      "reset_sites": [],
+      "seed": 431240,
+      "shots": 1024,
+      "width": 4
+    },
+    {
+      "cmd": 0,
+      "design": 4,
+      "expected_word": 0,
+      "id": "b4_0",
+      "kind": "basic",
+      "ops": [
+        [
+          "m",
+          3,
+          0
+        ],
+        [
+          "m",
+          2,
+          1
+        ],
+        [
+          "reset",
+          3
+        ],
+        [
+          "reset",
+          2
+        ],
+        [
+          "if_x",
+          3,
+          0
+        ],
+        [
+          "if_x",
+          2,
+          1
+        ],
+        [
+          "m",
+          3,
+          2
+        ],
+        [
+          "m",
+          2,
+          3
+        ]
+      ],
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "cmd": 0,
+      "design": 7,
+      "expected_word": 0,
+      "id": "b7_0",
+      "kind": "basic",
+      "ops": [
+        [
+          "m",
+          4,
+          0
+        ],
+        [
+          "m",
+          1,
+          1
+        ],
+        [
+          "m",
+          2,
+          2
+        ],
+        [
+          "m",
+          0,
+          3
+        ]
+      ],
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "cmd": 1,
+      "design": 5,
+      "expected_word": 1,
+      "id": "p5_1",
+      "kind": "mixed_phase",
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "cmd": 3,
+      "design": 6,
+      "expected_word": 15,
+      "id": "b6_3",
+      "kind": "basic",
+      "ops": [
+        [
+          "x",
+          3
+        ],
+        [
+          "x",
+          5
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "x",
+          4
+        ],
+        [
+          "m",
+          3,
+          0
+        ],
+        [
+          "m",
+          5,
+          1
+        ],
+        [
+          "m",
+          2,
+          2
+        ],
+        [
+          "m",
+          4,
+          3
+        ]
+      ],
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "branches": [
+        {
+          "bit": 0,
+          "ops": [
+            {
+              "name": "rz",
+              "sites": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "bit": 0,
+          "ops": [
+            {
+              "name": "rz",
+              "sites": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "bit": 1,
+          "ops": [
+            {
+              "name": "rz",
+              "sites": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "bit": 1,
+          "ops": [
+            {
+              "name": "rz",
+              "sites": [
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "cz": 140,
+      "depth": 452,
+      "design": 5,
+      "encoded": false,
+      "id": "a5",
+      "kind": "algorithm",
+      "measurement_map": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "reset_sites": [
+        2,
+        3
+      ],
+      "seed": 431240,
+      "shots": 1024,
+      "width": 2
+    },
+    {
+      "cmd": 3,
+      "design": 4,
+      "expected_word": 15,
+      "id": "b4_3",
+      "kind": "basic",
+      "ops": [
+        [
+          "x",
+          3
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "m",
+          3,
+          0
+        ],
+        [
+          "m",
+          2,
+          1
+        ],
+        [
+          "reset",
+          3
+        ],
+        [
+          "reset",
+          2
+        ],
+        [
+          "if_x",
+          3,
+          0
+        ],
+        [
+          "if_x",
+          2,
+          1
+        ],
+        [
+          "m",
+          3,
+          2
+        ],
+        [
+          "m",
+          2,
+          3
+        ]
+      ],
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "cmd": 2,
+      "design": 4,
+      "expected_word": 2,
+      "id": "p4_2",
+      "kind": "mixed_phase",
+      "seed": 431240,
+      "shots": 256
+    },
+    {
+      "cmd": 0,
+      "design": 5,
+      "expected_word": 0,
+      "id": "b5_0",
+      "kind": "basic",
+      "ops": [
+        [
+          "m",
+          3,
+          0
+        ],
+        [
+          "m",
+          2,
+          1
+        ],
+        [
+          "reset",
+          2
+        ],
+        [
+          "reset",
+          0
+        ],
+        [
+          "if_x",
+          2,
+          0
+        ],
+        [
+          "if_x",
+          0,
+          1
+        ],
+        [
+          "m",
+          2,
+          2
+        ],
+        [
+          "m",
+          0,
+          3
+        ]
+      ],
+      "seed": 431240,
+      "shots": 256
+    }
+  ],
+  "schema": "hybrid-shor-pilot-01-v1",
+  "scope": "offline preparation only",
+  "serial_delay_only_s_at_250us": 1.788,
+  "shots_total": 7168,
+  "user_reported_remaining_s": 9
+}
