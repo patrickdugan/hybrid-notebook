@@ -1,0 +1,23 @@
+name: CBC03 local Clifford memory-gate portfolio
+on:
+  pull_request:
+    paths:
+      - 'research/coherence_budget/**'
+      - '.github/workflows/cbc03.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node research/coherence_budget/cbc03/study.mjs > /tmp/cbc03.json
+          diff -u research/coherence_budget/cbc03/receipt.json /tmp/cbc03.json
