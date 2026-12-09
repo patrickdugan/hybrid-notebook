@@ -1,0 +1,253 @@
+{
+  "schema": "oct01-encoded-qutrit/v1",
+  "checks": 2772,
+  "max_error": 1.4210854715202004e-14,
+  "leakage_population_max": 0,
+  "ideal": {
+    "gamma": 0,
+    "settings": 64,
+    "paths": 6000,
+    "scored": 864,
+    "witness": -4.85722573273506e-16,
+    "variance_sum": 91.57132213064676,
+    "max_setting_mass_error": 8.881784197001252e-16
+  },
+  "noisy": {
+    "gamma": 0.1,
+    "settings": 64,
+    "paths": 6000,
+    "scored": 864,
+    "witness": 0.02384111975486361,
+    "variance_sum": 91.54849362240004,
+    "max_setting_mass_error": 1.1102230246251565e-15
+  },
+  "coarse_grained_control": {
+    "coherent_off_diagonal": 0.4999999999999999,
+    "fine_off_diagonal": 2.7755575615628914e-17
+  },
+  "circuits": {
+    "A": {
+      "gate_sequence": [
+        {
+          "op": "cry",
+          "target": 1,
+          "control": 0,
+          "control_value": 0,
+          "angle": -0.9799146525074566
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 1,
+          "angle": -1.5220255084494596
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 0,
+          "angle": 1.2870022175865687
+        }
+      ],
+      "inverse_gate_sequence": [
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 0,
+          "angle": -1.2870022175865687
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 1,
+          "angle": 1.5220255084494596
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 1,
+          "control": 0,
+          "control_value": 0,
+          "angle": 0.9799146525074566
+        }
+      ],
+      "encoded_eigenstates": {
+        "plus": "00",
+        "zero": "01",
+        "minus": "10",
+        "leakage": "11"
+      }
+    },
+    "B": {
+      "gate_sequence": [
+        {
+          "op": "cry",
+          "target": 1,
+          "control": 0,
+          "control_value": 0,
+          "angle": 0.7895822393995231
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 1,
+          "angle": -1.8545904360032244
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 0,
+          "angle": -2.35201041419027
+        }
+      ],
+      "inverse_gate_sequence": [
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 0,
+          "angle": 2.35201041419027
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 1,
+          "angle": 1.8545904360032244
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 1,
+          "control": 0,
+          "control_value": 0,
+          "angle": -0.7895822393995231
+        }
+      ],
+      "encoded_eigenstates": {
+        "plus": "00",
+        "zero": "01",
+        "minus": "10",
+        "leakage": "11"
+      }
+    },
+    "C": {
+      "gate_sequence": [
+        {
+          "op": "cry",
+          "target": 1,
+          "control": 0,
+          "control_value": 0,
+          "angle": 1.1131986360204453
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 1,
+          "angle": 1.2870022175865687
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 0,
+          "angle": 2.5740044351731375
+        }
+      ],
+      "inverse_gate_sequence": [
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 0,
+          "angle": -2.5740044351731375
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 0,
+          "control": 1,
+          "control_value": 1,
+          "angle": -1.2870022175865687
+        },
+        {
+          "op": "cx",
+          "control": 0,
+          "target": 1
+        },
+        {
+          "op": "cry",
+          "target": 1,
+          "control": 0,
+          "control_value": 0,
+          "angle": -1.1131986360204453
+        }
+      ],
+      "encoded_eigenstates": {
+        "plus": "00",
+        "zero": "01",
+        "minus": "10",
+        "leakage": "11"
+      }
+    }
+  },
+  "scope": "CPU density-matrix simulation of explicit two-data-qubit Givens circuits and ideal projective instruments; coarse branch needs a coherent flag ancilla in a physical implementation. No hardware execution."
+}
