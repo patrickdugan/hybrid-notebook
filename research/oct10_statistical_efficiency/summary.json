@@ -1,0 +1,85 @@
+{
+  "schema": "oct10-summary/v1",
+  "families": [
+    {
+      "scenario": "matched_joint",
+      "baseline": 285474816,
+      "new": 282066944,
+      "fixed_pass": 8,
+      "cross_pass": 0
+    },
+    {
+      "scenario": "matched_phase_flip",
+      "baseline": 289406976,
+      "new": 286785536,
+      "fixed_pass": 8,
+      "cross_pass": 0
+    },
+    {
+      "scenario": "hidden_branch_memory",
+      "baseline": 298319872,
+      "new": 295174144,
+      "fixed_pass": 8,
+      "cross_pass": 0
+    }
+  ],
+  "parent_witness": 873201664,
+  "new_witness": 864026624,
+  "calibration": 316145664,
+  "target": 323302195.2,
+  "remaining": 7156531.199999988,
+  "prefix_excess_ppm": [
+    0.07143784941376907,
+    3.3063224065266184
+  ],
+  "raw_efficiency_ratio": 1.2378676732652067,
+  "opt_fixed_ratio": 0.9952833472419118,
+  "adaptive_ratio": 0.992148362988781,
+  "adaptive_ratio_range": [
+    0.9651612495251591,
+    0.9990834651270271
+  ],
+  "normal_fixed": 93683318,
+  "normal_adaptive": 93185063,
+  "normal_terminal_adaptive": 69247368,
+  "log10_fixed": 487748599,
+  "log10_adaptive": 485154495,
+  "terminal_design_specific_lower": 10889574,
+  "terminal_uniform_fixed_lower": 10707472,
+  "terminal_uniform_adaptive_lower": 4675944,
+  "alternative_gap_range": [
+    0.09461759999999808,
+    0.09461760000000372
+  ],
+  "max_mix": 0.09030775023290946,
+  "alternative_checks": 158208,
+  "fixed_pass": 24,
+  "cross_pass": 0,
+  "fixed_coverage": 24,
+  "cross_coverage": 24,
+  "fixed_exclusions": 0,
+  "cross_exclusions": 0,
+  "fixed_halfwidth_range": [
+    0.0427188095040556,
+    0.043038310711320804
+  ],
+  "cross_halfwidth_range": [
+    0.053820039140340725,
+    0.05956628530759289
+  ],
+  "cross_variance_proxy_ratio": 1.0000397455546635,
+  "local_max_relative_error": 0.00004147944694499195,
+  "tree_checks": 548448,
+  "tree_nodes": 71520,
+  "stress_shots": 159383552,
+  "stress_fixed_pass": 4,
+  "stress_cross_pass": 0,
+  "stress_fixed_exclusions": 1,
+  "stress_cross_exclusions": 1,
+  "audit_checks": 345352,
+  "pointwise_checks": 45360,
+  "path_entries": 374528,
+  "fit_replays": 56,
+  "rational_miniature_checks": 5,
+  "qpu_seconds": 0
+}
