@@ -60,6 +60,28 @@ Each hardware arm pools 3,072 shots from its two registered PUBs. Bold bin label
 | 14 | 0.726% | 205 (6.673%) | 191 (6.217%) |
 | 15 | 0.369% | 188 (6.120%) | 190 (6.185%) |
 
+### Peak-bin excess by PUB
+
+Uniform sampling predicts 96 counts in each bin and 480 counts across the five registered bins in a 1,536-shot PUB. The bin columns below show the observed count with its signed excess over 96 in parentheses.
+
+| Data PUB | Bin 0 | Bin 3 | Bin 6 | Bin 10 | Bin 13 | Peak count (mass) | Peak excess |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Coherent A | 105 (+9) | 100 (+4) | 94 (−2) | 118 (+22) | 107 (+11) | 524 (34.11%) | +44 |
+| Coherent B | 102 (+6) | 109 (+13) | 112 (+16) | 103 (+7) | 112 (+16) | 538 (35.03%) | +58 |
+| Hybrid A | 96 (0) | 108 (+12) | 104 (+8) | 103 (+7) | 96 (0) | 507 (33.01%) | +27 |
+| Hybrid B | 100 (+4) | 100 (+4) | 95 (−1) | 95 (−1) | 96 (0) | 486 (31.64%) | +6 |
+
+Both coherent PUBs had excess peak mass. The pooled excess by bin was +15, +17, +14, +29 and +27 in registered bin order. Bins 10 and 13 contributed 56 of the 102 excess counts (55%). For the hybrid, pooled bin excesses were +4, +16, +7, +6 and 0. PUB A accounted for 27 of the 33 pooled excess counts (82%), and bin 3 contributed 16 of the 33 (48%).
+
+For the bin-removal check, subtract each removed bin's observed count and its uniform expectation of 96 per PUB. The residual is the excess on the retained bins.
+
+| Arm and bins removed | Residual excess in A | Residual excess in B | Pooled residual excess |
+| --- | ---: | ---: | ---: |
+| Coherent, bins 10 and 13 | +11 | +35 | +46 |
+| Hybrid, bin 3 | +15 | +2 | +17 |
+
+Every single-bin removal also left a positive residual in both PUBs of each arm. These within-job splits and bin-removal checks are descriptive. The registered intervals apply to the full five-bin set pooled across PUBs. [Archived raw counts](artifacts/live/counts.json) · [Registered analysis](artifacts/analysis.json)
+
 ### Instrument controls
 
 | Control | Exact outcomes | Exact rate |
