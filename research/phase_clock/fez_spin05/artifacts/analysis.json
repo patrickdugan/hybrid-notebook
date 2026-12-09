@@ -1,0 +1,127 @@
+{
+  "schema": "fez-spin05-analysis-v1",
+  "totalShots": 12288,
+  "shotsPerArm": 3072,
+  "histograms": {
+    "hybrid": [
+      196,
+      190,
+      209,
+      208,
+      182,
+      176,
+      199,
+      178,
+      198,
+      180,
+      198,
+      187,
+      186,
+      192,
+      205,
+      188
+    ],
+    "coherent": [
+      207,
+      167,
+      193,
+      209,
+      170,
+      178,
+      206,
+      169,
+      191,
+      180,
+      221,
+      206,
+      175,
+      219,
+      191,
+      190
+    ]
+  },
+  "perDataPub": [
+    {
+      "name": "hybrid_a",
+      "peakCount": 507,
+      "shots": 1536
+    },
+    {
+      "name": "coherent_a",
+      "peakCount": 524,
+      "shots": 1536
+    },
+    {
+      "name": "coherent_b",
+      "peakCount": 538,
+      "shots": 1536
+    },
+    {
+      "name": "hybrid_b",
+      "peakCount": 486,
+      "shots": 1536
+    }
+  ],
+  "controls": {
+    "hybrid_copy_zero": {
+      "exact": 1478,
+      "shots": 1536,
+      "rate": 0.9622395833333334
+    },
+    "coherent_read_zero": {
+      "exact": 1468,
+      "shots": 1536,
+      "rate": 0.9557291666666666
+    },
+    "coherent_read_one": {
+      "exact": 1473,
+      "shots": 1536,
+      "rate": 0.958984375
+    },
+    "hybrid_copy_one": {
+      "exact": 1408,
+      "shots": 1536,
+      "rate": 0.9166666666666666
+    }
+  },
+  "peakRates": {
+    "hybrid": 0.3232421875,
+    "coherent": 0.345703125
+  },
+  "nonzeroPeakRates": {
+    "hybrid": 0.2594401041666667,
+    "coherent": 0.2783203125
+  },
+  "intervals": {
+    "hybrid-minus-uniform": {
+      "estimate": 0.0107421875,
+      "simultaneous95": [
+        -0.017172220085392743,
+        0.03865659508539274
+      ]
+    },
+    "coherent-minus-uniform": {
+      "estimate": 0.033203125,
+      "simultaneous95": [
+        0.005288717414607257,
+        0.06111753258539274
+      ]
+    },
+    "hybrid-minus-coherent": {
+      "estimate": -0.0224609375,
+      "simultaneous95": [
+        -0.061937871292872815,
+        0.017015996292872815
+      ]
+    }
+  },
+  "scope": "Public fixed period-five spin-clock peak mass, not unknown-period recovery. Independent-shot intervals, descriptive instrument controls.",
+  "job_id": "dccd77ntgevs73f0lfl0",
+  "billedQpuSeconds": 6,
+  "countsSha256": "96acd74605dc01908d781553bb93449e22b7e292d27466c209ca756d7ad20c35",
+  "executionSha256": "9235e055bb3317cce2be7c8b580070b88b702252e3a22e5602fd28232c908100",
+  "tvToIdeal": {
+    "hybrid": 0.47142774964606815,
+    "coherent": 0.4489802724543726
+  }
+}
