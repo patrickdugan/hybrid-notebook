@@ -1,0 +1,24 @@
+name: CBC02 public graph-state streaming certificate
+on:
+  pull_request:
+    paths:
+      - 'research/coherence_budget/cbc01/**'
+      - 'research/coherence_budget/cbc02/**'
+      - '.github/workflows/cbc02.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node research/coherence_budget/cbc02/study.mjs > /tmp/cbc02.json
+          diff -u research/coherence_budget/cbc02/receipt.json /tmp/cbc02.json
