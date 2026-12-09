@@ -1,0 +1,43 @@
+name: Shor mapped controls and conditional schedule audit
+on:
+  pull_request:
+    paths:
+      - 'paper/finite_order_finding/application_benchmarks/mapped_controls/**'
+      - '.github/workflows/shor-app-mapped-controls.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  mapped-offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 qiskit==2.6.2
+      - name: Replay conditional schedule and analytic controls
+        working-directory: paper/finite_order_finding/application_benchmarks/mapped_controls
+        run: |
+          python controls.py --out /tmp/mapped-planning.json
+          python verify.py --fresh /tmp/mapped-planning.json
+      - name: Compile algorithms and mapped controls
+        working-directory: paper/finite_order_finding/application_benchmarks/mapped_controls
+        run: |
+          python controls.py --native --out /tmp/mapped-native.json
+          python verify.py --native /tmp/mapped-native.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shor-mapped-offline
+          path: |
+            /tmp/mapped-planning.json
+            /tmp/mapped-native.json
+          if-no-files-found: warn
