@@ -1,0 +1,58 @@
+name: OCT-02 instrument identifiability
+on:
+  push:
+    paths:
+      - 'research/oct02_instrument_identifiability/**'
+      - '.github/workflows/oct02.yml'
+  pull_request:
+    paths:
+      - 'research/oct02_instrument_identifiability/**'
+      - '.github/workflows/oct02.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/oct02_instrument_identifiability
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay registered CPU experiment
+        run: |
+          mkdir -p actual
+          node oct02.mjs actual > actual/receipt.json
+          node audit_counts.mjs actual > actual/count_audit_receipt.json
+          diff -u calibration.json actual/calibration.json
+          diff -u shots.json actual/shots.json
+          diff -u joint_shots.json actual/joint_shots.json
+      - name: Compare deterministic numerical receipts
+        run: |
+          node --input-type=module <<'EOF'
+          import {readFileSync} from 'node:fs';
+          const read=p=>JSON.parse(readFileSync(p,'utf8'));
+          function compare(a,b,k){
+            if(typeof a==='number'){
+              if(typeof b!=='number'||!Number.isFinite(b)||Math.abs(a-b)>1e-10*Math.max(1,Math.abs(a)))throw Error(k);
+              if(Number.isInteger(a)&&a===0&&b!==0)throw Error(k+' exact zero');
+            }else if(a!==null&&typeof a==='object'){
+              if(b===null||typeof b!=='object'||Object.keys(a).join()!==Object.keys(b).join())throw Error(k);
+              for(const key of Object.keys(a))compare(a[key],b[key],k+'.'+key);
+            }else if(a!==b)throw Error(k);
+          }
+          // Exact sample histograms checked above; floating arithmetic may vary
+          // by a small amount across V8 builds.
+          for(const n of ['receipt.json','count_audit_receipt.json'])compare(read(n),read('actual/'+n),n);
+          const r=read('actual/count_audit_receipt.json');
+          if(r.total!==141557760||r.precisionGate_half_target.passes!==0)throw Error('registered negative gate');
+          EOF
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oct02-cpu-receipts
+          path: research/oct02_instrument_identifiability/actual/
