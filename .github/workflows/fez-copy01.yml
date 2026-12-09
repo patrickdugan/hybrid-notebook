@@ -1,0 +1,33 @@
+name: Fez noncryptographic feedback diagnostics CPU
+on:
+  pull_request:
+    paths:
+      - 'research/feedback_diagnostics/fez_copy01/**'
+      - '.github/workflows/fez-copy01.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install qiskit==2.6.2 numpy==2.3.5
+      - name: Frozen control diagnostic and historical replay
+        run: |
+          set -euo pipefail
+          p=research/feedback_diagnostics/fez_copy01
+          python "$p/analyze.py" selftest
+          python "$p/build.py" --out /tmp/fez-copy01
+          python "$p/historical.py" --out /tmp/fez-copy01/historical.json
+          sha256sum /tmp/fez-copy01/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fez-copy01-cpu
+          path: /tmp/fez-copy01

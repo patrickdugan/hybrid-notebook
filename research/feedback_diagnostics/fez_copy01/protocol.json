@@ -1,0 +1,513 @@
+{
+  "schema": "fez-copy01-v1",
+  "purpose": "Standalone noncryptographic preparation, reset, readout and conditional feedback diagnostic",
+  "historicalCommit": "9c0a787e344c2c3e2f9cdeceb262e8999f16986b",
+  "historicalCountsBlobs": [
+    "9d5c490e551f9d1d1fb1802ccb1d33ef328dadb0",
+    "eff5dd642b2814cf141cef708fb190977f387c0a"
+  ],
+  "historicalControl": "control_copy_one",
+  "siteOrder": [
+    3,
+    4,
+    16,
+    2
+  ],
+  "measurementBits": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+  ],
+  "rotationCount": 4,
+  "preparedBits": [
+    0,
+    1
+  ],
+  "policies": [
+    "copy",
+    "reprepare",
+    "repeat_read"
+  ],
+  "roster": [
+    {
+      "name": "rot0_bit0_copy",
+      "shift": 0,
+      "prepared": 0,
+      "mode": "copy",
+      "sites": [
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2
+      ]
+    },
+    {
+      "name": "rot0_bit0_reprepare",
+      "shift": 0,
+      "prepared": 0,
+      "mode": "reprepare",
+      "sites": [
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2
+      ]
+    },
+    {
+      "name": "rot0_bit0_repeat_read",
+      "shift": 0,
+      "prepared": 0,
+      "mode": "repeat_read",
+      "sites": [
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2
+      ]
+    },
+    {
+      "name": "rot0_bit1_repeat_read",
+      "shift": 0,
+      "prepared": 1,
+      "mode": "repeat_read",
+      "sites": [
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2
+      ]
+    },
+    {
+      "name": "rot0_bit1_reprepare",
+      "shift": 0,
+      "prepared": 1,
+      "mode": "reprepare",
+      "sites": [
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2
+      ]
+    },
+    {
+      "name": "rot0_bit1_copy",
+      "shift": 0,
+      "prepared": 1,
+      "mode": "copy",
+      "sites": [
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2
+      ]
+    },
+    {
+      "name": "rot1_bit0_repeat_read",
+      "shift": 1,
+      "prepared": 0,
+      "mode": "repeat_read",
+      "sites": [
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "rot1_bit0_reprepare",
+      "shift": 1,
+      "prepared": 0,
+      "mode": "reprepare",
+      "sites": [
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "rot1_bit0_copy",
+      "shift": 1,
+      "prepared": 0,
+      "mode": "copy",
+      "sites": [
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "rot1_bit1_copy",
+      "shift": 1,
+      "prepared": 1,
+      "mode": "copy",
+      "sites": [
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "rot1_bit1_reprepare",
+      "shift": 1,
+      "prepared": 1,
+      "mode": "reprepare",
+      "sites": [
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "rot1_bit1_repeat_read",
+      "shift": 1,
+      "prepared": 1,
+      "mode": "repeat_read",
+      "sites": [
+        4,
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "rot2_bit0_copy",
+      "shift": 2,
+      "prepared": 0,
+      "mode": "copy",
+      "sites": [
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "rot2_bit0_reprepare",
+      "shift": 2,
+      "prepared": 0,
+      "mode": "reprepare",
+      "sites": [
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "rot2_bit0_repeat_read",
+      "shift": 2,
+      "prepared": 0,
+      "mode": "repeat_read",
+      "sites": [
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "rot2_bit1_repeat_read",
+      "shift": 2,
+      "prepared": 1,
+      "mode": "repeat_read",
+      "sites": [
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "rot2_bit1_reprepare",
+      "shift": 2,
+      "prepared": 1,
+      "mode": "reprepare",
+      "sites": [
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "rot2_bit1_copy",
+      "shift": 2,
+      "prepared": 1,
+      "mode": "copy",
+      "sites": [
+        16,
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "rot3_bit0_repeat_read",
+      "shift": 3,
+      "prepared": 0,
+      "mode": "repeat_read",
+      "sites": [
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16
+      ]
+    },
+    {
+      "name": "rot3_bit0_reprepare",
+      "shift": 3,
+      "prepared": 0,
+      "mode": "reprepare",
+      "sites": [
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16
+      ]
+    },
+    {
+      "name": "rot3_bit0_copy",
+      "shift": 3,
+      "prepared": 0,
+      "mode": "copy",
+      "sites": [
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16
+      ]
+    },
+    {
+      "name": "rot3_bit1_copy",
+      "shift": 3,
+      "prepared": 1,
+      "mode": "copy",
+      "sites": [
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16
+      ]
+    },
+    {
+      "name": "rot3_bit1_reprepare",
+      "shift": 3,
+      "prepared": 1,
+      "mode": "reprepare",
+      "sites": [
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16
+      ]
+    },
+    {
+      "name": "rot3_bit1_repeat_read",
+      "shift": 3,
+      "prepared": 1,
+      "mode": "repeat_read",
+      "sites": [
+        2,
+        3,
+        4,
+        16,
+        2,
+        3,
+        4,
+        16
+      ]
+    }
+  ],
+  "window1": [
+    "rot0_bit0_copy",
+    "rot0_bit0_reprepare",
+    "rot0_bit0_repeat_read",
+    "rot0_bit1_repeat_read",
+    "rot0_bit1_reprepare",
+    "rot0_bit1_copy",
+    "rot1_bit0_repeat_read",
+    "rot1_bit0_reprepare",
+    "rot1_bit0_copy",
+    "rot1_bit1_copy",
+    "rot1_bit1_reprepare",
+    "rot1_bit1_repeat_read",
+    "rot2_bit0_copy",
+    "rot2_bit0_reprepare",
+    "rot2_bit0_repeat_read",
+    "rot2_bit1_repeat_read",
+    "rot2_bit1_reprepare",
+    "rot2_bit1_copy",
+    "rot3_bit0_repeat_read",
+    "rot3_bit0_reprepare",
+    "rot3_bit0_copy",
+    "rot3_bit1_copy",
+    "rot3_bit1_reprepare",
+    "rot3_bit1_repeat_read"
+  ],
+  "window2": [
+    "rot3_bit1_repeat_read",
+    "rot3_bit1_reprepare",
+    "rot3_bit1_copy",
+    "rot3_bit0_copy",
+    "rot3_bit0_reprepare",
+    "rot3_bit0_repeat_read",
+    "rot2_bit1_copy",
+    "rot2_bit1_reprepare",
+    "rot2_bit1_repeat_read",
+    "rot2_bit0_repeat_read",
+    "rot2_bit0_reprepare",
+    "rot2_bit0_copy",
+    "rot1_bit1_repeat_read",
+    "rot1_bit1_reprepare",
+    "rot1_bit1_copy",
+    "rot1_bit0_copy",
+    "rot1_bit0_reprepare",
+    "rot1_bit0_repeat_read",
+    "rot0_bit1_copy",
+    "rot0_bit1_reprepare",
+    "rot0_bit1_repeat_read",
+    "rot0_bit0_repeat_read",
+    "rot0_bit0_reprepare",
+    "rot0_bit0_copy"
+  ],
+  "shotsPerPub": 768,
+  "shotsPerWindow": 18432,
+  "totalShots": 36864,
+  "statistics": {
+    "alpha": 0.05,
+    "familySize": 64,
+    "estimands": [
+      "copy-minus-reprepare error rate",
+      "reprepare-minus-repeat_read error rate"
+    ],
+    "strata": "physical site × visit × prepared bit; measurement position × prepared bit. Equal rotation/window weight; one binary observation per shot per stratum.",
+    "primaryExploratoryFocus": "site 16 second visit, prepared one; position seven, prepared one. No threshold for practical significance. Report every interval and window-specific estimate.",
+    "quality": "Identity/roster/shot integrity only. Diagnostic failures are outcomes, not grounds for exclusion."
+  },
+  "hardware": {
+    "backend": "ibm_fez",
+    "fixedSites": [
+      3,
+      4,
+      16,
+      2
+    ],
+    "lastRecordedRemainingSeconds": 29,
+    "proposedCapEachSeconds": 13,
+    "maxWindows": 2,
+    "proposedContingencySeconds": 3,
+    "requiredBalanceFirstSeconds": 29,
+    "requiredBalanceSecondSeconds": 16,
+    "historicalFloorSecondsPerShot": 0.00035,
+    "nominalChunkOverheadSeconds": 2,
+    "modelContingencySeconds": 0.5,
+    "providerConservativeBoundEstablished": false,
+    "executionAuthorized": false
+  },
+  "qiskit": "2.6.2",
+  "numpy": "2.3.5",
+  "runtime": "0.52.0",
+  "hardwareReady": false,
+  "qpuSeconds": 0
+}
