@@ -256,6 +256,39 @@ Reproduce from the manuscript directory:
 The hardware campaign is unchanged. No physical device, network or credentials were used.
 
 
+### A.3 Leakage and population drift: unconditional fidelity
+
+The preceding witness assumes that the state has the reference populations. Here the target |psi> = sum_i sqrt(p_i)|a_i b_i> has p_i > 0 and sum_i p_i = 1. Let P project onto its correlated basis support, rho be a positive trace-one state, and s = Tr(P rho) the survival probability. If s = 0, the target overlap is zero. Otherwise write sigma = P rho P / s and q_i = sigma_ii. The q_i sum to one. On indices with q_i > 0, sigma_ij = sqrt(q_i q_j) C_ij, with C a positive semidefinite unit-diagonal Gram matrix. Zero-population rows and columns vanish by positivity. Off-support coherence makes no contribution to the target overlap because P|psi> = |psi>.
+
+Define h = sum_i sqrt(p_i q_i), r_i = sqrt(p_i q_i)/h, and a reference index j with q_j > 0. The assumptions above ensure h > 0. Set S_r = sum_i r_i (1-Re(C_ji)), omitting indices of zero q_i. Then the squared fidelity with the full, unconditioned state obeys
+
+    F = s h^2 sum_ik r_i r_k Re(C_ik)
+    s h^2 max(0, 1-2 S_r) <= F <= s h^2 (1-2 r_j S_r) <= s h^2.
+
+The identity follows by expanding <psi|rho|psi>. Apply the Gram-vector proof in A.2 to r rather than p for the two inequalities. The population-only ceiling s h^2 follows also by the triangle inequality for unit Gram vectors. Survival, target basis populations and conditional coherences are assumed known exactly; a single nonzero-population label suffices as the reference. These are deterministic state-fidelity bounds, not a finite-sampling or device calibration result.
+
+The [leakage audit](distributed_boundary/leakage_audit.mjs) constructs generic density-state mixtures using positive integer target amplitudes, nonnegative integer comparison amplitudes and exact quarter-weight mixtures of phase Gram matrices. Population profiles include matched, reversed, shifted, missing first label and collapse to the final label. A scalar survival factor of 1, 3/4, 1/2 or 0 allocates the remaining probability to an orthogonal leakage level. The fixtures are block diagonal with respect to P; the analytical identity also applies when off-support coherences exist. The audit covers reference ranks 2, 8, 32, 64, three amplitude profiles, five population profiles, six phase models and four survival levels. Amplitude products and overlap numerators are safe integers for this roster, with BigInt cross-multiplication for comparisons of old and new denominators.
+
+Across 1,440 cases the CPU audit checks 466,920 projected-entry Cauchy-Schwarz inequalities (before survival sweeps), 1,440 full trace ledgers, 1,440 independently accumulated fidelity equalities, 1,440 population ceilings and 1,440 corrected intervals. Every assertion passes. There are 360 zero-survival fixtures and 576 fixtures with zero entries in the stipulated comparison population profile; these counts overlap. When all comparison populations and survival are positive, the old A.2 expression can be evaluated numerically but its validity hypothesis need not hold. Of those 648 evaluations, 283 old lower bounds exceed the actual fidelity and eight old upper bounds fall below it; 92 old certificates report perfect fidelity despite positive loss. The last count is a subset of the lower-bound failures. This is a misuse control, not a counterexample to A.2 under its stated assumptions.
+
+| Rank-64 synthetic disturbance | Survival | Actual squared fidelity | Corrected interval | Old interval |
+|---|---:|---:|---:|---:|
+| Flat, matched, ideal phase | 0.75 | 0.75 | [0.75, 0.75] | [1, 1] |
+| Ramp amplitudes, reversed, ideal phase | 1 | 0.26176312 | [0.26176312, 0.26176312] | [1, 1] |
+| Flat, missing first label, ideal phase | 1 | 0.984375 | [0.984375, 0.984375] | Undefined |
+| Flat, single final label, ideal phase | 1 | 0.015625 | [0.015625, 0.015625] | Undefined |
+| Concentrated, matched, fully dephased | 0.75 | 0.72745302 | [0.72727819, 0.72762238] | [0.96970426, 0.97016317] |
+
+The concentrated amplitude profile is (R,1,...,1), so its probabilities coincide with the concentrated profile in A.2. The ramp here denotes amplitudes, with probabilities proportional to their squares. The old bounds in the last row describe conditional fidelity while the target of this extension is unconditional fidelity. Neither the exact interval nor the population-only ceiling substitutes for a physical measurement of survival or joint coherence.
+
+Reproduce from the manuscript directory:
+
+    node distributed_boundary/leakage_audit.mjs > /tmp/leakage-boundary.json
+    cmp /tmp/leakage-boundary.json distributed_boundary/leakage_receipt.json
+
+The [receipt](distributed_boundary/leakage_receipt.json) retains the scope, case accounting and selected examples. Two executions of the same CPU implementation agree byte-for-byte. No hardware, network, cryptographic computation or new resource estimate is involved. The existing six-study hardware evidence remains unchanged.
+
+
 ## Data and code availability
 
 The [original source snapshot](https://github.com/patrickdugan/hybrid-notebook/tree/e208b65c4d676e5836b2d84ebba7a02b23ccf989/research/shor_toy_efficiency) preserves the initial five studies (seven jobs, 65,536 shots, 32 billed seconds). The [uniform-448 execution archive](https://github.com/patrickdugan/hybrid-notebook/blob/ebd39732b7a7f5dca4d64fd760919ba80f154dc3/paper/finite_order_finding/application_benchmarks/nine_second_pilot/UNIFORM_448.md) adds one job, 7,168 shots and four billed seconds. Its native and provider replay is preserved at the [exact execution head](https://github.com/patrickdugan/hybrid-notebook/actions/runs/48247901184). Five immutable public pilot receipts are copied into this paper's evidence tree with original Git blob hashes. The [claim ledger](CLAIMS.md), [source manifest](sources.json), [evidence tables](TABLES.md) and [audit](audit.mjs) verify the six-study accounting and raw count arithmetic, with original registered decisions unchanged. The paper audit is a CPU replay of the archived receipts, not a new SDK execution or provider query. Additional CPU and native compiler sources are pinned in the text and [supplement](SUPPLEMENT.md). External release requires human author, data and literature review.
