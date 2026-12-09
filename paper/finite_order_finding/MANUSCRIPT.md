@@ -299,7 +299,7 @@ Let T = sum_i a_i sqrt(d_i) and B = a_0 d_0 + sum_{i>0} a_i c_i/2. Positivity gi
 
 when d_0 > 0. The lower inequality follows by Cauchy-Schwarz in the positive semidefinite form induced by rho. For d_0 = 0 use lower bound zero. The upper inequality expands T^2-F as a sum of nonnegative pair deficits and retains only terms containing 0. The upper bound remains valid if the anchor vanishes. The population-only ceiling is T^2 <= 1. This is a different lower bound from A.3, selected here to avoid dividing by an estimated small conditional population without accounting for uncertainty.
 
-Use n independent shots in one population setting and n in each of R-1 pair settings. For a nominal per-trial joint confidence of 1-alpha, put k=2R-1 and e=sqrt(log(2k/alpha)/(2n)). Hoeffding's inequality and the union bound give simultaneous intervals D_i=[l_i,u_i] for d_i using radius e, and C_i=[v_i,w_i] for c_i using radius 2e, clipped to [0,1] and [-1,1] respectively. Independence across different settings or population coordinates is unnecessary for the union bound; the shots within a setting must satisfy the stated concentration assumptions. Form
+Use n independent shots in one population setting and n in each of R-1 pair settings. For a nominal per-trial joint confidence of 1-alpha, put k=2R-1 and e=sqrt(log(2k/alpha)/(2n)). Hoeffding's inequality and the union bound give simultaneous intervals D_i=[l_i,u_i] for d_i using radius e, and C_i=[v_i,w_i] for c_i using radius 2e, clipped to the unit interval and [-1,1] respectively. Independence across different settings or population coordinates is unnecessary for the union bound; the shots within a setting must satisfy the stated concentration assumptions. Form
 
     T_U = min(1, sum_i a_i sqrt(u_i))
     B_L = a_0 l_0 + sum_{i>0} a_i v_i/2
@@ -307,7 +307,7 @@ Use n independent shots in one population setting and n in each of R-1 pair sett
     L = dist(0,[B_L,B_U])^2/u_0
     U = T_U^2 - 2 sum_{i>0} a_0 a_i max(0,sqrt(l_0 l_i)-w_i/2).
 
-Take L=0 when u_0=0, intersect [L,U] with [0,1], and return [0,1] if the bounds are inconsistent. On the joint input-coverage event the interval contains F, so the nominal coverage is at least 1-alpha for each trial under the acquisition model. This is not a simultaneous confidence guarantee for the entire simulation roster. The population-only comparator uses [0,T_U^2]. A statistical reference assumes an ideal global two-outcome projector onto the target state, with Rn Bernoulli shots and a two-sided Hoeffding interval at the same nominal confidence. The projector may be inaccessible or costly in practice; matched shot counts do not establish matched gate, communication, time, or hardware costs.
+Take L=0 when u_0=0, intersect [L,U] with the unit interval, and return the unit interval if the bounds are inconsistent. On the joint input-coverage event the interval contains F, so the nominal coverage is at least 1-alpha for each trial under the acquisition model. This is not a simultaneous confidence guarantee for the entire simulation roster. The population-only comparator uses [0,T_U^2]. A statistical reference assumes an ideal global two-outcome projector onto the target state, with Rn Bernoulli shots and a two-sided Hoeffding interval at the same nominal confidence. The projector may be inaccessible or costly in practice; matched shot counts do not establish matched gate, communication, time, or hardware costs.
 
 The [finite-shot diagnostic](distributed_boundary/finite_shot_audit.mjs) uses ranks 4, 8, 16; target amplitude profiles flat, ramp and concentrated (as in A.3); seven fixtures (ideal, 25% dephasing, 25% leakage, reversed populations, split phase flip, missing anchor, and full leakage); and n in {128,512,2048}. Reversed flat populations duplicate the ideal state, which is retained in the factorial roster. For each of 189 cells, 96 seeded trials were run with alpha=0.05. A certificate accepts if its lower endpoint is at least 0.9 and rejects if its upper endpoint is below 0.9. These are exploratory diagnostic decisions, not a registered confirmatory study. The ideal projector count is sampled from its binomial distribution using a mode-centered numerical CDF; population and pair outcomes use the fixed xorshift32 generator directly. All probability arithmetic here is floating point. The [receipt](distributed_boundary/finite_shot_receipt.json) preserves the full cell accounting and seed. Two same-code CPU runs produced identical receipts.
 
@@ -327,6 +327,43 @@ Reproduce from the manuscript directory:
     cmp /tmp/finite-shot-boundary.json distributed_boundary/finite_shot_receipt.json
 
 No new QPU work was performed. The original six-study hardware campaign remains unchanged.
+
+
+### A.5 Identifiability with exact anchor observables
+
+The negative finite-shot result in A.4 has two potential sources: uncertainty about the measured expectations and uncertainty about unmeasured matrix elements. This section isolates the latter by supplying exact expectation values as mathematical inputs. No new measurement outcomes are acquired.
+
+Use the notation of A.4, with target amplitudes a_i = sqrt(p_i), unconditional diagonal entries d_i, and c_i = 2 Re(rho_0i) for i > 0. Since rho is positive semidefinite, its restriction to the correlated support has a Gram representation. The real parts are also a real positive semidefinite Gram matrix: one may realify the complex Gram vectors. For d_0 > 0, choose the first coordinate along the anchor and put
+
+    x_0 = sqrt(d_0), x_i = c_i/(2 sqrt(d_0)) for i > 0
+    l_i = a_i sqrt(d_i - x_i^2)
+    b = sum_i a_i x_i
+    L_max = sum_i l_i
+    L_min = max(0, 2 max_i l_i - L_max).
+
+When d_0 = 0, positivity forces all c_i to vanish; put every x_i = 0. The quantities l_i are the lengths of the weighted Gram vectors perpendicular to the anchor (or the unrestricted vectors when the anchor vanishes). The target overlap is the squared norm of their weighted sum including its fixed parallel component. The sharp identified interval for the squared fidelity is
+
+    b^2 + L_min^2 <= F <= b^2 + L_max^2.
+
+The triangle and reverse triangle inequalities give the endpoint bounds. Both are attained: align all residual vectors for the upper endpoint; oppose the longest with the others when it dominates, or form a closed planar polygon otherwise. Equivalently the attainable length after adding one vector is the union of the triangle intervals over the previous attainable lengths. Induction yields the displayed interval, including zero lengths. Continuous rotation also attains intermediate lengths. A real Gram matrix constructed from these vectors is positive semidefinite with exactly the prescribed diagonals and anchor real coherences. It extends to a density operator by assigning any unused trace to an orthogonal leakage level if available (when the support is the full space the diagonals already sum to one). Thus the interval is sharp for arbitrary density operators compatible with these observables and the known support, without assumptions on the hidden phases or unmeasured off-diagonal entries. This does not address uncertainty in the input estimates.
+
+The [identifiability audit](distributed_boundary/identifiability_audit.mjs) reconstructs the 63 underlying A.4 fixtures (three ranks, three amplitude profiles and seven disturbances), and adds 25 flat-spectrum controls at ranks 4, 8, 16, 32 and 64 with constant real anchor correlations of 0, 1/4, 1/2, 3/4 or 1. It calculates the exact-data A.4 bounds, the sharp formula, and the stipulated truth. For each interval endpoint it independently constructs residual vectors by backward feasible triangle-length selection and forward planar vector construction. It then recomputes the measured populations, anchor coherences and target overlap from the resulting Gram vectors. All 88 truth-containment and refinement checks and all 176 endpoint constructions pass, including 2,416 diagonal checks, 2,240 anchor checks and 176 overlap comparisons. Numerical checks use a tolerance of 3e-7; the formula itself is analytical. The [receipt](distributed_boundary/identifiability_receipt.json) records all fixtures, rounded intervals and decisions. Two executions in the same CPU environment produced identical receipt bytes.
+
+| Method on the 63 underlying fixtures | Accept | Reject | Ambiguous | Mean width |
+|---|---:|---:|---:|---:|
+| A.4 exact-data bounds | 15 | 36 | 12 | 0.18499069 |
+| A.5 sharp exact-data bounds | 15 | 38 | 10 | 0.12828168 |
+
+The 0.9 threshold is retained from A.4. The sharp formula accepts 15 of the 19 high-fidelity fixtures and rejects 38 of the 44 low-fidelity fixtures. Four high-fidelity and six low-fidelity fixtures have exact identified intervals straddling the threshold. This classification uses the same stipulated finite roster, including duplicate ideal/reversed-flat fixtures; the counts are not estimates for a population of general states. The exact-data calculation shows that the absence of positive certifications in A.4 cannot be attributed solely to its selected observables: for 15 high-fidelity fixtures the exact inputs suffice even with the original A.4 analytical bounds. Conversely, improving precision alone cannot resolve the four high-fidelity ambiguous fixtures under this measurement model.
+
+A flat rank-16 split-phase control has exact fidelity zero. The A.4 exact-data interval extends from 0 to 0.875; the sharp interval collapses to zero. The flat rank-16 dephasing control has an identified interval from 0.58618164 to 0.97070313, while the stipulated truth is 0.765625. As an additional ambiguity control, a flat rank-32 state with zero anchor correlations has the same exact observed populations and anchor coherences for endpoint states with fidelities 1/1024 and 962/1024. Both sides of the 0.9 threshold are physically compatible with the observations. This counterexample concerns generic density-state identification, not a distributed quantum arithmetic implementation.
+
+The mean width improvement is an exact-input comparison, rather than a finite-shot confidence interval or a physical measurement-cost reduction. The A.4 finite-shot failure remains unchanged. No new device work, network execution or cryptographic resource estimate is involved.
+
+Reproduce from the manuscript directory:
+
+    node distributed_boundary/identifiability_audit.mjs > /tmp/identifiability.json
+    cmp /tmp/identifiability.json distributed_boundary/identifiability_receipt.json
 
 
 ## Data and code availability
