@@ -72,7 +72,7 @@ def verify_wire(raw, circuits, expected, rep):
                       "Recursive Runtime signature or PUB order")
 
 
-def mock_wire(backend, circuits, expected, rep):
+def prepared_request(backend, circuits, expected, rep):
     opts = SamplerOptions(max_execution_time=pilot.PROPOSED_CAP)
     opts.execution.init_qubits = True
     opts.execution.rep_delay = rep
@@ -92,7 +92,7 @@ def mock_wire(backend, circuits, expected, rep):
     pilot.require(transport.post.call_count == 1 and transport.post.call_args.args == ("/jobs",), "Mock transport")
     raw = transport.post.call_args.kwargs["data"].encode()
     verify_wire(raw, circuits, expected, rep)
-    return raw
+    return program, options, raw
 
 
 def analyze(counts):
@@ -157,7 +157,7 @@ def prepare_live(out):
         timing = scheduling(backend, circuits, resources, config)
         (out / "timing.json.gz").write_bytes(gzip.compress(json.dumps(timing, indent=2).encode(), mtime=0))
         result["local_schedules_verified"] = sum(r["verified_locally"] for r in timing["local_asap"])
-        raw = mock_wire(backend, circuits, fingerprints, config.default_rep_delay)
+        _, _, raw = prepared_request(backend, circuits, fingerprints, config.default_rep_delay)
         (out / "runtime-envelope.json.gz").write_bytes(gzip.compress(raw, mtime=0))
         packet = {"schema": REVISION + "-packet", "plan_sha256": digest(out / "plan.json"),
                   "physical_qpy_sha256": embedding["physical_qpy_sha256"], "runtime_envelope_sha256": pilot.sha(raw),

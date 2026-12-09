@@ -1,0 +1,93 @@
+{
+  "intent": {
+    "created_at_utc": "2026-12-09T06:51:07.348667+00:00",
+    "backend": "ibm_fez",
+    "tag": "hybrid-shor-pilot-01-uniform-448",
+    "packet_sha256": "9a3aac7fa76198c4a3b1fd3f57beb78877bdbd73461ff099c3c3cdc4660b6f56",
+    "frozen_wire_sha256": "c2b979623485212ed684ec32e2d1f83766afe7357df281a741dcaf66c0d05cde",
+    "physical_qpy_sha256": "c33848fbf48080134c221acc2cfc9db9c2bdbb133e8b7beb203fa0ebd1c6a857",
+    "pub_roster": [
+      {
+        "id": "a7",
+        "shots": 448
+      },
+      {
+        "id": "b6_0",
+        "shots": 448
+      },
+      {
+        "id": "a4",
+        "shots": 448
+      },
+      {
+        "id": "b5_3",
+        "shots": 448
+      },
+      {
+        "id": "p4_1",
+        "shots": 448
+      },
+      {
+        "id": "b7_3",
+        "shots": 448
+      },
+      {
+        "id": "p5_2",
+        "shots": 448
+      },
+      {
+        "id": "a6",
+        "shots": 448
+      },
+      {
+        "id": "b4_0",
+        "shots": 448
+      },
+      {
+        "id": "b7_0",
+        "shots": 448
+      },
+      {
+        "id": "p5_1",
+        "shots": 448
+      },
+      {
+        "id": "b6_3",
+        "shots": 448
+      },
+      {
+        "id": "a5",
+        "shots": 448
+      },
+      {
+        "id": "b4_3",
+        "shots": 448
+      },
+      {
+        "id": "p4_2",
+        "shots": 448
+      },
+      {
+        "id": "b5_0",
+        "shots": 448
+      }
+    ],
+    "total_shots": 7168,
+    "requested_runtime_limit_seconds": 8,
+    "balance_before_seconds": 9,
+    "device_status": "active",
+    "calibration_timestamp": "2026-12-09T14:29:05+08:00",
+    "authorization": {
+      "more_than_two_chunks_accepted": true,
+      "billed_charge_over_eight_seconds_accepted": true,
+      "one_second_reserve_may_be_used": true,
+      "maximum_jobs": 1
+    }
+  },
+  "transport": {
+    "posts": 0,
+    "status_code": null
+  },
+  "reason": "Executor added its default outer WARNING log level. The guarded POST never reached IBM.",
+  "resolution": "RuntimeOptions omits the logging field and the mocked request is byte-identical."
+}
