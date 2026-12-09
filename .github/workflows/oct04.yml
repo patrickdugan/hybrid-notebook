@@ -1,0 +1,55 @@
+name: OCT-04 instrument tomography
+on:
+  push:
+    paths:
+      - 'research/oct04_instrument_tomography/**'
+      - '.github/workflows/oct04.yml'
+  pull_request:
+    paths:
+      - 'research/oct04_instrument_tomography/**'
+      - '.github/workflows/oct04.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: research/oct04_instrument_tomography
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay full process and readout calibration
+        run: |
+          mkdir -p actual
+          node oct04.mjs actual > actual/receipt.json
+          node audit.mjs actual > actual/audit_receipt.json
+          node rational_audit.mjs actual > actual/rational_audit_receipt.json
+      - name: Compare exact counts, physicality and directed interval receipts
+        run: |
+          node --input-type=module <<'EOF'
+          import {readFileSync} from 'node:fs';
+          const read=p=>JSON.parse(readFileSync(p,'utf8'));
+          const exact=new Set(['counts','pairs','allocations','shots','setting','root','g','input','sign','measure','params']);
+          function compare(a,b,k,strict=false){
+            if(typeof a==='number'){
+              if(typeof b!=='number'||!Number.isFinite(b)||(strict?a!==b:Math.abs(a-b)>1e-10*Math.max(1,Math.abs(a))))throw Error(k);
+            }else if(a!==null&&typeof a==='object'){
+              if(b===null||typeof b!=='object'||Object.keys(a).join()!==Object.keys(b).join())throw Error(k);
+              for(const key of Object.keys(a))compare(a[key],b[key],k+'.'+key,strict||exact.has(key));
+            }else if(a!==b)throw Error(k);
+          }
+          const files=['receipt.json','calibration.json','audit_receipt.json','rational_audit_receipt.json',...read('receipt.json').summary.map(s=>'paired_counts_'+s.scenario+'.json')];
+          for(const n of files)compare(read(n),read('actual/'+n),n);
+          const r=read('actual/audit_receipt.json');
+          if(r.total_synthetic_shots!==202113024||r.strict_cp_fits!==21||r.tni_fits!==21||r.precision_passes!==0||r.sampling_coverage!==12||r.zero_exclusions!==0)throw Error('registered gate');
+          EOF
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oct04-cpu-receipts
+          path: research/oct04_instrument_tomography/actual/
