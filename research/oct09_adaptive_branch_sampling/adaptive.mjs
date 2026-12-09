@@ -111,7 +111,7 @@ export function allocate(m,budget,reg){
     if(!small.length)break;
     for(const i of small){active.splice(active.indexOf(i),1);rem-=MIN;mass-=weights[i];}
   }
-  if(!active.length){ck(rem>=0,"floor");for(let i=0;i<rem;i++)out[i%n]++;return out;}
+  if(!active.length){ck(rem>=0,"floor");const u=Math.floor(rem/n);for(let i=0;i<n;i++)out[i]+=u+(i<rem%n?1:0);return out;}
   const v=active.map(i=>({i,x:rem*weights[i]/mass}));for(const p of v)out[p.i]=Math.floor(p.x);
   let left=budget-sum(out);v.sort((a,b)=>(b.x%1)-(a.x%1)||a.i-b.i);
   ck(left>=0&&left<=v.length,"rounding");for(let i=0;i<left;i++)out[v[i].i]++;
