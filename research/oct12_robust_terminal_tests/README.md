@@ -22,3 +22,6 @@ Fresh longer-memory diagnostics use a prefix-only event selected by the oracle a
 
 ## Next
 Calibrate the fixed prefix-payoff functional B with a directed polynomial enclosure or an independently valid likelihood/moment projection from the 11-PTM calibration. Optimize upstream diagnostic power (longer-memory prefix-only event failed). Include guard and diagnostic costs within cap; no Fez until both precision and power plus nuisance coverage pass.
+
+## Reproduction
+The experiment source has now been reconstructed from the successful isolate run and committed with the summary. Run `node replay.mjs actual.json` followed by `node audit.mjs actual.json` in this directory. The replay produces full probability arrays and all fresh counts; hosted workflow checks the summary and independent count/score invariants. Exact source parity and hosted completion remain to be verified. The summary is the previously observed CPU run output; no claim of an independently completed replay until CI succeeds.
