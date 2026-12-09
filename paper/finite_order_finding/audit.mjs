@@ -148,3 +148,9 @@ const boundaryReplay=execFileSync(process.execPath,[fileURLToPath(new URL("distr
 ck(boundaryReplay===boundaryReceipt,"distributed boundary exact replay");
 const boundary=JSON.parse(boundaryReceipt);
 ck(boundary.cases===18&&boundary.outcome_checks===229320&&boundary.reduced_matrix_entry_checks===32760&&boundary.normalization_checks===252,"distributed boundary accounting");
+
+const nonuniformReceipt=readFileSync(new URL("distributed_boundary/nonuniform_receipt.json",here),"utf8");
+const nonuniformReplay=execFileSync(process.execPath,[fileURLToPath(new URL("distributed_boundary/nonuniform_audit.mjs",here))],{encoding:"utf8"});
+ck(nonuniformReplay===nonuniformReceipt,"nonuniform boundary exact replay");
+const nu=JSON.parse(nonuniformReceipt);
+ck(nu.cases===162&&nu.coherence_entry_checks===147420&&nu.diagonal_checks===3402&&nu.hermiticity_checks===147420&&nu.fidelity_checks===162&&nu.certificate_checks===324&&nu.model_checks===77&&nu.first_pair_false_passes===45&&nu.star_zero_false_passes===0,"nonuniform boundary accounting");
