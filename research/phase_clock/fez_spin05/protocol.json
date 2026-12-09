@@ -1,0 +1,122 @@
+{
+  "schema": "fez-spin05-v1",
+  "scope": "Standalone noncryptographic public spin phase-estimation fixture. Fixed period-five product unitary; no integer factorization, discrete logarithms, external keys, ciphertexts, or oracle inputs.",
+  "source": {
+    "commit": "42047ad7ff394efc9459ddc9dc0c2a83b4dd32ef",
+    "propertiesPath": "research/feedback_diagnostics/fez_copy01/artifacts/live/backend-properties.json.gz",
+    "propertiesBlob": "d51d942e51d3a2f78b986dd0c8297dc801ef9f2c"
+  },
+  "qiskit": "2.6.2",
+  "numpy": "2.3.5",
+  "runtimeForReview": "0.52.0",
+  "workQubits": 16,
+  "phaseBits": 4,
+  "period": 5,
+  "weights": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2
+  ],
+  "initialWorkSites": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "controls": {
+    "hybrid": [
+      0
+    ],
+    "coherent": [
+      0,
+      17,
+      18,
+      19
+    ]
+  },
+  "widths": {
+    "hybrid": 17,
+    "coherent": 20
+  },
+  "topology": "Nested paths: hybrid occupies the first 17 sites of a common 20-site path.",
+  "seed": 431220,
+  "optimizationLevel": 2,
+  "basis": [
+    "rz",
+    "sx",
+    "x",
+    "cz"
+  ],
+  "peakBins": [
+    0,
+    3,
+    6,
+    10,
+    13
+  ],
+  "expectedIdealPeakMass": 0.7946699371460684,
+  "uniformPeakMass": 0.3125,
+  "shotsPerPub": 1536,
+  "roster": [
+    "hybrid_copy_zero",
+    "coherent_read_zero",
+    "hybrid_a",
+    "coherent_a",
+    "coherent_b",
+    "hybrid_b",
+    "coherent_read_one",
+    "hybrid_copy_one"
+  ],
+  "totalShots": 12288,
+  "shotsPerArm": 3072,
+  "statistics": {
+    "alpha": 0.05,
+    "familySize": 3,
+    "estimands": [
+      "hybrid-minus-uniform",
+      "coherent-minus-uniform",
+      "hybrid-minus-coherent"
+    ],
+    "controls": "Report exact rates for all four controls, as descriptive evidence; no practical-effect threshold. Interpret intervals conditional on independent shots and device quality. No selection or exclusion of outcomes."
+  },
+  "hardware": {
+    "backend": "ibm_fez",
+    "lastRecordedBalanceSeconds": 15,
+    "requestedCapSeconds": 15,
+    "proposedReserveSeconds": 0,
+    "maximumJobs": 1,
+    "requiredLiveBalanceSeconds": 15,
+    "historicalFloorSecondsPerShot": 0.00035,
+    "nominalChunkSeconds": 2,
+    "contingencySeconds": 0.5,
+    "providerConservativeBoundEstablished": false,
+    "liveAdmission": false
+  },
+  "hardwareReady": false,
+  "qpuSeconds": 0
+}
