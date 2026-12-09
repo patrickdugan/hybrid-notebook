@@ -154,3 +154,9 @@ const nonuniformReplay=execFileSync(process.execPath,[fileURLToPath(new URL("dis
 ck(nonuniformReplay===nonuniformReceipt,"nonuniform boundary exact replay");
 const nu=JSON.parse(nonuniformReceipt);
 ck(nu.cases===162&&nu.coherence_entry_checks===147420&&nu.diagonal_checks===3402&&nu.hermiticity_checks===147420&&nu.fidelity_checks===162&&nu.certificate_checks===324&&nu.model_checks===77&&nu.first_pair_false_passes===45&&nu.star_zero_false_passes===0,"nonuniform boundary accounting");
+
+const leakageReceipt=readFileSync(new URL("distributed_boundary/leakage_receipt.json",here),"utf8");
+const leakageReplay=execFileSync(process.execPath,[fileURLToPath(new URL("distributed_boundary/leakage_audit.mjs",here))],{encoding:"utf8"});
+ck(leakageReplay===leakageReceipt,"leakage boundary exact replay");
+const lc=JSON.parse(leakageReceipt).counts;
+ck(lc.cases===1440&&lc.projection_entry_checks===466920&&lc.trace_checks===1440&&lc.fidelity_equalities===1440&&lc.ceiling_checks===1440&&lc.interval_checks===1440&&lc.naive_applicable===648&&lc.naive_false_lower===283&&lc.naive_false_upper===8&&lc.naive_zero_loss_false_pass===92&&lc.zero_survival_cases===360&&lc.missing_label_cases===576&&lc.corrected_violations===0,"leakage boundary accounting");
