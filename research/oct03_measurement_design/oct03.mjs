@@ -292,4 +292,4 @@ function oct03(){
     scope:"Synthetic CP qutrit instrument models. Independent calibration and frozen shot counts. Pair-variance Hoeffding and Bernstein intervals assume independent draws; numeric polynomial radius is not directed-rounded. No hardware or universal instrument exclusion."},calibration:calRows,raw};
 }
 
-const r=oct03();if(process.argv[2]){mkdirSync(process.argv[2],{recursive:true});writeFileSync(process.argv[2]+"/calibration.json",JSON.stringify(r.calibration,null,2)+"\n");writeFileSync(process.argv[2]+"/paired_counts.json",JSON.stringify(r.raw)+"\n");}console.log(JSON.stringify(r.report,null,2));
+const r=oct03();if(process.argv[2]){mkdirSync(process.argv[2],{recursive:true});writeFileSync(process.argv[2]+"/calibration.json",JSON.stringify(r.calibration,null,2)+"\n");for(const sc of r.report.summary)writeFileSync(process.argv[2]+"/paired_counts_"+sc.scenario+".json",JSON.stringify(r.raw.filter(x=>x.scenario===sc.scenario))+"\n");}console.log(JSON.stringify(r.report,null,2));
