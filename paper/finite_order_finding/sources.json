@@ -1,7 +1,7 @@
 {
-  "version": "0.1",
+  "version": "0.4",
   "source_commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
-  "scope": "Selected finite public toy and generic spectator studies, CPU-only manuscript",
+  "scope": "Selected finite public toy and generic spectator studies, including the uniform-448 exploratory parity-sector hardware pilot. Original source_commit covers the first five studies.",
   "inputs": {
     "shorCounts": {
       "path": "research/shor_toy_efficiency/shor01/results/counts.json",
@@ -102,6 +102,34 @@
       "path": "research/shor_toy_efficiency/ramsey_response_models/receipt.json",
       "git_blob": "6ea00b7dc7134cadfa352402b07ae786c11bf6a9",
       "uri": "https://github.com/patrickdugan/hybrid-notebook/blob/e208b65c4d676e5836b2d84ebba7a02b23ccf989/research/shor_toy_efficiency/ramsey_response_models/receipt.json"
+    },
+    "pilotCounts": {
+      "path": "paper/finite_order_finding/pilot_uniform_448/uniform_448_execution/counts.json",
+      "git_blob": "904360f3d061ff10d9ee33ec1cc337c4df9367eb",
+      "uri": "https://github.com/patrickdugan/hybrid-notebook/blob/ebd39732b7a7f5dca4d64fd760919ba80f154dc3/paper/finite_order_finding/application_benchmarks/nine_second_pilot/uniform_448_execution/counts.json"
+    },
+    "pilotAnalysis": {
+      "path": "paper/finite_order_finding/pilot_uniform_448/uniform_448_execution/analysis.json",
+      "git_blob": "473171d1465dac0a5f2c24c706f8d32d800dce48",
+      "uri": "https://github.com/patrickdugan/hybrid-notebook/blob/ebd39732b7a7f5dca4d64fd760919ba80f154dc3/paper/finite_order_finding/application_benchmarks/nine_second_pilot/uniform_448_execution/analysis.json"
+    },
+    "pilotExecution": {
+      "path": "paper/finite_order_finding/pilot_uniform_448/uniform_448_execution/execution.json",
+      "git_blob": "28163a5c65fbdf9aacc9d2dd98917cc29b173af3",
+      "uri": "https://github.com/patrickdugan/hybrid-notebook/blob/ebd39732b7a7f5dca4d64fd760919ba80f154dc3/paper/finite_order_finding/application_benchmarks/nine_second_pilot/uniform_448_execution/execution.json"
+    },
+    "pilotPacket": {
+      "path": "paper/finite_order_finding/pilot_uniform_448/uniform_448_receipts/packet.json",
+      "git_blob": "3f9562477e9ea342f4a5e75cc632a81c4a530e12",
+      "uri": "https://github.com/patrickdugan/hybrid-notebook/blob/ebd39732b7a7f5dca4d64fd760919ba80f154dc3/paper/finite_order_finding/application_benchmarks/nine_second_pilot/uniform_448_receipts/packet.json"
+    },
+    "pilotResources": {
+      "path": "paper/finite_order_finding/pilot_uniform_448/uniform_448_execution/submission-resources.json",
+      "git_blob": "1f051f58c993ad83f78a956613299e5de4a48fac",
+      "uri": "https://github.com/patrickdugan/hybrid-notebook/blob/ebd39732b7a7f5dca4d64fd760919ba80f154dc3/paper/finite_order_finding/application_benchmarks/nine_second_pilot/uniform_448_execution/submission-resources.json"
     }
+  },
+  "additional_source_commits": {
+    "uniform_448": "ebd39732b7a7f5dca4d64fd760919ba80f154dc3"
   }
 }
