@@ -1,0 +1,89 @@
+{
+  "checked_at_utc": "2026-12-09T01:55:30.108143+00:00",
+  "job_id": "dccb9h7tgevs73f0gpp0",
+  "backend": "ibm_fez",
+  "status": "DONE",
+  "job_metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.0,qiskit-2.6.2*,qiskit_aer-0.18.2",
+    "timestamps": {
+      "created": "2026-12-09T01:54:13.044741Z",
+      "finished": "2026-12-09T01:54:34.209613Z",
+      "running": "2026-12-09T01:54:14.387744Z"
+    },
+    "usage": {
+      "qpu_charge_time_seconds": 12,
+      "value": 0.191794,
+      "unit": "resource_units",
+      "status": "complete",
+      "details": [
+        {
+          "value": 0.191794,
+          "unit": "resource_units",
+          "metric": {
+            "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+            "value": 12
+          }
+        }
+      ]
+    },
+    "circuits_execution_time_ns": 9747409664
+  },
+  "actual_billed_qpu_seconds": 12,
+  "remaining_account_seconds": 29,
+  "physical_sites": [
+    3,
+    4,
+    16,
+    2,
+    5,
+    23,
+    1,
+    6,
+    22,
+    0,
+    7
+  ],
+  "physical_qpy_sha256": "6b92703f768124c943e5d8bed8f575044e3ec7a2fbf3b703c466d14e43a435da",
+  "pub_order": [
+    "control_copy_one",
+    "control_7_one",
+    "control_11_one",
+    "toy6_retained4",
+    "toy6_coherent11",
+    "toy6_sequential7",
+    "toy6_reset4",
+    "toy5_coherent11",
+    "toy5_sequential7",
+    "toy5_reset4",
+    "toy5_retained4",
+    "toy4_sequential7",
+    "toy4_reset4",
+    "toy4_retained4",
+    "toy4_coherent11",
+    "toy3_reset4",
+    "toy3_retained4",
+    "toy3_coherent11",
+    "toy3_sequential7",
+    "toy2_retained4",
+    "toy2_coherent11",
+    "toy2_sequential7",
+    "toy2_reset4",
+    "toy1_coherent11",
+    "toy1_sequential7",
+    "toy1_reset4",
+    "toy1_retained4",
+    "control_11_zero",
+    "control_7_zero",
+    "control_copy_zero"
+  ],
+  "shots_per_pub": 1024,
+  "total_shots": 30720,
+  "compact_qpy_sha256": "4596257a9beebeef7b309128136c1b7955a1d2c129fa511bb50c216ddc67916c",
+  "one_guarded_submission": true,
+  "provider_fingerprints_verified": true,
+  "provider_parameters_equal_submitted": true,
+  "counts_verified": true,
+  "counts_sha256": "4494ad14234f4b5d10ef8e0619304517eb0450c08f7b524e5269370b2cd4655d",
+  "pubs_with_scheduler_timing": 30
+}
