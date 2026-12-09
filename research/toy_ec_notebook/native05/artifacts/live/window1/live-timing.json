@@ -1,0 +1,4807 @@
+{
+  "repDelaySeconds": 0.00025,
+  "floorSecondsPerShot": 0.00035,
+  "nominalChunkOverheadSeconds": 2,
+  "additionalModelContingencySeconds": 0.5,
+  "rows": [
+    {
+      "name": "control_copy_zero",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 0,
+        "depth": 30,
+        "counts": {
+          "reset": 8,
+          "measure": 8,
+          "if_else": 7,
+          "x": 7
+        }
+      },
+      "nativeCounts": {
+        "reset": 8,
+        "measure": 8,
+        "if_else": 7,
+        "x": 7
+      },
+      "czLinks": [],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 4,
+          "bit": 1
+        },
+        {
+          "qubit": 16,
+          "bit": 2
+        },
+        {
+          "qubit": 2,
+          "bit": 3
+        },
+        {
+          "qubit": 3,
+          "bit": 5
+        },
+        {
+          "qubit": 4,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 2,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.3471999999999999e-05,
+        "measure": 1.3279999999999998e-05,
+        "x": 1.68e-07
+      },
+      "serialAllBranchesSeconds": 2.6919999999999996e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "control_7_zero",
+      "activeSites": [
+        1,
+        3,
+        5,
+        23
+      ],
+      "compactMetrics": {
+        "width": 7,
+        "activeSites": 4,
+        "cz": 0,
+        "depth": 12,
+        "counts": {
+          "measure": 8,
+          "reset": 4
+        }
+      },
+      "nativeCounts": {
+        "measure": 8,
+        "reset": 4
+      },
+      "czLinks": [],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 5,
+          "bit": 1
+        },
+        {
+          "qubit": 23,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 3,
+          "bit": 5
+        },
+        {
+          "qubit": 5,
+          "bit": 6
+        },
+        {
+          "qubit": 23,
+          "bit": 7
+        },
+        {
+          "qubit": 1,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "measure": 1.3279999999999998e-05,
+        "reset": 6.736e-06
+      },
+      "serialAllBranchesSeconds": 2.0016e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "control_11_zero",
+      "activeSites": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        22,
+        23
+      ],
+      "compactMetrics": {
+        "width": 11,
+        "activeSites": 8,
+        "cz": 0,
+        "depth": 8,
+        "counts": {
+          "measure": 8
+        }
+      },
+      "nativeCounts": {
+        "measure": 8
+      },
+      "czLinks": [],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 5,
+          "bit": 1
+        },
+        {
+          "qubit": 23,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 6,
+          "bit": 5
+        },
+        {
+          "qubit": 22,
+          "bit": 6
+        },
+        {
+          "qubit": 0,
+          "bit": 7
+        },
+        {
+          "qubit": 7,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 1.3279999999999998e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy1_retained4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 483,
+        "depth": 1859,
+        "counts": {
+          "reset": 8,
+          "rz": 776,
+          "sx": 1020,
+          "cz": 483,
+          "x": 47,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 8,
+        "rz": 776,
+        "sx": 1020,
+        "cz": 483,
+        "x": 47,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 84
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 76
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 69
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 59
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 99
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 96
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 2,
+          "bit": 6
+        },
+        {
+          "qubit": 3,
+          "bit": 7
+        },
+        {
+          "qubit": 16,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.3471999999999999e-05,
+        "rz": 0.0,
+        "sx": 2.4479999999999447e-05,
+        "cz": 3.2844000000000006e-05,
+        "x": 1.1279999999999992e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.520399999999945e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy1_reset4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 483,
+        "depth": 1857,
+        "counts": {
+          "reset": 11,
+          "rz": 771,
+          "sx": 1017,
+          "cz": 483,
+          "x": 49,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 11,
+        "rz": 771,
+        "sx": 1017,
+        "cz": 483,
+        "x": 49,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 84
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 76
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 69
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 59
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 99
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 96
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 2,
+          "bit": 6
+        },
+        {
+          "qubit": 3,
+          "bit": 7
+        },
+        {
+          "qubit": 16,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.8523999999999997e-05,
+        "rz": 0.0,
+        "sx": 2.4407999999999452e-05,
+        "cz": 3.2844000000000006e-05,
+        "x": 1.175999999999999e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 9.023199999999946e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy1_sequential7",
+      "activeSites": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        16,
+        23
+      ],
+      "compactMetrics": {
+        "width": 7,
+        "activeSites": 7,
+        "cz": 648,
+        "depth": 2042,
+        "counts": {
+          "rz": 884,
+          "sx": 1342,
+          "cz": 648,
+          "x": 26,
+          "measure": 8,
+          "reset": 4
+        }
+      },
+      "nativeCounts": {
+        "rz": 884,
+        "sx": 1342,
+        "cz": 648,
+        "x": 26,
+        "measure": 8,
+        "reset": 4
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 16
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 28
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 82
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 112
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 49
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 95
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 101
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 25
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 20
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 92
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 14
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 14
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 16,
+          "bit": 0
+        },
+        {
+          "qubit": 4,
+          "bit": 1
+        },
+        {
+          "qubit": 4,
+          "bit": 2
+        },
+        {
+          "qubit": 3,
+          "bit": 3
+        },
+        {
+          "qubit": 23,
+          "bit": 5
+        },
+        {
+          "qubit": 5,
+          "bit": 6
+        },
+        {
+          "qubit": 3,
+          "bit": 7
+        },
+        {
+          "qubit": 4,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 3.220799999999894e-05,
+        "cz": 4.406400000000001e-05,
+        "x": 6.24e-07,
+        "measure": 1.3279999999999998e-05,
+        "reset": 6.736e-06
+      },
+      "serialAllBranchesSeconds": 9.691199999999894e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy1_coherent11",
+      "activeSites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        16,
+        22,
+        23
+      ],
+      "compactMetrics": {
+        "width": 11,
+        "activeSites": 11,
+        "cz": 696,
+        "depth": 2390,
+        "counts": {
+          "rz": 1554,
+          "sx": 1890,
+          "cz": 696,
+          "x": 35,
+          "measure": 8
+        }
+      },
+      "nativeCounts": {
+        "rz": 1554,
+        "sx": 1890,
+        "cz": 696,
+        "x": 35,
+        "measure": 8
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            0
+          ],
+          "count": 3
+        },
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 2
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 61
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 92
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 49
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 104
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 39
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 54
+        },
+        {
+          "qargs": [
+            5,
+            6
+          ],
+          "count": 21
+        },
+        {
+          "qargs": [
+            6,
+            5
+          ],
+          "count": 29
+        },
+        {
+          "qargs": [
+            6,
+            7
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 69
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 57
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 19
+        },
+        {
+          "qargs": [
+            23,
+            22
+          ],
+          "count": 3
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 23,
+          "bit": 0
+        },
+        {
+          "qubit": 0,
+          "bit": 1
+        },
+        {
+          "qubit": 22,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 7,
+          "bit": 6
+        },
+        {
+          "qubit": 5,
+          "bit": 7
+        },
+        {
+          "qubit": 6,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 4.535999999999807e-05,
+        "cz": 4.732800000000001e-05,
+        "x": 8.4e-07,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 0.00010680799999999807,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy2_reset4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 483,
+        "depth": 1868,
+        "counts": {
+          "reset": 11,
+          "rz": 788,
+          "sx": 1030,
+          "cz": 483,
+          "x": 50,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 11,
+        "rz": 788,
+        "sx": 1030,
+        "cz": 483,
+        "x": 50,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 81
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 79
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 64
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 65
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 102
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 92
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 2,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 3,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.8523999999999997e-05,
+        "rz": 0.0,
+        "sx": 2.471999999999943e-05,
+        "cz": 3.2844000000000006e-05,
+        "x": 1.1999999999999989e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 9.056799999999944e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy2_sequential7",
+      "activeSites": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        16,
+        23
+      ],
+      "compactMetrics": {
+        "width": 7,
+        "activeSites": 7,
+        "cz": 656,
+        "depth": 2037,
+        "counts": {
+          "rz": 864,
+          "sx": 1354,
+          "cz": 656,
+          "x": 28,
+          "measure": 8,
+          "reset": 4
+        }
+      },
+      "nativeCounts": {
+        "rz": 864,
+        "sx": 1354,
+        "cz": 656,
+        "x": 28,
+        "measure": 8,
+        "reset": 4
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 21
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 24
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 99
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 73
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 105
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 73
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 90
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 40
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 25
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 84
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 22
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 1,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 2,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 23,
+          "bit": 6
+        },
+        {
+          "qubit": 3,
+          "bit": 7
+        },
+        {
+          "qubit": 16,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 3.249599999999892e-05,
+        "cz": 4.460800000000001e-05,
+        "x": 6.72e-07,
+        "measure": 1.3279999999999998e-05,
+        "reset": 6.736e-06
+      },
+      "serialAllBranchesSeconds": 9.779199999999893e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy2_coherent11",
+      "activeSites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        16,
+        22,
+        23
+      ],
+      "compactMetrics": {
+        "width": 11,
+        "activeSites": 11,
+        "cz": 696,
+        "depth": 2390,
+        "counts": {
+          "rz": 1548,
+          "sx": 1887,
+          "cz": 696,
+          "x": 33,
+          "measure": 8
+        }
+      },
+      "nativeCounts": {
+        "rz": 1548,
+        "sx": 1887,
+        "cz": 696,
+        "x": 33,
+        "measure": 8
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            0
+          ],
+          "count": 3
+        },
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 2
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 61
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 92
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 49
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 104
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 39
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 54
+        },
+        {
+          "qargs": [
+            5,
+            6
+          ],
+          "count": 21
+        },
+        {
+          "qargs": [
+            6,
+            5
+          ],
+          "count": 29
+        },
+        {
+          "qargs": [
+            6,
+            7
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 69
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 57
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 19
+        },
+        {
+          "qargs": [
+            23,
+            22
+          ],
+          "count": 3
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 23,
+          "bit": 0
+        },
+        {
+          "qubit": 0,
+          "bit": 1
+        },
+        {
+          "qubit": 22,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 7,
+          "bit": 6
+        },
+        {
+          "qubit": 5,
+          "bit": 7
+        },
+        {
+          "qubit": 6,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 4.528799999999807e-05,
+        "cz": 4.732800000000001e-05,
+        "x": 7.92e-07,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 0.00010668799999999808,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy2_retained4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 483,
+        "depth": 1864,
+        "counts": {
+          "reset": 8,
+          "rz": 788,
+          "sx": 1031,
+          "cz": 483,
+          "x": 46,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 8,
+        "rz": 788,
+        "sx": 1031,
+        "cz": 483,
+        "x": 46,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 81
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 79
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 64
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 65
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 102
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 92
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 2,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 3,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.3471999999999999e-05,
+        "rz": 0.0,
+        "sx": 2.474399999999943e-05,
+        "cz": 3.2844000000000006e-05,
+        "x": 1.1039999999999993e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.544399999999943e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy3_sequential7",
+      "activeSites": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        16,
+        23
+      ],
+      "compactMetrics": {
+        "width": 7,
+        "activeSites": 7,
+        "cz": 623,
+        "depth": 1955,
+        "counts": {
+          "rz": 842,
+          "sx": 1302,
+          "cz": 623,
+          "x": 19,
+          "measure": 8,
+          "reset": 4
+        }
+      },
+      "nativeCounts": {
+        "rz": 842,
+        "sx": 1302,
+        "cz": 623,
+        "x": 19,
+        "measure": 8,
+        "reset": 4
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 14
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 26
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 85
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 81
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 93
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 73
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 97
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 30
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 26
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 79
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 19
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 16,
+          "bit": 2
+        },
+        {
+          "qubit": 3,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 23,
+          "bit": 6
+        },
+        {
+          "qubit": 3,
+          "bit": 7
+        },
+        {
+          "qubit": 16,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 3.1247999999999e-05,
+        "cz": 4.236400000000001e-05,
+        "x": 4.56e-07,
+        "measure": 1.3279999999999998e-05,
+        "reset": 6.736e-06
+      },
+      "serialAllBranchesSeconds": 9.408399999999901e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy3_coherent11",
+      "activeSites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        16,
+        22,
+        23
+      ],
+      "compactMetrics": {
+        "width": 11,
+        "activeSites": 11,
+        "cz": 696,
+        "depth": 2389,
+        "counts": {
+          "rz": 1548,
+          "sx": 1885,
+          "cz": 696,
+          "x": 38,
+          "measure": 8
+        }
+      },
+      "nativeCounts": {
+        "rz": 1548,
+        "sx": 1885,
+        "cz": 696,
+        "x": 38,
+        "measure": 8
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            0
+          ],
+          "count": 3
+        },
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 2
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 61
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 92
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 49
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 104
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 39
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 54
+        },
+        {
+          "qargs": [
+            5,
+            6
+          ],
+          "count": 21
+        },
+        {
+          "qargs": [
+            6,
+            5
+          ],
+          "count": 29
+        },
+        {
+          "qargs": [
+            6,
+            7
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 69
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 57
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 19
+        },
+        {
+          "qargs": [
+            23,
+            22
+          ],
+          "count": 3
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 23,
+          "bit": 0
+        },
+        {
+          "qubit": 0,
+          "bit": 1
+        },
+        {
+          "qubit": 22,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 7,
+          "bit": 6
+        },
+        {
+          "qubit": 5,
+          "bit": 7
+        },
+        {
+          "qubit": 6,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 4.5239999999998076e-05,
+        "cz": 4.732800000000001e-05,
+        "x": 9.12e-07,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 0.00010675999999999809,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy3_retained4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 465,
+        "depth": 1813,
+        "counts": {
+          "reset": 8,
+          "rz": 770,
+          "sx": 990,
+          "cz": 465,
+          "x": 54,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 8,
+        "rz": 770,
+        "sx": 990,
+        "cz": 465,
+        "x": 54,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 83
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 71
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 42
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 88
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 107
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 16,
+          "bit": 5
+        },
+        {
+          "qubit": 4,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 3,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.3471999999999999e-05,
+        "rz": 0.0,
+        "sx": 2.3759999999999495e-05,
+        "cz": 3.1620000000000006e-05,
+        "x": 1.2959999999999985e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.34279999999995e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy3_reset4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 465,
+        "depth": 1813,
+        "counts": {
+          "reset": 11,
+          "rz": 768,
+          "sx": 986,
+          "cz": 465,
+          "x": 59,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 11,
+        "rz": 768,
+        "sx": 986,
+        "cz": 465,
+        "x": 59,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 83
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 71
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 42
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 88
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 107
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 16,
+          "bit": 5
+        },
+        {
+          "qubit": 4,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 3,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.8523999999999997e-05,
+        "rz": 0.0,
+        "sx": 2.36639999999995e-05,
+        "cz": 3.1620000000000006e-05,
+        "x": 1.415999999999998e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.85039999999995e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy4_coherent11",
+      "activeSites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        16,
+        22,
+        23
+      ],
+      "compactMetrics": {
+        "width": 11,
+        "activeSites": 11,
+        "cz": 696,
+        "depth": 2390,
+        "counts": {
+          "rz": 1550,
+          "sx": 1888,
+          "cz": 696,
+          "x": 37,
+          "measure": 8
+        }
+      },
+      "nativeCounts": {
+        "rz": 1550,
+        "sx": 1888,
+        "cz": 696,
+        "x": 37,
+        "measure": 8
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            0
+          ],
+          "count": 3
+        },
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 2
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 61
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 92
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 49
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 104
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 39
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 54
+        },
+        {
+          "qargs": [
+            5,
+            6
+          ],
+          "count": 21
+        },
+        {
+          "qargs": [
+            6,
+            5
+          ],
+          "count": 29
+        },
+        {
+          "qargs": [
+            6,
+            7
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 69
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 57
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 19
+        },
+        {
+          "qargs": [
+            23,
+            22
+          ],
+          "count": 3
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 23,
+          "bit": 0
+        },
+        {
+          "qubit": 0,
+          "bit": 1
+        },
+        {
+          "qubit": 22,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 7,
+          "bit": 6
+        },
+        {
+          "qubit": 5,
+          "bit": 7
+        },
+        {
+          "qubit": 6,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 4.531199999999807e-05,
+        "cz": 4.732800000000001e-05,
+        "x": 8.88e-07,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 0.00010680799999999809,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy4_retained4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 477,
+        "depth": 1820,
+        "counts": {
+          "reset": 8,
+          "rz": 764,
+          "sx": 1012,
+          "cz": 477,
+          "x": 41,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 8,
+        "rz": 764,
+        "sx": 1012,
+        "cz": 477,
+        "x": 41,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 87
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 71
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 62
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 87
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 96
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 2,
+          "bit": 5
+        },
+        {
+          "qubit": 3,
+          "bit": 6
+        },
+        {
+          "qubit": 4,
+          "bit": 7
+        },
+        {
+          "qubit": 2,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.3471999999999999e-05,
+        "rz": 0.0,
+        "sx": 2.428799999999946e-05,
+        "cz": 3.2436000000000006e-05,
+        "x": 9.839999999999998e-07,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.445999999999946e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy4_reset4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 477,
+        "depth": 1826,
+        "counts": {
+          "reset": 11,
+          "rz": 764,
+          "sx": 1012,
+          "cz": 477,
+          "x": 45,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 11,
+        "rz": 764,
+        "sx": 1012,
+        "cz": 477,
+        "x": 45,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 87
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 71
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 62
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 87
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 96
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 2,
+          "bit": 5
+        },
+        {
+          "qubit": 3,
+          "bit": 6
+        },
+        {
+          "qubit": 4,
+          "bit": 7
+        },
+        {
+          "qubit": 2,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.8523999999999997e-05,
+        "rz": 0.0,
+        "sx": 2.428799999999946e-05,
+        "cz": 3.2436000000000006e-05,
+        "x": 1.0799999999999994e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.960799999999946e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy4_sequential7",
+      "activeSites": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        16,
+        23
+      ],
+      "compactMetrics": {
+        "width": 7,
+        "activeSites": 7,
+        "cz": 650,
+        "depth": 1974,
+        "counts": {
+          "rz": 862,
+          "sx": 1339,
+          "cz": 650,
+          "x": 26,
+          "measure": 8,
+          "reset": 4
+        }
+      },
+      "nativeCounts": {
+        "rz": 862,
+        "sx": 1339,
+        "cz": 650,
+        "x": 26,
+        "measure": 8,
+        "reset": 4
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 20
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 24
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 80
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 117
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 59
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 99
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 87
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 20
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 20
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 93
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 25
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 6
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 4,
+          "bit": 1
+        },
+        {
+          "qubit": 5,
+          "bit": 2
+        },
+        {
+          "qubit": 4,
+          "bit": 3
+        },
+        {
+          "qubit": 16,
+          "bit": 5
+        },
+        {
+          "qubit": 3,
+          "bit": 6
+        },
+        {
+          "qubit": 1,
+          "bit": 7
+        },
+        {
+          "qubit": 2,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 3.213599999999894e-05,
+        "cz": 4.420000000000001e-05,
+        "x": 6.24e-07,
+        "measure": 1.3279999999999998e-05,
+        "reset": 6.736e-06
+      },
+      "serialAllBranchesSeconds": 9.697599999999894e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy5_retained4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 477,
+        "depth": 1834,
+        "counts": {
+          "reset": 8,
+          "rz": 761,
+          "sx": 1005,
+          "cz": 477,
+          "x": 52,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 8,
+        "rz": 761,
+        "sx": 1005,
+        "cz": 477,
+        "x": 52,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 90
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 70
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 77
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 48
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 91
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 101
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 16,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 4,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.3471999999999999e-05,
+        "rz": 0.0,
+        "sx": 2.411999999999947e-05,
+        "cz": 3.2436000000000006e-05,
+        "x": 1.2479999999999987e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.455599999999947e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy5_reset4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 477,
+        "depth": 1842,
+        "counts": {
+          "reset": 11,
+          "rz": 764,
+          "sx": 1005,
+          "cz": 477,
+          "x": 59,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 11,
+        "rz": 764,
+        "sx": 1005,
+        "cz": 477,
+        "x": 59,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 90
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 70
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 77
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 48
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 91
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 101
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 16,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 4,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.8523999999999997e-05,
+        "rz": 0.0,
+        "sx": 2.411999999999947e-05,
+        "cz": 3.2436000000000006e-05,
+        "x": 1.415999999999998e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.977599999999947e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy5_sequential7",
+      "activeSites": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        16,
+        23
+      ],
+      "compactMetrics": {
+        "width": 7,
+        "activeSites": 7,
+        "cz": 636,
+        "depth": 2007,
+        "counts": {
+          "rz": 879,
+          "sx": 1328,
+          "cz": 636,
+          "x": 29,
+          "measure": 8,
+          "reset": 4
+        }
+      },
+      "nativeCounts": {
+        "rz": 879,
+        "sx": 1328,
+        "cz": 636,
+        "x": 29,
+        "measure": 8,
+        "reset": 4
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 13
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 27
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 81
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 105
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 64
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 87
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 108
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 24
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 16
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 80
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 18
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 13
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 3,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 2,
+          "bit": 3
+        },
+        {
+          "qubit": 23,
+          "bit": 5
+        },
+        {
+          "qubit": 4,
+          "bit": 6
+        },
+        {
+          "qubit": 3,
+          "bit": 7
+        },
+        {
+          "qubit": 16,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 3.187199999999896e-05,
+        "cz": 4.324800000000001e-05,
+        "x": 6.96e-07,
+        "measure": 1.3279999999999998e-05,
+        "reset": 6.736e-06
+      },
+      "serialAllBranchesSeconds": 9.583199999999897e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy5_coherent11",
+      "activeSites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        16,
+        22,
+        23
+      ],
+      "compactMetrics": {
+        "width": 11,
+        "activeSites": 11,
+        "cz": 696,
+        "depth": 2386,
+        "counts": {
+          "rz": 1547,
+          "sx": 1888,
+          "cz": 696,
+          "x": 38,
+          "measure": 8
+        }
+      },
+      "nativeCounts": {
+        "rz": 1547,
+        "sx": 1888,
+        "cz": 696,
+        "x": 38,
+        "measure": 8
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            0
+          ],
+          "count": 3
+        },
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 2
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 61
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 92
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 49
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 104
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 39
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 54
+        },
+        {
+          "qargs": [
+            5,
+            6
+          ],
+          "count": 21
+        },
+        {
+          "qargs": [
+            6,
+            5
+          ],
+          "count": 29
+        },
+        {
+          "qargs": [
+            6,
+            7
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 69
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 57
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 19
+        },
+        {
+          "qargs": [
+            23,
+            22
+          ],
+          "count": 3
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 23,
+          "bit": 0
+        },
+        {
+          "qubit": 0,
+          "bit": 1
+        },
+        {
+          "qubit": 22,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 7,
+          "bit": 6
+        },
+        {
+          "qubit": 5,
+          "bit": 7
+        },
+        {
+          "qubit": 6,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 4.531199999999807e-05,
+        "cz": 4.732800000000001e-05,
+        "x": 9.12e-07,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 0.00010683199999999809,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy6_reset4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 479,
+        "depth": 1850,
+        "counts": {
+          "reset": 11,
+          "rz": 775,
+          "sx": 1011,
+          "cz": 479,
+          "x": 54,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 11,
+        "rz": 775,
+        "sx": 1011,
+        "cz": 479,
+        "x": 54,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 95
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 54
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 72
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 72
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 93
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 93
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 2,
+          "bit": 5
+        },
+        {
+          "qubit": 2,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 2,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.8523999999999997e-05,
+        "rz": 0.0,
+        "sx": 2.426399999999946e-05,
+        "cz": 3.2572000000000006e-05,
+        "x": 1.2959999999999985e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.993599999999946e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy6_sequential7",
+      "activeSites": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        16,
+        23
+      ],
+      "compactMetrics": {
+        "width": 7,
+        "activeSites": 7,
+        "cz": 633,
+        "depth": 1980,
+        "counts": {
+          "rz": 871,
+          "sx": 1311,
+          "cz": 633,
+          "x": 33,
+          "measure": 8,
+          "reset": 4
+        }
+      },
+      "nativeCounts": {
+        "rz": 871,
+        "sx": 1311,
+        "cz": 633,
+        "x": 33,
+        "measure": 8,
+        "reset": 4
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 4
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 25
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 72
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 89
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 65
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 91
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 105
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 27
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 30
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 92
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 26
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 7
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 4,
+          "bit": 1
+        },
+        {
+          "qubit": 4,
+          "bit": 2
+        },
+        {
+          "qubit": 3,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 16,
+          "bit": 6
+        },
+        {
+          "qubit": 2,
+          "bit": 7
+        },
+        {
+          "qubit": 3,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 3.1463999999998986e-05,
+        "cz": 4.304400000000001e-05,
+        "x": 7.92e-07,
+        "measure": 1.3279999999999998e-05,
+        "reset": 6.736e-06
+      },
+      "serialAllBranchesSeconds": 9.531599999999899e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy6_coherent11",
+      "activeSites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        16,
+        22,
+        23
+      ],
+      "compactMetrics": {
+        "width": 11,
+        "activeSites": 11,
+        "cz": 696,
+        "depth": 2386,
+        "counts": {
+          "rz": 1545,
+          "sx": 1888,
+          "cz": 696,
+          "x": 35,
+          "measure": 8
+        }
+      },
+      "nativeCounts": {
+        "rz": 1545,
+        "sx": 1888,
+        "cz": 696,
+        "x": 35,
+        "measure": 8
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            1,
+            0
+          ],
+          "count": 3
+        },
+        {
+          "qargs": [
+            1,
+            2
+          ],
+          "count": 2
+        },
+        {
+          "qargs": [
+            2,
+            1
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 61
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 92
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 49
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 104
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 74
+        },
+        {
+          "qargs": [
+            4,
+            5
+          ],
+          "count": 39
+        },
+        {
+          "qargs": [
+            5,
+            4
+          ],
+          "count": 54
+        },
+        {
+          "qargs": [
+            5,
+            6
+          ],
+          "count": 21
+        },
+        {
+          "qargs": [
+            6,
+            5
+          ],
+          "count": 29
+        },
+        {
+          "qargs": [
+            6,
+            7
+          ],
+          "count": 10
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 69
+        },
+        {
+          "qargs": [
+            16,
+            23
+          ],
+          "count": 57
+        },
+        {
+          "qargs": [
+            23,
+            16
+          ],
+          "count": 19
+        },
+        {
+          "qargs": [
+            23,
+            22
+          ],
+          "count": 3
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 23,
+          "bit": 0
+        },
+        {
+          "qubit": 0,
+          "bit": 1
+        },
+        {
+          "qubit": 22,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 4,
+          "bit": 5
+        },
+        {
+          "qubit": 7,
+          "bit": 6
+        },
+        {
+          "qubit": 5,
+          "bit": 7
+        },
+        {
+          "qubit": 6,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "rz": 0.0,
+        "sx": 4.531199999999807e-05,
+        "cz": 4.732800000000001e-05,
+        "x": 8.4e-07,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 0.00010675999999999808,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "toy6_retained4",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 479,
+        "depth": 1845,
+        "counts": {
+          "reset": 8,
+          "rz": 775,
+          "sx": 1011,
+          "cz": 479,
+          "x": 51,
+          "measure": 8,
+          "if_else": 12
+        }
+      },
+      "nativeCounts": {
+        "reset": 8,
+        "rz": 775,
+        "sx": 1011,
+        "cz": 479,
+        "x": 51,
+        "measure": 8,
+        "if_else": 12
+      },
+      "czLinks": [
+        {
+          "qargs": [
+            2,
+            3
+          ],
+          "count": 95
+        },
+        {
+          "qargs": [
+            3,
+            2
+          ],
+          "count": 54
+        },
+        {
+          "qargs": [
+            3,
+            4
+          ],
+          "count": 72
+        },
+        {
+          "qargs": [
+            3,
+            16
+          ],
+          "count": 72
+        },
+        {
+          "qargs": [
+            4,
+            3
+          ],
+          "count": 93
+        },
+        {
+          "qargs": [
+            16,
+            3
+          ],
+          "count": 93
+        }
+      ],
+      "measurementMap": [
+        {
+          "qubit": 4,
+          "bit": 0
+        },
+        {
+          "qubit": 2,
+          "bit": 1
+        },
+        {
+          "qubit": 3,
+          "bit": 2
+        },
+        {
+          "qubit": 16,
+          "bit": 3
+        },
+        {
+          "qubit": 2,
+          "bit": 5
+        },
+        {
+          "qubit": 2,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 2,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.3471999999999999e-05,
+        "rz": 0.0,
+        "sx": 2.426399999999946e-05,
+        "cz": 3.2572000000000006e-05,
+        "x": 1.2239999999999988e-06,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 8.481199999999946e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "control_11_one",
+      "activeSites": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        22,
+        23
+      ],
+      "compactMetrics": {
+        "width": 11,
+        "activeSites": 8,
+        "cz": 0,
+        "depth": 9,
+        "counts": {
+          "x": 8,
+          "measure": 8
+        }
+      },
+      "nativeCounts": {
+        "x": 8,
+        "measure": 8
+      },
+      "czLinks": [],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 5,
+          "bit": 1
+        },
+        {
+          "qubit": 23,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 6,
+          "bit": 5
+        },
+        {
+          "qubit": 22,
+          "bit": 6
+        },
+        {
+          "qubit": 0,
+          "bit": 7
+        },
+        {
+          "qubit": 7,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "x": 1.92e-07,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 1.3471999999999997e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "control_7_one",
+      "activeSites": [
+        1,
+        3,
+        5,
+        23
+      ],
+      "compactMetrics": {
+        "width": 7,
+        "activeSites": 4,
+        "cz": 0,
+        "depth": 17,
+        "counts": {
+          "x": 8,
+          "measure": 8,
+          "reset": 4
+        }
+      },
+      "nativeCounts": {
+        "x": 8,
+        "measure": 8,
+        "reset": 4
+      },
+      "czLinks": [],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 5,
+          "bit": 1
+        },
+        {
+          "qubit": 23,
+          "bit": 2
+        },
+        {
+          "qubit": 1,
+          "bit": 3
+        },
+        {
+          "qubit": 3,
+          "bit": 5
+        },
+        {
+          "qubit": 5,
+          "bit": 6
+        },
+        {
+          "qubit": 23,
+          "bit": 7
+        },
+        {
+          "qubit": 1,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "x": 1.92e-07,
+        "measure": 1.3279999999999998e-05,
+        "reset": 6.736e-06
+      },
+      "serialAllBranchesSeconds": 2.0207999999999997e-05,
+      "initSeconds": 1.684e-06
+    },
+    {
+      "name": "control_copy_one",
+      "activeSites": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "compactMetrics": {
+        "width": 4,
+        "activeSites": 4,
+        "cz": 0,
+        "depth": 31,
+        "counts": {
+          "reset": 8,
+          "x": 8,
+          "measure": 8,
+          "if_else": 7
+        }
+      },
+      "nativeCounts": {
+        "reset": 8,
+        "x": 8,
+        "measure": 8,
+        "if_else": 7
+      },
+      "czLinks": [],
+      "measurementMap": [
+        {
+          "qubit": 3,
+          "bit": 0
+        },
+        {
+          "qubit": 4,
+          "bit": 1
+        },
+        {
+          "qubit": 16,
+          "bit": 2
+        },
+        {
+          "qubit": 2,
+          "bit": 3
+        },
+        {
+          "qubit": 3,
+          "bit": 5
+        },
+        {
+          "qubit": 4,
+          "bit": 6
+        },
+        {
+          "qubit": 16,
+          "bit": 7
+        },
+        {
+          "qubit": 2,
+          "bit": 8
+        }
+      ],
+      "perOperationSeconds": {
+        "reset": 1.3471999999999999e-05,
+        "x": 1.92e-07,
+        "measure": 1.3279999999999998e-05
+      },
+      "serialAllBranchesSeconds": 2.6943999999999998e-05,
+      "initSeconds": 1.684e-06
+    }
+  ],
+  "nativeCalibrations": [
+    {
+      "operation": "reset",
+      "sites": [
+        3
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        4
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        16
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        2
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        3
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.0343017578125
+    },
+    {
+      "operation": "x",
+      "sites": [
+        4
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002522853426040638
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        4
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.0042724609375
+    },
+    {
+      "operation": "x",
+      "sites": [
+        16
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0003348531753074462
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        16
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.0059814453125
+    },
+    {
+      "operation": "x",
+      "sites": [
+        2
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.00017424586392594395
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        2
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.003662109375
+    },
+    {
+      "operation": "x",
+      "sites": [
+        3
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.00022695847734287698
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        5
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.005859375
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        5
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        23
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.0164794921875
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        23
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        1
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.019775390625
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        1
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        6
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.0032958984375
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        22
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.00341796875
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        0
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.0179443359375
+    },
+    {
+      "operation": "measure",
+      "sites": [
+        7
+      ],
+      "seconds": 1.66e-06,
+      "error": 0.01513671875
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        6
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        22
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        0
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "reset",
+      "sites": [
+        7
+      ],
+      "seconds": 1.684e-06,
+      "error": null
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        3
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        3
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.00022695847734287698
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        4
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        4
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002522853426040638
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        3,
+        4
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0015245406587224009
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        16
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        16
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0003348531753074462
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        3,
+        16
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0018978224153355372
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        4,
+        3
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0015245406587224009
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        16,
+        3
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0018978224153355372
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        2
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        2
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.00017424586392594395
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        3,
+        2
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.00175522818956933
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        2,
+        3
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.00175522818956933
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        5
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        5
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002698826483723501
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        4,
+        5
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0018278326887970764
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        5,
+        4
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0018278326887970764
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        23
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        23
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002658891375361756
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        16,
+        23
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0022734890318096834
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        1
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        1
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.00034679508449774257
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        2,
+        1
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0022542695777768296
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        1,
+        2
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0022542695777768296
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        23,
+        16
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0022734890318096834
+    },
+    {
+      "operation": "x",
+      "sites": [
+        23
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002658891375361756
+    },
+    {
+      "operation": "x",
+      "sites": [
+        1
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.00034679508449774257
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        6
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002972434773502187
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        6
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        5,
+        6
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0023169625369409697
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        6,
+        5
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0023169625369409697
+    },
+    {
+      "operation": "x",
+      "sites": [
+        5
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002698826483723501
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        22
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        22
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002181887594304183
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        23,
+        22
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.0017445849682199976
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        0
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        0
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0016782804146205919
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        1,
+        0
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.007742337636228919
+    },
+    {
+      "operation": "rz",
+      "sites": [
+        7
+      ],
+      "seconds": 0.0,
+      "error": 0.0
+    },
+    {
+      "operation": "sx",
+      "sites": [
+        7
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0003571053408830728
+    },
+    {
+      "operation": "cz",
+      "sites": [
+        6,
+        7
+      ],
+      "seconds": 6.8e-08,
+      "error": 0.002701835770918898
+    },
+    {
+      "operation": "x",
+      "sites": [
+        6
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002972434773502187
+    },
+    {
+      "operation": "x",
+      "sites": [
+        22
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0002181887594304183
+    },
+    {
+      "operation": "x",
+      "sites": [
+        0
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0016782804146205919
+    },
+    {
+      "operation": "x",
+      "sites": [
+        7
+      ],
+      "seconds": 2.4e-08,
+      "error": 0.0003571053408830728
+    }
+  ],
+  "scenarios": [
+    {
+      "chunks": 1,
+      "conditionMicroseconds": 0,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 13.303978239999982,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 1,
+      "conditionMicroseconds": 1,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 13.32520371199998,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 1,
+      "conditionMicroseconds": 5,
+      "measurementPadMicroseconds": 2,
+      "modeledSeconds": 14.186412287999977,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 1,
+      "conditionMicroseconds": 10,
+      "measurementPadMicroseconds": 5,
+      "modeledSeconds": 15.445145855999971,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 1,
+      "conditionMicroseconds": 20,
+      "measurementPadMicroseconds": 10,
+      "modeledSeconds": 17.885944063999972,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 2,
+      "conditionMicroseconds": 0,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 15.303978239999978,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 2,
+      "conditionMicroseconds": 1,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 15.325203711999977,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 2,
+      "conditionMicroseconds": 5,
+      "measurementPadMicroseconds": 2,
+      "modeledSeconds": 16.186412287999975,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 2,
+      "conditionMicroseconds": 10,
+      "measurementPadMicroseconds": 5,
+      "modeledSeconds": 17.44514585599997,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 2,
+      "conditionMicroseconds": 20,
+      "measurementPadMicroseconds": 10,
+      "modeledSeconds": 19.885944063999975,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 3,
+      "conditionMicroseconds": 0,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 17.303978239999978,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 3,
+      "conditionMicroseconds": 1,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 17.32520371199998,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 3,
+      "conditionMicroseconds": 5,
+      "measurementPadMicroseconds": 2,
+      "modeledSeconds": 18.18641228799997,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 3,
+      "conditionMicroseconds": 10,
+      "measurementPadMicroseconds": 5,
+      "modeledSeconds": 19.44514585599998,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 3,
+      "conditionMicroseconds": 20,
+      "measurementPadMicroseconds": 10,
+      "modeledSeconds": 21.885944063999975,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 4,
+      "conditionMicroseconds": 0,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 19.30397823999998,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 4,
+      "conditionMicroseconds": 1,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 19.32520371199998,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 4,
+      "conditionMicroseconds": 5,
+      "measurementPadMicroseconds": 2,
+      "modeledSeconds": 20.18641228799997,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 4,
+      "conditionMicroseconds": 10,
+      "measurementPadMicroseconds": 5,
+      "modeledSeconds": 21.44514585599997,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 4,
+      "conditionMicroseconds": 20,
+      "measurementPadMicroseconds": 10,
+      "modeledSeconds": 23.88594406399998,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 5,
+      "conditionMicroseconds": 0,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 21.30397823999998,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 5,
+      "conditionMicroseconds": 1,
+      "measurementPadMicroseconds": 0,
+      "modeledSeconds": 21.32520371199998,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 5,
+      "conditionMicroseconds": 5,
+      "measurementPadMicroseconds": 2,
+      "modeledSeconds": 22.186412287999968,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 5,
+      "conditionMicroseconds": 10,
+      "measurementPadMicroseconds": 5,
+      "modeledSeconds": 23.44514585599998,
+      "withinRequestedLimit": true
+    },
+    {
+      "chunks": 5,
+      "conditionMicroseconds": 20,
+      "measurementPadMicroseconds": 10,
+      "modeledSeconds": 25.88594406399998,
+      "withinRequestedLimit": false
+    }
+  ],
+  "maxConditionalCountPerPub": 12,
+  "totalConditionalCountPerWindow": 158,
+  "providerConservativeBoundEstablished": false
+}

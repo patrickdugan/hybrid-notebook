@@ -1,0 +1,31 @@
+{
+  "schema": "cbc03-protocol-v1",
+  "parentCommit": "4f37895d301c12c04852f5179e31639ce6e3c1ee",
+  "sourceBlobs": {
+    "../cbc01/receipt.json": "90a276533ae9a8fbf67e47d654e35fef57727e6a",
+    "../cbc02/receipt.json": "752b9dc9d7acda1d5014f2a88335d7a95036cf60"
+  },
+  "scope": "Exact public graph-state streaming, external quantum receiver, free and fixed output order. All-to-all logical gates. No hardware.",
+  "search": {
+    "maxLocalComplementDepth": 3,
+    "firstLayer": "all distinct nonidentity one-step graph representations",
+    "laterBeam": "up to eight distinct graphs per depth: two per ranker",
+    "rankers": [
+      "greedyWidth,edges,corrections",
+      "edges,greedyWidth,corrections",
+      "edges+8*greedyWidth,matchedWidth,corrections",
+      "matchedWidth,edges,corrections"
+    ],
+    "dedup": "graph adjacency globally, first deterministic sequence; no full orbit or optimal correction claim",
+    "exactEvaluation": "all first-layer candidates and every later beam finalist plus original",
+    "correctionAlphabet": [
+      "RX+",
+      "RX-",
+      "RZ+",
+      "RZ-"
+    ],
+    "frontier": "minimize working width and entangling gates; single-qubit count breaks ties; preserve a separate three-resource frontier"
+  },
+  "certificate": "Signed stabilizer conjugation of each selected graph back to original; direct-edge gate and release trace; actual emitted cut-rank check.",
+  "qpuSeconds": 0
+}

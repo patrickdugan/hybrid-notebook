@@ -1,0 +1,56 @@
+name: Toy EC matched retention admission software review
+on:
+  pull_request:
+    paths:
+      - 'research/toy_ec_notebook/native04/prepare_review.py'
+      - 'research/toy_ec_notebook/native04/run_fez.py'
+      - 'research/toy_ec_notebook/native04/hardware_execution/**'
+      - 'research/toy_ec_notebook/native04/LIVE_REVIEW.md'
+      - '.github/workflows/toy-ec-native04-admission.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install qiskit==2.6.2 numpy==2.3.5 qiskit-ibm-runtime==0.52.0
+      - name: Fetch exact previously verified CPU archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/patrickdugan/hybrid-notebook/actions/artifacts/16169316885/zip > /tmp/native04-original.zip
+          echo "c109ae2cae7d68db35aaab5eb41e2246ffda4fa91c6e951926dfb9c584d4f19a  /tmp/native04-original.zip" | sha256sum -c -
+      - name: Offline target, physical signature and mock Runtime review
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          python research/toy_ec_notebook/native04/prepare_review.py --archive /tmp/native04-original.zip --out /tmp/native04-review
+          sha256sum /tmp/native04-review/admission.json
+      - name: Replay guarded transport self-test and registered result offline
+        run: |
+          set -euo pipefail
+          p=research/toy_ec_notebook/native04
+          python "$p/run_fez.py" selftest
+          python "$p/analyze.py" selftest
+          python -m zipfile -e /tmp/native04-original.zip /tmp/native04-original
+          python "$p/analyze.py" analyze --bundle /tmp/native04-original \
+            --counts "$p/hardware_execution/counts.json" \
+            --execution "$p/hardware_execution/execution.json" \
+            --out /tmp/native04-analysis.json
+          diff -u "$p/hardware_execution/analysis.json" /tmp/native04-analysis.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: toy-ec-native04-admission-offline
+          path: /tmp/native04-review/admission.json

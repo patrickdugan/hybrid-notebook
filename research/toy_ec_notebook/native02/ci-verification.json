@@ -1,0 +1,436 @@
+{
+  "schema": "toy-ec-native02-hosted-verification-v1",
+  "executableCommit": "b3216e31d97b7cb6398a427d4720b6f1303ac926",
+  "workflows": [
+    {
+      "name": "Toy EC notebook CPU pilot",
+      "id": 48059522281,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48059522349,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC native width and circuit replay",
+      "id": 48059522334,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC precision and topology CPU study",
+      "id": 48059522481,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifact": {
+    "id": 16166917600,
+    "workflow": 48059522481,
+    "bytes": 27058,
+    "sha256": "6b84fc0c4380640f76f9b0caa7031bca2ddd2d0ebb9ecec446ac74f239af7690",
+    "zipCRCVerified": true,
+    "members": [
+      {
+        "name": "progress.jsonl",
+        "bytes": 5903,
+        "sha256": "880e88f922b7502b2e5d394cfefe3698460e60a07f52815d4963f5003fe06392",
+        "gitBlob": "bcaf97cac935d7894fe5cf3fa988d3ff1c77bc1b"
+      },
+      {
+        "name": "receipt.json",
+        "bytes": 333958,
+        "sha256": "e4ffccdf174af8e0a8841893fe5f17327483e69db270f5581bf6a87b39e3b6ab",
+        "gitBlob": "ef9730b2566de6b2f5a2668edf4f2d0887a32a6c"
+      },
+      {
+        "name": "summary.json",
+        "bytes": 9210,
+        "sha256": "c0f01010bec0b4533ad2bb2e5c693af60706decfd6da5976774f3f41ed1363fc",
+        "gitBlob": "9ea7229861cb6e1384702fdab914177eed87f971"
+      }
+    ]
+  },
+  "independentArchiveAudit": {
+    "allTrials": 432,
+    "allSettings": 24,
+    "matchedOriginalBaseline": true,
+    "allSelectionRulesChecked": true,
+    "allScreenDecisionsChecked": true,
+    "allRecoveryValuesComparedToIndependentFiniteReference": true,
+    "precisionReferenceSha256": "43002b837385a325ac6b2d8026cceaa93695637c3d583625c99d1affad24022c",
+    "maxDistributionTV": 6.0677983388082095e-15,
+    "maxDiscardedMass": 0,
+    "passingSettings": 3
+  },
+  "winner": {
+    "graph": "star_control",
+    "policy": "graph_priced_polarity",
+    "bits": 4,
+    "maxCZ": 483,
+    "medianCZ": 478,
+    "minCZ": 465,
+    "maxDepth": 1864,
+    "minRecovery": 0.6789823986654286,
+    "meanRecovery": 0.6812886129460679,
+    "resourcePass": true,
+    "jointPass": true
+  },
+  "selectedCircuitResources": [
+    {
+      "syntheticScalar": 1,
+      "cz": 483,
+      "depth": 1859,
+      "seed": 431220
+    },
+    {
+      "syntheticScalar": 2,
+      "cz": 483,
+      "depth": 1864,
+      "seed": 431221
+    },
+    {
+      "syntheticScalar": 3,
+      "cz": 465,
+      "depth": 1813,
+      "seed": 431220
+    },
+    {
+      "syntheticScalar": 4,
+      "cz": 477,
+      "depth": 1820,
+      "seed": 431220
+    },
+    {
+      "syntheticScalar": 5,
+      "cz": 477,
+      "depth": 1834,
+      "seed": 431220
+    },
+    {
+      "syntheticScalar": 6,
+      "cz": 479,
+      "depth": 1845,
+      "seed": 431222
+    }
+  ],
+  "settings": [
+    {
+      "graph": "path_end",
+      "policy": "native01_weighted",
+      "bits": 3,
+      "maxCZ": 467,
+      "medianCZ": 458.5,
+      "minCZ": 442,
+      "maxDepth": 1677,
+      "minRecovery": 0.5360265423218528,
+      "meanRecovery": 0.5460178653822624,
+      "resourcePass": true,
+      "jointPass": false
+    },
+    {
+      "graph": "path_end",
+      "policy": "native01_weighted",
+      "bits": 4,
+      "maxCZ": 624,
+      "medianCZ": 606,
+      "minCZ": 583,
+      "maxDepth": 2229,
+      "minRecovery": 0.678982398665428,
+      "meanRecovery": 0.6812886129460674,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "path_end",
+      "policy": "native01_weighted",
+      "bits": 5,
+      "maxCZ": 780,
+      "medianCZ": 757,
+      "minCZ": 733,
+      "maxDepth": 2802,
+      "minRecovery": 0.7664353315015886,
+      "meanRecovery": 0.7670443779313993,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "path_end",
+      "policy": "graph_priced_polarity",
+      "bits": 3,
+      "maxCZ": 459,
+      "medianCZ": 453.5,
+      "minCZ": 447,
+      "maxDepth": 1580,
+      "minRecovery": 0.5360265423218541,
+      "meanRecovery": 0.5460178653822638,
+      "resourcePass": true,
+      "jointPass": false
+    },
+    {
+      "graph": "path_end",
+      "policy": "graph_priced_polarity",
+      "bits": 4,
+      "maxCZ": 605,
+      "medianCZ": 598.5,
+      "minCZ": 586,
+      "maxDepth": 2115,
+      "minRecovery": 0.6789823986654289,
+      "meanRecovery": 0.6812886129460682,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "path_end",
+      "policy": "graph_priced_polarity",
+      "bits": 5,
+      "maxCZ": 769,
+      "medianCZ": 757.5,
+      "minCZ": 746,
+      "maxDepth": 2670,
+      "minRecovery": 0.7664353315015912,
+      "meanRecovery": 0.7670443779314028,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "path_inner",
+      "policy": "native01_weighted",
+      "bits": 3,
+      "maxCZ": 464,
+      "medianCZ": 455.5,
+      "minCZ": 439,
+      "maxDepth": 1675,
+      "minRecovery": 0.5360265423218546,
+      "meanRecovery": 0.546017865382264,
+      "resourcePass": true,
+      "jointPass": false
+    },
+    {
+      "graph": "path_inner",
+      "policy": "native01_weighted",
+      "bits": 4,
+      "maxCZ": 627,
+      "medianCZ": 609,
+      "minCZ": 586,
+      "maxDepth": 2244,
+      "minRecovery": 0.6789823986654271,
+      "meanRecovery": 0.6812886129460667,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "path_inner",
+      "policy": "native01_weighted",
+      "bits": 5,
+      "maxCZ": 783,
+      "medianCZ": 760,
+      "minCZ": 736,
+      "maxDepth": 2811,
+      "minRecovery": 0.7664353315015905,
+      "meanRecovery": 0.7670443779314011,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "path_inner",
+      "policy": "graph_priced_polarity",
+      "bits": 3,
+      "maxCZ": 445,
+      "medianCZ": 439,
+      "minCZ": 435,
+      "maxDepth": 1597,
+      "minRecovery": 0.5360265423218531,
+      "meanRecovery": 0.5460178653822632,
+      "resourcePass": true,
+      "jointPass": false
+    },
+    {
+      "graph": "path_inner",
+      "policy": "graph_priced_polarity",
+      "bits": 4,
+      "maxCZ": 596,
+      "medianCZ": 574.5,
+      "minCZ": 571,
+      "maxDepth": 2135,
+      "minRecovery": 0.678982398665431,
+      "meanRecovery": 0.6812886129460702,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "path_inner",
+      "policy": "graph_priced_polarity",
+      "bits": 5,
+      "maxCZ": 737,
+      "medianCZ": 722,
+      "minCZ": 714,
+      "maxDepth": 2711,
+      "minRecovery": 0.7664353315015919,
+      "meanRecovery": 0.7670443779314033,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "star_control",
+      "policy": "native01_weighted",
+      "bits": 3,
+      "maxCZ": 372,
+      "medianCZ": 364.5,
+      "minCZ": 358,
+      "maxDepth": 1441,
+      "minRecovery": 0.5360265423218538,
+      "meanRecovery": 0.5460178653822636,
+      "resourcePass": true,
+      "jointPass": false
+    },
+    {
+      "graph": "star_control",
+      "policy": "native01_weighted",
+      "bits": 4,
+      "maxCZ": 502,
+      "medianCZ": 489,
+      "minCZ": 469,
+      "maxDepth": 1937,
+      "minRecovery": 0.678982398665429,
+      "meanRecovery": 0.6812886129460679,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "star_control",
+      "policy": "native01_weighted",
+      "bits": 5,
+      "maxCZ": 628,
+      "medianCZ": 613,
+      "minCZ": 593,
+      "maxDepth": 2447,
+      "minRecovery": 0.7664353315015903,
+      "meanRecovery": 0.7670443779314015,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "star_control",
+      "policy": "graph_priced_polarity",
+      "bits": 3,
+      "maxCZ": 361,
+      "medianCZ": 356.5,
+      "minCZ": 352,
+      "maxDepth": 1383,
+      "minRecovery": 0.5360265423218538,
+      "meanRecovery": 0.546017865382263,
+      "resourcePass": true,
+      "jointPass": false
+    },
+    {
+      "graph": "star_control",
+      "policy": "graph_priced_polarity",
+      "bits": 4,
+      "maxCZ": 483,
+      "medianCZ": 478,
+      "minCZ": 465,
+      "maxDepth": 1864,
+      "minRecovery": 0.6789823986654286,
+      "meanRecovery": 0.6812886129460679,
+      "resourcePass": true,
+      "jointPass": true
+    },
+    {
+      "graph": "star_control",
+      "policy": "graph_priced_polarity",
+      "bits": 5,
+      "maxCZ": 607,
+      "medianCZ": 600.5,
+      "minCZ": 590,
+      "maxDepth": 2359,
+      "minRecovery": 0.7664353315015884,
+      "meanRecovery": 0.7670443779313995,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "star_work",
+      "policy": "native01_weighted",
+      "bits": 3,
+      "maxCZ": 373,
+      "medianCZ": 366,
+      "minCZ": 359,
+      "maxDepth": 1446,
+      "minRecovery": 0.5360265423218551,
+      "meanRecovery": 0.5460178653822644,
+      "resourcePass": true,
+      "jointPass": false
+    },
+    {
+      "graph": "star_work",
+      "policy": "native01_weighted",
+      "bits": 4,
+      "maxCZ": 500,
+      "medianCZ": 487,
+      "minCZ": 467,
+      "maxDepth": 1940,
+      "minRecovery": 0.6789823986654294,
+      "meanRecovery": 0.6812886129460682,
+      "resourcePass": true,
+      "jointPass": true
+    },
+    {
+      "graph": "star_work",
+      "policy": "native01_weighted",
+      "bits": 5,
+      "maxCZ": 626,
+      "medianCZ": 611,
+      "minCZ": 591,
+      "maxDepth": 2450,
+      "minRecovery": 0.7664353315015914,
+      "meanRecovery": 0.7670443779314018,
+      "resourcePass": false,
+      "jointPass": false
+    },
+    {
+      "graph": "star_work",
+      "policy": "graph_priced_polarity",
+      "bits": 3,
+      "maxCZ": 359,
+      "medianCZ": 353.5,
+      "minCZ": 351,
+      "maxDepth": 1365,
+      "minRecovery": 0.5360265423218545,
+      "meanRecovery": 0.5460178653822637,
+      "resourcePass": true,
+      "jointPass": false
+    },
+    {
+      "graph": "star_work",
+      "policy": "graph_priced_polarity",
+      "bits": 4,
+      "maxCZ": 483,
+      "medianCZ": 478.5,
+      "minCZ": 468,
+      "maxDepth": 1848,
+      "minRecovery": 0.6789823986654299,
+      "meanRecovery": 0.6812886129460698,
+      "resourcePass": true,
+      "jointPass": true
+    },
+    {
+      "graph": "star_work",
+      "policy": "graph_priced_polarity",
+      "bits": 5,
+      "maxCZ": 611,
+      "medianCZ": 600,
+      "minCZ": 591,
+      "maxDepth": 2321,
+      "minRecovery": 0.7664353315015907,
+      "meanRecovery": 0.7670443779314016,
+      "resourcePass": false,
+      "jointPass": false
+    }
+  ],
+  "hardwareReady": false,
+  "qpuSeconds": 0
+}

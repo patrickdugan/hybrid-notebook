@@ -1,0 +1,110 @@
+{
+  "schema": "fez-copy01-verified-cpu-v1",
+  "executableCommit": "d4100b434464e1ee0f36928a4e30f2432f11908a",
+  "workflow": 48211429893,
+  "job": 147988352557,
+  "workflowsAtCheck": [
+    {
+      "name": "Toy EC notebook CPU pilot",
+      "id": 48211429778,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48211429800,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC matched retention CPU preflight",
+      "id": 48211429756,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC matched retention admission software review",
+      "id": 48211429771,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC closing matched width CPU preparation",
+      "id": 48211429856,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC precision and topology CPU study",
+      "id": 48211429814,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC native width and circuit replay",
+      "id": 48211429878,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Fez noncryptographic feedback diagnostics CPU",
+      "id": 48211429893,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC historical topology and noise sensitivity",
+      "id": 48211429812,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifact": {
+    "id": 16239309923,
+    "bytes": 7337,
+    "sha256": "8f64384d0e722ae0505a80c144c3dad7f7adc7af9f5568e56301104a257d7775",
+    "zipCRCVerified": true,
+    "members": [
+      {
+        "name": "compact.qpy",
+        "bytes": 37056,
+        "sha256": "14b5c17e597b8183d536716e809751d6145dc5428b144736af44b34768b3875b",
+        "gitBlob": "1806ff83ea4fa3dbdf8dd63e1fe163d0daa10e67"
+      },
+      {
+        "name": "historical.json",
+        "bytes": 14961,
+        "sha256": "bb0cf5f1665a872b68393a3a912fa3847e4923d5b79462b8bb9159beb23d9822",
+        "gitBlob": "588ca462293334f086cbffafde9897a90c78ba03"
+      },
+      {
+        "name": "receipt.json",
+        "bytes": 96335,
+        "sha256": "bd01a05383a7c46b6e8031ae8b69bbb1ff1ad58babe6f0c01a34392f23bb1278",
+        "gitBlob": "3fb491f72edb0c07811b9a4d74c7f226dacd878b"
+      }
+    ]
+  },
+  "protocolSha256": "b19b2220eb2fcf42efdbac35272e6d1ce686059a714e8034ce034018b789ef8a",
+  "independentDownloadedAudit": {
+    "crc": true,
+    "memberHashes": true,
+    "signatureFingerprints": 24,
+    "stageSevenTransitions": [
+      22,
+      222
+    ]
+  },
+  "checks": {
+    "analyzer": 5,
+    "ideal": 24,
+    "serialized": 24,
+    "rotation": 48,
+    "entanglingGates": 0
+  },
+  "historicalReconstructedJsonBlob": "9c234bf300d0397c8926b437e6aff268b49b525b",
+  "historicalReconstructedByteIdentical": false,
+  "hardwareReady": false,
+  "executionAuthorized": false,
+  "qpuSeconds": 0
+}

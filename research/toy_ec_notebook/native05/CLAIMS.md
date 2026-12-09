@@ -1,0 +1,12 @@
+# Evidence and claim ledger
+
+| Claim | Evidence | Status and publication wording |
+| --- | --- | --- |
+| NATIVE04 observed a positive retained-work effect on this fixture. | The matched gain was 194/4,608 (4.21 points), simultaneous 95% interval [1.13, 7.29] points. Against uniform, the gain was 2.78 points, interval [0.60, 4.96]. | Supported for the six frozen synthetic cases. The registered practical gate failed both primary count thresholds. |
+| NATIVE05 preserves the ideal distribution at four-bit precision across all registered implementations. | All 108 wider variants and all 30 selected distributions passed. The selected four-site circuit signatures match the NATIVE04 archive up to naming. | Supported on CPU for the frozen circuit set. |
+| The selected retained-work circuits use four active Fez sites with fewer native CZs than the compared seven- and eleven-site circuits. | All algorithm circuits mapped to the same nested graph. Their native CZ ranges were 465–483, 623–656 and 696, respectively. | Supported as a compilation resource comparison on the frozen graph. |
+| Fresh Fez data show positive retained-minus-reset and retained-minus-uniform intervals. | Retained recovery was 13.07%. The gains were 2.87 points versus reset work and 2.07 points versus uniform, with simultaneous intervals [0.84, 4.91] and [0.63, 3.50] points. | The observed effects favor retention. Registered replication failed because three controls missed 820/1,024. |
+| The matched-width experiment measures the recovery tradeoff against the seven-site sequential circuit. | Gain +1.95 points, simultaneous interval [-0.08, 3.99]. The interval permits a retained loss of up to 0.08 points. | Report the estimated range and failed quality gate. Equivalence remains unresolved. |
+| The matched-width experiment measures the recovery tradeoff against the eleven-site coherent circuit. | Gain +2.91 points, simultaneous interval [0.88, 4.95]. The lower endpoint gives zero compatible retained loss under the interval model. | The measured interval favors retained work. The registered superiority gate failed on control quality. |
+
+The hardware comparisons concern specific compiled implementations of a fixed seven-point synthetic group. Routing, physical gate sequences, scheduling and readout differ with width. The reset-work control deliberately breaks coherence. Publication claims remain within this finite experimental scope.

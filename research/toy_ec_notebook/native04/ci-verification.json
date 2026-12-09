@@ -1,0 +1,200 @@
+{
+  "schema": "toy-ec-native04-verified-cpu-handoff-v1",
+  "executableCommit": "88687ce2514f35b33fb8b85d46ab237cf319e0e0",
+  "workflowsAtCheck": [
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48065163365,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC notebook CPU pilot",
+      "id": 48065163610,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC matched retention CPU preflight",
+      "id": 48065163616,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC historical topology and noise sensitivity",
+      "id": 48065163350,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC native width and circuit replay",
+      "id": 48065163372,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC precision and topology CPU study",
+      "id": 48065163557,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "job": 147473184108,
+  "artifact": {
+    "id": 16169316885,
+    "run": 48065163616,
+    "bytes": 158416,
+    "sha256": "c109ae2cae7d68db35aaab5eb41e2246ffda4fa91c6e951926dfb9c584d4f19a",
+    "zipCRCVerified": true,
+    "members": [
+      {
+        "name": "compact.qpy",
+        "bytes": 1456013,
+        "sha256": "ad402c99b7803e69f92d0d9fc29e1116974817d852ea35b6ee9271b6559253f8",
+        "gitBlob": "37cc65ef76e1939f23218cb920eb88246fc2b41a"
+      },
+      {
+        "name": "power.json",
+        "bytes": 2842,
+        "sha256": "a297bc112356b3bc5cd3f9427bef1e84ca9d060ea4411936b18686195117d9fc",
+        "gitBlob": "bfc8c9cf929c19b1bdc4d074ccddd64b011ac030"
+      },
+      {
+        "name": "receipt.json",
+        "bytes": 4677338,
+        "sha256": "c84b9d1e5d13623dc3ebd199d3877584f0decadf2e14a9401a87449bc5b1c9ba",
+        "gitBlob": "281ac436b0a2af82465080e0923474ea081c4fc0"
+      },
+      {
+        "name": "summary.json",
+        "bytes": 8024,
+        "sha256": "d61d4c1ff6b9eabcc9a7666f71c0b9545ac28acb12d5a56abb6c1ff97eabdc57",
+        "gitBlob": "25bf86711c27cc07d21555b92b70d046078e3fa3"
+      }
+    ]
+  },
+  "protocolSha256": "ec538383f7d8a87c9d19cb9c37ba9eca21e18463718e1e4933b8172207f7f90b",
+  "selfTests": 7,
+  "circuitsVerified": 14,
+  "maxIdealTV": 3.192690794899533e-15,
+  "maxCZ": 483,
+  "maxConservativeDepth": 1868,
+  "independentArchiveAudit": {
+    "allMemberHashes": true,
+    "allFingerprints": true,
+    "summaryMatchesFullReceipt": true,
+    "exactPowerComparedToIndependentBinomialConvolution": true
+  },
+  "registry": [
+    {
+      "name": "control_copy_zero",
+      "cz": 0,
+      "depth": 30,
+      "idealProbability": 1,
+      "fingerprint": "3935c69281d24df52df607d5121f9114d912958efdd00bb00e605d5fc16cd78e"
+    },
+    {
+      "name": "toy1_retained",
+      "cz": 483,
+      "depth": 1859,
+      "idealProbability": 0.6859468178745345,
+      "fingerprint": "3439c15fe9029607e29c9e4fa164f8649383429c655ff564269d0fc9ce108823"
+    },
+    {
+      "name": "toy1_reset_work",
+      "cz": 483,
+      "depth": 1857,
+      "idealProbability": 0.11697750425278919,
+      "fingerprint": "f202bc98a0865a6e55d174f8a004c1d498e5d652833d66acd9c0118c213a6ede"
+    },
+    {
+      "name": "toy2_reset_work",
+      "cz": 483,
+      "depth": 1868,
+      "idealProbability": 0.11557649437516385,
+      "fingerprint": "e88bfe347e7bd17d0d6bf2ba922575a7f223b6a32f0405a15abb9fc13da513e4"
+    },
+    {
+      "name": "toy2_retained",
+      "cz": 483,
+      "depth": 1864,
+      "idealProbability": 0.6789823986654309,
+      "fingerprint": "e39f201c7c22d9c30798dcf9de959b8f149ff9bc0286188b2063c7cc2564b63c"
+    },
+    {
+      "name": "toy3_retained",
+      "cz": 465,
+      "depth": 1813,
+      "idealProbability": 0.6789823986654314,
+      "fingerprint": "7c74b8a05440ad89be07b87c2d43ca147cb7c08b6c0fc9cebdef8a184b971c74"
+    },
+    {
+      "name": "toy3_reset_work",
+      "cz": 465,
+      "depth": 1813,
+      "idealProbability": 0.11557649437516396,
+      "fingerprint": "78045fb7a2225deab35eb832e80340463ee44a6bc7c0a0e7c98a3ee5425fd3d2"
+    },
+    {
+      "name": "toy4_reset_work",
+      "cz": 477,
+      "depth": 1826,
+      "idealProbability": 0.11557649437516389,
+      "fingerprint": "5b4f9a63eeee341ca506b0a57445a45f5c46a806bb00ce8e70127741d458fdab"
+    },
+    {
+      "name": "toy4_retained",
+      "cz": 477,
+      "depth": 1820,
+      "idealProbability": 0.6789823986654311,
+      "fingerprint": "424f053330756e2401fcb0eb612ec72b17f8cf4657ef7a6e4f7bf6b4cc0b4c93"
+    },
+    {
+      "name": "toy5_retained",
+      "cz": 477,
+      "depth": 1834,
+      "idealProbability": 0.6789823986654314,
+      "fingerprint": "5dc1f8f8583339841894c9c3c609c03356808de4a5cf98cecb0d07a0ae922f06"
+    },
+    {
+      "name": "toy5_reset_work",
+      "cz": 477,
+      "depth": 1842,
+      "idealProbability": 0.11557649437516392,
+      "fingerprint": "7d0347d314683a09d73140ef681656f735b26ce2241685479a0c9cdf6452338e"
+    },
+    {
+      "name": "toy6_reset_work",
+      "cz": 479,
+      "depth": 1850,
+      "idealProbability": 0.11691646909653929,
+      "fingerprint": "587ed10e024ed1c2480624b18e6a0aa40b009e54740775616e230ad6ae8761cd"
+    },
+    {
+      "name": "toy6_retained",
+      "cz": 479,
+      "depth": 1845,
+      "idealProbability": 0.6858552651401597,
+      "fingerprint": "5cda98a5e15d4f16a1a2763ad791668e93da80d2abe3f2cd60baf1ab2053f621"
+    },
+    {
+      "name": "control_copy_one",
+      "cz": 0,
+      "depth": 31,
+      "idealProbability": 1,
+      "fingerprint": "cf68a24699101764782d6faa74043675d167714966614a03be80f800a30e37ad"
+    }
+  ],
+  "power": {
+    "model": "archived_plus_wait",
+    "shotsPerPub": 768,
+    "totalShots": 10752,
+    "minRetainedCount": 838,
+    "minDifferenceCount": 373,
+    "conditionalPower": 0.9161490117771134
+  },
+  "hardwareReady": false,
+  "liveAdmission": false,
+  "executionAuthorized": false,
+  "qpuSeconds": 0
+}

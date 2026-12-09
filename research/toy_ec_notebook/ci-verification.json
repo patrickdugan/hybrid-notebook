@@ -1,0 +1,94 @@
+{
+  "schema": "toy-ec-notebook-hosted-verification-v1",
+  "executableCommit": "f9264d7de073b07c0c068d5dd8994df0125b2a8b",
+  "workflows": [
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48055632560,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC notebook CPU pilot",
+      "id": 48055632820,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifact": {
+    "id": 16164979489,
+    "sha256": "bb32e929f3fc8bbf700da06c2f370152a7ec4c38654a96cf224f8bdbacd9a551",
+    "bytes": 2417,
+    "zipCRCVerified": true,
+    "member": {
+      "name": "pilot.json",
+      "sha256": "37d0695e5028035909ef8a4802adf51db37a352c9a9f419af83123ecf19dfd14",
+      "gitBlob": "6bfd758bcf33b072409bcb42d59cb60874de80f1",
+      "bytes": 41178
+    }
+  },
+  "widths": {
+    "twoRegister": 13,
+    "sequentialCoherent": 8,
+    "recycledControl": 4
+  },
+  "maxDistributionTV": 9.473735289772288e-17,
+  "rows": [
+    {
+      "syntheticScalar": 1,
+      "coherent": 0.7682834516259835,
+      "recycled": 0.7682834516259835,
+      "reset": 0.11967055494874385,
+      "verifiedPlaintextProbability": 0.7682834516259835,
+      "verifiedSamples": 24,
+      "samples": 32
+    },
+    {
+      "syntheticScalar": 2,
+      "coherent": 0.7664353315015922,
+      "recycled": 0.7664353315015919,
+      "reset": 0.11916033671983778,
+      "verifiedPlaintextProbability": 0.7664353315015919,
+      "verifiedSamples": 27,
+      "samples": 32
+    },
+    {
+      "syntheticScalar": 3,
+      "coherent": 0.7664353315015923,
+      "recycled": 0.766435331501592,
+      "reset": 0.1191603367198378,
+      "verifiedPlaintextProbability": 0.766435331501592,
+      "verifiedSamples": 28,
+      "samples": 32
+    },
+    {
+      "syntheticScalar": 4,
+      "coherent": 0.7664353315015922,
+      "recycled": 0.7664353315015918,
+      "reset": 0.11916033671983779,
+      "verifiedPlaintextProbability": 0.7664353315015918,
+      "verifiedSamples": 20,
+      "samples": 32
+    },
+    {
+      "syntheticScalar": 5,
+      "coherent": 0.766435331501592,
+      "recycled": 0.766435331501592,
+      "reset": 0.11916033671983775,
+      "verifiedPlaintextProbability": 0.766435331501592,
+      "verifiedSamples": 26,
+      "samples": 32
+    },
+    {
+      "syntheticScalar": 6,
+      "coherent": 0.7682414899560618,
+      "recycled": 0.7682414899560616,
+      "reset": 0.11965529615968137,
+      "verifiedPlaintextProbability": 0.7682414899560616,
+      "verifiedSamples": 23,
+      "samples": 32
+    }
+  ],
+  "cpuOnly": true,
+  "qpuSeconds": 0
+}

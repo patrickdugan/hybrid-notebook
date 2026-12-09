@@ -1,0 +1,137 @@
+{
+  "schema": "toy-ec-native03-hosted-verification-v1",
+  "executableCommit": "c88a959014eab87cc3384746ab703b7ff4cacdd9",
+  "workflow": 48061426589,
+  "job": 147460196459,
+  "workflowsAtCheck": [
+    {
+      "name": "Toy EC notebook CPU pilot",
+      "id": 48061426612,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48061426573,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC historical topology and noise sensitivity",
+      "id": 48061426589,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC native width and circuit replay",
+      "id": 48061426461,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC precision and topology CPU study",
+      "id": 48061426555,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifact": {
+    "id": 16168142984,
+    "bytes": 116384,
+    "sha256": "8088dbc28cd53cb82d800ed458961ffaa7415f9cc56175dc9d073a23ad61e69c",
+    "zipCRCVerified": true,
+    "members": [
+      {
+        "name": "progress.jsonl",
+        "bytes": 8211,
+        "sha256": "fef6e8897d03c7da3de8952c5869e4780be66f03dd8d880ebdf7c78f4ddd061c",
+        "gitBlob": "53f85ea263c18be0cdc73079cc987a8e1541b49b"
+      },
+      {
+        "name": "receipt.json",
+        "bytes": 430488,
+        "sha256": "0f34f26225fd065be66a6c593d38c786b10324cf06481c1cc394af8c08e9eec7",
+        "gitBlob": "70a1058368368d7c9fa841cdf8c1a0b35019ddf2"
+      },
+      {
+        "name": "summary.json",
+        "bytes": 2985,
+        "sha256": "aa456d7001a6091bd55de31cec463d2c00d41142fac7d482cd55ac902bf0e7cf",
+        "gitBlob": "5a23132c77923535f6f7592651c3373011900764"
+      }
+    ]
+  },
+  "independentDownloadedArchiveAudit": {
+    "histograms": 48,
+    "normalized": true,
+    "nonnegativeWithinTolerance": true,
+    "progressRowsMatched": true,
+    "summaryMatched": true,
+    "finiteRecoveryScoresRecomputed": true,
+    "uniformAcceptanceRecomputed": true,
+    "allFourScreenDecisionsRecomputed": true
+  },
+  "selftests": 6,
+  "modelComparisons": 48,
+  "maxIdealTV": 3.192690794899533e-15,
+  "historical": {
+    "archiveBlob": "66f3a6539f8e3fc5fa1b8e0dbbbdcc2a0550c3b9",
+    "calibrationTimestamp": "2026-12-08 17:31:39+08:00",
+    "usablePropertySites": 155,
+    "usableUndirectedCZLinks": 173,
+    "degreeThreeStars": 45,
+    "sitesInStars": 126,
+    "edgesInStars": 135,
+    "errorSamples": {
+      "oneQ": {
+        "median": 0.0003116475332916611
+      },
+      "twoQ": {
+        "median": 0.0024834587440283606
+      },
+      "readout": {
+        "median": 0.01080322265625
+      }
+    },
+    "liveTargetVerified": false,
+    "physicalPathSelected": false
+  },
+  "modeledResults": [
+    {
+      "model": "ideal",
+      "retainedMean": 0.6812886129460699,
+      "resetMean": 0.11603332514166402,
+      "minimumGap": 0.563405904290267,
+      "minimumUniformMargin": 0.5696073986654309,
+      "modeledScreenPass": true
+    },
+    {
+      "model": "optimistic",
+      "retainedMean": 0.5085091166628866,
+      "resetMean": 0.1134803139844968,
+      "minimumGap": 0.3917024578606915,
+      "minimumUniformMargin": 0.3952126768425811,
+      "modeledScreenPass": true
+    },
+    {
+      "model": "archived_median",
+      "retainedMean": 0.23204165054124495,
+      "resetMean": 0.10842938956189663,
+      "minimumGap": 0.12099586205717566,
+      "minimumUniformMargin": 0.11832152602699636,
+      "modeledScreenPass": true
+    },
+    {
+      "model": "archived_plus_wait",
+      "retainedMean": 0.19812800682728504,
+      "resetMean": 0.10703570747291591,
+      "minimumGap": 0.08872169410652611,
+      "minimumUniformMargin": 0.0847477464577697,
+      "modeledScreenPass": true
+    }
+  ],
+  "hardwareReady": false,
+  "liveTargetVerified": false,
+  "physicalPathSelected": false,
+  "qpuSeconds": 0
+}

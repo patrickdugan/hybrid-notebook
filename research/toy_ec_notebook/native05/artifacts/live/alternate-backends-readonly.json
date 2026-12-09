@@ -1,0 +1,95 @@
+{
+  "checked_at_utc": "2026-12-08T15:17:36.325779+00:00",
+  "fez_job_status": "QUEUED",
+  "remaining_seconds": 53,
+  "backends": [
+    {
+      "name": "ibm_fez",
+      "operational": true,
+      "status": "maintenance",
+      "pending_jobs": 30,
+      "dynamic_circuits": true,
+      "registered_instructions": [
+        "cz",
+        "if_else",
+        "measure",
+        "reset",
+        "rz",
+        "sx",
+        "x"
+      ],
+      "width": 156,
+      "dt_seconds": 4e-09,
+      "max_shots": 100000,
+      "max_pubs": 300
+    },
+    {
+      "name": "ibm_kingston",
+      "operational": true,
+      "status": "maintenance",
+      "pending_jobs": 32,
+      "dynamic_circuits": true,
+      "registered_instructions": [
+        "cz",
+        "if_else",
+        "measure",
+        "reset",
+        "rz",
+        "sx",
+        "x"
+      ],
+      "width": 156,
+      "dt_seconds": 4e-09,
+      "max_shots": 100000,
+      "max_pubs": 300,
+      "compatible_nested_mappings": 1274,
+      "example_mapping": [
+        71,
+        70,
+        58,
+        72,
+        69,
+        51,
+        73,
+        68,
+        50,
+        74,
+        67
+      ]
+    },
+    {
+      "name": "ibm_marrakesh",
+      "operational": true,
+      "status": "maintenance",
+      "pending_jobs": 20,
+      "dynamic_circuits": true,
+      "registered_instructions": [
+        "cz",
+        "if_else",
+        "measure",
+        "reset",
+        "rz",
+        "sx",
+        "x"
+      ],
+      "width": 156,
+      "dt_seconds": 4e-09,
+      "max_shots": 100000,
+      "max_pubs": 300,
+      "compatible_nested_mappings": 1234,
+      "example_mapping": [
+        107,
+        106,
+        97,
+        108,
+        105,
+        87,
+        109,
+        104,
+        86,
+        118,
+        103
+      ]
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "schema": "toy-ec-native04-admission-v1",
+  "mode": "synthetic_offline",
+  "checkedAtUtc": "2026-12-08T13:14:34.717720+00:00",
+  "artifactSha256": "c109ae2cae7d68db35aaab5eb41e2246ffda4fa91c6e951926dfb9c584d4f19a",
+  "compactQpySha256": "ad402c99b7803e69f92d0d9fc29e1116974817d852ea35b6ee9271b6559253f8",
+  "capSeconds": 9,
+  "proposedReserveSeconds": 50,
+  "remainingSeconds": null,
+  "allocationSufficient": false,
+  "liveTargetVerified": false,
+  "physicalMappingSelectedLive": false,
+  "providerConservativeBoundEstablished": false,
+  "hardwareReady": false,
+  "executionAuthorized": false,
+  "actualSubmissionCalls": 0,
+  "qpuSeconds": 0,
+  "backend": "synthetic_offline",
+  "eligibleOrderedStars": 12,
+  "selectedSites": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "topCandidates": [
+    {
+      "sites": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weightedErrorQuote": 16.809899999999992,
+      "worstUsedCZError": 0.0021
+    },
+    {
+      "sites": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "weightedErrorQuote": 16.809899999999992,
+      "worstUsedCZError": 0.0021
+    },
+    {
+      "sites": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "weightedErrorQuote": 16.809899999999992,
+      "worstUsedCZError": 0.0021
+    },
+    {
+      "sites": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "weightedErrorQuote": 16.809899999999992,
+      "worstUsedCZError": 0.0021
+    },
+    {
+      "sites": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "weightedErrorQuote": 16.809899999999992,
+      "worstUsedCZError": 0.0021
+    },
+    {
+      "sites": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "weightedErrorQuote": 16.809899999999992,
+      "worstUsedCZError": 0.0021
+    },
+    {
+      "sites": [
+        4,
+        1,
+        5,
+        7
+      ],
+      "weightedErrorQuote": 17.936099999999993,
+      "worstUsedCZError": 0.0024000000000000002
+    },
+    {
+      "sites": [
+        4,
+        1,
+        7,
+        5
+      ],
+      "weightedErrorQuote": 17.936099999999993,
+      "worstUsedCZError": 0.0024000000000000002
+    },
+    {
+      "sites": [
+        4,
+        5,
+        7,
+        1
+      ],
+      "weightedErrorQuote": 17.961899999999993,
+      "worstUsedCZError": 0.0024000000000000002
+    },
+    {
+      "sites": [
+        4,
+        7,
+        5,
+        1
+      ],
+      "weightedErrorQuote": 17.961899999999993,
+      "worstUsedCZError": 0.0024000000000000002
+    }
+  ],
+  "physicalSignatures": [
+    {
+      "name": "control_copy_zero",
+      "sha256": "fa8535f840092172e9426ba62825dc936f4b0e70ebd0482b4ff0d76316b24eac"
+    },
+    {
+      "name": "toy1_retained",
+      "sha256": "c8719649d525a6d5c7d00401d9f67f1426666dcd0178ff6eeaebd1948d8c233a"
+    },
+    {
+      "name": "toy1_reset_work",
+      "sha256": "117fb11efe27175a20df6d8a497f2dadcb94f5bb07c7516ee7a1d2e66299fa57"
+    },
+    {
+      "name": "toy2_reset_work",
+      "sha256": "6ec19357aafb9f82ab3392ddb14d83713684154619ce4744bd76ecb5c34c115f"
+    },
+    {
+      "name": "toy2_retained",
+      "sha256": "f32fcfd70fe5f5a3f9681927085ef04a15577707c9dc04e07afe84de1f16414e"
+    },
+    {
+      "name": "toy3_retained",
+      "sha256": "164ec6b1fa2fbbc179a79b8c60db0a08e6a98dd3b05c0bad3120b4069283d337"
+    },
+    {
+      "name": "toy3_reset_work",
+      "sha256": "7e4de632f78a7baf9ce4a4e7f9c3bf681bd98eb4da3423e10c8d154506b0df48"
+    },
+    {
+      "name": "toy4_reset_work",
+      "sha256": "ab10fa00442eae127f09268264acd0af847cd425112457d3281e4f3033cc8294"
+    },
+    {
+      "name": "toy4_retained",
+      "sha256": "b9ca50222cc02d8a049127709d418cd6fa7a7df48932f6710c1eb945fa52c39e"
+    },
+    {
+      "name": "toy5_retained",
+      "sha256": "e9dfedf09252baf7950ffddf52278233fd40a3ea996eaf4b68055c2c10969412"
+    },
+    {
+      "name": "toy5_reset_work",
+      "sha256": "76dec8825516ab52a249a4c8fb2a5b63dd8d918180966dcb9100c2fba9a256cc"
+    },
+    {
+      "name": "toy6_reset_work",
+      "sha256": "ebd70fd02c7b6ee709c8847063f46661cc4fcface75c6cce75084e96a3b42ded"
+    },
+    {
+      "name": "toy6_retained",
+      "sha256": "9b2ba414d4de8e7227c21fa945f50a03202894544d60b181286a10e80d3ce53f"
+    },
+    {
+      "name": "control_copy_one",
+      "sha256": "2ae97c442f1e73813463d73008523dfc5ee4f727665837e2fba59b702e3dce5c"
+    }
+  ],
+  "reviewOnlyPhysicalQpySha256": "440318f0f7a9e633afe93235c398ac67a4e68a13c9c7b8441bb1a2fbbe25df56",
+  "embeddingAndQpyRoundTripVerified": 14,
+  "timing": {
+    "serialComponents": [
+      {
+        "name": "control_copy_zero",
+        "serialAllBranchesSeconds": 2.6919999999999996e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.3471999999999999e-05,
+          "measure": 1.3279999999999998e-05,
+          "x": 1.68e-07
+        },
+        "conditionalCount": 7
+      },
+      {
+        "name": "toy1_retained",
+        "serialAllBranchesSeconds": 8.520399999999945e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.3471999999999999e-05,
+          "rz": 0.0,
+          "sx": 2.4479999999999447e-05,
+          "cz": 3.2844000000000006e-05,
+          "x": 1.1279999999999992e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy1_reset_work",
+        "serialAllBranchesSeconds": 9.023199999999946e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.8523999999999997e-05,
+          "rz": 0.0,
+          "sx": 2.4407999999999452e-05,
+          "cz": 3.2844000000000006e-05,
+          "x": 1.175999999999999e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy2_reset_work",
+        "serialAllBranchesSeconds": 9.056799999999944e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.8523999999999997e-05,
+          "rz": 0.0,
+          "sx": 2.471999999999943e-05,
+          "cz": 3.2844000000000006e-05,
+          "x": 1.1999999999999989e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy2_retained",
+        "serialAllBranchesSeconds": 8.544399999999943e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.3471999999999999e-05,
+          "rz": 0.0,
+          "sx": 2.474399999999943e-05,
+          "cz": 3.2844000000000006e-05,
+          "x": 1.1039999999999993e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy3_retained",
+        "serialAllBranchesSeconds": 8.34279999999995e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.3471999999999999e-05,
+          "rz": 0.0,
+          "sx": 2.3759999999999495e-05,
+          "cz": 3.1620000000000006e-05,
+          "x": 1.2959999999999985e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy3_reset_work",
+        "serialAllBranchesSeconds": 8.85039999999995e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.8523999999999997e-05,
+          "rz": 0.0,
+          "sx": 2.36639999999995e-05,
+          "cz": 3.1620000000000006e-05,
+          "x": 1.415999999999998e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy4_reset_work",
+        "serialAllBranchesSeconds": 8.960799999999946e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.8523999999999997e-05,
+          "rz": 0.0,
+          "sx": 2.428799999999946e-05,
+          "cz": 3.2436000000000006e-05,
+          "x": 1.0799999999999994e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy4_retained",
+        "serialAllBranchesSeconds": 8.445999999999946e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.3471999999999999e-05,
+          "rz": 0.0,
+          "sx": 2.428799999999946e-05,
+          "cz": 3.2436000000000006e-05,
+          "x": 9.839999999999998e-07,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy5_retained",
+        "serialAllBranchesSeconds": 8.455599999999947e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.3471999999999999e-05,
+          "rz": 0.0,
+          "sx": 2.411999999999947e-05,
+          "cz": 3.2436000000000006e-05,
+          "x": 1.2479999999999987e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy5_reset_work",
+        "serialAllBranchesSeconds": 8.977599999999947e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.8523999999999997e-05,
+          "rz": 0.0,
+          "sx": 2.411999999999947e-05,
+          "cz": 3.2436000000000006e-05,
+          "x": 1.415999999999998e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy6_reset_work",
+        "serialAllBranchesSeconds": 8.993599999999946e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.8523999999999997e-05,
+          "rz": 0.0,
+          "sx": 2.426399999999946e-05,
+          "cz": 3.2572000000000006e-05,
+          "x": 1.2959999999999985e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "toy6_retained",
+        "serialAllBranchesSeconds": 8.481199999999946e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.3471999999999999e-05,
+          "rz": 0.0,
+          "sx": 2.426399999999946e-05,
+          "cz": 3.2572000000000006e-05,
+          "x": 1.2239999999999988e-06,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 12
+      },
+      {
+        "name": "control_copy_one",
+        "serialAllBranchesSeconds": 2.6943999999999998e-05,
+        "durationComponentsSeconds": {
+          "reset": 1.3471999999999999e-05,
+          "x": 1.92e-07,
+          "measure": 1.3279999999999998e-05
+        },
+        "conditionalCount": 7
+      }
+    ],
+    "repDelaySeconds": 0.00025,
+    "initSeconds": 1.684e-06,
+    "scenarios": [
+      {
+        "hypotheticalChunks": 1,
+        "extraLatencyPerConditionSeconds": 0.0,
+        "modeledSeconds": 6.263199999999999,
+        "withinProposedCap": true
+      },
+      {
+        "hypotheticalChunks": 1,
+        "extraLatencyPerConditionSeconds": 1e-06,
+        "modeledSeconds": 6.279119103999998,
+        "withinProposedCap": true
+      },
+      {
+        "hypotheticalChunks": 1,
+        "extraLatencyPerConditionSeconds": 5e-06,
+        "modeledSeconds": 6.713813247999995,
+        "withinProposedCap": true
+      },
+      {
+        "hypotheticalChunks": 1,
+        "extraLatencyPerConditionSeconds": 1e-05,
+        "modeledSeconds": 7.266773247999995,
+        "withinProposedCap": true
+      },
+      {
+        "hypotheticalChunks": 2,
+        "extraLatencyPerConditionSeconds": 0.0,
+        "modeledSeconds": 8.2632,
+        "withinProposedCap": true
+      },
+      {
+        "hypotheticalChunks": 2,
+        "extraLatencyPerConditionSeconds": 1e-06,
+        "modeledSeconds": 8.279119103999998,
+        "withinProposedCap": true
+      },
+      {
+        "hypotheticalChunks": 2,
+        "extraLatencyPerConditionSeconds": 5e-06,
+        "modeledSeconds": 8.713813247999994,
+        "withinProposedCap": true
+      },
+      {
+        "hypotheticalChunks": 2,
+        "extraLatencyPerConditionSeconds": 1e-05,
+        "modeledSeconds": 9.266773247999996,
+        "withinProposedCap": false
+      },
+      {
+        "hypotheticalChunks": 3,
+        "extraLatencyPerConditionSeconds": 0.0,
+        "modeledSeconds": 10.2632,
+        "withinProposedCap": false
+      },
+      {
+        "hypotheticalChunks": 3,
+        "extraLatencyPerConditionSeconds": 1e-06,
+        "modeledSeconds": 10.279119103999998,
+        "withinProposedCap": false
+      },
+      {
+        "hypotheticalChunks": 3,
+        "extraLatencyPerConditionSeconds": 5e-06,
+        "modeledSeconds": 10.713813247999994,
+        "withinProposedCap": false
+      },
+      {
+        "hypotheticalChunks": 3,
+        "extraLatencyPerConditionSeconds": 1e-05,
+        "modeledSeconds": 11.266773247999996,
+        "withinProposedCap": false
+      }
+    ],
+    "providerConservativeBoundEstablished": false,
+    "scope": "All branch bodies charged serially. Old 350us floor, nominal 2s/chunk and .5s contingency; conditional latency grid illustrative, not provider bound."
+  },
+  "mockWireSha256": "9ad52c69d9d066cfdf8119b7336b5a42046ff98f902e7da94ef40ef2413f3f56",
+  "wirePubOrder": [
+    "control_copy_zero",
+    "toy1_retained",
+    "toy1_reset_work",
+    "toy2_reset_work",
+    "toy2_retained",
+    "toy3_retained",
+    "toy3_reset_work",
+    "toy4_reset_work",
+    "toy4_retained",
+    "toy5_retained",
+    "toy5_reset_work",
+    "toy6_reset_work",
+    "toy6_retained",
+    "control_copy_one"
+  ],
+  "wireShotsPerPub": 768,
+  "wireSignaturesVerified": 14,
+  "mockTransportCalls": 1,
+  "schedulerTimingRequested": true,
+  "twirling": false,
+  "dd": false,
+  "initialization": true,
+  "negativeControls": 3,
+  "softwareChecksPassed": true
+}

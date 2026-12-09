@@ -1,0 +1,56 @@
+name: CBC11 joint routing and lifetime patterns
+on:
+  pull_request:
+    paths:
+      - 'research/coherence_budget/**'
+      - 'paper/strategy9/ix43q_phase_depth/results/calibration.json'
+      - '.github/workflows/cbc11.yml'
+  push:
+    paths:
+      - 'research/coherence_budget/**'
+      - 'paper/strategy9/ix43q_phase_depth/results/calibration.json'
+      - '.github/workflows/cbc11.yml'
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node research/coherence_budget/cbc11/verify.mjs
+  replay:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - kind: control
+            start: 0
+            stop: 23
+          - kind: control
+            start: 23
+            stop: 41
+          - kind: case
+            start: 0
+            stop: 3
+          - kind: case
+            start: 3
+            stop: 6
+          - kind: case
+            start: 6
+            stop: 9
+          - kind: case
+            start: 9
+            stop: 11
+          - kind: case
+            start: 11
+            stop: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --max-old-space-size=6144 research/coherence_budget/cbc11/study.mjs ${{ matrix.kind }} ${{ matrix.start }} ${{ matrix.stop }} > /tmp/part.json
+          diff -q research/coherence_budget/cbc11/parts/${{ matrix.kind }}-${{ matrix.start }}-${{ matrix.stop }}.json /tmp/part.json

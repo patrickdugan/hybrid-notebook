@@ -1,0 +1,164 @@
+{
+  "schema": "toy-ec-native04-v1",
+  "scope": "One proposed matched four-qubit hardware retention test for the fixed seven-point synthetic F5 fixture. No external cryptographic inputs or general curve support. CPU preparation only.",
+  "parent": {
+    "commit": "8b700411c53f818143715e7c8b504fa0c2d3b62e",
+    "studyBlob": "0c043dd67318c8249de5d6e6b6aff0c32ae181f1",
+    "progressBlob": "53f85ea263c18be0cdc73079cc987a8e1541b49b"
+  },
+  "qiskit": "2.6.2",
+  "numpy": "2.3.5",
+  "runtimeForReview": "0.52.0",
+  "bitsPerEstimate": 4,
+  "width": 4,
+  "classicalBits": 10,
+  "unusedClassicalBits": [
+    4,
+    9
+  ],
+  "graph": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "policy": "graph_priced_polarity",
+  "syntheticScalars": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "roster": [
+    {
+      "name": "control_copy_zero",
+      "kind": "control",
+      "expected": "0000000000"
+    },
+    {
+      "name": "toy1_retained",
+      "kind": "synthetic",
+      "d": 1,
+      "arm": "retained"
+    },
+    {
+      "name": "toy1_reset_work",
+      "kind": "synthetic",
+      "d": 1,
+      "arm": "reset_work"
+    },
+    {
+      "name": "toy2_reset_work",
+      "kind": "synthetic",
+      "d": 2,
+      "arm": "reset_work"
+    },
+    {
+      "name": "toy2_retained",
+      "kind": "synthetic",
+      "d": 2,
+      "arm": "retained"
+    },
+    {
+      "name": "toy3_retained",
+      "kind": "synthetic",
+      "d": 3,
+      "arm": "retained"
+    },
+    {
+      "name": "toy3_reset_work",
+      "kind": "synthetic",
+      "d": 3,
+      "arm": "reset_work"
+    },
+    {
+      "name": "toy4_reset_work",
+      "kind": "synthetic",
+      "d": 4,
+      "arm": "reset_work"
+    },
+    {
+      "name": "toy4_retained",
+      "kind": "synthetic",
+      "d": 4,
+      "arm": "retained"
+    },
+    {
+      "name": "toy5_retained",
+      "kind": "synthetic",
+      "d": 5,
+      "arm": "retained"
+    },
+    {
+      "name": "toy5_reset_work",
+      "kind": "synthetic",
+      "d": 5,
+      "arm": "reset_work"
+    },
+    {
+      "name": "toy6_reset_work",
+      "kind": "synthetic",
+      "d": 6,
+      "arm": "reset_work"
+    },
+    {
+      "name": "toy6_retained",
+      "kind": "synthetic",
+      "d": 6,
+      "arm": "retained"
+    },
+    {
+      "name": "control_copy_one",
+      "kind": "control",
+      "expected": "0111101111"
+    }
+  ],
+  "shotsPerPub": 768,
+  "totalShots": 10752,
+  "selectedShotsPerArm": 4608,
+  "planning": {
+    "candidateShots": [
+      256,
+      512,
+      768,
+      1024
+    ],
+    "model": "archived_plus_wait",
+    "minimumConditionalPower": 0.9,
+    "probability": "exact binomial convolution for six independent fixed-case groups per arm; conditional on control quality",
+    "expectedPowerAtSelected": 0.9161490117770877
+  },
+  "statistics": {
+    "familySize": 2,
+    "alpha": 0.05,
+    "margin": 0.05,
+    "controlMinExact": 0.8,
+    "primary": "Both simultaneous lower bounds for equal-case mean retained minus reset and retained minus uniform >=0.05, and both deterministic copy controls >=0.80 exact. Fixed all-six roster. Per-case rates descriptive only.",
+    "noPoolingWithPrior": true,
+    "noAdaptiveLooks": true
+  },
+  "hardware": {
+    "backend": "ibm_fez",
+    "maximumJobs": 1,
+    "proposedCapSeconds": 9,
+    "proposedReserveSeconds": 50,
+    "lastRecordedBalanceSeconds": 59,
+    "requiredLiveBalanceSeconds": 59,
+    "historicalOneChunkProxySeconds": 6.2632,
+    "historicalTwoChunkProxySeconds": 8.2632,
+    "providerBoundEstablished": false,
+    "executionAuthorized": false,
+    "liveAdmission": false
+  },
+  "qpuSeconds": 0
+}

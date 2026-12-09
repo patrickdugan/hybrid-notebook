@@ -1,0 +1,164 @@
+{
+  "schema": "toy-ec-native04-analysis-v1",
+  "totalShots": 10752,
+  "perPub": [
+    {
+      "name": "control_copy_zero",
+      "kind": "control",
+      "exact": 729,
+      "shots": 768
+    },
+    {
+      "name": "toy1_retained",
+      "d": 1,
+      "arm": "retained",
+      "accepted": 124,
+      "shots": 768,
+      "rate": 0.16145833333333334,
+      "uniform": 0.11328125
+    },
+    {
+      "name": "toy1_reset_work",
+      "d": 1,
+      "arm": "reset_work",
+      "accepted": 81,
+      "shots": 768,
+      "rate": 0.10546875,
+      "uniform": 0.11328125
+    },
+    {
+      "name": "toy2_reset_work",
+      "d": 2,
+      "arm": "reset_work",
+      "accepted": 69,
+      "shots": 768,
+      "rate": 0.08984375,
+      "uniform": 0.109375
+    },
+    {
+      "name": "toy2_retained",
+      "d": 2,
+      "arm": "retained",
+      "accepted": 114,
+      "shots": 768,
+      "rate": 0.1484375,
+      "uniform": 0.109375
+    },
+    {
+      "name": "toy3_retained",
+      "d": 3,
+      "arm": "retained",
+      "accepted": 92,
+      "shots": 768,
+      "rate": 0.11979166666666667,
+      "uniform": 0.109375
+    },
+    {
+      "name": "toy3_reset_work",
+      "d": 3,
+      "arm": "reset_work",
+      "accepted": 69,
+      "shots": 768,
+      "rate": 0.08984375,
+      "uniform": 0.109375
+    },
+    {
+      "name": "toy4_reset_work",
+      "d": 4,
+      "arm": "reset_work",
+      "accepted": 70,
+      "shots": 768,
+      "rate": 0.09114583333333333,
+      "uniform": 0.109375
+    },
+    {
+      "name": "toy4_retained",
+      "d": 4,
+      "arm": "retained",
+      "accepted": 98,
+      "shots": 768,
+      "rate": 0.12760416666666666,
+      "uniform": 0.109375
+    },
+    {
+      "name": "toy5_retained",
+      "d": 5,
+      "arm": "retained",
+      "accepted": 98,
+      "shots": 768,
+      "rate": 0.12760416666666666,
+      "uniform": 0.109375
+    },
+    {
+      "name": "toy5_reset_work",
+      "d": 5,
+      "arm": "reset_work",
+      "accepted": 87,
+      "shots": 768,
+      "rate": 0.11328125,
+      "uniform": 0.109375
+    },
+    {
+      "name": "toy6_reset_work",
+      "d": 6,
+      "arm": "reset_work",
+      "accepted": 65,
+      "shots": 768,
+      "rate": 0.08463541666666667,
+      "uniform": 0.109375
+    },
+    {
+      "name": "toy6_retained",
+      "d": 6,
+      "arm": "retained",
+      "accepted": 109,
+      "shots": 768,
+      "rate": 0.14192708333333334,
+      "uniform": 0.109375
+    },
+    {
+      "name": "control_copy_one",
+      "kind": "control",
+      "exact": 654,
+      "shots": 768
+    }
+  ],
+  "aggregateCounts": {
+    "retained": 635,
+    "reset_work": 441
+  },
+  "retainedMean": 0.13780381944444445,
+  "resetMean": 0.095703125,
+  "uniformMean": 0.11002604166666667,
+  "simultaneous95": {
+    "retainedMinusUniform": {
+      "estimate": 0.027777777777777776,
+      "interval": [
+        0.005972266533997347,
+        0.0495832890215582
+      ]
+    },
+    "retainedMinusReset": {
+      "estimate": 0.04210069444444445,
+      "interval": [
+        0.011263044709011148,
+        0.07293834417987774
+      ]
+    }
+  },
+  "thresholds": {
+    "minRetainedCount": 838,
+    "minDifferenceCount": 373,
+    "margin": 0.05
+  },
+  "controls": {
+    "control_copy_zero": 0.94921875,
+    "control_copy_one": 0.8515625
+  },
+  "qualityPass": true,
+  "primaryPass": false,
+  "scope": "one frozen six-case synthetic matched test; independent-shot assumption; no per-case significance or general cryptographic claim",
+  "job_id": "dcc0gc4o36ts73d6io6g",
+  "counts_sha256": "cd46caf3df34838f014fe8a31519917caccd902e315cf0c8ebec86c4428c6cea",
+  "execution_sha256": "9a80ca43f482312479ecbcf1cb82bc5a335adb1533343d6af291ddd484da4454"
+}

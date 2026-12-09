@@ -1,0 +1,72 @@
+{
+  "schema": "toy-ec-native03-v1",
+  "scope": "historical property-graph and exact small mixed-state sensitivity audit for the fixed F5 seven-point synthetic fixture; no live device access, external keys, QPY or submission",
+  "parent": {
+    "commit": "e212b374399ea34ed369daae51d1e3f01ef4d7e6",
+    "studyBlob": "e4a77bac578ae6faaab56d31895763e43b344db2",
+    "verificationBlob": "b5c853cab21d9bc1abcdd769fd5de82c75e3ea2f"
+  },
+  "archive": {
+    "path": "research/shor_toy_efficiency/shor_final10/period_confirmation/hardware_execution/fez-backend-properties.json.gz",
+    "gitBlob": "66f3a6539f8e3fc5fa1b8e0dbbbdcc2a0550c3b9"
+  },
+  "bits": 4,
+  "graph": "star_control",
+  "policy": "graph_priced_polarity",
+  "scalars": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "arms": [
+    "retained",
+    "reset_work"
+  ],
+  "qiskit": "2.6.2",
+  "numpy": "2.3.5",
+  "noise": [
+    {
+      "name": "ideal",
+      "kind": "fixed",
+      "oneQ": 0,
+      "twoQ": 0,
+      "readout": 0,
+      "resetFlip": 0,
+      "spectatorPhaseFlip": 0
+    },
+    {
+      "name": "optimistic",
+      "kind": "fixed",
+      "oneQ": 0.0001,
+      "twoQ": 0.0005,
+      "readout": 0.0025,
+      "resetFlip": 0.0005,
+      "spectatorPhaseFlip": 0
+    },
+    {
+      "name": "archived_median",
+      "kind": "archive",
+      "resetFlip": 0.001,
+      "spectatorPhaseFlip": 0
+    },
+    {
+      "name": "archived_plus_wait",
+      "kind": "archive",
+      "resetFlip": 0.001,
+      "spectatorPhaseFlip": 0.01
+    }
+  ],
+  "noiseSemantics": "One/two-qubit average error converted to local trace-and-replace depolarization; virtual RZ noiseless. Symmetric classical record flips after physical projection, reset prepares mixed computational state. Illustrative spectator phase flips on other wires after each measurement/reset. No fitted noise parameters, gate time or drift extrapolation.",
+  "checks": {
+    "idealTV": 1e-9,
+    "massTolerance": 1e-9,
+    "negativeProbabilityTolerance": 1e-11,
+    "matchedGap": 0.05,
+    "scope": "Modeled retention-gap screen only. All six must exceed uniform and their noisy reset sham by at least five percentage points; no hardware claim."
+  },
+  "hardwareReady": false,
+  "qpuSeconds": 0
+}

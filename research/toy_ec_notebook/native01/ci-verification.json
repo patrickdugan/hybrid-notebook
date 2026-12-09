@@ -1,0 +1,325 @@
+{
+  "schema": "toy-ec-native01-hosted-verification-v1",
+  "executableCommit": "61c692d0947741ad7bf29f32fef3fb9ff729c891",
+  "workflows": [
+    {
+      "name": "Toy EC notebook CPU pilot",
+      "id": 48057746535,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "id": 48057746281,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Toy EC native width and circuit replay",
+      "id": 48057746382,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "priorExecutableCommit": "22d3640068191d1ae25bbe623c95f7bca9dc6e86",
+  "priorWorkflow": 48057577838,
+  "priorArtifact": {
+    "id": 16165463123,
+    "sha256": "eef4777d469ca3bd9850b960e6803e9c45d47dee62a7ab65098b827589c8c739"
+  },
+  "artifact": {
+    "id": 16166497539,
+    "workflow": 48057746382,
+    "sha256": "b9e0ecc6b3cd9dff10a0626aa2dbdf884503524b6b140272598d3a075a13cdb8",
+    "bytes": 9838,
+    "gitBlob": "8ff0de033233c13d344758035faa9bdf585784ed",
+    "zipCRCVerified": true,
+    "members": [
+      {
+        "name": "receipt.json",
+        "bytes": 109011,
+        "sha256": "934341aa5cc5719a623bb2fe3d388b219831d4971a5e97f6a917fea5c6287642",
+        "gitBlob": "202ad945eb47cef25bca3ce443f65e29b8d508a7"
+      },
+      {
+        "name": "summary.json",
+        "bytes": 17519,
+        "sha256": "80f360349e4c31cd3a9111a440d83af5f8e05cfc980b3c9ebed3200d54bedb16",
+        "gitBlob": "5934d93c396e84253bca3c9eec6c56e18c49966a"
+      }
+    ],
+    "bothMembersByteIdenticalAcrossRuns": true
+  },
+  "allOracleColumns": 224,
+  "nativeTrials": 144,
+  "maxDistributionTV": 2.212368552482883e-14,
+  "maxDiscardedBranchMass": 4.922528650751194e-28,
+  "selected": [
+    {
+      "syntheticScalar": 1,
+      "arm": "two_register",
+      "cz": 992,
+      "conservativeDepth": 2860,
+      "seed": 431221,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 1,
+      "arm": "sequential_coherent",
+      "cz": 887,
+      "conservativeDepth": 3017,
+      "seed": 431220,
+      "synthesis": "dense_controlled",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 1,
+      "arm": "recycled_control",
+      "cz": 780,
+      "conservativeDepth": 2802,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 1,
+      "arm": "recycled_reset_work",
+      "cz": 780,
+      "conservativeDepth": 2809,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 2,
+      "arm": "two_register",
+      "cz": 1018,
+      "conservativeDepth": 2775,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 2,
+      "arm": "sequential_coherent",
+      "cz": 887,
+      "conservativeDepth": 3013,
+      "seed": 431220,
+      "synthesis": "dense_controlled",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 2,
+      "arm": "recycled_control",
+      "cz": 766,
+      "conservativeDepth": 2768,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 2,
+      "arm": "recycled_reset_work",
+      "cz": 766,
+      "conservativeDepth": 2774,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 3,
+      "arm": "two_register",
+      "cz": 1000,
+      "conservativeDepth": 2741,
+      "seed": 431221,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 3,
+      "arm": "sequential_coherent",
+      "cz": 887,
+      "conservativeDepth": 3009,
+      "seed": 431220,
+      "synthesis": "dense_controlled",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 3,
+      "arm": "recycled_control",
+      "cz": 748,
+      "conservativeDepth": 2715,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 3,
+      "arm": "recycled_reset_work",
+      "cz": 748,
+      "conservativeDepth": 2723,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 4,
+      "arm": "two_register",
+      "cz": 1006,
+      "conservativeDepth": 2795,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 4,
+      "arm": "sequential_coherent",
+      "cz": 887,
+      "conservativeDepth": 3015,
+      "seed": 431220,
+      "synthesis": "dense_controlled",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 4,
+      "arm": "recycled_control",
+      "cz": 771,
+      "conservativeDepth": 2781,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 4,
+      "arm": "recycled_reset_work",
+      "cz": 771,
+      "conservativeDepth": 2790,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 5,
+      "arm": "two_register",
+      "cz": 973,
+      "conservativeDepth": 2725,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 5,
+      "arm": "sequential_coherent",
+      "cz": 880,
+      "conservativeDepth": 2799,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 5,
+      "arm": "recycled_control",
+      "cz": 733,
+      "conservativeDepth": 2683,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 5,
+      "arm": "recycled_reset_work",
+      "cz": 733,
+      "conservativeDepth": 2688,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 6,
+      "arm": "two_register",
+      "cz": 982,
+      "conservativeDepth": 2777,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 6,
+      "arm": "sequential_coherent",
+      "cz": 887,
+      "conservativeDepth": 3010,
+      "seed": 431220,
+      "synthesis": "dense_controlled",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 6,
+      "arm": "recycled_control",
+      "cz": 744,
+      "conservativeDepth": 2714,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    },
+    {
+      "syntheticScalar": 6,
+      "arm": "recycled_reset_work",
+      "cz": 744,
+      "conservativeDepth": 2720,
+      "seed": 431220,
+      "synthesis": "reversible_weighted",
+      "cpuResourceScreen": false
+    }
+  ],
+  "medians": [
+    {
+      "arm": "two_register",
+      "width": 13,
+      "cz": 996,
+      "depth": 2776,
+      "measure": 10,
+      "reset": 0,
+      "conditionals": 0
+    },
+    {
+      "arm": "sequential_coherent",
+      "width": 8,
+      "cz": 887,
+      "depth": 3011.5,
+      "measure": 10,
+      "reset": 5,
+      "conditionals": 0
+    },
+    {
+      "arm": "recycled_control",
+      "width": 4,
+      "cz": 757,
+      "depth": 2741.5,
+      "measure": 10,
+      "reset": 10,
+      "conditionals": 20
+    },
+    {
+      "arm": "recycled_reset_work",
+      "width": 4,
+      "cz": 757,
+      "depth": 2748.5,
+      "measure": 10,
+      "reset": 13,
+      "conditionals": 20
+    }
+  ],
+  "idealRecoveryRange": [
+    0.7664353315015873,
+    0.7682834516259821
+  ],
+  "resetRecoveryRange": [
+    0.11916033671983736,
+    0.11967055494874354
+  ],
+  "resourceScreenPasses": 0,
+  "resourceScreenTotal": 24,
+  "qpuSeconds": 0,
+  "hardwareReady": false
+}

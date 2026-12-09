@@ -1,0 +1,76 @@
+{
+  "physical_sites": [
+    133,
+    132,
+    131,
+    130,
+    129,
+    118,
+    109,
+    108,
+    107,
+    106,
+    105,
+    117,
+    125,
+    124,
+    123,
+    136,
+    143,
+    144,
+    145,
+    146
+  ],
+  "physical_qpy_sha256": "0cd9898c4da6af9cbbc21a6c1f359affb4239fcd183df0a125b3774e4d9ff4b6",
+  "compact_qpy_sha256": "0bc546dbbf481852c016a47588d77a21f1338ae6766f52bf2676fb7d5c4e530c",
+  "pub_order": [
+    "hybrid_copy_zero",
+    "coherent_read_zero",
+    "hybrid_a",
+    "coherent_a",
+    "coherent_b",
+    "hybrid_b",
+    "coherent_read_one",
+    "hybrid_copy_one"
+  ],
+  "shots_per_pub": 1536,
+  "total_shots": 12288,
+  "checked_at_utc": "2026-12-09T04:07:04.279342+00:00",
+  "job_id": "dccd77ntgevs73f0lfl0",
+  "backend": "ibm_fez",
+  "status": "DONE",
+  "job_metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.0,qiskit-2.6.2*,qiskit_aer-0.18.2",
+    "timestamps": {
+      "created": "2026-12-09T04:05:50.485891Z",
+      "finished": "2026-12-09T04:06:49.370423Z",
+      "running": "2026-12-09T04:05:51.817725Z"
+    },
+    "usage": {
+      "qpu_charge_time_seconds": 6,
+      "value": 0.085416,
+      "unit": "resource_units",
+      "status": "complete",
+      "details": [
+        {
+          "value": 0.085416,
+          "unit": "resource_units",
+          "metric": {
+            "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+            "value": 6
+          }
+        }
+      ]
+    },
+    "circuits_execution_time_ns": 3408802816
+  },
+  "actual_billed_qpu_seconds": 6,
+  "remaining_account_seconds": 9,
+  "one_guarded_submission": true,
+  "provider_fingerprints_verified": true,
+  "provider_parameters_equal_submitted": true,
+  "counts_verified": true,
+  "counts_sha256": "96acd74605dc01908d781553bb93449e22b7e292d27466c209ca756d7ad20c35",
+  "pubs_with_scheduler_timing": 8
+}

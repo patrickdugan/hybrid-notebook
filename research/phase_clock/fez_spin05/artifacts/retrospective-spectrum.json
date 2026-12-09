@@ -1,0 +1,271 @@
+{
+  "schema": "fez-spin05-retrospective-spectrum-v1",
+  "peakBins": [
+    0,
+    3,
+    6,
+    10,
+    13
+  ],
+  "idealHistogram": [
+    0.20312196016311648,
+    0.003685335598834547,
+    0.007257265222338752,
+    0.17802866613041446,
+    0.015625023158222687,
+    0.013260548113553762,
+    0.11774967869346419,
+    0.055026481141637815,
+    0.015625326164719785,
+    0.05502280447482565,
+    0.11774104849041622,
+    0.01325990381414576,
+    0.015624829490991827,
+    0.17802858366865681,
+    0.007257226229296744,
+    0.0036853194453645224
+  ],
+  "uniformTVToIdeal": 0.48216993714606815,
+  "arms": {
+    "hybrid": {
+      "pubs": [
+        {
+          "shots": 1536,
+          "histogram": [
+            96,
+            90,
+            104,
+            108,
+            98,
+            97,
+            104,
+            79,
+            94,
+            94,
+            103,
+            95,
+            88,
+            96,
+            99,
+            91
+          ],
+          "peakCount": 507,
+          "peakExcess": [
+            0,
+            12,
+            8,
+            7,
+            0
+          ],
+          "tvUniform": 0.026692708333333336,
+          "tvIdeal": 0.4681860016210393,
+          "idealDirectionProjection": 0.023387188698922874,
+          "centeredCosine": 0.36240467302084434
+        },
+        {
+          "shots": 1536,
+          "histogram": [
+            100,
+            100,
+            105,
+            100,
+            84,
+            79,
+            95,
+            99,
+            104,
+            86,
+            95,
+            92,
+            98,
+            96,
+            106,
+            97
+          ],
+          "peakCount": 486,
+          "peakExcess": [
+            4,
+            4,
+            -1,
+            -1,
+            0
+          ],
+          "tvUniform": 0.029296875000000003,
+          "tvIdeal": 0.47826368714606826,
+          "idealDirectionProjection": 0.006333972922697636,
+          "centeredCosine": 0.09225351674300011
+        }
+      ],
+      "pooled": {
+        "shots": 3072,
+        "histogram": [
+          196,
+          190,
+          209,
+          208,
+          182,
+          176,
+          199,
+          178,
+          198,
+          180,
+          198,
+          187,
+          186,
+          192,
+          205,
+          188
+        ],
+        "peakCount": 993,
+        "peakExcess": [
+          4,
+          16,
+          7,
+          6,
+          0
+        ],
+        "tvUniform": 0.022460937499999993,
+        "tvIdeal": 0.47142774964606815,
+        "idealDirectionProjection": 0.014860580810810226,
+        "centeredCosine": 0.31425988786606085
+      },
+      "removed": [
+        3
+      ],
+      "remainingExcess": [
+        15,
+        2
+      ]
+    },
+    "coherent": {
+      "pubs": [
+        {
+          "shots": 1536,
+          "histogram": [
+            105,
+            90,
+            103,
+            100,
+            74,
+            95,
+            94,
+            81,
+            96,
+            83,
+            118,
+            114,
+            81,
+            107,
+            103,
+            92
+          ],
+          "peakCount": 524,
+          "peakExcess": [
+            9,
+            4,
+            -2,
+            22,
+            11
+          ],
+          "tvUniform": 0.05078125,
+          "tvIdeal": 0.4568025560958649,
+          "idealDirectionProjection": 0.04240322148106755,
+          "centeredCosine": 0.3785307581721344
+        },
+        {
+          "shots": 1536,
+          "histogram": [
+            102,
+            77,
+            90,
+            109,
+            96,
+            83,
+            112,
+            88,
+            95,
+            97,
+            103,
+            92,
+            94,
+            112,
+            88,
+            98
+          ],
+          "peakCount": 538,
+          "peakExcess": [
+            6,
+            13,
+            16,
+            7,
+            16
+          ],
+          "tvUniform": 0.03971354166666668,
+          "tvIdeal": 0.4444095204794016,
+          "idealDirectionProjection": 0.06977357804793066,
+          "centeredCosine": 0.7722038488552027
+        }
+      ],
+      "pooled": {
+        "shots": 3072,
+        "histogram": [
+          207,
+          167,
+          193,
+          209,
+          170,
+          178,
+          206,
+          169,
+          191,
+          180,
+          221,
+          206,
+          175,
+          219,
+          191,
+          190
+        ],
+        "peakCount": 1062,
+        "peakExcess": [
+          15,
+          17,
+          14,
+          29,
+          27
+        ],
+        "tvUniform": 0.0380859375,
+        "tvIdeal": 0.4489802724543726,
+        "idealDirectionProjection": 0.056088399764499135,
+        "centeredCosine": 0.6943950438416969
+      },
+      "removed": [
+        10,
+        13
+      ],
+      "remainingExcess": [
+        11,
+        35
+      ]
+    }
+  },
+  "controls": {
+    "hybrid_copy_zero": 1478,
+    "coherent_read_zero": 1468,
+    "coherent_read_one": 1473,
+    "hybrid_copy_one": 1408
+  },
+  "job": "dccd77ntgevs73f0lfl0",
+  "billedQpuSeconds": 6,
+  "remainingQpuSeconds": 9,
+  "scope": "Descriptive same-job PUB comparisons. Bin deletion is retrospective. Projection and centered cosine measure spectral alignment, not physical fidelity. Registered intervals unchanged.",
+  "replayChecks": 6,
+  "sourceCommit": "90d502b0c4d0351fcf071ab88989ce0730daccdc",
+  "sourceBlobs": {
+    "protocol.json": "562264c7ebbd893a4a202b598f51b4383e3c3192",
+    "artifacts/live/counts.json": "3fc2c14280d0b5e7c3d08df0c940c326f8857427",
+    "artifacts/analysis.json": "3feca80ed9bd18caa796f0b599c88fd2ec4978e6",
+    "artifacts/local-replay/summary.json": "a63a93d926f4741d2f9b2d7e30300ebd609e56d6",
+    "artifacts/live/execution.json": "c99af206a7e012edcc2ece604ba4ba3c766b4af2"
+  }
+}
