@@ -1,0 +1,150 @@
+{
+  "base_commit": "fe253a30bb8fcd2f459677a21938d5fb2306b41f",
+  "coherence_check_categories": {
+    "enumerated_support_families": 282132,
+    "exact_farkas_certificates": 59,
+    "exact_incidence_rows": 479,
+    "k2_budget_cells": 84,
+    "positive_cover_witnesses": 73
+  },
+  "dense_high_fidelity_lifts": 4,
+  "diagonal_check_categories": {
+    "denominator_exclusions": 4,
+    "exact_minimum_candidates": 8674,
+    "fixed_support_exact_brackets": 3,
+    "flat_pair_boundary_formula": 3,
+    "high_fidelity_threshold_checks": 3,
+    "minimum_outcome_instruments": 18,
+    "odd_pair_covering_families": 942,
+    "rank7_exact_primal_dual_brackets": 46,
+    "rank7_orbit_coverage_families": 2608,
+    "rank8_exact_primal_dual_brackets": 269,
+    "rank8_orbit_coverage_families": 30626,
+    "two_outcome_families": 1773,
+    "two_outcome_instruments": 27
+  },
+  "diagonal_recorded_checks": 44996,
+  "exact_fusion_certificates": 7,
+  "finite_error_outcome_comparison": {
+    "general_minimum_outcomes_at_target": "unresolved",
+    "general_sufficient_outcomes": 4,
+    "integration_checks": 6,
+    "proof": "GENERAL_PROOFS.md Schur reduction and DIAGONAL_PROOFS.md exact support certificates",
+    "quantum_dimension": 4,
+    "schur_minimum_outcomes": 5,
+    "source_probabilities": [
+      [
+        99,
+        100
+      ],
+      [
+        1,
+        700
+      ],
+      [
+        1,
+        700
+      ],
+      [
+        1,
+        700
+      ],
+      [
+        1,
+        700
+      ],
+      [
+        1,
+        700
+      ],
+      [
+        1,
+        700
+      ],
+      [
+        1,
+        700
+      ]
+    ],
+    "target_squared_fidelity": [
+      99309,
+      100000
+    ]
+  },
+  "fusion_recorded_checks": 2700,
+  "general_assertions": 1323,
+  "general_disjoint_cases": 190,
+  "general_mixed_branch_cases": 56,
+  "high_fidelity_diagonal_bracket": {
+    "certified_lower": [
+      486608474809699663250589573323767134576477,
+      490000000000000000000000000000000000000000
+    ],
+    "certified_upper": [
+      357092699677302089856667756092215658990087304215330017642593,
+      359581530846190305053424572446595049492000000000000000000000
+    ],
+    "gap_below_unlimited_optimum": [
+      9516450012886703250982181015415755927360344583215281407,
+      359581530846190305053424572446595049492000000000000000000000
+    ],
+    "minimum_diagonal_outcomes_at_target": 5,
+    "target_squared_fidelity": [
+      99309,
+      100000
+    ]
+  },
+  "high_fidelity_example": {
+    "actual_outcomes": 4,
+    "checks": 13,
+    "classical_only_unlimited_outcomes_fidelity": 0.9801142857142857,
+    "dense_fidelity": 0.9931049998228754,
+    "diagonal_transcript_lower_bounds": {
+      "combined_outcome_lower_bound": 4,
+      "comparison_uses_exact_integers": true,
+      "determinant_outcome_lower_bound": 4,
+      "dimension_cover_lower_bound": 3,
+      "fixed_classical_bits_lower_bound": 2,
+      "naimark_lower_bound": 4,
+      "quantum_dimension": 3,
+      "rank": 7,
+      "reduced_denominator": 3,
+      "spatial_naimark_lower_bound": 3
+    },
+    "each_tail_probability": "1/700",
+    "fixed_classical_bits": 2,
+    "head_probability": "99/100",
+    "kraus_ranks": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "maximum_residual": 2.3314683517128287e-15,
+    "optimal_squared_fidelity": 0.9931049998228751,
+    "optimal_squared_fidelity_exact": "(sqrt(21) + 693)**2/490000",
+    "outcome_probabilities": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "quantum_dimension": 4,
+    "quantum_qubits": 2,
+    "scope": "family outcome lower bounds concern attaining the exact optimum; no dimension-independent additive-error separation is claimed",
+    "source_rank": 8,
+    "tail_quantum_dimension": 3,
+    "tail_rank": 7,
+    "unassisted_squared_fidelity": 0.988604081632653
+  },
+  "independent_integration_checks": 14,
+  "qpu_seconds": 0,
+  "rank7_four_outcome_diagonal_fidelity": {
+    "gap_from_general_lower_bound": 0.0017375467142561236,
+    "lower": 0.4268336647334687,
+    "upper": 0.42683388185717247
+  },
+  "scope": "Written proofs and exact rational certificates with finite floating CPU replays; no proof-assistant formalization or hardware gate-cost claim",
+  "seed": 20261210,
+  "study": "TGB-02 finite classical transcripts and noncommuting code subspaces"
+}
