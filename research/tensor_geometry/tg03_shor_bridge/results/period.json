@@ -1,0 +1,2728 @@
+{
+  "case_count": 4,
+  "cases": [
+    {
+      "accepted_bins": [
+        20,
+        21,
+        22,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        106,
+        107,
+        149,
+        150,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        234,
+        235,
+        236
+      ],
+      "base": 2,
+      "baseline_factor_probability": 0.5,
+      "control_bits": 8,
+      "cuts": [
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 2,
+              "boundary_qubits": 1,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 15,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 2,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 8,
+              "boundary_qubits": 3,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 4,
+              "boundary_qubits": 2,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 16,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "fixed_classical_bits": 4,
+              "hidden_composite_kraus_indices": 16,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.5,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 12,
+          "decoded_residue_qubits_before_continuation": 4,
+          "full_residue_qubits": 4,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 1,
+          "prefix_size": 2,
+          "retained_control_qubits_in_this_bulk_simulation": 8,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 2,
+          "source_spectrum": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 4,
+              "boundary_qubits": 2,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2,
+                4,
+                8
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 13,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 4,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 8,
+              "boundary_qubits": 3,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.625,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 3,
+              "boundary_quantum_dimension": 4,
+              "boundary_qubits": 2,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.375,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 4,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 16,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "fixed_classical_bits": 4,
+              "hidden_composite_kraus_indices": 16,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.25,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 12,
+          "decoded_residue_qubits_before_continuation": 4,
+          "full_residue_qubits": 4,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 2,
+          "prefix_size": 4,
+          "retained_control_qubits_in_this_bulk_simulation": 8,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 4,
+          "source_spectrum": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 4,
+              "boundary_qubits": 2,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2,
+                4,
+                8
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "first_return_to_one_visible_in_prefix_table": 4,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 13,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": true,
+              "public_prefix_table_entries": 8,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 8,
+              "boundary_qubits": 3,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.625,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 3,
+              "boundary_quantum_dimension": 4,
+              "boundary_qubits": 2,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.375,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 4,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 16,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.5,
+              "fixed_classical_bits": 4,
+              "hidden_composite_kraus_indices": 16,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.25,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 12,
+          "decoded_residue_qubits_before_continuation": 4,
+          "full_residue_qubits": 4,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 3,
+          "prefix_size": 8,
+          "retained_control_qubits_in_this_bulk_simulation": 8,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 4,
+          "source_spectrum": [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              8
+            ]
+          ]
+        }
+      ],
+      "hash_oracles": {
+        "bit_hash_average_factor_probability": 0.25,
+        "bit_hash_distribution_identity_max_error": 0.0,
+        "bit_hash_factor_probability_range": [
+          0.0,
+          0.5000000000000001
+        ],
+        "bit_hash_output_qubits": 1,
+        "classical_random_seed_bits": 4,
+        "dense_simulator_oracle_table_entries": 256,
+        "identities": [
+          "E_s p_bit(y)=(p_full(y)+1[y=0])/2",
+          "E_s p_phase(y)=p_full(y)"
+        ],
+        "mask_policy": "uniform over every mask, including zero; no selection using successful factors",
+        "masks": 16,
+        "per_mask": [
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 0,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.25,
+            "mask": 1,
+            "phase_hash_factor_probability": 0.5
+          },
+          {
+            "bit_hash_factor_probability": 0.25,
+            "mask": 2,
+            "phase_hash_factor_probability": 0.5
+          },
+          {
+            "bit_hash_factor_probability": 0.5000000000000001,
+            "mask": 3,
+            "phase_hash_factor_probability": 1.0000000000000002
+          },
+          {
+            "bit_hash_factor_probability": 0.25,
+            "mask": 4,
+            "phase_hash_factor_probability": 0.5
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 5,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.5000000000000001,
+            "mask": 6,
+            "phase_hash_factor_probability": 1.0000000000000002
+          },
+          {
+            "bit_hash_factor_probability": 0.25,
+            "mask": 7,
+            "phase_hash_factor_probability": 0.5
+          },
+          {
+            "bit_hash_factor_probability": 0.25,
+            "mask": 8,
+            "phase_hash_factor_probability": 0.5
+          },
+          {
+            "bit_hash_factor_probability": 0.5000000000000001,
+            "mask": 9,
+            "phase_hash_factor_probability": 1.0000000000000002
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 10,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.25,
+            "mask": 11,
+            "phase_hash_factor_probability": 0.5
+          },
+          {
+            "bit_hash_factor_probability": 0.5000000000000001,
+            "mask": 12,
+            "phase_hash_factor_probability": 1.0000000000000002
+          },
+          {
+            "bit_hash_factor_probability": 0.25,
+            "mask": 13,
+            "phase_hash_factor_probability": 0.5
+          },
+          {
+            "bit_hash_factor_probability": 0.25,
+            "mask": 14,
+            "phase_hash_factor_probability": 0.5
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 15,
+            "phase_hash_factor_probability": 0.0
+          }
+        ],
+        "phase_hash_average_factor_probability": 0.5,
+        "phase_hash_distribution_identity_max_error": 0.0,
+        "phase_hash_factor_probability_range": [
+          0.0,
+          1.0000000000000002
+        ],
+        "phase_hash_logical_output_dimension": 1,
+        "phase_kickback_target_qubits_if_used": 1,
+        "public_hash_family": "h_s(w)=parity(s & w)",
+        "workspace_status": "Clean hashed modular exponentiation is assumed by this output-state audit; total reversible workspace and oracle synthesis cost remain unestablished"
+      },
+      "modular_oracle_table_sha256": "7de22d958efaf4967d6428c17af4fef1ff50a91a9916c9dafb91b713d75dec89",
+      "modulus": 15,
+      "modulus_bits": 4,
+      "phase_precision": 256,
+      "postprocessor": "CF convergent denominators; modular period check; gcd verification; no secret order input",
+      "terminal_channel": {
+        "boundary_quantum_dimension": 1,
+        "boundary_qubits": 0,
+        "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+        "declared_actual_outcomes": 1,
+        "distribution_sum": 1.0,
+        "factor_recovery_probability": 0.5,
+        "fixed_classical_bits": 0,
+        "hidden_composite_kraus_indices": 16,
+        "name": "terminal_discard_and_prepare_one",
+        "peak_qubit_reduction_certified": 0,
+        "squared_entanglement_fidelity_at_cut": 0.0625,
+        "total_variation_from_full_oracle": 0.0,
+        "trace_preservation_residual": 0.0,
+        "work_qubits_after_final_oracle": 0
+      },
+      "uniform_bin_factor_probability": 0.2109375,
+      "work_basis_dimension": 16
+    },
+    {
+      "accepted_bins": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        283,
+        284,
+        285,
+        286,
+        397,
+        398,
+        399,
+        400,
+        624,
+        625,
+        626,
+        627,
+        738,
+        739,
+        740,
+        741,
+        838,
+        839,
+        840,
+        841,
+        842,
+        843,
+        844,
+        845,
+        846,
+        847,
+        848,
+        849,
+        850,
+        851,
+        852,
+        853,
+        854,
+        855,
+        856,
+        857,
+        858,
+        859,
+        860,
+        861,
+        862,
+        863,
+        864,
+        865,
+        866,
+        867,
+        868,
+        869,
+        870,
+        871,
+        872,
+        873,
+        874,
+        875,
+        876,
+        877,
+        966,
+        967,
+        968,
+        969,
+        970
+      ],
+      "base": 2,
+      "baseline_factor_probability": 0.3308432181936216,
+      "control_bits": 10,
+      "cuts": [
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 2,
+              "boundary_qubits": 1,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3308432181936216,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 31,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 2,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 16,
+              "boundary_qubits": 4,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3308432181936216,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 8,
+              "boundary_qubits": 3,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3308432181936216,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 32,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3308432181936216,
+              "fixed_classical_bits": 5,
+              "hidden_composite_kraus_indices": 32,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.5,
+              "total_variation_from_full_oracle": 2.1241468734769717e-18,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 15,
+          "decoded_residue_qubits_before_continuation": 5,
+          "full_residue_qubits": 5,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 1,
+          "prefix_size": 2,
+          "retained_control_qubits_in_this_bulk_simulation": 10,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 2,
+          "source_spectrum": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 4,
+              "boundary_qubits": 2,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2,
+                4,
+                8
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3308432181936216,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 29,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 4,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 16,
+              "boundary_qubits": 4,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3308432181936216,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 8,
+              "boundary_qubits": 3,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.248261978498712,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.625,
+              "total_variation_from_full_oracle": 0.24937570326239913,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 4,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 32,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.16568073880380246,
+              "fixed_classical_bits": 5,
+              "hidden_composite_kraus_indices": 32,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.25,
+              "total_variation_from_full_oracle": 0.4987514065247983,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 15,
+          "decoded_residue_qubits_before_continuation": 5,
+          "full_residue_qubits": 5,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 2,
+          "prefix_size": 4,
+          "retained_control_qubits_in_this_bulk_simulation": 10,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 4,
+          "source_spectrum": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 8,
+              "boundary_qubits": 3,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2,
+                4,
+                8,
+                11,
+                16,
+                0,
+                3
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3308432181936216,
+              "first_return_to_one_visible_in_prefix_table": 6,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 25,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": true,
+              "public_prefix_table_entries": 8,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 16,
+              "boundary_qubits": 4,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 0.9999999999999998,
+              "factor_recovery_probability": 0.2689674048116998,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.78125,
+              "total_variation_from_full_oracle": 0.1866731443864592,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 3,
+              "boundary_quantum_dimension": 8,
+              "boundary_qubits": 3,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.18651463108250577,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.46875,
+              "total_variation_from_full_oracle": 0.4354993121016827,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 6,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 32,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.12463881770058402,
+              "fixed_classical_bits": 5,
+              "hidden_composite_kraus_indices": 32,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.1875,
+              "total_variation_from_full_oracle": 0.622162503178302,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 15,
+          "decoded_residue_qubits_before_continuation": 5,
+          "full_residue_qubits": 5,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 3,
+          "prefix_size": 8,
+          "retained_control_qubits_in_this_bulk_simulation": 10,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 6,
+          "source_spectrum": [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ]
+          ]
+        }
+      ],
+      "hash_oracles": {
+        "bit_hash_average_factor_probability": 0.1654216090968108,
+        "bit_hash_distribution_identity_max_error": 1.3877787807814457e-17,
+        "bit_hash_factor_probability_range": [
+          0.0,
+          0.44081372609376274
+        ],
+        "bit_hash_output_qubits": 1,
+        "classical_random_seed_bits": 5,
+        "dense_simulator_oracle_table_entries": 1024,
+        "identities": [
+          "E_s p_bit(y)=(p_full(y)+1[y=0])/2",
+          "E_s p_phase(y)=p_full(y)"
+        ],
+        "mask_policy": "uniform over every mask, including zero; no selection using successful factors",
+        "masks": 32,
+        "per_mask": [
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 0,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.33083874132024194,
+            "mask": 1,
+            "phase_hash_factor_probability": 0.6616774826404839
+          },
+          {
+            "bit_hash_factor_probability": 0.11037198331965187,
+            "mask": 2,
+            "phase_hash_factor_probability": 0.22074396663930373
+          },
+          {
+            "bit_hash_factor_probability": 0.3309152122492001,
+            "mask": 3,
+            "phase_hash_factor_probability": 0.6618304244984002
+          },
+          {
+            "bit_hash_factor_probability": 0.11037198331965183,
+            "mask": 4,
+            "phase_hash_factor_probability": 0.22074396663930365
+          },
+          {
+            "bit_hash_factor_probability": 0.1102235183351151,
+            "mask": 5,
+            "phase_hash_factor_probability": 0.2204470366702302
+          },
+          {
+            "bit_hash_factor_probability": 0.11057272102940724,
+            "mask": 6,
+            "phase_hash_factor_probability": 0.22114544205881448
+          },
+          {
+            "bit_hash_factor_probability": 0.44081372609376274,
+            "mask": 7,
+            "phase_hash_factor_probability": 0.8816274521875255
+          },
+          {
+            "bit_hash_factor_probability": 0.11037198331965187,
+            "mask": 8,
+            "phase_hash_factor_probability": 0.22074396663930373
+          },
+          {
+            "bit_hash_factor_probability": 0.00020521458313507775,
+            "mask": 9,
+            "phase_hash_factor_probability": 0.0004104291662701555
+          },
+          {
+            "bit_hash_factor_probability": 0.11009925155431792,
+            "mask": 10,
+            "phase_hash_factor_probability": 0.22019850310863584
+          },
+          {
+            "bit_hash_factor_probability": 0.11037198331965184,
+            "mask": 11,
+            "phase_hash_factor_probability": 0.22074396663930368
+          },
+          {
+            "bit_hash_factor_probability": 0.11057272102940724,
+            "mask": 12,
+            "phase_hash_factor_probability": 0.22114544205881448
+          },
+          {
+            "bit_hash_factor_probability": 0.11010372842769763,
+            "mask": 13,
+            "phase_hash_factor_probability": 0.22020745685539525
+          },
+          {
+            "bit_hash_factor_probability": 0.4408137260937627,
+            "mask": 14,
+            "phase_hash_factor_probability": 0.8816274521875254
+          },
+          {
+            "bit_hash_factor_probability": 0.11009925155431792,
+            "mask": 15,
+            "phase_hash_factor_probability": 0.22019850310863584
+          },
+          {
+            "bit_hash_factor_probability": 0.11009925155431792,
+            "mask": 16,
+            "phase_hash_factor_probability": 0.22019850310863584
+          },
+          {
+            "bit_hash_factor_probability": 0.4408137260937627,
+            "mask": 17,
+            "phase_hash_factor_probability": 0.8816274521875254
+          },
+          {
+            "bit_hash_factor_probability": 0.11010372842769763,
+            "mask": 18,
+            "phase_hash_factor_probability": 0.22020745685539525
+          },
+          {
+            "bit_hash_factor_probability": 0.11057272102940724,
+            "mask": 19,
+            "phase_hash_factor_probability": 0.22114544205881448
+          },
+          {
+            "bit_hash_factor_probability": 0.11037198331965184,
+            "mask": 20,
+            "phase_hash_factor_probability": 0.22074396663930368
+          },
+          {
+            "bit_hash_factor_probability": 0.11009925155431792,
+            "mask": 21,
+            "phase_hash_factor_probability": 0.22019850310863584
+          },
+          {
+            "bit_hash_factor_probability": 0.00020521458313507775,
+            "mask": 22,
+            "phase_hash_factor_probability": 0.0004104291662701555
+          },
+          {
+            "bit_hash_factor_probability": 0.11037198331965187,
+            "mask": 23,
+            "phase_hash_factor_probability": 0.22074396663930373
+          },
+          {
+            "bit_hash_factor_probability": 0.44081372609376274,
+            "mask": 24,
+            "phase_hash_factor_probability": 0.8816274521875255
+          },
+          {
+            "bit_hash_factor_probability": 0.11057272102940724,
+            "mask": 25,
+            "phase_hash_factor_probability": 0.22114544205881448
+          },
+          {
+            "bit_hash_factor_probability": 0.1102235183351151,
+            "mask": 26,
+            "phase_hash_factor_probability": 0.2204470366702302
+          },
+          {
+            "bit_hash_factor_probability": 0.11037198331965183,
+            "mask": 27,
+            "phase_hash_factor_probability": 0.22074396663930365
+          },
+          {
+            "bit_hash_factor_probability": 0.3309152122492001,
+            "mask": 28,
+            "phase_hash_factor_probability": 0.6618304244984002
+          },
+          {
+            "bit_hash_factor_probability": 0.11037198331965187,
+            "mask": 29,
+            "phase_hash_factor_probability": 0.22074396663930373
+          },
+          {
+            "bit_hash_factor_probability": 0.33083874132024194,
+            "mask": 30,
+            "phase_hash_factor_probability": 0.6616774826404839
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 31,
+            "phase_hash_factor_probability": 0.0
+          }
+        ],
+        "phase_hash_average_factor_probability": 0.3308432181936216,
+        "phase_hash_distribution_identity_max_error": 2.7755575615628914e-17,
+        "phase_hash_factor_probability_range": [
+          0.0,
+          0.8816274521875255
+        ],
+        "phase_hash_logical_output_dimension": 1,
+        "phase_kickback_target_qubits_if_used": 1,
+        "public_hash_family": "h_s(w)=parity(s & w)",
+        "workspace_status": "Clean hashed modular exponentiation is assumed by this output-state audit; total reversible workspace and oracle synthesis cost remain unestablished"
+      },
+      "modular_oracle_table_sha256": "8cd04e604af28d95a4103abefa5f465c434eabadf30bfce679221cb774efdc7f",
+      "modulus": 21,
+      "modulus_bits": 5,
+      "phase_precision": 1024,
+      "postprocessor": "CF convergent denominators; modular period check; gcd verification; no secret order input",
+      "terminal_channel": {
+        "boundary_quantum_dimension": 1,
+        "boundary_qubits": 0,
+        "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+        "declared_actual_outcomes": 1,
+        "distribution_sum": 1.0,
+        "factor_recovery_probability": 0.3308432181936216,
+        "fixed_classical_bits": 0,
+        "hidden_composite_kraus_indices": 32,
+        "name": "terminal_discard_and_prepare_one",
+        "peak_qubit_reduction_certified": 0,
+        "squared_entanglement_fidelity_at_cut": 0.027886390686035156,
+        "total_variation_from_full_oracle": 6.5361297374878086e-18,
+        "trace_preservation_residual": 0.0,
+        "work_qubits_after_final_oracle": 0
+      },
+      "uniform_bin_factor_probability": 0.103515625,
+      "work_basis_dimension": 32
+    },
+    {
+      "accepted_bins": [],
+      "base": 2,
+      "baseline_factor_probability": 0.0,
+      "control_bits": 12,
+      "cuts": [
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 2,
+              "boundary_qubits": 1,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 63,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 2,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 32,
+              "boundary_qubits": 5,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 16,
+              "boundary_qubits": 4,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 64,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "fixed_classical_bits": 6,
+              "hidden_composite_kraus_indices": 64,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.5,
+              "total_variation_from_full_oracle": 4.483035693395672e-17,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 18,
+          "decoded_residue_qubits_before_continuation": 6,
+          "full_residue_qubits": 6,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 1,
+          "prefix_size": 2,
+          "retained_control_qubits_in_this_bulk_simulation": 12,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 2,
+          "source_spectrum": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 4,
+              "boundary_qubits": 2,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2,
+                4,
+                8
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 61,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 4,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 32,
+              "boundary_qubits": 5,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 16,
+              "boundary_qubits": 4,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 4,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 64,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "fixed_classical_bits": 6,
+              "hidden_composite_kraus_indices": 64,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.25,
+              "total_variation_from_full_oracle": 0.4993008721259682,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 18,
+          "decoded_residue_qubits_before_continuation": 6,
+          "full_residue_qubits": 6,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 2,
+          "prefix_size": 4,
+          "retained_control_qubits_in_this_bulk_simulation": 12,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 4,
+          "source_spectrum": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 8,
+              "boundary_qubits": 3,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2,
+                4,
+                8,
+                16,
+                29,
+                31,
+                32
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 57,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 8,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 32,
+              "boundary_qubits": 5,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.78125,
+              "total_variation_from_full_oracle": 0.1871747974624175,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 3,
+              "boundary_quantum_dimension": 16,
+              "boundary_qubits": 4,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.40625,
+              "total_variation_from_full_oracle": 0.5613982576654637,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 8,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 64,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.0,
+              "fixed_classical_bits": 6,
+              "hidden_composite_kraus_indices": 64,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.125,
+              "total_variation_from_full_oracle": 0.7485934218711543,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 18,
+          "decoded_residue_qubits_before_continuation": 6,
+          "full_residue_qubits": 6,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 3,
+          "prefix_size": 8,
+          "retained_control_qubits_in_this_bulk_simulation": 12,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 8,
+          "source_spectrum": [
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ]
+          ]
+        }
+      ],
+      "hash_oracles": {
+        "bit_hash_average_factor_probability": 0.0,
+        "bit_hash_distribution_identity_max_error": 1.3877787807814457e-17,
+        "bit_hash_factor_probability_range": [
+          0.0,
+          0.0
+        ],
+        "bit_hash_output_qubits": 1,
+        "classical_random_seed_bits": 6,
+        "dense_simulator_oracle_table_entries": 4096,
+        "identities": [
+          "E_s p_bit(y)=(p_full(y)+1[y=0])/2",
+          "E_s p_phase(y)=p_full(y)"
+        ],
+        "mask_policy": "uniform over every mask, including zero; no selection using successful factors",
+        "masks": 64,
+        "per_mask": [
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 0,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 1,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 2,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 3,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 4,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 5,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 6,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 7,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 8,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 9,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 10,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 11,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 12,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 13,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 14,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 15,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 16,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 17,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 18,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 19,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 20,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 21,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 22,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 23,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 24,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 25,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 26,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 27,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 28,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 29,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 30,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 31,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 32,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 33,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 34,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 35,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 36,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 37,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 38,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 39,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 40,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 41,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 42,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 43,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 44,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 45,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 46,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 47,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 48,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 49,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 50,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 51,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 52,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 53,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 54,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 55,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 56,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 57,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 58,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 59,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 60,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 61,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 62,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 63,
+            "phase_hash_factor_probability": 0.0
+          }
+        ],
+        "phase_hash_average_factor_probability": 0.0,
+        "phase_hash_distribution_identity_max_error": 2.7755575615628914e-17,
+        "phase_hash_factor_probability_range": [
+          0.0,
+          0.0
+        ],
+        "phase_hash_logical_output_dimension": 1,
+        "phase_kickback_target_qubits_if_used": 1,
+        "public_hash_family": "h_s(w)=parity(s & w)",
+        "workspace_status": "Clean hashed modular exponentiation is assumed by this output-state audit; total reversible workspace and oracle synthesis cost remain unestablished"
+      },
+      "modular_oracle_table_sha256": "589b91b55b341828a4d17be56acda6d9742f44d1aeef68bde6deddc3c33be551",
+      "modulus": 33,
+      "modulus_bits": 6,
+      "phase_precision": 4096,
+      "postprocessor": "CF convergent denominators; modular period check; gcd verification; no secret order input",
+      "terminal_channel": {
+        "boundary_quantum_dimension": 1,
+        "boundary_qubits": 0,
+        "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+        "declared_actual_outcomes": 1,
+        "distribution_sum": 1.0,
+        "factor_recovery_probability": 0.0,
+        "fixed_classical_bits": 0,
+        "hidden_composite_kraus_indices": 64,
+        "name": "terminal_discard_and_prepare_one",
+        "peak_qubit_reduction_certified": 0,
+        "squared_entanglement_fidelity_at_cut": 0.010019540786743164,
+        "total_variation_from_full_oracle": 3.627852701002009e-17,
+        "trace_preservation_residual": 0.0,
+        "work_qubits_after_final_oracle": 0
+      },
+      "uniform_bin_factor_probability": 0.0,
+      "work_basis_dimension": 64
+    },
+    {
+      "accepted_bins": [
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        1687,
+        1688,
+        1689,
+        1690,
+        1691,
+        1692,
+        1693,
+        1694,
+        1695,
+        1696,
+        1697,
+        1698,
+        1699,
+        1700,
+        1701,
+        1702,
+        1703,
+        1704,
+        1705,
+        1706,
+        1707,
+        1708,
+        1709,
+        1710,
+        1711,
+        1712,
+        1713,
+        1714,
+        1715,
+        1716,
+        1717,
+        1718,
+        1719,
+        1720,
+        1721,
+        1722,
+        1723,
+        1724,
+        2372,
+        2373,
+        2374,
+        2375,
+        2376,
+        2377,
+        2378,
+        2379,
+        2380,
+        2381,
+        2382,
+        2383,
+        2384,
+        2385,
+        2386,
+        2387,
+        2388,
+        2389,
+        2390,
+        2391,
+        2392,
+        2393,
+        2394,
+        2395,
+        2396,
+        2397,
+        2398,
+        2399,
+        2400,
+        2401,
+        2402,
+        2403,
+        2404,
+        2405,
+        2406,
+        2407,
+        2408,
+        2409,
+        3740,
+        3741,
+        3742,
+        3743,
+        3744,
+        3745,
+        3746,
+        3747,
+        3748,
+        3749,
+        3750,
+        3751,
+        3752,
+        3753,
+        3754,
+        3755,
+        3756,
+        3757,
+        3758,
+        3759,
+        3760,
+        3761,
+        3762,
+        3763,
+        3764,
+        3765,
+        3766,
+        3767,
+        3768,
+        3769,
+        3770,
+        3771,
+        3772,
+        3773,
+        3774,
+        3775,
+        3776,
+        3777,
+        3778,
+        3779,
+        3780
+      ],
+      "base": 2,
+      "baseline_factor_probability": 0.3306860958261767,
+      "control_bits": 12,
+      "cuts": [
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 2,
+              "boundary_qubits": 1,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3306860958261767,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 63,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 2,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 32,
+              "boundary_qubits": 5,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3306860958261767,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 16,
+              "boundary_qubits": 4,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3306860958261767,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 64,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3306860958261767,
+              "fixed_classical_bits": 6,
+              "hidden_composite_kraus_indices": 64,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.5,
+              "total_variation_from_full_oracle": 9.510432992212081e-18,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 18,
+          "decoded_residue_qubits_before_continuation": 6,
+          "full_residue_qubits": 6,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 1,
+          "prefix_size": 2,
+          "retained_control_qubits_in_this_bulk_simulation": 12,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 2,
+          "source_spectrum": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 4,
+              "boundary_qubits": 2,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2,
+                4,
+                8
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3306860958261767,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 61,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 4,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 32,
+              "boundary_qubits": 5,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3306860958261767,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 1,
+              "boundary_quantum_dimension": 16,
+              "boundary_qubits": 4,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3306860958261767,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 4,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 64,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3306860958261767,
+              "fixed_classical_bits": 6,
+              "hidden_composite_kraus_indices": 64,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.25,
+              "total_variation_from_full_oracle": 5.1334961163938906e-18,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 18,
+          "decoded_residue_qubits_before_continuation": 6,
+          "full_residue_qubits": 6,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 2,
+          "prefix_size": 4,
+          "retained_control_qubits_in_this_bulk_simulation": 12,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 4,
+          "source_spectrum": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "arms": [
+            {
+              "boundary_quantum_dimension": 8,
+              "boundary_qubits": 3,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "code_support": [
+                1,
+                2,
+                4,
+                8,
+                16,
+                23,
+                29,
+                32
+              ],
+              "declared_actual_outcomes": 1,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.3306860958261767,
+              "first_return_to_one_visible_in_prefix_table": null,
+              "fixed_classical_bits": 0,
+              "hidden_composite_kraus_indices": 57,
+              "name": "public_prefix_lossless_codec",
+              "order_supplied_to_encoder": false,
+              "prefix_table_has_repeated_residue": false,
+              "public_prefix_table_entries": 8,
+              "squared_entanglement_fidelity_at_cut": 1.0,
+              "synthesis_inputs": [
+                "modulus",
+                "base",
+                "prefix_size"
+              ],
+              "total_variation_from_full_oracle": 0.0,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 2,
+              "boundary_quantum_dimension": 32,
+              "boundary_qubits": 5,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 2,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.2893564013511171,
+              "fixed_classical_bits": 1,
+              "hidden_composite_kraus_indices": 2,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.78125,
+              "total_variation_from_full_oracle": 0.12484425394606585,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 3,
+              "boundary_quantum_dimension": 16,
+              "boundary_qubits": 4,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 4,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.16536731792593837,
+              "fixed_classical_bits": 2,
+              "hidden_composite_kraus_indices": 4,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.40625,
+              "total_variation_from_full_oracle": 0.4993770157842634,
+              "trace_preservation_residual": 0.0
+            },
+            {
+              "active_outcomes_at_this_source": 8,
+              "boundary_quantum_dimension": 1,
+              "boundary_qubits": 0,
+              "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+              "declared_actual_outcomes": 64,
+              "distribution_sum": 1.0,
+              "factor_recovery_probability": 0.16536731792593837,
+              "fixed_classical_bits": 6,
+              "hidden_composite_kraus_indices": 64,
+              "name": "coordinate_blocks",
+              "squared_entanglement_fidelity_at_cut": 0.125,
+              "total_variation_from_full_oracle": 0.49937701578426336,
+              "trace_preservation_residual": 0.0
+            }
+          ],
+          "bulk_peak_qubits_excluding_arithmetic_ancillas": 18,
+          "decoded_residue_qubits_before_continuation": 6,
+          "full_residue_qubits": 6,
+          "peak_qubit_reduction_certified": 0,
+          "prefix_control_bits": 3,
+          "prefix_size": 8,
+          "retained_control_qubits_in_this_bulk_simulation": 12,
+          "scope": "Boundary codecs are followed by a full-width decoder before the remaining controlled arithmetic",
+          "source_rank": 8,
+          "source_spectrum": [
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              8
+            ]
+          ]
+        }
+      ],
+      "hash_oracles": {
+        "bit_hash_average_factor_probability": 0.16534304791308835,
+        "bit_hash_distribution_identity_max_error": 3.469446951953614e-18,
+        "bit_hash_factor_probability_range": [
+          0.0,
+          0.38585175876266165
+        ],
+        "bit_hash_output_qubits": 1,
+        "classical_random_seed_bits": 6,
+        "dense_simulator_oracle_table_entries": 4096,
+        "identities": [
+          "E_s p_bit(y)=(p_full(y)+1[y=0])/2",
+          "E_s p_phase(y)=p_full(y)"
+        ],
+        "mask_policy": "uniform over every mask, including zero; no selection using successful factors",
+        "masks": 64,
+        "per_mask": [
+          {
+            "bit_hash_factor_probability": 0.0,
+            "mask": 0,
+            "phase_hash_factor_probability": 0.0
+          },
+          {
+            "bit_hash_factor_probability": 0.22037031578455302,
+            "mask": 1,
+            "phase_hash_factor_probability": 0.44074063156910603
+          },
+          {
+            "bit_hash_factor_probability": 0.22037031578455307,
+            "mask": 2,
+            "phase_hash_factor_probability": 0.44074063156910614
+          },
+          {
+            "bit_hash_factor_probability": 0.27545574112699067,
+            "mask": 3,
+            "phase_hash_factor_probability": 0.5509114822539813
+          },
+          {
+            "bit_hash_factor_probability": 0.22037204943607047,
+            "mask": 4,
+            "phase_hash_factor_probability": 0.44074409887214094
+          },
+          {
+            "bit_hash_factor_probability": 0.22035426121112847,
+            "mask": 5,
+            "phase_hash_factor_probability": 0.44070852242225694
+          },
+          {
+            "bit_hash_factor_probability": 0.22034919828881916,
+            "mask": 6,
+            "phase_hash_factor_probability": 0.4406983965776383
+          },
+          {
+            "bit_hash_factor_probability": 0.2756400343477491,
+            "mask": 7,
+            "phase_hash_factor_probability": 0.5512800686954982
+          },
+          {
+            "bit_hash_factor_probability": 0.27565061679147906,
+            "mask": 8,
+            "phase_hash_factor_probability": 0.5513012335829581
+          },
+          {
+            "bit_hash_factor_probability": 0.1102608656741714,
+            "mask": 9,
+            "phase_hash_factor_probability": 0.2205217313483428
+          },
+          {
+            "bit_hash_factor_probability": 0.11024504017241399,
+            "mask": 10,
+            "phase_hash_factor_probability": 0.22049008034482798
+          },
+          {
+            "bit_hash_factor_probability": 0.22039230892648382,
+            "mask": 11,
+            "phase_hash_factor_probability": 0.44078461785296763
+          },
+          {
+            "bit_hash_factor_probability": 0.11007517956960336,
+            "mask": 12,
+            "phase_hash_factor_probability": 0.22015035913920672
+          },
+          {
+            "bit_hash_factor_probability": 0.05524571672760286,
+            "mask": 13,
+            "phase_hash_factor_probability": 0.11049143345520572
+          },
+          {
+            "bit_hash_factor_probability": 0.275603870018707,
+            "mask": 14,
+            "phase_hash_factor_probability": 0.551207740037414
+          },
+          {
+            "bit_hash_factor_probability": 0.05521232423494666,
+            "mask": 15,
+            "phase_hash_factor_probability": 0.11042464846989332
+          },
+          {
+            "bit_hash_factor_probability": 0.38585175876266165,
+            "mask": 16,
+            "phase_hash_factor_probability": 0.7717035175253233
+          },
+          {
+            "bit_hash_factor_probability": 0.22037720242623904,
+            "mask": 17,
+            "phase_hash_factor_probability": 0.4407544048524781
+          },
+          {
+            "bit_hash_factor_probability": 0.27565061679147906,
+            "mask": 18,
+            "phase_hash_factor_probability": 0.5513012335829581
+          },
+          {
+            "bit_hash_factor_probability": 0.05506089785250986,
+            "mask": 19,
+            "phase_hash_factor_probability": 0.11012179570501972
+          },
+          {
+            "bit_hash_factor_probability": 0.22035038860129616,
+            "mask": 20,
+            "phase_hash_factor_probability": 0.4407007772025923
+          },
+          {
+            "bit_hash_factor_probability": 0.05517265537154725,
+            "mask": 21,
+            "phase_hash_factor_probability": 0.1103453107430945
+          },
+          {
+            "bit_hash_factor_probability": 0.1101683701514199,
+            "mask": 22,
+            "phase_hash_factor_probability": 0.2203367403028398
+          },
+          {
+            "bit_hash_factor_probability": 0.11018301066426683,
+            "mask": 23,
+            "phase_hash_factor_probability": 0.22036602132853367
+          },
+          {
+            "bit_hash_factor_probability": 0.1103236147564893,
+            "mask": 24,
+            "phase_hash_factor_probability": 0.2206472295129786
+          },
+          {
+            "bit_hash_factor_probability": 0.11010271084539588,
+            "mask": 25,
+            "phase_hash_factor_probability": 0.22020542169079177
+          },
+          {
+            "bit_hash_factor_probability": 0.16554401443876565,
+            "mask": 26,
+            "phase_hash_factor_probability": 0.3310880288775313
+          },
+          {
+            "bit_hash_factor_probability": 0.11028786207147494,
+            "mask": 27,
+            "phase_hash_factor_probability": 0.22057572414294987
+          },
+          {
+            "bit_hash_factor_probability": 0.11024772189711116,
+            "mask": 28,
+            "phase_hash_factor_probability": 0.2204954437942223
+          },
+          {
+            "bit_hash_factor_probability": 0.22051103238024888,
+            "mask": 29,
+            "phase_hash_factor_probability": 0.44102206476049777
+          },
+          {
+            "bit_hash_factor_probability": 0.05511133466275347,
+            "mask": 30,
+            "phase_hash_factor_probability": 0.11022266932550694
+          },
+          {
+            "bit_hash_factor_probability": 0.11043650344989558,
+            "mask": 31,
+            "phase_hash_factor_probability": 0.22087300689979117
+          },
+          {
+            "bit_hash_factor_probability": 0.05508519627077055,
+            "mask": 32,
+            "phase_hash_factor_probability": 0.1101703925415411
+          },
+          {
+            "bit_hash_factor_probability": 0.330597402271712,
+            "mask": 33,
+            "phase_hash_factor_probability": 0.661194804543424
+          },
+          {
+            "bit_hash_factor_probability": 0.11026798138752447,
+            "mask": 34,
+            "phase_hash_factor_probability": 0.22053596277504894
+          },
+          {
+            "bit_hash_factor_probability": 0.11021687996296789,
+            "mask": 35,
+            "phase_hash_factor_probability": 0.22043375992593578
+          },
+          {
+            "bit_hash_factor_probability": 0.27557079905838994,
+            "mask": 36,
+            "phase_hash_factor_probability": 0.5511415981167799
+          },
+          {
+            "bit_hash_factor_probability": 0.22044669706694342,
+            "mask": 37,
+            "phase_hash_factor_probability": 0.44089339413388684
+          },
+          {
+            "bit_hash_factor_probability": 0.11010271084539591,
+            "mask": 38,
+            "phase_hash_factor_probability": 0.22020542169079182
+          },
+          {
+            "bit_hash_factor_probability": 0.22051517763030104,
+            "mask": 39,
+            "phase_hash_factor_probability": 0.4410303552606021
+          },
+          {
+            "bit_hash_factor_probability": 0.3857909989038628,
+            "mask": 40,
+            "phase_hash_factor_probability": 0.7715819978077256
+          },
+          {
+            "bit_hash_factor_probability": 0.2754922788176848,
+            "mask": 41,
+            "phase_hash_factor_probability": 0.5509845576353696
+          },
+          {
+            "bit_hash_factor_probability": 0.05517265537154725,
+            "mask": 42,
+            "phase_hash_factor_probability": 0.1103453107430945
+          },
+          {
+            "bit_hash_factor_probability": 0.1101830106642668,
+            "mask": 43,
+            "phase_hash_factor_probability": 0.2203660213285336
+          },
+          {
+            "bit_hash_factor_probability": 0.22033409178857427,
+            "mask": 44,
+            "phase_hash_factor_probability": 0.44066818357714854
+          },
+          {
+            "bit_hash_factor_probability": 0.11033750248473381,
+            "mask": 45,
+            "phase_hash_factor_probability": 0.22067500496946763
+          },
+          {
+            "bit_hash_factor_probability": 0.22039230892648376,
+            "mask": 46,
+            "phase_hash_factor_probability": 0.4407846178529675
+          },
+          {
+            "bit_hash_factor_probability": 0.0551120536642661,
+            "mask": 47,
+            "phase_hash_factor_probability": 0.1102241073285322
+          },
+          {
+            "bit_hash_factor_probability": 0.33090448485941637,
+            "mask": 48,
+            "phase_hash_factor_probability": 0.6618089697188327
+          },
+          {
+            "bit_hash_factor_probability": 0.11032361475648927,
+            "mask": 49,
+            "phase_hash_factor_probability": 0.22064722951297855
+          },
+          {
+            "bit_hash_factor_probability": 0.2755707990583899,
+            "mask": 50,
+            "phase_hash_factor_probability": 0.5511415981167798
+          },
+          {
+            "bit_hash_factor_probability": 0.11010271084539591,
+            "mask": 51,
+            "phase_hash_factor_probability": 0.22020542169079182
+          },
+          {
+            "bit_hash_factor_probability": 0.16526393840669443,
+            "mask": 52,
+            "phase_hash_factor_probability": 0.33052787681338885
+          },
+          {
+            "bit_hash_factor_probability": 0.05522809539333401,
+            "mask": 53,
+            "phase_hash_factor_probability": 0.11045619078666802
+          },
+          {
+            "bit_hash_factor_probability": 0.11020708252491773,
+            "mask": 54,
+            "phase_hash_factor_probability": 0.22041416504983546
+          },
+          {
+            "bit_hash_factor_probability": 0.055085196270770534,
+            "mask": 55,
+            "phase_hash_factor_probability": 0.11017039254154107
+          },
+          {
+            "bit_hash_factor_probability": 0.11043650344989557,
+            "mask": 56,
+            "phase_hash_factor_probability": 0.22087300689979114
+          },
+          {
+            "bit_hash_factor_probability": 0.0550484730769622,
+            "mask": 57,
+            "phase_hash_factor_probability": 0.1100969461539244
+          },
+          {
+            "bit_hash_factor_probability": 0.22049912305687655,
+            "mask": 58,
+            "phase_hash_factor_probability": 0.4409982461137531
+          },
+          {
+            "bit_hash_factor_probability": 0.2203542612111285,
+            "mask": 59,
+            "phase_hash_factor_probability": 0.440708522422257
+          },
+          {
+            "bit_hash_factor_probability": 0.11021645754412279,
+            "mask": 60,
+            "phase_hash_factor_probability": 0.22043291508824558
+          },
+          {
+            "bit_hash_factor_probability": 0.27557079905838994,
+            "mask": 61,
+            "phase_hash_factor_probability": 0.5511415981167799
+          },
+          {
+            "bit_hash_factor_probability": 0.11017999663241314,
+            "mask": 62,
+            "phase_hash_factor_probability": 0.22035999326482628
+          },
+          {
+            "bit_hash_factor_probability": 0.11036825195820499,
+            "mask": 63,
+            "phase_hash_factor_probability": 0.22073650391640998
+          }
+        ],
+        "phase_hash_average_factor_probability": 0.3306860958261767,
+        "phase_hash_distribution_identity_max_error": 6.938893903907228e-18,
+        "phase_hash_factor_probability_range": [
+          0.0,
+          0.7717035175253233
+        ],
+        "phase_hash_logical_output_dimension": 1,
+        "phase_kickback_target_qubits_if_used": 1,
+        "public_hash_family": "h_s(w)=parity(s & w)",
+        "workspace_status": "Clean hashed modular exponentiation is assumed by this output-state audit; total reversible workspace and oracle synthesis cost remain unestablished"
+      },
+      "modular_oracle_table_sha256": "eaac347b07cc453c907baa81e837845e99f7ff94e93afef2c7d4132b2c674c36",
+      "modulus": 35,
+      "modulus_bits": 6,
+      "phase_precision": 4096,
+      "postprocessor": "CF convergent denominators; modular period check; gcd verification; no secret order input",
+      "terminal_channel": {
+        "boundary_quantum_dimension": 1,
+        "boundary_qubits": 0,
+        "classical_outcome_use": "decoder selection only; factor postprocessing receives the Fourier bin and public parameters",
+        "declared_actual_outcomes": 1,
+        "distribution_sum": 1.0,
+        "factor_recovery_probability": 0.3306860958261767,
+        "fixed_classical_bits": 0,
+        "hidden_composite_kraus_indices": 64,
+        "name": "terminal_discard_and_prepare_one",
+        "peak_qubit_reduction_certified": 0,
+        "squared_entanglement_fidelity_at_cut": 0.006971597671508789,
+        "total_variation_from_full_oracle": 3.603468740032926e-17,
+        "trace_preservation_residual": 0.0,
+        "work_qubits_after_final_oracle": 0
+      },
+      "uniform_bin_factor_probability": 0.03857421875,
+      "work_basis_dimension": 64
+    }
+  ],
+  "gates_or_total_workspace_savings_claimed": false,
+  "hash_masks_evaluated": 176,
+  "mid_oracle_channel_arms": 48,
+  "mid_oracle_cuts": 12,
+  "precision": "float64 exact finite-state model; integer modular arithmetic and verified postprocessing",
+  "qpu_seconds": 0,
+  "random_sampling_used": false,
+  "recorded_assertions": 168,
+  "seed": 20261210,
+  "study": "TGB-03 factoring boundary and hash-oracle CPU audit"
+}

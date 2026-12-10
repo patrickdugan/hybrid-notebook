@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "qpu_seconds": 0,
+  "unit_tests": {
+    "run": 33,
+    "passed": 33,
+    "log": "tests.txt"
+  },
+  "receipt_replay": {
+    "default": "PASS in isolated archive",
+    "Haswell": "PASS",
+    "Sandybridge": "PASS",
+    "comparison": "Exact integer and rational structure; floating values use absolute tolerance 2e-10 and relative tolerance 2e-8"
+  },
+  "isolated_archive": {
+    "payload_hashes": "PASS",
+    "unit_tests": 33,
+    "receipt_replay": "PASS",
+    "code_and_math_receipts_changed_after_replay": false
+  },
+  "source_hashes_checked": 4,
+  "source_scope": "TGB-02 baseline and original notebook unchanged",
+  "tests_cover": [
+    "independent finite elliptic group paths and spectral formula",
+    "public verified factoring and finite Fourier histograms",
+    "basis orientation with identical source fidelity",
+    "all padded Boolean phase oracle inputs",
+    "terminal discard and intermediate arithmetic continuation",
+    "charged classical preprocessing and known-character controls"
+  ],
+  "proof_status": "Written derivations and exact rational certificates; proof-assistant formalization remains future work",
+  "native_quantum_gate_synthesis": false,
+  "new_polynomial_scale_peak_qubit_reduction_established": false
+}
