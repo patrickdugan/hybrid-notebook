@@ -1,0 +1,4040 @@
+{
+  "arithmetic": "exact finite-field group operations; float64 ideal Z_q Fourier transforms",
+  "cases": [
+    {
+      "all_nonzero_keys_checked": 2,
+      "best_hash": {
+        "fiber_sizes": [
+          2,
+          1
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          8,
+          9
+        ],
+        "value_hash_recovery_exact": [
+          4,
+          9
+        ]
+      },
+      "channel_results": [
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "identity",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 1.0,
+          "fourier_relation_probability": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "identity",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 2,
+          "quantum_message_dimension": 3,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.33333333333333337,
+          "verified_ratio_recovery": 0.6666666666666667
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "one addition of the public generator",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 0.0,
+          "fourier_relation_probability": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "public_point_translation",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 2,
+          "quantum_message_dimension": 3,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.33333333333333337,
+          "verified_ratio_recovery": 0.6666666666666667
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.3333333333333333,
+          "fourier_relation_probability": 0.3333333333333335,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 2,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.11111111111111115,
+          "verified_ratio_recovery": 0.22222222222222232
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.3333333333333335,
+          "fourier_relation_probability": 1.0000000000000009,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 2,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.33333333333333354,
+          "verified_ratio_recovery": 0.6666666666666672
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.5555555555555556,
+          "fourier_relation_probability": 0.5555555555555557,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k2",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 2,
+          "quantum_message_dimension": 2,
+          "quantum_message_qubits": 1,
+          "trivial_outcome_probability": 0.18518518518518523,
+          "verified_ratio_recovery": 0.3703703703703705
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.5555555555555558,
+          "fourier_relation_probability": 1.0000000000000009,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k2",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 2,
+          "quantum_message_dimension": 2,
+          "quantum_message_qubits": 1,
+          "trivial_outcome_probability": 0.3333333333333337,
+          "verified_ratio_recovery": 0.6666666666666672
+        },
+        {
+          "actual_classical_outcomes": 4,
+          "basis_implementation_cost": "TGB02 dense projectors in point basis",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 4,
+          "entanglement_fidelity": 0.33333333333333326,
+          "fourier_relation_probability": 0.5555555555555558,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "fusion_point_basis",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 2,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.25925925925925936,
+          "verified_ratio_recovery": 0.2962962962962964
+        },
+        {
+          "actual_classical_outcomes": 4,
+          "basis_implementation_cost": "TGB02 dense projectors after full character transform",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 4,
+          "entanglement_fidelity": 0.3333333333333334,
+          "fourier_relation_probability": 0.33333333333333354,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "fusion_character_rotated",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 2,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.11111111111111119,
+          "verified_ratio_recovery": 0.22222222222222232
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "free known character preparation assumption; q hidden Kraus indices",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.11111111111111113,
+          "fourier_relation_probability": 0.3333333333333334,
+          "known_character_decoder_recovery": 1.0000000000000002,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "known_character_reset",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 2,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 7.318533788671502e-33,
+          "verified_ratio_recovery": 0.3333333333333334
+        }
+      ],
+      "character_basis_dense_entries": 9,
+      "curve": {
+        "a": 4,
+        "b": 2,
+        "field_prime": 5,
+        "generator": [
+          3,
+          1
+        ],
+        "group_order": 3
+      },
+      "example_key_for_display_only": 1,
+      "fixed_affine_sign_hash": {
+        "fiber_sizes": [
+          2,
+          1
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          8,
+          9
+        ],
+        "value_hash_recovery_exact": [
+          4,
+          9
+        ]
+      },
+      "group_basis": [
+        null,
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "hash_family_size": 16,
+      "hash_resource_scope": {
+        "control_registers": 2,
+        "direct_hash_arithmetic_workspace": "unresolved; full public group table used for CPU simulation",
+        "native_circuit_synthesized": false,
+        "phase_target_qubits": 1,
+        "qubits_per_control_register": 2,
+        "semiclassical_recycling_composed": false,
+        "value_output_qubits": 1
+      },
+      "hash_results": [
+        {
+          "fiber_sizes": [
+            3,
+            0
+          ],
+          "mask": 0,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            1
+          ],
+          "mask": 1,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            1
+          ],
+          "mask": 2,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            0
+          ],
+          "mask": 3,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            1
+          ],
+          "mask": 4,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            0
+          ],
+          "mask": 5,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            0
+          ],
+          "mask": 6,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            1
+          ],
+          "mask": 7,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            1
+          ],
+          "mask": 8,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            1,
+            2
+          ],
+          "mask": 9,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            1,
+            2
+          ],
+          "mask": 10,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            1
+          ],
+          "mask": 11,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            1,
+            2
+          ],
+          "mask": 12,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            1
+          ],
+          "mask": 13,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            1
+          ],
+          "mask": 14,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        },
+        {
+          "fiber_sizes": [
+            1,
+            2
+          ],
+          "mask": 15,
+          "phase_hash_recovery_exact": [
+            8,
+            9
+          ],
+          "value_hash_recovery_exact": [
+            4,
+            9
+          ]
+        }
+      ],
+      "ideal_recovery_exact": [
+        2,
+        3
+      ],
+      "mean_phase_hash_recovery_exact": [
+        2,
+        3
+      ],
+      "mean_value_hash_recovery_exact": [
+        1,
+        3
+      ],
+      "point_table_entries": 3,
+      "public_hash_seed_bits": 4,
+      "public_oracle_table_entries_per_key": 9,
+      "public_point_hash_encoding": [
+        0,
+        8,
+        7
+      ],
+      "terminal_maximum_distribution_residual": 3.3306690738754696e-16
+    },
+    {
+      "all_nonzero_keys_checked": 4,
+      "best_hash": {
+        "fiber_sizes": [
+          3,
+          2
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          24,
+          25
+        ],
+        "value_hash_recovery_exact": [
+          12,
+          25
+        ]
+      },
+      "channel_results": [
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "identity",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 1.0,
+          "fourier_relation_probability": 1.0000000000000002,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "identity",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 5,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.20000000000000004,
+          "verified_ratio_recovery": 0.8
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "one addition of the public generator",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 0.0,
+          "fourier_relation_probability": 1.0000000000000002,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "public_point_translation",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 5,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.20000000000000004,
+          "verified_ratio_recovery": 0.8
+        },
+        {
+          "actual_classical_outcomes": 5,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 3,
+          "composite_kraus_count": 5,
+          "entanglement_fidelity": 0.2,
+          "fourier_relation_probability": 0.2,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.04,
+          "verified_ratio_recovery": 0.16
+        },
+        {
+          "actual_classical_outcomes": 5,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 3,
+          "composite_kraus_count": 5,
+          "entanglement_fidelity": 0.19999999999999996,
+          "fourier_relation_probability": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.20000000000000004,
+          "verified_ratio_recovery": 0.7999999999999998
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.36,
+          "fourier_relation_probability": 0.36000000000000004,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k2",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 2,
+          "quantum_message_qubits": 1,
+          "trivial_outcome_probability": 0.07200000000000001,
+          "verified_ratio_recovery": 0.28800000000000003
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.35999999999999993,
+          "fourier_relation_probability": 0.9999999999999998,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k2",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 2,
+          "quantum_message_qubits": 1,
+          "trivial_outcome_probability": 0.1999999999999999,
+          "verified_ratio_recovery": 0.7999999999999998
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.68,
+          "fourier_relation_probability": 0.68,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k4",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 4,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.136,
+          "verified_ratio_recovery": 0.544
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.6799999999999998,
+          "fourier_relation_probability": 0.9999999999999998,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k4",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 4,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.1999999999999999,
+          "verified_ratio_recovery": 0.7999999999999998
+        },
+        {
+          "actual_classical_outcomes": 4,
+          "basis_implementation_cost": "TGB02 dense projectors in point basis",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 4,
+          "entanglement_fidelity": 0.40000000000000013,
+          "fourier_relation_probability": 0.5557181553987232,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "fusion_point_basis",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 2,
+          "quantum_message_qubits": 1,
+          "trivial_outcome_probability": 0.1322543129696045,
+          "verified_ratio_recovery": 0.4234638424291186
+        },
+        {
+          "actual_classical_outcomes": 4,
+          "basis_implementation_cost": "TGB02 dense projectors after full character transform",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 4,
+          "entanglement_fidelity": 0.4,
+          "fourier_relation_probability": 0.6992,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "fusion_character_rotated",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 2,
+          "quantum_message_qubits": 1,
+          "trivial_outcome_probability": 0.14480000000000007,
+          "verified_ratio_recovery": 0.5543999999999999
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "free known character preparation assumption; q hidden Kraus indices",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 5,
+          "entanglement_fidelity": 0.039999999999999994,
+          "fourier_relation_probability": 0.2,
+          "known_character_decoder_recovery": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "known_character_reset",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 3.5629703971163856e-34,
+          "verified_ratio_recovery": 0.2
+        }
+      ],
+      "character_basis_dense_entries": 25,
+      "curve": {
+        "a": 3,
+        "b": 2,
+        "field_prime": 5,
+        "generator": [
+          1,
+          1
+        ],
+        "group_order": 5
+      },
+      "example_key_for_display_only": 1,
+      "fixed_affine_sign_hash": {
+        "fiber_sizes": [
+          3,
+          2
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          24,
+          25
+        ],
+        "value_hash_recovery_exact": [
+          12,
+          25
+        ]
+      },
+      "group_basis": [
+        null,
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "hash_family_size": 8,
+      "hash_resource_scope": {
+        "control_registers": 2,
+        "direct_hash_arithmetic_workspace": "unresolved; full public group table used for CPU simulation",
+        "native_circuit_synthesized": false,
+        "phase_target_qubits": 1,
+        "qubits_per_control_register": 3,
+        "semiclassical_recycling_composed": false,
+        "value_output_qubits": 1
+      },
+      "hash_results": [
+        {
+          "fiber_sizes": [
+            5,
+            0
+          ],
+          "mask": 0,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            2
+          ],
+          "mask": 1,
+          "phase_hash_recovery_exact": [
+            24,
+            25
+          ],
+          "value_hash_recovery_exact": [
+            12,
+            25
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            2
+          ],
+          "mask": 2,
+          "phase_hash_recovery_exact": [
+            24,
+            25
+          ],
+          "value_hash_recovery_exact": [
+            12,
+            25
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            2
+          ],
+          "mask": 3,
+          "phase_hash_recovery_exact": [
+            24,
+            25
+          ],
+          "value_hash_recovery_exact": [
+            12,
+            25
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            3
+          ],
+          "mask": 4,
+          "phase_hash_recovery_exact": [
+            24,
+            25
+          ],
+          "value_hash_recovery_exact": [
+            12,
+            25
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            3
+          ],
+          "mask": 5,
+          "phase_hash_recovery_exact": [
+            24,
+            25
+          ],
+          "value_hash_recovery_exact": [
+            12,
+            25
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            3
+          ],
+          "mask": 6,
+          "phase_hash_recovery_exact": [
+            24,
+            25
+          ],
+          "value_hash_recovery_exact": [
+            12,
+            25
+          ]
+        },
+        {
+          "fiber_sizes": [
+            4,
+            1
+          ],
+          "mask": 7,
+          "phase_hash_recovery_exact": [
+            16,
+            25
+          ],
+          "value_hash_recovery_exact": [
+            8,
+            25
+          ]
+        }
+      ],
+      "ideal_recovery_exact": [
+        4,
+        5
+      ],
+      "mean_phase_hash_recovery_exact": [
+        4,
+        5
+      ],
+      "mean_value_hash_recovery_exact": [
+        2,
+        5
+      ],
+      "point_table_entries": 5,
+      "public_hash_seed_bits": 3,
+      "public_oracle_table_entries_per_key": 25,
+      "public_point_hash_encoding": [
+        0,
+        4,
+        3,
+        6,
+        5
+      ],
+      "terminal_maximum_distribution_residual": 1.3877787807814457e-16
+    },
+    {
+      "all_nonzero_keys_checked": 6,
+      "best_hash": {
+        "fiber_sizes": [
+          4,
+          3
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          48,
+          49
+        ],
+        "value_hash_recovery_exact": [
+          24,
+          49
+        ]
+      },
+      "channel_results": [
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "identity",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 1.0,
+          "fourier_relation_probability": 0.9999999999999996,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "identity",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 7,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.1428571428571428,
+          "verified_ratio_recovery": 0.8571428571428568
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "one addition of the public generator",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 0.0,
+          "fourier_relation_probability": 0.9999999999999996,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "public_point_translation",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 7,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.1428571428571428,
+          "verified_ratio_recovery": 0.8571428571428569
+        },
+        {
+          "actual_classical_outcomes": 7,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 3,
+          "composite_kraus_count": 7,
+          "entanglement_fidelity": 0.14285714285714285,
+          "fourier_relation_probability": 0.1428571428571428,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.02040816326530611,
+          "verified_ratio_recovery": 0.12244897959183668
+        },
+        {
+          "actual_classical_outcomes": 7,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 3,
+          "composite_kraus_count": 7,
+          "entanglement_fidelity": 0.1428571428571428,
+          "fourier_relation_probability": 0.9999999999999992,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.1428571428571428,
+          "verified_ratio_recovery": 0.8571428571428564
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.3877551020408163,
+          "fourier_relation_probability": 0.3877551020408162,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k3",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 3,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.05539358600583088,
+          "verified_ratio_recovery": 0.3323615160349853
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.3877551020408161,
+          "fourier_relation_probability": 0.9999999999999993,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k3",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 3,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.1428571428571427,
+          "verified_ratio_recovery": 0.8571428571428565
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.5102040816326531,
+          "fourier_relation_probability": 0.5102040816326527,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k4",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 4,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.07288629737609326,
+          "verified_ratio_recovery": 0.43731778425655954
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.5102040816326527,
+          "fourier_relation_probability": 0.9999999999999993,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k4",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 4,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.14285714285714274,
+          "verified_ratio_recovery": 0.8571428571428567
+        },
+        {
+          "actual_classical_outcomes": 4,
+          "basis_implementation_cost": "TGB02 dense projectors in point basis",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 4,
+          "entanglement_fidelity": 0.42857142857142855,
+          "fourier_relation_probability": 0.4686526018401588,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "fusion_point_basis",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 3,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.08061206893012957,
+          "verified_ratio_recovery": 0.3880405329100292
+        },
+        {
+          "actual_classical_outcomes": 4,
+          "basis_implementation_cost": "TGB02 dense projectors after full character transform",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 4,
+          "entanglement_fidelity": 0.42857142857142844,
+          "fourier_relation_probability": 0.7045675413022348,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "fusion_character_rotated",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 3,
+          "quantum_message_qubits": 2,
+          "trivial_outcome_probability": 0.10342912675274181,
+          "verified_ratio_recovery": 0.6011384145494929
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "free known character preparation assumption; q hidden Kraus indices",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 7,
+          "entanglement_fidelity": 0.020408163265306117,
+          "fourier_relation_probability": 0.14285714285714274,
+          "known_character_decoder_recovery": 0.9999999999999993,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "known_character_reset",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 3,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 1.9431257474621214e-34,
+          "verified_ratio_recovery": 0.14285714285714274
+        }
+      ],
+      "character_basis_dense_entries": 49,
+      "curve": {
+        "a": 2,
+        "b": 1,
+        "field_prime": 5,
+        "generator": [
+          0,
+          1
+        ],
+        "group_order": 7
+      },
+      "example_key_for_display_only": 1,
+      "fixed_affine_sign_hash": {
+        "fiber_sizes": [
+          4,
+          3
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          48,
+          49
+        ],
+        "value_hash_recovery_exact": [
+          24,
+          49
+        ]
+      },
+      "group_basis": [
+        null,
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "hash_family_size": 16,
+      "hash_resource_scope": {
+        "control_registers": 2,
+        "direct_hash_arithmetic_workspace": "unresolved; full public group table used for CPU simulation",
+        "native_circuit_synthesized": false,
+        "phase_target_qubits": 1,
+        "qubits_per_control_register": 3,
+        "semiclassical_recycling_composed": false,
+        "value_output_qubits": 1
+      },
+      "hash_results": [
+        {
+          "fiber_sizes": [
+            7,
+            0
+          ],
+          "mask": 0,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            4,
+            3
+          ],
+          "mask": 1,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            4,
+            3
+          ],
+          "mask": 2,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            5,
+            2
+          ],
+          "mask": 3,
+          "phase_hash_recovery_exact": [
+            40,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            20,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            5,
+            2
+          ],
+          "mask": 4,
+          "phase_hash_recovery_exact": [
+            40,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            20,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            4,
+            3
+          ],
+          "mask": 5,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            4,
+            3
+          ],
+          "mask": 6,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            4
+          ],
+          "mask": 7,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            1
+          ],
+          "mask": 8,
+          "phase_hash_recovery_exact": [
+            24,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            12,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            4
+          ],
+          "mask": 9,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            4
+          ],
+          "mask": 10,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            4,
+            3
+          ],
+          "mask": 11,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            4,
+            3
+          ],
+          "mask": 12,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            4
+          ],
+          "mask": 13,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            3,
+            4
+          ],
+          "mask": 14,
+          "phase_hash_recovery_exact": [
+            48,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            24,
+            49
+          ]
+        },
+        {
+          "fiber_sizes": [
+            2,
+            5
+          ],
+          "mask": 15,
+          "phase_hash_recovery_exact": [
+            40,
+            49
+          ],
+          "value_hash_recovery_exact": [
+            20,
+            49
+          ]
+        }
+      ],
+      "ideal_recovery_exact": [
+        6,
+        7
+      ],
+      "mean_phase_hash_recovery_exact": [
+        6,
+        7
+      ],
+      "mean_value_hash_recovery_exact": [
+        3,
+        7
+      ],
+      "point_table_entries": 7,
+      "public_hash_seed_bits": 4,
+      "public_oracle_table_entries_per_key": 49,
+      "public_point_hash_encoding": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        7,
+        8
+      ],
+      "terminal_maximum_distribution_residual": 1.6653345369377348e-16
+    },
+    {
+      "all_nonzero_keys_checked": 10,
+      "best_hash": {
+        "fiber_sizes": [
+          6,
+          5
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          120,
+          121
+        ],
+        "value_hash_recovery_exact": [
+          60,
+          121
+        ]
+      },
+      "channel_results": [
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "identity",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 1.0,
+          "fourier_relation_probability": 1.0000000000000002,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "identity",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 11,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.09090909090909091,
+          "verified_ratio_recovery": 0.9090909090909093
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "one addition of the public generator",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 0.0,
+          "fourier_relation_probability": 1.0000000000000002,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "public_point_translation",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 11,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.09090909090909091,
+          "verified_ratio_recovery": 0.9090909090909093
+        },
+        {
+          "actual_classical_outcomes": 11,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 4,
+          "composite_kraus_count": 11,
+          "entanglement_fidelity": 0.09090909090909091,
+          "fourier_relation_probability": 0.09090909090909093,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.008264462809917357,
+          "verified_ratio_recovery": 0.08264462809917357
+        },
+        {
+          "actual_classical_outcomes": 11,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 4,
+          "composite_kraus_count": 11,
+          "entanglement_fidelity": 0.09090909090909091,
+          "fourier_relation_probability": 1.0000000000000002,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.09090909090909091,
+          "verified_ratio_recovery": 0.9090909090909093
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.4214876033057851,
+          "fourier_relation_probability": 0.42148760330578516,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k5",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 5,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.03831705484598047,
+          "verified_ratio_recovery": 0.3831705484598047
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.42148760330578505,
+          "fourier_relation_probability": 1.0000000000000002,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k5",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 5,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.09090909090909091,
+          "verified_ratio_recovery": 0.9090909090909093
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.6033057851239669,
+          "fourier_relation_probability": 0.603305785123967,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k8",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 8,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.05484598046581518,
+          "verified_ratio_recovery": 0.5484598046581518
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.6033057851239669,
+          "fourier_relation_probability": 1.0000000000000002,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k8",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 8,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.09090909090909091,
+          "verified_ratio_recovery": 0.9090909090909093
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "free known character preparation assumption; q hidden Kraus indices",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 11,
+          "entanglement_fidelity": 0.008264462809917357,
+          "fourier_relation_probability": 0.09090909090909093,
+          "known_character_decoder_recovery": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "known_character_reset",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 2.7521101193942607e-34,
+          "verified_ratio_recovery": 0.09090909090909093
+        }
+      ],
+      "character_basis_dense_entries": 121,
+      "curve": {
+        "a": 1,
+        "b": 6,
+        "field_prime": 7,
+        "generator": [
+          1,
+          1
+        ],
+        "group_order": 11
+      },
+      "example_key_for_display_only": 1,
+      "fixed_affine_sign_hash": {
+        "fiber_sizes": [
+          6,
+          5
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          120,
+          121
+        ],
+        "value_hash_recovery_exact": [
+          60,
+          121
+        ]
+      },
+      "group_basis": [
+        null,
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "hash_family_size": 16,
+      "hash_resource_scope": {
+        "control_registers": 2,
+        "direct_hash_arithmetic_workspace": "unresolved; full public group table used for CPU simulation",
+        "native_circuit_synthesized": false,
+        "phase_target_qubits": 1,
+        "qubits_per_control_register": 4,
+        "semiclassical_recycling_composed": false,
+        "value_output_qubits": 1
+      },
+      "hash_results": [
+        {
+          "fiber_sizes": [
+            11,
+            0
+          ],
+          "mask": 0,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            5
+          ],
+          "mask": 1,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            5
+          ],
+          "mask": 2,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            5,
+            6
+          ],
+          "mask": 3,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            5,
+            6
+          ],
+          "mask": 4,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            5
+          ],
+          "mask": 5,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            5
+          ],
+          "mask": 6,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            4
+          ],
+          "mask": 7,
+          "phase_hash_recovery_exact": [
+            112,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            56,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            5
+          ],
+          "mask": 8,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            5,
+            6
+          ],
+          "mask": 9,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            5,
+            6
+          ],
+          "mask": 10,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            3
+          ],
+          "mask": 11,
+          "phase_hash_recovery_exact": [
+            96,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            48,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            4,
+            7
+          ],
+          "mask": 12,
+          "phase_hash_recovery_exact": [
+            112,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            56,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            5,
+            6
+          ],
+          "mask": 13,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            5,
+            6
+          ],
+          "mask": 14,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            5
+          ],
+          "mask": 15,
+          "phase_hash_recovery_exact": [
+            120,
+            121
+          ],
+          "value_hash_recovery_exact": [
+            60,
+            121
+          ]
+        }
+      ],
+      "ideal_recovery_exact": [
+        10,
+        11
+      ],
+      "mean_phase_hash_recovery_exact": [
+        10,
+        11
+      ],
+      "mean_value_hash_recovery_exact": [
+        5,
+        11
+      ],
+      "point_table_entries": 11,
+      "public_hash_seed_bits": 4,
+      "public_oracle_table_entries_per_key": 121,
+      "public_point_hash_encoding": [
+        0,
+        4,
+        3,
+        6,
+        5,
+        8,
+        7,
+        9,
+        10,
+        13,
+        14
+      ],
+      "terminal_maximum_distribution_residual": 4.163336342344337e-17
+    },
+    {
+      "all_nonzero_keys_checked": 12,
+      "best_hash": {
+        "fiber_sizes": [
+          7,
+          6
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          168,
+          169
+        ],
+        "value_hash_recovery_exact": [
+          84,
+          169
+        ]
+      },
+      "channel_results": [
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "identity",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 1.0,
+          "fourier_relation_probability": 1.0000000000000004,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "identity",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 13,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.07692307692307694,
+          "verified_ratio_recovery": 0.9230769230769236
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "one addition of the public generator",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 0.0,
+          "fourier_relation_probability": 1.0000000000000004,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "public_point_translation",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 13,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.07692307692307694,
+          "verified_ratio_recovery": 0.9230769230769236
+        },
+        {
+          "actual_classical_outcomes": 13,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 4,
+          "composite_kraus_count": 13,
+          "entanglement_fidelity": 0.07692307692307693,
+          "fourier_relation_probability": 0.07692307692307694,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.00591715976331361,
+          "verified_ratio_recovery": 0.07100591715976333
+        },
+        {
+          "actual_classical_outcomes": 13,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 4,
+          "composite_kraus_count": 13,
+          "entanglement_fidelity": 0.07692307692307693,
+          "fourier_relation_probability": 1.0000000000000007,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.07692307692307696,
+          "verified_ratio_recovery": 0.9230769230769237
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.4319526627218935,
+          "fourier_relation_probability": 0.4319526627218936,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k6",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 6,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.03322712790168411,
+          "verified_ratio_recovery": 0.39872553482020945
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.4319526627218935,
+          "fourier_relation_probability": 1.0000000000000004,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k6",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 6,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.07692307692307696,
+          "verified_ratio_recovery": 0.9230769230769236
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.5266272189349113,
+          "fourier_relation_probability": 0.5266272189349114,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k8",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 8,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.040509786071916264,
+          "verified_ratio_recovery": 0.4861174328629951
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.5266272189349113,
+          "fourier_relation_probability": 1.0000000000000007,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k8",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 8,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.07692307692307694,
+          "verified_ratio_recovery": 0.9230769230769237
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "free known character preparation assumption; q hidden Kraus indices",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 13,
+          "entanglement_fidelity": 0.0059171597633136085,
+          "fourier_relation_probability": 0.07692307692307696,
+          "known_character_decoder_recovery": 1.0000000000000004,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "known_character_reset",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 4,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 1.3234981318550503e-34,
+          "verified_ratio_recovery": 0.07692307692307696
+        }
+      ],
+      "character_basis_dense_entries": 169,
+      "curve": {
+        "a": 0,
+        "b": 3,
+        "field_prime": 7,
+        "generator": [
+          1,
+          2
+        ],
+        "group_order": 13
+      },
+      "example_key_for_display_only": 1,
+      "fixed_affine_sign_hash": {
+        "fiber_sizes": [
+          7,
+          6
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          168,
+          169
+        ],
+        "value_hash_recovery_exact": [
+          84,
+          169
+        ]
+      },
+      "group_basis": [
+        null,
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "hash_family_size": 16,
+      "hash_resource_scope": {
+        "control_registers": 2,
+        "direct_hash_arithmetic_workspace": "unresolved; full public group table used for CPU simulation",
+        "native_circuit_synthesized": false,
+        "phase_target_qubits": 1,
+        "qubits_per_control_register": 4,
+        "semiclassical_recycling_composed": false,
+        "value_output_qubits": 1
+      },
+      "hash_results": [
+        {
+          "fiber_sizes": [
+            13,
+            0
+          ],
+          "mask": 0,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            6
+          ],
+          "mask": 1,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            6
+          ],
+          "mask": 2,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            6
+          ],
+          "mask": 3,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            7
+          ],
+          "mask": 4,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            7
+          ],
+          "mask": 5,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            7
+          ],
+          "mask": 6,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            5
+          ],
+          "mask": 7,
+          "phase_hash_recovery_exact": [
+            160,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            80,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            7
+          ],
+          "mask": 8,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            7
+          ],
+          "mask": 9,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            7
+          ],
+          "mask": 10,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            5
+          ],
+          "mask": 11,
+          "phase_hash_recovery_exact": [
+            160,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            80,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            5,
+            8
+          ],
+          "mask": 12,
+          "phase_hash_recovery_exact": [
+            160,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            80,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            6
+          ],
+          "mask": 13,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            6
+          ],
+          "mask": 14,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            6
+          ],
+          "mask": 15,
+          "phase_hash_recovery_exact": [
+            168,
+            169
+          ],
+          "value_hash_recovery_exact": [
+            84,
+            169
+          ]
+        }
+      ],
+      "ideal_recovery_exact": [
+        12,
+        13
+      ],
+      "mean_phase_hash_recovery_exact": [
+        12,
+        13
+      ],
+      "mean_value_hash_recovery_exact": [
+        6,
+        13
+      ],
+      "point_table_entries": 13,
+      "public_hash_seed_bits": 4,
+      "public_oracle_table_entries_per_key": 169,
+      "public_point_hash_encoding": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        8,
+        7,
+        9,
+        10,
+        12,
+        11,
+        14,
+        13
+      ],
+      "terminal_maximum_distribution_residual": 4.163336342344337e-17
+    },
+    {
+      "all_nonzero_keys_checked": 16,
+      "best_hash": {
+        "fiber_sizes": [
+          9,
+          8
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          288,
+          289
+        ],
+        "value_hash_recovery_exact": [
+          144,
+          289
+        ]
+      },
+      "channel_results": [
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "identity",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 1.0,
+          "fourier_relation_probability": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "identity",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 17,
+          "quantum_message_qubits": 5,
+          "trivial_outcome_probability": 0.05882352941176469,
+          "verified_ratio_recovery": 0.9411764705882354
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "one addition of the public generator",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 0.0,
+          "fourier_relation_probability": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "public_point_translation",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 17,
+          "quantum_message_qubits": 5,
+          "trivial_outcome_probability": 0.05882352941176469,
+          "verified_ratio_recovery": 0.9411764705882354
+        },
+        {
+          "actual_classical_outcomes": 17,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 5,
+          "composite_kraus_count": 17,
+          "entanglement_fidelity": 0.058823529411764705,
+          "fourier_relation_probability": 0.0588235294117647,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.003460207612456749,
+          "verified_ratio_recovery": 0.055363321799307946
+        },
+        {
+          "actual_classical_outcomes": 17,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 5,
+          "composite_kraus_count": 17,
+          "entanglement_fidelity": 0.058823529411764705,
+          "fourier_relation_probability": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.058823529411764705,
+          "verified_ratio_recovery": 0.9411764705882354
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.4463667820069204,
+          "fourier_relation_probability": 0.4463667820069205,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k8",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 8,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.026256869529818847,
+          "verified_ratio_recovery": 0.4201099124771016
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.4463667820069204,
+          "fourier_relation_probability": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k8",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 8,
+          "quantum_message_qubits": 3,
+          "trivial_outcome_probability": 0.058823529411764705,
+          "verified_ratio_recovery": 0.9411764705882353
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.889273356401384,
+          "fourier_relation_probability": 0.8892733564013843,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k16",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 16,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.05231019743537553,
+          "verified_ratio_recovery": 0.8369631589660087
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.889273356401384,
+          "fourier_relation_probability": 1.0,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k16",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 16,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.058823529411764705,
+          "verified_ratio_recovery": 0.9411764705882354
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "free known character preparation assumption; q hidden Kraus indices",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 17,
+          "entanglement_fidelity": 0.0034602076124567475,
+          "fourier_relation_probability": 0.05882352941176468,
+          "known_character_decoder_recovery": 0.9999999999999998,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "known_character_reset",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 5.631751946753666e-34,
+          "verified_ratio_recovery": 0.05882352941176468
+        }
+      ],
+      "character_basis_dense_entries": 289,
+      "curve": {
+        "a": 2,
+        "b": 4,
+        "field_prime": 11,
+        "generator": [
+          0,
+          2
+        ],
+        "group_order": 17
+      },
+      "example_key_for_display_only": 1,
+      "fixed_affine_sign_hash": {
+        "fiber_sizes": [
+          9,
+          8
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          288,
+          289
+        ],
+        "value_hash_recovery_exact": [
+          144,
+          289
+        ]
+      },
+      "group_basis": [
+        null,
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "hash_family_size": 32,
+      "hash_resource_scope": {
+        "control_registers": 2,
+        "direct_hash_arithmetic_workspace": "unresolved; full public group table used for CPU simulation",
+        "native_circuit_synthesized": false,
+        "phase_target_qubits": 1,
+        "qubits_per_control_register": 5,
+        "semiclassical_recycling_composed": false,
+        "value_output_qubits": 1
+      },
+      "hash_results": [
+        {
+          "fiber_sizes": [
+            17,
+            0
+          ],
+          "mask": 0,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            8
+          ],
+          "mask": 1,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            8
+          ],
+          "mask": 2,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            10
+          ],
+          "mask": 3,
+          "phase_hash_recovery_exact": [
+            280,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            140,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 4,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            7
+          ],
+          "mask": 5,
+          "phase_hash_recovery_exact": [
+            280,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            140,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            7
+          ],
+          "mask": 6,
+          "phase_hash_recovery_exact": [
+            280,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            140,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            7
+          ],
+          "mask": 7,
+          "phase_hash_recovery_exact": [
+            280,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            140,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            13,
+            4
+          ],
+          "mask": 8,
+          "phase_hash_recovery_exact": [
+            208,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            104,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            8
+          ],
+          "mask": 9,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            8
+          ],
+          "mask": 10,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            10
+          ],
+          "mask": 11,
+          "phase_hash_recovery_exact": [
+            280,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            140,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            7
+          ],
+          "mask": 12,
+          "phase_hash_recovery_exact": [
+            280,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            140,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 13,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 14,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 15,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            7
+          ],
+          "mask": 16,
+          "phase_hash_recovery_exact": [
+            280,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            140,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 17,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 18,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 19,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            10
+          ],
+          "mask": 20,
+          "phase_hash_recovery_exact": [
+            280,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            140,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            11,
+            6
+          ],
+          "mask": 21,
+          "phase_hash_recovery_exact": [
+            264,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            132,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            11,
+            6
+          ],
+          "mask": 22,
+          "phase_hash_recovery_exact": [
+            264,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            132,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            8
+          ],
+          "mask": 23,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            11
+          ],
+          "mask": 24,
+          "phase_hash_recovery_exact": [
+            264,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            132,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 25,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 26,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            9
+          ],
+          "mask": 27,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            8
+          ],
+          "mask": 28,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            8
+          ],
+          "mask": 29,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            8
+          ],
+          "mask": 30,
+          "phase_hash_recovery_exact": [
+            288,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            144,
+            289
+          ]
+        },
+        {
+          "fiber_sizes": [
+            7,
+            10
+          ],
+          "mask": 31,
+          "phase_hash_recovery_exact": [
+            280,
+            289
+          ],
+          "value_hash_recovery_exact": [
+            140,
+            289
+          ]
+        }
+      ],
+      "ideal_recovery_exact": [
+        16,
+        17
+      ],
+      "mean_phase_hash_recovery_exact": [
+        16,
+        17
+      ],
+      "mean_value_hash_recovery_exact": [
+        8,
+        17
+      ],
+      "point_table_entries": 17,
+      "public_hash_seed_bits": 5,
+      "public_oracle_table_entries_per_key": 289,
+      "public_point_hash_encoding": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        14,
+        13,
+        16,
+        15,
+        17,
+        18,
+        20,
+        19,
+        22,
+        21
+      ],
+      "terminal_maximum_distribution_residual": 3.469446951953614e-17
+    },
+    {
+      "all_nonzero_keys_checked": 18,
+      "best_hash": {
+        "fiber_sizes": [
+          10,
+          9
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          360,
+          361
+        ],
+        "value_hash_recovery_exact": [
+          180,
+          361
+        ]
+      },
+      "channel_results": [
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "identity",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 1.0,
+          "fourier_relation_probability": 0.9999999999999991,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "identity",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 19,
+          "quantum_message_qubits": 5,
+          "trivial_outcome_probability": 0.05263157894736842,
+          "verified_ratio_recovery": 0.9473684210526309
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "one addition of the public generator",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 1,
+          "entanglement_fidelity": 0.0,
+          "fourier_relation_probability": 0.9999999999999992,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "public_point_translation",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 19,
+          "quantum_message_qubits": 5,
+          "trivial_outcome_probability": 0.05263157894736842,
+          "verified_ratio_recovery": 0.9473684210526309
+        },
+        {
+          "actual_classical_outcomes": 19,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 5,
+          "composite_kraus_count": 19,
+          "entanglement_fidelity": 0.05263157894736842,
+          "fourier_relation_probability": 0.05263157894736842,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.0027700831024930744,
+          "verified_ratio_recovery": 0.049861495844875335
+        },
+        {
+          "actual_classical_outcomes": 19,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 5,
+          "composite_kraus_count": 19,
+          "entanglement_fidelity": 0.05263157894736841,
+          "fourier_relation_probability": 0.9999999999999988,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k1",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 0.05263157894736833,
+          "verified_ratio_recovery": 0.9473684210526305
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.4515235457063712,
+          "fourier_relation_probability": 0.45152354570637077,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k9",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 9,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.023764397142440576,
+          "verified_ratio_recovery": 0.4277591485639302
+        },
+        {
+          "actual_classical_outcomes": 3,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 2,
+          "composite_kraus_count": 3,
+          "entanglement_fidelity": 0.4515235457063709,
+          "fourier_relation_probability": 0.9999999999999989,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k9",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 9,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.05263157894736837,
+          "verified_ratio_recovery": 0.9473684210526305
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "canonical point table",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.7340720221606648,
+          "fourier_relation_probability": 0.7340720221606646,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "point_partition_k16",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 16,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.03863536958740339,
+          "verified_ratio_recovery": 0.695436652573261
+        },
+        {
+          "actual_classical_outcomes": 2,
+          "basis_implementation_cost": "full q-point character transform; toy table cost grows with q",
+          "classical_fixed_bits": 1,
+          "composite_kraus_count": 2,
+          "entanglement_fidelity": 0.7340720221606645,
+          "fourier_relation_probability": 0.9999999999999988,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "character_partition_k16",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 16,
+          "quantum_message_qubits": 4,
+          "trivial_outcome_probability": 0.052631578947368356,
+          "verified_ratio_recovery": 0.9473684210526304
+        },
+        {
+          "actual_classical_outcomes": 1,
+          "basis_implementation_cost": "free known character preparation assumption; q hidden Kraus indices",
+          "classical_fixed_bits": 0,
+          "composite_kraus_count": 19,
+          "entanglement_fidelity": 0.0027700831024930735,
+          "fourier_relation_probability": 0.05263157894736839,
+          "known_character_decoder_recovery": 0.9999999999999994,
+          "mid_cut_location": "after aP before controlled +bQ",
+          "name": "known_character_reset",
+          "peak_width_reduction_established": false,
+          "point_register_qubits_after_decode": 5,
+          "quantum_message_dimension": 1,
+          "quantum_message_qubits": 0,
+          "trivial_outcome_probability": 1.0487488378292045e-33,
+          "verified_ratio_recovery": 0.05263157894736839
+        }
+      ],
+      "character_basis_dense_entries": 361,
+      "curve": {
+        "a": 0,
+        "b": 2,
+        "field_prime": 13,
+        "generator": [
+          1,
+          4
+        ],
+        "group_order": 19
+      },
+      "example_key_for_display_only": 1,
+      "fixed_affine_sign_hash": {
+        "fiber_sizes": [
+          10,
+          9
+        ],
+        "mask": 1,
+        "phase_hash_recovery_exact": [
+          360,
+          361
+        ],
+        "value_hash_recovery_exact": [
+          180,
+          361
+        ]
+      },
+      "group_basis": [
+        null,
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "hash_family_size": 32,
+      "hash_resource_scope": {
+        "control_registers": 2,
+        "direct_hash_arithmetic_workspace": "unresolved; full public group table used for CPU simulation",
+        "native_circuit_synthesized": false,
+        "phase_target_qubits": 1,
+        "qubits_per_control_register": 5,
+        "semiclassical_recycling_composed": false,
+        "value_output_qubits": 1
+      },
+      "hash_results": [
+        {
+          "fiber_sizes": [
+            19,
+            0
+          ],
+          "mask": 0,
+          "phase_hash_recovery_exact": [
+            0,
+            1
+          ],
+          "value_hash_recovery_exact": [
+            0,
+            1
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            9
+          ],
+          "mask": 1,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            9
+          ],
+          "mask": 2,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            10
+          ],
+          "mask": 3,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            10
+          ],
+          "mask": 4,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            11
+          ],
+          "mask": 5,
+          "phase_hash_recovery_exact": [
+            352,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            176,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            11
+          ],
+          "mask": 6,
+          "phase_hash_recovery_exact": [
+            352,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            176,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            11,
+            8
+          ],
+          "mask": 7,
+          "phase_hash_recovery_exact": [
+            352,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            176,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            9
+          ],
+          "mask": 8,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            10
+          ],
+          "mask": 9,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            10
+          ],
+          "mask": 10,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            12,
+            7
+          ],
+          "mask": 11,
+          "phase_hash_recovery_exact": [
+            336,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            168,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            6,
+            13
+          ],
+          "mask": 12,
+          "phase_hash_recovery_exact": [
+            312,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            156,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            10
+          ],
+          "mask": 13,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            10
+          ],
+          "mask": 14,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            12,
+            7
+          ],
+          "mask": 15,
+          "phase_hash_recovery_exact": [
+            336,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            168,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            13,
+            6
+          ],
+          "mask": 16,
+          "phase_hash_recovery_exact": [
+            312,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            156,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            9
+          ],
+          "mask": 17,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            9
+          ],
+          "mask": 18,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            11,
+            8
+          ],
+          "mask": 19,
+          "phase_hash_recovery_exact": [
+            352,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            176,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            10
+          ],
+          "mask": 20,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            9
+          ],
+          "mask": 21,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            9
+          ],
+          "mask": 22,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            11,
+            8
+          ],
+          "mask": 23,
+          "phase_hash_recovery_exact": [
+            352,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            176,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            11
+          ],
+          "mask": 24,
+          "phase_hash_recovery_exact": [
+            352,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            176,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            10
+          ],
+          "mask": 25,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            9,
+            10
+          ],
+          "mask": 26,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            9
+          ],
+          "mask": 27,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            10,
+            9
+          ],
+          "mask": 28,
+          "phase_hash_recovery_exact": [
+            360,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            180,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            11,
+            8
+          ],
+          "mask": 29,
+          "phase_hash_recovery_exact": [
+            352,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            176,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            11,
+            8
+          ],
+          "mask": 30,
+          "phase_hash_recovery_exact": [
+            352,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            176,
+            361
+          ]
+        },
+        {
+          "fiber_sizes": [
+            8,
+            11
+          ],
+          "mask": 31,
+          "phase_hash_recovery_exact": [
+            352,
+            361
+          ],
+          "value_hash_recovery_exact": [
+            176,
+            361
+          ]
+        }
+      ],
+      "ideal_recovery_exact": [
+        18,
+        19
+      ],
+      "mean_phase_hash_recovery_exact": [
+        18,
+        19
+      ],
+      "mean_value_hash_recovery_exact": [
+        9,
+        19
+      ],
+      "point_table_entries": 19,
+      "public_hash_seed_bits": 5,
+      "public_oracle_table_entries_per_key": 361,
+      "public_point_hash_encoding": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        9,
+        11,
+        12,
+        13,
+        14,
+        19,
+        20,
+        22,
+        21,
+        26,
+        25
+      ],
+      "terminal_maximum_distribution_residual": 9.020562075079397e-17
+    }
+  ],
+  "channel_key_cases": 632,
+  "checks": 10541,
+  "curves": 7,
+  "hash_key_cases": 1600,
+  "maximum_formula_residual": 3.3306690738754696e-16,
+  "nonzero_private_key_fixtures": 68,
+  "qpu_seconds": 0,
+  "scope": "Tiny public groups, all nonzero keys, table synthesis charged. This study establishes output and cut behavior; full circuit peak qubits require reversible arithmetic synthesis.",
+  "study": "TGB-03 ideal elliptic-curve Fourier recovery under compression"
+}

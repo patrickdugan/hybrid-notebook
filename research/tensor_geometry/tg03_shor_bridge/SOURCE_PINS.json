@@ -1,0 +1,68 @@
+{
+  "study": "TGB-03",
+  "base_commit": "f47641c28bd9d7b591f8bb12f8bd7cc34c48f904",
+  "repository": "patrickdugan/hybrid-notebook",
+  "target_base_branch": "research/tensor-finite-transcript-20261210",
+  "date": "2026-12-10",
+  "sources": [
+    {
+      "path": "research/tensor_geometry/tg02_finite_transcript/GENERAL_PROOFS.md",
+      "commit": "f47641c28bd9d7b591f8bb12f8bd7cc34c48f904",
+      "sha256": "cad1c9bc785c26ce5aa18aac3f2af2d563211686da0de6e23cfe924005178b57",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/f47641c28bd9d7b591f8bb12f8bd7cc34c48f904/research/tensor_geometry/tg02_finite_transcript/GENERAL_PROOFS.md"
+    },
+    {
+      "path": "research/tensor_geometry/tg02_finite_transcript/FUSION_PROOFS.md",
+      "commit": "f47641c28bd9d7b591f8bb12f8bd7cc34c48f904",
+      "sha256": "13ae6e36bba7071d2b205f69ef8431982ce14dcbef11b678fce651367b96dc40",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/f47641c28bd9d7b591f8bb12f8bd7cc34c48f904/research/tensor_geometry/tg02_finite_transcript/FUSION_PROOFS.md"
+    },
+    {
+      "path": "research/tensor_geometry/tg02_finite_transcript/results/fusion.json",
+      "commit": "f47641c28bd9d7b591f8bb12f8bd7cc34c48f904",
+      "sha256": "ee48b168cd5409c8f9fe3e9abe470a5827f280e264c2b5609b9490e1237508ee",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/f47641c28bd9d7b591f8bb12f8bd7cc34c48f904/research/tensor_geometry/tg02_finite_transcript/results/fusion.json"
+    },
+    {
+      "path": "paper/finite_order_finding/MANUSCRIPT.md",
+      "commit": "f47641c28bd9d7b591f8bb12f8bd7cc34c48f904",
+      "sha256": "46a7ea194e588bf0dc20465bcec1a3306b7596f468c4237c1c85df04184a8fa9",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/f47641c28bd9d7b591f8bb12f8bd7cc34c48f904/paper/finite_order_finding/MANUSCRIPT.md"
+    }
+  ],
+  "external_references": [
+    {
+      "title": "Quantum Period Finding is Compression Robust",
+      "url": "https://arxiv.org/abs/1905.10074v4",
+      "full_text": "https://arxiv.org/html/1905.10074v4",
+      "scope": "Primary full text, hashed period finding and clean XOR oracle contract; phase identity independently derived and checked"
+    },
+    {
+      "title": "Reducing the Number of Qubits in Quantum Factoring",
+      "url": "https://eprint.iacr.org/2024/222",
+      "scope": "Full-version abstract: n/2+o(n) logical space; per-run and repetition costs retained"
+    },
+    {
+      "title": "Reducing the Number of Qubits in Quantum Discrete Logarithms on Elliptic Curves",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-25291-3_13",
+      "scope": "Publisher version: 1098 logical qubits,22 runs,2^38.10 Toffoli gates per run; indexed mirrors differ"
+    },
+    {
+      "title": "Quantum Algorithm for Elliptic Curve Discrete Logarithms with Space-Efficient Point Addition",
+      "url": "https://arxiv.org/abs/2607.13816v3",
+      "scope": "September5 2026 preprint:835 logical qubits;1056n^3/log2n+O(n^2) Toffolis; no circuit reconstruction in this study"
+    },
+    {
+      "title": "Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities",
+      "url": "https://journals.aps.org/prxquantum/abstract/10.1103/j3xf-bw18",
+      "scope": "Publisher logical secp256k1 estimates and their validation approach"
+    },
+    {
+      "title": "Quantum resource estimates for computing elliptic curve discrete logarithms",
+      "url": "https://arxiv.org/abs/1706.06752v3",
+      "scope": "2017 explicit prime-field circuit baseline"
+    }
+  ],
+  "qpu_seconds": 0,
+  "literature_priority": "Uninvestigated for the phase specialization; established hashed-period-finding prior work credited"
+}
