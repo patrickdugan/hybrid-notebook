@@ -1,0 +1,804 @@
+{
+  "arithmetic": "float64/complex128 numerical checks; analytical proofs in GRAPH_PROOFS.md",
+  "checks": {
+    "complete_identity": 60,
+    "disconnected_counterexample": 1,
+    "measurement_model_checks": 10,
+    "near_eigenmode_sharpness": 50,
+    "population_leakage": 108,
+    "random_bound_containment": 480,
+    "weight_budget_upper_bound": 240
+  },
+  "disconnected_counterexample": {
+    "connected": false,
+    "energy": 0.0,
+    "fidelity": 0.0,
+    "fidelity_lower": 0.0,
+    "fidelity_upper": 1.0,
+    "lambda2": 0.0,
+    "lambda_max": 4.552284749830793
+  },
+  "equal_total_weight_graphs": [
+    {
+      "condition": 4.000000000000001,
+      "edges": 3,
+      "graph": "star",
+      "lambda2": 1.3333333333333328,
+      "lambda_max": 5.333333333333332,
+      "normalized_oracle_error_multiplier": 1.5000000000000007,
+      "physical_pair_error_multiplier": 3.0000000000000013,
+      "rank": 4,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 5.828427124746188,
+      "edges": 3,
+      "graph": "path",
+      "lambda2": 0.7810485835025401,
+      "lambda_max": 4.552284749830793,
+      "normalized_oracle_error_multiplier": 2.5606601717798205,
+      "physical_pair_error_multiplier": 5.121320343559641,
+      "rank": 4,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.9999999999999998,
+      "edges": 4,
+      "graph": "ring",
+      "lambda2": 2.0,
+      "lambda_max": 3.9999999999999996,
+      "normalized_oracle_error_multiplier": 1.0,
+      "physical_pair_error_multiplier": 2.0,
+      "rank": 4,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 2.000000000000001,
+      "edges": 4,
+      "graph": "hypercube",
+      "lambda2": 1.9999999999999987,
+      "lambda_max": 3.999999999999999,
+      "normalized_oracle_error_multiplier": 1.0000000000000007,
+      "physical_pair_error_multiplier": 2.0000000000000013,
+      "rank": 4,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.0,
+      "edges": 6,
+      "graph": "complete",
+      "lambda2": 2.666666666666667,
+      "lambda_max": 2.666666666666667,
+      "normalized_oracle_error_multiplier": 0.7499999999999999,
+      "physical_pair_error_multiplier": 1.4999999999999998,
+      "rank": 4,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 8.00000000000001,
+      "edges": 7,
+      "graph": "star",
+      "lambda2": 1.1428571428571408,
+      "lambda_max": 9.142857142857139,
+      "normalized_oracle_error_multiplier": 1.750000000000003,
+      "physical_pair_error_multiplier": 7.000000000000011,
+      "rank": 8,
+      "total_weight": 0.9999999999999998
+    },
+    {
+      "condition": 25.27414236908824,
+      "edges": 7,
+      "graph": "path",
+      "lambda2": 0.1739896399742013,
+      "lambda_max": 4.39743893145437,
+      "normalized_oracle_error_multiplier": 11.494937286476105,
+      "physical_pair_error_multiplier": 45.97974914590441,
+      "rank": 8,
+      "total_weight": 0.9999999999999998
+    },
+    {
+      "condition": 6.828427124746198,
+      "edges": 8,
+      "graph": "ring",
+      "lambda2": 0.5857864376269042,
+      "lambda_max": 3.999999999999999,
+      "normalized_oracle_error_multiplier": 3.4142135623730994,
+      "physical_pair_error_multiplier": 13.656854249492397,
+      "rank": 8,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 3.000000000000001,
+      "edges": 12,
+      "graph": "hypercube",
+      "lambda2": 1.3333333333333326,
+      "lambda_max": 3.9999999999999987,
+      "normalized_oracle_error_multiplier": 1.5000000000000009,
+      "physical_pair_error_multiplier": 6.0000000000000036,
+      "rank": 8,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.0000000000000013,
+      "edges": 28,
+      "graph": "complete",
+      "lambda2": 2.2857142857142834,
+      "lambda_max": 2.2857142857142865,
+      "normalized_oracle_error_multiplier": 0.8750000000000009,
+      "physical_pair_error_multiplier": 3.500000000000002,
+      "rank": 8,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 16.000000000000018,
+      "edges": 15,
+      "graph": "star",
+      "lambda2": 1.0666666666666655,
+      "lambda_max": 17.066666666666666,
+      "normalized_oracle_error_multiplier": 1.875000000000002,
+      "physical_pair_error_multiplier": 15.000000000000014,
+      "rank": 16,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 103.08686891981701,
+      "edges": 15,
+      "graph": "path",
+      "lambda2": 0.04099140180644189,
+      "lambda_max": 4.225675264860225,
+      "normalized_oracle_error_multiplier": 48.79071980616422,
+      "physical_pair_error_multiplier": 390.3257584493137,
+      "rank": 16,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 26.27414236908821,
+      "edges": 16,
+      "graph": "ring",
+      "lambda2": 0.1522409349774263,
+      "lambda_max": 3.9999999999999996,
+      "normalized_oracle_error_multiplier": 13.137071184544107,
+      "physical_pair_error_multiplier": 105.09656947635285,
+      "rank": 16,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 4.000000000000002,
+      "edges": 32,
+      "graph": "hypercube",
+      "lambda2": 0.9999999999999996,
+      "lambda_max": 4.0,
+      "normalized_oracle_error_multiplier": 2.000000000000001,
+      "physical_pair_error_multiplier": 16.000000000000007,
+      "rank": 16,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.0000000000000016,
+      "edges": 120,
+      "graph": "complete",
+      "lambda2": 2.13333333333333,
+      "lambda_max": 2.1333333333333333,
+      "normalized_oracle_error_multiplier": 0.9375000000000013,
+      "physical_pair_error_multiplier": 7.500000000000003,
+      "rank": 16,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 32.00000000000001,
+      "edges": 31,
+      "graph": "star",
+      "lambda2": 1.032258064516128,
+      "lambda_max": 33.0322580645161,
+      "normalized_oracle_error_multiplier": 1.9375000000000022,
+      "physical_pair_error_multiplier": 31.000000000000014,
+      "rank": 32,
+      "total_weight": 0.9999999999999998
+    },
+    {
+      "condition": 414.34506223189277,
+      "edges": 31,
+      "graph": "path",
+      "lambda2": 0.009941209450948571,
+      "lambda_max": 4.119091048613567,
+      "normalized_oracle_error_multiplier": 201.18276451857312,
+      "physical_pair_error_multiplier": 3218.9242322971677,
+      "rank": 32,
+      "total_weight": 0.9999999999999998
+    },
+    {
+      "condition": 104.08686891981702,
+      "edges": 32,
+      "graph": "ring",
+      "lambda2": 0.03842943919353925,
+      "lambda_max": 3.9999999999999987,
+      "normalized_oracle_error_multiplier": 52.043434459908525,
+      "physical_pair_error_multiplier": 832.6949513585364,
+      "rank": 32,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 5.000000000000005,
+      "edges": 80,
+      "graph": "hypercube",
+      "lambda2": 0.7999999999999989,
+      "lambda_max": 3.999999999999999,
+      "normalized_oracle_error_multiplier": 2.5000000000000036,
+      "physical_pair_error_multiplier": 39.99999999999999,
+      "rank": 32,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 1.0000000000000036,
+      "edges": 496,
+      "graph": "complete",
+      "lambda2": 2.064516129032254,
+      "lambda_max": 2.064516129032261,
+      "normalized_oracle_error_multiplier": 0.9687500000000019,
+      "physical_pair_error_multiplier": 15.500000000000231,
+      "rank": 32,
+      "total_weight": 0.9999999999999996
+    },
+    {
+      "condition": 64.00000000000017,
+      "edges": 63,
+      "graph": "star",
+      "lambda2": 1.0158730158730114,
+      "lambda_max": 65.0158730158729,
+      "normalized_oracle_error_multiplier": 1.9687500000000087,
+      "physical_pair_error_multiplier": 63.00000000000017,
+      "rank": 64,
+      "total_weight": 0.9999999999999996
+    },
+    {
+      "condition": 1659.3796462926232,
+      "edges": 63,
+      "graph": "path",
+      "lambda2": 0.0024473270752054972,
+      "lambda_max": 4.061044736416858,
+      "normalized_oracle_error_multiplier": 817.2181071596505,
+      "physical_pair_error_multiplier": 26150.979429108767,
+      "rank": 64,
+      "total_weight": 0.9999999999999996
+    },
+    {
+      "condition": 415.3450622319141,
+      "edges": 64,
+      "graph": "ring",
+      "lambda2": 0.00963054665560594,
+      "lambda_max": 4.000000000000001,
+      "normalized_oracle_error_multiplier": 207.67253111595699,
+      "physical_pair_error_multiplier": 6645.5209957106235,
+      "rank": 64,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 6.0000000000000115,
+      "edges": 192,
+      "graph": "hypercube",
+      "lambda2": 0.6666666666666654,
+      "lambda_max": 4.0,
+      "normalized_oracle_error_multiplier": 3.0000000000000058,
+      "physical_pair_error_multiplier": 96.00000000000044,
+      "rank": 64,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.0000000000000049,
+      "edges": 2016,
+      "graph": "complete",
+      "lambda2": 2.031746031746022,
+      "lambda_max": 2.0317460317460316,
+      "normalized_oracle_error_multiplier": 0.9843750000000048,
+      "physical_pair_error_multiplier": 31.500000000000046,
+      "rank": 64,
+      "total_weight": 1.0
+    }
+  ],
+  "local_sharpness": [
+    {
+      "eigenvalue": 1.3333333333333333,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 1.333333500000007,
+      "relative_error": 1.2500000534654276e-07
+    },
+    {
+      "eigenvalue": 5.333333333333333,
+      "graph": "star",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 5.333333333333332,
+      "relative_error": 1.6653345369377348e-16
+    },
+    {
+      "eigenvalue": 0.7810485835025399,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 0.7810487215737398,
+      "relative_error": 1.767767112495658e-07
+    },
+    {
+      "eigenvalue": 4.552284749830793,
+      "graph": "path",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 4.5522846117595925,
+      "relative_error": 3.033008879771835e-08
+    },
+    {
+      "eigenvalue": 1.9999999999999996,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 2.0000002500000105,
+      "relative_error": 1.250000054575651e-07
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.0,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 2.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.6666666666666665,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 2.6666666666666665,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.6666666666666665,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 2.6666666666666665,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 1.1428571428571428,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 1.1428572142857127,
+      "relative_error": 6.249999870422407e-08
+    },
+    {
+      "eigenvalue": 9.142857142857142,
+      "graph": "star",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 9.14285714285714,
+      "relative_error": 1.942890293094024e-16
+    },
+    {
+      "eigenvalue": 0.17398963997420167,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 0.17398967216700617,
+      "relative_error": 1.8502713443327778e-07
+    },
+    {
+      "eigenvalue": 4.39743893145437,
+      "graph": "path",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 4.397438689237487,
+      "relative_error": 5.5081352298640254e-08
+    },
+    {
+      "eigenvalue": 0.585786437626905,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 0.5857865260152594,
+      "relative_error": 1.5088835919700488e-07
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 1.3333333333333333,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 1.3333333333333333,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.2857142857142856,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 2.2857142857142856,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.2857142857142856,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 2.2857142857142856,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 1.0666666666666667,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 1.0666666999999983,
+      "relative_error": 3.124999842230025e-08
+    },
+    {
+      "eigenvalue": 17.066666666666666,
+      "graph": "star",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 17.066666666666666,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 0.04099140180644171,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 0.04099140946747781,
+      "relative_error": 1.8689373299031517e-07
+    },
+    {
+      "eigenvalue": 4.225675264860224,
+      "graph": "path",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 4.225675008441402,
+      "relative_error": 6.068114706014947e-08
+    },
+    {
+      "eigenvalue": 0.15224093497742647,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 0.15224096207402285,
+      "relative_error": 1.7798495777337143e-07
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 1.0,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 1.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.1333333333333333,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 2.1333333333333333,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.1333333333333333,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 2.1333333333333333,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 1.032258064516129,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 1.0322580806451602,
+      "relative_error": 1.5624998996044415e-08
+    },
+    {
+      "eigenvalue": 33.03225806451613,
+      "graph": "star",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 33.03225806451612,
+      "relative_error": 2.1510571102112408e-16
+    },
+    {
+      "eigenvalue": 0.009941209450948363,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 0.009941211313425777,
+      "relative_error": 1.8734917746212654e-07
+    },
+    {
+      "eigenvalue": 4.1190910486135675,
+      "graph": "path",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 4.119090793034348,
+      "relative_error": 6.204747991858439e-08
+    },
+    {
+      "eigenvalue": 0.038429439193539104,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 0.03842944630675825,
+      "relative_error": 1.8509817720277864e-07
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 0.8,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 0.8,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.064516129032258,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 2.064516129032258,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.064516129032258,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 2.064516129032258,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 1.0158730158730158,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 1.015873023809523,
+      "relative_error": 7.812499303733178e-09
+    },
+    {
+      "eigenvalue": 65.01587301587301,
+      "graph": "star",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 65.01587301587303,
+      "relative_error": 2.185751579730777e-16
+    },
+    {
+      "eigenvalue": 0.0024473270752052973,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 0.0024473275339869896,
+      "relative_error": 1.874623531001828e-07
+    },
+    {
+      "eigenvalue": 4.061044736416858,
+      "graph": "path",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 4.0610444830604315,
+      "relative_error": 6.238700702631938e-08
+    },
+    {
+      "eigenvalue": 0.009630546655606228,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 0.009630548455537182,
+      "relative_error": 1.8689810855491413e-07
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 0.6666666666666666,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 0.6666666666666666,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 2.0317460317460316,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 2.031746031746031,
+      "relative_error": 2.185751579730777e-16
+    },
+    {
+      "eigenvalue": 2.0317460317460316,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 2.031746031746031,
+      "relative_error": 2.185751579730777e-16
+    }
+  ],
+  "max_complete_identity_error": 2.8796409701214998e-15,
+  "minimum_random_bound_slack": 0.001997160007131032,
+  "population_max_direct_error": 5.551115123125783e-17,
+  "qpu_seconds": 0,
+  "seed": 20261210,
+  "shot_model": {
+    "alpha": 0.05,
+    "illustrative_count_is_sampled": false,
+    "oracle": "balanced two-label probes of a fixed Schur channel, or stipulated normalized oracle",
+    "physical_compilation_cost": "unspecified",
+    "rank": 64,
+    "results": [
+      {
+        "exact_information_fidelity_lower": 0.9606249999999998,
+        "fidelity": 0.9803125000000003,
+        "graph": "star",
+        "oracle_exact_binomial_coverage": 0.9999999047648246,
+        "oracle_fidelity_lower_at_illustrative_count": 0.9489373706542058,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 31.999999999999986,
+        "physical_pair_single_shot_variance": 31.03960000000003,
+        "physical_to_oracle_variance_ratio": 783.828282828282
+      },
+      {
+        "exact_information_fidelity_lower": 0.0,
+        "fidelity": 0.9803125000000003,
+        "graph": "path",
+        "oracle_exact_binomial_coverage": 0.9999999999999996,
+        "oracle_fidelity_lower_at_illustrative_count": 0.0,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 31.999999999999986,
+        "physical_pair_single_shot_variance": 31.03960000000003,
+        "physical_to_oracle_variance_ratio": 783.828282828282
+      },
+      {
+        "exact_information_fidelity_lower": 0.0,
+        "fidelity": 0.9803125000000003,
+        "graph": "ring",
+        "oracle_exact_binomial_coverage": 0.9999999999999996,
+        "oracle_fidelity_lower_at_illustrative_count": 0.0,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 32.0,
+        "physical_pair_single_shot_variance": 31.039600000000004,
+        "physical_to_oracle_variance_ratio": 783.8282828282813
+      },
+      {
+        "exact_information_fidelity_lower": 0.9399999999999998,
+        "fidelity": 0.9803125000000003,
+        "graph": "hypercube",
+        "oracle_exact_binomial_coverage": 0.9999999999350788,
+        "oracle_fidelity_lower_at_illustrative_count": 0.9221902790921233,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 32.0,
+        "physical_pair_single_shot_variance": 31.039600000000082,
+        "physical_to_oracle_variance_ratio": 783.8282828282834
+      },
+      {
+        "exact_information_fidelity_lower": 0.9803125000000001,
+        "fidelity": 0.9803125000000003,
+        "graph": "complete",
+        "oracle_exact_binomial_coverage": 0.954812935970161,
+        "oracle_fidelity_lower_at_illustrative_count": 0.9744686853271028,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 32.0,
+        "physical_pair_single_shot_variance": 31.03959999999994,
+        "physical_to_oracle_variance_ratio": 783.8282828282797
+      }
+    ],
+    "state_measurement": "abstract Q_ij joint observables with outcomes +1,-1,0; exact populations supplied",
+    "total_shots": 4096,
+    "uniform_dephasing_strength": 0.02
+  },
+  "sparse_weight_allocation": {
+    "candidate_gap": 3.709198813056376,
+    "candidate_weights": [
+      0.9451038619055111,
+      0.0548961380944889
+    ],
+    "complete_optimum_gap": 3.9231071008238523,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "equal_gap": 2.0,
+    "optimization_status": "numerical_one_dimensional_candidate",
+    "p": [
+      0.5,
+      0.49,
+      0.01
+    ],
+    "population_proportional_gap": 2.0000000000000018
+  },
+  "study": "TG01 graph witness"
+}

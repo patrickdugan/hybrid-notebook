@@ -1,0 +1,267 @@
+{
+  "arithmetic": "exact binary-field and integer incidence arithmetic; Fraction channel identities; dense q=2 float64 control",
+  "checks": {
+    "channel_equivalence": 4,
+    "dense_checks": 4,
+    "diagonal_outcome_lower_bound": 4,
+    "field_associativity": 4680,
+    "field_distributivity": 4680,
+    "field_identities": 60,
+    "field_inverses": 26,
+    "field_multiplication_symmetry": 340,
+    "fraction_branch_probabilities": 374,
+    "fraction_fidelity": 8,
+    "fraction_trace_preservation": 340,
+    "line_sizes": 370,
+    "ordered_pair_coverage": 69564,
+    "parallel_partition": 348,
+    "point_degrees": 340
+  },
+  "dense_validation": {
+    "checks": 4,
+    "completeness_max_error": 2.220446049250313e-16,
+    "fidelity": 0.5000000000000001,
+    "operator_schmidt_rank": 16,
+    "rank": 4,
+    "realignment_max_error": 5.551115123125783e-17
+  },
+  "qpu_seconds": 0,
+  "randomness_used": false,
+  "rows": [
+    {
+      "all_subsets": {
+        "classical_fixed_bits": 3,
+        "classical_outcomes_decimal": "6",
+        "off_diagonal_coherence": {
+          "denominator": 3,
+          "numerator": 1
+        },
+        "pair_incidence_decimal": "1",
+        "point_incidence_decimal": "3"
+      },
+      "bipartite_unit_distance_log2_osr": 4,
+      "branch_probability": {
+        "denominator": 6,
+        "numerator": 1
+      },
+      "classical_entropy_bits": 2.584962500721156,
+      "classical_fixed_bits": 3,
+      "classical_outcomes": 6,
+      "diagonal_outcome_lower_bound": 6,
+      "field_checks": {
+        "associativity": 8,
+        "distributivity": 8,
+        "identities": 4,
+        "inverses": 1,
+        "multiplication_symmetry": 4
+      },
+      "field_polynomial": "x+1",
+      "field_polynomial_bits": "0b11",
+      "flat_fidelity": {
+        "denominator": 2,
+        "numerator": 1
+      },
+      "general_outcome_lower_bound_from_osr": 4,
+      "incidence_identity": "B^T B = q I + J",
+      "incidence_shape": [
+        6,
+        4
+      ],
+      "kraus_squared_scale": {
+        "denominator": 3,
+        "numerator": 1
+      },
+      "operator_schmidt_rank": 16,
+      "parallel_class": {
+        "classical_fixed_bits": 1,
+        "classical_outcomes": 2,
+        "flat_fidelity": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "operator_schmidt_rank": 8
+      },
+      "q": 2,
+      "quantum_dimension": 2,
+      "quantum_qubits": 1,
+      "rank": 4
+    },
+    {
+      "all_subsets": {
+        "classical_fixed_bits": 11,
+        "classical_outcomes_decimal": "1820",
+        "off_diagonal_coherence": {
+          "denominator": 5,
+          "numerator": 1
+        },
+        "pair_incidence_decimal": "91",
+        "point_incidence_decimal": "455"
+      },
+      "bipartite_unit_distance_log2_osr": 8,
+      "branch_probability": {
+        "denominator": 20,
+        "numerator": 1
+      },
+      "classical_entropy_bits": 4.321928094887363,
+      "classical_fixed_bits": 5,
+      "classical_outcomes": 20,
+      "diagonal_outcome_lower_bound": 20,
+      "field_checks": {
+        "associativity": 64,
+        "distributivity": 64,
+        "identities": 8,
+        "inverses": 3,
+        "multiplication_symmetry": 16
+      },
+      "field_polynomial": "x^2+x+1",
+      "field_polynomial_bits": "0b111",
+      "flat_fidelity": {
+        "denominator": 4,
+        "numerator": 1
+      },
+      "general_outcome_lower_bound_from_osr": 16,
+      "incidence_identity": "B^T B = q I + J",
+      "incidence_shape": [
+        20,
+        16
+      ],
+      "kraus_squared_scale": {
+        "denominator": 5,
+        "numerator": 1
+      },
+      "operator_schmidt_rank": 256,
+      "parallel_class": {
+        "classical_fixed_bits": 2,
+        "classical_outcomes": 4,
+        "flat_fidelity": {
+          "denominator": 4,
+          "numerator": 1
+        },
+        "operator_schmidt_rank": 64
+      },
+      "q": 4,
+      "quantum_dimension": 4,
+      "quantum_qubits": 2,
+      "rank": 16
+    },
+    {
+      "all_subsets": {
+        "classical_fixed_bits": 33,
+        "classical_outcomes_decimal": "4426165368",
+        "off_diagonal_coherence": {
+          "denominator": 9,
+          "numerator": 1
+        },
+        "pair_incidence_decimal": "61474519",
+        "point_incidence_decimal": "553270671"
+      },
+      "bipartite_unit_distance_log2_osr": 12,
+      "branch_probability": {
+        "denominator": 72,
+        "numerator": 1
+      },
+      "classical_entropy_bits": 6.169925001442312,
+      "classical_fixed_bits": 7,
+      "classical_outcomes": 72,
+      "diagonal_outcome_lower_bound": 72,
+      "field_checks": {
+        "associativity": 512,
+        "distributivity": 512,
+        "identities": 16,
+        "inverses": 7,
+        "multiplication_symmetry": 64
+      },
+      "field_polynomial": "x^3+x+1",
+      "field_polynomial_bits": "0b1011",
+      "flat_fidelity": {
+        "denominator": 8,
+        "numerator": 1
+      },
+      "general_outcome_lower_bound_from_osr": 64,
+      "incidence_identity": "B^T B = q I + J",
+      "incidence_shape": [
+        72,
+        64
+      ],
+      "kraus_squared_scale": {
+        "denominator": 9,
+        "numerator": 1
+      },
+      "operator_schmidt_rank": 4096,
+      "parallel_class": {
+        "classical_fixed_bits": 3,
+        "classical_outcomes": 8,
+        "flat_fidelity": {
+          "denominator": 8,
+          "numerator": 1
+        },
+        "operator_schmidt_rank": 512
+      },
+      "q": 8,
+      "quantum_dimension": 8,
+      "quantum_qubits": 3,
+      "rank": 64
+    },
+    {
+      "all_subsets": {
+        "classical_fixed_bits": 84,
+        "classical_outcomes_decimal": "10078751602022313874633200",
+        "off_diagonal_coherence": {
+          "denominator": 17,
+          "numerator": 1
+        },
+        "pair_incidence_decimal": "37054233830964389244975",
+        "point_incidence_decimal": "629921975126394617164575"
+      },
+      "bipartite_unit_distance_log2_osr": 16,
+      "branch_probability": {
+        "denominator": 272,
+        "numerator": 1
+      },
+      "classical_entropy_bits": 8.087462841250339,
+      "classical_fixed_bits": 9,
+      "classical_outcomes": 272,
+      "diagonal_outcome_lower_bound": 272,
+      "field_checks": {
+        "associativity": 4096,
+        "distributivity": 4096,
+        "identities": 32,
+        "inverses": 15,
+        "multiplication_symmetry": 256
+      },
+      "field_polynomial": "x^4+x+1",
+      "field_polynomial_bits": "0b10011",
+      "flat_fidelity": {
+        "denominator": 16,
+        "numerator": 1
+      },
+      "general_outcome_lower_bound_from_osr": 256,
+      "incidence_identity": "B^T B = q I + J",
+      "incidence_shape": [
+        272,
+        256
+      ],
+      "kraus_squared_scale": {
+        "denominator": 17,
+        "numerator": 1
+      },
+      "operator_schmidt_rank": 65536,
+      "parallel_class": {
+        "classical_fixed_bits": 4,
+        "classical_outcomes": 16,
+        "flat_fidelity": {
+          "denominator": 16,
+          "numerator": 1
+        },
+        "operator_schmidt_rank": 4096
+      },
+      "q": 16,
+      "quantum_dimension": 16,
+      "quantum_qubits": 4,
+      "rank": 256
+    }
+  ],
+  "seed": 20261210,
+  "study": "TG01 finite affine-plane instrument",
+  "total_checks": 81142
+}

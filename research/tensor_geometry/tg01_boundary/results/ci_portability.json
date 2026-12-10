@@ -1,0 +1,135 @@
+{
+  "archived_value": 9.430545427902008e-08,
+  "canonical_raw_counts_sha256": "f594b535d8584dee29430c68f94814a751fb5c9c43000221e9c926702816fa9a",
+  "cause": "The repeated generalized eigenvalue permits different valid phase directions. Their finite-amplitude fourth-order corrections differ.",
+  "corrected_cross_kernel_replays": [
+    {
+      "checks": 92026,
+      "kernel": "Haswell",
+      "measurement_counts": "exact",
+      "status": "PASS",
+      "trials": 18144
+    },
+    {
+      "checks": 92026,
+      "kernel": "Sandybridge",
+      "measurement_counts": "exact",
+      "status": "PASS",
+      "trials": 18144
+    }
+  ],
+  "corrected_measurement_summary": {
+    "largest_budget": {
+      "archived_star": {
+        "accept": 0,
+        "coverage": 1,
+        "covered": 6048,
+        "false_accept": 0,
+        "false_reject": 0,
+        "high_truth": 1824,
+        "inconclusive": 3807,
+        "low_truth": 4224,
+        "mean_width": 0.59324949,
+        "reject": 2241,
+        "trials": 6048
+      },
+      "pair": {
+        "accepted": 1600,
+        "coverage": 0.999834656084656,
+        "covered": 6047,
+        "false_accept": 0,
+        "false_reject": 0,
+        "high_truth": 1824,
+        "inconclusive": 477,
+        "low_truth": 4224,
+        "mean_width": 0.08172460447102778,
+        "rejected": 3971,
+        "trials": 6048
+      },
+      "projector": {
+        "accepted": 1824,
+        "coverage": 0.9990079365079365,
+        "covered": 6042,
+        "false_accept": 0,
+        "false_reject": 0,
+        "high_truth": 1824,
+        "inconclusive": 0,
+        "low_truth": 4224,
+        "mean_width": 0.017674372329637315,
+        "rejected": 4224,
+        "trials": 6048
+      }
+    },
+    "measurement_trials": 18144,
+    "pair_coverage_misses": 2,
+    "pair_false_threshold_decisions": 0
+  },
+  "failed_receipt_field": "graph.json/local_sharpness/0/relative_error",
+  "failing_pull_request_job": "https://github.com/patrickdugan/hybrid-notebook/actions/runs/48558176161/job/149192981673",
+  "hosted_value": 1.0104624886819745e-07,
+  "initial_commit": "4f9c65b3281f7aba9de90bcfbe1490699364809d",
+  "initial_unit_tests": {
+    "failed": 0,
+    "passed": 41
+  },
+  "mathematical_assertion_status": "Both reported local-sharpness errors satisfy the independent 2e-6 mathematical bound.",
+  "measurement_sampling_issue": {
+    "cause": "The changed floating probability changes the multinomial rejection sampler and its random-stream consumption.",
+    "decision_difference": {
+      "inconclusive": [
+        75,
+        74
+      ],
+      "rejected": [
+        21,
+        22
+      ]
+    },
+    "exact_pair_law": [
+      "7/16",
+      "1/16",
+      "1/2"
+    ],
+    "first_cell": {
+      "fixture": "dephase25",
+      "historical_shots_per_setting": 512,
+      "pair_copies": 1792,
+      "profile": "flat",
+      "rank": 4
+    },
+    "first_raw_difference": {
+      "minus": [
+        124,
+        123
+      ],
+      "repetition": 1,
+      "row": 4,
+      "zero": [
+        883,
+        884
+      ]
+    },
+    "initial_alternate_pair_law": [
+      0.4374999999999999,
+      0.06249999999999999,
+      0.5000000000000001
+    ],
+    "initial_default_pair_law": [
+      0.4375,
+      0.06249999999999999,
+      0.5
+    ],
+    "previous_largest_budget_pair_accepted_high": 1593,
+    "previous_pair_coverage_misses": 3,
+    "previous_pair_false_threshold_decisions": 0,
+    "rebaseline_policy": "Regenerate all registered measurements and comparator counts once under the published exact-law stream contract; preserve the initial receipt in the previous commit.",
+    "remedy": "Derive registered fixture laws as exact fractions, convert each once to binary64, and assign stable independent PCG64 substreams to each cell and measurement arm."
+  },
+  "passing_push_job": "https://github.com/patrickdugan/hybrid-notebook/actions/runs/48558094074/job/149192688845",
+  "qpu_seconds": 0,
+  "remedy": "Use explicitly specified analytical endpoint phase modes for the uniform graph families and verify their eigen-equations independently.",
+  "replay_tolerance_unchanged": {
+    "absolute": 2e-10,
+    "relative": 2e-08
+  }
+}
