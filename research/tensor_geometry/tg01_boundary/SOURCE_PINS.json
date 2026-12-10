@@ -1,0 +1,81 @@
+{
+  "study": "TGB-01",
+  "date": "2026-12-10",
+  "repository": "patrickdugan/hybrid-notebook",
+  "base_commit": "406bf48446f63b64417d46a8933ffdc20acff831",
+  "target_base_branch": "research/finite-order-finding-paper-20261208",
+  "sources": [
+    {
+      "path": "paper/finite_order_finding/MANUSCRIPT.md",
+      "commit": "406bf48446f63b64417d46a8933ffdc20acff831",
+      "sha256": "46a7ea194e588bf0dc20465bcec1a3306b7596f468c4237c1c85df04184a8fa9",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/406bf48446f63b64417d46a8933ffdc20acff831/paper/finite_order_finding/MANUSCRIPT.md"
+    },
+    {
+      "path": "paper/finite_order_finding/distributed_boundary/finite_shot_audit.mjs",
+      "commit": "406bf48446f63b64417d46a8933ffdc20acff831",
+      "sha256": "7b444f0605a13d4f8596ee820317dbd589ae8576c9de852e01d6d3833340cdf2",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/406bf48446f63b64417d46a8933ffdc20acff831/paper/finite_order_finding/distributed_boundary/finite_shot_audit.mjs"
+    },
+    {
+      "path": "paper/finite_order_finding/distributed_boundary/finite_shot_receipt.json",
+      "commit": "406bf48446f63b64417d46a8933ffdc20acff831",
+      "sha256": "9be5a76bd5420b2cd7fbd4215a2d52d8f2f814b5e83961d3e3dbc20202e4c513",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/406bf48446f63b64417d46a8933ffdc20acff831/paper/finite_order_finding/distributed_boundary/finite_shot_receipt.json"
+    },
+    {
+      "path": "paper/finite_order_finding/distributed_boundary/identifiability_audit.mjs",
+      "commit": "406bf48446f63b64417d46a8933ffdc20acff831",
+      "sha256": "5225651761cbd76ccd353d20e14203feb92a582dab6910e77aaf0e4ccd8e8357",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/406bf48446f63b64417d46a8933ffdc20acff831/paper/finite_order_finding/distributed_boundary/identifiability_audit.mjs"
+    },
+    {
+      "path": "paper/strategy9/tensor_geometry_interface/README.md",
+      "commit": "406bf48446f63b64417d46a8933ffdc20acff831",
+      "sha256": "f6c37093da2f487c2d737d11a3eed47e37d485311ada92ce1f7d22669c46b23c",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/406bf48446f63b64417d46a8933ffdc20acff831/paper/strategy9/tensor_geometry_interface/README.md"
+    }
+  ],
+  "external_references": [
+    {
+      "title": "Euclidean geometry in the asymptotic spectrum of tensors",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex",
+      "scope": "Theorem 1.1 shared-label evaluation and grouped-site convention; its general existence proof was not audited"
+    },
+    {
+      "title": "Classical Communication Helps Single-Shot Quantum Compression",
+      "authors": [
+        "Omri Farber",
+        "Gilad Gour"
+      ],
+      "url": "https://arxiv.org/abs/2610.14785",
+      "pdf_url": "https://arxiv.org/pdf/2610.14785",
+      "pdf_sha256": "292f7a3b7e4fa446be61c9bf076baae75b3e24d01e406c0e64f45bcd7ce070ba",
+      "scope": "Primary full-text Lemma 6 and Theorem 7 read; source uses root fidelity; our receipts use squared fidelity"
+    },
+    {
+      "title": "Direct Fidelity Estimation from Few Pauli Measurements",
+      "authors": [
+        "Steven T. Flammia",
+        "Yi-Kai Liu"
+      ],
+      "url": "https://arxiv.org/abs/1104.4695",
+      "scope": "Prior work for importance sampling; current implementation uses pair observables"
+    },
+    {
+      "title": "A Schmidt number for density matrices",
+      "authors": [
+        "Barbara M. Terhal",
+        "Pawel Horodecki"
+      ],
+      "url": "https://arxiv.org/abs/quant-ph/9911117",
+      "scope": "Definition and LOCC monotonicity of Schmidt number"
+    }
+  ],
+  "published_page": {
+    "url": "https://redteamgladiatorics.org/papers/hybrid-notebook.html",
+    "downloaded_sha256": "170cebc38a220c14a5863e30659c1ed9dc1f25dcf56002e29c73bec5e5d136e0",
+    "manuscript_pin": "406bf48446f63b64417d46a8933ffdc20acff831"
+  },
+  "qpu_seconds": 0
+}

@@ -1,0 +1,61 @@
+{
+  "archive_self_contained_replay": {
+    "checks": 91081,
+    "extraction": "fresh temporary directory",
+    "payload_files": 37,
+    "status": "PASS",
+    "unit_tests": 41
+  },
+  "base_commit": "406bf48446f63b64417d46a8933ffdc20acff831",
+  "base_literature_audit": {
+    "all_in_text": true,
+    "citation_audit": true,
+    "network_requests": 0,
+    "new_references": 25,
+    "openai_pinned_references": 6,
+    "references": 35,
+    "references_2026": 18
+  },
+  "base_manuscript_audit": {
+    "additional_qpu_seconds": 0,
+    "billed_qpu_seconds": 36,
+    "exploratory_studies": 1,
+    "jobs": 8,
+    "original_campaign": {
+      "billed_qpu_seconds": 32,
+      "jobs": 7,
+      "shots": 65536
+    },
+    "original_studies": 5,
+    "paper_evidence_verified": true,
+    "pilot_confirmatory_claim": false,
+    "pilot_contrasts": 6,
+    "pilot_histogram_bins": 256,
+    "pilot_rate_intervals": 16,
+    "pilot_tv_checks": 4,
+    "shots": 72704,
+    "source_blobs": 25,
+    "total_studies": 6
+  },
+  "qpu_seconds": 0,
+  "receipt_replay": {
+    "checks": 91081,
+    "numerical_tolerance": {
+      "absolute": 2e-10,
+      "relative": 2e-08
+    },
+    "raw_sufficient_counts": "exact seeded equality",
+    "status": "PASS",
+    "trials": 18144
+  },
+  "source_hashes": {
+    "files": 5,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "unit_tests": {
+    "count": 41,
+    "log": "tests.txt",
+    "status": "PASS"
+  }
+}

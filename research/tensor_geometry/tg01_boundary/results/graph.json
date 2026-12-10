@@ -1,0 +1,804 @@
+{
+  "arithmetic": "float64/complex128 numerical checks; analytical proofs in GRAPH_PROOFS.md",
+  "checks": {
+    "complete_identity": 60,
+    "disconnected_counterexample": 1,
+    "measurement_model_checks": 10,
+    "near_eigenmode_sharpness": 50,
+    "population_leakage": 108,
+    "random_bound_containment": 480,
+    "weight_budget_upper_bound": 240
+  },
+  "disconnected_counterexample": {
+    "connected": false,
+    "energy": 0.0,
+    "fidelity": 0.0,
+    "fidelity_lower": 0.0,
+    "fidelity_upper": 1.0,
+    "lambda2": 0.0,
+    "lambda_max": 4.552284749830793
+  },
+  "equal_total_weight_graphs": [
+    {
+      "condition": 4.000000000000001,
+      "edges": 3,
+      "graph": "star",
+      "lambda2": 1.3333333333333328,
+      "lambda_max": 5.333333333333332,
+      "normalized_oracle_error_multiplier": 1.5000000000000007,
+      "physical_pair_error_multiplier": 3.0000000000000013,
+      "rank": 4,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 5.828427124746188,
+      "edges": 3,
+      "graph": "path",
+      "lambda2": 0.7810485835025401,
+      "lambda_max": 4.552284749830793,
+      "normalized_oracle_error_multiplier": 2.5606601717798205,
+      "physical_pair_error_multiplier": 5.121320343559641,
+      "rank": 4,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.9999999999999998,
+      "edges": 4,
+      "graph": "ring",
+      "lambda2": 2.0,
+      "lambda_max": 3.9999999999999996,
+      "normalized_oracle_error_multiplier": 1.0,
+      "physical_pair_error_multiplier": 2.0,
+      "rank": 4,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 2.000000000000001,
+      "edges": 4,
+      "graph": "hypercube",
+      "lambda2": 1.9999999999999987,
+      "lambda_max": 3.999999999999999,
+      "normalized_oracle_error_multiplier": 1.0000000000000007,
+      "physical_pair_error_multiplier": 2.0000000000000013,
+      "rank": 4,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.0,
+      "edges": 6,
+      "graph": "complete",
+      "lambda2": 2.666666666666667,
+      "lambda_max": 2.666666666666667,
+      "normalized_oracle_error_multiplier": 0.7499999999999999,
+      "physical_pair_error_multiplier": 1.4999999999999998,
+      "rank": 4,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 8.00000000000001,
+      "edges": 7,
+      "graph": "star",
+      "lambda2": 1.1428571428571408,
+      "lambda_max": 9.142857142857139,
+      "normalized_oracle_error_multiplier": 1.750000000000003,
+      "physical_pair_error_multiplier": 7.000000000000011,
+      "rank": 8,
+      "total_weight": 0.9999999999999998
+    },
+    {
+      "condition": 25.27414236908824,
+      "edges": 7,
+      "graph": "path",
+      "lambda2": 0.1739896399742013,
+      "lambda_max": 4.39743893145437,
+      "normalized_oracle_error_multiplier": 11.494937286476105,
+      "physical_pair_error_multiplier": 45.97974914590441,
+      "rank": 8,
+      "total_weight": 0.9999999999999998
+    },
+    {
+      "condition": 6.828427124746198,
+      "edges": 8,
+      "graph": "ring",
+      "lambda2": 0.5857864376269042,
+      "lambda_max": 3.999999999999999,
+      "normalized_oracle_error_multiplier": 3.4142135623730994,
+      "physical_pair_error_multiplier": 13.656854249492397,
+      "rank": 8,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 3.000000000000001,
+      "edges": 12,
+      "graph": "hypercube",
+      "lambda2": 1.3333333333333326,
+      "lambda_max": 3.9999999999999987,
+      "normalized_oracle_error_multiplier": 1.5000000000000009,
+      "physical_pair_error_multiplier": 6.0000000000000036,
+      "rank": 8,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.0000000000000013,
+      "edges": 28,
+      "graph": "complete",
+      "lambda2": 2.2857142857142834,
+      "lambda_max": 2.2857142857142865,
+      "normalized_oracle_error_multiplier": 0.8750000000000009,
+      "physical_pair_error_multiplier": 3.500000000000002,
+      "rank": 8,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 16.000000000000018,
+      "edges": 15,
+      "graph": "star",
+      "lambda2": 1.0666666666666655,
+      "lambda_max": 17.066666666666666,
+      "normalized_oracle_error_multiplier": 1.875000000000002,
+      "physical_pair_error_multiplier": 15.000000000000014,
+      "rank": 16,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 103.08686891981701,
+      "edges": 15,
+      "graph": "path",
+      "lambda2": 0.04099140180644189,
+      "lambda_max": 4.225675264860225,
+      "normalized_oracle_error_multiplier": 48.79071980616422,
+      "physical_pair_error_multiplier": 390.3257584493137,
+      "rank": 16,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 26.27414236908821,
+      "edges": 16,
+      "graph": "ring",
+      "lambda2": 0.1522409349774263,
+      "lambda_max": 3.9999999999999996,
+      "normalized_oracle_error_multiplier": 13.137071184544107,
+      "physical_pair_error_multiplier": 105.09656947635285,
+      "rank": 16,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 4.000000000000002,
+      "edges": 32,
+      "graph": "hypercube",
+      "lambda2": 0.9999999999999996,
+      "lambda_max": 4.0,
+      "normalized_oracle_error_multiplier": 2.000000000000001,
+      "physical_pair_error_multiplier": 16.000000000000007,
+      "rank": 16,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.0000000000000016,
+      "edges": 120,
+      "graph": "complete",
+      "lambda2": 2.13333333333333,
+      "lambda_max": 2.1333333333333333,
+      "normalized_oracle_error_multiplier": 0.9375000000000013,
+      "physical_pair_error_multiplier": 7.500000000000003,
+      "rank": 16,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 32.00000000000001,
+      "edges": 31,
+      "graph": "star",
+      "lambda2": 1.032258064516128,
+      "lambda_max": 33.0322580645161,
+      "normalized_oracle_error_multiplier": 1.9375000000000022,
+      "physical_pair_error_multiplier": 31.000000000000014,
+      "rank": 32,
+      "total_weight": 0.9999999999999998
+    },
+    {
+      "condition": 414.34506223189277,
+      "edges": 31,
+      "graph": "path",
+      "lambda2": 0.009941209450948571,
+      "lambda_max": 4.119091048613567,
+      "normalized_oracle_error_multiplier": 201.18276451857312,
+      "physical_pair_error_multiplier": 3218.9242322971677,
+      "rank": 32,
+      "total_weight": 0.9999999999999998
+    },
+    {
+      "condition": 104.08686891981702,
+      "edges": 32,
+      "graph": "ring",
+      "lambda2": 0.03842943919353925,
+      "lambda_max": 3.9999999999999987,
+      "normalized_oracle_error_multiplier": 52.043434459908525,
+      "physical_pair_error_multiplier": 832.6949513585364,
+      "rank": 32,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 5.000000000000005,
+      "edges": 80,
+      "graph": "hypercube",
+      "lambda2": 0.7999999999999989,
+      "lambda_max": 3.999999999999999,
+      "normalized_oracle_error_multiplier": 2.5000000000000036,
+      "physical_pair_error_multiplier": 39.99999999999999,
+      "rank": 32,
+      "total_weight": 0.9999999999999999
+    },
+    {
+      "condition": 1.0000000000000036,
+      "edges": 496,
+      "graph": "complete",
+      "lambda2": 2.064516129032254,
+      "lambda_max": 2.064516129032261,
+      "normalized_oracle_error_multiplier": 0.9687500000000019,
+      "physical_pair_error_multiplier": 15.500000000000231,
+      "rank": 32,
+      "total_weight": 0.9999999999999996
+    },
+    {
+      "condition": 64.00000000000017,
+      "edges": 63,
+      "graph": "star",
+      "lambda2": 1.0158730158730114,
+      "lambda_max": 65.0158730158729,
+      "normalized_oracle_error_multiplier": 1.9687500000000087,
+      "physical_pair_error_multiplier": 63.00000000000017,
+      "rank": 64,
+      "total_weight": 0.9999999999999996
+    },
+    {
+      "condition": 1659.3796462926232,
+      "edges": 63,
+      "graph": "path",
+      "lambda2": 0.0024473270752054972,
+      "lambda_max": 4.061044736416858,
+      "normalized_oracle_error_multiplier": 817.2181071596505,
+      "physical_pair_error_multiplier": 26150.979429108767,
+      "rank": 64,
+      "total_weight": 0.9999999999999996
+    },
+    {
+      "condition": 415.3450622319141,
+      "edges": 64,
+      "graph": "ring",
+      "lambda2": 0.00963054665560594,
+      "lambda_max": 4.000000000000001,
+      "normalized_oracle_error_multiplier": 207.67253111595699,
+      "physical_pair_error_multiplier": 6645.5209957106235,
+      "rank": 64,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 6.0000000000000115,
+      "edges": 192,
+      "graph": "hypercube",
+      "lambda2": 0.6666666666666654,
+      "lambda_max": 4.0,
+      "normalized_oracle_error_multiplier": 3.0000000000000058,
+      "physical_pair_error_multiplier": 96.00000000000044,
+      "rank": 64,
+      "total_weight": 1.0
+    },
+    {
+      "condition": 1.0000000000000049,
+      "edges": 2016,
+      "graph": "complete",
+      "lambda2": 2.031746031746022,
+      "lambda_max": 2.0317460317460316,
+      "normalized_oracle_error_multiplier": 0.9843750000000048,
+      "physical_pair_error_multiplier": 31.500000000000046,
+      "rank": 64,
+      "total_weight": 1.0
+    }
+  ],
+  "local_sharpness": [
+    {
+      "eigenvalue": 1.3333333333333328,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 1.3333334590739385,
+      "relative_error": 9.430545427902008e-08
+    },
+    {
+      "eigenvalue": 5.333333333333332,
+      "graph": "star",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 5.333333333333332,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 0.7810485835025401,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 0.7810487215737397,
+      "relative_error": 1.7677671082313018e-07
+    },
+    {
+      "eigenvalue": 4.552284749830793,
+      "graph": "path",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 4.5522846117595925,
+      "relative_error": 3.033008879771835e-08
+    },
+    {
+      "eigenvalue": 2.0,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 2.000000250000011,
+      "relative_error": 1.2500000545756507e-07
+    },
+    {
+      "eigenvalue": 3.9999999999999996,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 1.1102230246251568e-16
+    },
+    {
+      "eigenvalue": 1.9999999999999987,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 2.0000000353117833,
+      "relative_error": 1.7655892303736222e-08
+    },
+    {
+      "eigenvalue": 3.999999999999999,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 2.2204460492503136e-16
+    },
+    {
+      "eigenvalue": 2.666666666666667,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 4,
+      "rayleigh_ratio": 2.666666666666666,
+      "relative_error": 3.330669073875469e-16
+    },
+    {
+      "eigenvalue": 2.666666666666667,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 4,
+      "rayleigh_ratio": 2.6666666666666665,
+      "relative_error": 1.6653345369377346e-16
+    },
+    {
+      "eigenvalue": 1.1428571428571408,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 1.1428571977922404,
+      "relative_error": 4.8068212132879126e-08
+    },
+    {
+      "eigenvalue": 9.142857142857139,
+      "graph": "star",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 9.14285714285714,
+      "relative_error": 1.942890293094025e-16
+    },
+    {
+      "eigenvalue": 0.1739896399742013,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 0.17398967216700614,
+      "relative_error": 1.8502713634756978e-07
+    },
+    {
+      "eigenvalue": 4.39743893145437,
+      "graph": "path",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 4.397438689237487,
+      "relative_error": 5.5081352298640254e-08
+    },
+    {
+      "eigenvalue": 0.5857864376269042,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 0.5857865276453478,
+      "relative_error": 1.5367109548116535e-07
+    },
+    {
+      "eigenvalue": 3.999999999999999,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 2.2204460492503136e-16
+    },
+    {
+      "eigenvalue": 1.3333333333333326,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 1.333333481474892,
+      "relative_error": 1.1110616959797432e-07
+    },
+    {
+      "eigenvalue": 3.9999999999999987,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 4.0,
+      "relative_error": 3.3306690738754706e-16
+    },
+    {
+      "eigenvalue": 2.2857142857142834,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 8,
+      "rayleigh_ratio": 2.2857142857142847,
+      "relative_error": 5.828670879282078e-16
+    },
+    {
+      "eigenvalue": 2.2857142857142865,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 8,
+      "rayleigh_ratio": 2.2857142857142856,
+      "relative_error": 3.8857805861880464e-16
+    },
+    {
+      "eigenvalue": 1.0666666666666655,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 1.066666722072298,
+      "relative_error": 5.1942780493474725e-08
+    },
+    {
+      "eigenvalue": 17.066666666666666,
+      "graph": "star",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 17.066666666666666,
+      "relative_error": 0.0
+    },
+    {
+      "eigenvalue": 0.04099140180644189,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 0.0409914094674778,
+      "relative_error": 1.8689372825056357e-07
+    },
+    {
+      "eigenvalue": 4.225675264860225,
+      "graph": "path",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 4.225675008441402,
+      "relative_error": 6.068114727033561e-08
+    },
+    {
+      "eigenvalue": 0.1522409349774263,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 0.15224096250132882,
+      "relative_error": 1.8079173332939156e-07
+    },
+    {
+      "eigenvalue": 3.9999999999999996,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 4.000000000000001,
+      "relative_error": 3.33066907387547e-16
+    },
+    {
+      "eigenvalue": 0.9999999999999996,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 1.0000000853428217,
+      "relative_error": 8.534282214256454e-08
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 4.000000000000002,
+      "relative_error": 4.440892098500626e-16
+    },
+    {
+      "eigenvalue": 2.13333333333333,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 16,
+      "rayleigh_ratio": 2.1333333333333333,
+      "relative_error": 1.4571677198205201e-15
+    },
+    {
+      "eigenvalue": 2.1333333333333333,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 16,
+      "rayleigh_ratio": 2.133333333333336,
+      "relative_error": 1.2490009027033011e-15
+    },
+    {
+      "eigenvalue": 1.032258064516128,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 1.0322580900055467,
+      "relative_error": 2.4692874460441354e-08
+    },
+    {
+      "eigenvalue": 33.0322580645161,
+      "graph": "star",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 33.03225806451612,
+      "relative_error": 6.453171330633728e-16
+    },
+    {
+      "eigenvalue": 0.009941209450948571,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 0.00994121131342579,
+      "relative_error": 1.873491579183206e-07
+    },
+    {
+      "eigenvalue": 4.119091048613567,
+      "graph": "path",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 4.119090793034345,
+      "relative_error": 6.204748056545897e-08
+    },
+    {
+      "eigenvalue": 0.03842943919353925,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 0.038429446306758194,
+      "relative_error": 1.8509817196648182e-07
+    },
+    {
+      "eigenvalue": 3.9999999999999987,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 3.9999999999999973,
+      "relative_error": 3.3306690738754706e-16
+    },
+    {
+      "eigenvalue": 0.7999999999999989,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 0.8000000653005771,
+      "relative_error": 8.16257227087559e-08
+    },
+    {
+      "eigenvalue": 3.999999999999999,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 4.000000000000004,
+      "relative_error": 1.3322676295501882e-15
+    },
+    {
+      "eigenvalue": 2.064516129032254,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 32,
+      "rayleigh_ratio": 2.064516129032257,
+      "relative_error": 1.5057399771478715e-15
+    },
+    {
+      "eigenvalue": 2.064516129032261,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 32,
+      "rayleigh_ratio": 2.0645161290322585,
+      "relative_error": 1.2906342661267425e-15
+    },
+    {
+      "eigenvalue": 1.0158730158730114,
+      "graph": "star",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 1.0158730217662342,
+      "relative_error": 5.801141192418616e-09
+    },
+    {
+      "eigenvalue": 65.0158730158729,
+      "graph": "star",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 65.01587301587301,
+      "relative_error": 1.7486012637846247e-15
+    },
+    {
+      "eigenvalue": 0.0024473270752054972,
+      "graph": "path",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 0.002447327533986983,
+      "relative_error": 1.874622687501451e-07
+    },
+    {
+      "eigenvalue": 4.061044736416858,
+      "graph": "path",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 4.061044483060445,
+      "relative_error": 6.23870037457162e-08
+    },
+    {
+      "eigenvalue": 0.00963054665560594,
+      "graph": "ring",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 0.009630548455537185,
+      "relative_error": 1.8689813881629058e-07
+    },
+    {
+      "eigenvalue": 4.000000000000001,
+      "graph": "ring",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 4.000000000000009,
+      "relative_error": 1.9984014443252814e-15
+    },
+    {
+      "eigenvalue": 0.6666666666666654,
+      "graph": "hypercube",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 0.6666667200123964,
+      "relative_error": 8.001859641559875e-08
+    },
+    {
+      "eigenvalue": 4.0,
+      "graph": "hypercube",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 3.9999999999999196,
+      "relative_error": 2.0095036745715333e-14
+    },
+    {
+      "eigenvalue": 2.031746031746022,
+      "graph": "complete",
+      "mode": "gap",
+      "rank": 64,
+      "rayleigh_ratio": 2.031746031746034,
+      "relative_error": 5.901529265273126e-15
+    },
+    {
+      "eigenvalue": 2.0317460317460316,
+      "graph": "complete",
+      "mode": "top",
+      "rank": 64,
+      "rayleigh_ratio": 2.0317460317460356,
+      "relative_error": 1.9671764217576992e-15
+    }
+  ],
+  "max_complete_identity_error": 2.8796409701214998e-15,
+  "minimum_random_bound_slack": 0.001997160007131032,
+  "population_max_direct_error": 5.551115123125783e-17,
+  "qpu_seconds": 0,
+  "seed": 20261210,
+  "shot_model": {
+    "alpha": 0.05,
+    "illustrative_count_is_sampled": false,
+    "oracle": "balanced two-label probes of a fixed Schur channel, or stipulated normalized oracle",
+    "physical_compilation_cost": "unspecified",
+    "rank": 64,
+    "results": [
+      {
+        "exact_information_fidelity_lower": 0.9606249999999998,
+        "fidelity": 0.9803125000000003,
+        "graph": "star",
+        "oracle_exact_binomial_coverage": 0.9999999047648246,
+        "oracle_fidelity_lower_at_illustrative_count": 0.9489373706542058,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 31.999999999999986,
+        "physical_pair_single_shot_variance": 31.03960000000003,
+        "physical_to_oracle_variance_ratio": 783.828282828282
+      },
+      {
+        "exact_information_fidelity_lower": 0.0,
+        "fidelity": 0.9803125000000003,
+        "graph": "path",
+        "oracle_exact_binomial_coverage": 0.9999999999999996,
+        "oracle_fidelity_lower_at_illustrative_count": 0.0,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 31.999999999999986,
+        "physical_pair_single_shot_variance": 31.03960000000003,
+        "physical_to_oracle_variance_ratio": 783.828282828282
+      },
+      {
+        "exact_information_fidelity_lower": 0.0,
+        "fidelity": 0.9803125000000003,
+        "graph": "ring",
+        "oracle_exact_binomial_coverage": 0.9999999999999996,
+        "oracle_fidelity_lower_at_illustrative_count": 0.0,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 32.0,
+        "physical_pair_single_shot_variance": 31.039600000000004,
+        "physical_to_oracle_variance_ratio": 783.8282828282813
+      },
+      {
+        "exact_information_fidelity_lower": 0.9399999999999998,
+        "fidelity": 0.9803125000000003,
+        "graph": "hypercube",
+        "oracle_exact_binomial_coverage": 0.9999999999350788,
+        "oracle_fidelity_lower_at_illustrative_count": 0.9221902790921233,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 32.0,
+        "physical_pair_single_shot_variance": 31.039600000000082,
+        "physical_to_oracle_variance_ratio": 783.8282828282834
+      },
+      {
+        "exact_information_fidelity_lower": 0.9803125000000001,
+        "fidelity": 0.9803125000000003,
+        "graph": "complete",
+        "oracle_exact_binomial_coverage": 0.954812935970161,
+        "oracle_fidelity_lower_at_illustrative_count": 0.9744686853271028,
+        "oracle_illustrative_failures": 41,
+        "oracle_single_shot_variance": 0.03960000000000008,
+        "physical_pair_range_amplitude": 32.0,
+        "physical_pair_single_shot_variance": 31.03959999999994,
+        "physical_to_oracle_variance_ratio": 783.8282828282797
+      }
+    ],
+    "state_measurement": "abstract Q_ij joint observables with outcomes +1,-1,0; exact populations supplied",
+    "total_shots": 4096,
+    "uniform_dephasing_strength": 0.02
+  },
+  "sparse_weight_allocation": {
+    "candidate_gap": 3.709198813056376,
+    "candidate_weights": [
+      0.9451038619055111,
+      0.0548961380944889
+    ],
+    "complete_optimum_gap": 3.9231071008238523,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "equal_gap": 2.0,
+    "optimization_status": "numerical_one_dimensional_candidate",
+    "p": [
+      0.5,
+      0.49,
+      0.01
+    ],
+    "population_proportional_gap": 2.0000000000000018
+  },
+  "study": "TG01 graph witness"
+}

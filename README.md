@@ -1,5 +1,15 @@
 # Hybrid notebook
 
+## Tensor geometry of hybrid boundaries
+
+[TGB-01](research/tensor_geometry/tg01_boundary/README.md) extends the published
+Appendix A through a CPU study of tensor support, quantum compression with a
+classical transcript, affine-plane instruments and graph fidelity witnesses.
+It includes an executable reproduction of Farber–Gour's memory frontier and
+a randomized-pair measurement comparison on the original finite-shot fixtures.
+See the [results](research/tensor_geometry/tg01_boundary/RESULTS.md) and
+[reproduction archive](research/tensor_geometry/tg01_boundary/tgb01_cpu_repro.tar.gz).
+
 Finite generic dyadic-grid observables, certified spectral contraction, persistent spatial fields, and a CPU-gated hardware experiment.
 
 Start with the [research guide](research/dyadic_observables/README.md) and [executable notebook](research/dyadic_observables/observable_results.ipynb). The generic CPU source and selected historical verification receipts are included. The corrected IX-43b replay supersedes the original IX-42 and IX-43 process-wall timings.
