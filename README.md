@@ -10,6 +10,14 @@ a randomized-pair measurement comparison on the original finite-shot fixtures.
 See the [results](research/tensor_geometry/tg01_boundary/RESULTS.md) and
 [reproduction archive](research/tensor_geometry/tg01_boundary/tgb01_cpu_repro.tar.gz).
 
+[TGB-02](research/tensor_geometry/tg02_finite_transcript/README.md) adds a finite
+classical transcript. Exact projector certificates give four-outcome quantum
+compression protocols, with certified fidelity gaps against population-preserving
+Schur channels. It includes a 99.309% fidelity threshold that four general
+outcomes attain and every four-outcome Schur protocol misses. See the
+[proofs and results](research/tensor_geometry/tg02_finite_transcript/RESULTS.md)
+and [CPU archive](research/tensor_geometry/tg02_finite_transcript/tgb02_cpu_repro.tar.gz).
+
 Finite generic dyadic-grid observables, certified spectral contraction, persistent spatial fields, and a CPU-gated hardware experiment.
 
 Start with the [research guide](research/dyadic_observables/README.md) and [executable notebook](research/dyadic_observables/observable_results.ipynb). The generic CPU source and selected historical verification receipts are included. The corrected IX-43b replay supersedes the original IX-42 and IX-43 process-wall timings.
