@@ -1,0 +1,500 @@
+{
+  "base_commit": "36109d082663b62e12a63efdafcb481ace6b8cde",
+  "checkpoint_readout": {
+    "native_phase_basis_cases": 2368,
+    "qpu_seconds": 0,
+    "rows": [
+      {
+        "basis_cases": 66,
+        "extra_qubits": 30,
+        "gate_count": 11761,
+        "gates": {
+          "CCX": 8256,
+          "CX": 3184,
+          "X": 320,
+          "Z": 1
+        },
+        "kind": "legendre_product",
+        "output_qubits": 0,
+        "p": 7,
+        "peak_event": {
+          "allocation": "field arithmetic scratch",
+          "context": "checkpoint legendre_product",
+          "peak": 39
+        },
+        "peak_qubits": 39,
+        "policy": "checkpoint",
+        "q": 11,
+        "schedule": {
+          "arithmetic_scratch_bound": "6n+3 from the native square macro",
+          "bridge_field_calls": 3,
+          "chain": [
+            "square",
+            "mul"
+          ],
+          "chain_length": 2,
+          "complete_readout_field_call_counts": {
+            "mul": 4,
+            "square": 4
+          },
+          "complete_readout_field_calls": 8,
+          "field_bits": 3,
+          "kind": "legendre_product",
+          "midpoint_checkpoint_registers": 1,
+          "p": 7,
+          "peak_qubits_upper_bound_including_point": 39,
+          "public_exponent": 3,
+          "schedule_generation": "O(L^log2(3)) emitted field calls for L=O(n)",
+          "workspace_class": "O(n log n) with polynomial public recomputation schedule"
+        }
+      },
+      {
+        "basis_cases": 66,
+        "extra_qubits": 27,
+        "gate_count": 17665,
+        "gates": {
+          "CCX": 12388,
+          "CX": 4788,
+          "CZ": 1,
+          "X": 486,
+          "Z": 2
+        },
+        "kind": "legendre_split",
+        "output_qubits": 0,
+        "p": 7,
+        "peak_event": {
+          "allocation": "field arithmetic scratch",
+          "context": "checkpoint legendre_split",
+          "peak": 36
+        },
+        "peak_qubits": 36,
+        "policy": "checkpoint",
+        "q": 11,
+        "schedule": {
+          "arithmetic_scratch_bound": "6n+3 from the native square macro",
+          "bridge_field_calls": 3,
+          "chain": [
+            "square",
+            "mul"
+          ],
+          "chain_length": 2,
+          "complete_readout_field_call_counts": {
+            "mul": 4,
+            "square": 8
+          },
+          "complete_readout_field_calls": 12,
+          "field_bits": 3,
+          "kind": "legendre_split",
+          "midpoint_checkpoint_registers": 1,
+          "p": 7,
+          "peak_qubits_upper_bound_including_point": 36,
+          "public_exponent": 3,
+          "schedule_generation": "O(L^log2(3)) emitted field calls for L=O(n)",
+          "workspace_class": "O(n log n) with polynomial public recomputation schedule"
+        }
+      },
+      {
+        "basis_cases": 78,
+        "extra_qubits": 30,
+        "gate_count": 11761,
+        "gates": {
+          "CCX": 8256,
+          "CX": 3184,
+          "X": 320,
+          "Z": 1
+        },
+        "kind": "legendre_product",
+        "output_qubits": 0,
+        "p": 7,
+        "peak_event": {
+          "allocation": "field arithmetic scratch",
+          "context": "checkpoint legendre_product",
+          "peak": 39
+        },
+        "peak_qubits": 39,
+        "policy": "checkpoint",
+        "q": 13,
+        "schedule": {
+          "arithmetic_scratch_bound": "6n+3 from the native square macro",
+          "bridge_field_calls": 3,
+          "chain": [
+            "square",
+            "mul"
+          ],
+          "chain_length": 2,
+          "complete_readout_field_call_counts": {
+            "mul": 4,
+            "square": 4
+          },
+          "complete_readout_field_calls": 8,
+          "field_bits": 3,
+          "kind": "legendre_product",
+          "midpoint_checkpoint_registers": 1,
+          "p": 7,
+          "peak_qubits_upper_bound_including_point": 39,
+          "public_exponent": 3,
+          "schedule_generation": "O(L^log2(3)) emitted field calls for L=O(n)",
+          "workspace_class": "O(n log n) with polynomial public recomputation schedule"
+        }
+      },
+      {
+        "basis_cases": 78,
+        "extra_qubits": 27,
+        "gate_count": 17665,
+        "gates": {
+          "CCX": 12388,
+          "CX": 4788,
+          "CZ": 1,
+          "X": 486,
+          "Z": 2
+        },
+        "kind": "legendre_split",
+        "output_qubits": 0,
+        "p": 7,
+        "peak_event": {
+          "allocation": "field arithmetic scratch",
+          "context": "checkpoint legendre_split",
+          "peak": 36
+        },
+        "peak_qubits": 36,
+        "policy": "checkpoint",
+        "q": 13,
+        "schedule": {
+          "arithmetic_scratch_bound": "6n+3 from the native square macro",
+          "bridge_field_calls": 3,
+          "chain": [
+            "square",
+            "mul"
+          ],
+          "chain_length": 2,
+          "complete_readout_field_call_counts": {
+            "mul": 4,
+            "square": 8
+          },
+          "complete_readout_field_calls": 12,
+          "field_bits": 3,
+          "kind": "legendre_split",
+          "midpoint_checkpoint_registers": 1,
+          "p": 7,
+          "peak_qubits_upper_bound_including_point": 36,
+          "public_exponent": 3,
+          "schedule_generation": "O(L^log2(3)) emitted field calls for L=O(n)",
+          "workspace_class": "O(n log n) with polynomial public recomputation schedule"
+        }
+      },
+      {
+        "basis_cases": 170,
+        "extra_qubits": 43,
+        "gate_count": 29993,
+        "gates": {
+          "CCX": 21120,
+          "CX": 7912,
+          "X": 960,
+          "Z": 1
+        },
+        "kind": "legendre_product",
+        "output_qubits": 0,
+        "p": 11,
+        "peak_event": {
+          "allocation": "field arithmetic scratch",
+          "context": "checkpoint legendre_product",
+          "peak": 55
+        },
+        "peak_qubits": 55,
+        "policy": "checkpoint",
+        "q": 17,
+        "schedule": {
+          "arithmetic_scratch_bound": "6n+3 from the native square macro",
+          "bridge_field_calls": 5,
+          "chain": [
+            "square",
+            "square",
+            "mul"
+          ],
+          "chain_length": 3,
+          "complete_readout_field_call_counts": {
+            "mul": 4,
+            "square": 8
+          },
+          "complete_readout_field_calls": 12,
+          "field_bits": 4,
+          "kind": "legendre_product",
+          "midpoint_checkpoint_registers": 2,
+          "p": 11,
+          "peak_qubits_upper_bound_including_point": 55,
+          "public_exponent": 5,
+          "schedule_generation": "O(L^log2(3)) emitted field calls for L=O(n)",
+          "workspace_class": "O(n log n) with polynomial public recomputation schedule"
+        }
+      },
+      {
+        "basis_cases": 170,
+        "extra_qubits": 39,
+        "gate_count": 50025,
+        "gates": {
+          "CCX": 35206,
+          "CX": 13208,
+          "CZ": 1,
+          "X": 1608,
+          "Z": 2
+        },
+        "kind": "legendre_split",
+        "output_qubits": 0,
+        "p": 11,
+        "peak_event": {
+          "allocation": "field arithmetic scratch",
+          "context": "checkpoint legendre_split",
+          "peak": 51
+        },
+        "peak_qubits": 51,
+        "policy": "checkpoint",
+        "q": 17,
+        "schedule": {
+          "arithmetic_scratch_bound": "6n+3 from the native square macro",
+          "bridge_field_calls": 5,
+          "chain": [
+            "square",
+            "square",
+            "mul"
+          ],
+          "chain_length": 3,
+          "complete_readout_field_call_counts": {
+            "mul": 4,
+            "square": 16
+          },
+          "complete_readout_field_calls": 20,
+          "field_bits": 4,
+          "kind": "legendre_split",
+          "midpoint_checkpoint_registers": 2,
+          "p": 11,
+          "peak_qubits_upper_bound_including_point": 51,
+          "public_exponent": 5,
+          "schedule_generation": "O(L^log2(3)) emitted field calls for L=O(n)",
+          "workspace_class": "O(n log n) with polynomial public recomputation schedule"
+        }
+      },
+      {
+        "basis_cases": 870,
+        "extra_qubits": 58,
+        "gate_count": 119873,
+        "gates": {
+          "CCX": 85760,
+          "CX": 31424,
+          "X": 2688,
+          "Z": 1
+        },
+        "kind": "legendre_product",
+        "output_qubits": 0,
+        "p": 31,
+        "peak_event": {
+          "allocation": "field arithmetic scratch",
+          "context": "checkpoint legendre_product",
+          "peak": 73
+        },
+        "peak_qubits": 73,
+        "policy": "checkpoint",
+        "q": 29,
+        "schedule": {
+          "arithmetic_scratch_bound": "6n+3 from the native square macro",
+          "bridge_field_calls": 15,
+          "chain": [
+            "square",
+            "mul",
+            "square",
+            "mul",
+            "square",
+            "mul"
+          ],
+          "chain_length": 6,
+          "complete_readout_field_call_counts": {
+            "mul": 16,
+            "square": 16
+          },
+          "complete_readout_field_calls": 32,
+          "field_bits": 5,
+          "kind": "legendre_product",
+          "midpoint_checkpoint_registers": 3,
+          "p": 31,
+          "peak_qubits_upper_bound_including_point": 73,
+          "public_exponent": 15,
+          "schedule_generation": "O(L^log2(3)) emitted field calls for L=O(n)",
+          "workspace_class": "O(n log n) with polynomial public recomputation schedule"
+        }
+      },
+      {
+        "basis_cases": 870,
+        "extra_qubits": 53,
+        "gate_count": 224801,
+        "gates": {
+          "CCX": 160808,
+          "CX": 58940,
+          "CZ": 1,
+          "X": 5050,
+          "Z": 2
+        },
+        "kind": "legendre_split",
+        "output_qubits": 0,
+        "p": 31,
+        "peak_event": {
+          "allocation": "field arithmetic scratch",
+          "context": "checkpoint legendre_split",
+          "peak": 68
+        },
+        "peak_qubits": 68,
+        "policy": "checkpoint",
+        "q": 29,
+        "schedule": {
+          "arithmetic_scratch_bound": "6n+3 from the native square macro",
+          "bridge_field_calls": 15,
+          "chain": [
+            "square",
+            "mul",
+            "square",
+            "mul",
+            "square",
+            "mul"
+          ],
+          "chain_length": 6,
+          "complete_readout_field_call_counts": {
+            "mul": 28,
+            "square": 32
+          },
+          "complete_readout_field_calls": 60,
+          "field_bits": 5,
+          "kind": "legendre_split",
+          "midpoint_checkpoint_registers": 3,
+          "p": 31,
+          "peak_qubits_upper_bound_including_point": 68,
+          "public_exponent": 15,
+          "schedule_generation": "O(L^log2(3)) emitted field calls for L=O(n)",
+          "workspace_class": "O(n log n) with polynomial public recomputation schedule"
+        }
+      }
+    ],
+    "scope": "Every gauge of every subgroup point; product and guarded split; inputs and all scratch restored",
+    "status": "PASS"
+  },
+  "claimed_improvement": "Exact peak reduction within this implemented compiler and matched output contracts",
+  "cryptographic_size_record_claim": false,
+  "full_shor_scope": "Finite toy width certificate includes state preparation/QFT; efficient large-n Fourier circuit and rotation-gate accounting are outside this implementation",
+  "general_n_oracle_space": "Polynomial Bennett construction O(n log n) for n_s=O(n); modern O(n) circuit estimates remain a separate benchmark",
+  "native_arithmetic": {
+    "all_scratch_cleanup_checked": true,
+    "arbitrary_xor_targets_checked": true,
+    "exhaustive_canonical_moduli": [
+      3,
+      5,
+      7,
+      11
+    ],
+    "gate_set": [
+      "X",
+      "CX",
+      "CCX"
+    ],
+    "input_preservation_checked": true,
+    "largest_field_bits": 8,
+    "native_basis_checks": 2142,
+    "native_gates_replayed": 3518444,
+    "preprocessing": "polynomial schoolbook arithmetic, no curve or discrete-log table",
+    "sampled_canonical_moduli": [
+      19,
+      31,
+      61,
+      127,
+      251
+    ],
+    "status": "PASS"
+  },
+  "native_counts": {
+    "basis_weighted_native_gate_checks": 852939590144,
+    "emitted_native_gate_applications": 948556622,
+    "native_oracles": 264,
+    "native_scalar_input_cases": 202752,
+    "polynomial_fallback_oracles": 4,
+    "polynomial_fallback_scalar_inputs": 2560,
+    "private_key_fixtures": 66
+  },
+  "native_maximum_fourier_residual": 6.661338147750939e-16,
+  "phase_checks": 216460,
+  "qpu_seconds": 0,
+  "representative_cases": [
+    {
+      "field_bits": 3,
+      "full_point_recovery": 0.9090909090909093,
+      "old_compressed_peak": 219,
+      "optimized_affine_peak": 103,
+      "optimized_compressed_peak": 101,
+      "optimized_phase_native_gates": 1823235,
+      "optimized_phase_peak": 94,
+      "optimized_phase_toffolis": 1100128,
+      "p": 7,
+      "phase_recovery": 0.9917355371900828,
+      "phase_recovery_exact": [
+        120,
+        121
+      ],
+      "polynomial_schedule_peak": 94,
+      "q": 11,
+      "scalar_bits": 4
+    },
+    {
+      "field_bits": 3,
+      "full_point_recovery": 0.9230769230769237,
+      "old_compressed_peak": 207,
+      "optimized_affine_peak": 103,
+      "optimized_compressed_peak": 101,
+      "optimized_phase_native_gates": 1672771,
+      "optimized_phase_peak": 94,
+      "optimized_phase_toffolis": 1016608,
+      "p": 7,
+      "phase_recovery": 0.9940828402366867,
+      "phase_recovery_exact": [
+        168,
+        169
+      ],
+      "polynomial_schedule_peak": 94,
+      "q": 13,
+      "scalar_bits": 4
+    },
+    {
+      "field_bits": 4,
+      "full_point_recovery": 0.9411764705882354,
+      "old_compressed_peak": 314,
+      "optimized_affine_peak": 136,
+      "optimized_compressed_peak": 133,
+      "optimized_phase_native_gates": 3657905,
+      "optimized_phase_peak": 128,
+      "optimized_phase_toffolis": 2242840,
+      "p": 11,
+      "phase_recovery": 0.9965397923875431,
+      "phase_recovery_exact": [
+        288,
+        289
+      ],
+      "polynomial_schedule_peak": 136,
+      "q": 17,
+      "scalar_bits": 5
+    },
+    {
+      "field_bits": 5,
+      "full_point_recovery": 0.9655172413793098,
+      "old_compressed_peak": 389,
+      "optimized_affine_peak": 167,
+      "optimized_compressed_peak": 163,
+      "optimized_phase_native_gates": 4935675,
+      "optimized_phase_peak": 157,
+      "optimized_phase_toffolis": 3114512,
+      "p": 31,
+      "phase_recovery": 0.9988109393579073,
+      "phase_recovery_exact": [
+        840,
+        841
+      ],
+      "polynomial_schedule_peak": 167,
+      "q": 29,
+      "scalar_bits": 5
+    }
+  ],
+  "study": "TGB-04 peak-qubit compilation"
+}

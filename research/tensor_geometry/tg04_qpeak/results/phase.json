@@ -1,0 +1,248 @@
+{
+  "checks": {
+    "affine_gauge": 314,
+    "balance": 3,
+    "canonical_output": 22016,
+    "compressed_canonical_output": 22016,
+    "full_prime_order_curve": 3,
+    "ideal_fourier_recovery": 38,
+    "phase_gauge": 314,
+    "product_phase": 22016,
+    "public_scalar_dag": 88064,
+    "raw_projective_negative_control": 3,
+    "rcb_all_pairs_all_gauges": 39340,
+    "split_guard": 314,
+    "split_phase": 22016,
+    "subgroup": 3
+  },
+  "curves": [
+    {
+      "curve_a": 1,
+      "curve_b": 6,
+      "example_public_key_is_generator": {
+        "affine": {
+          "field_nodes": 283,
+          "field_op_counts": {
+            "add": 128,
+            "mul": 111,
+            "sub": 44
+          },
+          "public_doubles": 8
+        },
+        "compressed": {
+          "field_nodes": 285,
+          "field_op_counts": {
+            "add": 128,
+            "mul": 113,
+            "sub": 44
+          },
+          "public_doubles": 8
+        },
+        "legendre_product": {
+          "field_nodes": 281,
+          "field_op_counts": {
+            "add": 128,
+            "mul": 109,
+            "sub": 44
+          },
+          "public_doubles": 8
+        },
+        "legendre_split": {
+          "field_nodes": 282,
+          "field_op_counts": {
+            "add": 128,
+            "mul": 110,
+            "sub": 44
+          },
+          "public_doubles": 8
+        }
+      },
+      "finite_fourier_width_certificate": {
+        "binary_dimension": 16,
+        "classical_synthesis_scope": "Dense q-point Fourier matrix and QR; exponential in scalar bit length",
+        "extra_ancillas": 0,
+        "maximum_controls": 3,
+        "maximum_reconstruction_residual": 2.2504706118399135e-15,
+        "native_rotation_synthesis_emitted": false,
+        "preparation_pattern_controlled_one_qubit_operations": 24,
+        "preparation_two_level_rotations": 10,
+        "q": 11,
+        "qft_diagonal_basis_phases_at_most": 11,
+        "qft_pattern_controlled_one_qubit_operations": 155,
+        "qft_two_level_rotations": 55,
+        "register_qubits": 4,
+        "source": "https://arxiv.org/abs/quant-ph/9503016",
+        "width_model": "Single-qubit U(2) and CX, all-to-all; no extra wires"
+      },
+      "input_qubits": 8,
+      "p": 7,
+      "phase_recovery_exact": [
+        120,
+        121
+      ],
+      "private_key_fixtures": 10,
+      "q": 11,
+      "raw_projective_control": {
+        "canonical_point_recovery": 0.9090909090909091,
+        "distinct_raw_projective_labels": 39,
+        "fixture_secret": 3,
+        "raw_projective_recovery": 0.3230653643876785,
+        "reason": "Projective gauge carries scalar-path information; raw triples are not a canonical hidden-subgroup output"
+      }
+    },
+    {
+      "curve_a": 0,
+      "curve_b": 3,
+      "example_public_key_is_generator": {
+        "affine": {
+          "field_nodes": 264,
+          "field_op_counts": {
+            "add": 109,
+            "mul": 118,
+            "sub": 37
+          },
+          "public_doubles": 8
+        },
+        "compressed": {
+          "field_nodes": 266,
+          "field_op_counts": {
+            "add": 109,
+            "mul": 120,
+            "sub": 37
+          },
+          "public_doubles": 8
+        },
+        "legendre_product": {
+          "field_nodes": 262,
+          "field_op_counts": {
+            "add": 109,
+            "mul": 116,
+            "sub": 37
+          },
+          "public_doubles": 8
+        },
+        "legendre_split": {
+          "field_nodes": 263,
+          "field_op_counts": {
+            "add": 109,
+            "mul": 117,
+            "sub": 37
+          },
+          "public_doubles": 8
+        }
+      },
+      "finite_fourier_width_certificate": {
+        "binary_dimension": 16,
+        "classical_synthesis_scope": "Dense q-point Fourier matrix and QR; exponential in scalar bit length",
+        "extra_ancillas": 0,
+        "maximum_controls": 3,
+        "maximum_reconstruction_residual": 1.346360005220471e-15,
+        "native_rotation_synthesis_emitted": false,
+        "preparation_pattern_controlled_one_qubit_operations": 32,
+        "preparation_two_level_rotations": 12,
+        "q": 13,
+        "qft_diagonal_basis_phases_at_most": 13,
+        "qft_pattern_controlled_one_qubit_operations": 226,
+        "qft_two_level_rotations": 78,
+        "register_qubits": 4,
+        "source": "https://arxiv.org/abs/quant-ph/9503016",
+        "width_model": "Single-qubit U(2) and CX, all-to-all; no extra wires"
+      },
+      "input_qubits": 8,
+      "p": 7,
+      "phase_recovery_exact": [
+        168,
+        169
+      ],
+      "private_key_fixtures": 12,
+      "q": 13,
+      "raw_projective_control": {
+        "canonical_point_recovery": 0.9230769230769231,
+        "distinct_raw_projective_labels": 54,
+        "fixture_secret": 3,
+        "raw_projective_recovery": 0.3281397710164211,
+        "reason": "Projective gauge carries scalar-path information; raw triples are not a canonical hidden-subgroup output"
+      }
+    },
+    {
+      "curve_a": 2,
+      "curve_b": 4,
+      "example_public_key_is_generator": {
+        "affine": {
+          "field_nodes": 336,
+          "field_op_counts": {
+            "add": 134,
+            "mul": 147,
+            "sub": 55
+          },
+          "public_doubles": 10
+        },
+        "compressed": {
+          "field_nodes": 339,
+          "field_op_counts": {
+            "add": 134,
+            "mul": 150,
+            "sub": 55
+          },
+          "public_doubles": 10
+        },
+        "legendre_product": {
+          "field_nodes": 334,
+          "field_op_counts": {
+            "add": 134,
+            "mul": 145,
+            "sub": 55
+          },
+          "public_doubles": 10
+        },
+        "legendre_split": {
+          "field_nodes": 336,
+          "field_op_counts": {
+            "add": 134,
+            "mul": 147,
+            "sub": 55
+          },
+          "public_doubles": 10
+        }
+      },
+      "finite_fourier_width_certificate": {
+        "binary_dimension": 32,
+        "classical_synthesis_scope": "Dense q-point Fourier matrix and QR; exponential in scalar bit length",
+        "extra_ancillas": 0,
+        "maximum_controls": 4,
+        "maximum_reconstruction_residual": 3.1512052921478456e-15,
+        "native_rotation_synthesis_emitted": false,
+        "preparation_pattern_controlled_one_qubit_operations": 50,
+        "preparation_two_level_rotations": 16,
+        "q": 17,
+        "qft_diagonal_basis_phases_at_most": 17,
+        "qft_pattern_controlled_one_qubit_operations": 440,
+        "qft_two_level_rotations": 136,
+        "register_qubits": 5,
+        "source": "https://arxiv.org/abs/quant-ph/9503016",
+        "width_model": "Single-qubit U(2) and CX, all-to-all; no extra wires"
+      },
+      "input_qubits": 10,
+      "p": 11,
+      "phase_recovery_exact": [
+        288,
+        289
+      ],
+      "private_key_fixtures": 16,
+      "q": 17,
+      "raw_projective_control": {
+        "canonical_point_recovery": 0.9411764705882353,
+        "distinct_raw_projective_labels": 88,
+        "fixture_secret": 3,
+        "raw_projective_recovery": 0.24386681193951218,
+        "reason": "Projective gauge carries scalar-path information; raw triples are not a canonical hidden-subgroup output"
+      }
+    }
+  ],
+  "maximum_fourier_residual": 4.440892098500626e-16,
+  "native_gate_claim": "Delegated to arithmetic substrate and full schedule receipt",
+  "qpu_seconds": 0,
+  "scalar_preprocessing": "Two public doubling chains, each ceil(log2(q)) entries",
+  "study": "TGB-04 complete projective Legendre phase",
+  "total_checks": 216460
+}
