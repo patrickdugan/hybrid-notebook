@@ -7,6 +7,7 @@ import numpy as np
 from graph_witness import (
     check_correlation, generalized_spectrum, graph_certificate, graph_edges,
     optimal_complete, physical_pair_moments, population_certificate,
+    phase_energy_loss, uniform_endpoint_mode,
 )
 
 
@@ -105,6 +106,30 @@ class GraphWitnessTests(unittest.TestCase):
         known = 2 - 2 * math.cos(2 * math.pi / n)
         self.assertAlmostEqual(cert['lambda2'], known, places=13)
         self.assertLess(abs((2 * cert['energy'] / (1 - cert['fidelity'])) / known - 1), 1e-6)
+
+    def test_degenerate_star_gap_has_a_fixed_analytic_phase_fixture(self):
+        # The rank-four star has a two-dimensional gap eigenspace. A LAPACK
+        # basis vector gives a kernel-dependent fourth-order phase correction.
+        v, eigenvalue = uniform_endpoint_mode('star', 4, 'gap')
+        np.testing.assert_array_equal(v, [0, 1, -1, 0])
+        amplitude = 1e-3
+        edges = graph_edges('star', 4)
+        energy, loss = phase_energy_loss(np.ones(4) / 4, amplitude * v, edges, np.ones(3) / 3)
+        ratio = 2 * energy / loss
+        # For these fixed phases the exact ratio is 16/[3(3+cos(t))].
+        expected = 16 / (3 * (3 + math.cos(amplitude)))
+        self.assertAlmostEqual(ratio, expected, places=14)
+        self.assertAlmostEqual(eigenvalue, 4 / 3)
+
+    def test_phase_losses_survive_below_cosine_resolution(self):
+        v, eigenvalue = uniform_endpoint_mode('star', 4, 'gap')
+        amplitude = 1e-12
+        self.assertEqual(1 - math.cos(amplitude), 0)
+        energy, loss = phase_energy_loss(np.ones(4) / 4, amplitude * v,
+                                        graph_edges('star', 4), np.ones(3) / 3)
+        self.assertGreater(energy, 0)
+        self.assertGreater(loss, 0)
+        self.assertAlmostEqual(2 * energy / loss, eigenvalue, places=14)
 
     def test_invalid_correlation_and_weights_fail(self):
         p = [0.5, 0.5]

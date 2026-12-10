@@ -41,6 +41,14 @@ check tolerances. NumPy's simulated raw counts must agree exactly with the
 committed counts. Generic optimization checks have separate tolerances,
 recorded in the memory receipt.
 
+The phase fixtures specify analytical graph eigenmodes explicitly, including
+when an eigenvalue is repeated. This makes their finite-amplitude correction
+independent of LAPACK's choice of basis. Registered integer-amplitude states
+use exact rational sampling laws before one conversion to binary64. Each
+measurement cell and arm has an independently seeded PCG64 stream. The observed
+replay differences and their resolutions are recorded in
+[CI portability](results/ci_portability.json).
+
 The [reproduction archive](tgb01_cpu_repro.tar.gz) includes the full study,
 source pins, raw sufficient counts, figures and the historical A.4 receipt
 needed for the comparison. Extract it into an empty directory and run the

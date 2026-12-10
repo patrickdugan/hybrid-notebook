@@ -203,18 +203,21 @@ independent copies and calibrated joint projective measurements.
 The simulation preserves Appendix A.4's 63 fixture states and total copy
 budgets, with 96 trials per cell. The acquisition changes from fixed anchor
 pairs to random pairs across the whole label set. Raw multinomial sufficient
-counts are saved for all 18,144 trials.
+counts are saved for all 18,144 trials. Exact rational fixture laws and
+independently addressed random streams make these counts reproducible across
+the tested CPU kernels. The [portability record](results/ci_portability.json)
+preserves the initial replay discrepancies and the sampling revision.
 
 At the largest budget, `N=2048R`:
 
 | Method | Accepted high fidelity / 1824 | Rejected low fidelity / 4224 | Inconclusive / 6048 | Mean interval width |
 |---|---:|---:|---:|---:|
 | Archived fixed anchor | 0 | 2241 | 3807 | 0.59324949 |
-| Randomized pair estimator | **1593** | **3962** | **493** | **0.08180894** |
-| Ideal global projector | 1824 | 4224 | 0 | 0.01767243 |
+| Randomized pair estimator | **1600** | **3971** | **477** | **0.08172460** |
+| Ideal global projector | 1824 | 4224 | 0 | 0.01767437 |
 
 The pair estimator makes zero false threshold decisions in the full roster.
-Three of its 18,144 intervals miss the truth; all three occur below the
+Two of its 18,144 intervals miss the truth, including one at the
 largest budget. This is empirical coverage on the specified synthetic roster.
 The concentration proof supplies the general per-trial guarantee.
 
@@ -228,7 +231,7 @@ compilation and network costs remain to be measured.
 
 ## Reproduction status
 
-All 41 unit tests pass. The deterministic replay passes 91,081 explicit
+All 47 unit tests pass. The deterministic replay passes 92,026 explicit
 checks, including exact incidence checks for four affine planes. The
 measurement roster contains 18,144 simulated trials; every saved sufficient
 count agrees exactly with the seeded replay.

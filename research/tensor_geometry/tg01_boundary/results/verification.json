@@ -1,10 +1,10 @@
 {
   "archive_self_contained_replay": {
-    "checks": 91081,
+    "checks": 92026,
     "extraction": "fresh temporary directory",
-    "payload_files": 37,
+    "payload_files": 38,
     "status": "PASS",
-    "unit_tests": 41
+    "unit_tests": 47
   },
   "base_commit": "406bf48446f63b64417d46a8933ffdc20acff831",
   "base_literature_audit": {
@@ -37,9 +37,26 @@
     "source_blobs": 25,
     "total_studies": 6
   },
+  "cross_kernel_replays": [
+    {
+      "checks": 92026,
+      "kernel": "Haswell",
+      "measurement_counts": "exact",
+      "status": "PASS",
+      "trials": 18144
+    },
+    {
+      "checks": 92026,
+      "kernel": "Sandybridge",
+      "measurement_counts": "exact",
+      "status": "PASS",
+      "trials": 18144
+    }
+  ],
   "qpu_seconds": 0,
+  "raw_counts_canonical_sha256": "f594b535d8584dee29430c68f94814a751fb5c9c43000221e9c926702816fa9a",
   "receipt_replay": {
-    "checks": 91081,
+    "checks": 92026,
     "numerical_tolerance": {
       "absolute": 2e-10,
       "relative": 2e-08
@@ -54,7 +71,7 @@
   },
   "status": "PASS",
   "unit_tests": {
-    "count": 41,
+    "count": 47,
     "log": "tests.txt",
     "status": "PASS"
   }

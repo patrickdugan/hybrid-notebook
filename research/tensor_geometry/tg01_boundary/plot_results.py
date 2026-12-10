@@ -35,12 +35,16 @@ def main():
     axes[0].legend(loc="center left", frameon=False, fontsize=10)
     axes[0].grid(axis="y", alpha=0.16)
     budget = [128, 512, 2048]
-    direct = [measurement["summary"][str(n)]["pair"]["accepted"]/1824 for n in budget]
-    projector = [measurement["summary"][str(n)]["projector"]["accepted"]/1824 for n in budget]
+    summary = measurement["summary"]
+    direct = [summary[str(n)]["pair"]["accepted"]/summary[str(n)]["pair"]["high_truth"] for n in budget]
+    projector = [summary[str(n)]["projector"]["accepted"]/summary[str(n)]["projector"]["high_truth"] for n in budget]
+    anchor = [summary[str(n)]["archived_star"]["accept"]/summary[str(n)]["archived_star"]["high_truth"] for n in budget]
     axes[1].plot(range(3), direct, "o-", color="#2166ac", label="Randomized pair estimator", linewidth=2)
     axes[1].plot(range(3), projector, "o-", color="#198475", label="Ideal target projector", linewidth=2)
-    axes[1].plot(range(3), [0]*3, "o-", color="#777777", label="Archived fixed anchor", linewidth=2)
-    axes[1].annotate("1,593 / 1,824", (2,direct[-1]), xytext=(-7,-23), textcoords="offset points",
+    axes[1].plot(range(3), anchor, "o-", color="#777777", label="Archived fixed anchor", linewidth=2)
+    final = summary[str(budget[-1])]["pair"]
+    annotation = f'{final["accepted"]:,} / {final["high_truth"]:,}'
+    axes[1].annotate(annotation, (2,direct[-1]), xytext=(-7,-23), textcoords="offset points",
                      ha="right", fontsize=10, color="#2166ac")
     axes[1].set(xlabel="Budget index n (total copies per trial = R × n)",
                 ylabel="High-fidelity trials certified", title="B. Wider observations improve decisions",

@@ -1,14 +1,65 @@
 """Independent controls for the randomized physical measurement contract."""
 import math
+from fractions import Fraction
 import unittest
 
 import numpy as np
 from scipy.stats import multinomial
 
-from measurement_probe import design, fixture, pair_distribution, radius
+from measurement_probe import (ARM_IDS, FIXTURE_IDS, PROFILE_IDS, cell_stream_ids,
+                               design, exact_count_estimates, exact_fixture,
+                               fixture, pair_distribution, radius, sample_arm_counts)
 
 
 class PairMeasurementTests(unittest.TestCase):
+    def test_exact_law_rejection_sampler_regression(self):
+        # These values previously changed by one ulp across BLAS kernels and
+        # changed the rejection sampler's subsequent random-number consumption.
+        exact = exact_fixture(4, "flat", "dephase25")
+        self.assertEqual(exact["pair"], (Fraction(7, 16), Fraction(1, 16), Fraction(1, 2)))
+        self.assertEqual(exact["truth"], Fraction(13, 16))
+        self.assertEqual(exact_fixture(4, "flat", "ideal")["truth"], 1)
+        self.assertEqual(exact_fixture(4, "flat", "reversed")["truth"], 1)
+        self.assertEqual(exact_fixture(4, "flat", "full_leakage")["pair"], (0, 0, 1))
+
+    def test_exact_roster_matches_arbitrary_density_control(self):
+        for rank in (4, 8, 16):
+            for profile in PROFILE_IDS:
+                for name in FIXTURE_IDS:
+                    with self.subTest(rank=rank, profile=profile, fixture=name):
+                        exact = exact_fixture(rank, profile, name)
+                        p, rho = fixture(rank, profile, name)
+                        for key in ("target", "population", "pair"):
+                            self.assertEqual(sum(exact[key]), 1)
+                            self.assertGreaterEqual(min(exact[key]), 0)
+                        np.testing.assert_allclose(list(map(float, exact["population"][:-1])),
+                                                   np.diag(rho), atol=1e-14, rtol=0)
+                        np.testing.assert_allclose(list(map(float, exact["pair"])),
+                                                   pair_distribution(design(p), rho), atol=1e-14, rtol=0)
+                        self.assertAlmostEqual(float(exact["truth"]),
+                                               float(np.sqrt(p) @ rho @ np.sqrt(p)), places=13)
+
+    def test_cell_and_arm_order_independence(self):
+        cells = [(4, "flat", "dephase25", 512), (8, "ramp", "missing_anchor", 128),
+                 (16, "concentrated", "split_flip", 512)]
+        expected = {(cell, arm): sample_arm_counts(20261210, *cell, arm, reps=11)
+                    for cell in cells for arm in ARM_IDS}
+        # Vary both traversal order and unrelated stream consumption.
+        for cell in reversed(cells):
+            sample_arm_counts(20261210, *cell, "projector", reps=137)
+            for arm in reversed(ARM_IDS):
+                np.testing.assert_array_equal(sample_arm_counts(20261210, *cell, arm, reps=11),
+                                              expected[(cell, arm)])
+        self.assertEqual(cell_stream_ids(20261210, 4, "flat", "dephase25", 512, "pair"),
+                         [20261210, 4, 0, 1, 512, 1])
+
+    def test_integer_sufficient_count_score(self):
+        exact = exact_fixture(4, "ramp", "dephase25")
+        population = np.array([[3, 4, 1, 2, 0], [0, 0, 0, 0, 10]])
+        pairs = np.array([[4, 5, 11], [0, 0, 20]])
+        scores = exact_count_estimates(exact, population, pairs, 10, 20)
+        np.testing.assert_array_equal(scores, [float(Fraction(17, 120)), 0.0])
+
     def test_flat_outcome_law(self):
         for rank in (2, 4, 16, 64):
             p = np.ones(rank) / rank

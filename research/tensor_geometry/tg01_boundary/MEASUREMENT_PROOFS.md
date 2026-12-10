@@ -118,21 +118,93 @@ probabilities by applying eigenprojectors and exhaustively sum small-sample
 multinomial tails.
 
 The archived star comparator retains its historical seed and interval method.
-The new pair and ideal-projector results use NumPy PCG64 with seed 20261210.
+The new pair and ideal-projector results use NumPy PCG64 with seed 20261210
+and explicitly addressed streams, as specified below.
 Thus the table compares the same fixture roster and total outcome budgets;
 its trials are independently sampled. Counts describe this roster, including
 the duplicate ideal/reversed-flat conditions.
 
+### Exact roster laws and portable sampling
+
+The archived fixtures have positive integer target amplitudes `a_i`. Let
+`b_i` be their integer comparison amplitudes, including the prescribed reversal,
+missing anchor, or sign flip. Define
+
+\[
+A=\sum_i a_i^2,\quad B=\sum_i b_i^2,\quad
+Q=\sum_{i<j}a_i a_j,\quad D=\sum_i a_i^2b_i^2,
+\]
+\[
+T=\sum_i a_i b_i,\qquad
+U=\sum_{i<j}a_i a_j(b_i^2+b_j^2)
+ =(\sum_i a_i)(\sum_i a_i b_i^2)-D.
+\]
+
+Let `s` be survival, equal to `3/4` for the leakage fixture and zero for full
+leakage. It equals one otherwise. Off-diagonal coherence has multiplier
+`gamma=3/4` for the dephasing fixture and one otherwise. The population
+probabilities and randomized pair law are then the exact rationals
+
+\[
+d_i=\frac{s b_i^2}{B},\quad d_{\rm leak}=1-s,
+\qquad
+P_\pm=\frac{s\,[U\pm\gamma(T^2-D)]}{2BQ},\quad
+P_0=1-\frac{sU}{BQ}.
+\]
+
+The exact target fidelity is
+
+\[
+F=\frac{s\,[\gamma T^2+(1-\gamma)D]}{AB}.
+\]
+
+Here `q_ij=a_i a_j/Q`, `Z=Q/A`, and
+`s_i=a_i(sum_j a_j-a_i)/Q`. The code evaluates every law and design constant
+with Python integer arithmetic and `Fraction`, then converts each final
+probability once to binary64 for NumPy's sampler. The populations and pair
+probabilities sum to one in exact arithmetic. The arbitrary-density matrix
+implementation independently checks these formulas on all 63 fixtures.
+
+For observed population counts `n_i` and pair counts `n_+,n_-`, the estimator
+is evaluated as the rational
+
+\[
+\widehat F=\frac{\sum_i n_i a_i^2}{A N_0}
+          +\frac{Q(n_+-n_-)}{A N_1},
+\]
+
+with a single final conversion to binary64. This avoids a BLAS reduction in
+the score. It leaves the measurement design and the confidence proof intact.
+
+Each cell and comparator arm has its own PCG64 generator, seeded through
+`SeedSequence([20261210, R, profile_id, fixture_id, n, arm_id])`. The receipt
+records every integer ID. Profile IDs are flat `0`, ramp `1`, concentrated `2`.
+The fixture order ideal, dephase25, leakage25, reversed, split_flip,
+missing_anchor, full_leakage supplies IDs `0` through `6`. Population, pair,
+and projector arms use IDs `0`, `1`, and `2`. Drawing additional samples from
+one arm leaves every other stream unchanged. Tests reorder cells and arms
+and check the exact counts.
+
+The portability correction follows an observed replay failure: the rank-four
+flat dephasing pair law differed by one binary64 unit across BLAS kernels.
+NumPy's rejection sampler then consumed random numbers differently. Its exact
+law is `(7/16,1/16,1/2)`. The revised receipt retains the same master seed,
+copy budgets and estimand, with a newly specified stream map. Count changes
+from the earlier execution follow that recorded sampling revision. This
+procedure verifies the sampling laws and isolates streams; generic floating
+linear-algebra controls retain their declared numerical tolerances.
+
 | Archived budget index n | Pair accept, high truth / 1824 | Pair reject, low truth / 4224 | Pair inconclusive / 6048 | Mean pair width | Archived star width |
 |---|---:|---:|---:|---:|---:|
-| 128 | 19 | 2499 | 3530 | 0.31073411 | 0.85490930 |
-| 512 | 628 | 3663 | 1757 | 0.16098645 | 0.72470673 |
-| 2048 | 1593 | 3962 | 493 | 0.08180894 | 0.59324949 |
+| 128 | 21 | 2474 | 3553 | 0.31068335 | 0.85490930 |
+| 512 | 621 | 3682 | 1745 | 0.16038515 | 0.72470673 |
+| 2048 | 1600 | 3971 | 477 | 0.08172460 | 0.59324949 |
 
-All 18,144 pair trials produce zero false threshold decisions. Three intervals
-miss the true fidelity, yielding empirical coverage 18,141/18,144. At the
-largest budget, all 6048 intervals cover, while the ideal projector resolves
-every threshold decision and has mean interval width 0.01767243. The archived
+All 18,144 pair trials produce zero false threshold decisions. Two intervals
+miss the true fidelity, yielding empirical coverage 18,142/18,144. At the
+largest budget, 6047 of 6048 pair intervals cover. The ideal projector resolves
+every threshold decision, covers 6042 of 6048 truths and has mean interval
+width 0.01767437. The archived
 star method accepts zero high-fidelity trials at every budget. These empirical
 counts accompany the analytical per-trial concentration guarantee.
 

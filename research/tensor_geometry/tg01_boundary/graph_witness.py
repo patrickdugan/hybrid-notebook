@@ -197,6 +197,57 @@ def _assert_contains(cert: dict, atol: float = ATOL) -> None:
         raise AssertionError(f"invalid upper bound: {cert}")
 
 
+def uniform_endpoint_mode(kind: str, n: int, mode: str) -> tuple[np.ndarray, float]:
+    """Fixed analytical eigenmodes for the uniform power-of-two study graphs.
+
+    Repeated eigenvalues permit LAPACK to return different bases on different
+    CPU kernels. Those rotations change finite-amplitude phase corrections.
+    These explicit modes define the same physical fixture on every platform.
+    """
+    if n < 4 or n & (n - 1) or mode not in ("gap", "top"):
+        raise ValueError("study modes require a power of two >=4 and gap/top")
+    if kind == "star":
+        if mode == "gap":
+            v = np.zeros(n)
+            v[1:3] = [1, -1]
+            return v, n / (n - 1)
+        return np.r_[n - 1, -np.ones(n - 1)], n * n / (n - 1)
+    if kind == "path":
+        m = 1 if mode == "gap" else n - 1
+        v = np.array([math.cos(math.pi * m * (j + 0.5) / n) for j in range(n)])
+        return v, 4 * n / (n - 1) * math.sin(math.pi * m / (2 * n)) ** 2
+    if kind == "ring":
+        if mode == "gap":
+            v = np.array([math.cos(2 * math.pi * j / n) for j in range(n)])
+            return v, 4 * math.sin(math.pi / n) ** 2
+        return np.array([1 if j % 2 == 0 else -1 for j in range(n)]), 4.0
+    if kind == "hypercube":
+        dimension = n.bit_length() - 1
+        parity = [(j & 1) if mode == "gap" else j.bit_count() % 2 for j in range(n)]
+        return np.array([1 - 2 * bit for bit in parity]), 4 / dimension if mode == "gap" else 4.0
+    if kind == "complete":
+        v = np.zeros(n)
+        v[:2] = [1, -1]
+        return v, 2 * n / (n - 1)
+    raise ValueError(f"unknown graph: {kind}")
+
+
+def phase_energy_loss(p: Iterable[float], theta: Iterable[float],
+                      edges: list[tuple[int, int]], weights: Iterable[float]) -> tuple[float, float]:
+    """Evaluate E and 1-F with squared sines, including sub-roundoff phases."""
+    p = probability_vector(p)
+    theta = np.asarray(theta, dtype=float)
+    weights = np.asarray(weights, dtype=float)
+    if theta.shape != p.shape or not np.all(np.isfinite(theta)):
+        raise ValueError("phase vector has invalid shape or nonfinite entries")
+    laplacian(len(p), edges, weights)
+    loss = 4 * math.fsum(float(p[i] * p[j]) * math.sin((theta[i] - theta[j]) / 2) ** 2
+                         for i in range(len(p)) for j in range(i + 1, len(p)))
+    energy = 2 * math.fsum(float(w) * math.sin((theta[i] - theta[j]) / 2) ** 2
+                           for (i, j), w in zip(edges, weights))
+    return energy, loss
+
+
 def run_study(seed: int = 20261210) -> dict:
     rng = np.random.default_rng(seed)
     containment_checks, identity_checks, budget_checks = 0, 0, 0
@@ -236,7 +287,7 @@ def run_study(seed: int = 20261210) -> dict:
         for kind in ("star", "path", "ring", "hypercube", "complete"):
             edges = graph_edges(kind, n)
             w = np.full(len(edges), 1 / len(edges))
-            eig, basis = generalized_spectrum(p, edges, w)
+            eig, _ = generalized_spectrum(p, edges, w)
             gap, top = float(eig[1]), float(eig[-1])
             oracle_factor = 2 / gap
             pair_amplitude = float(sum(ww / (2 * math.sqrt(p[i] * p[j]))
@@ -247,20 +298,21 @@ def run_study(seed: int = 20261210) -> dict:
                            "normalized_oracle_error_multiplier": oracle_factor,
                            "physical_pair_error_multiplier": 2 * pair_amplitude / gap})
             for mode, idx in (("gap", 1), ("top", n - 1)):
-                v = basis[:, idx] / np.sqrt(p)
+                v, reference_eigenvalue = uniform_endpoint_mode(kind, n, mode)
+                if not math.isclose(float(eig[idx]), reference_eigenvalue, rel_tol=1e-11, abs_tol=1e-12):
+                    raise AssertionError("analytical endpoint differs from numerical spectrum")
+                residual = laplacian(n, edges, w) @ v - reference_eigenvalue * p * v
+                if np.max(np.abs(residual)) > 1e-11:
+                    raise AssertionError("fixed endpoint mode is not an eigenvector")
                 theta = 1e-3 * v / np.max(np.abs(v))
-                # Stable sine formulas avoid subtracting two nearly equal fidelities.
-                loss = 4 * sum(p[i] * p[j] * math.sin((theta[i] - theta[j]) / 2) ** 2
-                               for i in range(n) for j in range(i + 1, n))
-                energy = 2 * sum(ww * math.sin((theta[i] - theta[j]) / 2) ** 2
-                                 for (i, j), ww in zip(edges, w))
+                energy, loss = phase_energy_loss(p, theta, edges, w)
                 ratio = 2 * energy / loss
-                relative = abs(ratio - eig[idx]) / eig[idx]
+                relative = abs(ratio - reference_eigenvalue) / reference_eigenvalue
                 if relative > 2e-6:
                     raise AssertionError("local sharpness fixture failed")
                 sharpness.append({"rank": n, "graph": kind, "mode": mode,
                                   "rayleigh_ratio": float(ratio),
-                                  "eigenvalue": float(eig[idx]), "relative_error": float(relative)})
+                                  "eigenvalue": reference_eigenvalue, "relative_error": float(relative)})
 
     # Two disconnected internally coherent components can have zero global fidelity.
     p = np.full(8, 1 / 8)

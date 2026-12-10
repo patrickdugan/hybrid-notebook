@@ -93,7 +93,22 @@ This is a rank-one correlation matrix for every real `t`. Taylor expansion gives
 
 Thus `2E_G(t)/(1-F(t))` approaches the generalized Rayleigh quotient. Choosing an eigenvector for either endpoint proves local sharpness. Exact equality at a finite error also depends on the unit-norm constraints on the Gram vectors.
 
-The CPU audit evaluates both endpoint eigenmodes for five graph families at sizes 4, 8, 16, 32 and 64. It computes the small phase losses through squared sines to avoid cancellation. All 50 ratios approach their specified endpoint within relative tolerance `2e-6`.
+The CPU audit evaluates both endpoint eigenmodes for five graph families at sizes 4, 8, 16, 32 and 64. Each fixture uses an explicit analytical vector. The star gap uses a contrast between two leaves; its top mode contrasts the center with every leaf. Path modes use the discrete cosine vectors. The ring uses its first cosine mode and alternating signs, while hypercube modes use one coordinate character and full parity. A fixed two-label contrast serves the complete graph. The code checks each vector's Laplacian residual and compares its analytical eigenvalue with the independently computed numerical spectrum.
+
+The phase calculations use
+
+\[
+1-F=4\sum_{i<j}p_ip_j\sin^2((\theta_i-\theta_j)/2),\qquad
+E_G=2\sum_{i<j}w_{ij}\sin^2((\theta_i-\theta_j)/2).
+\]
+
+Accurate summation of these nonnegative terms preserves losses below the resolution of `1-cos(theta)`. All 50 ratios approach their specified endpoint within relative tolerance `2e-6`; the largest relative discrepancy with the fixed vectors is `1.875e-7`.
+
+### Replay portability correction
+
+At commit `4f9c65b3281f7aba9de90bcfbe1490699364809d`, the hosted push check passed and the pull-request merge check reported a deterministic-receipt mismatch in the first local-sharpness fixture. Its recorded relative error was `9.430545427902008e-08`; the other runner produced `1.0104624886819745e-07`. All 41 unit tests passed at that commit.
+
+The rank-four star gap has multiplicity two. The earlier fixture selected whichever eigenvector LAPACK returned inside that eigenspace. CPU-kernel changes can rotate that basis, which changes the finite-amplitude fourth-order phase correction. The squared-sine evaluation was already present. Fixing the analytical vector makes the phase state itself reproducible. For the chosen vector `(0,1,-1,0)` at phase amplitude `t`, the exact ratio is `16/[3(3+cos(t))]`. The corrected first relative error is `1.2500000534654276e-07` at `t=0.001`. Replay tolerances remain unchanged. Two regression tests cover this exact ratio and positive phase losses at `t=1e-12`, where direct cosine subtraction returns zero.
 
 ## 4. Optimal graph at a fixed total edge weight
 
@@ -251,4 +266,4 @@ python -m unittest discover -s research/tensor_geometry/tg01_boundary -p 'test_g
 
 The deterministic study performs 949 comparisons: 480 random bound-containment checks, 60 complete-graph identities, 240 weight-budget bounds, 50 local-sharpness controls, 108 population/leakage checks, one disconnected counterexample, and ten acquisition-model checks. The complete-graph identity's maximum observed absolute discrepancy is `2.88e-15`.
 
-Nine unit tests cover direct target projection, recovery of the earlier star theorem, disconnected ambiguity, dense states with off-support coherence, collapsed populations, direct measurement-projector enumeration, an analytical ring eigenmode, rejected invalid inputs, and an unresolved floating-point gap. The test inputs and formulas are deterministic. QPU consumption is zero.
+Eleven unit tests cover direct target projection, recovery of the earlier star theorem, disconnected ambiguity, dense states with off-support coherence, collapsed populations, direct measurement-projector enumeration, an analytical ring eigenmode, rejected invalid inputs, an unresolved floating-point gap, the fixed degenerate-star fixture, and phase losses below cosine resolution. The test inputs and formulas are deterministic. QPU consumption is zero.
