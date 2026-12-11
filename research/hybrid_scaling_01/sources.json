@@ -1,0 +1,82 @@
+{
+  "checked_date": "2026-12-11",
+  "internal_base_commit": "ec2013c1d8e8026cc686412d3e676856b0e8e820",
+  "scope": "Primary paper inputs are accepted as conditional resource models. This study independently checks its own resource arithmetic and compiler recurrences.",
+  "sources": [
+    {
+      "id": "google_20261208_v1",
+      "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+      "authors": "Khattar, Zalcman, Ekera, Babbush, Gidney",
+      "version": "arXiv:2612.13694v1, 8 December 2026",
+      "url": "https://arxiv.org/html/2612.13694v1",
+      "sections": ["I.2", "III", "IV.3", "Table 2"],
+      "inputs": {
+        "field_bits": 256,
+        "window_bits": 16,
+        "point_addition_toffolis_approx": 1200000,
+        "lookup_multiplicity": 3,
+        "logical_qubits_including_window": 1457,
+        "seconds_per_toffoli": 0.000015,
+        "surface_code_cycle_seconds": 0.000001,
+        "classical_reaction_seconds": 0.00001,
+        "quantum_network_machines": 13,
+        "quantum_network_pre_key_wpas": 17,
+        "quantum_network_cloning_bare_pas": 11,
+        "classical_network_machines": 37,
+        "classical_network_pre_key_wpas_per_machine": 16
+      },
+      "cost_scope": "One online windowed point addition per primed machine; startup and maintenance require separate accounting. Classical post-processing and recovery assumptions belong to the protocol."
+    },
+    {
+      "id": "luo_20260905_v3",
+      "title": "Quantum Algorithm for Elliptic Curve Discrete Logarithms with Space-Efficient Point Addition",
+      "authors": "Han Luo et al.",
+      "version": "arXiv:2607.13816v3, 5 September 2026",
+      "url": "https://arxiv.org/html/2607.13816v3",
+      "code_url": "https://github.com/ZeroWang030221/Space-Efficient-Quantum-Algorithm-for-Elliptic-Curve-Discrete-Logarithms-with-Resource-Estimation",
+      "sections": ["6.1", "6.2", "Table 6", "6.4 equation 8"],
+      "inputs": {
+        "point_addition_width": "3*n + 6*floor(log2(n)) + 19",
+        "point_addition_qubits_256": 835,
+        "full_ecdlp_leading_toffolis": "1056*n^3/log2(n) + O(n^2)",
+        "window_bits": 16,
+        "lookup_multiplicity": 5,
+        "full_circuit_wpas_256": 28,
+        "reported_full_circuit_toffolis": "2^30.88",
+        "point_addition_table_rounded_to_10000": [
+          {"field_bits": 64, "toffolis": 5370000},
+          {"field_bits": 128, "toffolis": 19200000},
+          {"field_bits": 160, "toffolis": 28800000},
+          {"field_bits": 192, "toffolis": 40510000},
+          {"field_bits": 224, "toffolis": 54260000},
+          {"field_bits": 256, "toffolis": 70290000},
+          {"field_bits": 384, "toffolis": 152500000},
+          {"field_bits": 512, "toffolis": 268260000}
+        ]
+      },
+      "composition_status": "The quoted point-addition width and Google's distributed/window allocation require a joint circuit audit. All composed time rows in this gym are conditional.",
+      "rounding": "Calculated times inherit the source table rounding. Extra decimal places in receipts serve arithmetic replay only."
+    },
+    {
+      "id": "luo_20260715_v1",
+      "url": "https://arxiv.org/abs/2607.13816v1",
+      "version": "15 July 2026",
+      "audit_use": "The earlier 919*n^3/log2(n) coefficient refers to this version. The gym uses September v3."
+    },
+    {
+      "id": "shor01_native_depth",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/blob/ec2013c1d8e8026cc686412d3e676856b0e8e820/research/shor_toy_efficiency/shor01/CPU_RESULTS.md",
+      "local_path": "research/shor_toy_efficiency/shor01/CPU_RESULTS.md",
+      "inputs": {"N7_depth_before": 1223, "N7_depth_after": 348, "N7_CZ_before": 340, "N7_CZ_after": 143},
+      "comparison": "Special-form modular multiplication with a generic dense-unitary synthesis baseline",
+      "transfer_to_fault_tolerant_ecdlp": "Unvalidated"
+    },
+    {
+      "id": "tgb04_qpeak",
+      "url": "https://github.com/patrickdugan/hybrid-notebook/tree/ec2013c1d8e8026cc686412d3e676856b0e8e820/research/tensor_geometry/tg04_qpeak",
+      "local_path": "research/tensor_geometry/tg04_qpeak",
+      "inputs": {"field_bits": [3, 3, 4, 5], "subgroup_order": [11, 13, 17, 29], "initial_peak": [219, 207, 314, 389], "optimized_point_peak": [101, 101, 133, 163], "optimized_phase_peak": [94, 94, 128, 157]},
+      "scope": "Arithmetic-oracle compiler and finite Fourier checks, with exact all-to-all native gates and complete clean scratch accounting"
+    }
+  ]
+}

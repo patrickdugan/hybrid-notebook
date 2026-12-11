@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "external_source_review": {
+    "status": "PASS_AFTER_METADATA_FIXES",
+    "checked": ["Google v1 window and fleet counts", "Luo v3 point addition and lookup counts", "fixed 16-bit window assumptions", "online versus setup cost accounting"],
+    "fixes": [
+      "Only the unmodified Google row marks the distributed arithmetic as supported by the cited paper",
+      "Setup ledger explicitly excludes the initial lookup-only window and partner-memory occupancy",
+      "Setup values are labeled arithmetic device-work seconds",
+      "Rounded source inputs and full padding-window convention are recorded"
+    ]
+  },
+  "independent_source_recurrence_review": {
+    "status": "PASS",
+    "method": "A separate field-cost probe called the original rcb_step routine, then scanned the original bennett_path(512), without invoking the new field_profile or phase_resource_row functions.",
+    "full_point_ccx": 146954940,
+    "partial_point_ccx": 128005696,
+    "point_scratch_qubits": 4354,
+    "euler_square_leaves": 8452,
+    "euler_multiply_leaves": 9119,
+    "readout_ccx": 221610754048,
+    "total_ccx": 5856119165040,
+    "peak_logical_qubits": 12290,
+    "peak_forward_toggle": 512,
+    "peak_zero_based_schedule_position": 9841,
+    "peak_terms": [512, 6912, 512, 4354],
+    "actionable_counting_bugs": 0,
+    "scope": "Analytical resource accounting for valid curve arithmetic; synthetic rows retain their resource-only classification"
+  },
+  "local_test_status": {
+    "new_unit_tests_passed": 15,
+    "upstream_unit_tests_passed": 67,
+    "new_log": "tests.txt",
+    "upstream_log": "upstream_tests.txt"
+  }
+}
