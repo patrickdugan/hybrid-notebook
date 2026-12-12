@@ -1,0 +1,612 @@
+{
+  "acceptance_gates": {
+    "actual_arithmetic_recurrence_checked": "recorded by arithmetic_scaling.py",
+    "ecdlp_runtime_speedup_from_hybrid": "UNESTABLISHED",
+    "fault_tolerant_schedule_and_factories": "UNCOMPILED",
+    "hybrid_efficient_large_n_fourier": "UNIMPLEMENTED",
+    "hybrid_with_google_priming_and_recycling": "UNIMPLEMENTED",
+    "luo_with_google_combined_width": "UNIMPLEMENTED",
+    "published_inputs_pinned": true
+  },
+  "base_commit": "ec2013c1d8e8026cc686412d3e676856b0e8e820",
+  "coverage_sensitivity": [
+    {
+      "arithmetic": "google_haner",
+      "covered_fraction": 0.0,
+      "online_13_qpu_seconds": 272.33856,
+      "online_37_qpu_seconds": 775.11744,
+      "online_wall_seconds": 20.94912
+    },
+    {
+      "arithmetic": "google_haner",
+      "covered_fraction": 0.25,
+      "online_13_qpu_seconds": 230.4845125756337,
+      "online_37_qpu_seconds": 655.9943819460343,
+      "online_wall_seconds": 17.72957789043336
+    },
+    {
+      "arithmetic": "google_haner",
+      "covered_fraction": 0.5,
+      "online_13_qpu_seconds": 188.63046515126737,
+      "online_37_qpu_seconds": 536.8713238920686,
+      "online_wall_seconds": 14.51003578086672
+    },
+    {
+      "arithmetic": "google_haner",
+      "covered_fraction": 0.75,
+      "online_13_qpu_seconds": 146.77641772690106,
+      "online_37_qpu_seconds": 417.748265838103,
+      "online_wall_seconds": 11.290493671300082
+    },
+    {
+      "arithmetic": "google_haner",
+      "covered_fraction": 1.0,
+      "online_13_qpu_seconds": 104.92237030253474,
+      "online_37_qpu_seconds": 298.6252077841374,
+      "online_wall_seconds": 8.070951561733443
+    },
+    {
+      "arithmetic": "luo_v3",
+      "covered_fraction": 0.0,
+      "online_13_qpu_seconds": 13770.4476,
+      "online_37_qpu_seconds": 39192.8124,
+      "online_wall_seconds": 1059.2652
+    },
+    {
+      "arithmetic": "luo_v3",
+      "covered_fraction": 0.25,
+      "online_13_qpu_seconds": 11318.846772117744,
+      "online_37_qpu_seconds": 32215.17927448896,
+      "online_wall_seconds": 870.6805209321341
+    },
+    {
+      "arithmetic": "luo_v3",
+      "covered_fraction": 0.5,
+      "online_13_qpu_seconds": 8867.245944235487,
+      "online_37_qpu_seconds": 25237.546148977923,
+      "online_wall_seconds": 682.0958418642682
+    },
+    {
+      "arithmetic": "luo_v3",
+      "covered_fraction": 0.75,
+      "online_13_qpu_seconds": 6415.64511635323,
+      "online_37_qpu_seconds": 18259.913023466885,
+      "online_wall_seconds": 493.5111627964023
+    },
+    {
+      "arithmetic": "luo_v3",
+      "covered_fraction": 1.0,
+      "online_13_qpu_seconds": 3964.0442884709732,
+      "online_37_qpu_seconds": 11282.279897955847,
+      "online_wall_seconds": 304.92648372853637
+    }
+  ],
+  "date": "2026-12-11",
+  "historical_audit": {
+    "depth_anchor_scope": "Special-form modular multiplication against generic dense-unitary synthesis; differing phase widths. No matched ECDLP point-addition depth series.",
+    "fit_scope": "Four fixtures at three field widths; scalar width also changes. No asymptotic law inferred from OLS.",
+    "initial_linear_fit": {
+      "intercept": -52.18181818181818,
+      "residuals": [
+        3.6363636363636362,
+        -8.363636363636363,
+        9.454545454545455,
+        -4.7272727272727275
+      ],
+      "slope": 89.18181818181819,
+      "unvalidated_prediction_at_256": 22778.363636363636
+    },
+    "phase_linear_fit": {
+      "intercept": -0.7272727272727273,
+      "residuals": [
+        -0.45454545454545453,
+        -0.45454545454545453,
+        1.8181818181818181,
+        -0.9090909090909091
+      ],
+      "slope": 31.727272727272727,
+      "unvalidated_prediction_at_256": 8121.454545454545
+    },
+    "qpeak_rows": [
+      {
+        "field_bits": 3,
+        "full_point_recovery": 0.9090909090909093,
+        "initial_compressed_toffolis": 507958,
+        "old_compressed_peak": 219,
+        "optimized_affine_peak": 103,
+        "optimized_compressed_peak": 101,
+        "optimized_compressed_toffolis": 1115574,
+        "optimized_phase_native_gates": 1823235,
+        "optimized_phase_peak": 94,
+        "optimized_phase_toffolis": 1100128,
+        "p": 7,
+        "phase_recovery": 0.9917355371900828,
+        "phase_recovery_exact": [
+          120,
+          121
+        ],
+        "phase_saving_after_same_compiler_optimization": 7,
+        "phase_to_initial_toffoli_ratio": 2.165785360206946,
+        "phase_width_ratio_to_optimized_point": 0.9306930693069307,
+        "polynomial_schedule_peak": 94,
+        "q": 11,
+        "scalar_bits": 4
+      },
+      {
+        "field_bits": 3,
+        "full_point_recovery": 0.9230769230769237,
+        "initial_compressed_toffolis": 476438,
+        "old_compressed_peak": 207,
+        "optimized_affine_peak": 103,
+        "optimized_compressed_peak": 101,
+        "optimized_compressed_toffolis": 1032054,
+        "optimized_phase_native_gates": 1672771,
+        "optimized_phase_peak": 94,
+        "optimized_phase_toffolis": 1016608,
+        "p": 7,
+        "phase_recovery": 0.9940828402366867,
+        "phase_recovery_exact": [
+          168,
+          169
+        ],
+        "phase_saving_after_same_compiler_optimization": 7,
+        "phase_to_initial_toffoli_ratio": 2.133767667566399,
+        "phase_width_ratio_to_optimized_point": 0.9306930693069307,
+        "polynomial_schedule_peak": 94,
+        "q": 13,
+        "scalar_bits": 4
+      },
+      {
+        "field_bits": 4,
+        "full_point_recovery": 0.9411764705882354,
+        "initial_compressed_toffolis": 990330,
+        "old_compressed_peak": 314,
+        "optimized_affine_peak": 136,
+        "optimized_compressed_peak": 133,
+        "optimized_compressed_toffolis": 2272250,
+        "optimized_phase_native_gates": 3657905,
+        "optimized_phase_peak": 128,
+        "optimized_phase_toffolis": 2242840,
+        "p": 11,
+        "phase_recovery": 0.9965397923875431,
+        "phase_recovery_exact": [
+          288,
+          289
+        ],
+        "phase_saving_after_same_compiler_optimization": 5,
+        "phase_to_initial_toffoli_ratio": 2.264740036149566,
+        "phase_width_ratio_to_optimized_point": 0.9624060150375939,
+        "polynomial_schedule_peak": 136,
+        "q": 17,
+        "scalar_bits": 5
+      },
+      {
+        "field_bits": 5,
+        "full_point_recovery": 0.9655172413793098,
+        "initial_compressed_toffolis": 1529522,
+        "old_compressed_peak": 389,
+        "optimized_affine_peak": 167,
+        "optimized_compressed_peak": 163,
+        "optimized_compressed_toffolis": 3217854,
+        "optimized_phase_native_gates": 4935675,
+        "optimized_phase_peak": 157,
+        "optimized_phase_toffolis": 3114512,
+        "p": 31,
+        "phase_recovery": 0.9988109393579073,
+        "phase_recovery_exact": [
+          840,
+          841
+        ],
+        "phase_saving_after_same_compiler_optimization": 6,
+        "phase_to_initial_toffoli_ratio": 2.036264924597358,
+        "phase_width_ratio_to_optimized_point": 0.9631901840490797,
+        "polynomial_schedule_peak": 167,
+        "q": 29,
+        "scalar_bits": 5
+      }
+    ],
+    "shor_depth_anchors": [
+      {
+        "baseline": 1223,
+        "modulus": 7,
+        "phase_bits": 4,
+        "ratio": 0.28454619787408014,
+        "structured": 348,
+        "work_bits": 3
+      },
+      {
+        "baseline": 2735,
+        "modulus": 15,
+        "phase_bits": 3,
+        "ratio": 0.0720292504570384,
+        "structured": 197,
+        "work_bits": 4
+      }
+    ],
+    "source_commit": "ec2013c1d8e8026cc686412d3e676856b0e8e820",
+    "source_hashes": {
+      "research/shor_toy_efficiency/shor01/CPU_RESULTS.md": "21f50d97243bb9c3cc0eaf1ff9b45403a2e8a10561d11fcb52988c3139afa5c7",
+      "research/shor_toy_efficiency/shor01/hosted-registry-summary.json": "e1f0405d72793b3f41cb8955bac20b46afca0674d78487f562fdf1dcd5473a37",
+      "research/tensor_geometry/tg04_qpeak/results/native.json": "8cc772ec061ae67bc124965fbde9be4225170bd06beba2f6ddd850129ca78672",
+      "research/tensor_geometry/tg04_qpeak/results/summary.json": "9a3a94380ad22b0731997203e72d4fe275e8a0ce5c2063c276f29bcafc3aae46"
+    },
+    "transferable_toffoli_speedup_measured": false
+  },
+  "luo_full_circuit_serial_proxy": {
+    "scope": "One serial full-circuit count; distinct from the distributed one-window online phase",
+    "toffolis_from_rounded_paper_table": 1977295040,
+    "wall_seconds_at_15us_per_toffoli": 29659.4256,
+    "wpas": 28
+  },
+  "qpu_seconds_used": 0,
+  "scenarios": [
+    {
+      "arithmetic": "google_haner",
+      "arithmetic_coverage": 1.0,
+      "arithmetic_ratio": 1.0,
+      "combined_protocol_logical_qubits": 1457,
+      "distribution_with_this_arithmetic_validated_in_cited_paper": true,
+      "exclusions": [
+        "initial group-superposition preparation and quantum-link establishment",
+        "initial lookup-only window in independent priming",
+        "quantum-link use and memory hold time on non-arithmetic partner machines",
+        "maintenance of primed states during idle time",
+        "classical preprocessing, decoding and communication",
+        "logical failures, repeated attempts, factory and routing shortfalls"
+      ],
+      "fleets": {
+        "classical_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 13176.99648,
+            "10": 2015.305344,
+            "100": 899.1362304,
+            "1000": 787.51931904
+          },
+          "counted_first_target_arithmetic_device_seconds": 13176.99648,
+          "counted_setup_arithmetic_device_seconds": 12401.87904,
+          "machines": 37,
+          "online_active_qpu_seconds": 775.11744,
+          "published_cloning_bare_pas": 0,
+          "published_pre_key_wpas": 592
+        },
+        "quantum_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 826.4736,
+            "10": 327.752064,
+            "100": 277.8799104,
+            "1000": 272.89269504
+          },
+          "counted_first_target_arithmetic_device_seconds": 826.4736,
+          "counted_setup_arithmetic_device_seconds": 554.13504,
+          "machines": 13,
+          "online_active_qpu_seconds": 272.33856,
+          "published_cloning_bare_pas": 11,
+          "published_pre_key_wpas": 17
+        }
+      },
+      "hybrid_transfer_validated": false,
+      "input_precision": "Rounded published gate counts; decimal expansions support replay only",
+      "lookup_ratio": 1.0,
+      "lookup_toffoli_equivalent": 196608.0,
+      "online_quantum_wall_seconds": 20.94912,
+      "padding_convention": "Cloned priming charges its 13-bit padding window as a full WPA, following the source",
+      "point_addition_toffoli_equivalent": 1200000.0,
+      "reported_logical_qubits": 1457,
+      "scenario": "published_arithmetic",
+      "scope": "Conditional active logical-device time; no present provider billing conversion",
+      "seconds_per_toffoli_assumption": 1.5e-05,
+      "setup_scope": "Toffoli-equivalent arithmetic device-work seconds; reservation and partner-memory occupancy require a schedule",
+      "width_scope": "Includes 16 window qubits in the cited architecture",
+      "window_bits": 16,
+      "wpa_toffoli_equivalent": 1396608.0
+    },
+    {
+      "arithmetic": "google_haner",
+      "arithmetic_coverage": 1.0,
+      "arithmetic_ratio": 0.28454619787408014,
+      "combined_protocol_logical_qubits": 1457,
+      "distribution_with_this_arithmetic_validated_in_cited_paper": false,
+      "exclusions": [
+        "initial group-superposition preparation and quantum-link establishment",
+        "initial lookup-only window in independent priming",
+        "quantum-link use and memory hold time on non-arithmetic partner machines",
+        "maintenance of primed states during idle time",
+        "classical preprocessing, decoding and communication",
+        "logical failures, repeated attempts, factory and routing shortfalls"
+      ],
+      "fleets": {
+        "classical_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 5076.6285323303355,
+            "10": 776.4255402387572,
+            "100": 346.4052410295993,
+            "1000": 303.4032111086836
+          },
+          "counted_first_target_arithmetic_device_seconds": 5076.6285323303355,
+          "counted_setup_arithmetic_device_seconds": 4778.003324546198,
+          "machines": 37,
+          "online_active_qpu_seconds": 298.6252077841374,
+          "published_cloning_bare_pas": 0,
+          "published_pre_key_wpas": 592
+        },
+        "quantum_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 298.46869403107115,
+            "10": 124.27700267538839,
+            "100": 106.85783353982012,
+            "1000": 105.11591662626329
+          },
+          "counted_first_target_arithmetic_device_seconds": 298.46869403107115,
+          "counted_setup_arithmetic_device_seconds": 193.54632372853638,
+          "machines": 13,
+          "online_active_qpu_seconds": 104.92237030253474,
+          "published_cloning_bare_pas": 11,
+          "published_pre_key_wpas": 17
+        }
+      },
+      "hybrid_transfer_validated": false,
+      "input_precision": "Rounded published gate counts; decimal expansions support replay only",
+      "lookup_ratio": 1.0,
+      "lookup_toffoli_equivalent": 196608.0,
+      "online_quantum_wall_seconds": 8.070951561733443,
+      "padding_convention": "Cloned priming charges its 13-bit padding window as a full WPA, following the source",
+      "point_addition_toffoli_equivalent": 341455.4374488962,
+      "reported_logical_qubits": 1457,
+      "scenario": "toy_ratio_on_point_addition_only",
+      "scope": "Conditional active logical-device time; no present provider billing conversion",
+      "seconds_per_toffoli_assumption": 1.5e-05,
+      "setup_scope": "Toffoli-equivalent arithmetic device-work seconds; reservation and partner-memory occupancy require a schedule",
+      "width_scope": "Includes 16 window qubits in the cited architecture",
+      "window_bits": 16,
+      "wpa_toffoli_equivalent": 538063.4374488961
+    },
+    {
+      "arithmetic": "google_haner",
+      "arithmetic_coverage": 1.0,
+      "arithmetic_ratio": 0.28454619787408014,
+      "combined_protocol_logical_qubits": 1457,
+      "distribution_with_this_arithmetic_validated_in_cited_paper": false,
+      "exclusions": [
+        "initial group-superposition preparation and quantum-link establishment",
+        "initial lookup-only window in independent priming",
+        "quantum-link use and memory hold time on non-arithmetic partner machines",
+        "maintenance of primed states during idle time",
+        "classical preprocessing, decoding and communication",
+        "logical failures, repeated attempts, factory and routing shortfalls"
+      ],
+      "fleets": {
+        "classical_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 3749.4642477841376,
+            "10": 573.4474731905151,
+            "100": 255.8457957311529,
+            "1000": 224.0856279852167
+          },
+          "counted_first_target_arithmetic_device_seconds": 3749.4642477841376,
+          "counted_setup_arithmetic_device_seconds": 3528.907527326247,
+          "machines": 37,
+          "online_active_qpu_seconds": 220.55672045789044,
+          "published_cloning_bare_pas": 0,
+          "published_pre_key_wpas": 592
+        },
+        "quantum_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 235.16992052330335,
+            "10": 93.26060365658218,
+            "100": 79.06967196991006,
+            "1000": 77.65057880124284
+          },
+          "counted_first_target_arithmetic_device_seconds": 235.16992052330335,
+          "counted_setup_arithmetic_device_seconds": 157.67701874080132,
+          "machines": 13,
+          "online_active_qpu_seconds": 77.49290178250205,
+          "published_cloning_bare_pas": 11,
+          "published_pre_key_wpas": 17
+        }
+      },
+      "hybrid_transfer_validated": false,
+      "input_precision": "Rounded published gate counts; decimal expansions support replay only",
+      "lookup_ratio": 0.28454619787408014,
+      "lookup_toffoli_equivalent": 55944.058871627145,
+      "online_quantum_wall_seconds": 5.960992444807849,
+      "padding_convention": "Cloned priming charges its 13-bit padding window as a full WPA, following the source",
+      "point_addition_toffoli_equivalent": 341455.4374488962,
+      "reported_logical_qubits": 1457,
+      "scenario": "toy_ratio_on_all_wpa_cost",
+      "scope": "Conditional active logical-device time; no present provider billing conversion",
+      "seconds_per_toffoli_assumption": 1.5e-05,
+      "setup_scope": "Toffoli-equivalent arithmetic device-work seconds; reservation and partner-memory occupancy require a schedule",
+      "width_scope": "Includes 16 window qubits in the cited architecture",
+      "window_bits": 16,
+      "wpa_toffoli_equivalent": 397399.4963205233
+    },
+    {
+      "arithmetic": "luo_v3",
+      "arithmetic_coverage": 1.0,
+      "arithmetic_ratio": 1.0,
+      "combined_protocol_logical_qubits": null,
+      "distribution_with_this_arithmetic_validated_in_cited_paper": false,
+      "exclusions": [
+        "initial group-superposition preparation and quantum-link establishment",
+        "initial lookup-only window in independent priming",
+        "quantum-link use and memory hold time on non-arithmetic partner machines",
+        "maintenance of primed states during idle time",
+        "classical preprocessing, decoding and communication",
+        "logical failures, repeated attempts, factory and routing shortfalls"
+      ],
+      "fleets": {
+        "classical_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 666277.8108,
+            "10": 101901.31224,
+            "100": 45463.662384,
+            "1000": 39819.8973984
+          },
+          "counted_first_target_arithmetic_device_seconds": 666277.8108,
+          "counted_setup_arithmetic_device_seconds": 627084.9984,
+          "machines": 37,
+          "online_active_qpu_seconds": 39192.8124,
+          "published_cloning_bare_pas": 0,
+          "published_pre_key_wpas": 592
+        },
+        "quantum_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 43375.806,
+            "10": 16730.98344,
+            "100": 14066.501184,
+            "1000": 13800.0529584
+          },
+          "counted_first_target_arithmetic_device_seconds": 43375.806,
+          "counted_setup_arithmetic_device_seconds": 29605.3584,
+          "machines": 13,
+          "online_active_qpu_seconds": 13770.4476,
+          "published_cloning_bare_pas": 11,
+          "published_pre_key_wpas": 17
+        }
+      },
+      "hybrid_transfer_validated": false,
+      "input_precision": "Rounded published gate counts; decimal expansions support replay only",
+      "lookup_ratio": 1.0,
+      "lookup_toffoli_equivalent": 327680.0,
+      "online_quantum_wall_seconds": 1059.2652,
+      "padding_convention": "Cloned priming charges its 13-bit padding window as a full WPA, following the source",
+      "point_addition_toffoli_equivalent": 70290000.0,
+      "reported_logical_qubits": 835,
+      "scenario": "published_arithmetic",
+      "scope": "Conditional active logical-device time; no present provider billing conversion",
+      "seconds_per_toffoli_assumption": 1.5e-05,
+      "setup_scope": "Toffoli-equivalent arithmetic device-work seconds; reservation and partner-memory occupancy require a schedule",
+      "width_scope": "Published point-addition width; distributed/window allocation unverified",
+      "window_bits": 16,
+      "wpa_toffoli_equivalent": 70617680.0
+    },
+    {
+      "arithmetic": "luo_v3",
+      "arithmetic_coverage": 1.0,
+      "arithmetic_ratio": 0.28454619787408014,
+      "combined_protocol_logical_qubits": null,
+      "distribution_with_this_arithmetic_validated_in_cited_paper": false,
+      "exclusions": [
+        "initial group-superposition preparation and quantum-link establishment",
+        "initial lookup-only window in independent priming",
+        "quantum-link use and memory hold time on non-arithmetic partner machines",
+        "maintenance of primed states during idle time",
+        "classical preprocessing, decoding and communication",
+        "logical failures, repeated attempts, factory and routing shortfalls"
+      ],
+      "fleets": {
+        "classical_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 191798.75826524937,
+            "10": 29333.9277346852,
+            "100": 13087.444681628782,
+            "1000": 11462.79637632314
+          },
+          "counted_first_target_arithmetic_device_seconds": 191798.75826524937,
+          "counted_setup_arithmetic_device_seconds": 180516.47836729354,
+          "machines": 37,
+          "online_active_qpu_seconds": 11282.279897955847,
+          "published_cloning_bare_pas": 0,
+          "published_pre_key_wpas": 592
+        },
+        "quantum_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 12447.918632869993,
+            "10": 4812.431722910875,
+            "100": 4048.8830319149633,
+            "1000": 3972.528162815372
+          },
+          "counted_first_target_arithmetic_device_seconds": 12447.918632869993,
+          "counted_setup_arithmetic_device_seconds": 8483.874344399019,
+          "machines": 13,
+          "online_active_qpu_seconds": 3964.0442884709732,
+          "published_cloning_bare_pas": 11,
+          "published_pre_key_wpas": 17
+        }
+      },
+      "hybrid_transfer_validated": false,
+      "input_precision": "Rounded published gate counts; decimal expansions support replay only",
+      "lookup_ratio": 1.0,
+      "lookup_toffoli_equivalent": 327680.0,
+      "online_quantum_wall_seconds": 304.92648372853637,
+      "padding_convention": "Cloned priming charges its 13-bit padding window as a full WPA, following the source",
+      "point_addition_toffoli_equivalent": 20000752.248569094,
+      "reported_logical_qubits": 835,
+      "scenario": "toy_ratio_on_point_addition_only",
+      "scope": "Conditional active logical-device time; no present provider billing conversion",
+      "seconds_per_toffoli_assumption": 1.5e-05,
+      "setup_scope": "Toffoli-equivalent arithmetic device-work seconds; reservation and partner-memory occupancy require a schedule",
+      "width_scope": "Published point-addition width; distributed/window allocation unverified",
+      "window_bits": 16,
+      "wpa_toffoli_equivalent": 20328432.248569094
+    },
+    {
+      "arithmetic": "luo_v3",
+      "arithmetic_coverage": 1.0,
+      "arithmetic_ratio": 0.28454619787408014,
+      "combined_protocol_logical_qubits": null,
+      "distribution_with_this_arithmetic_validated_in_cited_paper": false,
+      "exclusions": [
+        "initial group-superposition preparation and quantum-link establishment",
+        "initial lookup-only window in independent priming",
+        "quantum-link use and memory hold time on non-arithmetic partner machines",
+        "maintenance of primed states during idle time",
+        "classical preprocessing, decoding and communication",
+        "logical failures, repeated attempts, factory and routing shortfalls"
+      ],
+      "fleets": {
+        "classical_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 189586.8177910057,
+            "10": 28995.630956271463,
+            "100": 12936.512272798038,
+            "1000": 11330.600404450695
+          },
+          "counted_first_target_arithmetic_device_seconds": 189586.8177910057,
+          "counted_setup_arithmetic_device_seconds": 178434.65203859363,
+          "machines": 37,
+          "online_active_qpu_seconds": 11152.165752412102,
+          "published_cloning_bare_pas": 0,
+          "published_pre_key_wpas": 592
+        },
+        "quantum_network": {
+          "amortized_arithmetic_device_seconds_per_attempt": {
+            "1": 12342.420677023712,
+            "10": 4760.737724546198,
+            "100": 4002.5694292984463,
+            "1000": 3926.752599773671
+          },
+          "counted_first_target_arithmetic_device_seconds": 12342.420677023712,
+          "counted_setup_arithmetic_device_seconds": 8424.09216941946,
+          "machines": 13,
+          "online_active_qpu_seconds": 3918.3285076042516,
+          "published_cloning_bare_pas": 11,
+          "published_pre_key_wpas": 17
+        }
+      },
+      "hybrid_transfer_validated": false,
+      "input_precision": "Rounded published gate counts; decimal expansions support replay only",
+      "lookup_ratio": 0.28454619787408014,
+      "lookup_toffoli_equivalent": 93240.09811937857,
+      "online_quantum_wall_seconds": 301.40988520032704,
+      "padding_convention": "Cloned priming charges its 13-bit padding window as a full WPA, following the source",
+      "point_addition_toffoli_equivalent": 20000752.248569094,
+      "reported_logical_qubits": 835,
+      "scenario": "toy_ratio_on_all_wpa_cost",
+      "scope": "Conditional active logical-device time; no present provider billing conversion",
+      "seconds_per_toffoli_assumption": 1.5e-05,
+      "setup_scope": "Toffoli-equivalent arithmetic device-work seconds; reservation and partner-memory occupancy require a schedule",
+      "width_scope": "Published point-addition width; distributed/window allocation unverified",
+      "window_bits": 16,
+      "wpa_toffoli_equivalent": 20093992.34668847
+    }
+  ],
+  "source_version_audit": {
+    "combined_luo_google_peak": null,
+    "luo_full_leading_coefficient": 1056,
+    "luo_used_version": "2607.13816v3, 5 September 2026",
+    "luo_width_at_256": 835,
+    "previous_919_coefficient_version": "2607.13816v1, 15 July 2026"
+  },
+  "study": "HYBRID-SCALING-01 conditional resource accounting"
+}

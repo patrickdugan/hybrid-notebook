@@ -1,0 +1,12 @@
+native source compile + exact basis replay n=2: PASS
+native source compile + exact basis replay n=3: PASS
+native source compile + exact basis replay n=4: PASS
+native source compile + exact basis replay n=5: PASS
+native source compile + exact basis replay n=8: PASS
+native source compile + exact basis replay n=12: PASS
+native source compile + exact basis replay n=16: PASS
+native source compile + exact basis replay n=24: PASS
+native source compile + exact basis replay n=32: PASS
+native source compile + exact basis replay n=48: PASS
+native source compile + exact basis replay n=64: PASS
+{"mode": "verify", "native_basis_checks": 1354, "qpu_seconds": 0, "secp256k1_arithmetic_peak": 12290, "status": "PASS"}
