@@ -1,0 +1,33 @@
+{
+  "calls_by_kind_and_scratch": {
+    "add/9": 2560,
+    "mul_add/23": 160,
+    "scale_add/16": 512,
+    "scale_add/9": 128,
+    "xor_mul/23": 1056,
+    "xor_scale/0": 128,
+    "xor_scale/14": 256,
+    "xor_sub/14": 128
+  },
+  "cases_per_coordinate_set": 5440,
+  "checks": [
+    "exact RCB coordinates",
+    "affine group law",
+    "all arithmetic boundaries",
+    "preserved source/control",
+    "inverse to fresh zero",
+    "66 extra wires"
+  ],
+  "control_bits": [
+    0,
+    1
+  ],
+  "coordinates": [
+    "XYZ",
+    "YZ"
+  ],
+  "nonzero_gauges": 10,
+  "public_points": 16,
+  "source_points": 17,
+  "status": "PASS"
+}
