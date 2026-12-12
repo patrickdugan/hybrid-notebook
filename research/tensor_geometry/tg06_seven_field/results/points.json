@@ -1,0 +1,62 @@
+{
+  "calls_by_kind_and_scratch": {
+    "add/9": 3328,
+    "mul_add/23": 160,
+    "scale_add/16": 512,
+    "scale_add/9": 128,
+    "xor_mul/23": 1440,
+    "xor_scale/0": 128,
+    "xor_scale/14": 256,
+    "xor_sub/14": 128
+  },
+  "cases_per_coordinate_set": 5440,
+  "checks": [
+    "exact RCB coordinates",
+    "affine group law",
+    "all arithmetic boundaries",
+    "preserved source/control",
+    "inverse to fresh zero",
+    "62 extra wires",
+    "at most seven live temporary fields through inverse cleanup"
+  ],
+  "control_bits": [
+    0,
+    1
+  ],
+  "coordinates": [
+    "XYZ",
+    "YZ"
+  ],
+  "max_live_temporary_fields": 7,
+  "native_forward_inverse_point_calls": 64,
+  "nonzero_gauges": 10,
+  "public_points": 16,
+  "schedule": {
+    "actions": {
+      "allocate": 15,
+      "free": 15,
+      "update": 96
+    },
+    "arithmetic_scratch_peak": 23,
+    "extra_updates_against_original": {
+      "add": 12,
+      "xor_mul": 6
+    },
+    "field_update_counts": {
+      "add": 52,
+      "mul_add": 3,
+      "scale_add": 10,
+      "xor_mul": 23,
+      "xor_scale": 6,
+      "xor_sub": 2
+    },
+    "nonidentity_step_extra_bound": 62,
+    "nonidentity_step_extra_formula": "(3n-1)+7n+(5n+3)=15n+2",
+    "nonidentity_step_extra_from_action_lifetimes": 62,
+    "output_registers_borrowed": false,
+    "peak_temporary_fields": 7,
+    "temporary_fields_at_exit": 0
+  },
+  "source_points": 17,
+  "status": "PASS"
+}
