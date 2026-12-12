@@ -1,0 +1,6342 @@
+{
+  "checks": [
+    "preserved operands",
+    "canonical accumulator",
+    "all scratch zero",
+    "inverse in both orders",
+    "residue, quotient and clean reuse pool"
+  ],
+  "mac_cases_per_sign": 3241,
+  "rows": [
+    {
+      "domain": "exhaustive",
+      "mac": {
+        "c": null,
+        "cases": 27,
+        "compute_gates": 359,
+        "gates": {
+          "CCX": 556,
+          "CX": 260,
+          "X": 29
+        },
+        "product_bits": 4,
+        "scratch": 14
+      },
+      "p": 3,
+      "scale": [
+        {
+          "c": 0,
+          "cases": 9,
+          "compute_gates": 0,
+          "gates": {},
+          "product_bits": 0,
+          "scratch": 0
+        },
+        {
+          "c": 1,
+          "cases": 9,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 60,
+            "CX": 62,
+            "X": 5
+          },
+          "product_bits": 0,
+          "scratch": 7
+        },
+        {
+          "c": 2,
+          "cases": 9,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 60,
+            "CX": 62,
+            "X": 5
+          },
+          "product_bits": 0,
+          "scratch": 7
+        }
+      ],
+      "scope": "n=2 fallback",
+      "seed": null
+    },
+    {
+      "domain": "exhaustive",
+      "mac": {
+        "c": null,
+        "cases": 125,
+        "compute_gates": 740,
+        "gates": {
+          "CCX": 1112,
+          "CX": 474,
+          "X": 61
+        },
+        "product_bits": 6,
+        "scratch": 18
+      },
+      "p": 5,
+      "scale": [
+        {
+          "c": 0,
+          "cases": 25,
+          "compute_gates": 0,
+          "gates": {},
+          "product_bits": 0,
+          "scratch": 0
+        },
+        {
+          "c": 1,
+          "cases": 25,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 80,
+            "CX": 82,
+            "X": 5
+          },
+          "product_bits": 0,
+          "scratch": 8
+        },
+        {
+          "c": 2,
+          "cases": 25,
+          "compute_gates": 212,
+          "gates": {
+            "CCX": 320,
+            "CX": 246,
+            "X": 25
+          },
+          "product_bits": 4,
+          "scratch": 14
+        },
+        {
+          "c": 3,
+          "cases": 25,
+          "compute_gates": 236,
+          "gates": {
+            "CCX": 336,
+            "CX": 278,
+            "X": 25
+          },
+          "product_bits": 4,
+          "scratch": 14
+        },
+        {
+          "c": 4,
+          "cases": 25,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 80,
+            "CX": 82,
+            "X": 5
+          },
+          "product_bits": 0,
+          "scratch": 8
+        }
+      ],
+      "scope": "n>=3 theorem",
+      "seed": null
+    },
+    {
+      "domain": "exhaustive",
+      "mac": {
+        "c": null,
+        "cases": 343,
+        "compute_gates": 732,
+        "gates": {
+          "CCX": 1112,
+          "CX": 474,
+          "X": 47
+        },
+        "product_bits": 6,
+        "scratch": 18
+      },
+      "p": 7,
+      "scale": [
+        {
+          "c": 0,
+          "cases": 49,
+          "compute_gates": 0,
+          "gates": {},
+          "product_bits": 0,
+          "scratch": 0
+        },
+        {
+          "c": 1,
+          "cases": 49,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 80,
+            "CX": 82,
+            "X": 7
+          },
+          "product_bits": 0,
+          "scratch": 8
+        },
+        {
+          "c": 2,
+          "cases": 49,
+          "compute_gates": 208,
+          "gates": {
+            "CCX": 320,
+            "CX": 246,
+            "X": 19
+          },
+          "product_bits": 4,
+          "scratch": 14
+        },
+        {
+          "c": 3,
+          "cases": 49,
+          "compute_gates": 405,
+          "gates": {
+            "CCX": 540,
+            "CX": 408,
+            "X": 31
+          },
+          "product_bits": 5,
+          "scratch": 16
+        },
+        {
+          "c": 4,
+          "cases": 49,
+          "compute_gates": 375,
+          "gates": {
+            "CCX": 520,
+            "CX": 368,
+            "X": 31
+          },
+          "product_bits": 5,
+          "scratch": 16
+        },
+        {
+          "c": 5,
+          "cases": 49,
+          "compute_gates": 405,
+          "gates": {
+            "CCX": 540,
+            "CX": 408,
+            "X": 31
+          },
+          "product_bits": 5,
+          "scratch": 16
+        },
+        {
+          "c": 6,
+          "cases": 49,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 80,
+            "CX": 82,
+            "X": 7
+          },
+          "product_bits": 0,
+          "scratch": 8
+        }
+      ],
+      "scope": "n>=3 theorem",
+      "seed": null
+    },
+    {
+      "domain": "exhaustive",
+      "mac": {
+        "c": null,
+        "cases": 1331,
+        "compute_gates": 1245,
+        "gates": {
+          "CCX": 1860,
+          "CX": 752,
+          "X": 87
+        },
+        "product_bits": 8,
+        "scratch": 23
+      },
+      "p": 11,
+      "scale": [
+        {
+          "c": 0,
+          "cases": 121,
+          "compute_gates": 0,
+          "gates": {},
+          "product_bits": 0,
+          "scratch": 0
+        },
+        {
+          "c": 1,
+          "cases": 121,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 100,
+            "CX": 102,
+            "X": 7
+          },
+          "product_bits": 0,
+          "scratch": 9
+        },
+        {
+          "c": 2,
+          "cases": 121,
+          "compute_gates": 262,
+          "gates": {
+            "CCX": 400,
+            "CX": 306,
+            "X": 27
+          },
+          "product_bits": 5,
+          "scratch": 16
+        },
+        {
+          "c": 3,
+          "cases": 121,
+          "compute_gates": 292,
+          "gates": {
+            "CCX": 420,
+            "CX": 346,
+            "X": 27
+          },
+          "product_bits": 5,
+          "scratch": 16
+        },
+        {
+          "c": 4,
+          "cases": 121,
+          "compute_gates": 453,
+          "gates": {
+            "CCX": 628,
+            "CX": 444,
+            "X": 43
+          },
+          "product_bits": 6,
+          "scratch": 18
+        },
+        {
+          "c": 5,
+          "cases": 121,
+          "compute_gates": 489,
+          "gates": {
+            "CCX": 652,
+            "CX": 492,
+            "X": 43
+          },
+          "product_bits": 6,
+          "scratch": 18
+        },
+        {
+          "c": 6,
+          "cases": 121,
+          "compute_gates": 489,
+          "gates": {
+            "CCX": 652,
+            "CX": 492,
+            "X": 43
+          },
+          "product_bits": 6,
+          "scratch": 18
+        },
+        {
+          "c": 7,
+          "cases": 121,
+          "compute_gates": 774,
+          "gates": {
+            "CCX": 968,
+            "CX": 726,
+            "X": 63
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 8,
+          "cases": 121,
+          "compute_gates": 690,
+          "gates": {
+            "CCX": 912,
+            "CX": 614,
+            "X": 63
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 9,
+          "cases": 121,
+          "compute_gates": 732,
+          "gates": {
+            "CCX": 940,
+            "CX": 670,
+            "X": 63
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 10,
+          "cases": 121,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 100,
+            "CX": 102,
+            "X": 7
+          },
+          "product_bits": 0,
+          "scratch": 9
+        }
+      ],
+      "scope": "n>=3 theorem",
+      "seed": null
+    },
+    {
+      "domain": "boundary + seeded",
+      "mac": {
+        "c": null,
+        "cases": 283,
+        "compute_gates": 1892,
+        "gates": {
+          "CCX": 2800,
+          "CX": 1094,
+          "X": 139
+        },
+        "product_bits": 10,
+        "scratch": 28
+      },
+      "p": 19,
+      "scale": [
+        {
+          "c": 0,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {},
+          "product_bits": 0,
+          "scratch": 0
+        },
+        {
+          "c": 1,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 120,
+            "CX": 122,
+            "X": 7
+          },
+          "product_bits": 0,
+          "scratch": 10
+        },
+        {
+          "c": 2,
+          "cases": 265,
+          "compute_gates": 316,
+          "gates": {
+            "CCX": 480,
+            "CX": 366,
+            "X": 35
+          },
+          "product_bits": 6,
+          "scratch": 18
+        },
+        {
+          "c": 3,
+          "cases": 265,
+          "compute_gates": 352,
+          "gates": {
+            "CCX": 504,
+            "CX": 414,
+            "X": 35
+          },
+          "product_bits": 6,
+          "scratch": 18
+        },
+        {
+          "c": 4,
+          "cases": 265,
+          "compute_gates": 531,
+          "gates": {
+            "CCX": 736,
+            "CX": 520,
+            "X": 55
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 5,
+          "cases": 265,
+          "compute_gates": 573,
+          "gates": {
+            "CCX": 764,
+            "CX": 576,
+            "X": 55
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 6,
+          "cases": 265,
+          "compute_gates": 573,
+          "gates": {
+            "CCX": 764,
+            "CX": 576,
+            "X": 55
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 7,
+          "cases": 265,
+          "compute_gates": 615,
+          "gates": {
+            "CCX": 792,
+            "CX": 632,
+            "X": 55
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 8,
+          "cases": 265,
+          "compute_gates": 792,
+          "gates": {
+            "CCX": 1048,
+            "CX": 706,
+            "X": 79
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 9,
+          "cases": 265,
+          "compute_gates": 840,
+          "gates": {
+            "CCX": 1080,
+            "CX": 770,
+            "X": 79
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 10,
+          "cases": 265,
+          "compute_gates": 840,
+          "gates": {
+            "CCX": 1080,
+            "CX": 770,
+            "X": 79
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 11,
+          "cases": 265,
+          "compute_gates": 888,
+          "gates": {
+            "CCX": 1112,
+            "CX": 834,
+            "X": 79
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 12,
+          "cases": 265,
+          "compute_gates": 840,
+          "gates": {
+            "CCX": 1080,
+            "CX": 770,
+            "X": 79
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 13,
+          "cases": 265,
+          "compute_gates": 888,
+          "gates": {
+            "CCX": 1112,
+            "CX": 834,
+            "X": 79
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 14,
+          "cases": 265,
+          "compute_gates": 888,
+          "gates": {
+            "CCX": 1112,
+            "CX": 834,
+            "X": 79
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 15,
+          "cases": 265,
+          "compute_gates": 1261,
+          "gates": {
+            "CCX": 1524,
+            "CX": 1140,
+            "X": 107
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 16,
+          "cases": 265,
+          "compute_gates": 1099,
+          "gates": {
+            "CCX": 1416,
+            "CX": 924,
+            "X": 107
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 17,
+          "cases": 265,
+          "compute_gates": 1153,
+          "gates": {
+            "CCX": 1452,
+            "CX": 996,
+            "X": 107
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 18,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 120,
+            "CX": 122,
+            "X": 7
+          },
+          "product_bits": 0,
+          "scratch": 10
+        }
+      ],
+      "scope": "n>=3 theorem",
+      "seed": 20261231
+    },
+    {
+      "domain": "boundary + seeded",
+      "mac": {
+        "c": null,
+        "cases": 283,
+        "compute_gates": 1868,
+        "gates": {
+          "CCX": 2800,
+          "CX": 1094,
+          "X": 95
+        },
+        "product_bits": 10,
+        "scratch": 28
+      },
+      "p": 31,
+      "scale": [
+        {
+          "c": 0,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {},
+          "product_bits": 0,
+          "scratch": 0
+        },
+        {
+          "c": 1,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 120,
+            "CX": 122,
+            "X": 11
+          },
+          "product_bits": 0,
+          "scratch": 10
+        },
+        {
+          "c": 2,
+          "cases": 265,
+          "compute_gates": 308,
+          "gates": {
+            "CCX": 480,
+            "CX": 366,
+            "X": 23
+          },
+          "product_bits": 6,
+          "scratch": 18
+        },
+        {
+          "c": 3,
+          "cases": 265,
+          "compute_gates": 561,
+          "gates": {
+            "CCX": 764,
+            "CX": 576,
+            "X": 35
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 4,
+          "cases": 265,
+          "compute_gates": 519,
+          "gates": {
+            "CCX": 736,
+            "CX": 520,
+            "X": 35
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 5,
+          "cases": 265,
+          "compute_gates": 824,
+          "gates": {
+            "CCX": 1080,
+            "CX": 770,
+            "X": 51
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 6,
+          "cases": 265,
+          "compute_gates": 824,
+          "gates": {
+            "CCX": 1080,
+            "CX": 770,
+            "X": 51
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 7,
+          "cases": 265,
+          "compute_gates": 872,
+          "gates": {
+            "CCX": 1112,
+            "CX": 834,
+            "X": 51
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 8,
+          "cases": 265,
+          "compute_gates": 776,
+          "gates": {
+            "CCX": 1048,
+            "CX": 706,
+            "X": 51
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 9,
+          "cases": 265,
+          "compute_gates": 1133,
+          "gates": {
+            "CCX": 1452,
+            "CX": 996,
+            "X": 71
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 10,
+          "cases": 265,
+          "compute_gates": 1133,
+          "gates": {
+            "CCX": 1452,
+            "CX": 996,
+            "X": 71
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 11,
+          "cases": 265,
+          "compute_gates": 1187,
+          "gates": {
+            "CCX": 1488,
+            "CX": 1068,
+            "X": 71
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 12,
+          "cases": 265,
+          "compute_gates": 1133,
+          "gates": {
+            "CCX": 1452,
+            "CX": 996,
+            "X": 71
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 13,
+          "cases": 265,
+          "compute_gates": 1187,
+          "gates": {
+            "CCX": 1488,
+            "CX": 1068,
+            "X": 71
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 14,
+          "cases": 265,
+          "compute_gates": 1187,
+          "gates": {
+            "CCX": 1488,
+            "CX": 1068,
+            "X": 71
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 15,
+          "cases": 265,
+          "compute_gates": 1241,
+          "gates": {
+            "CCX": 1524,
+            "CX": 1140,
+            "X": 71
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 16,
+          "cases": 265,
+          "compute_gates": 1079,
+          "gates": {
+            "CCX": 1416,
+            "CX": 924,
+            "X": 71
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 17,
+          "cases": 265,
+          "compute_gates": 1133,
+          "gates": {
+            "CCX": 1452,
+            "CX": 996,
+            "X": 71
+          },
+          "product_bits": 9,
+          "scratch": 25
+        },
+        {
+          "c": 18,
+          "cases": 265,
+          "compute_gates": 1488,
+          "gates": {
+            "CCX": 1880,
+            "CX": 1254,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 19,
+          "cases": 265,
+          "compute_gates": 1548,
+          "gates": {
+            "CCX": 1920,
+            "CX": 1334,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 20,
+          "cases": 265,
+          "compute_gates": 1488,
+          "gates": {
+            "CCX": 1880,
+            "CX": 1254,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 21,
+          "cases": 265,
+          "compute_gates": 1548,
+          "gates": {
+            "CCX": 1920,
+            "CX": 1334,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 22,
+          "cases": 265,
+          "compute_gates": 1548,
+          "gates": {
+            "CCX": 1920,
+            "CX": 1334,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 23,
+          "cases": 265,
+          "compute_gates": 1608,
+          "gates": {
+            "CCX": 1960,
+            "CX": 1414,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 24,
+          "cases": 265,
+          "compute_gates": 1488,
+          "gates": {
+            "CCX": 1880,
+            "CX": 1254,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 25,
+          "cases": 265,
+          "compute_gates": 1548,
+          "gates": {
+            "CCX": 1920,
+            "CX": 1334,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 26,
+          "cases": 265,
+          "compute_gates": 1548,
+          "gates": {
+            "CCX": 1920,
+            "CX": 1334,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 27,
+          "cases": 265,
+          "compute_gates": 1608,
+          "gates": {
+            "CCX": 1960,
+            "CX": 1414,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 28,
+          "cases": 265,
+          "compute_gates": 1548,
+          "gates": {
+            "CCX": 1920,
+            "CX": 1334,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 29,
+          "cases": 265,
+          "compute_gates": 1608,
+          "gates": {
+            "CCX": 1960,
+            "CX": 1414,
+            "X": 95
+          },
+          "product_bits": 10,
+          "scratch": 28
+        },
+        {
+          "c": 30,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 120,
+            "CX": 122,
+            "X": 11
+          },
+          "product_bits": 0,
+          "scratch": 10
+        }
+      ],
+      "scope": "n>=3 theorem",
+      "seed": 20261243
+    },
+    {
+      "domain": "boundary + seeded",
+      "mac": {
+        "c": null,
+        "cases": 283,
+        "compute_gates": 2645,
+        "gates": {
+          "CCX": 3932,
+          "CX": 1500,
+          "X": 151
+        },
+        "product_bits": 12,
+        "scratch": 33
+      },
+      "p": 61,
+      "scale": [
+        {
+          "c": 0,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {},
+          "product_bits": 0,
+          "scratch": 0
+        },
+        {
+          "c": 1,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 140,
+            "CX": 142,
+            "X": 11
+          },
+          "product_bits": 0,
+          "scratch": 11
+        },
+        {
+          "c": 2,
+          "cases": 265,
+          "compute_gates": 362,
+          "gates": {
+            "CCX": 560,
+            "CX": 426,
+            "X": 31
+          },
+          "product_bits": 7,
+          "scratch": 20
+        },
+        {
+          "c": 3,
+          "cases": 265,
+          "compute_gates": 645,
+          "gates": {
+            "CCX": 876,
+            "CX": 660,
+            "X": 47
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 4,
+          "cases": 265,
+          "compute_gates": 597,
+          "gates": {
+            "CCX": 844,
+            "CX": 596,
+            "X": 47
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 5,
+          "cases": 265,
+          "compute_gates": 932,
+          "gates": {
+            "CCX": 1220,
+            "CX": 870,
+            "X": 67
+          },
+          "product_bits": 9,
+          "scratch": 24
+        },
+        {
+          "c": 6,
+          "cases": 265,
+          "compute_gates": 932,
+          "gates": {
+            "CCX": 1220,
+            "CX": 870,
+            "X": 67
+          },
+          "product_bits": 9,
+          "scratch": 24
+        },
+        {
+          "c": 7,
+          "cases": 265,
+          "compute_gates": 986,
+          "gates": {
+            "CCX": 1256,
+            "CX": 942,
+            "X": 67
+          },
+          "product_bits": 9,
+          "scratch": 24
+        },
+        {
+          "c": 8,
+          "cases": 265,
+          "compute_gates": 878,
+          "gates": {
+            "CCX": 1184,
+            "CX": 798,
+            "X": 67
+          },
+          "product_bits": 9,
+          "scratch": 24
+        },
+        {
+          "c": 9,
+          "cases": 265,
+          "compute_gates": 1265,
+          "gates": {
+            "CCX": 1620,
+            "CX": 1112,
+            "X": 91
+          },
+          "product_bits": 10,
+          "scratch": 27
+        },
+        {
+          "c": 10,
+          "cases": 265,
+          "compute_gates": 1265,
+          "gates": {
+            "CCX": 1620,
+            "CX": 1112,
+            "X": 91
+          },
+          "product_bits": 10,
+          "scratch": 27
+        },
+        {
+          "c": 11,
+          "cases": 265,
+          "compute_gates": 1325,
+          "gates": {
+            "CCX": 1660,
+            "CX": 1192,
+            "X": 91
+          },
+          "product_bits": 10,
+          "scratch": 27
+        },
+        {
+          "c": 12,
+          "cases": 265,
+          "compute_gates": 1265,
+          "gates": {
+            "CCX": 1620,
+            "CX": 1112,
+            "X": 91
+          },
+          "product_bits": 10,
+          "scratch": 27
+        },
+        {
+          "c": 13,
+          "cases": 265,
+          "compute_gates": 1325,
+          "gates": {
+            "CCX": 1660,
+            "CX": 1192,
+            "X": 91
+          },
+          "product_bits": 10,
+          "scratch": 27
+        },
+        {
+          "c": 14,
+          "cases": 265,
+          "compute_gates": 1325,
+          "gates": {
+            "CCX": 1660,
+            "CX": 1192,
+            "X": 91
+          },
+          "product_bits": 10,
+          "scratch": 27
+        },
+        {
+          "c": 15,
+          "cases": 265,
+          "compute_gates": 1385,
+          "gates": {
+            "CCX": 1700,
+            "CX": 1272,
+            "X": 91
+          },
+          "product_bits": 10,
+          "scratch": 27
+        },
+        {
+          "c": 16,
+          "cases": 265,
+          "compute_gates": 1205,
+          "gates": {
+            "CCX": 1580,
+            "CX": 1032,
+            "X": 91
+          },
+          "product_bits": 10,
+          "scratch": 27
+        },
+        {
+          "c": 17,
+          "cases": 265,
+          "compute_gates": 1265,
+          "gates": {
+            "CCX": 1620,
+            "CX": 1112,
+            "X": 91
+          },
+          "product_bits": 10,
+          "scratch": 27
+        },
+        {
+          "c": 18,
+          "cases": 265,
+          "compute_gates": 1644,
+          "gates": {
+            "CCX": 2076,
+            "CX": 1386,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 19,
+          "cases": 265,
+          "compute_gates": 1710,
+          "gates": {
+            "CCX": 2120,
+            "CX": 1474,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 20,
+          "cases": 265,
+          "compute_gates": 1644,
+          "gates": {
+            "CCX": 2076,
+            "CX": 1386,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 21,
+          "cases": 265,
+          "compute_gates": 1710,
+          "gates": {
+            "CCX": 2120,
+            "CX": 1474,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 22,
+          "cases": 265,
+          "compute_gates": 1710,
+          "gates": {
+            "CCX": 2120,
+            "CX": 1474,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 23,
+          "cases": 265,
+          "compute_gates": 1776,
+          "gates": {
+            "CCX": 2164,
+            "CX": 1562,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 24,
+          "cases": 265,
+          "compute_gates": 1644,
+          "gates": {
+            "CCX": 2076,
+            "CX": 1386,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 25,
+          "cases": 265,
+          "compute_gates": 1710,
+          "gates": {
+            "CCX": 2120,
+            "CX": 1474,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 26,
+          "cases": 265,
+          "compute_gates": 1710,
+          "gates": {
+            "CCX": 2120,
+            "CX": 1474,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 27,
+          "cases": 265,
+          "compute_gates": 1776,
+          "gates": {
+            "CCX": 2164,
+            "CX": 1562,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 28,
+          "cases": 265,
+          "compute_gates": 1710,
+          "gates": {
+            "CCX": 2120,
+            "CX": 1474,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 29,
+          "cases": 265,
+          "compute_gates": 1776,
+          "gates": {
+            "CCX": 2164,
+            "CX": 1562,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 30,
+          "cases": 265,
+          "compute_gates": 1776,
+          "gates": {
+            "CCX": 2164,
+            "CX": 1562,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 31,
+          "cases": 265,
+          "compute_gates": 1842,
+          "gates": {
+            "CCX": 2208,
+            "CX": 1650,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 32,
+          "cases": 265,
+          "compute_gates": 1578,
+          "gates": {
+            "CCX": 2032,
+            "CX": 1298,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 33,
+          "cases": 265,
+          "compute_gates": 1644,
+          "gates": {
+            "CCX": 2076,
+            "CX": 1386,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 34,
+          "cases": 265,
+          "compute_gates": 1644,
+          "gates": {
+            "CCX": 2076,
+            "CX": 1386,
+            "X": 119
+          },
+          "product_bits": 11,
+          "scratch": 30
+        },
+        {
+          "c": 35,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 36,
+          "cases": 265,
+          "compute_gates": 2069,
+          "gates": {
+            "CCX": 2588,
+            "CX": 1692,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 37,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 38,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 39,
+          "cases": 265,
+          "compute_gates": 2213,
+          "gates": {
+            "CCX": 2684,
+            "CX": 1884,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 40,
+          "cases": 265,
+          "compute_gates": 2069,
+          "gates": {
+            "CCX": 2588,
+            "CX": 1692,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 41,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 42,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 43,
+          "cases": 265,
+          "compute_gates": 2213,
+          "gates": {
+            "CCX": 2684,
+            "CX": 1884,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 44,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 45,
+          "cases": 265,
+          "compute_gates": 2213,
+          "gates": {
+            "CCX": 2684,
+            "CX": 1884,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 46,
+          "cases": 265,
+          "compute_gates": 2213,
+          "gates": {
+            "CCX": 2684,
+            "CX": 1884,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 47,
+          "cases": 265,
+          "compute_gates": 2285,
+          "gates": {
+            "CCX": 2732,
+            "CX": 1980,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 48,
+          "cases": 265,
+          "compute_gates": 2069,
+          "gates": {
+            "CCX": 2588,
+            "CX": 1692,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 49,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 50,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 51,
+          "cases": 265,
+          "compute_gates": 2213,
+          "gates": {
+            "CCX": 2684,
+            "CX": 1884,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 52,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 53,
+          "cases": 265,
+          "compute_gates": 2213,
+          "gates": {
+            "CCX": 2684,
+            "CX": 1884,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 54,
+          "cases": 265,
+          "compute_gates": 2213,
+          "gates": {
+            "CCX": 2684,
+            "CX": 1884,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 55,
+          "cases": 265,
+          "compute_gates": 2285,
+          "gates": {
+            "CCX": 2732,
+            "CX": 1980,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 56,
+          "cases": 265,
+          "compute_gates": 2141,
+          "gates": {
+            "CCX": 2636,
+            "CX": 1788,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 57,
+          "cases": 265,
+          "compute_gates": 2213,
+          "gates": {
+            "CCX": 2684,
+            "CX": 1884,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 58,
+          "cases": 265,
+          "compute_gates": 2213,
+          "gates": {
+            "CCX": 2684,
+            "CX": 1884,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 59,
+          "cases": 265,
+          "compute_gates": 2285,
+          "gates": {
+            "CCX": 2732,
+            "CX": 1980,
+            "X": 151
+          },
+          "product_bits": 12,
+          "scratch": 33
+        },
+        {
+          "c": 60,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 140,
+            "CX": 142,
+            "X": 11
+          },
+          "product_bits": 0,
+          "scratch": 11
+        }
+      ],
+      "scope": "n>=3 theorem",
+      "seed": 20261273
+    },
+    {
+      "domain": "boundary + seeded",
+      "mac": {
+        "c": null,
+        "cases": 283,
+        "compute_gates": 3524,
+        "gates": {
+          "CCX": 5256,
+          "CX": 1970,
+          "X": 159
+        },
+        "product_bits": 14,
+        "scratch": 38
+      },
+      "p": 127,
+      "scale": [
+        {
+          "c": 0,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {},
+          "product_bits": 0,
+          "scratch": 0
+        },
+        {
+          "c": 1,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 160,
+            "CX": 162,
+            "X": 15
+          },
+          "product_bits": 0,
+          "scratch": 12
+        },
+        {
+          "c": 2,
+          "cases": 265,
+          "compute_gates": 408,
+          "gates": {
+            "CCX": 640,
+            "CX": 486,
+            "X": 27
+          },
+          "product_bits": 8,
+          "scratch": 22
+        },
+        {
+          "c": 3,
+          "cases": 265,
+          "compute_gates": 717,
+          "gates": {
+            "CCX": 988,
+            "CX": 744,
+            "X": 39
+          },
+          "product_bits": 9,
+          "scratch": 24
+        },
+        {
+          "c": 4,
+          "cases": 265,
+          "compute_gates": 663,
+          "gates": {
+            "CCX": 952,
+            "CX": 672,
+            "X": 39
+          },
+          "product_bits": 9,
+          "scratch": 24
+        },
+        {
+          "c": 5,
+          "cases": 265,
+          "compute_gates": 1024,
+          "gates": {
+            "CCX": 1360,
+            "CX": 970,
+            "X": 55
+          },
+          "product_bits": 10,
+          "scratch": 26
+        },
+        {
+          "c": 6,
+          "cases": 265,
+          "compute_gates": 1024,
+          "gates": {
+            "CCX": 1360,
+            "CX": 970,
+            "X": 55
+          },
+          "product_bits": 10,
+          "scratch": 26
+        },
+        {
+          "c": 7,
+          "cases": 265,
+          "compute_gates": 1084,
+          "gates": {
+            "CCX": 1400,
+            "CX": 1050,
+            "X": 55
+          },
+          "product_bits": 10,
+          "scratch": 26
+        },
+        {
+          "c": 8,
+          "cases": 265,
+          "compute_gates": 964,
+          "gates": {
+            "CCX": 1320,
+            "CX": 890,
+            "X": 55
+          },
+          "product_bits": 10,
+          "scratch": 26
+        },
+        {
+          "c": 9,
+          "cases": 265,
+          "compute_gates": 1377,
+          "gates": {
+            "CCX": 1788,
+            "CX": 1228,
+            "X": 75
+          },
+          "product_bits": 11,
+          "scratch": 29
+        },
+        {
+          "c": 10,
+          "cases": 265,
+          "compute_gates": 1377,
+          "gates": {
+            "CCX": 1788,
+            "CX": 1228,
+            "X": 75
+          },
+          "product_bits": 11,
+          "scratch": 29
+        },
+        {
+          "c": 11,
+          "cases": 265,
+          "compute_gates": 1443,
+          "gates": {
+            "CCX": 1832,
+            "CX": 1316,
+            "X": 75
+          },
+          "product_bits": 11,
+          "scratch": 29
+        },
+        {
+          "c": 12,
+          "cases": 265,
+          "compute_gates": 1377,
+          "gates": {
+            "CCX": 1788,
+            "CX": 1228,
+            "X": 75
+          },
+          "product_bits": 11,
+          "scratch": 29
+        },
+        {
+          "c": 13,
+          "cases": 265,
+          "compute_gates": 1443,
+          "gates": {
+            "CCX": 1832,
+            "CX": 1316,
+            "X": 75
+          },
+          "product_bits": 11,
+          "scratch": 29
+        },
+        {
+          "c": 14,
+          "cases": 265,
+          "compute_gates": 1443,
+          "gates": {
+            "CCX": 1832,
+            "CX": 1316,
+            "X": 75
+          },
+          "product_bits": 11,
+          "scratch": 29
+        },
+        {
+          "c": 15,
+          "cases": 265,
+          "compute_gates": 1509,
+          "gates": {
+            "CCX": 1876,
+            "CX": 1404,
+            "X": 75
+          },
+          "product_bits": 11,
+          "scratch": 29
+        },
+        {
+          "c": 16,
+          "cases": 265,
+          "compute_gates": 1311,
+          "gates": {
+            "CCX": 1744,
+            "CX": 1140,
+            "X": 75
+          },
+          "product_bits": 11,
+          "scratch": 29
+        },
+        {
+          "c": 17,
+          "cases": 265,
+          "compute_gates": 1776,
+          "gates": {
+            "CCX": 2272,
+            "CX": 1518,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 18,
+          "cases": 265,
+          "compute_gates": 1776,
+          "gates": {
+            "CCX": 2272,
+            "CX": 1518,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 19,
+          "cases": 265,
+          "compute_gates": 1848,
+          "gates": {
+            "CCX": 2320,
+            "CX": 1614,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 20,
+          "cases": 265,
+          "compute_gates": 1776,
+          "gates": {
+            "CCX": 2272,
+            "CX": 1518,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 21,
+          "cases": 265,
+          "compute_gates": 1848,
+          "gates": {
+            "CCX": 2320,
+            "CX": 1614,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 22,
+          "cases": 265,
+          "compute_gates": 1848,
+          "gates": {
+            "CCX": 2320,
+            "CX": 1614,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 23,
+          "cases": 265,
+          "compute_gates": 1920,
+          "gates": {
+            "CCX": 2368,
+            "CX": 1710,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 24,
+          "cases": 265,
+          "compute_gates": 1776,
+          "gates": {
+            "CCX": 2272,
+            "CX": 1518,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 25,
+          "cases": 265,
+          "compute_gates": 1848,
+          "gates": {
+            "CCX": 2320,
+            "CX": 1614,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 26,
+          "cases": 265,
+          "compute_gates": 1848,
+          "gates": {
+            "CCX": 2320,
+            "CX": 1614,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 27,
+          "cases": 265,
+          "compute_gates": 1920,
+          "gates": {
+            "CCX": 2368,
+            "CX": 1710,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 28,
+          "cases": 265,
+          "compute_gates": 1848,
+          "gates": {
+            "CCX": 2320,
+            "CX": 1614,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 29,
+          "cases": 265,
+          "compute_gates": 1920,
+          "gates": {
+            "CCX": 2368,
+            "CX": 1710,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 30,
+          "cases": 265,
+          "compute_gates": 1920,
+          "gates": {
+            "CCX": 2368,
+            "CX": 1710,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 31,
+          "cases": 265,
+          "compute_gates": 1992,
+          "gates": {
+            "CCX": 2416,
+            "CX": 1806,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 32,
+          "cases": 265,
+          "compute_gates": 1704,
+          "gates": {
+            "CCX": 2224,
+            "CX": 1422,
+            "X": 99
+          },
+          "product_bits": 12,
+          "scratch": 32
+        },
+        {
+          "c": 33,
+          "cases": 265,
+          "compute_gates": 2221,
+          "gates": {
+            "CCX": 2812,
+            "CX": 1840,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 34,
+          "cases": 265,
+          "compute_gates": 2221,
+          "gates": {
+            "CCX": 2812,
+            "CX": 1840,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 35,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 36,
+          "cases": 265,
+          "compute_gates": 2221,
+          "gates": {
+            "CCX": 2812,
+            "CX": 1840,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 37,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 38,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 39,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 40,
+          "cases": 265,
+          "compute_gates": 2221,
+          "gates": {
+            "CCX": 2812,
+            "CX": 1840,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 41,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 42,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 43,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 44,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 45,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 46,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 47,
+          "cases": 265,
+          "compute_gates": 2455,
+          "gates": {
+            "CCX": 2968,
+            "CX": 2152,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 48,
+          "cases": 265,
+          "compute_gates": 2221,
+          "gates": {
+            "CCX": 2812,
+            "CX": 1840,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 49,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 50,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 51,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 52,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 53,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 54,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 55,
+          "cases": 265,
+          "compute_gates": 2455,
+          "gates": {
+            "CCX": 2968,
+            "CX": 2152,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 56,
+          "cases": 265,
+          "compute_gates": 2299,
+          "gates": {
+            "CCX": 2864,
+            "CX": 1944,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 57,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 58,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 59,
+          "cases": 265,
+          "compute_gates": 2455,
+          "gates": {
+            "CCX": 2968,
+            "CX": 2152,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 60,
+          "cases": 265,
+          "compute_gates": 2377,
+          "gates": {
+            "CCX": 2916,
+            "CX": 2048,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 61,
+          "cases": 265,
+          "compute_gates": 2455,
+          "gates": {
+            "CCX": 2968,
+            "CX": 2152,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 62,
+          "cases": 265,
+          "compute_gates": 2455,
+          "gates": {
+            "CCX": 2968,
+            "CX": 2152,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 63,
+          "cases": 265,
+          "compute_gates": 2533,
+          "gates": {
+            "CCX": 3020,
+            "CX": 2256,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 64,
+          "cases": 265,
+          "compute_gates": 2143,
+          "gates": {
+            "CCX": 2760,
+            "CX": 1736,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 65,
+          "cases": 265,
+          "compute_gates": 2221,
+          "gates": {
+            "CCX": 2812,
+            "CX": 1840,
+            "X": 127
+          },
+          "product_bits": 13,
+          "scratch": 35
+        },
+        {
+          "c": 66,
+          "cases": 265,
+          "compute_gates": 2712,
+          "gates": {
+            "CCX": 3408,
+            "CX": 2194,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 67,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 68,
+          "cases": 265,
+          "compute_gates": 2712,
+          "gates": {
+            "CCX": 3408,
+            "CX": 2194,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 69,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 70,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 71,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 72,
+          "cases": 265,
+          "compute_gates": 2712,
+          "gates": {
+            "CCX": 3408,
+            "CX": 2194,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 73,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 74,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 75,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 76,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 77,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 78,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 79,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 80,
+          "cases": 265,
+          "compute_gates": 2712,
+          "gates": {
+            "CCX": 3408,
+            "CX": 2194,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 81,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 82,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 83,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 84,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 85,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 86,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 87,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 88,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 89,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 90,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 91,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 92,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 93,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 94,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 95,
+          "cases": 265,
+          "compute_gates": 3048,
+          "gates": {
+            "CCX": 3632,
+            "CX": 2642,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 96,
+          "cases": 265,
+          "compute_gates": 2712,
+          "gates": {
+            "CCX": 3408,
+            "CX": 2194,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 97,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 98,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 99,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 100,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 101,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 102,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 103,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 104,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 105,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 106,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 107,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 108,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 109,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 110,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 111,
+          "cases": 265,
+          "compute_gates": 3048,
+          "gates": {
+            "CCX": 3632,
+            "CX": 2642,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 112,
+          "cases": 265,
+          "compute_gates": 2796,
+          "gates": {
+            "CCX": 3464,
+            "CX": 2306,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 113,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 114,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 115,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 116,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 117,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 118,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 119,
+          "cases": 265,
+          "compute_gates": 3048,
+          "gates": {
+            "CCX": 3632,
+            "CX": 2642,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 120,
+          "cases": 265,
+          "compute_gates": 2880,
+          "gates": {
+            "CCX": 3520,
+            "CX": 2418,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 121,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 122,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 123,
+          "cases": 265,
+          "compute_gates": 3048,
+          "gates": {
+            "CCX": 3632,
+            "CX": 2642,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 124,
+          "cases": 265,
+          "compute_gates": 2964,
+          "gates": {
+            "CCX": 3576,
+            "CX": 2530,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 125,
+          "cases": 265,
+          "compute_gates": 3048,
+          "gates": {
+            "CCX": 3632,
+            "CX": 2642,
+            "X": 159
+          },
+          "product_bits": 14,
+          "scratch": 38
+        },
+        {
+          "c": 126,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 160,
+            "CX": 162,
+            "X": 15
+          },
+          "product_bits": 0,
+          "scratch": 12
+        }
+      ],
+      "scope": "n>=3 theorem",
+      "seed": 20261339
+    },
+    {
+      "domain": "boundary + seeded",
+      "mac": {
+        "c": null,
+        "cases": 283,
+        "compute_gates": 4565,
+        "gates": {
+          "CCX": 6772,
+          "CX": 2504,
+          "X": 231
+        },
+        "product_bits": 16,
+        "scratch": 43
+      },
+      "p": 251,
+      "scale": [
+        {
+          "c": 0,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {},
+          "product_bits": 0,
+          "scratch": 0
+        },
+        {
+          "c": 1,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 180,
+            "CX": 182,
+            "X": 15
+          },
+          "product_bits": 0,
+          "scratch": 13
+        },
+        {
+          "c": 2,
+          "cases": 265,
+          "compute_gates": 462,
+          "gates": {
+            "CCX": 720,
+            "CX": 546,
+            "X": 35
+          },
+          "product_bits": 9,
+          "scratch": 24
+        },
+        {
+          "c": 3,
+          "cases": 265,
+          "compute_gates": 801,
+          "gates": {
+            "CCX": 1100,
+            "CX": 828,
+            "X": 51
+          },
+          "product_bits": 10,
+          "scratch": 26
+        },
+        {
+          "c": 4,
+          "cases": 265,
+          "compute_gates": 741,
+          "gates": {
+            "CCX": 1060,
+            "CX": 748,
+            "X": 51
+          },
+          "product_bits": 10,
+          "scratch": 26
+        },
+        {
+          "c": 5,
+          "cases": 265,
+          "compute_gates": 1132,
+          "gates": {
+            "CCX": 1500,
+            "CX": 1070,
+            "X": 71
+          },
+          "product_bits": 11,
+          "scratch": 28
+        },
+        {
+          "c": 6,
+          "cases": 265,
+          "compute_gates": 1132,
+          "gates": {
+            "CCX": 1500,
+            "CX": 1070,
+            "X": 71
+          },
+          "product_bits": 11,
+          "scratch": 28
+        },
+        {
+          "c": 7,
+          "cases": 265,
+          "compute_gates": 1198,
+          "gates": {
+            "CCX": 1544,
+            "CX": 1158,
+            "X": 71
+          },
+          "product_bits": 11,
+          "scratch": 28
+        },
+        {
+          "c": 8,
+          "cases": 265,
+          "compute_gates": 1066,
+          "gates": {
+            "CCX": 1456,
+            "CX": 982,
+            "X": 71
+          },
+          "product_bits": 11,
+          "scratch": 28
+        },
+        {
+          "c": 9,
+          "cases": 265,
+          "compute_gates": 1509,
+          "gates": {
+            "CCX": 1956,
+            "CX": 1344,
+            "X": 95
+          },
+          "product_bits": 12,
+          "scratch": 31
+        },
+        {
+          "c": 10,
+          "cases": 265,
+          "compute_gates": 1509,
+          "gates": {
+            "CCX": 1956,
+            "CX": 1344,
+            "X": 95
+          },
+          "product_bits": 12,
+          "scratch": 31
+        },
+        {
+          "c": 11,
+          "cases": 265,
+          "compute_gates": 1581,
+          "gates": {
+            "CCX": 2004,
+            "CX": 1440,
+            "X": 95
+          },
+          "product_bits": 12,
+          "scratch": 31
+        },
+        {
+          "c": 12,
+          "cases": 265,
+          "compute_gates": 1509,
+          "gates": {
+            "CCX": 1956,
+            "CX": 1344,
+            "X": 95
+          },
+          "product_bits": 12,
+          "scratch": 31
+        },
+        {
+          "c": 13,
+          "cases": 265,
+          "compute_gates": 1581,
+          "gates": {
+            "CCX": 2004,
+            "CX": 1440,
+            "X": 95
+          },
+          "product_bits": 12,
+          "scratch": 31
+        },
+        {
+          "c": 14,
+          "cases": 265,
+          "compute_gates": 1581,
+          "gates": {
+            "CCX": 2004,
+            "CX": 1440,
+            "X": 95
+          },
+          "product_bits": 12,
+          "scratch": 31
+        },
+        {
+          "c": 15,
+          "cases": 265,
+          "compute_gates": 1653,
+          "gates": {
+            "CCX": 2052,
+            "CX": 1536,
+            "X": 95
+          },
+          "product_bits": 12,
+          "scratch": 31
+        },
+        {
+          "c": 16,
+          "cases": 265,
+          "compute_gates": 1437,
+          "gates": {
+            "CCX": 1908,
+            "CX": 1248,
+            "X": 95
+          },
+          "product_bits": 12,
+          "scratch": 31
+        },
+        {
+          "c": 17,
+          "cases": 265,
+          "compute_gates": 1932,
+          "gates": {
+            "CCX": 2468,
+            "CX": 1650,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 18,
+          "cases": 265,
+          "compute_gates": 1932,
+          "gates": {
+            "CCX": 2468,
+            "CX": 1650,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 19,
+          "cases": 265,
+          "compute_gates": 2010,
+          "gates": {
+            "CCX": 2520,
+            "CX": 1754,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 20,
+          "cases": 265,
+          "compute_gates": 1932,
+          "gates": {
+            "CCX": 2468,
+            "CX": 1650,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 21,
+          "cases": 265,
+          "compute_gates": 2010,
+          "gates": {
+            "CCX": 2520,
+            "CX": 1754,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 22,
+          "cases": 265,
+          "compute_gates": 2010,
+          "gates": {
+            "CCX": 2520,
+            "CX": 1754,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 23,
+          "cases": 265,
+          "compute_gates": 2088,
+          "gates": {
+            "CCX": 2572,
+            "CX": 1858,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 24,
+          "cases": 265,
+          "compute_gates": 1932,
+          "gates": {
+            "CCX": 2468,
+            "CX": 1650,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 25,
+          "cases": 265,
+          "compute_gates": 2010,
+          "gates": {
+            "CCX": 2520,
+            "CX": 1754,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 26,
+          "cases": 265,
+          "compute_gates": 2010,
+          "gates": {
+            "CCX": 2520,
+            "CX": 1754,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 27,
+          "cases": 265,
+          "compute_gates": 2088,
+          "gates": {
+            "CCX": 2572,
+            "CX": 1858,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 28,
+          "cases": 265,
+          "compute_gates": 2010,
+          "gates": {
+            "CCX": 2520,
+            "CX": 1754,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 29,
+          "cases": 265,
+          "compute_gates": 2088,
+          "gates": {
+            "CCX": 2572,
+            "CX": 1858,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 30,
+          "cases": 265,
+          "compute_gates": 2088,
+          "gates": {
+            "CCX": 2572,
+            "CX": 1858,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 31,
+          "cases": 265,
+          "compute_gates": 2166,
+          "gates": {
+            "CCX": 2624,
+            "CX": 1962,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 32,
+          "cases": 265,
+          "compute_gates": 1854,
+          "gates": {
+            "CCX": 2416,
+            "CX": 1546,
+            "X": 123
+          },
+          "product_bits": 13,
+          "scratch": 34
+        },
+        {
+          "c": 33,
+          "cases": 265,
+          "compute_gates": 2401,
+          "gates": {
+            "CCX": 3036,
+            "CX": 1988,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 34,
+          "cases": 265,
+          "compute_gates": 2401,
+          "gates": {
+            "CCX": 3036,
+            "CX": 1988,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 35,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 36,
+          "cases": 265,
+          "compute_gates": 2401,
+          "gates": {
+            "CCX": 3036,
+            "CX": 1988,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 37,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 38,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 39,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 40,
+          "cases": 265,
+          "compute_gates": 2401,
+          "gates": {
+            "CCX": 3036,
+            "CX": 1988,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 41,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 42,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 43,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 44,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 45,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 46,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 47,
+          "cases": 265,
+          "compute_gates": 2653,
+          "gates": {
+            "CCX": 3204,
+            "CX": 2324,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 48,
+          "cases": 265,
+          "compute_gates": 2401,
+          "gates": {
+            "CCX": 3036,
+            "CX": 1988,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 49,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 50,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 51,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 52,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 53,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 54,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 55,
+          "cases": 265,
+          "compute_gates": 2653,
+          "gates": {
+            "CCX": 3204,
+            "CX": 2324,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 56,
+          "cases": 265,
+          "compute_gates": 2485,
+          "gates": {
+            "CCX": 3092,
+            "CX": 2100,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 57,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 58,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 59,
+          "cases": 265,
+          "compute_gates": 2653,
+          "gates": {
+            "CCX": 3204,
+            "CX": 2324,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 60,
+          "cases": 265,
+          "compute_gates": 2569,
+          "gates": {
+            "CCX": 3148,
+            "CX": 2212,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 61,
+          "cases": 265,
+          "compute_gates": 2653,
+          "gates": {
+            "CCX": 3204,
+            "CX": 2324,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 62,
+          "cases": 265,
+          "compute_gates": 2653,
+          "gates": {
+            "CCX": 3204,
+            "CX": 2324,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 63,
+          "cases": 265,
+          "compute_gates": 2737,
+          "gates": {
+            "CCX": 3260,
+            "CX": 2436,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 64,
+          "cases": 265,
+          "compute_gates": 2317,
+          "gates": {
+            "CCX": 2980,
+            "CX": 1876,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 65,
+          "cases": 265,
+          "compute_gates": 2401,
+          "gates": {
+            "CCX": 3036,
+            "CX": 1988,
+            "X": 155
+          },
+          "product_bits": 14,
+          "scratch": 37
+        },
+        {
+          "c": 66,
+          "cases": 265,
+          "compute_gates": 2916,
+          "gates": {
+            "CCX": 3660,
+            "CX": 2358,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 67,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 68,
+          "cases": 265,
+          "compute_gates": 2916,
+          "gates": {
+            "CCX": 3660,
+            "CX": 2358,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 69,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 70,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 71,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 72,
+          "cases": 265,
+          "compute_gates": 2916,
+          "gates": {
+            "CCX": 3660,
+            "CX": 2358,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 73,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 74,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 75,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 76,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 77,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 78,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 79,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 80,
+          "cases": 265,
+          "compute_gates": 2916,
+          "gates": {
+            "CCX": 3660,
+            "CX": 2358,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 81,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 82,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 83,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 84,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 85,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 86,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 87,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 88,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 89,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 90,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 91,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 92,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 93,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 94,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 95,
+          "cases": 265,
+          "compute_gates": 3276,
+          "gates": {
+            "CCX": 3900,
+            "CX": 2838,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 96,
+          "cases": 265,
+          "compute_gates": 2916,
+          "gates": {
+            "CCX": 3660,
+            "CX": 2358,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 97,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 98,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 99,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 100,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 101,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 102,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 103,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 104,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 105,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 106,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 107,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 108,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 109,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 110,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 111,
+          "cases": 265,
+          "compute_gates": 3276,
+          "gates": {
+            "CCX": 3900,
+            "CX": 2838,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 112,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 113,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 114,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 115,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 116,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 117,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 118,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 119,
+          "cases": 265,
+          "compute_gates": 3276,
+          "gates": {
+            "CCX": 3900,
+            "CX": 2838,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 120,
+          "cases": 265,
+          "compute_gates": 3096,
+          "gates": {
+            "CCX": 3780,
+            "CX": 2598,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 121,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 122,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 123,
+          "cases": 265,
+          "compute_gates": 3276,
+          "gates": {
+            "CCX": 3900,
+            "CX": 2838,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 124,
+          "cases": 265,
+          "compute_gates": 3186,
+          "gates": {
+            "CCX": 3840,
+            "CX": 2718,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 125,
+          "cases": 265,
+          "compute_gates": 3276,
+          "gates": {
+            "CCX": 3900,
+            "CX": 2838,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 126,
+          "cases": 265,
+          "compute_gates": 3276,
+          "gates": {
+            "CCX": 3900,
+            "CX": 2838,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 127,
+          "cases": 265,
+          "compute_gates": 3366,
+          "gates": {
+            "CCX": 3960,
+            "CX": 2958,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 128,
+          "cases": 265,
+          "compute_gates": 2826,
+          "gates": {
+            "CCX": 3600,
+            "CX": 2238,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 129,
+          "cases": 265,
+          "compute_gates": 2916,
+          "gates": {
+            "CCX": 3660,
+            "CX": 2358,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 130,
+          "cases": 265,
+          "compute_gates": 2916,
+          "gates": {
+            "CCX": 3660,
+            "CX": 2358,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 131,
+          "cases": 265,
+          "compute_gates": 3006,
+          "gates": {
+            "CCX": 3720,
+            "CX": 2478,
+            "X": 191
+          },
+          "product_bits": 15,
+          "scratch": 40
+        },
+        {
+          "c": 132,
+          "cases": 265,
+          "compute_gates": 3477,
+          "gates": {
+            "CCX": 4340,
+            "CX": 2760,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 133,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 134,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 135,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 136,
+          "cases": 265,
+          "compute_gates": 3477,
+          "gates": {
+            "CCX": 4340,
+            "CX": 2760,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 137,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 138,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 139,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 140,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 141,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 142,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 143,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 144,
+          "cases": 265,
+          "compute_gates": 3477,
+          "gates": {
+            "CCX": 4340,
+            "CX": 2760,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 145,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 146,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 147,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 148,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 149,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 150,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 151,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 152,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 153,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 154,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 155,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 156,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 157,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 158,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 159,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 160,
+          "cases": 265,
+          "compute_gates": 3477,
+          "gates": {
+            "CCX": 4340,
+            "CX": 2760,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 161,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 162,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 163,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 164,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 165,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 166,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 167,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 168,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 169,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 170,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 171,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 172,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 173,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 174,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 175,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 176,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 177,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 178,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 179,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 180,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 181,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 182,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 183,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 184,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 185,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 186,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 187,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 188,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 189,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 190,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 191,
+          "cases": 265,
+          "compute_gates": 3957,
+          "gates": {
+            "CCX": 4660,
+            "CX": 3400,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 192,
+          "cases": 265,
+          "compute_gates": 3477,
+          "gates": {
+            "CCX": 4340,
+            "CX": 2760,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 193,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 194,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 195,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 196,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 197,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 198,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 199,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 200,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 201,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 202,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 203,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 204,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 205,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 206,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 207,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 208,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 209,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 210,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 211,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 212,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 213,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 214,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 215,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 216,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 217,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 218,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 219,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 220,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 221,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 222,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 223,
+          "cases": 265,
+          "compute_gates": 3957,
+          "gates": {
+            "CCX": 4660,
+            "CX": 3400,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 224,
+          "cases": 265,
+          "compute_gates": 3573,
+          "gates": {
+            "CCX": 4404,
+            "CX": 2888,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 225,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 226,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 227,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 228,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 229,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 230,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 231,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 232,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 233,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 234,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 235,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 236,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 237,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 238,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 239,
+          "cases": 265,
+          "compute_gates": 3957,
+          "gates": {
+            "CCX": 4660,
+            "CX": 3400,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 240,
+          "cases": 265,
+          "compute_gates": 3669,
+          "gates": {
+            "CCX": 4468,
+            "CX": 3016,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 241,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 242,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 243,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 244,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 245,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 246,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 247,
+          "cases": 265,
+          "compute_gates": 3957,
+          "gates": {
+            "CCX": 4660,
+            "CX": 3400,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 248,
+          "cases": 265,
+          "compute_gates": 3765,
+          "gates": {
+            "CCX": 4532,
+            "CX": 3144,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 249,
+          "cases": 265,
+          "compute_gates": 3861,
+          "gates": {
+            "CCX": 4596,
+            "CX": 3272,
+            "X": 231
+          },
+          "product_bits": 16,
+          "scratch": 43
+        },
+        {
+          "c": 250,
+          "cases": 265,
+          "compute_gates": 0,
+          "gates": {
+            "CCX": 180,
+            "CX": 182,
+            "X": 15
+          },
+          "product_bits": 0,
+          "scratch": 13
+        }
+      ],
+      "scope": "n>=3 theorem",
+      "seed": 20261463
+    }
+  ],
+  "scale_cases_per_sign": 131411,
+  "signs": [
+    1,
+    -1
+  ],
+  "status": "PASS"
+}
