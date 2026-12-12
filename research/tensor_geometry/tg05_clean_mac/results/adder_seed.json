@@ -1,0 +1,254 @@
+{
+  "adder": {
+    "flag_identity": "S=a+t, R=S-p*[S>=p], 0<=a,t<p implies [S>=p]=[R<a]",
+    "gate_set": [
+      "X",
+      "CX",
+      "CCX"
+    ],
+    "inverse": "Reverse the complete X/CX/CCX sequence",
+    "native_basis_cases": 2294,
+    "qubit_layout": {
+      "carry": 1,
+      "controlled_gate_scratch": 1,
+      "public_modulus_bits": "n",
+      "reduction_flag": 1,
+      "shared_zero_top_padding": 1,
+      "target_high_bit": 1
+    },
+    "rows": [
+      {
+        "cases": 9,
+        "domain": "all canonical pairs",
+        "gate_count": 127,
+        "gates": {
+          "CCX": 60,
+          "CX": 62,
+          "X": 5
+        },
+        "inputs_preserved": true,
+        "inverse_verified": true,
+        "n": 2,
+        "p": 3,
+        "rng_seed": null,
+        "scratch_qubits": 7,
+        "scratch_zero": true,
+        "total_qubits": 11
+      },
+      {
+        "cases": 25,
+        "domain": "all canonical pairs",
+        "gate_count": 167,
+        "gates": {
+          "CCX": 80,
+          "CX": 82,
+          "X": 5
+        },
+        "inputs_preserved": true,
+        "inverse_verified": true,
+        "n": 3,
+        "p": 5,
+        "rng_seed": null,
+        "scratch_qubits": 8,
+        "scratch_zero": true,
+        "total_qubits": 14
+      },
+      {
+        "cases": 49,
+        "domain": "all canonical pairs",
+        "gate_count": 169,
+        "gates": {
+          "CCX": 80,
+          "CX": 82,
+          "X": 7
+        },
+        "inputs_preserved": true,
+        "inverse_verified": true,
+        "n": 3,
+        "p": 7,
+        "rng_seed": null,
+        "scratch_qubits": 8,
+        "scratch_zero": true,
+        "total_qubits": 14
+      },
+      {
+        "cases": 121,
+        "domain": "all canonical pairs",
+        "gate_count": 209,
+        "gates": {
+          "CCX": 100,
+          "CX": 102,
+          "X": 7
+        },
+        "inputs_preserved": true,
+        "inverse_verified": true,
+        "n": 4,
+        "p": 11,
+        "rng_seed": null,
+        "scratch_qubits": 9,
+        "scratch_zero": true,
+        "total_qubits": 17
+      },
+      {
+        "cases": 361,
+        "domain": "all canonical pairs",
+        "gate_count": 249,
+        "gates": {
+          "CCX": 120,
+          "CX": 122,
+          "X": 7
+        },
+        "inputs_preserved": true,
+        "inverse_verified": true,
+        "n": 5,
+        "p": 19,
+        "rng_seed": null,
+        "scratch_qubits": 10,
+        "scratch_zero": true,
+        "total_qubits": 20
+      },
+      {
+        "cases": 961,
+        "domain": "all canonical pairs",
+        "gate_count": 253,
+        "gates": {
+          "CCX": 120,
+          "CX": 122,
+          "X": 11
+        },
+        "inputs_preserved": true,
+        "inverse_verified": true,
+        "n": 5,
+        "p": 31,
+        "rng_seed": null,
+        "scratch_qubits": 10,
+        "scratch_zero": true,
+        "total_qubits": 20
+      },
+      {
+        "cases": 256,
+        "domain": "256 fixed-seed canonical pairs",
+        "gate_count": 293,
+        "gates": {
+          "CCX": 140,
+          "CX": 142,
+          "X": 11
+        },
+        "inputs_preserved": true,
+        "inverse_verified": true,
+        "n": 6,
+        "p": 61,
+        "rng_seed": 20261273,
+        "scratch_qubits": 11,
+        "scratch_zero": true,
+        "total_qubits": 23
+      },
+      {
+        "cases": 256,
+        "domain": "256 fixed-seed canonical pairs",
+        "gate_count": 337,
+        "gates": {
+          "CCX": 160,
+          "CX": 162,
+          "X": 15
+        },
+        "inputs_preserved": true,
+        "inverse_verified": true,
+        "n": 7,
+        "p": 127,
+        "rng_seed": 20261339,
+        "scratch_qubits": 12,
+        "scratch_zero": true,
+        "total_qubits": 26
+      },
+      {
+        "cases": 256,
+        "domain": "256 fixed-seed canonical pairs",
+        "gate_count": 377,
+        "gates": {
+          "CCX": 180,
+          "CX": 182,
+          "X": 15
+        },
+        "inputs_preserved": true,
+        "inverse_verified": true,
+        "n": 8,
+        "p": 251,
+        "rng_seed": 20261463,
+        "scratch_qubits": 13,
+        "scratch_zero": true,
+        "total_qubits": 29
+      }
+    ],
+    "scope": "Verified adder ingredient; canonical, disjoint input/target registers",
+    "scratch_formula": "n+5",
+    "status": "PASS"
+  },
+  "base_commit": "ec2013c1d8e8026cc686412d3e676856b0e8e820",
+  "implemented": {
+    "fused_modular_mac": false,
+    "native_124_qubit_oracle": false,
+    "native_modular_adder": true,
+    "reduced_cfs_macro": false
+  },
+  "q17_projection": {
+    "assumption": "Native fused multiply-add and public scale-add attain <=5n+3 scratch; every CFS update remains under that bound",
+    "curve": {
+      "a": 2,
+      "b": 4,
+      "generator": [
+        0,
+        2
+      ],
+      "p": 11,
+      "q": 17
+    },
+    "field_bits": 4,
+    "peak_decomposition": {
+      "assumed_step_extra": 66,
+      "fixed_scalar_bits": 10,
+      "live_point_checkpoint_bits_at_peak": 48,
+      "projected_total": 124
+    },
+    "public_key": [
+      8,
+      9
+    ],
+    "rows": [
+      {
+        "assumed_step_extra": 66,
+        "baseline_native_peak": 128,
+        "cleanup_toggles": 16,
+        "counterfactual_path_optimum": 124,
+        "forward_toggles": 16,
+        "kind": "legendre_product",
+        "old_step_extra": 70,
+        "projected_gate_count": null,
+        "readout_peak_on_recorded_apex": 93,
+        "unchanged_recorded_schedule_peak": 124
+      },
+      {
+        "assumed_step_extra": 66,
+        "baseline_native_peak": 128,
+        "cleanup_toggles": 16,
+        "counterfactual_path_optimum": 124,
+        "forward_toggles": 16,
+        "kind": "legendre_split",
+        "old_step_extra": 70,
+        "projected_gate_count": null,
+        "readout_peak_on_recorded_apex": 89,
+        "unchanged_recorded_schedule_peak": 124
+      }
+    ],
+    "scalar_bits": 5,
+    "scope": "Existing finite path graph and recorded schedules; native124 oracle remains unimplemented",
+    "status": "CONDITIONAL_SCHEDULER_PROJECTION"
+  },
+  "qpu_seconds": 0,
+  "source_sha256": {
+    "arithmetic.py": "862755eb2dcf7f92939589ae436bfee4e96d5c3e50a1519d3955c9559c90ef14",
+    "results/native.json": "8cc772ec061ae67bc124965fbde9be4225170bd06beba2f6ddd850129ca78672",
+    "scheduler.py": "865400bc00fbb91e94ca3a33b61140273051499c3d0bf6e1b15a546e1dcad584"
+  },
+  "study": "TGB-05 clean MAC goal seed"
+}

@@ -1,0 +1,47 @@
+{
+  "baseline_archive": {
+    "bytes": 343051,
+    "path": "research/tensor_geometry/tg04_qpeak/tgb04_cpu_repro.tar.gz",
+    "sha256": "a13b1274e12bd123fcde2e14a7d3c3552f56858826ad0a7fb8bbe3671bf057f6"
+  },
+  "baseline_commit": "ec2013c1d8e8026cc686412d3e676856b0e8e820",
+  "baseline_verification": {
+    "cpu_workflow_url": "https://github.com/patrickdugan/hybrid-notebook/actions/runs/48601119260",
+    "hosted_jobs": {
+      "cpu": "success",
+      "integrity": "success",
+      "quantum-offline": "success"
+    },
+    "isolated_replay": "PASS",
+    "native_oracles": 264,
+    "native_scalar_input_cases": 202752,
+    "nonzero_toy_keys": 66,
+    "unit_tests_passed": 67
+  },
+  "draft_pr": "https://github.com/patrickdugan/hybrid-notebook/pull/79",
+  "established_order17_peak_qubits": 128,
+  "handoff_payload_sha256": {
+    "GOAL_ASTRA_6_3_MAX.md": "5e9a4d8a4eabd664aab7bb0dcca42082d549989979815c4b4e0b9bf75a8e05f7",
+    "README.md": "6286edb245633d76d20720a2b292ca11ce1b206b1eac893fce57b2b147cd22c5",
+    "SEED_NOTES.md": "318d9b05a5b6623362111f4ee247c3492a18a85b791799399460efec1d2ae44c",
+    "adder_seed.py": "a9b5272f2aa2f47d6da795b784b36f98b3f2b6eab7e5ef4cac0a129162b9d6ed",
+    "results/adder_seed.json": "46b92eb3bd6d687e8a0152a9614627a6cccd7e27d8dc8144362a06e8c9349974"
+  },
+  "qpu_seconds": 0,
+  "research_targets": {
+    "fused_mac_scratch": "5n+3 for n>=3",
+    "order17_peak_qubits": 124,
+    "status": "UNIMPLEMENTED_TARGET"
+  },
+  "resource_branch": "research/tensor-qpeak-20261211",
+  "seed_verification": {
+    "adder_scratch": "n+5",
+    "command": "python research/tensor_geometry/tg05_clean_mac/adder_seed.py --verify",
+    "native_adder_cases": 2294,
+    "status": "PASS"
+  },
+  "study": "TGB-05 clean modular MAC goal and verified adder ingredient",
+  "workflow_sha256": {
+    ".github/workflows/tgb05-clean-mac-seed.yml": "d89c95c92c47643dd12f7004c0940de22bdfe6053c1dad4903cbec72676ab8fd"
+  }
+}

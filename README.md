@@ -20,6 +20,8 @@ and [CPU archive](research/tensor_geometry/tg02_finite_transcript/tgb02_cpu_repr
 
 [TGB-03](research/tensor_geometry/tg03_shor_bridge/README.md) applies the tensor codecs to Shor tasks, with exact Fourier observables, public toy factoring and elliptic-curve simulations, and clean phase-hash oracles. The receipts charge exponential toy preprocessing and separate boundary storage from peak reversible workspace. See the [results](research/tensor_geometry/tg03_shor_bridge/RESULTS.md) and [CPU archive](research/tensor_geometry/tg03_shor_bridge/tgb03_cpu_repro.tar.gz).
 
+[TGB-04](research/tensor_geometry/tg04_qpeak/README.md) compiles complete reversible point and phase oracles with native arithmetic, clean scratch reuse, weighted checkpoint schedules and final-coordinate pruning. It measures peak live qubits through cleanup and verifies every toy key on CPU. See the [results](research/tensor_geometry/tg04_qpeak/RESULTS.md), [scheduling proofs](research/tensor_geometry/tg04_qpeak/SCHEDULING_PROOFS.md) and [reproduction archive](research/tensor_geometry/tg04_qpeak/tgb04_cpu_repro.tar.gz). The source notes also record the authors' corrected P-256 comparison figures.
+
 Finite generic dyadic-grid observables, certified spectral contraction, persistent spatial fields, and a CPU-gated hardware experiment.
 
 Start with the [research guide](research/dyadic_observables/README.md) and [executable notebook](research/dyadic_observables/observable_results.ipynb). The generic CPU source and selected historical verification receipts are included. The corrected IX-43b replay supersedes the original IX-42 and IX-43 process-wall timings.
@@ -125,3 +127,5 @@ node paper/strategy9/ix43q_r1_replicated/analyze.mjs power
 python paper/strategy9/ix43q_r1_replicated/build.py build --out /tmp/ix43q-r1-frozen
 ```
 Source CI passed both checks at `7195e886481ff7d8ea5a844f287933f2c7425da9`. No hardware authorization transfers with this mirror.
+
+[TGB-05](research/tensor_geometry/tg05_clean_mac/README.md) supplies a focused Astra 6.3 Max goal for a clean modular multiply-accumulate circuit. It includes a verified modular-adder seed and a conditional 128-to-124-qubit schedule projection; the fused native circuit is the next research task.

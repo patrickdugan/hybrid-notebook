@@ -1,0 +1,35 @@
+{
+  "floating_replay_tolerance": {
+    "absolute": 2e-10,
+    "relative": 2e-08
+  },
+  "fourier_gate_scope": "Finite ancilla-free width certificate; native rotation synthesis uncompiled",
+  "general_cryptographic_size_record": false,
+  "integer_gates": "exact native bit-sliced replay; every released wire checked zero",
+  "isolated_archive": {
+    "code_and_receipts_unchanged_after_replay": true,
+    "full_receipt_replay": "PASS",
+    "matching_code_and_receipt_files": 26,
+    "payload_hashes": "PASS",
+    "unit_tests": 67
+  },
+  "native_counts": {
+    "basis_weighted_native_gate_checks": 852939590144,
+    "emitted_native_gate_applications": 948556622,
+    "native_oracles": 264,
+    "native_scalar_input_cases": 202752,
+    "polynomial_fallback_oracles": 4,
+    "polynomial_fallback_scalar_inputs": 2560,
+    "private_key_fixtures": 66
+  },
+  "native_maximum_fourier_residual": 6.661338147750939e-16,
+  "proof_status": "Written derivations with independently implemented finite graph checks; no proof-assistant claim",
+  "qpu_seconds": 0,
+  "routing": "all-to-all logical gate support",
+  "status": "PASS",
+  "unit_tests": {
+    "log": "tests.txt",
+    "passed": 67,
+    "run": 67
+  }
+}
