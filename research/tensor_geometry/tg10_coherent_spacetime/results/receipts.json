@@ -1,0 +1,2735 @@
+{
+  "baseline": {
+    "arithmetic_gates": 83849132,
+    "commit": "68a91dbe7fef94e46beed1525c46254145779a12",
+    "direct_stream_scope": 4,
+    "order17_reserved_wires": 120,
+    "order17_schedules": [
+      {
+        "T_depth": 5099194,
+        "barriers": true,
+        "lowering": "tgb08",
+        "reserved_wire_ticks": 1657771680,
+        "unit_depth": 13814764
+      },
+      {
+        "T_depth": 5078659,
+        "barriers": false,
+        "lowering": "tgb08",
+        "reserved_wire_ticks": 1650922440,
+        "unit_depth": 13757687
+      },
+      {
+        "T_depth": 3346206,
+        "barriers": true,
+        "lowering": "parity3",
+        "reserved_wire_ticks": 1690855920,
+        "unit_depth": 14090466
+      },
+      {
+        "T_depth": 3332691,
+        "barriers": false,
+        "lowering": "parity3",
+        "reserved_wire_ticks": 1684013280,
+        "unit_depth": 14033444
+      }
+    ],
+    "rows": 20,
+    "sha256": "214703a73b6b0c9f8d8538b03d23eebf7e53e3e920a2ee81b5a8b769cafe78b4"
+  },
+  "flagged_flow": [
+    {
+      "branch_weights": [
+        "0",
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      "epsilon": "0",
+      "law": [
+        "1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "potentials": [
+        [
+          2,
+          -4,
+          2,
+          -4
+        ],
+        [
+          1,
+          -1,
+          3,
+          -3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "separate_bound": "2",
+      "volume": "2"
+    },
+    {
+      "branch_weights": [
+        "0",
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "epsilon": "1/8",
+      "law": [
+        "1/2",
+        "0",
+        "3/8",
+        "1/8"
+      ],
+      "potentials": [
+        [
+          2,
+          -4,
+          2,
+          -4
+        ],
+        [
+          1,
+          -1,
+          3,
+          -3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "separate_bound": "1",
+      "volume": "5/4"
+    },
+    {
+      "branch_weights": [
+        "0",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "epsilon": "1/4",
+      "law": [
+        "1/2",
+        "0",
+        "1/4",
+        "1/4"
+      ],
+      "potentials": [
+        [
+          2,
+          -4,
+          2,
+          -4
+        ],
+        [
+          1,
+          -1,
+          3,
+          -3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "separate_bound": "0",
+      "volume": "1/2"
+    },
+    {
+      "branch_weights": [
+        "1/4",
+        "1/4",
+        "1/2",
+        "0"
+      ],
+      "epsilon": "3/8",
+      "law": [
+        "3/8",
+        "1/8",
+        "1/4",
+        "1/4"
+      ],
+      "potentials": [
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "separate_bound": "0",
+      "volume": "1/4"
+    },
+    {
+      "branch_weights": [
+        "1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "epsilon": "1/2",
+      "law": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "potentials": [
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "separate_bound": "0",
+      "volume": "0"
+    }
+  ],
+  "fork": {
+    "endpoint_protocols": [
+      {
+        "classical_cleanup_ticks": 1,
+        "classical_erased_bits": 3,
+        "controlled_restores": 3,
+        "decode_volume": 3,
+        "encode_volume": 3,
+        "labels": 8,
+        "measured_wires": 3,
+        "pass_probability": "1/8",
+        "record_bits": 3,
+        "reset_volume": 3,
+        "reset_wires": 3
+      },
+      {
+        "classical_cleanup_ticks": 1,
+        "classical_erased_bits": 2,
+        "controlled_restores": 2,
+        "decode_volume": 3,
+        "encode_volume": 3,
+        "labels": 4,
+        "measured_wires": 2,
+        "pass_probability": "1/4",
+        "record_bits": 2,
+        "reset_volume": 3,
+        "reset_wires": 2
+      },
+      {
+        "classical_cleanup_ticks": 1,
+        "classical_erased_bits": 1,
+        "controlled_restores": 1,
+        "decode_volume": 3,
+        "encode_volume": 3,
+        "labels": 2,
+        "measured_wires": 1,
+        "pass_probability": "1/2",
+        "record_bits": 1,
+        "reset_volume": 3,
+        "reset_wires": 1
+      },
+      {
+        "classical_cleanup_ticks": 0,
+        "classical_erased_bits": 0,
+        "controlled_restores": 0,
+        "decode_volume": 0,
+        "encode_volume": 0,
+        "labels": 1,
+        "measured_wires": 0,
+        "pass_probability": "1",
+        "record_bits": 0,
+        "reset_volume": 0,
+        "reset_wires": 0
+      }
+    ],
+    "frontier": [
+      {
+        "charged_menu": {
+          "offset": "1563/7",
+          "slope": "768/7",
+          "volume": "333",
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        },
+        "charged_record": {
+          "cleanup_ticks": "0",
+          "entropy": {
+            "argument": "1",
+            "denominator": 1
+          },
+          "entropy_given_route": "0",
+          "expected_label_bits": "0",
+          "expected_record_bit_ticks": "0",
+          "law": [
+            "1"
+          ],
+          "min_fixed_bits": 0,
+          "route_bits": 0,
+          "route_law": [
+            "1"
+          ]
+        },
+        "epsilon": "0",
+        "interior": {
+          "offset": "213",
+          "slope": "120",
+          "volume": "333",
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      },
+      {
+        "charged_menu": {
+          "offset": "1563/7",
+          "slope": "768/7",
+          "volume": "2235/7",
+          "weights": [
+            "1/7",
+            "0",
+            "0",
+            "6/7"
+          ]
+        },
+        "charged_record": {
+          "cleanup_ticks": "1",
+          "entropy": {
+            "argument": "211587613802425391637729361787678676290060193601/1338258845052394702439737982976",
+            "denominator": 56
+          },
+          "entropy_given_route": "3/7",
+          "expected_label_bits": "3/7",
+          "expected_record_bit_ticks": "372/7",
+          "law": [
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "6/7"
+          ],
+          "min_fixed_bits": 4,
+          "route_bits": 1,
+          "route_law": [
+            "1/7",
+            "6/7"
+          ]
+        },
+        "epsilon": "1/8",
+        "interior": {
+          "offset": "213",
+          "slope": "120",
+          "volume": "318",
+          "weights": [
+            "1/7",
+            "0",
+            "0",
+            "6/7"
+          ]
+        }
+      },
+      {
+        "charged_menu": {
+          "offset": "1563/7",
+          "slope": "768/7",
+          "volume": "1947/7",
+          "weights": [
+            "4/7",
+            "0",
+            "0",
+            "3/7"
+          ]
+        },
+        "charged_record": {
+          "cleanup_ticks": "1",
+          "entropy": {
+            "argument": "173625106649344/729",
+            "denominator": 14
+          },
+          "entropy_given_route": "12/7",
+          "expected_label_bits": "12/7",
+          "expected_record_bit_ticks": "732/7",
+          "law": [
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "3/7"
+          ],
+          "min_fixed_bits": 4,
+          "route_bits": 1,
+          "route_law": [
+            "4/7",
+            "3/7"
+          ]
+        },
+        "epsilon": "1/2",
+        "interior": {
+          "offset": "213",
+          "slope": "120",
+          "volume": "273",
+          "weights": [
+            "4/7",
+            "0",
+            "0",
+            "3/7"
+          ]
+        }
+      },
+      {
+        "charged_menu": {
+          "offset": "237",
+          "slope": "0",
+          "volume": "237",
+          "weights": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "charged_record": {
+          "cleanup_ticks": "1",
+          "entropy": {
+            "argument": "16777216",
+            "denominator": 8
+          },
+          "entropy_given_route": "3",
+          "expected_label_bits": "3",
+          "expected_record_bit_ticks": "117",
+          "law": [
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8"
+          ],
+          "min_fixed_bits": 3,
+          "route_bits": 0,
+          "route_law": [
+            "1"
+          ]
+        },
+        "epsilon": "7/8",
+        "interior": {
+          "offset": "228",
+          "slope": "0",
+          "volume": "228",
+          "weights": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      }
+    ],
+    "graph": [
+      {
+        "parents": [],
+        "scratch": 0,
+        "ticks": 2,
+        "width": 4
+      },
+      {
+        "parents": [
+          0
+        ],
+        "scratch": 1,
+        "ticks": 3,
+        "width": 2
+      },
+      {
+        "parents": [
+          0
+        ],
+        "scratch": 0,
+        "ticks": 5,
+        "width": 1
+      },
+      {
+        "parents": [
+          1,
+          2
+        ],
+        "scratch": 1,
+        "ticks": 1,
+        "width": 3
+      },
+      {
+        "parents": [
+          3
+        ],
+        "scratch": 0,
+        "ticks": 4,
+        "width": 2
+      }
+    ],
+    "interior_certificates": [
+      {
+        "actions": 13,
+        "cap": 12,
+        "hold": 0,
+        "labels": [
+          0,
+          8,
+          41,
+          29,
+          43,
+          33,
+          71,
+          57,
+          155,
+          141,
+          136,
+          118,
+          117,
+          101,
+          78,
+          68,
+          214,
+          202,
+          198,
+          182,
+          181,
+          167,
+          119,
+          137,
+          175,
+          177,
+          164,
+          162,
+          141,
+          141,
+          110,
+          116,
+          228,
+          220,
+          218,
+          206,
+          205,
+          195,
+          157,
+          171,
+          200,
+          214,
+          199,
+          217,
+          171,
+          187,
+          150,
+          170,
+          216,
+          207,
+          202,
+          187,
+          184,
+          172,
+          124,
+          142,
+          180,
+          186,
+          171,
+          173,
+          147,
+          151,
+          118,
+          128
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 220,
+          "protected": 0,
+          "temporary": 8
+        },
+        "peak": 8,
+        "ticks": 35,
+        "volume": 228,
+        "walk": [
+          1,
+          5,
+          7,
+          6,
+          14,
+          30,
+          62,
+          46,
+          38,
+          39,
+          37,
+          33,
+          32
+        ]
+      },
+      {
+        "actions": 13,
+        "cap": 12,
+        "hold": 1,
+        "labels": [
+          0,
+          10,
+          48,
+          34,
+          52,
+          40,
+          83,
+          67,
+          176,
+          160,
+          154,
+          134,
+          133,
+          115,
+          91,
+          79,
+          244,
+          230,
+          225,
+          207,
+          206,
+          190,
+          137,
+          157,
+          200,
+          200,
+          186,
+          182,
+          161,
+          159,
+          127,
+          null,
+          263,
+          253,
+          250,
+          236,
+          235,
+          223,
+          180,
+          196,
+          230,
+          246,
+          226,
+          242,
+          196,
+          214,
+          172,
+          194,
+          247,
+          236,
+          230,
+          213,
+          210,
+          196,
+          143,
+          163,
+          206,
+          210,
+          194,
+          194,
+          168,
+          170,
+          136,
+          null
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 220,
+          "protected": 35,
+          "temporary": 8
+        },
+        "peak": 9,
+        "ticks": 35,
+        "volume": 263,
+        "walk": [
+          1,
+          5,
+          7,
+          6,
+          14,
+          30,
+          62,
+          46,
+          38,
+          39,
+          37,
+          33,
+          32
+        ]
+      },
+      {
+        "actions": 13,
+        "cap": 12,
+        "hold": 2,
+        "labels": [
+          0,
+          12,
+          55,
+          39,
+          61,
+          47,
+          95,
+          77,
+          242,
+          224,
+          210,
+          188,
+          294,
+          274,
+          104,
+          128,
+          274,
+          258,
+          252,
+          232,
+          231,
+          213,
+          155,
+          177,
+          270,
+          268,
+          246,
+          null,
+          326,
+          322,
+          144,
+          null,
+          298,
+          286,
+          282,
+          266,
+          265,
+          251,
+          203,
+          221,
+          305,
+          314,
+          291,
+          278,
+          366,
+          364,
+          194,
+          218,
+          278,
+          265,
+          258,
+          239,
+          236,
+          220,
+          162,
+          184,
+          277,
+          279,
+          255,
+          null,
+          334,
+          334,
+          154,
+          null
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 220,
+          "protected": 70,
+          "temporary": 8
+        },
+        "peak": 10,
+        "ticks": 35,
+        "volume": 298,
+        "walk": [
+          1,
+          5,
+          7,
+          6,
+          14,
+          30,
+          62,
+          46,
+          38,
+          39,
+          37,
+          33,
+          32
+        ]
+      },
+      {
+        "actions": 13,
+        "cap": 12,
+        "hold": 3,
+        "labels": [
+          0,
+          14,
+          62,
+          44,
+          70,
+          54,
+          107,
+          87,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          117,
+          null,
+          311,
+          293,
+          279,
+          257,
+          363,
+          343,
+          173,
+          197,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          161,
+          null,
+          333,
+          319,
+          314,
+          296,
+          295,
+          279,
+          226,
+          246,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          216,
+          null,
+          316,
+          301,
+          286,
+          265,
+          369,
+          351,
+          181,
+          205,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          172,
+          null
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 220,
+          "protected": 105,
+          "temporary": 8
+        },
+        "peak": 11,
+        "ticks": 35,
+        "volume": 333,
+        "walk": [
+          1,
+          5,
+          7,
+          6,
+          14,
+          30,
+          62,
+          46,
+          38,
+          39,
+          37,
+          33,
+          32
+        ]
+      }
+    ],
+    "mandatory": {
+      "peak": 7,
+      "volume": 164
+    },
+    "peak": 8,
+    "peak_certificates": [
+      {
+        "cap": 7,
+        "hold": 0,
+        "labels": [
+          0,
+          8,
+          41,
+          29,
+          43,
+          33,
+          78,
+          64,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          85,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "actions": 13,
+        "cap": 8,
+        "hold": 0,
+        "labels": [
+          0,
+          8,
+          41,
+          29,
+          43,
+          33,
+          71,
+          57,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          78,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          110,
+          null,
+          228,
+          220,
+          218,
+          206,
+          205,
+          195,
+          157,
+          171,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          150,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          118,
+          null
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 220,
+          "protected": 0,
+          "temporary": 8
+        },
+        "peak": 8,
+        "ticks": 35,
+        "volume": 228,
+        "walk": [
+          1,
+          5,
+          7,
+          6,
+          14,
+          30,
+          62,
+          46,
+          38,
+          39,
+          37,
+          33,
+          32
+        ]
+      }
+    ],
+    "store_all": {
+      "actions": 11,
+      "peak": 12,
+      "ticks": 31,
+      "volume": 258
+    }
+  },
+  "instruments": [
+    {
+      "label_law": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "noncommuting_pairs": 0,
+      "normals": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "pass_probability": "2/3",
+      "trace": "1",
+      "weight": "1/2"
+    },
+    {
+      "label_law": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "noncommuting_pairs": 6,
+      "normals": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "pass_probability": "2/3",
+      "trace": "1",
+      "weight": "3/8"
+    }
+  ],
+  "mixed": [
+    {
+      "TV": "3/5",
+      "dimension": 2,
+      "entropy": {
+        "argument": "1",
+        "denominator": 1
+      },
+      "guesses": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "label_law": [
+        "1"
+      ],
+      "labels": 1,
+      "letters": 5,
+      "lower_TV": "3/5",
+      "messages": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "TV": "1/5",
+      "dimension": 2,
+      "entropy": {
+        "argument": "3125/108",
+        "denominator": 5
+      },
+      "guesses": [
+        0,
+        0,
+        2,
+        3,
+        4
+      ],
+      "label_law": [
+        "2/5",
+        "3/5"
+      ],
+      "labels": 2,
+      "letters": 5,
+      "lower_TV": "1/5",
+      "messages": [
+        3,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "TV": "0",
+      "dimension": 1,
+      "entropy": {
+        "argument": "3125",
+        "denominator": 5
+      },
+      "guesses": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "label_law": [
+        "1/5",
+        "1/5",
+        "1/5",
+        "1/5",
+        "1/5"
+      ],
+      "labels": 5,
+      "letters": 5,
+      "lower_TV": "0",
+      "messages": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "path": {
+    "endpoint_protocols": [
+      {
+        "classical_cleanup_ticks": 1,
+        "classical_erased_bits": 3,
+        "controlled_restores": 3,
+        "decode_volume": 3,
+        "encode_volume": 3,
+        "labels": 8,
+        "measured_wires": 3,
+        "pass_probability": "1/8",
+        "record_bits": 3,
+        "reset_volume": 3,
+        "reset_wires": 3
+      },
+      {
+        "classical_cleanup_ticks": 1,
+        "classical_erased_bits": 2,
+        "controlled_restores": 2,
+        "decode_volume": 3,
+        "encode_volume": 3,
+        "labels": 4,
+        "measured_wires": 2,
+        "pass_probability": "1/4",
+        "record_bits": 2,
+        "reset_volume": 3,
+        "reset_wires": 2
+      },
+      {
+        "classical_cleanup_ticks": 1,
+        "classical_erased_bits": 1,
+        "controlled_restores": 1,
+        "decode_volume": 3,
+        "encode_volume": 3,
+        "labels": 2,
+        "measured_wires": 1,
+        "pass_probability": "1/2",
+        "record_bits": 1,
+        "reset_volume": 3,
+        "reset_wires": 1
+      },
+      {
+        "classical_cleanup_ticks": 0,
+        "classical_erased_bits": 0,
+        "controlled_restores": 0,
+        "decode_volume": 0,
+        "encode_volume": 0,
+        "labels": 1,
+        "measured_wires": 0,
+        "pass_probability": "1",
+        "record_bits": 0,
+        "reset_volume": 0,
+        "reset_wires": 0
+      }
+    ],
+    "frontier": [
+      {
+        "charged_menu": {
+          "offset": "1880/7",
+          "slope": "1760/7",
+          "volume": "520",
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        },
+        "charged_record": {
+          "cleanup_ticks": "0",
+          "entropy": {
+            "argument": "1",
+            "denominator": 1
+          },
+          "entropy_given_route": "0",
+          "expected_label_bits": "0",
+          "expected_record_bit_ticks": "0",
+          "law": [
+            "1"
+          ],
+          "min_fixed_bits": 0,
+          "route_bits": 0,
+          "route_law": [
+            "1"
+          ]
+        },
+        "epsilon": "0",
+        "interior": {
+          "offset": "252",
+          "slope": "268",
+          "volume": "520",
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      },
+      {
+        "charged_menu": {
+          "offset": "1880/7",
+          "slope": "1760/7",
+          "volume": "3420/7",
+          "weights": [
+            "1/7",
+            "0",
+            "0",
+            "6/7"
+          ]
+        },
+        "charged_record": {
+          "cleanup_ticks": "1",
+          "entropy": {
+            "argument": "211587613802425391637729361787678676290060193601/1338258845052394702439737982976",
+            "denominator": 56
+          },
+          "entropy_given_route": "3/7",
+          "expected_label_bits": "3/7",
+          "expected_record_bit_ticks": "496/7",
+          "law": [
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "1/56",
+            "6/7"
+          ],
+          "min_fixed_bits": 4,
+          "route_bits": 1,
+          "route_law": [
+            "1/7",
+            "6/7"
+          ]
+        },
+        "epsilon": "1/8",
+        "interior": {
+          "offset": "252",
+          "slope": "268",
+          "volume": "973/2",
+          "weights": [
+            "0",
+            "0",
+            "1/4",
+            "3/4"
+          ]
+        }
+      },
+      {
+        "charged_menu": {
+          "offset": "1880/7",
+          "slope": "1760/7",
+          "volume": "2760/7",
+          "weights": [
+            "4/7",
+            "0",
+            "0",
+            "3/7"
+          ]
+        },
+        "charged_record": {
+          "cleanup_ticks": "1",
+          "entropy": {
+            "argument": "173625106649344/729",
+            "denominator": 14
+          },
+          "entropy_given_route": "12/7",
+          "expected_label_bits": "12/7",
+          "expected_record_bit_ticks": "850/7",
+          "law": [
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "1/14",
+            "3/7"
+          ],
+          "min_fixed_bits": 4,
+          "route_bits": 1,
+          "route_law": [
+            "4/7",
+            "3/7"
+          ]
+        },
+        "epsilon": "1/2",
+        "interior": {
+          "offset": "778/3",
+          "slope": "760/3",
+          "volume": "386",
+          "weights": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        }
+      },
+      {
+        "charged_menu": {
+          "offset": "300",
+          "slope": "0",
+          "volume": "300",
+          "weights": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "charged_record": {
+          "cleanup_ticks": "1",
+          "entropy": {
+            "argument": "16777216",
+            "denominator": 8
+          },
+          "entropy_given_route": "3",
+          "expected_label_bits": "3",
+          "expected_record_bit_ticks": "129",
+          "law": [
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8",
+            "1/8"
+          ],
+          "min_fixed_bits": 3,
+          "route_bits": 0,
+          "route_law": [
+            "1"
+          ]
+        },
+        "epsilon": "7/8",
+        "interior": {
+          "offset": "291",
+          "slope": "0",
+          "volume": "291",
+          "weights": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      }
+    ],
+    "graph": [
+      {
+        "parents": [],
+        "scratch": 2,
+        "ticks": 3,
+        "width": 1
+      },
+      {
+        "parents": [
+          0
+        ],
+        "scratch": 0,
+        "ticks": 1,
+        "width": 4
+      },
+      {
+        "parents": [
+          1
+        ],
+        "scratch": 2,
+        "ticks": 2,
+        "width": 2
+      },
+      {
+        "parents": [
+          2
+        ],
+        "scratch": 2,
+        "ticks": 4,
+        "width": 1
+      },
+      {
+        "parents": [
+          3
+        ],
+        "scratch": 1,
+        "ticks": 5,
+        "width": 4
+      },
+      {
+        "parents": [
+          4
+        ],
+        "scratch": 2,
+        "ticks": 3,
+        "width": 1
+      }
+    ],
+    "interior_certificates": [
+      {
+        "actions": 15,
+        "cap": 12,
+        "hold": 0,
+        "labels": [
+          0,
+          9,
+          35,
+          14,
+          54,
+          39,
+          51,
+          32,
+          109,
+          97,
+          105,
+          91,
+          74,
+          63,
+          87,
+          71,
+          null,
+          null,
+          null,
+          null,
+          150,
+          148,
+          null,
+          159,
+          139,
+          132,
+          155,
+          142,
+          114,
+          108,
+          147,
+          120,
+          265,
+          253,
+          271,
+          247,
+          213,
+          219,
+          257,
+          227,
+          198,
+          199,
+          233,
+          206,
+          189,
+          191,
+          233,
+          200,
+          null,
+          null,
+          null,
+          null,
+          177,
+          178,
+          null,
+          190,
+          163,
+          159,
+          191,
+          170,
+          144,
+          141,
+          null,
+          null,
+          291,
+          282,
+          298,
+          277,
+          242,
+          252,
+          286,
+          259,
+          223,
+          228,
+          258,
+          234,
+          222,
+          228,
+          266,
+          236,
+          null,
+          null,
+          null,
+          null,
+          211,
+          216,
+          null,
+          227,
+          193,
+          193,
+          237,
+          203,
+          182,
+          183,
+          326,
+          195,
+          266,
+          255,
+          275,
+          251,
+          216,
+          223,
+          261,
+          231,
+          200,
+          202,
+          236,
+          209,
+          193,
+          196,
+          238,
+          205,
+          null,
+          null,
+          null,
+          null,
+          184,
+          186,
+          null,
+          198,
+          169,
+          166,
+          201,
+          177,
+          152,
+          150,
+          null,
+          null
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 233,
+          "protected": 0,
+          "temporary": 58
+        },
+        "peak": 11,
+        "ticks": 39,
+        "volume": 291,
+        "walk": [
+          1,
+          3,
+          7,
+          5,
+          13,
+          29,
+          61,
+          125,
+          93,
+          77,
+          69,
+          71,
+          67,
+          65,
+          64
+        ]
+      },
+      {
+        "actions": 15,
+        "cap": 12,
+        "hold": 1,
+        "labels": [
+          0,
+          12,
+          42,
+          18,
+          64,
+          46,
+          60,
+          38,
+          126,
+          111,
+          120,
+          104,
+          88,
+          74,
+          100,
+          82,
+          null,
+          null,
+          null,
+          null,
+          173,
+          168,
+          null,
+          180,
+          161,
+          151,
+          175,
+          162,
+          133,
+          124,
+          null,
+          null,
+          300,
+          285,
+          305,
+          278,
+          244,
+          247,
+          289,
+          256,
+          228,
+          226,
+          264,
+          234,
+          216,
+          215,
+          261,
+          225,
+          null,
+          null,
+          null,
+          null,
+          203,
+          201,
+          null,
+          null,
+          188,
+          181,
+          324,
+          193,
+          166,
+          160,
+          null,
+          null,
+          330,
+          318,
+          336,
+          312,
+          277,
+          284,
+          322,
+          292,
+          257,
+          259,
+          293,
+          266,
+          253,
+          256,
+          298,
+          265,
+          null,
+          null,
+          null,
+          null,
+          241,
+          243,
+          null,
+          255,
+          222,
+          219,
+          348,
+          230,
+          208,
+          206,
+          null,
+          null,
+          302,
+          288,
+          310,
+          283,
+          248,
+          252,
+          294,
+          261,
+          231,
+          230,
+          268,
+          238,
+          221,
+          221,
+          267,
+          231,
+          null,
+          null,
+          null,
+          null,
+          211,
+          210,
+          null,
+          null,
+          195,
+          189,
+          328,
+          201,
+          175,
+          170,
+          null,
+          null
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 233,
+          "protected": 39,
+          "temporary": 58
+        },
+        "peak": 12,
+        "ticks": 39,
+        "volume": 330,
+        "walk": [
+          1,
+          3,
+          7,
+          5,
+          13,
+          29,
+          61,
+          125,
+          93,
+          77,
+          69,
+          71,
+          67,
+          65,
+          64
+        ]
+      },
+      {
+        "actions": 17,
+        "cap": 12,
+        "hold": 2,
+        "labels": [
+          0,
+          15,
+          49,
+          22,
+          74,
+          53,
+          69,
+          44,
+          142,
+          124,
+          135,
+          116,
+          102,
+          85,
+          113,
+          92,
+          null,
+          null,
+          null,
+          null,
+          196,
+          188,
+          null,
+          null,
+          182,
+          169,
+          195,
+          181,
+          152,
+          140,
+          null,
+          null,
+          359,
+          341,
+          363,
+          333,
+          275,
+          299,
+          345,
+          309,
+          257,
+          252,
+          294,
+          261,
+          243,
+          270,
+          318,
+          281,
+          null,
+          null,
+          null,
+          null,
+          229,
+          224,
+          null,
+          null,
+          212,
+          202,
+          null,
+          null,
+          188,
+          330,
+          null,
+          null,
+          386,
+          371,
+          391,
+          364,
+          312,
+          333,
+          375,
+          342,
+          290,
+          289,
+          327,
+          297,
+          284,
+          308,
+          349,
+          318,
+          null,
+          null,
+          null,
+          null,
+          271,
+          270,
+          null,
+          null,
+          250,
+          244,
+          387,
+          256,
+          234,
+          270,
+          null,
+          null,
+          362,
+          345,
+          368,
+          338,
+          280,
+          304,
+          350,
+          314,
+          261,
+          257,
+          299,
+          266,
+          249,
+          276,
+          323,
+          287,
+          null,
+          null,
+          null,
+          null,
+          238,
+          234,
+          null,
+          null,
+          220,
+          211,
+          null,
+          null,
+          198,
+          336,
+          null,
+          null
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 226,
+          "protected": 90,
+          "temporary": 70
+        },
+        "peak": 12,
+        "ticks": 45,
+        "volume": 386,
+        "walk": [
+          1,
+          3,
+          7,
+          5,
+          4,
+          12,
+          28,
+          60,
+          124,
+          92,
+          76,
+          68,
+          69,
+          71,
+          67,
+          65,
+          64
+        ]
+      },
+      {
+        "actions": 19,
+        "cap": 12,
+        "hold": 3,
+        "labels": [
+          0,
+          18,
+          56,
+          26,
+          84,
+          60,
+          78,
+          50,
+          213,
+          192,
+          150,
+          183,
+          116,
+          96,
+          126,
+          107,
+          null,
+          null,
+          null,
+          null,
+          219,
+          255,
+          null,
+          null,
+          258,
+          242,
+          null,
+          null,
+          171,
+          156,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          341,
+          333,
+          379,
+          343,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          255,
+          null,
+          null,
+          null,
+          291,
+          278,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          520,
+          502,
+          510,
+          494,
+          436,
+          460,
+          488,
+          470,
+          378,
+          374,
+          416,
+          383,
+          404,
+          431,
+          440,
+          442,
+          null,
+          null,
+          null,
+          null,
+          301,
+          337,
+          null,
+          null,
+          333,
+          324,
+          null,
+          null,
+          349,
+          491,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          346,
+          339,
+          385,
+          349,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          265,
+          null,
+          null,
+          null,
+          300,
+          288,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 275,
+          "protected": 159,
+          "temporary": 86
+        },
+        "peak": 12,
+        "ticks": 53,
+        "volume": 520,
+        "walk": [
+          1,
+          3,
+          7,
+          5,
+          4,
+          12,
+          28,
+          20,
+          52,
+          116,
+          84,
+          92,
+          76,
+          68,
+          69,
+          71,
+          67,
+          65,
+          64
+        ]
+      }
+    ],
+    "mandatory": {
+      "peak": 8,
+      "volume": 203
+    },
+    "peak": 9,
+    "peak_certificates": [
+      {
+        "cap": 8,
+        "hold": 0,
+        "labels": [
+          0,
+          9,
+          35,
+          14,
+          null,
+          null,
+          51,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "actions": 19,
+        "cap": 9,
+        "hold": 0,
+        "labels": [
+          0,
+          9,
+          35,
+          14,
+          54,
+          39,
+          51,
+          32,
+          147,
+          135,
+          105,
+          129,
+          74,
+          63,
+          87,
+          71,
+          null,
+          null,
+          null,
+          null,
+          150,
+          177,
+          null,
+          null,
+          177,
+          170,
+          null,
+          null,
+          114,
+          108,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          236,
+          237,
+          271,
+          244,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          177,
+          null,
+          null,
+          null,
+          201,
+          197,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          361,
+          352,
+          366,
+          347,
+          307,
+          322,
+          350,
+          329,
+          261,
+          266,
+          296,
+          272,
+          287,
+          305,
+          314,
+          313,
+          null,
+          null,
+          null,
+          null,
+          211,
+          238,
+          null,
+          null,
+          231,
+          231,
+          null,
+          null,
+          247,
+          350,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          238,
+          240,
+          274,
+          247,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          184,
+          null,
+          null,
+          null,
+          207,
+          204,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "ledger": {
+          "communication": 0,
+          "graph_data": 275,
+          "protected": 0,
+          "temporary": 86
+        },
+        "peak": 9,
+        "ticks": 53,
+        "volume": 361,
+        "walk": [
+          1,
+          3,
+          7,
+          5,
+          4,
+          12,
+          28,
+          20,
+          52,
+          116,
+          84,
+          92,
+          76,
+          68,
+          69,
+          71,
+          67,
+          65,
+          64
+        ]
+      }
+    ],
+    "store_all": {
+      "actions": 13,
+      "peak": 15,
+      "ticks": 37,
+      "volume": 377
+    }
+  },
+  "qpu_seconds": 0,
+  "scalable": [
+    {
+      "mandatory": {
+        "peak": 8,
+        "volume": 248
+      },
+      "n": 8,
+      "recursive": {
+        "actions": 55,
+        "peak": 14,
+        "ticks": 133,
+        "volume": 1204
+      },
+      "store_all": {
+        "actions": 17,
+        "peak": 21,
+        "ticks": 45,
+        "volume": 494
+      }
+    },
+    {
+      "mandatory": {
+        "peak": 8,
+        "volume": 2118
+      },
+      "n": 64,
+      "recursive": {
+        "actions": 1459,
+        "peak": 26,
+        "ticks": 4243,
+        "volume": 70616
+      },
+      "store_all": {
+        "actions": 129,
+        "peak": 161,
+        "ticks": 385,
+        "volume": 31408
+      }
+    },
+    {
+      "mandatory": {
+        "peak": 8,
+        "volume": 8422
+      },
+      "n": 256,
+      "recursive": {
+        "actions": 13123,
+        "peak": 34,
+        "ticks": 38883,
+        "volume": 849916
+      },
+      "store_all": {
+        "actions": 513,
+        "peak": 641,
+        "ticks": 1533,
+        "volume": 491650
+      }
+    }
+  ],
+  "spectra": [
+    {
+      "D_at_tail": 4,
+      "assisted": {
+        "beta2": "1/32",
+        "head": "0",
+        "slots": 4,
+        "subsets": [
+          {
+            "tail_indices": [
+              0,
+              2,
+              4,
+              6
+            ],
+            "weight": "1/2"
+          },
+          {
+            "tail_indices": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "weight": "1/2"
+          }
+        ]
+      },
+      "dimension": 4,
+      "free_overlap": "1/2",
+      "reaches_free": true,
+      "spectrum": [
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8"
+      ]
+    },
+    {
+      "D_at_tail": 2,
+      "assisted": {
+        "beta2": "1/8",
+        "head": "1/2",
+        "slots": 1,
+        "subsets": [
+          {
+            "tail_indices": [
+              0
+            ],
+            "weight": "1/2"
+          },
+          {
+            "tail_indices": [
+              1
+            ],
+            "weight": "1/2"
+          }
+        ]
+      },
+      "dimension": 2,
+      "free_overlap": "3/4",
+      "reaches_free": false,
+      "spectrum": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "D_at_tail": 2,
+      "assisted": {
+        "beta2": "1/70000",
+        "head": "99/100",
+        "slots": 1,
+        "subsets": [
+          {
+            "tail_indices": [
+              0
+            ],
+            "weight": "1/7"
+          },
+          {
+            "tail_indices": [
+              1
+            ],
+            "weight": "1/7"
+          },
+          {
+            "tail_indices": [
+              2
+            ],
+            "weight": "1/7"
+          },
+          {
+            "tail_indices": [
+              3
+            ],
+            "weight": "1/7"
+          },
+          {
+            "tail_indices": [
+              4
+            ],
+            "weight": "1/7"
+          },
+          {
+            "tail_indices": [
+              5
+            ],
+            "weight": "1/7"
+          },
+          {
+            "tail_indices": [
+              6
+            ],
+            "weight": "1/7"
+          }
+        ]
+      },
+      "dimension": 2,
+      "free_overlap": "347/350",
+      "reaches_free": false,
+      "spectrum": [
+        "99/100",
+        "1/700",
+        "1/700",
+        "1/700",
+        "1/700",
+        "1/700",
+        "1/700",
+        "1/700"
+      ]
+    }
+  ],
+  "tests_of_bell": {
+    "dephased": {
+      "Z_law": [
+        "1/2",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "bell": "1/2",
+      "complementary_pass": "3/4"
+    },
+    "minus": {
+      "Z_law": [
+        "1/2",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "bell": "0",
+      "complementary_pass": "1/2"
+    },
+    "plus": {
+      "Z_law": [
+        "1/2",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "bell": "1",
+      "complementary_pass": "1"
+    }
+  }
+}
