@@ -1,0 +1,40 @@
+name: TGB-07 budgeted CFS CPU replay
+on:
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/tg04_qpeak/**'
+      - 'research/tensor_geometry/tg05_clean_mac/**'
+      - 'research/tensor_geometry/tg06_seven_field/**'
+      - 'research/tensor_geometry/tg07_budgeted_cfs/**'
+      - '.github/workflows/tgb07-budgeted-cfs-cpu.yml'
+  push:
+    branches:
+      - 'research/tgb07-budgeted-cfs-*'
+    paths:
+      - 'research/tensor_geometry/tg04_qpeak/**'
+      - 'research/tensor_geometry/tg05_clean_mac/**'
+      - 'research/tensor_geometry/tg06_seven_field/**'
+      - 'research/tensor_geometry/tg07_budgeted_cfs/**'
+      - '.github/workflows/tgb07-budgeted-cfs-cpu.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install frozen CPU math libraries
+        run: python -m pip install -r research/tensor_geometry/tg04_qpeak/requirements.txt
+      - name: Verify archives, all test suites and the complete budgeted replay
+        run: python research/tensor_geometry/tg07_budgeted_cfs/verify.py --workers 2
