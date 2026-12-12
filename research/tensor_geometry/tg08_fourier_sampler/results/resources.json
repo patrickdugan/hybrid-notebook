@@ -1,0 +1,998 @@
+{
+  "baseline": "6ea3513a5fdd1b2c265629a047194abdcc982535",
+  "profiles": [
+    {
+      "acceptance_per_attempt": "11/16",
+      "arithmetic": {
+        "T_count": 4110736,
+        "T_depth": 2100924,
+        "depth": 5696162,
+        "gates": {
+          "CX": 3826752,
+          "H": 1174496,
+          "T": 2348992,
+          "Tdg": 1761744,
+          "X": 28502,
+          "Z": 1
+        },
+        "operations": 9140487,
+        "unitaries": 9140487
+      },
+      "arithmetic_native": {
+        "CCX": 587248,
+        "CX": 303264,
+        "X": 28502,
+        "Z": 1
+      },
+      "bound": {
+        "compiled_recovery_lower": "2212162626040186196537/2232056032918855745536",
+        "epsilon": "1/1000",
+        "ideal": "120/121",
+        "joint_TV_upper": "11955890950082623/18446744073709551616",
+        "padding_error": 0,
+        "per_label_upper": "32039733/137438953472",
+        "preparation_abort": "3355290612109375/18446744073709551616",
+        "synthesis_error": 0
+      },
+      "expected_attempts_if_started": "390416061/268435456",
+      "longest_axes": [
+        0,
+        2,
+        3,
+        1,
+        3
+      ],
+      "m": 4,
+      "max_attempts_each": 8,
+      "p": 7,
+      "path": "minimum",
+      "phase_block_calls": 1779,
+      "preparation": {
+        "T_count": 1792,
+        "T_depth": 1024,
+        "depth": 3166,
+        "gates": {
+          "CX": 2064,
+          "H": 576,
+          "M": 16,
+          "Reset": 72,
+          "T": 1024,
+          "Tdg": 768,
+          "X": 96
+        },
+        "operations": 4616,
+        "unitaries": 4528
+      },
+      "probes_per_label": 265,
+      "public": [
+        6,
+        5
+      ],
+      "q": 11,
+      "repetitions": [
+        69,
+        69,
+        69,
+        29,
+        29
+      ],
+      "sampling": {
+        "T_count": 371254,
+        "T_depth": 197356,
+        "depth": 563044,
+        "gates": {
+          "CX": 374456,
+          "H": 107060,
+          "M": 530,
+          "Reset": 538,
+          "Sdg": 138,
+          "T": 212196,
+          "Tdg": 159058,
+          "X": 3710
+        },
+        "operations": 857686,
+        "unitaries": 856618
+      },
+      "whole": {
+        "T_count": 4483782,
+        "T_depth": 2299304,
+        "depth": 6262372,
+        "gates": {
+          "CX": 4203272,
+          "H": 1282132,
+          "M": 546,
+          "Reset": 610,
+          "Sdg": 138,
+          "T": 2562212,
+          "Tdg": 1921570,
+          "X": 32308,
+          "Z": 1
+        },
+        "operations": 10002789,
+        "unitaries": 10001633
+      },
+      "width": {
+        "arithmetic": 88,
+        "preparation": 14,
+        "sampling": 22,
+        "whole": 88
+      }
+    },
+    {
+      "acceptance_per_attempt": "13/16",
+      "arithmetic": {
+        "T_count": 3931536,
+        "T_depth": 2007564,
+        "depth": 5437518,
+        "gates": {
+          "CX": 3653448,
+          "H": 1123296,
+          "T": 2246592,
+          "Tdg": 1684944,
+          "X": 26702,
+          "Z": 1
+        },
+        "operations": 8734983,
+        "unitaries": 8734983
+      },
+      "arithmetic_native": {
+        "CCX": 561648,
+        "CX": 283560,
+        "X": 26702,
+        "Z": 1
+      },
+      "bound": {
+        "compiled_recovery_lower": "184545204266433/185817465094144",
+        "epsilon": "1/1000",
+        "ideal": "168/169",
+        "joint_TV_upper": "1022184615/1099511627776",
+        "padding_error": 0,
+        "per_label_upper": "32039733/137438953472",
+        "preparation_abort": "509548887/1099511627776",
+        "synthesis_error": 0
+      },
+      "expected_attempts_if_started": "80641/65536",
+      "longest_axes": [
+        0,
+        2,
+        3,
+        1,
+        3
+      ],
+      "m": 4,
+      "max_attempts_each": 5,
+      "p": 7,
+      "path": "minimum",
+      "phase_block_calls": 1795,
+      "preparation": {
+        "T_count": 1120,
+        "T_depth": 640,
+        "depth": 1978,
+        "gates": {
+          "CX": 1290,
+          "H": 360,
+          "M": 10,
+          "Reset": 42,
+          "T": 640,
+          "Tdg": 480,
+          "X": 60
+        },
+        "operations": 2882,
+        "unitaries": 2830
+      },
+      "probes_per_label": 265,
+      "public": [
+        2,
+        2
+      ],
+      "q": 13,
+      "repetitions": [
+        69,
+        69,
+        69,
+        29,
+        29
+      ],
+      "sampling": {
+        "T_count": 371254,
+        "T_depth": 197356,
+        "depth": 562964,
+        "gates": {
+          "CX": 374296,
+          "H": 107060,
+          "M": 530,
+          "Reset": 538,
+          "Sdg": 138,
+          "T": 212196,
+          "Tdg": 159058,
+          "X": 3710
+        },
+        "operations": 857526,
+        "unitaries": 856458
+      },
+      "whole": {
+        "T_count": 4303910,
+        "T_depth": 2205560,
+        "depth": 6002460,
+        "gates": {
+          "CX": 4029034,
+          "H": 1230716,
+          "M": 540,
+          "Reset": 580,
+          "Sdg": 138,
+          "T": 2459428,
+          "Tdg": 1844482,
+          "X": 30472,
+          "Z": 1
+        },
+        "operations": 9595391,
+        "unitaries": 9594271
+      },
+      "width": {
+        "arithmetic": 88,
+        "preparation": 14,
+        "sampling": 22,
+        "whole": 88
+      }
+    },
+    {
+      "acceptance_per_attempt": "17/32",
+      "arithmetic": {
+        "T_count": 9483320,
+        "T_depth": 4824216,
+        "depth": 13031500,
+        "gates": {
+          "CX": 8775456,
+          "H": 2709520,
+          "T": 5419040,
+          "Tdg": 4064280,
+          "X": 68582,
+          "Z": 1
+        },
+        "operations": 21036879,
+        "unitaries": 21036879
+      },
+      "arithmetic_native": {
+        "CCX": 1354760,
+        "CX": 646896,
+        "X": 68582,
+        "Z": 1
+      },
+      "bound": {
+        "compiled_recovery_lower": "373534087334575354420094466264005313/375143448029141296161328359786151936",
+        "epsilon": "1/1000",
+        "ideal": "288/289",
+        "joint_TV_upper": "1077115847516383509000932317791/1298074214633706907132624082305024",
+        "padding_error": 0,
+        "per_label_upper": "24029799/137438953472",
+        "preparation_abort": "623205777965605438255224609375/1298074214633706907132624082305024",
+        "synthesis_error": 0
+      },
+      "expected_attempts_if_started": "2118832191947329/1125899906842624",
+      "longest_axes": [
+        0,
+        2,
+        3,
+        1,
+        3,
+        1
+      ],
+      "m": 5,
+      "max_attempts_each": 11,
+      "p": 11,
+      "path": "minimum",
+      "phase_block_calls": 2593,
+      "preparation": {
+        "T_count": 3080,
+        "T_depth": 1760,
+        "depth": 5410,
+        "gates": {
+          "CX": 3542,
+          "H": 990,
+          "M": 22,
+          "Reset": 122,
+          "T": 1760,
+          "Tdg": 1320,
+          "X": 88
+        },
+        "operations": 7844,
+        "unitaries": 7700
+      },
+      "probes_per_label": 306,
+      "public": [
+        8,
+        9
+      ],
+      "q": 17,
+      "repetitions": [
+        71,
+        71,
+        71,
+        31,
+        31,
+        31
+      ],
+      "sampling": {
+        "T_count": 514408,
+        "T_depth": 273218,
+        "depth": 777854,
+        "gates": {
+          "CX": 517432,
+          "H": 148104,
+          "M": 612,
+          "Reset": 622,
+          "Sdg": 142,
+          "T": 293964,
+          "Tdg": 220444,
+          "X": 3060
+        },
+        "operations": 1184380,
+        "unitaries": 1183146
+      },
+      "whole": {
+        "T_count": 10000808,
+        "T_depth": 5099194,
+        "depth": 13814764,
+        "gates": {
+          "CX": 9296430,
+          "H": 2858614,
+          "M": 634,
+          "Reset": 744,
+          "Sdg": 142,
+          "T": 5714764,
+          "Tdg": 4286044,
+          "X": 71730,
+          "Z": 1
+        },
+        "operations": 22229103,
+        "unitaries": 22227725
+      },
+      "width": {
+        "arithmetic": 120,
+        "preparation": 17,
+        "sampling": 26,
+        "whole": 120
+      }
+    },
+    {
+      "acceptance_per_attempt": "29/32",
+      "arithmetic": {
+        "T_count": 14241024,
+        "T_depth": 7225620,
+        "depth": 19482830,
+        "gates": {
+          "CX": 13139720,
+          "H": 4068864,
+          "T": 8137728,
+          "Tdg": 6103296,
+          "X": 77622,
+          "Z": 1
+        },
+        "operations": 31527231,
+        "unitaries": 31527231
+      },
+      "arithmetic_native": {
+        "CCX": 2034432,
+        "CX": 933128,
+        "X": 77622,
+        "Z": 1
+      },
+      "bound": {
+        "compiled_recovery_lower": "923123567782905/924689278959616",
+        "epsilon": "1/1000",
+        "ideal": "840/841",
+        "joint_TV_upper": "554339535/1099511627776",
+        "padding_error": 0,
+        "per_label_upper": "24029799/137438953472",
+        "preparation_abort": "169862751/1099511627776",
+        "synthesis_error": 0
+      },
+      "expected_attempts_if_started": "36155/32768",
+      "longest_axes": [
+        0,
+        2,
+        3,
+        1,
+        3,
+        1
+      ],
+      "m": 5,
+      "max_attempts_each": 4,
+      "p": 31,
+      "path": "minimum",
+      "phase_block_calls": 2715,
+      "preparation": {
+        "T_count": 1120,
+        "T_depth": 640,
+        "depth": 1966,
+        "gates": {
+          "CX": 1288,
+          "H": 360,
+          "M": 8,
+          "Reset": 38,
+          "T": 640,
+          "Tdg": 480,
+          "X": 64
+        },
+        "operations": 2878,
+        "unitaries": 2832
+      },
+      "probes_per_label": 306,
+      "public": [
+        6,
+        20
+      ],
+      "q": 29,
+      "repetitions": [
+        71,
+        71,
+        71,
+        31,
+        31,
+        31
+      ],
+      "sampling": {
+        "T_count": 514408,
+        "T_depth": 273218,
+        "depth": 778564,
+        "gates": {
+          "CX": 519100,
+          "H": 148104,
+          "M": 612,
+          "Reset": 622,
+          "Sdg": 142,
+          "T": 293964,
+          "Tdg": 220444,
+          "X": 5508
+        },
+        "operations": 1188496,
+        "unitaries": 1187262
+      },
+      "whole": {
+        "T_count": 14756552,
+        "T_depth": 7499478,
+        "depth": 20263360,
+        "gates": {
+          "CX": 13660108,
+          "H": 4217328,
+          "M": 620,
+          "Reset": 660,
+          "Sdg": 142,
+          "T": 8432332,
+          "Tdg": 6324220,
+          "X": 83194,
+          "Z": 1
+        },
+        "operations": 32718605,
+        "unitaries": 32717325
+      },
+      "width": {
+        "arithmetic": 147,
+        "preparation": 17,
+        "sampling": 26,
+        "whole": 147
+      }
+    },
+    {
+      "acceptance_per_attempt": "17/32",
+      "arithmetic": {
+        "T_count": 8824760,
+        "T_depth": 4490328,
+        "depth": 12132732,
+        "gates": {
+          "CX": 8169780,
+          "H": 2521360,
+          "T": 5042720,
+          "Tdg": 3782040,
+          "X": 64066,
+          "Z": 1
+        },
+        "operations": 19579967,
+        "unitaries": 19579967
+      },
+      "arithmetic_native": {
+        "CCX": 1260680,
+        "CX": 605700,
+        "X": 64066,
+        "Z": 1
+      },
+      "bound": {
+        "compiled_recovery_lower": "373534087334575354420094466264005313/375143448029141296161328359786151936",
+        "epsilon": "1/1000",
+        "ideal": "288/289",
+        "joint_TV_upper": "1077115847516383509000932317791/1298074214633706907132624082305024",
+        "padding_error": 0,
+        "per_label_upper": "24029799/137438953472",
+        "preparation_abort": "623205777965605438255224609375/1298074214633706907132624082305024",
+        "synthesis_error": 0
+      },
+      "expected_attempts_if_started": "2118832191947329/1125899906842624",
+      "longest_axes": [
+        0,
+        2,
+        3,
+        1,
+        3,
+        1
+      ],
+      "m": 5,
+      "max_attempts_each": 11,
+      "p": 11,
+      "path": "eight",
+      "phase_block_calls": 2433,
+      "preparation": {
+        "T_count": 3080,
+        "T_depth": 1760,
+        "depth": 5410,
+        "gates": {
+          "CX": 3542,
+          "H": 990,
+          "M": 22,
+          "Reset": 122,
+          "T": 1760,
+          "Tdg": 1320,
+          "X": 88
+        },
+        "operations": 7844,
+        "unitaries": 7700
+      },
+      "probes_per_label": 306,
+      "public": [
+        8,
+        9
+      ],
+      "q": 17,
+      "repetitions": [
+        71,
+        71,
+        71,
+        31,
+        31,
+        31
+      ],
+      "sampling": {
+        "T_count": 514408,
+        "T_depth": 273218,
+        "depth": 777854,
+        "gates": {
+          "CX": 517432,
+          "H": 148104,
+          "M": 612,
+          "Reset": 622,
+          "Sdg": 142,
+          "T": 293964,
+          "Tdg": 220444,
+          "X": 3060
+        },
+        "operations": 1184380,
+        "unitaries": 1183146
+      },
+      "whole": {
+        "T_count": 9342248,
+        "T_depth": 4765306,
+        "depth": 12915996,
+        "gates": {
+          "CX": 8690754,
+          "H": 2670454,
+          "M": 634,
+          "Reset": 744,
+          "Sdg": 142,
+          "T": 5338444,
+          "Tdg": 4003804,
+          "X": 67214,
+          "Z": 1
+        },
+        "operations": 20772191,
+        "unitaries": 20770813
+      },
+      "width": {
+        "arithmetic": 124,
+        "preparation": 17,
+        "sampling": 26,
+        "whole": 124
+      }
+    },
+    {
+      "acceptance_per_attempt": "271/512",
+      "arithmetic": {
+        "T_count": 154960512,
+        "T_depth": 78236288,
+        "depth": 210159227,
+        "gates": {
+          "CX": 142061608,
+          "H": 44274432,
+          "T": 88548864,
+          "Tdg": 66411648,
+          "X": 817144,
+          "Z": 1
+        },
+        "operations": 342113697,
+        "unitaries": 342113697
+      },
+      "arithmetic_native": {
+        "CCX": 22137216,
+        "CX": 9238312,
+        "X": 817144,
+        "Z": 1
+      },
+      "bound": {
+        "compiled_recovery_lower": "7729010388051861323916915603191048130749222853498644402062022306396513/7734240012430508348281797871116440219931974701311727279627852501221376",
+        "epsilon": "1/1000",
+        "ideal": "73440/73441",
+        "joint_TV_upper": "69774541291355879933339005428962279250458908752363508865291647/105312291668557186697918027683670432318895095400549111254310977536",
+        "padding_error": 0,
+        "per_label_upper": "14636343/68719476736",
+        "preparation_abort": "24914280527188547271716637424157803715471214712767288018326911/105312291668557186697918027683670432318895095400549111254310977536",
+        "synthesis_error": 0
+      },
+      "expected_attempts_if_started": "1197343781773817495439450035025/633825300114114700748351602688",
+      "longest_axes": [
+        0,
+        2,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "m": 9,
+      "max_attempts_each": 12,
+      "p": 251,
+      "path": "bennett",
+      "phase_block_calls": 13825,
+      "preparation": {
+        "T_count": 6048,
+        "T_depth": 3456,
+        "depth": 10510,
+        "gates": {
+          "CX": 6936,
+          "H": 1944,
+          "M": 24,
+          "Reset": 222,
+          "T": 3456,
+          "Tdg": 2592,
+          "X": 240
+        },
+        "operations": 15414,
+        "unitaries": 15168
+      },
+      "probes_per_label": 442,
+      "public": [
+        7,
+        176
+      ],
+      "q": 271,
+      "repetitions": [
+        75,
+        75,
+        75,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "sampling": {
+        "T_count": 1238184,
+        "T_depth": 656450,
+        "depth": 1865304,
+        "gates": {
+          "CX": 1247856,
+          "H": 355368,
+          "M": 884,
+          "Reset": 902,
+          "Sdg": 150,
+          "T": 707536,
+          "Tdg": 530648,
+          "X": 9724
+        },
+        "operations": 2853068,
+        "unitaries": 2851282
+      },
+      "whole": {
+        "T_count": 156204744,
+        "T_depth": 78896194,
+        "depth": 212035041,
+        "gates": {
+          "CX": 143316400,
+          "H": 44631744,
+          "M": 908,
+          "Reset": 1124,
+          "Sdg": 150,
+          "T": 89259856,
+          "Tdg": 66944888,
+          "X": 827108,
+          "Z": 1
+        },
+        "operations": 344982179,
+        "unitaries": 344980147
+      },
+      "width": {
+        "arithmetic": 284,
+        "preparation": 29,
+        "sampling": 42,
+        "whole": 284
+      }
+    },
+    {
+      "acceptance_per_attempt": "4091/4096",
+      "arithmetic": {
+        "T_count": 569607360,
+        "T_depth": 286911760,
+        "depth": 769486883,
+        "gates": {
+          "CX": 520767564,
+          "H": 162744960,
+          "T": 325489920,
+          "Tdg": 244117440,
+          "X": 2608376,
+          "Z": 1
+        },
+        "operations": 1255728261,
+        "unitaries": 1255728261
+      },
+      "arithmetic_native": {
+        "CCX": 81372480,
+        "CX": 32532684,
+        "X": 2608376,
+        "Z": 1
+      },
+      "bound": {
+        "compiled_recovery_lower": "4709375790228918983945/4710844304697994510336",
+        "epsilon": "1/1000",
+        "ideal": "16736280/16736281",
+        "joint_TV_upper": "87727553935/281474976710656",
+        "padding_error": 0,
+        "per_label_upper": "5303265/34359738368",
+        "preparation_abort": "838860175/281474976710656",
+        "synthesis_error": 0
+      },
+      "expected_attempts_if_started": "4101/4096",
+      "longest_axes": [
+        0,
+        2,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3
+      ],
+      "m": 12,
+      "max_attempts_each": 2,
+      "p": 4091,
+      "path": "bennett",
+      "phase_block_calls": 25193,
+      "preparation": {
+        "T_count": 1344,
+        "T_depth": 768,
+        "depth": 2326,
+        "gates": {
+          "CX": 1540,
+          "H": 432,
+          "M": 4,
+          "Reset": 28,
+          "T": 768,
+          "Tdg": 576,
+          "X": 88
+        },
+        "operations": 3436,
+        "unitaries": 3404
+      },
+      "probes_per_label": 561,
+      "public": [
+        5,
+        2364
+      ],
+      "q": 4091,
+      "repetitions": [
+        77,
+        77,
+        77,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33
+      ],
+      "sampling": {
+        "T_count": 2042854,
+        "T_depth": 1082356,
+        "depth": 3076636,
+        "gates": {
+          "CX": 2066856,
+          "H": 585684,
+          "M": 1122,
+          "Reset": 1146,
+          "Sdg": 154,
+          "T": 1167364,
+          "Tdg": 875490,
+          "X": 25806
+        },
+        "operations": 4723622,
+        "unitaries": 4721354
+      },
+      "whole": {
+        "T_count": 571651558,
+        "T_depth": 287994884,
+        "depth": 772565845,
+        "gates": {
+          "CX": 522835960,
+          "H": 163331076,
+          "M": 1126,
+          "Reset": 1174,
+          "Sdg": 154,
+          "T": 326658052,
+          "Tdg": 244993506,
+          "X": 2634270,
+          "Z": 1
+        },
+        "operations": 1260455319,
+        "unitaries": 1260453019
+      },
+      "width": {
+        "arithmetic": 422,
+        "preparation": 38,
+        "sampling": 54,
+        "whole": 422
+      }
+    },
+    {
+      "acceptance_per_attempt": "65407/65536",
+      "arithmetic": {
+        "T_count": 1713536608,
+        "T_depth": 861700944,
+        "depth": 2308161939,
+        "gates": {
+          "CX": 1563109772,
+          "H": 489581888,
+          "T": 979163776,
+          "Tdg": 734372832,
+          "X": 7122224,
+          "Z": 1
+        },
+        "operations": 3773350493,
+        "unitaries": 3773350493
+      },
+      "arithmetic_native": {
+        "CCX": 244790944,
+        "CX": 94364108,
+        "X": 7122224,
+        "Z": 1
+      },
+      "bound": {
+        "compiled_recovery_lower": "78886615263756037130448651009/78916566625071893867118198784",
+        "epsilon": "1/1000",
+        "ideal": "4278075648/4278075649",
+        "joint_TV_upper": "7001125114772991/18446744073709551616",
+        "padding_error": 0,
+        "per_label_upper": "51097425/274877906944",
+        "preparation_abort": "142944824622591/18446744073709551616",
+        "synthesis_error": 0
+      },
+      "expected_attempts_if_started": "65665/65536",
+      "longest_axes": [
+        0,
+        2,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3
+      ],
+      "m": 16,
+      "max_attempts_each": 2,
+      "p": 65519,
+      "path": "bennett",
+      "phase_block_calls": 48169,
+      "preparation": {
+        "T_count": 1792,
+        "T_depth": 1024,
+        "depth": 3094,
+        "gates": {
+          "CX": 2052,
+          "H": 576,
+          "M": 4,
+          "Reset": 36,
+          "T": 1024,
+          "Tdg": 768,
+          "X": 120
+        },
+        "operations": 4580,
+        "unitaries": 4540
+      },
+      "probes_per_label": 699,
+      "public": [
+        3,
+        51096
+      ],
+      "q": 65407,
+      "repetitions": [
+        79,
+        79,
+        79,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33
+      ],
+      "sampling": {
+        "T_count": 3328322,
+        "T_depth": 1762496,
+        "depth": 5007954,
+        "gates": {
+          "CX": 3369312,
+          "H": 953436,
+          "M": 1398,
+          "Reset": 1430,
+          "Sdg": 158,
+          "T": 1901900,
+          "Tdg": 1426422,
+          "X": 43338
+        },
+        "operations": 7697394,
+        "unitaries": 7694566
+      },
+      "whole": {
+        "T_count": 1716866722,
+        "T_depth": 863464464,
+        "depth": 2313172987,
+        "gates": {
+          "CX": 1566481136,
+          "H": 490535900,
+          "M": 1402,
+          "Reset": 1466,
+          "Sdg": 158,
+          "T": 981066700,
+          "Tdg": 735800022,
+          "X": 7165682,
+          "Z": 1
+        },
+        "operations": 3781052467,
+        "unitaries": 3781049599
+      },
+      "width": {
+        "arithmetic": 562,
+        "preparation": 50,
+        "sampling": 70,
+        "whole": 562
+      }
+    }
+  ],
+  "qpu_seconds": 0
+}
