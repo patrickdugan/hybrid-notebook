@@ -1,0 +1,26 @@
+name: TGB-10 coherent spacetime
+on:
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/tg10_coherent_spacetime/**'
+      - '.github/workflows/tgb10-coherent-spacetime.yml'
+  push:
+    branches: ['research/tgb10-coherent-spacetime-*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CPU dependencies
+        run: python -m pip install -r research/tensor_geometry/tg10_coherent_spacetime/requirements.txt
+      - name: Verify the bundle, graph certificates and exact memory frontiers
+        run: python research/tensor_geometry/tg10_coherent_spacetime/verify.py
