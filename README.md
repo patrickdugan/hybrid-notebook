@@ -127,3 +127,5 @@ node paper/strategy9/ix43q_r1_replicated/analyze.mjs power
 python paper/strategy9/ix43q_r1_replicated/build.py build --out /tmp/ix43q-r1-frozen
 ```
 Source CI passed both checks at `7195e886481ff7d8ea5a844f287933f2c7425da9`. No hardware authorization transfers with this mirror.
+
+[TGB-05](research/tensor_geometry/tg05_clean_mac/README.md) supplies a focused Astra 6.3 Max goal for a clean modular multiply-accumulate circuit. It includes a verified modular-adder seed and a conditional 128-to-124-qubit schedule projection; the fused native circuit is the next research task.

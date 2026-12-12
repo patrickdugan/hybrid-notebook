@@ -1,0 +1,31 @@
+name: TGB-05 clean MAC seed
+on:
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/tg05_clean_mac/**'
+      - '.github/workflows/tgb05-clean-mac-seed.yml'
+  push:
+    branches:
+      - 'research/tensor-qpeak-20261211'
+      - 'research/tgb05-clean-mac-*'
+    paths:
+      - 'research/tensor_geometry/tg05_clean_mac/**'
+      - '.github/workflows/tgb05-clean-mac-seed.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify native adder ingredient and conditional schedule
+        run: python research/tensor_geometry/tg05_clean_mac/adder_seed.py --verify
+      - name: Verify immutable TGB-04 reproduction archive
+        run: python research/tensor_geometry/tg04_qpeak/package_bundle.py --verify
