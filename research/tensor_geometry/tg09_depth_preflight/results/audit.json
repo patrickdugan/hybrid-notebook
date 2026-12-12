@@ -1,0 +1,957 @@
+{
+  "baseline_commit": "69189ab7019a0b50bfebd8837238025467bd4e0a",
+  "lowering_certificate": {
+    "basis_phases": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "clean_ancillas": 0,
+    "exact": true,
+    "final_parities": [
+      1,
+      2,
+      4
+    ],
+    "initial_parities": [
+      1,
+      2,
+      4
+    ],
+    "target_phases": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "terms": [
+      {
+        "coefficient": 1,
+        "mask": 7
+      },
+      {
+        "coefficient": -1,
+        "mask": 3
+      },
+      {
+        "coefficient": 1,
+        "mask": 1
+      },
+      {
+        "coefficient": -1,
+        "mask": 6
+      },
+      {
+        "coefficient": 1,
+        "mask": 4
+      },
+      {
+        "coefficient": 1,
+        "mask": 2
+      },
+      {
+        "coefficient": -1,
+        "mask": 5
+      }
+    ],
+    "units": "pi/4 modulo 8"
+  },
+  "profiles": [
+    {
+      "arms": [
+        {
+          "arithmetic": {
+            "T_count": 4110736,
+            "T_depth": 2100924,
+            "depth": 5696162,
+            "gates": {
+              "CX": 3826752,
+              "H": 1174496,
+              "T": 2348992,
+              "Tdg": 1761744,
+              "X": 28502,
+              "Z": 1
+            },
+            "operations": 9140487,
+            "unitaries": 9140487
+          },
+          "arithmetic_barriers": true,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 4483782,
+            "T_depth": 2299304,
+            "depth": 6262372,
+            "gates": {
+              "CX": 4203272,
+              "H": 1282132,
+              "M": 546,
+              "Reset": 610,
+              "Sdg": 138,
+              "T": 2562212,
+              "Tdg": 1921570,
+              "X": 32308,
+              "Z": 1
+            },
+            "operations": 10002789,
+            "unitaries": 10001633
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 4110736,
+            "T_depth": 2097173,
+            "depth": 5684626,
+            "gates": {
+              "CX": 3826752,
+              "H": 1174496,
+              "T": 2348992,
+              "Tdg": 1761744,
+              "X": 28502,
+              "Z": 1
+            },
+            "operations": 9140487,
+            "unitaries": 9140487
+          },
+          "arithmetic_barriers": false,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 4483782,
+            "T_depth": 2295553,
+            "depth": 6250836,
+            "gates": {
+              "CX": 4203272,
+              "H": 1282132,
+              "M": 546,
+              "Reset": 610,
+              "Sdg": 138,
+              "T": 2562212,
+              "Tdg": 1921570,
+              "X": 32308,
+              "Z": 1
+            },
+            "operations": 10002789,
+            "unitaries": 10001633
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 4110736,
+            "T_depth": 1342391,
+            "depth": 5801399,
+            "gates": {
+              "CX": 4414000,
+              "H": 1174496,
+              "T": 2348992,
+              "Tdg": 1761744,
+              "X": 28502,
+              "Z": 1
+            },
+            "operations": 9727735,
+            "unitaries": 9727735
+          },
+          "arithmetic_barriers": true,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 4483782,
+            "T_depth": 1540771,
+            "depth": 6367609,
+            "gates": {
+              "CX": 4790520,
+              "H": 1282132,
+              "M": 546,
+              "Reset": 610,
+              "Sdg": 138,
+              "T": 2562212,
+              "Tdg": 1921570,
+              "X": 32308,
+              "Z": 1
+            },
+            "operations": 10590037,
+            "unitaries": 10588881
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 4110736,
+            "T_depth": 1339804,
+            "depth": 5790464,
+            "gates": {
+              "CX": 4414000,
+              "H": 1174496,
+              "T": 2348992,
+              "Tdg": 1761744,
+              "X": 28502,
+              "Z": 1
+            },
+            "operations": 9727735,
+            "unitaries": 9727735
+          },
+          "arithmetic_barriers": false,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 4483782,
+            "T_depth": 1538184,
+            "depth": 6356674,
+            "gates": {
+              "CX": 4790520,
+              "H": 1282132,
+              "M": 546,
+              "Reset": 610,
+              "Sdg": 138,
+              "T": 2562212,
+              "Tdg": 1921570,
+              "X": 32308,
+              "Z": 1
+            },
+            "operations": 10590037,
+            "unitaries": 10588881
+          }
+        }
+      ],
+      "native_CCX": 587248,
+      "p": 7,
+      "path": "minimum",
+      "phase_block_calls": 1779,
+      "public": [
+        6,
+        5
+      ],
+      "q": 11,
+      "recovery_certificate": {
+        "compiled_recovery_lower": "2212162626040186196537/2232056032918855745536",
+        "epsilon": "1/1000",
+        "ideal": "120/121",
+        "joint_TV_upper": "11955890950082623/18446744073709551616",
+        "padding_error": 0,
+        "per_label_upper": "32039733/137438953472",
+        "preparation_abort": "3355290612109375/18446744073709551616",
+        "synthesis_error": 0
+      },
+      "width": {
+        "arithmetic": 88,
+        "preparation": 14,
+        "sampling": 22,
+        "whole": 88
+      }
+    },
+    {
+      "arms": [
+        {
+          "arithmetic": {
+            "T_count": 3931536,
+            "T_depth": 2007564,
+            "depth": 5437518,
+            "gates": {
+              "CX": 3653448,
+              "H": 1123296,
+              "T": 2246592,
+              "Tdg": 1684944,
+              "X": 26702,
+              "Z": 1
+            },
+            "operations": 8734983,
+            "unitaries": 8734983
+          },
+          "arithmetic_barriers": true,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 4303910,
+            "T_depth": 2205560,
+            "depth": 6002460,
+            "gates": {
+              "CX": 4029034,
+              "H": 1230716,
+              "M": 540,
+              "Reset": 580,
+              "Sdg": 138,
+              "T": 2459428,
+              "Tdg": 1844482,
+              "X": 30472,
+              "Z": 1
+            },
+            "operations": 9595391,
+            "unitaries": 9594271
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 3931536,
+            "T_depth": 2004451,
+            "depth": 5427930,
+            "gates": {
+              "CX": 3653448,
+              "H": 1123296,
+              "T": 2246592,
+              "Tdg": 1684944,
+              "X": 26702,
+              "Z": 1
+            },
+            "operations": 8734983,
+            "unitaries": 8734983
+          },
+          "arithmetic_barriers": false,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 4303910,
+            "T_depth": 2202447,
+            "depth": 5992872,
+            "gates": {
+              "CX": 4029034,
+              "H": 1230716,
+              "M": 540,
+              "Reset": 580,
+              "Sdg": 138,
+              "T": 2459428,
+              "Tdg": 1844482,
+              "X": 30472,
+              "Z": 1
+            },
+            "operations": 9595391,
+            "unitaries": 9594271
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 3931536,
+            "T_depth": 1282531,
+            "depth": 5541075,
+            "gates": {
+              "CX": 4215096,
+              "H": 1123296,
+              "T": 2246592,
+              "Tdg": 1684944,
+              "X": 26702,
+              "Z": 1
+            },
+            "operations": 9296631,
+            "unitaries": 9296631
+          },
+          "arithmetic_barriers": true,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 4303910,
+            "T_depth": 1480527,
+            "depth": 6106017,
+            "gates": {
+              "CX": 4590682,
+              "H": 1230716,
+              "M": 540,
+              "Reset": 580,
+              "Sdg": 138,
+              "T": 2459428,
+              "Tdg": 1844482,
+              "X": 30472,
+              "Z": 1
+            },
+            "operations": 10157039,
+            "unitaries": 10155919
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 3931536,
+            "T_depth": 1280280,
+            "depth": 5531984,
+            "gates": {
+              "CX": 4215096,
+              "H": 1123296,
+              "T": 2246592,
+              "Tdg": 1684944,
+              "X": 26702,
+              "Z": 1
+            },
+            "operations": 9296631,
+            "unitaries": 9296631
+          },
+          "arithmetic_barriers": false,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 4303910,
+            "T_depth": 1478276,
+            "depth": 6096926,
+            "gates": {
+              "CX": 4590682,
+              "H": 1230716,
+              "M": 540,
+              "Reset": 580,
+              "Sdg": 138,
+              "T": 2459428,
+              "Tdg": 1844482,
+              "X": 30472,
+              "Z": 1
+            },
+            "operations": 10157039,
+            "unitaries": 10155919
+          }
+        }
+      ],
+      "native_CCX": 561648,
+      "p": 7,
+      "path": "minimum",
+      "phase_block_calls": 1795,
+      "public": [
+        2,
+        2
+      ],
+      "q": 13,
+      "recovery_certificate": {
+        "compiled_recovery_lower": "184545204266433/185817465094144",
+        "epsilon": "1/1000",
+        "ideal": "168/169",
+        "joint_TV_upper": "1022184615/1099511627776",
+        "padding_error": 0,
+        "per_label_upper": "32039733/137438953472",
+        "preparation_abort": "509548887/1099511627776",
+        "synthesis_error": 0
+      },
+      "width": {
+        "arithmetic": 88,
+        "preparation": 14,
+        "sampling": 22,
+        "whole": 88
+      }
+    },
+    {
+      "arms": [
+        {
+          "arithmetic": {
+            "T_count": 9483320,
+            "T_depth": 4824216,
+            "depth": 13031500,
+            "gates": {
+              "CX": 8775456,
+              "H": 2709520,
+              "T": 5419040,
+              "Tdg": 4064280,
+              "X": 68582,
+              "Z": 1
+            },
+            "operations": 21036879,
+            "unitaries": 21036879
+          },
+          "arithmetic_barriers": true,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 10000808,
+            "T_depth": 5099194,
+            "depth": 13814764,
+            "gates": {
+              "CX": 9296430,
+              "H": 2858614,
+              "M": 634,
+              "Reset": 744,
+              "Sdg": 142,
+              "T": 5714764,
+              "Tdg": 4286044,
+              "X": 71730,
+              "Z": 1
+            },
+            "operations": 22229103,
+            "unitaries": 22227725
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 9483320,
+            "T_depth": 4803681,
+            "depth": 12974423,
+            "gates": {
+              "CX": 8775456,
+              "H": 2709520,
+              "T": 5419040,
+              "Tdg": 4064280,
+              "X": 68582,
+              "Z": 1
+            },
+            "operations": 21036879,
+            "unitaries": 21036879
+          },
+          "arithmetic_barriers": false,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 10000808,
+            "T_depth": 5078659,
+            "depth": 13757687,
+            "gates": {
+              "CX": 9296430,
+              "H": 2858614,
+              "M": 634,
+              "Reset": 744,
+              "Sdg": 142,
+              "T": 5714764,
+              "Tdg": 4286044,
+              "X": 71730,
+              "Z": 1
+            },
+            "operations": 22229103,
+            "unitaries": 22227725
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 9483320,
+            "T_depth": 3071228,
+            "depth": 13307202,
+            "gates": {
+              "CX": 10130216,
+              "H": 2709520,
+              "T": 5419040,
+              "Tdg": 4064280,
+              "X": 68582,
+              "Z": 1
+            },
+            "operations": 22391639,
+            "unitaries": 22391639
+          },
+          "arithmetic_barriers": true,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 10000808,
+            "T_depth": 3346206,
+            "depth": 14090466,
+            "gates": {
+              "CX": 10651190,
+              "H": 2858614,
+              "M": 634,
+              "Reset": 744,
+              "Sdg": 142,
+              "T": 5714764,
+              "Tdg": 4286044,
+              "X": 71730,
+              "Z": 1
+            },
+            "operations": 23583863,
+            "unitaries": 23582485
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 9483320,
+            "T_depth": 3057713,
+            "depth": 13250180,
+            "gates": {
+              "CX": 10130216,
+              "H": 2709520,
+              "T": 5419040,
+              "Tdg": 4064280,
+              "X": 68582,
+              "Z": 1
+            },
+            "operations": 22391639,
+            "unitaries": 22391639
+          },
+          "arithmetic_barriers": false,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 10000808,
+            "T_depth": 3332691,
+            "depth": 14033444,
+            "gates": {
+              "CX": 10651190,
+              "H": 2858614,
+              "M": 634,
+              "Reset": 744,
+              "Sdg": 142,
+              "T": 5714764,
+              "Tdg": 4286044,
+              "X": 71730,
+              "Z": 1
+            },
+            "operations": 23583863,
+            "unitaries": 23582485
+          }
+        }
+      ],
+      "native_CCX": 1354760,
+      "p": 11,
+      "path": "minimum",
+      "phase_block_calls": 2593,
+      "public": [
+        8,
+        9
+      ],
+      "q": 17,
+      "recovery_certificate": {
+        "compiled_recovery_lower": "373534087334575354420094466264005313/375143448029141296161328359786151936",
+        "epsilon": "1/1000",
+        "ideal": "288/289",
+        "joint_TV_upper": "1077115847516383509000932317791/1298074214633706907132624082305024",
+        "padding_error": 0,
+        "per_label_upper": "24029799/137438953472",
+        "preparation_abort": "623205777965605438255224609375/1298074214633706907132624082305024",
+        "synthesis_error": 0
+      },
+      "width": {
+        "arithmetic": 120,
+        "preparation": 17,
+        "sampling": 26,
+        "whole": 120
+      }
+    },
+    {
+      "arms": [
+        {
+          "arithmetic": {
+            "T_count": 14241024,
+            "T_depth": 7225620,
+            "depth": 19482830,
+            "gates": {
+              "CX": 13139720,
+              "H": 4068864,
+              "T": 8137728,
+              "Tdg": 6103296,
+              "X": 77622,
+              "Z": 1
+            },
+            "operations": 31527231,
+            "unitaries": 31527231
+          },
+          "arithmetic_barriers": true,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 14756552,
+            "T_depth": 7499478,
+            "depth": 20263360,
+            "gates": {
+              "CX": 13660108,
+              "H": 4217328,
+              "M": 620,
+              "Reset": 660,
+              "Sdg": 142,
+              "T": 8432332,
+              "Tdg": 6324220,
+              "X": 83194,
+              "Z": 1
+            },
+            "operations": 32718605,
+            "unitaries": 32717325
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 14241024,
+            "T_depth": 7198078,
+            "depth": 19406891,
+            "gates": {
+              "CX": 13139720,
+              "H": 4068864,
+              "T": 8137728,
+              "Tdg": 6103296,
+              "X": 77622,
+              "Z": 1
+            },
+            "operations": 31527231,
+            "unitaries": 31527231
+          },
+          "arithmetic_barriers": false,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 14756552,
+            "T_depth": 7471936,
+            "depth": 20187421,
+            "gates": {
+              "CX": 13660108,
+              "H": 4217328,
+              "M": 620,
+              "Reset": 660,
+              "Sdg": 142,
+              "T": 8432332,
+              "Tdg": 6324220,
+              "X": 83194,
+              "Z": 1
+            },
+            "operations": 32718605,
+            "unitaries": 32717325
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 14241024,
+            "T_depth": 4589449,
+            "depth": 19923493,
+            "gates": {
+              "CX": 15174152,
+              "H": 4068864,
+              "T": 8137728,
+              "Tdg": 6103296,
+              "X": 77622,
+              "Z": 1
+            },
+            "operations": 33561663,
+            "unitaries": 33561663
+          },
+          "arithmetic_barriers": true,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 14756552,
+            "T_depth": 4863307,
+            "depth": 20704023,
+            "gates": {
+              "CX": 15694540,
+              "H": 4217328,
+              "M": 620,
+              "Reset": 660,
+              "Sdg": 142,
+              "T": 8432332,
+              "Tdg": 6324220,
+              "X": 83194,
+              "Z": 1
+            },
+            "operations": 34753037,
+            "unitaries": 34751757
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 14241024,
+            "T_depth": 4571686,
+            "depth": 19846983,
+            "gates": {
+              "CX": 15174152,
+              "H": 4068864,
+              "T": 8137728,
+              "Tdg": 6103296,
+              "X": 77622,
+              "Z": 1
+            },
+            "operations": 33561663,
+            "unitaries": 33561663
+          },
+          "arithmetic_barriers": false,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 14756552,
+            "T_depth": 4845544,
+            "depth": 20627513,
+            "gates": {
+              "CX": 15694540,
+              "H": 4217328,
+              "M": 620,
+              "Reset": 660,
+              "Sdg": 142,
+              "T": 8432332,
+              "Tdg": 6324220,
+              "X": 83194,
+              "Z": 1
+            },
+            "operations": 34753037,
+            "unitaries": 34751757
+          }
+        }
+      ],
+      "native_CCX": 2034432,
+      "p": 31,
+      "path": "minimum",
+      "phase_block_calls": 2715,
+      "public": [
+        6,
+        20
+      ],
+      "q": 29,
+      "recovery_certificate": {
+        "compiled_recovery_lower": "923123567782905/924689278959616",
+        "epsilon": "1/1000",
+        "ideal": "840/841",
+        "joint_TV_upper": "554339535/1099511627776",
+        "padding_error": 0,
+        "per_label_upper": "24029799/137438953472",
+        "preparation_abort": "169862751/1099511627776",
+        "synthesis_error": 0
+      },
+      "width": {
+        "arithmetic": 147,
+        "preparation": 17,
+        "sampling": 26,
+        "whole": 147
+      }
+    },
+    {
+      "arms": [
+        {
+          "arithmetic": {
+            "T_count": 8824760,
+            "T_depth": 4490328,
+            "depth": 12132732,
+            "gates": {
+              "CX": 8169780,
+              "H": 2521360,
+              "T": 5042720,
+              "Tdg": 3782040,
+              "X": 64066,
+              "Z": 1
+            },
+            "operations": 19579967,
+            "unitaries": 19579967
+          },
+          "arithmetic_barriers": true,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 9342248,
+            "T_depth": 4765306,
+            "depth": 12915996,
+            "gates": {
+              "CX": 8690754,
+              "H": 2670454,
+              "M": 634,
+              "Reset": 744,
+              "Sdg": 142,
+              "T": 5338444,
+              "Tdg": 4003804,
+              "X": 67214,
+              "Z": 1
+            },
+            "operations": 20772191,
+            "unitaries": 20770813
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 8824760,
+            "T_depth": 4480561,
+            "depth": 12104300,
+            "gates": {
+              "CX": 8169780,
+              "H": 2521360,
+              "T": 5042720,
+              "Tdg": 3782040,
+              "X": 64066,
+              "Z": 1
+            },
+            "operations": 19579967,
+            "unitaries": 19579967
+          },
+          "arithmetic_barriers": false,
+          "lowering": "tgb08",
+          "whole": {
+            "T_count": 9342248,
+            "T_depth": 4755539,
+            "depth": 12887564,
+            "gates": {
+              "CX": 8690754,
+              "H": 2670454,
+              "M": 634,
+              "Reset": 744,
+              "Sdg": 142,
+              "T": 5338444,
+              "Tdg": 4003804,
+              "X": 67214,
+              "Z": 1
+            },
+            "operations": 20772191,
+            "unitaries": 20770813
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 8824760,
+            "T_depth": 2858876,
+            "depth": 12387506,
+            "gates": {
+              "CX": 9430460,
+              "H": 2521360,
+              "T": 5042720,
+              "Tdg": 3782040,
+              "X": 64066,
+              "Z": 1
+            },
+            "operations": 20840647,
+            "unitaries": 20840647
+          },
+          "arithmetic_barriers": true,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 9342248,
+            "T_depth": 3133854,
+            "depth": 13170770,
+            "gates": {
+              "CX": 9951434,
+              "H": 2670454,
+              "M": 634,
+              "Reset": 744,
+              "Sdg": 142,
+              "T": 5338444,
+              "Tdg": 4003804,
+              "X": 67214,
+              "Z": 1
+            },
+            "operations": 22032871,
+            "unitaries": 22031493
+          }
+        },
+        {
+          "arithmetic": {
+            "T_count": 8824760,
+            "T_depth": 2852284,
+            "depth": 12359905,
+            "gates": {
+              "CX": 9430460,
+              "H": 2521360,
+              "T": 5042720,
+              "Tdg": 3782040,
+              "X": 64066,
+              "Z": 1
+            },
+            "operations": 20840647,
+            "unitaries": 20840647
+          },
+          "arithmetic_barriers": false,
+          "lowering": "parity3",
+          "whole": {
+            "T_count": 9342248,
+            "T_depth": 3127262,
+            "depth": 13143169,
+            "gates": {
+              "CX": 9951434,
+              "H": 2670454,
+              "M": 634,
+              "Reset": 744,
+              "Sdg": 142,
+              "T": 5338444,
+              "Tdg": 4003804,
+              "X": 67214,
+              "Z": 1
+            },
+            "operations": 22032871,
+            "unitaries": 22031493
+          }
+        }
+      ],
+      "native_CCX": 1260680,
+      "p": 11,
+      "path": "eight",
+      "phase_block_calls": 2433,
+      "public": [
+        8,
+        9
+      ],
+      "q": 17,
+      "recovery_certificate": {
+        "compiled_recovery_lower": "373534087334575354420094466264005313/375143448029141296161328359786151936",
+        "epsilon": "1/1000",
+        "ideal": "288/289",
+        "joint_TV_upper": "1077115847516383509000932317791/1298074214633706907132624082305024",
+        "padding_error": 0,
+        "per_label_upper": "24029799/137438953472",
+        "preparation_abort": "623205777965605438255224609375/1298074214633706907132624082305024",
+        "synthesis_error": 0
+      },
+      "width": {
+        "arithmetic": 124,
+        "preparation": 17,
+        "sampling": 26,
+        "whole": 124
+      }
+    }
+  ],
+  "qpu_seconds": 0,
+  "scope": "arithmetic-only barrier relaxation and exact zero-ancilla lowering"
+}
