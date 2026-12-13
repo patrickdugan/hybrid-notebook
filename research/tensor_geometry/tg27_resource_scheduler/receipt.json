@@ -1,0 +1,2873 @@
+{
+  "schema": "tgb27-v1",
+  "model": "unit tuple rounds; dense output rows; pinned children; static fork reservation",
+  "tests": {
+    "exactRoundCases": 90,
+    "exactRoundTraceChecks": 57,
+    "staticBudgetOracleCases": 90,
+    "staticPlanChecks": 302,
+    "perfectScheduleChecks": 6,
+    "decoderChecks": 6,
+    "lowerBoundChecks": 275,
+    "dynamicSchedulesChecked": 120,
+    "dynamicDeadlocks": 180
+  },
+  "small": [
+    {
+      "n": 3,
+      "case": 0,
+      "tree": "[0,[1,2]]",
+      "rows": [
+        {
+          "P": 1,
+          "M": 11,
+          "round": null,
+          "static": null,
+          "states": 61
+        },
+        {
+          "P": 1,
+          "M": 12,
+          "round": 24,
+          "static": 24,
+          "states": 141
+        },
+        {
+          "P": 1,
+          "M": 14,
+          "round": 24,
+          "static": 24,
+          "states": 141
+        },
+        {
+          "P": 1,
+          "M": 17,
+          "round": 24,
+          "static": 24,
+          "states": 169
+        },
+        {
+          "P": 2,
+          "M": 11,
+          "round": null,
+          "static": null,
+          "states": 61
+        },
+        {
+          "P": 2,
+          "M": 12,
+          "round": 12,
+          "static": 12,
+          "states": 141
+        },
+        {
+          "P": 2,
+          "M": 14,
+          "round": 12,
+          "static": 12,
+          "states": 141
+        },
+        {
+          "P": 2,
+          "M": 17,
+          "round": 12,
+          "static": 12,
+          "states": 169
+        },
+        {
+          "P": 4,
+          "M": 11,
+          "round": null,
+          "static": null,
+          "states": 61
+        },
+        {
+          "P": 4,
+          "M": 12,
+          "round": 6,
+          "static": 6,
+          "states": 141
+        },
+        {
+          "P": 4,
+          "M": 14,
+          "round": 6,
+          "static": 6,
+          "states": 141
+        },
+        {
+          "P": 4,
+          "M": 17,
+          "round": 6,
+          "static": 6,
+          "states": 169
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "case": 1,
+      "tree": "[[0,1],2]",
+      "rows": [
+        {
+          "P": 1,
+          "M": 9,
+          "round": null,
+          "static": null,
+          "states": 43
+        },
+        {
+          "P": 1,
+          "M": 10,
+          "round": 18,
+          "static": 18,
+          "states": 87
+        },
+        {
+          "P": 1,
+          "M": 12,
+          "round": 18,
+          "static": 18,
+          "states": 87
+        },
+        {
+          "P": 1,
+          "M": 15,
+          "round": 18,
+          "static": 18,
+          "states": 99
+        },
+        {
+          "P": 2,
+          "M": 9,
+          "round": null,
+          "static": null,
+          "states": 43
+        },
+        {
+          "P": 2,
+          "M": 10,
+          "round": 9,
+          "static": 9,
+          "states": 87
+        },
+        {
+          "P": 2,
+          "M": 12,
+          "round": 9,
+          "static": 9,
+          "states": 87
+        },
+        {
+          "P": 2,
+          "M": 15,
+          "round": 9,
+          "static": 9,
+          "states": 99
+        },
+        {
+          "P": 4,
+          "M": 9,
+          "round": null,
+          "static": null,
+          "states": 43
+        },
+        {
+          "P": 4,
+          "M": 10,
+          "round": 5,
+          "static": 5,
+          "states": 87
+        },
+        {
+          "P": 4,
+          "M": 12,
+          "round": 5,
+          "static": 5,
+          "states": 87
+        },
+        {
+          "P": 4,
+          "M": 15,
+          "round": 5,
+          "static": 5,
+          "states": 99
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "case": 2,
+      "tree": "[0,[1,2]]",
+      "rows": [
+        {
+          "P": 1,
+          "M": 2,
+          "round": null,
+          "static": null,
+          "states": 19
+        },
+        {
+          "P": 1,
+          "M": 3,
+          "round": 8,
+          "static": 8,
+          "states": 31
+        },
+        {
+          "P": 1,
+          "M": 5,
+          "round": 8,
+          "static": 8,
+          "states": 31
+        },
+        {
+          "P": 2,
+          "M": 2,
+          "round": null,
+          "static": null,
+          "states": 19
+        },
+        {
+          "P": 2,
+          "M": 3,
+          "round": 5,
+          "static": 5,
+          "states": 31
+        },
+        {
+          "P": 2,
+          "M": 5,
+          "round": 5,
+          "static": 5,
+          "states": 31
+        },
+        {
+          "P": 4,
+          "M": 2,
+          "round": null,
+          "static": null,
+          "states": 19
+        },
+        {
+          "P": 4,
+          "M": 3,
+          "round": 4,
+          "static": 4,
+          "states": 31
+        },
+        {
+          "P": 4,
+          "M": 5,
+          "round": 3,
+          "static": 4,
+          "states": 31
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "case": 3,
+      "tree": "[[0,1],2]",
+      "rows": [
+        {
+          "P": 1,
+          "M": 4,
+          "round": null,
+          "static": null,
+          "states": 19
+        },
+        {
+          "P": 1,
+          "M": 5,
+          "round": 9,
+          "static": 9,
+          "states": 32
+        },
+        {
+          "P": 1,
+          "M": 7,
+          "round": 9,
+          "static": 9,
+          "states": 34
+        },
+        {
+          "P": 2,
+          "M": 4,
+          "round": null,
+          "static": null,
+          "states": 19
+        },
+        {
+          "P": 2,
+          "M": 5,
+          "round": 5,
+          "static": 5,
+          "states": 32
+        },
+        {
+          "P": 2,
+          "M": 7,
+          "round": 5,
+          "static": 5,
+          "states": 34
+        },
+        {
+          "P": 4,
+          "M": 4,
+          "round": null,
+          "static": null,
+          "states": 19
+        },
+        {
+          "P": 4,
+          "M": 5,
+          "round": 4,
+          "static": 4,
+          "states": 32
+        },
+        {
+          "P": 4,
+          "M": 7,
+          "round": 3,
+          "static": 4,
+          "states": 34
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "case": 0,
+      "tree": "[[0,1],[2,3]]",
+      "rows": [
+        {
+          "P": 1,
+          "M": 11,
+          "round": null,
+          "static": null,
+          "states": 113
+        },
+        {
+          "P": 1,
+          "M": 12,
+          "round": null,
+          "static": null,
+          "states": 433
+        },
+        {
+          "P": 1,
+          "M": 14,
+          "round": null,
+          "static": null,
+          "states": 433
+        },
+        {
+          "P": 1,
+          "M": 25,
+          "round": 36,
+          "static": 36,
+          "states": 1093
+        },
+        {
+          "P": 2,
+          "M": 11,
+          "round": null,
+          "static": null,
+          "states": 113
+        },
+        {
+          "P": 2,
+          "M": 12,
+          "round": null,
+          "static": null,
+          "states": 433
+        },
+        {
+          "P": 2,
+          "M": 14,
+          "round": null,
+          "static": null,
+          "states": 433
+        },
+        {
+          "P": 2,
+          "M": 25,
+          "round": 18,
+          "static": 18,
+          "states": 1093
+        },
+        {
+          "P": 4,
+          "M": 11,
+          "round": null,
+          "static": null,
+          "states": 113
+        },
+        {
+          "P": 4,
+          "M": 12,
+          "round": null,
+          "static": null,
+          "states": 433
+        },
+        {
+          "P": 4,
+          "M": 14,
+          "round": null,
+          "static": null,
+          "states": 433
+        },
+        {
+          "P": 4,
+          "M": 25,
+          "round": 9,
+          "static": 9,
+          "states": 1093
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "case": 1,
+      "tree": "[[[0,1],2],3]",
+      "rows": [
+        {
+          "P": 1,
+          "M": 11,
+          "round": null,
+          "static": null,
+          "states": 183
+        },
+        {
+          "P": 1,
+          "M": 12,
+          "round": 30,
+          "static": 30,
+          "states": 281
+        },
+        {
+          "P": 1,
+          "M": 14,
+          "round": 30,
+          "static": 30,
+          "states": 435
+        },
+        {
+          "P": 1,
+          "M": 23,
+          "round": 30,
+          "static": 30,
+          "states": 519
+        },
+        {
+          "P": 2,
+          "M": 11,
+          "round": null,
+          "static": null,
+          "states": 183
+        },
+        {
+          "P": 2,
+          "M": 12,
+          "round": 15,
+          "static": 15,
+          "states": 281
+        },
+        {
+          "P": 2,
+          "M": 14,
+          "round": 15,
+          "static": 15,
+          "states": 435
+        },
+        {
+          "P": 2,
+          "M": 23,
+          "round": 15,
+          "static": 15,
+          "states": 519
+        },
+        {
+          "P": 4,
+          "M": 11,
+          "round": null,
+          "static": null,
+          "states": 183
+        },
+        {
+          "P": 4,
+          "M": 12,
+          "round": 8,
+          "static": 8,
+          "states": 281
+        },
+        {
+          "P": 4,
+          "M": 14,
+          "round": 8,
+          "static": 8,
+          "states": 435
+        },
+        {
+          "P": 4,
+          "M": 23,
+          "round": 8,
+          "static": 8,
+          "states": 519
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "case": 2,
+      "tree": "[[0,1],[2,3]]",
+      "rows": [
+        {
+          "P": 1,
+          "M": 2,
+          "round": null,
+          "static": null,
+          "states": 33
+        },
+        {
+          "P": 1,
+          "M": 3,
+          "round": null,
+          "static": null,
+          "states": 83
+        },
+        {
+          "P": 1,
+          "M": 5,
+          "round": 11,
+          "static": 11,
+          "states": 101
+        },
+        {
+          "P": 1,
+          "M": 7,
+          "round": 11,
+          "static": 11,
+          "states": 101
+        },
+        {
+          "P": 2,
+          "M": 2,
+          "round": null,
+          "static": null,
+          "states": 33
+        },
+        {
+          "P": 2,
+          "M": 3,
+          "round": null,
+          "static": null,
+          "states": 83
+        },
+        {
+          "P": 2,
+          "M": 5,
+          "round": 7,
+          "static": 7,
+          "states": 101
+        },
+        {
+          "P": 2,
+          "M": 7,
+          "round": 6,
+          "static": 6,
+          "states": 101
+        },
+        {
+          "P": 4,
+          "M": 2,
+          "round": null,
+          "static": null,
+          "states": 33
+        },
+        {
+          "P": 4,
+          "M": 3,
+          "round": null,
+          "static": null,
+          "states": 83
+        },
+        {
+          "P": 4,
+          "M": 5,
+          "round": 5,
+          "static": 5,
+          "states": 101
+        },
+        {
+          "P": 4,
+          "M": 7,
+          "round": 4,
+          "static": 4,
+          "states": 101
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "case": 3,
+      "tree": "[[[0,1],2],3]",
+      "rows": [
+        {
+          "P": 1,
+          "M": 9,
+          "round": null,
+          "static": null,
+          "states": 129
+        },
+        {
+          "P": 1,
+          "M": 10,
+          "round": 19,
+          "static": 19,
+          "states": 180
+        },
+        {
+          "P": 1,
+          "M": 12,
+          "round": 19,
+          "static": 19,
+          "states": 256
+        },
+        {
+          "P": 1,
+          "M": 15,
+          "round": 19,
+          "static": 19,
+          "states": 268
+        },
+        {
+          "P": 2,
+          "M": 9,
+          "round": null,
+          "static": null,
+          "states": 129
+        },
+        {
+          "P": 2,
+          "M": 10,
+          "round": 10,
+          "static": 10,
+          "states": 180
+        },
+        {
+          "P": 2,
+          "M": 12,
+          "round": 10,
+          "static": 10,
+          "states": 256
+        },
+        {
+          "P": 2,
+          "M": 15,
+          "round": 10,
+          "static": 10,
+          "states": 268
+        },
+        {
+          "P": 4,
+          "M": 9,
+          "round": null,
+          "static": null,
+          "states": 129
+        },
+        {
+          "P": 4,
+          "M": 10,
+          "round": 6,
+          "static": 7,
+          "states": 180
+        },
+        {
+          "P": 4,
+          "M": 12,
+          "round": 6,
+          "static": 7,
+          "states": 256
+        },
+        {
+          "P": 4,
+          "M": 15,
+          "round": 6,
+          "static": 7,
+          "states": 268
+        }
+      ]
+    }
+  ],
+  "staticGaps": [
+    {
+      "n": 3,
+      "case": 2,
+      "P": 4,
+      "M": 5,
+      "round": 3,
+      "static": 4,
+      "states": 31
+    },
+    {
+      "n": 3,
+      "case": 3,
+      "P": 4,
+      "M": 7,
+      "round": 3,
+      "static": 4,
+      "states": 34
+    },
+    {
+      "n": 4,
+      "case": 3,
+      "P": 4,
+      "M": 10,
+      "round": 6,
+      "static": 7,
+      "states": 180
+    },
+    {
+      "n": 4,
+      "case": 3,
+      "P": 4,
+      "M": 12,
+      "round": 6,
+      "static": 7,
+      "states": 256
+    },
+    {
+      "n": 4,
+      "case": 3,
+      "P": 4,
+      "M": 15,
+      "round": 6,
+      "static": 7,
+      "states": 268
+    }
+  ],
+  "large": [
+    {
+      "name": "comb",
+      "peak": 3,
+      "internalWork": 2024,
+      "leafWork": 1022,
+      "serialSpan": 2028,
+      "depth": 255,
+      "totalTableRows": 2035,
+      "frontierPairs": 84466,
+      "rows": [
+        {
+          "P": 1,
+          "lower": 3046,
+          "workLower": 3046,
+          "pathLower": 2028,
+          "minimumStaticMemory": 12,
+          "unlimitedStaticTime": 3046,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 3046,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 64,
+              "time": 3046,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 3046,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 3046,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 3046,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 3046,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 3046,
+              "reservation": 12,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 3046,
+            "reservation": 1026,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 2,
+          "lower": 1523,
+          "workLower": 1523,
+          "pathLower": 1014,
+          "minimumStaticMemory": 12,
+          "unlimitedStaticTime": 1523,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 1523,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 64,
+              "time": 1523,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 1523,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 1523,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 1523,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 1523,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 1523,
+              "reservation": 12,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 1523,
+            "reservation": 1026,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 4,
+          "lower": 762,
+          "workLower": 762,
+          "pathLower": 507,
+          "minimumStaticMemory": 12,
+          "unlimitedStaticTime": 762,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 762,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 64,
+              "time": 762,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 762,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 762,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 762,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 762,
+              "reservation": 12,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 762,
+              "reservation": 12,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 762,
+            "reservation": 1026,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 8,
+          "lower": 381,
+          "workLower": 381,
+          "pathLower": 256,
+          "minimumStaticMemory": 12,
+          "unlimitedStaticTime": 510,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 510,
+              "reservation": 12,
+              "forks": 1,
+              "dynamic": {
+                "time": 382,
+                "peak": 18,
+                "window": 4
+              }
+            },
+            {
+              "M": 64,
+              "time": 510,
+              "reservation": 12,
+              "forks": 1,
+              "dynamic": {
+                "time": 382,
+                "peak": 18,
+                "window": 4
+              }
+            },
+            {
+              "M": 128,
+              "time": 510,
+              "reservation": 12,
+              "forks": 1,
+              "dynamic": {
+                "time": 382,
+                "peak": 18,
+                "window": 4
+              }
+            },
+            {
+              "M": 256,
+              "time": 510,
+              "reservation": 12,
+              "forks": 1,
+              "dynamic": {
+                "time": 382,
+                "peak": 18,
+                "window": 4
+              }
+            },
+            {
+              "M": 512,
+              "time": 510,
+              "reservation": 12,
+              "forks": 1,
+              "dynamic": {
+                "time": 382,
+                "peak": 18,
+                "window": 4
+              }
+            },
+            {
+              "M": 1024,
+              "time": 510,
+              "reservation": 12,
+              "forks": 1
+            },
+            {
+              "M": 4096,
+              "time": 510,
+              "reservation": 12,
+              "forks": 1
+            }
+          ],
+          "layerSchedule": {
+            "time": 383,
+            "reservation": 1026,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 16,
+          "lower": 256,
+          "workLower": 191,
+          "pathLower": 256,
+          "minimumStaticMemory": 12,
+          "unlimitedStaticTime": 502,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 505,
+              "reservation": 30,
+              "forks": 6,
+              "dynamic": {
+                "time": 256,
+                "peak": 20,
+                "window": 4
+              }
+            },
+            {
+              "M": 64,
+              "time": 502,
+              "reservation": 42,
+              "forks": 9,
+              "dynamic": {
+                "time": 256,
+                "peak": 20,
+                "window": 4
+              }
+            },
+            {
+              "M": 128,
+              "time": 502,
+              "reservation": 42,
+              "forks": 9,
+              "dynamic": {
+                "time": 256,
+                "peak": 20,
+                "window": 4
+              }
+            },
+            {
+              "M": 256,
+              "time": 502,
+              "reservation": 42,
+              "forks": 9,
+              "dynamic": {
+                "time": 256,
+                "peak": 20,
+                "window": 4
+              }
+            },
+            {
+              "M": 512,
+              "time": 502,
+              "reservation": 42,
+              "forks": 9,
+              "dynamic": {
+                "time": 256,
+                "peak": 20,
+                "window": 4
+              }
+            },
+            {
+              "M": 1024,
+              "time": 502,
+              "reservation": 42,
+              "forks": 9
+            },
+            {
+              "M": 4096,
+              "time": 502,
+              "reservation": 42,
+              "forks": 9
+            }
+          ],
+          "layerSchedule": {
+            "time": 319,
+            "reservation": 1026,
+            "actualPeak": 1026
+          }
+        }
+      ]
+    },
+    {
+      "name": "span-cap3",
+      "peak": 3,
+      "internalWork": 2030,
+      "leafWork": 1022,
+      "serialSpan": 1014,
+      "depth": 127,
+      "totalTableRows": 2041,
+      "frontierPairs": 83703,
+      "rows": [
+        {
+          "P": 1,
+          "lower": 3052,
+          "workLower": 3052,
+          "pathLower": 1014,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 3052,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 3052,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 64,
+              "time": 3052,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 3052,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 3052,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 3052,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 3052,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 3052,
+              "reservation": 22,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 3052,
+            "reservation": 1046,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 2,
+          "lower": 1526,
+          "workLower": 1526,
+          "pathLower": 507,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 1526,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 1526,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 64,
+              "time": 1526,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 1526,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 1526,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 1526,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 1526,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 1526,
+              "reservation": 22,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 1526,
+            "reservation": 1046,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 4,
+          "lower": 763,
+          "workLower": 763,
+          "pathLower": 254,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 764,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 764,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 64,
+              "time": 764,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 764,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 764,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 764,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 764,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 764,
+              "reservation": 22,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 764,
+            "reservation": 1046,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 8,
+          "lower": 382,
+          "workLower": 382,
+          "pathLower": 128,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 383,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 507,
+              "reservation": 22,
+              "forks": 4,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "time": 383,
+              "reservation": 40,
+              "forks": 1,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 383,
+              "reservation": 40,
+              "forks": 1,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 256,
+              "time": 383,
+              "reservation": 40,
+              "forks": 1,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 512,
+              "time": 383,
+              "reservation": 40,
+              "forks": 1,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 1024,
+              "time": 383,
+              "reservation": 40,
+              "forks": 1
+            },
+            {
+              "M": 4096,
+              "time": 383,
+              "reservation": 40,
+              "forks": 1
+            }
+          ],
+          "layerSchedule": {
+            "time": 383,
+            "reservation": 1046,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 16,
+          "lower": 191,
+          "workLower": 191,
+          "pathLower": 128,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 254,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 497,
+              "reservation": 32,
+              "forks": 14,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "time": 254,
+              "reservation": 40,
+              "forks": 5,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 254,
+              "reservation": 40,
+              "forks": 5,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 256,
+              "time": 254,
+              "reservation": 40,
+              "forks": 5,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 512,
+              "time": 254,
+              "reservation": 40,
+              "forks": 5,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 1024,
+              "time": 254,
+              "reservation": 40,
+              "forks": 5
+            },
+            {
+              "M": 4096,
+              "time": 254,
+              "reservation": 40,
+              "forks": 5
+            }
+          ],
+          "layerSchedule": {
+            "time": 192,
+            "reservation": 1046,
+            "actualPeak": 1034
+          }
+        }
+      ]
+    },
+    {
+      "name": "span-cap4",
+      "peak": 4,
+      "internalWork": 2686,
+      "leafWork": 1022,
+      "serialSpan": 686,
+      "depth": 86,
+      "totalTableRows": 2369,
+      "frontierPairs": 75567,
+      "rows": [
+        {
+          "P": 1,
+          "lower": 3708,
+          "workLower": 3708,
+          "pathLower": 686,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 3708,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 3708,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 64,
+              "time": 3708,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 3708,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 3708,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 3708,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 3708,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 3708,
+              "reservation": 22,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 3708,
+            "reservation": 1046,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 2,
+          "lower": 1854,
+          "workLower": 1854,
+          "pathLower": 343,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 1854,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 1854,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 64,
+              "time": 1854,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 1854,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 1854,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 1854,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 1854,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 1854,
+              "reservation": 22,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 1854,
+            "reservation": 1046,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 4,
+          "lower": 927,
+          "workLower": 927,
+          "pathLower": 172,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 928,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 928,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 64,
+              "time": 928,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 928,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 928,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 928,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 928,
+              "reservation": 22,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 928,
+              "reservation": 22,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 928,
+            "reservation": 1046,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 8,
+          "lower": 464,
+          "workLower": 464,
+          "pathLower": 87,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 465,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 548,
+              "reservation": 32,
+              "forks": 3,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "time": 465,
+              "reservation": 40,
+              "forks": 1,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 465,
+              "reservation": 40,
+              "forks": 1,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 256,
+              "time": 465,
+              "reservation": 40,
+              "forks": 1,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 512,
+              "time": 465,
+              "reservation": 40,
+              "forks": 1,
+              "dynamic": {
+                "time": 465,
+                "peak": 352,
+                "window": 4
+              }
+            },
+            {
+              "M": 1024,
+              "time": 465,
+              "reservation": 40,
+              "forks": 1
+            },
+            {
+              "M": 4096,
+              "time": 465,
+              "reservation": 40,
+              "forks": 1
+            }
+          ],
+          "layerSchedule": {
+            "time": 465,
+            "reservation": 1046,
+            "actualPeak": 1026
+          }
+        },
+        {
+          "P": 16,
+          "lower": 232,
+          "workLower": 232,
+          "pathLower": 87,
+          "minimumStaticMemory": 22,
+          "unlimitedStaticTime": 255,
+          "budgets": [
+            {
+              "M": 32,
+              "time": 418,
+              "reservation": 32,
+              "forks": 10,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "time": 255,
+              "reservation": 64,
+              "forks": 3,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 255,
+              "reservation": 64,
+              "forks": 3,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 256,
+              "time": 255,
+              "reservation": 64,
+              "forks": 3,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 512,
+              "time": 255,
+              "reservation": 64,
+              "forks": 3,
+              "dynamic": {
+                "time": 282,
+                "peak": 352,
+                "window": 64
+              }
+            },
+            {
+              "M": 1024,
+              "time": 255,
+              "reservation": 64,
+              "forks": 3
+            },
+            {
+              "M": 4096,
+              "time": 255,
+              "reservation": 64,
+              "forks": 3
+            }
+          ],
+          "layerSchedule": {
+            "time": 233,
+            "reservation": 1046,
+            "actualPeak": 1034
+          }
+        }
+      ]
+    },
+    {
+      "name": "span-cap5",
+      "peak": 5,
+      "internalWork": 6498,
+      "leafWork": 1022,
+      "serialSpan": 286,
+      "depth": 23,
+      "totalTableRows": 4379,
+      "frontierPairs": 56860,
+      "rows": [
+        {
+          "P": 1,
+          "lower": 7520,
+          "workLower": 7520,
+          "pathLower": 286,
+          "minimumStaticMemory": 50,
+          "unlimitedStaticTime": 7520,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true
+            },
+            {
+              "M": 64,
+              "time": 7520,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 7520,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 7520,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 7520,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 7520,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 7520,
+              "reservation": 50,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 7520,
+            "reservation": 1950,
+            "actualPeak": 1330
+          }
+        },
+        {
+          "P": 2,
+          "lower": 3760,
+          "workLower": 3760,
+          "pathLower": 143,
+          "minimumStaticMemory": 50,
+          "unlimitedStaticTime": 3760,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true
+            },
+            {
+              "M": 64,
+              "time": 3760,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 3760,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 3760,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 3760,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 3760,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 3760,
+              "reservation": 50,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 3760,
+            "reservation": 1950,
+            "actualPeak": 1330
+          }
+        },
+        {
+          "P": 4,
+          "lower": 1880,
+          "workLower": 1880,
+          "pathLower": 72,
+          "minimumStaticMemory": 50,
+          "unlimitedStaticTime": 1881,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true
+            },
+            {
+              "M": 64,
+              "time": 1881,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 128,
+              "time": 1881,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 1881,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 1881,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 1881,
+              "reservation": 50,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 1881,
+              "reservation": 50,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 1881,
+            "reservation": 1950,
+            "actualPeak": 1330
+          }
+        },
+        {
+          "P": 8,
+          "lower": 940,
+          "workLower": 940,
+          "pathLower": 37,
+          "minimumStaticMemory": 50,
+          "unlimitedStaticTime": 941,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "time": 1023,
+              "reservation": 56,
+              "forks": 40,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 941,
+              "reservation": 96,
+              "forks": 1,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 256,
+              "time": 941,
+              "reservation": 96,
+              "forks": 1,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 512,
+              "time": 941,
+              "reservation": 96,
+              "forks": 1,
+              "dynamic": {
+                "time": 941,
+                "peak": 258,
+                "window": 16
+              }
+            },
+            {
+              "M": 1024,
+              "time": 941,
+              "reservation": 96,
+              "forks": 1
+            },
+            {
+              "M": 4096,
+              "time": 941,
+              "reservation": 96,
+              "forks": 1
+            }
+          ],
+          "layerSchedule": {
+            "time": 941,
+            "reservation": 1950,
+            "actualPeak": 1330
+          }
+        },
+        {
+          "P": 16,
+          "lower": 470,
+          "workLower": 470,
+          "pathLower": 24,
+          "minimumStaticMemory": 50,
+          "unlimitedStaticTime": 507,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "time": 610,
+              "reservation": 62,
+              "forks": 51,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 513,
+              "reservation": 104,
+              "forks": 41,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 256,
+              "time": 510,
+              "reservation": 200,
+              "forks": 36,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 512,
+              "time": 507,
+              "reservation": 368,
+              "forks": 24,
+              "dynamic": {
+                "time": 476,
+                "peak": 258,
+                "window": 16
+              }
+            },
+            {
+              "M": 1024,
+              "time": 507,
+              "reservation": 368,
+              "forks": 24
+            },
+            {
+              "M": 4096,
+              "time": 507,
+              "reservation": 368,
+              "forks": 24
+            }
+          ],
+          "layerSchedule": {
+            "time": 472,
+            "reservation": 1950,
+            "actualPeak": 1346
+          }
+        }
+      ]
+    },
+    {
+      "name": "span-cap6",
+      "peak": 6,
+      "internalWork": 7310,
+      "leafWork": 1022,
+      "serialSpan": 246,
+      "depth": 20,
+      "totalTableRows": 4481,
+      "frontierPairs": 53754,
+      "rows": [
+        {
+          "P": 1,
+          "lower": 8332,
+          "workLower": 8332,
+          "pathLower": 246,
+          "minimumStaticMemory": 82,
+          "unlimitedStaticTime": 8332,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true
+            },
+            {
+              "M": 64,
+              "blocked": true
+            },
+            {
+              "M": 128,
+              "time": 8332,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 8332,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 8332,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 8332,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 8332,
+              "reservation": 82,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 8332,
+            "reservation": 2670,
+            "actualPeak": 1570
+          }
+        },
+        {
+          "P": 2,
+          "lower": 4166,
+          "workLower": 4166,
+          "pathLower": 123,
+          "minimumStaticMemory": 82,
+          "unlimitedStaticTime": 4166,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true
+            },
+            {
+              "M": 64,
+              "blocked": true
+            },
+            {
+              "M": 128,
+              "time": 4166,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 4166,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 4166,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 4166,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 4166,
+              "reservation": 82,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 4166,
+            "reservation": 2670,
+            "actualPeak": 1570
+          }
+        },
+        {
+          "P": 4,
+          "lower": 2083,
+          "workLower": 2083,
+          "pathLower": 62,
+          "minimumStaticMemory": 82,
+          "unlimitedStaticTime": 2084,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true
+            },
+            {
+              "M": 64,
+              "blocked": true
+            },
+            {
+              "M": 128,
+              "time": 2084,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 2084,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 2084,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 2084,
+              "reservation": 82,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 2084,
+              "reservation": 82,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 2084,
+            "reservation": 2670,
+            "actualPeak": 1570
+          }
+        },
+        {
+          "P": 8,
+          "lower": 1042,
+          "workLower": 1042,
+          "pathLower": 32,
+          "minimumStaticMemory": 82,
+          "unlimitedStaticTime": 1043,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 1060,
+              "reservation": 102,
+              "forks": 43,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 256,
+              "time": 1043,
+              "reservation": 160,
+              "forks": 1,
+              "dynamic": {
+                "time": 1043,
+                "peak": 220,
+                "window": 8
+              }
+            },
+            {
+              "M": 512,
+              "time": 1043,
+              "reservation": 160,
+              "forks": 1,
+              "dynamic": {
+                "time": 1043,
+                "peak": 220,
+                "window": 8
+              }
+            },
+            {
+              "M": 1024,
+              "time": 1043,
+              "reservation": 160,
+              "forks": 1
+            },
+            {
+              "M": 4096,
+              "time": 1043,
+              "reservation": 160,
+              "forks": 1
+            }
+          ],
+          "layerSchedule": {
+            "time": 1043,
+            "reservation": 2670,
+            "actualPeak": 1570
+          }
+        },
+        {
+          "P": 16,
+          "lower": 521,
+          "workLower": 521,
+          "pathLower": 21,
+          "minimumStaticMemory": 82,
+          "unlimitedStaticTime": 531,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 560,
+              "reservation": 102,
+              "forks": 107,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 256,
+              "time": 531,
+              "reservation": 192,
+              "forks": 45,
+              "dynamic": {
+                "time": 526,
+                "peak": 220,
+                "window": 16
+              }
+            },
+            {
+              "M": 512,
+              "time": 531,
+              "reservation": 192,
+              "forks": 45,
+              "dynamic": {
+                "time": 526,
+                "peak": 220,
+                "window": 16
+              }
+            },
+            {
+              "M": 1024,
+              "time": 531,
+              "reservation": 192,
+              "forks": 45
+            },
+            {
+              "M": 4096,
+              "time": 531,
+              "reservation": 192,
+              "forks": 45
+            }
+          ],
+          "layerSchedule": {
+            "time": 523,
+            "reservation": 2670,
+            "actualPeak": 1586
+          }
+        }
+      ]
+    },
+    {
+      "name": "balanced",
+      "peak": 6,
+      "internalWork": 9170,
+      "leafWork": 1022,
+      "serialSpan": 318,
+      "depth": 8,
+      "totalTableRows": 4819,
+      "frontierPairs": 41904,
+      "rows": [
+        {
+          "P": 1,
+          "lower": 10192,
+          "workLower": 10192,
+          "pathLower": 318,
+          "minimumStaticMemory": 102,
+          "unlimitedStaticTime": 10192,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true
+            },
+            {
+              "M": 64,
+              "blocked": true
+            },
+            {
+              "M": 128,
+              "time": 10192,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 10192,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 10192,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 10192,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 10192,
+              "reservation": 102,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 10192,
+            "reservation": 3030,
+            "actualPeak": 2020
+          }
+        },
+        {
+          "P": 2,
+          "lower": 5096,
+          "workLower": 5096,
+          "pathLower": 159,
+          "minimumStaticMemory": 102,
+          "unlimitedStaticTime": 5096,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true
+            },
+            {
+              "M": 64,
+              "blocked": true
+            },
+            {
+              "M": 128,
+              "time": 5096,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 5096,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 5096,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 5096,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 5096,
+              "reservation": 102,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 5096,
+            "reservation": 3030,
+            "actualPeak": 2020
+          }
+        },
+        {
+          "P": 4,
+          "lower": 2548,
+          "workLower": 2548,
+          "pathLower": 80,
+          "minimumStaticMemory": 102,
+          "unlimitedStaticTime": 2549,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true
+            },
+            {
+              "M": 64,
+              "blocked": true
+            },
+            {
+              "M": 128,
+              "time": 2549,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 256,
+              "time": 2549,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 512,
+              "time": 2549,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 1024,
+              "time": 2549,
+              "reservation": 102,
+              "forks": 0
+            },
+            {
+              "M": 4096,
+              "time": 2549,
+              "reservation": 102,
+              "forks": 0
+            }
+          ],
+          "layerSchedule": {
+            "time": 2549,
+            "reservation": 3030,
+            "actualPeak": 2020
+          }
+        },
+        {
+          "P": 8,
+          "lower": 1274,
+          "workLower": 1274,
+          "pathLower": 41,
+          "minimumStaticMemory": 102,
+          "unlimitedStaticTime": 1275,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 1275,
+              "reservation": 102,
+              "forks": 128,
+              "dynamic": {
+                "time": 1275,
+                "peak": 106,
+                "window": 4
+              }
+            },
+            {
+              "M": 256,
+              "time": 1275,
+              "reservation": 102,
+              "forks": 128,
+              "dynamic": {
+                "time": 1275,
+                "peak": 106,
+                "window": 4
+              }
+            },
+            {
+              "M": 512,
+              "time": 1275,
+              "reservation": 102,
+              "forks": 128,
+              "dynamic": {
+                "time": 1275,
+                "peak": 106,
+                "window": 4
+              }
+            },
+            {
+              "M": 1024,
+              "time": 1275,
+              "reservation": 102,
+              "forks": 128
+            },
+            {
+              "M": 4096,
+              "time": 1275,
+              "reservation": 102,
+              "forks": 128
+            }
+          ],
+          "layerSchedule": {
+            "time": 1275,
+            "reservation": 3030,
+            "actualPeak": 2020
+          }
+        },
+        {
+          "P": 16,
+          "lower": 637,
+          "workLower": 637,
+          "pathLower": 22,
+          "minimumStaticMemory": 102,
+          "unlimitedStaticTime": 638,
+          "budgets": [
+            {
+              "M": 32,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 64,
+              "blocked": true,
+              "dynamic": {
+                "blocked": "ALL_WINDOWS_DEADLOCK"
+              }
+            },
+            {
+              "M": 128,
+              "time": 641,
+              "reservation": 108,
+              "forks": 192,
+              "dynamic": {
+                "time": 639,
+                "peak": 118,
+                "window": 16
+              }
+            },
+            {
+              "M": 256,
+              "time": 638,
+              "reservation": 200,
+              "forks": 129,
+              "dynamic": {
+                "time": 639,
+                "peak": 118,
+                "window": 16
+              }
+            },
+            {
+              "M": 512,
+              "time": 638,
+              "reservation": 200,
+              "forks": 129,
+              "dynamic": {
+                "time": 639,
+                "peak": 118,
+                "window": 16
+              }
+            },
+            {
+              "M": 1024,
+              "time": 638,
+              "reservation": 200,
+              "forks": 129
+            },
+            {
+              "M": 4096,
+              "time": 638,
+              "reservation": 200,
+              "forks": 129
+            }
+          ],
+          "layerSchedule": {
+            "time": 638,
+            "reservation": 3030,
+            "actualPeak": 2028
+          }
+        }
+      ]
+    }
+  ],
+  "perfect": [
+    {
+      "n": 256,
+      "missing": -1,
+      "marks": 2,
+      "rounds": 9,
+      "universalProcessorLower": 3970,
+      "universalDenseRowLower": 3036,
+      "balancedExactProcessors": 4000,
+      "balancedExactRows": 3048,
+      "workLowerByRootLevel": [
+        1,
+        2,
+        130,
+        386,
+        898,
+        1922,
+        3970,
+        2018,
+        1018
+      ],
+      "memoryLowerByRootLevel": [
+        3,
+        36,
+        132,
+        324,
+        708,
+        1476,
+        3012,
+        3036,
+        1018
+      ],
+      "balancedLevels": [
+        {
+          "nodes": 256,
+          "work": 1024,
+          "reserve": 1024
+        },
+        {
+          "nodes": 128,
+          "work": 2032,
+          "reserve": 3048
+        },
+        {
+          "nodes": 64,
+          "work": 4000,
+          "reserve": 3024
+        },
+        {
+          "nodes": 32,
+          "work": 1952,
+          "reserve": 1488
+        },
+        {
+          "nodes": 16,
+          "work": 928,
+          "reserve": 720
+        },
+        {
+          "nodes": 8,
+          "work": 416,
+          "reserve": 336
+        },
+        {
+          "nodes": 4,
+          "work": 160,
+          "reserve": 144
+        },
+        {
+          "nodes": 2,
+          "work": 32,
+          "reserve": 48
+        },
+        {
+          "nodes": 1,
+          "work": 4,
+          "reserve": 9
+        }
+      ]
+    },
+    {
+      "n": 256,
+      "missing": 128,
+      "marks": 5,
+      "rounds": 9,
+      "universalProcessorLower": 3781,
+      "universalDenseRowLower": 2982,
+      "balancedExactProcessors": 3936,
+      "balancedExactRows": 3030,
+      "workLowerByRootLevel": [
+        1,
+        2,
+        4,
+        197,
+        709,
+        1733,
+        3781,
+        1973,
+        1009
+      ],
+      "memoryLowerByRootLevel": [
+        3,
+        6,
+        57,
+        234,
+        618,
+        1386,
+        2922,
+        2982,
+        1009
+      ],
+      "balancedLevels": [
+        {
+          "nodes": 256,
+          "work": 1022,
+          "reserve": 1022
+        },
+        {
+          "nodes": 128,
+          "work": 2016,
+          "reserve": 3030
+        },
+        {
+          "nodes": 64,
+          "work": 3936,
+          "reserve": 2992
+        },
+        {
+          "nodes": 32,
+          "work": 1888,
+          "reserve": 1456
+        },
+        {
+          "nodes": 16,
+          "work": 864,
+          "reserve": 688
+        },
+        {
+          "nodes": 8,
+          "work": 352,
+          "reserve": 304
+        },
+        {
+          "nodes": 4,
+          "work": 96,
+          "reserve": 112
+        },
+        {
+          "nodes": 2,
+          "work": 16,
+          "reserve": 28
+        },
+        {
+          "nodes": 1,
+          "work": 2,
+          "reserve": 5
+        }
+      ]
+    }
+  ],
+  "qpu_seconds": 0
+}
