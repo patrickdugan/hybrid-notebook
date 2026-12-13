@@ -1,5 +1,10 @@
 # AT-04 | Stopping bounds and reference-weighted Bellman witnesses
 
+The preparation below remains the baseline. The [stopping audit](STOP.md)
+strengthens (2) and the constrained extension. The [matrix audit](MATRIX.md)
+and [direction-aware proof](DIRECTION.md) give the new certificates.
+See [the calendar](CALENDAR.md) for priced delivery.
+
 This study extends the finite-tree contract in AT-03 NETWORK.md at parent
 `10d8152e92175b3fb9bd67f4a89eb18523b8cb9b`. All rewards below are
 all-run squared overlaps, including invalid leaves as zero. Charges are
@@ -264,5 +269,5 @@ free transitions illustrates the logical limitation, not a quantum
 lower bound on necessary LOCC rounds.
 
 Gravity, noisy hardware, thermodynamic work and arbitrary infinite-round
-LOCC closures remain outside these claims. The new scalar and weighted
-certificates are to be audited independently in the next campaign.
+LOCC closures remain outside these claims. The [report](REPORT.md)
+distinguishes the analytical arguments from the checked scalar lemmas.

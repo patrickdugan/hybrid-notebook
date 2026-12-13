@@ -1,75 +1,95 @@
-# ARITH-TENSOR-04 | Certified stopping and matrix Bellman witnesses
+# ARITH-TENSOR-04 · Certified adaptive transfer
 
-Parent: `10d8152e92175b3fb9bd67f4a89eb18523b8cb9b` (AT-03, PR #95).
-AGENTS.md was absent at the repository root and both existing ancestors
-at the pinned parent. Work in this directory only. Read AT-03 NETWORK.md,
-ORDERED.md and ASSUMPTIONS.md and the new THEOREM.md. The preparation gives
-an exact count-tail envelope, an additive stopping bound for scalar
-rewards, a residual-tolerant Bellman certificate, and a reference-matrix
-weighted passive price with a finite check for positive-fee menus.
+At all-run fidelity **0.9** the rank-three controller costs
+**0.949181111055794089688427**. A competing finite adaptive protocol
+can save at most **0.000000000003073089688427** under the benchmark
+tariff. The controller uses at most one reverse qutrit. The bound
+allows either direction, unlimited reuse and arbitrarily many free
+classical rounds. Both assume the fixed source and ports specified
+in [the proof](DIRECTION.md). The interval does not cover noise or
+the added physical calendar prices.
 
-## Reproduction
+[Results and scope](REPORT.md) · [Program](compile_at04.py) ·
+[Exact certificate](COVER.json) · [Verification receipt](RECEIPT.json) ·
+[Calendar examples](TGB.json) · [Archive](arith_tensor_04.zip) ·
+[Archive digest](BUNDLE.sha256) · [Payload hashes](SHA256SUMS)
 
-Python 3.9+ standard library; no accelerators or paid services.
+## Run the compiler
 
-    python stopping.py --test
-    python stopping.py > replay.json
-    cmp PREFLIGHT.json replay.json
-    sha256sum -c SHA256SUMS
+Use Python 3.12 with assertions enabled in this directory. The first
+three commands need only the standard library. Each compiler command
+returns JSON with the branch instructions, resource ledger, fidelity
+floor, global support and improvements available to competitors.
 
-Nine CPU tests passed, including 120 randomized scalar trees and 120
-rational diagonal crossing checks. The receipt uses rational arithmetic
-except explicitly rounded decimal cutoff diagnostics. Exact rational
-results determine the certificate. No general complex-matrix tests,
-Lean compile, or full adaptive quantum optimizer was run in preparation.
+```sh
+python -B -S qutrit.py
+python -B -S compile_at04.py --target 9/10
+python -B -S compile_at04.py --target 9/10 --tariff calendar --round-charge 1/1000
+python -B compile_at04.py --target 19/20 --matrices
+```
 
-## Astra campaign (6h CPU-only maximum)
+The final command needs NumPy. The exact policy uses ideal radicals
+and Fourier phases. The optional floating matrices are checked
+implementations. [Calendar conventions](CALENDAR.md) specify every
+gate slot, measurement, route, failure flag and separate test charge.
 
-1. Audit the stopping proof and exact survival envelope. Verify all
-   conditioning, pruning, free flagged abort, rounding, tariff and
-   scalar-vs-constrained boundaries. Stress-test with rational trees and
-   actual complex Kraus instruments preserving the reference marginal.
-   Establish any stronger value-gap bound if possible; distinguish
-   sharp residual-tail envelopes from sharp quantum optimization gaps.
-2. Formalize the scalar count-tail recurrence and closed form, cutoff,
-   weighted Cauchy, residual summation and finite-menu checks in Lean
-   where the pinned mathlib supports them. Compile and print axioms.
-   Do not introduce unproved axioms or use sorry/admit. Keep operator
-   arguments outside the checked scope unless actually formalized.
-3. Audit full positive-definite W filtering with noncommuting source
-   and reference matrices, pure-branch refinements and both directions.
-   Reproduce the hard-dimension dual, strict weighted-energy example,
-   and exact unlimited rank-three menu. Test degenerate and zero-ground
-   spectra, failures and use fees. Develop a certified search over W and
-   a, then more expressive history-dependent or block matrix witnesses.
-   Compare against AT-03 exact forward and ordered qubit frontiers;
-   quantify looseness and preserve any counterexample. Every upper
-   certificate must cover all allowed continuous matrix transitions,
-   not just sampled states. Keep reference-preserving feasible circuits
-   for lower bounds.
-4. Use positive tariffs and bounded-depth optimization to certify
-   small higher-rank (r=3..6) mixed-direction examples. Test the
-   residual-tolerant witnesses on actual quantum instruments. Derive
-   useful bounds for a vanishing classical-round price and for bounded
-   quantum-use counts with free classical rounds, if possible. Report
-   exact assumptions, worst-case rates, empirical gaps and open cases.
-   Do not claim that a scalar cutoff proves hard-fidelity feasibility
-   or that the regularized optimum certifies the unpriced value without
-   a valid upper bound.
-5. Add compiler examples only with explicitly charged port use, energy,
-   timing, local instrument rounds and classical communication. Produce
-   an executable adaptive policy plus independently checked global
-   upper witness on its scalar objective and the resulting gap. Separate
-   entry excitation, use fees and integrated energy-time. Compare with
-   AT-03 feedback fixture at identical contracts and ensure all flags
-   and references survive. No unknown-input restart or assumed retry.
-6. Produce REPORT.md, theorem and assumptions updates, exact receipts,
-   tested code, optional compiled Lean source and deterministic archive
-   with SHA-256 manifest. Verify remote commit and archive after pushing
-   to this branch; update its draft PR. Preserve previous directories.
-   Use <=4 CPU threads, <=4 GiB incremental RSS, zero GPU/QPU/Colab.
-   Leave active training untouched. Reserve the last 30 minutes for
-   replay, verification and handoff. Stop after six hours or resource
-   pressure and publish useful partial/negative results and blockers.
+## Evidence
 
-The prep has not launched this campaign. Gravity remains conditional.
+| Question | Argument | Check |
+|---|---|---|
+| How many paid steps suffice at fixed fidelity? | [Stopping with several ceilings](STOP.md) | [Exact bounds](bounds.py), [Lean](Stopping.lean), [dependencies](AXIOMS.txt) |
+| What does one common filter buy? | [Baseline](THEOREM.md), [audit](MATRIX.md) | [Convex search](filters.py) |
+| How is the rank-three interval proved? | [Common ordered basis](DIRECTION.md) | [Rational verifier](qutrit.py), [synthesis](synthesize.py) |
+| Which histories and instruments are covered? | [One reverse slot and mixed examples](MATRIX.md) | [Complex checks](instruments.py), [regressions](test_certificates.py) |
+| How are schedules compared? | [TGB extension](CALENDAR.md) | [Pinned replay](tgb_replay.py), [inputs](INPUTS.zip) |
+
+The [starting instructions](https://github.com/patrickdugan/hybrid-notebook/blob/390ca909e3ebd4e0ff2b8f056e225a566613e854/research/tensor_geometry/arith_tensor_04/README.md)
+and [continuation](CONTINUATION.md) describe the original open bracket.
+[Pins](PINS.json) record the ten starting hashes, parent and toolchains.
+All earlier studies are unchanged.
+
+## Reproduce
+
+Use LF checkout bytes and Python 3.12.10. For numerical replay use
+[the tested versions](requirements.txt). No network service or
+accelerator is needed once dependencies are available.
+
+```sh
+python -B -S replay.py --exact
+python -B replay.py
+python -B replay.py --full --parent
+```
+
+The exact mode checks frozen rational witnesses and hashes. Default
+replay compares both starting receipts, runs 28 tests, rebuilds the
+cover by numerical search, repeats the matrix and convex experiments,
+re-executes the pinned TGB code, checks the stored axiom list and
+reconstructs the byte-identical archive. The full option recompiles
+Lean. The parent option checks the starting commit, its third
+ancestor and the adjacent AT-03 inputs, requiring their Git objects.
+Numerical search bytes can depend on the math libraries and platform.
+A different search output is flagged as drift. The independent
+standard-library certificate verifier is insensitive to solver drift.
+
+For Lean 4.35.0 use built mathlib at
+`56a005855ea17e0b0958f73ec801ae140b0a1679`. Set `LEAN` to the
+executable and `LEAN_PATH` to mathlib and its built dependencies, or
+run from the corresponding Lake environment. The direct command is
+`lean -j1 -M 2400 Stopping.lean`. Only the stated scalar implications
+are kernel checked. The analytical proofs and certificate verification
+are separate.
+
+**From the ZIP**, compare SHA-256 to `BUNDLE.sha256`, extract into
+an empty directory, then run there
+
+```sh
+python -B -S replay.py --payload --exact
+python -B replay.py --payload --full
+```
+
+Omit `--full` when Lean is unavailable. The archive includes the
+pinned parent and nested TGB inputs. No Git history is needed in
+payload mode. For intentional regeneration only, `synthesize.py --write`
+replaces the cover and `replay.py --build` regenerates the remaining
+receipts, manifest, archive and digest. The two files outside the ZIP
+are its own bytes and detached digest.
