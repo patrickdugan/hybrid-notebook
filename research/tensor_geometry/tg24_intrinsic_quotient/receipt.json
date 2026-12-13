@@ -1,0 +1,373 @@
+{
+  "schema": "tgb24-v1",
+  "tests": {
+    "bruteCases": 510,
+    "phaseCells": 8762,
+    "basisInvariance": 224,
+    "treeInvariance": 56,
+    "explicitControls": 6
+  },
+  "controls": [
+    {
+      "p": "XZ",
+      "g": [
+        "ZZ"
+      ],
+      "loc": "AB",
+      "site": "A",
+      "result": null,
+      "cost": null
+    },
+    {
+      "p": "-ZI",
+      "g": [
+        "-ZZ"
+      ],
+      "loc": "AA",
+      "site": "A",
+      "result": "IZ",
+      "cost": 41
+    },
+    {
+      "p": "-Z",
+      "g": [
+        "-Z"
+      ],
+      "loc": "A",
+      "site": "A",
+      "result": "I",
+      "cost": 0
+    },
+    {
+      "p": "-I",
+      "g": [],
+      "loc": "A",
+      "site": "A",
+      "result": "-I",
+      "cost": 25
+    },
+    {
+      "p": "Y",
+      "g": [],
+      "loc": "A",
+      "site": "A",
+      "result": "Y",
+      "cost": 43
+    },
+    {
+      "p": "XI",
+      "g": [
+        "XZ"
+      ],
+      "loc": "AA",
+      "site": "A",
+      "result": "IZ",
+      "cost": 41
+    }
+  ],
+  "scaling": [
+    {
+      "n": 32,
+      "kind": "path",
+      "missing": 1,
+      "generators": 31,
+      "basis": "original",
+      "inputWeight": 22,
+      "optimumWeight": 1,
+      "cost": 239,
+      "width": 4,
+      "joinWidth": 6,
+      "quotientStates": 459,
+      "joinTuples": 690,
+      "peakNodeEntries": 32,
+      "rootLedger": [
+        1,
+        231,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": null
+    },
+    {
+      "n": 32,
+      "kind": "path",
+      "missing": 1,
+      "generators": 31,
+      "basis": "star",
+      "inputWeight": 22,
+      "optimumWeight": 1,
+      "cost": 239,
+      "width": 4,
+      "joinWidth": 6,
+      "quotientStates": 459,
+      "joinTuples": 690,
+      "peakNodeEntries": 32,
+      "rootLedger": [
+        1,
+        231,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": 30
+    },
+    {
+      "n": 128,
+      "kind": "path",
+      "missing": 1,
+      "generators": 127,
+      "basis": "original",
+      "inputWeight": 86,
+      "optimumWeight": 1,
+      "cost": 911,
+      "width": 4,
+      "joinWidth": 6,
+      "quotientStates": 2299,
+      "joinTuples": 4210,
+      "peakNodeEntries": 33,
+      "rootLedger": [
+        1,
+        903,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": null
+    },
+    {
+      "n": 128,
+      "kind": "path",
+      "missing": 1,
+      "generators": 127,
+      "basis": "star",
+      "inputWeight": 86,
+      "optimumWeight": 1,
+      "cost": 911,
+      "width": 4,
+      "joinWidth": 6,
+      "quotientStates": 2299,
+      "joinTuples": 4210,
+      "peakNodeEntries": 33,
+      "rootLedger": [
+        1,
+        903,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": 126
+    },
+    {
+      "n": 256,
+      "kind": "path",
+      "missing": 1,
+      "generators": 255,
+      "basis": "original",
+      "inputWeight": 171,
+      "optimumWeight": 1,
+      "cost": 1807,
+      "width": 4,
+      "joinWidth": 6,
+      "quotientStates": 4819,
+      "joinTuples": 9170,
+      "peakNodeEntries": 33,
+      "rootLedger": [
+        1,
+        1799,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": null
+    },
+    {
+      "n": 256,
+      "kind": "path",
+      "missing": 1,
+      "generators": 255,
+      "basis": "star",
+      "inputWeight": 171,
+      "optimumWeight": 1,
+      "cost": 1807,
+      "width": 4,
+      "joinWidth": 6,
+      "quotientStates": 4819,
+      "joinTuples": 9170,
+      "peakNodeEntries": 33,
+      "rootLedger": [
+        1,
+        1799,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": 254
+    },
+    {
+      "n": 64,
+      "kind": "path",
+      "missing": 1,
+      "generators": 63,
+      "basis": "original",
+      "inputWeight": 43,
+      "optimumWeight": 1,
+      "cost": 463,
+      "width": 4,
+      "joinWidth": 6,
+      "quotientStates": 1059,
+      "joinTuples": 1810,
+      "peakNodeEntries": 33,
+      "rootLedger": [
+        1,
+        455,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": null
+    },
+    {
+      "n": 64,
+      "kind": "path",
+      "missing": 1,
+      "generators": 63,
+      "basis": "star",
+      "inputWeight": 43,
+      "optimumWeight": 1,
+      "cost": 463,
+      "width": 4,
+      "joinWidth": 6,
+      "quotientStates": 1059,
+      "joinTuples": 1810,
+      "peakNodeEntries": 33,
+      "rootLedger": [
+        1,
+        455,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": 62
+    },
+    {
+      "n": 256,
+      "kind": "path",
+      "missing": 85,
+      "generators": 171,
+      "basis": "original",
+      "inputWeight": 199,
+      "optimumWeight": 85,
+      "cost": 131503,
+      "width": 3,
+      "joinWidth": 4,
+      "quotientStates": 2483,
+      "joinTuples": 2746,
+      "peakNodeEntries": 16,
+      "rootLedger": [
+        169,
+        130823,
+        511,
+        0,
+        0
+      ],
+      "cliqueLower": null
+    },
+    {
+      "n": 256,
+      "kind": "path",
+      "missing": 85,
+      "generators": 171,
+      "basis": "star",
+      "inputWeight": 199,
+      "optimumWeight": 85,
+      "cost": 131503,
+      "width": 3,
+      "joinWidth": 4,
+      "quotientStates": 2483,
+      "joinTuples": 2746,
+      "peakNodeEntries": 16,
+      "rootLedger": [
+        169,
+        130823,
+        511,
+        0,
+        0
+      ],
+      "cliqueLower": 170
+    },
+    {
+      "n": 128,
+      "kind": "complete",
+      "missing": 1,
+      "generators": 127,
+      "basis": "original",
+      "inputWeight": 127,
+      "optimumWeight": 1,
+      "cost": 911,
+      "width": 2,
+      "joinWidth": 3,
+      "quotientStates": 1015,
+      "joinTuples": 1008,
+      "peakNodeEntries": 9,
+      "rootLedger": [
+        1,
+        903,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": 126
+    },
+    {
+      "n": 128,
+      "kind": "complete",
+      "missing": 1,
+      "generators": 127,
+      "basis": "star",
+      "inputWeight": 127,
+      "optimumWeight": 1,
+      "cost": 911,
+      "width": 2,
+      "joinWidth": 3,
+      "quotientStates": 1015,
+      "joinTuples": 1008,
+      "peakNodeEntries": 9,
+      "rootLedger": [
+        1,
+        903,
+        7,
+        0,
+        0
+      ],
+      "cliqueLower": 126
+    }
+  ],
+  "negative": [
+    {
+      "kind": "path_interleaved_tree",
+      "n": 64,
+      "blocked": "QUOTIENT_WIDTH_CAP",
+      "width": 63,
+      "joinWidth": 63,
+      "leafWidth": 2
+    },
+    {
+      "kind": "random_graph",
+      "n": 24,
+      "blocked": "QUOTIENT_WIDTH_CAP",
+      "width": 23,
+      "joinWidth": 23,
+      "leafWidth": 2
+    },
+    {
+      "kind": "random_graph",
+      "n": 32,
+      "blocked": "QUOTIENT_WIDTH_CAP",
+      "width": 30,
+      "joinWidth": 31,
+      "leafWidth": 2
+    }
+  ],
+  "qpu_seconds": 0
+}
