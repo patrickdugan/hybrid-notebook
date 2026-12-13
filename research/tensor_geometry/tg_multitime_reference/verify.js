@@ -74,6 +74,21 @@ function overlap(intervals,f){
   const a=R(1,dtotal),mix=cmp(f,a)<=0?R(0):div(sub(f,a),sub(R(1),a));
   return {cuts,lower:str(lb),all_or_nothing_upper:str(mul(R(volume),mix))};
 }
+// Joint branch constraints for two crossing qubit port intervals [0,2],[1,3].
+// Pure branch tensor order is R1,R2,B1,B2. If both exterior cuts
+// have rank one, the exterior legs factor and joint Bell fidelity <=1/4.
+function crossingQubitFrontier(){
+  const points=[];
+  for(let a=0;a<=1;a++)for(let b=0;b<=2;b++)for(let c=0;c<=1;c++){
+    let f=R(1);
+    for(const g of [R(1n<<BigInt(a),2),R(1n<<BigInt(b),4),R(1n<<BigInt(c),2)]){
+      if(cmp(g,f)<0)f=g;
+    }
+    if(a===0&&c===0)f=R(1,4);
+    points.push(pt(f,R(a+b+c)));
+  }
+  return hull(points);
+}
 function run(){
   let tests=0;
   function eq(a,b,label){tests++;if(JSON.stringify(a)!==JSON.stringify(b))throw Error(label+": "+JSON.stringify(a)+" != "+JSON.stringify(b))}
@@ -100,11 +115,15 @@ function run(){
   eq(perfect.lower,"4","perfect overlap");eq(perfect.all_or_nothing_upper,"4","perfect overlap construction");
   const enough=n=>20n*999n**BigInt(n)<=1000n**BigInt(n);
   eq(enough(2994),false,"2994 shots insufficient");eq(enough(2995),true,"2995 shots sufficient");
+  const crossing=crossingQubitFrontier();
+  eq(show(crossing),[["1/4","0"],["1","4"]],"joint crossing-port rank-vector hull");
+  eq(str(at(crossing,R(3,4))),"8/3","exact crossing optimum");
+  eq(str(at(crossing,R(1,2))),"4/3","exact crossing optimum at half");
   const ticks=3657905,rate=single(289,1,R(999,1000));
   return {status:"PASS",tests,arithmetic:"exact BigInt fractions",qpu_seconds:0,
     sequential:{two_stage_frontier:show(backward(two)),two_stage_f_3_4:str(at(backward(two),R(3,4))),marginal_floor:"1",three_stage_frontier:show(backward(three)),
       mixed_examples:mixed.map(stages=>({stages,frontier:show(backward(stages))}))},
-    overlap:{intervals,f:"3/4",...o,exact_at_one:perfect.lower},
+    overlap:{intervals,f:"3/4",...o,exact_at_one:perfect.lower,joint_rank_frontier:show(crossing),exact_at_f_3_4:str(at(crossing,R(3,4)))},
     order17_exact_channel_reference_audit:{dimension:289,target_f:"999/1000",fixed_qubits:9,mean_qubits:str(rate),conditional_clock_ticks:ticks,mean_qubit_ticks:str(mul(rate,R(ticks))),fixed_qubit_ticks:9*ticks,previous_fourier_fixed_floor:25605335,previous_checkpoint_graph_optimum:406475474},
     binomial:{all_pass_shots:2995,confidence:"95% one-sided",lower_f_target:"999/1000"}};
 }

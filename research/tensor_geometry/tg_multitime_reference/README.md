@@ -1,6 +1,6 @@
 # TGB-MT01: Multitime spectral pricing with reference audits
 
-**Status:** exact ideal-model theorems for one port and sequential independent ports; rigorous cut lower bounds for overlapping ports. CPU-only. No hardware claim.
+**Status:** exact ideal-model theorems for one port and sequential independent ports; rigorous cut lower bounds for overlapping ports, and an exact two-crossing-qubit frontier. CPU-only. No hardware claim.
 
 This independent follow-up to *From tensor price to coherent qubit-time* (13 Dec 2026, order-17 note) uses a trusted reference-assisted interface. The note's two-time rank argument is extended to multiple ports with deadlines and a shared acceptance event. The original TGB-12 name already denotes the arithmetic cut project; this study uses TGB-MT01 to avoid a collision.
 
@@ -55,7 +55,23 @@ Now ports can overlap and the verifier defers its measurements, with no test fee
 
 One may substitute measured active-subset acceptance f_A(t) for f. The same all-pass event implies every subset event, so no separate error budget is spent at each cut. Cuts outside active intervals carry only the trivial zero bound. The cut prices in this statement are integrated over disjoint time segments; do not also add a second resource price on the same wires without a valid joint inequality.
 
-At exact acceptance and power-of-two port dimensions the lower bound is attained by storing all active inputs independently. At imperfect acceptance the bound need not be tight. An explicit upper bound uses one common random bit: transmit everything perfectly with probability lambda, otherwise dephase every port. Its success is lambda+(1-lambda)/product_i d_i and its volume is lambda sum_i L_i ceil(log2 d_i). For two qubits with intervals [0,2] and [1,3], at f=3/4 the certified lower bound is 7/3 and this upper bound is 8/3 qubit-ticks. At f=1 both equal 4. The remaining 1/3 gap at f=3/4 is open in this note; do not describe either endpoint as the exact approximate frontier.
+At exact acceptance and power-of-two port dimensions the lower bound is attained by storing all active inputs independently. At imperfect acceptance the bound need not be tight. An explicit upper bound uses one common random bit: transmit everything perfectly with probability lambda, otherwise dephase every port. Its success is lambda+(1-lambda)/product_i d_i and its volume is lambda sum_i L_i ceil(log2 d_i). For two qubits with intervals [0,2] and [1,3], at f=3/4 the pointwise lower bound is 7/3 and this upper bound is 8/3 qubit-ticks. At f=1 both equal 4. A joint rank-vector argument closes this particular gap exactly.
+
+### Exact crossing-port theorem
+
+Order the external legs of the normalized pure branch tensor as R1,R2,B1,B2. Let (r_1,r_2,r_3) be its flattening ranks across the three successive cuts and set b_j=ceil(log2 r_j). The first and last cut separate one qubit, and the middle separates two, so b_1,b_3 <=1 and b_2<=2. The branch volume is at least b_1+b_2+b_3, as the cuts each correspond to a unit-duration interval. Let q be its global two-Bell acceptance.
+
+The ordinary rank witness bounds q by min(2^b_1/2,2^b_2/4,2^b_3/2,1). There is also a joint constraint. If b_1=b_3=0, the normalized pure branch tensor must factor as u_R1 tensor w_R2,B1 tensor v_B2. Contract the two-Bell target against the unit exterior vectors u and v. The resulting vector on the middle legs has norm 1/2; hence q<=1/4 regardless of the middle rank. The proof uses pure refined histories, and averaging gives the mixed-state result without treating classical records as qubits.
+
+If q>1/4, at least one exterior rank must exceed one and the middle rank must exceed one, requiring at least two qubit-ticks. If q>1/2, both exterior ranks must exceed one and the middle rank must exceed two, requiring at least four. These cases imply the branchwise affine bound
+
+    V_h >= (16/3) (q_h - 1/4).
+
+It also holds trivially for q_h<=1/4. Average over the same branch ensemble at every cut to obtain
+
+    E[V] >= 4 max(0,(4 f - 1)/3).
+
+The all-or-nothing construction above attains this for every f. Thus the exact optimum at f=3/4 is 8/3, strengthening the independently integrated cut bound 7/3 by one third of a qubit-tick. At f=1/2 the exact cost is 4/3. The terminal two-Bell event is shared throughout; no additional witness tests or feedback are required. This proof closes the special two-port unit-interval example only. Arbitrary dimensions, interval lengths and many crossing ports still require a globally compatible rank-vector analysis.
 
 A related spatial cut follows from the same factorization: with no free entangled resource across the partition, the branch Schmidt rank is at most the product of the dimensions of all quantum systems crossing the cut (including initially distributed entanglement, if permitted and charged). Thus log rank bounds the sum of log dimensions transmitted. This is a communication count, not a time volume; a combined objective needs a calibrated wire ledger and a proof that charges do not overlap.
 
@@ -72,9 +88,9 @@ From this directory, using Node.js 18 or newer:
     node verify.js > replay.json
     cmp replay.json receipt.json
 
-The code runs 59 exact rational assertions, including 20 equal-port closed-form checks, 25 comparisons of exhaustive and backward policy hulls, the overlapping-cut example, the nonbinary dimension counterexample, order-17 arithmetic and the exact confidence threshold. All frontier coordinates and comparisons use BigInt fractions. The same source was executed in a V8 isolate before publication; no quantum simulator, gate replay, Lean compiler, GPU or QPU was used. Local Node CLI and repository CI have not been run by this study. The code verifies finite scalar frontiers, not a mechanized proof of the quantum tensor-factorization assumptions.
+The code runs 62 exact rational assertions, including 20 equal-port closed-form checks, 25 comparisons of exhaustive and backward policy hulls, the overlapping-cut example and its joint rank-vector closure, the nonbinary dimension counterexample, order-17 arithmetic and the exact confidence threshold. All frontier coordinates and comparisons use BigInt fractions. The same source was executed in a V8 isolate before publication; no quantum simulator, gate replay, Lean compiler, GPU or QPU was used. Local Node CLI and repository CI have not been run by this study. The code verifies finite scalar frontiers, not a mechanized proof of the quantum tensor-factorization assumptions.
 
-Prior work already establishes Schmidt-number witnesses and global memory costs for quantum strategies. The contributions here are the ideal expected qubit-time specialization, an exact sequential survival frontier, and the explicit multitime reference-audit comparison; no priority claim is made. General causal comb memory optimization, a tight imperfect-overlap frontier, verified reversible arithmetic intermediate interfaces, and calibrated physical routing remain open.
+Prior work already establishes Schmidt-number witnesses and global memory costs for quantum strategies. The contributions here are the ideal expected qubit-time specialization, an exact sequential survival frontier, an exact crossing-qubit frontier, and the explicit multitime reference-audit comparison; no priority claim is made. General causal comb memory optimization, tight imperfect-overlap frontiers for general port schedules, verified reversible arithmetic intermediate interfaces, and calibrated physical routing remain open.
 
 References:
 - Terhal and Horodecki, *Schmidt number for density matrices*, Phys. Rev. A 61, 040301(R) (2000), https://doi.org/10.1103/PhysRevA.61.040301

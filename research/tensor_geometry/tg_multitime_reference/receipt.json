@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "tests": 59,
+  "tests": 62,
   "arithmetic": "exact BigInt fractions",
   "qpu_seconds": 0,
   "sequential": {
@@ -263,7 +263,18 @@
     ],
     "lower": "7/3",
     "all_or_nothing_upper": "8/3",
-    "exact_at_one": "4"
+    "exact_at_one": "4",
+    "joint_rank_frontier": [
+      [
+        "1/4",
+        "0"
+      ],
+      [
+        "1",
+        "4"
+      ]
+    ],
+    "exact_at_f_3_4": "8/3"
   },
   "order17_exact_channel_reference_audit": {
     "dimension": 289,
