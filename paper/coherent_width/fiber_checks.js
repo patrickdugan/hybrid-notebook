@@ -225,7 +225,28 @@ function arithmetic(){
     ps.push(1<<(n+m));
     const W=hyper(ps,n);
     check(basis(ps).length===m+3&&W.pairs.length===(m===1?2:1),"transport algebra");
-    binary.push({m,shift_pairs:shifts.length,phase_mask_pairs:N*chars.length,
+    const nmask=(1<<n)-1;
+    function transport(p){
+      const x=p&nmask,z=p>>n,a=x&mask,b=x>>m,l=z&mask,r=z>>m;
+      if((a&(top-1))||(b&(top-1))||(r&~1))return null;
+      return a|(((a+b)&mask)<<m)|(((l^r)|(r<<m))<<n);
+    }
+    const all=Array.from({length:1<<ps.length},(_,s)=>ps.reduce((a,v,i)=>a^((s>>i)&1?v:0),0));
+    let chain=[];
+    for(let rounds=1;rounds<=4;rounds++){
+      const live=all.filter(p=>{
+        for(let j=0;j<rounds;j++){
+          p=transport(p);if(p===null)return false;
+          if(j+1<rounds)p=((p&nmask)<<n)|(p>>n);
+        }
+        return true;
+      });
+      const H=hyper(live,n),dimension=basis(live).length,charges=dimension-H.pairs.length;
+      check(live.length===2**dimension,"chain closed space");
+      check(charges===(m===1?2:[m+2,1,1,0][rounds-1]),"chain transport width");
+      chain.push({additions:rounds,dimension,max_commuting_charges:charges});
+    }
+    binary.push({m,chain,shift_pairs:shifts.length,phase_mask_pairs:N*chars.length,
       pauli_dimension:basis(ps).length,symplectic_rank:2*W.pairs.length,
       max_commuting_charges:basis(ps).length-W.pairs.length});
   }
