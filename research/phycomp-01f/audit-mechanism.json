@@ -1,0 +1,1141 @@
+{
+  "study": "PHYCOMP-01F group audit",
+  "group": "mechanism",
+  "files": [
+    {
+      "path": "mechanism.json",
+      "sha": "49ebda792b40f4b8beca855d2d9ba77b327a8f79",
+      "bytes": 80058
+    },
+    {
+      "path": "selftest.json",
+      "sha": "a6469a098d80a2ccfbfa7473dda1f96dbd67bde5",
+      "bytes": 589
+    },
+    {
+      "path": "replay-mechanism.json",
+      "sha": "ede7dad4cd957fd5d953f73bc681e18fd41fc84b",
+      "bytes": 317
+    }
+  ],
+  "replayed": 2,
+  "rows": [
+    {
+      "stage": "mechanism",
+      "n": 16,
+      "j": 0,
+      "seed": 14400,
+      "hashed_seed": 3845708786,
+      "family": "modular",
+      "regime": null,
+      "frustration": null,
+      "bridge": null,
+      "edges": 64,
+      "states": 65536,
+      "reference": {
+        "energyMean": -4.580848728066743,
+        "energyVariance": 0.0024224055848698356,
+        "highProbability": 0.0006214137905811657,
+        "orderMean": -0.010699350815531621,
+        "orderVariance": 0.08248009298236737,
+        "maxGrayDrift": 9.85878045867139e-14,
+        "directMax": null,
+        "directSpinMax": null
+      },
+      "actions": {
+        "full": {
+          "graphPass": false,
+          "worstScore": 62.92613319106111,
+          "worstEnergy": 3.1463066595530558,
+          "worstSpin": 0.129173920015443,
+          "maxBetweenSpinMAE": 0.164109375,
+          "invalid": 0,
+          "passChains": 0,
+          "meanSamples": 8000,
+          "burn": 8000,
+          "samples": 32000,
+          "elapsed": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "setup": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "chains": [
+            {
+              "start": 60170,
+              "valid": true,
+              "score": 17.849686683930262,
+              "quality": false,
+              "errors": {
+                "energy": 0.8924843341965132,
+                "spin": 0.08082145881338755,
+                "order": 0.0077537741844683795,
+                "high": 0.5236285862094189
+              },
+              "energyESS": 88.46868712359719,
+              "orderESS": 4316.066241023598,
+              "highOccupancy": 0.52425,
+              "highSwitches": 47,
+              "giantFraction": 0.95525,
+              "largestMean": 0.9775703125,
+              "clusterAcceptance": 1,
+              "clusterMovement": 0.47025,
+              "movement": 0.47025,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 45348,
+              "valid": true,
+              "score": 62.92613319106111,
+              "quality": false,
+              "errors": {
+                "energy": 3.1463066595530558,
+                "spin": 0.129173920015443,
+                "order": 0.050480600815531615,
+                "high": 0.9993785862094189
+              },
+              "energyESS": 88.49582525799677,
+              "orderESS": 6131.618070345009,
+              "highOccupancy": 1,
+              "highSwitches": 0,
+              "giantFraction": 0.940125,
+              "largestMean": 0.9700546875,
+              "clusterAcceptance": 1,
+              "clusterMovement": 0.497125,
+              "movement": 0.497125,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 43690,
+              "valid": true,
+              "score": 3.5023194283150794,
+              "quality": false,
+              "errors": {
+                "energy": 0.17511597141575397,
+                "spin": 0.041747893918873194,
+                "order": 0.0027225241844683785,
+                "high": 0.10650358620941883
+              },
+              "energyESS": 89.94948497627078,
+              "orderESS": 7776.506557386517,
+              "highOccupancy": 0.107125,
+              "highSwitches": 1,
+              "giantFraction": 0.954375,
+              "largestMean": 0.977171875,
+              "clusterAcceptance": 1,
+              "clusterMovement": 0.484125,
+              "movement": 0.484125,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 21845,
+              "valid": true,
+              "score": 2.6607225004692125,
+              "quality": false,
+              "errors": {
+                "energy": 0.13303612502346063,
+                "spin": 0.03624438175600922,
+                "order": 0.007246225815531622,
+                "high": 0.09787858620941883
+              },
+              "energyESS": 89.63662232832647,
+              "orderESS": 5545.753756025398,
+              "highOccupancy": 0.0985,
+              "highSwitches": 1,
+              "giantFraction": 0.949875,
+              "largestMean": 0.974921875,
+              "clusterAcceptance": 1,
+              "clusterMovement": 0.484375,
+              "movement": 0.484375,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            }
+          ]
+        },
+        "quarter": {
+          "graphPass": true,
+          "worstScore": 0.2421670498455701,
+          "worstEnergy": 0.00426116951471478,
+          "worstSpin": 0.02421670498455701,
+          "maxBetweenSpinMAE": 0.028999999999999998,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 8000,
+          "burn": 8000,
+          "samples": 32000,
+          "elapsed": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "setup": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "chains": [
+            {
+              "start": 60170,
+              "valid": true,
+              "score": 0.2421670498455701,
+              "quality": true,
+              "errors": {
+                "energy": 0.00426116951471478,
+                "spin": 0.02421670498455701,
+                "order": 0.0022462258155316207,
+                "high": 0.00012141379058116565
+              },
+              "energyESS": 216.69165581408478,
+              "orderESS": 7499.345584451536,
+              "highOccupancy": 0.0005,
+              "highSwitches": 6,
+              "giantFraction": 0.564875,
+              "largestMean": 0.7790546875,
+              "clusterAcceptance": 0.80875,
+              "clusterMovement": 0.426375,
+              "movement": 0.426375,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 45348,
+              "valid": true,
+              "score": 0.17701079984557042,
+              "quality": true,
+              "errors": {
+                "energy": 0.004068509422124222,
+                "spin": 0.01770107998455704,
+                "order": 0.005019399184468379,
+                "high": 0.0011285862094188343
+              },
+              "energyESS": 326.0698641637218,
+              "orderESS": 7127.559502126784,
+              "highOccupancy": 0.00175,
+              "highSwitches": 10,
+              "giantFraction": 0.567625,
+              "largestMean": 0.7803671875,
+              "clusterAcceptance": 0.804375,
+              "clusterMovement": 0.424375,
+              "movement": 0.424375,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 43690,
+              "valid": true,
+              "score": 0.08638579984557013,
+              "quality": true,
+              "errors": {
+                "energy": 0.000693500626706367,
+                "spin": 0.008638579984557013,
+                "order": 0.0010818991844683788,
+                "high": 0.00037141379058116565
+              },
+              "energyESS": 610.0167381891,
+              "orderESS": 7921,
+              "highOccupancy": 0.00025,
+              "highSwitches": 2,
+              "giantFraction": 0.581625,
+              "largestMean": 0.7874765625,
+              "clusterAcceptance": 0.805125,
+              "clusterMovement": 0.4275,
+              "movement": 0.4275,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 21845,
+              "valid": true,
+              "score": 0.04783295015442987,
+              "quality": true,
+              "errors": {
+                "energy": 0.0007746164234774255,
+                "spin": 0.004783295015442987,
+                "order": 0.002496225815531621,
+                "high": 0.0008785862094188344
+              },
+              "energyESS": 534.6881938336679,
+              "orderESS": 6528.205654269776,
+              "highOccupancy": 0.0015,
+              "highSwitches": 6,
+              "giantFraction": 0.57025,
+              "largestMean": 0.7821171875,
+              "clusterAcceptance": 0.807375,
+              "clusterMovement": 0.424125,
+              "movement": 0.424125,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            }
+          ]
+        },
+        "half": {
+          "graphPass": true,
+          "worstScore": 0.14330170015442983,
+          "worstEnergy": 0.004629045185064129,
+          "worstSpin": 0.014330170015442983,
+          "maxBetweenSpinMAE": 0.018875000000000003,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 8000,
+          "burn": 8000,
+          "samples": 32000,
+          "elapsed": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "setup": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "chains": [
+            {
+              "start": 60170,
+              "valid": true,
+              "score": 0.05779435796030796,
+              "quality": true,
+              "errors": {
+                "energy": 0.002889717898015398,
+                "spin": 0.0035493056943577683,
+                "order": 0.002699350815531621,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 1471.6007609723608,
+              "orderESS": 6610.0084640750965,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.812,
+              "largestMean": 0.9059609375,
+              "clusterAcceptance": 0.948125,
+              "clusterMovement": 0.486625,
+              "movement": 0.486625,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 45348,
+              "valid": true,
+              "score": 0.14330170015442983,
+              "quality": true,
+              "errors": {
+                "energy": 0.004629045185064129,
+                "spin": 0.014330170015442983,
+                "order": 0.0004493508155316208,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 1663.4615926821132,
+              "orderESS": 5710.224022478167,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.815125,
+              "largestMean": 0.9074609375,
+              "clusterAcceptance": 0.949875,
+              "clusterMovement": 0.488125,
+              "movement": 0.488125,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 43690,
+              "valid": true,
+              "score": 0.07074753971545888,
+              "quality": true,
+              "errors": {
+                "energy": 0.0035373769857729442,
+                "spin": 0.0045448299845570195,
+                "order": 0.003574350815531621,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 1272.5049837144454,
+              "orderESS": 6863.436263026498,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.811875,
+              "largestMean": 0.905875,
+              "clusterAcceptance": 0.949375,
+              "clusterMovement": 0.479625,
+              "movement": 0.479625,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 21845,
+              "valid": true,
+              "score": 0.046756491844683785,
+              "quality": true,
+              "errors": {
+                "energy": 0.0023274495890230895,
+                "spin": 0.004675649184468278,
+                "order": 0.0046756491844683785,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 1519.152600229251,
+              "orderESS": 6020.643790210397,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.807,
+              "largestMean": 0.9034453125,
+              "clusterAcceptance": 0.947625,
+              "clusterMovement": 0.47575,
+              "movement": 0.47575,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            }
+          ]
+        },
+        "threequarter": {
+          "graphPass": false,
+          "worstScore": 4.881676016523144,
+          "worstEnergy": 0.24408380082615722,
+          "worstSpin": 0.047919444305642205,
+          "maxBetweenSpinMAE": 0.051718750000000015,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 8000,
+          "burn": 8000,
+          "samples": 32000,
+          "elapsed": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "setup": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "chains": [
+            {
+              "start": 60170,
+              "valid": true,
+              "score": 0.11507481904066807,
+              "quality": true,
+              "errors": {
+                "energy": 0.005753740952033404,
+                "spin": 0.005544829984557034,
+                "order": 0.0050743508155316214,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 1242.7103080273066,
+              "orderESS": 7921,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.917625,
+              "largestMean": 0.9588125,
+              "clusterAcceptance": 0.986,
+              "clusterMovement": 0.490375,
+              "movement": 0.490375,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 45348,
+              "valid": true,
+              "score": 4.881676016523144,
+              "quality": false,
+              "errors": {
+                "energy": 0.24408380082615722,
+                "spin": 0.047919444305642205,
+                "order": 0.011800649184468378,
+                "high": 0.04312858620941883
+              },
+              "energyESS": 1005.6511998632362,
+              "orderESS": 7921,
+              "highOccupancy": 0.04375,
+              "highSwitches": 166,
+              "giantFraction": 0.930125,
+              "largestMean": 0.9650625,
+              "clusterAcceptance": 0.986375,
+              "clusterMovement": 0.490375,
+              "movement": 0.490375,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 43690,
+              "valid": true,
+              "score": 0.08648238763285576,
+              "quality": true,
+              "errors": {
+                "energy": 0.004324119381642788,
+                "spin": 0.0036993508155317434,
+                "order": 0.003699350815531621,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 784.8801131219018,
+              "orderESS": 5165.776504123122,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.914,
+              "largestMean": 0.957,
+              "clusterAcceptance": 0.98875,
+              "clusterMovement": 0.493125,
+              "movement": 0.493125,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            },
+            {
+              "start": 21845,
+              "valid": true,
+              "score": 0.042051700154429744,
+              "quality": true,
+              "errors": {
+                "energy": 0.0019897954088134995,
+                "spin": 0.004205170015442974,
+                "order": 0.003175649184468379,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 859.4342712178709,
+              "orderESS": 6851.09046074925,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.902875,
+              "largestMean": 0.9514375,
+              "clusterAcceptance": 0.98675,
+              "clusterMovement": 0.49125,
+              "movement": 0.49125,
+              "swapAcceptance": null,
+              "clusterCalls": 8000
+            }
+          ]
+        },
+        "half_gibbs": {
+          "graphPass": true,
+          "worstScore": 0.43154204984557,
+          "worstEnergy": 0.005969327891452103,
+          "worstSpin": 0.043154204984557,
+          "maxBetweenSpinMAE": 0.04143749999999996,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 8000,
+          "burn": 8000,
+          "samples": 32000,
+          "elapsed": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "setup": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "chains": [
+            {
+              "start": 60170,
+              "valid": true,
+              "score": 0.030037741844683788,
+              "quality": true,
+              "errors": {
+                "energy": 0.0011396325876207314,
+                "spin": 0.00300377418446824,
+                "order": 0.003003774184468379,
+                "high": 0.0000035862094188343543
+              },
+              "energyESS": 518.4904473074633,
+              "orderESS": 2459.3004332890896,
+              "highOccupancy": 0.000625,
+              "highSwitches": 2,
+              "giantFraction": 0.8143920595533499,
+              "largestMean": 0.9071029776674938,
+              "clusterAcceptance": 0.9528535980148883,
+              "clusterMovement": 0.47791563275434246,
+              "movement": 0.242375,
+              "swapAcceptance": null,
+              "clusterCalls": 4030
+            },
+            {
+              "start": 45348,
+              "valid": true,
+              "score": 0.29591704984557016,
+              "quality": true,
+              "errors": {
+                "energy": 0.005969327891452103,
+                "spin": 0.029591704984557016,
+                "order": 0.00012877418446837798,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 375.6167905795975,
+              "orderESS": 3062.6792756105688,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.825118839129347,
+              "largestMean": 0.9124812359269452,
+              "clusterAcceptance": 0.9472104078058544,
+              "clusterMovement": 0.48711533650237676,
+              "movement": 0.243875,
+              "swapAcceptance": null,
+              "clusterCalls": 3997
+            },
+            {
+              "start": 43690,
+              "valid": true,
+              "score": 0.43154204984557,
+              "quality": true,
+              "errors": {
+                "energy": 0.002189026574672681,
+                "spin": 0.043154204984557,
+                "order": 0.004066274184468378,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 692.5484833265034,
+              "orderESS": 2525.408051209231,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.8075199203187251,
+              "largestMean": 0.9037288346613546,
+              "clusterAcceptance": 0.9519422310756972,
+              "clusterMovement": 0.4793326693227092,
+              "movement": 0.241125,
+              "swapAcceptance": null,
+              "clusterCalls": 4016
+            },
+            {
+              "start": 21845,
+              "valid": true,
+              "score": 0.09091704984557004,
+              "quality": true,
+              "errors": {
+                "energy": 0.003994414574957972,
+                "spin": 0.009091704984557004,
+                "order": 0.005871225815531621,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 870.8280948213732,
+              "orderESS": 2555.4936096609763,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.8152850385860094,
+              "largestMean": 0.9075958426686582,
+              "clusterAcceptance": 0.9517052526761265,
+              "clusterMovement": 0.4901667911376649,
+              "movement": 0.246375,
+              "swapAcceptance": null,
+              "clusterCalls": 4017
+            }
+          ]
+        },
+        "half_graph": {
+          "graphPass": true,
+          "worstScore": 0.1645107998455704,
+          "worstEnergy": 0.0017000911958042764,
+          "worstSpin": 0.01645107998455704,
+          "maxBetweenSpinMAE": 0.02451562500000002,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 8000,
+          "burn": 8000,
+          "samples": 32000,
+          "elapsed": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "setup": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "chains": [
+            {
+              "start": 60170,
+              "valid": true,
+              "score": 0.06035024184468378,
+              "quality": true,
+              "errors": {
+                "energy": 0.0004968374592815294,
+                "spin": 0.00603502418446826,
+                "order": 0.006035024184468378,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 669.4883869440407,
+              "orderESS": 3613.100014693276,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.8110137672090113,
+              "largestMean": 0.9054599499374217,
+              "clusterAcceptance": 0.9491864831038799,
+              "clusterMovement": 0.47784730913642054,
+              "movement": 0.331375,
+              "swapAcceptance": null,
+              "clusterCalls": 3995
+            },
+            {
+              "start": 45348,
+              "valid": true,
+              "score": 0.024497287868818773,
+              "quality": true,
+              "errors": {
+                "energy": 0.0012248643934409387,
+                "spin": 0.0018149306943578344,
+                "order": 0.0011837258155316215,
+                "high": 0.00024641379058116565
+              },
+              "energyESS": 509.19950752398057,
+              "orderESS": 6632.821062590076,
+              "highOccupancy": 0.000375,
+              "highSwitches": 2,
+              "giantFraction": 0.814471707561342,
+              "largestMean": 0.9071732598898348,
+              "clusterAcceptance": 0.9491737606409615,
+              "clusterMovement": 0.4847270906359539,
+              "movement": 0.32825,
+              "swapAcceptance": null,
+              "clusterCalls": 3994
+            },
+            {
+              "start": 43690,
+              "valid": true,
+              "score": 0.0806454501544298,
+              "quality": true,
+              "errors": {
+                "energy": 0.001612034202554291,
+                "spin": 0.00806454501544298,
+                "order": 0.0027850241844683786,
+                "high": 0.00024641379058116565
+              },
+              "energyESS": 443.5134086266938,
+              "orderESS": 4085.9992935682935,
+              "highOccupancy": 0.000375,
+              "highSwitches": 2,
+              "giantFraction": 0.8008527715073991,
+              "largestMean": 0.9003950338600452,
+              "clusterAcceptance": 0.9490845247052923,
+              "clusterMovement": 0.49310258339603713,
+              "movement": 0.333375,
+              "swapAcceptance": null,
+              "clusterCalls": 3987
+            },
+            {
+              "start": 21845,
+              "valid": true,
+              "score": 0.1645107998455704,
+              "quality": true,
+              "errors": {
+                "energy": 0.0017000911958042764,
+                "spin": 0.01645107998455704,
+                "order": 0.0029806008155316213,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 1020.8347951756859,
+              "orderESS": 4944.939041807731,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": 0.8038593063019053,
+              "largestMean": 0.9018838544211041,
+              "clusterAcceptance": 0.9474841231069858,
+              "clusterMovement": 0.49145090376160233,
+              "movement": 0.34175,
+              "swapAcceptance": null,
+              "clusterCalls": 4094
+            }
+          ]
+        },
+        "graphmix": {
+          "graphPass": true,
+          "worstScore": 0.4861142001544298,
+          "worstEnergy": 0.002689664642982592,
+          "worstSpin": 0.04861142001544298,
+          "maxBetweenSpinMAE": 0.05751562500000001,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 8000,
+          "burn": 8000,
+          "samples": 32000,
+          "elapsed": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "setup": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "chains": [
+            {
+              "start": 60170,
+              "valid": true,
+              "score": 0.09910024184468377,
+              "quality": true,
+              "errors": {
+                "energy": 0.0021381862711260524,
+                "spin": 0.00991002418446827,
+                "order": 0.009910024184468378,
+                "high": 0.00024641379058116565
+              },
+              "energyESS": 582.9415209101395,
+              "orderESS": 2836.3896656562138,
+              "highOccupancy": 0.000375,
+              "highSwitches": 2,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.174625,
+              "swapAcceptance": null,
+              "clusterCalls": 0
+            },
+            {
+              "start": 45348,
+              "valid": true,
+              "score": 0.17252045015442988,
+              "quality": true,
+              "errors": {
+                "energy": 0.0012195383324709042,
+                "spin": 0.017252045015442988,
+                "order": 0.00802747581553162,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 568.7475872332235,
+              "orderESS": 3048.80633952277,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.17675,
+              "swapAcceptance": null,
+              "clusterCalls": 0
+            },
+            {
+              "start": 43690,
+              "valid": true,
+              "score": 0.16595795015442982,
+              "quality": true,
+              "errors": {
+                "energy": 0.002689664642982592,
+                "spin": 0.016595795015442984,
+                "order": 0.005433725815531621,
+                "high": 0.00012858620941883436
+              },
+              "energyESS": 414.2804672219049,
+              "orderESS": 2042.5764065682074,
+              "highOccupancy": 0.00075,
+              "highSwitches": 2,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.17375,
+              "swapAcceptance": null,
+              "clusterCalls": 0
+            },
+            {
+              "start": 21845,
+              "valid": true,
+              "score": 0.4861142001544298,
+              "quality": true,
+              "errors": {
+                "energy": 0.00040534117203883113,
+                "spin": 0.04861142001544298,
+                "order": 0.003668100815531621,
+                "high": 0.0007535862094188343
+              },
+              "energyESS": 438.72703908564523,
+              "orderESS": 2893.981357997765,
+              "highOccupancy": 0.001375,
+              "highSwitches": 2,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.185,
+              "swapAcceptance": null,
+              "clusterCalls": 0
+            }
+          ]
+        },
+        "gibbsglobal": {
+          "graphPass": false,
+          "worstScore": 2.5293572923531293,
+          "worstEnergy": 0.12646786461765647,
+          "worstSpin": 0.1520037741844682,
+          "maxBetweenSpinMAE": 0.18164062500000003,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 8000,
+          "burn": 8000,
+          "samples": 32000,
+          "elapsed": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "setup": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "chains": [
+            {
+              "start": 60170,
+              "valid": true,
+              "score": 2.5293572923531293,
+              "quality": false,
+              "errors": {
+                "energy": 0.12646786461765647,
+                "spin": 0.1520037741844682,
+                "order": 0.1520037741844684,
+                "high": 0.0005035862094188343
+              },
+              "energyESS": 1008.5873566478998,
+              "orderESS": 1535.5914030706792,
+              "highOccupancy": 0.001125,
+              "highSwitches": 2,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.152125,
+              "swapAcceptance": null,
+              "clusterCalls": 0
+            },
+            {
+              "start": 45348,
+              "valid": true,
+              "score": 0.32857329984557015,
+              "quality": true,
+              "errors": {
+                "energy": 0.011190555364202659,
+                "spin": 0.03285732998455702,
+                "order": 0.010636850815531621,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 359.63137480165864,
+              "orderESS": 654.5198577329895,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.1515,
+              "swapAcceptance": null,
+              "clusterCalls": 0
+            },
+            {
+              "start": 43690,
+              "valid": true,
+              "score": 0.2779676411488019,
+              "quality": true,
+              "errors": {
+                "energy": 0.013898382057440095,
+                "spin": 0.026638579984557015,
+                "order": 0.010668100815531621,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 242.53791261377373,
+              "orderESS": 7921,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.1475,
+              "swapAcceptance": null,
+              "clusterCalls": 0
+            },
+            {
+              "start": 21845,
+              "valid": true,
+              "score": 0.2500828621498208,
+              "quality": true,
+              "errors": {
+                "energy": 0.01250414310749104,
+                "spin": 0.01032435081553175,
+                "order": 0.010324350815531621,
+                "high": 0.0006214137905811657
+              },
+              "energyESS": 249.7967058894995,
+              "orderESS": 1459.3780657410998,
+              "highOccupancy": 0,
+              "highSwitches": 0,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.143375,
+              "swapAcceptance": null,
+              "clusterCalls": 0
+            }
+          ]
+        },
+        "pt4": {
+          "graphPass": false,
+          "worstScore": 1.47982329984557,
+          "worstEnergy": 0.0024212907123404293,
+          "worstSpin": 0.14798232998455702,
+          "maxBetweenSpinMAE": 0.13662499999999997,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 8000,
+          "burn": 8000,
+          "samples": 32000,
+          "elapsed": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "setup": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "chains": [
+            {
+              "start": 60170,
+              "valid": true,
+              "score": 0.9429482998455698,
+              "quality": true,
+              "errors": {
+                "energy": 0.0024212907123404293,
+                "spin": 0.09429482998455699,
+                "order": 0.0060743508155316215,
+                "high": 0.00025358620941883436
+              },
+              "energyESS": 1637.4493641988922,
+              "orderESS": 1519.2467059810315,
+              "highOccupancy": 0.000875,
+              "highSwitches": 14,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.471625,
+              "swapAcceptance": 0.5866666666666667,
+              "clusterCalls": 0
+            },
+            {
+              "start": 45348,
+              "valid": true,
+              "score": 0.98685454984557,
+              "quality": true,
+              "errors": {
+                "energy": 0.0023620437061735444,
+                "spin": 0.098685454984557,
+                "order": 0.004285024184468378,
+                "high": 0.00024641379058116565
+              },
+              "energyESS": 1538.6477196282563,
+              "orderESS": 1708.4952206991738,
+              "highOccupancy": 0.000375,
+              "highSwitches": 6,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.463875,
+              "swapAcceptance": 0.6052083333333333,
+              "clusterCalls": 0
+            },
+            {
+              "start": 43690,
+              "valid": true,
+              "score": 1.47982329984557,
+              "quality": false,
+              "errors": {
+                "energy": 0.0019348564673302704,
+                "spin": 0.14798232998455702,
+                "order": 0.015761850815531622,
+                "high": 0.00025358620941883436
+              },
+              "energyESS": 1121.9940150788977,
+              "orderESS": 1432.2593169593702,
+              "highOccupancy": 0.000875,
+              "highSwitches": 14,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.477625,
+              "swapAcceptance": 0.602125,
+              "clusterCalls": 0
+            },
+            {
+              "start": 21845,
+              "valid": true,
+              "score": 0.1336314918446838,
+              "quality": true,
+              "errors": {
+                "energy": 0.001204669581712281,
+                "spin": 0.013363149184468258,
+                "order": 0.01336314918446838,
+                "high": 0.00037141379058116565
+              },
+              "energyESS": 1025.425075757573,
+              "orderESS": 1376.926723481761,
+              "highOccupancy": 0.00025,
+              "highSwitches": 4,
+              "giantFraction": null,
+              "largestMean": null,
+              "clusterAcceptance": null,
+              "clusterMovement": null,
+              "movement": 0.4965,
+              "swapAcceptance": 0.6040833333333333,
+              "clusterCalls": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "checks": {
+    "gray_direct": 17,
+    "normalization": 2,
+    "one_step_stationarity_mc": 9
+  },
+  "selftest": {
+    "study": "PHYCOMP-01F selftest",
+    "fixture": {
+      "n": 6,
+      "seed": 19111,
+      "edges": 9
+    },
+    "draws": 32768,
+    "stationarityTV": {
+      "full": 0.006067154804635709,
+      "quarter": 0.005225018236980486,
+      "half": 0.006441269703319625,
+      "threequarter": 0.0038159184274154444,
+      "half_gibbs": 0.006184876476068426,
+      "half_graph": 0.0037578114394764437,
+      "graphmix": 0.006396044185211108,
+      "gibbsglobal": 0.006704185374166724,
+      "pt4": 0.0037964950817311496
+    },
+    "checks": {
+      "gray_direct": 1,
+      "normalization": 1,
+      "one_step_stationarity_mc": 9
+    }
+  }
+}

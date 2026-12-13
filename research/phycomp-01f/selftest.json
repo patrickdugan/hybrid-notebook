@@ -1,0 +1,25 @@
+{
+  "study": "PHYCOMP-01F selftest",
+  "fixture": {
+    "n": 6,
+    "seed": 19111,
+    "edges": 9
+  },
+  "draws": 32768,
+  "stationarityTV": {
+    "full": 0.006067154804635709,
+    "quarter": 0.005225018236980486,
+    "half": 0.006441269703319625,
+    "threequarter": 0.0038159184274154444,
+    "half_gibbs": 0.006184876476068426,
+    "half_graph": 0.0037578114394764437,
+    "graphmix": 0.006396044185211108,
+    "gibbsglobal": 0.006704185374166724,
+    "pt4": 0.0037964950817311496
+  },
+  "checks": {
+    "gray_direct": 1,
+    "normalization": 1,
+    "one_step_stationarity_mc": 9
+  }
+}
