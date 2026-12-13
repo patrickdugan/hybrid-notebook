@@ -27,6 +27,10 @@ error below 1/2. A polynomial deformation proves exact rank
 saturation outside a finite exceptional set along a path from the
 original repeated all-Hadamard interleaver to this witness.
 
+A partial-isometry specialization further proves all-depth exact
+rank saturation for almost every **single identical two-qubit**
+interleaver, repeated at all bit sites and times, with explicit
+algebraic deformations arbitrarily near the original H tensor H.
 The remaining problem is whether the original Hadamard point itself
 saturates at *every* depth. We isolate a stronger, sufficient
 transfer-algebra condition below. Genericity is no proof of the
@@ -316,6 +320,116 @@ claim cannot be proved by noting that the interleavers are
 generic. For L=1 the circuit is independent of z and the
 minor is already nonzero.
 
+### 5.1 Stronger: one identical two-qubit interleaver at every site and time
+
+The preceding unitary witness uses rotations of wires within each
+shore. We can eliminate this freedom for the *generic exact-rank*
+result. Let a single two-qubit matrix W act independently on every
+paired bit site after every adder except the last. The identical
+W is repeated across both space and time, exactly as H tensor H in
+the original family. The following theorem holds:
+
+For each L<=min(t,u), a nonzero polynomial minor in the entries of W
+certifies operator Schmidt rank 2^L. Consequently almost every
+two-qubit unitary W gives exact rank 2^L for *all* integer triples
+(t,u,L) satisfying that inequality. There are explicit algebraic
+unitaries arbitrarily close to H tensor H with full rank at any
+specified triple.
+
+**A partial-isometry specialization.** Let x,y denote the two bits
+at one site. Define P=|+><+|_x tensor I_y and
+V=CNOT_{y->x}(H_x tensor I_y). The rank-two partial isometry R=VP
+has the exact action
+
+    R |b,c> = |c,c>/sqrt(2).
+
+Temporarily specialize the polynomial interleaver to R, which is
+not a unitary. Prepare both bits at each site in the same
+computational word b; equivalently x=y=b. Then an adder acts as
+
+    (b,b) -> (b, 2b mod 2^m).
+
+Applying R to every site replaces the equal-pair word by b shifted
+one place toward higher significance, with the same nonzero scalar
+2^{-m/2} on each basis input. Repeat L-1 times. If b originally
+contains arbitrary bits in the top L positions of the lower shore
+and zeros elsewhere, its final adder output is
+
+    x = 2^{L-1} b,   y = 2^L b,
+
+without loss of those selected bits, since u>=L. In particular the
+upper y register now holds the entire selected word, and the upper
+x register holds that word shifted down by one. The selected word
+can be coherently prepared with a reference on the lower shore:
+the normalized input is the uniform sum over its 2^L values, with
+an orthogonal lower reference label for each value. This is a
+product across the cut, though not across the input and its local
+reference. The output of the specialized linear operator has
+Schmidt rank exactly 2^L across the cut, because both the lower
+reference labels and the upper output words are orthogonal.
+Its scalar normalization is nonzero. Thus the operator Schmidt
+rank at W=R is at least 2^L; the carry decomposition provides the
+upper bound even for arbitrary site-local linear interleavers.
+
+This establishes a nonzero minor as a polynomial in sixteen
+complex matrix entries. It is legitimate to use a nonunitary
+specialization solely to prove a polynomial is nonzero; it does
+not represent a physical postselected resource protocol. No claim
+of a flat output spectrum for nearby unitaries follows.
+
+A polynomial in complex matrix entries that vanishes on all
+U(4) must vanish identically. One proof fixes any unitary U and
+Hermitian K, uses the identity theorem on the entire function of
+z obtained by substituting U exp(i z K), and evaluates at z=-i.
+Polar decomposition then covers every invertible matrix, a dense
+set. A nonzero minor polynomial restricted to the connected real
+analytic manifold U(4) consequently has Haar-null zero set.
+Take the countable union of exceptional sets for the integer
+triples. Almost every *single* fixed W gives the maximal rank
+simultaneously for all these triples. This generic statement does
+not require W to depend on the register size.
+
+**An explicit local two-parameter deformation.** For a Hermitian
+unitary G define G(w)=(I+G)/2+w(I-G)/2, as above. Write H_2=H_x H_y.
+With C=CNOT_{y->x}, put
+
+    W(z,w) = C(w) H_y(w) H_2 [P+z(I-P)].
+
+At (z,w)=(0,-1), W= C H_y H_2 P = V P = R.
+At (1,1), W=H_2. The same W acts on every site and at every
+intermediate time. On the unit two-torus it is unitary. The
+nonzero minor at R is a nonzero polynomial p(z,w) with coefficients
+in Q(sqrt(2)); its degrees in z and w are at most n_0 and 2 n_0,
+respectively, where n_0=2^L m(L-1). Nonzero polynomials in two
+variables have a measure-zero set of zeros on the torus (fix one
+variable, use the one-variable root bound, and exclude the finite
+set where all coefficients vanish). Thus almost every point of
+this explicit two-parameter family also works for all triples
+simultaneously, including arbitrarily near (1,1).
+
+For an exact one-parameter algebraic construction at a specified
+triple, set B=2 n_0+1 and substitute z=s^B,w=s. The exponents of
+the monomials z^i w^j are distinct, since 0<=j<B. Therefore the
+resulting polynomial is nonzero and has degree at most
+n_0(B+2). For L>=2 choose s=exp(2 pi i / 2^k) with
+
+    2^{k-2} > n_0(B+2).
+
+Its degree over Q(sqrt(2)) is at least 2^{k-2}, so this
+specified repeated *two-qubit* unitary gives rank 2^L. No minor
+needs to be found computationally. The required k is
+O(L+log(mL)); any larger k also works. The all-Hadamard chain is
+approximated in operator norm to at most
+
+    m(L-1)(B+2)|s-1|,
+
+by telescoping the local factors and using |s^B-1|<=B|s-1|.
+As k grows this tends to zero. Again the exact gate field degree
+grows, and the exact rank assertion has no uniform error promise
+for these deformations. The fixed H_2 point may be exceptional;
+only the earlier fixed-depth certificates rule that out at the
+tested depths.
+
 ## 6. The remaining fixed-H theorem
 
 A sufficient all-depth claim, stronger than the necessary
@@ -360,7 +474,9 @@ Use Node.js 18+ in this directory:
 
 The checker also verifies the explicit homogeneous witness on
 204 width/depth fixtures, 2,868 distinct classical carry histories
-and 14,632 adder steps. The general proof does not depend on these
+and 14,632 adder steps. Independently the site-local partial-isometry
+witness is checked on the same 204 width/depth fixtures, 2,868 words,
+14,632 adder steps and all 16 local matrix entries. The general proof does not depend on these
 bounded tests. The new work is mathematical derivation plus small
 CPU certificate checks; no previous compiler benchmarks or QPU
 experiments were repeated. No Lean formalization or independent
