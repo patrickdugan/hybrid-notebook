@@ -1,0 +1,32 @@
+name: TGB-14 locality preflight CPU
+on:
+  push:
+    branches: ['research/tgb14-locality-preflight-*']
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/tg14_locality_preflight/**'
+      - '.github/workflows/tgb14-locality-preflight.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify archive and run standalone tests
+        working-directory: research/tensor_geometry/tg14_locality_preflight
+        run: |
+          echo 'f5048f6cf8afa8dfaf60eb7a40ccdf23caae9cd29473cee0ceed093337bcd8dd  tgb14_locality_cpu_repro.tar.gz' | sha256sum -c -
+          mkdir -p replay
+          tar xzf tgb14_locality_cpu_repro.tar.gz -C replay
+          cd replay
+          sha256sum -c SHA256SUMS
+          python verify.py -v
+          python verify.py --receipt
