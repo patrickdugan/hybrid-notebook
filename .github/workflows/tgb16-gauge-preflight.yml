@@ -1,0 +1,32 @@
+name: TGB-16 gauge preflight CPU
+on:
+  push:
+    branches: ['research/tgb16-gauge-preflight-*']
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/tg16_gauge_preflight/**'
+      - '.github/workflows/tgb16-gauge-preflight.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay executable archive
+        working-directory: research/tensor_geometry/tg16_gauge_preflight
+        run: |
+          echo '3d473bbd1a3fbbff791974ab6d4dbf3f587d1cbe846d01c3047d00ada816cff8  tgb16_executable.tar.gz' | sha256sum -c -
+          mkdir -p replay
+          tar xzf tgb16_executable.tar.gz -C replay
+          cd replay
+          sha256sum -c SHA256SUMS
+          python study.py -v
+          python study.py --verify
