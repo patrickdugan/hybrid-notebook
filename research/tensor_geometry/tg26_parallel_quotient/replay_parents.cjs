@@ -1,0 +1,11 @@
+"use strict";
+const fs=require("node:fs"), path=require("node:path");
+const read=n=>fs.readFileSync(path.join(__dirname,n),"utf8");
+const dec=read("decoder.cjs"), syn=read("synthesis.cjs");
+const da="\nconst result=JSON.stringify(campaign()",sa="\nconst fs=require";
+if(!dec.includes(da)||!syn.includes(sa))throw Error("parent replay anchor");
+const d=new Function(dec.split(da)[0]+"\nreturn JSON.stringify(campaign(),null,2)+'\\n';")();
+if(d!==read("decoder_receipt.json"))throw Error("TGB24 parent receipt mismatch");
+const s=new Function(syn.split(sa)[0]+"\nreturn JSON.stringify(campaign(arguments[0]),null,2)+'\\n';")(dec);
+if(s!==read("synthesis_receipt.json"))throw Error("TGB25 parent receipt mismatch");
+console.log("TGB24_TGB25_PARENT_RECEIPTS_VERIFIED");
