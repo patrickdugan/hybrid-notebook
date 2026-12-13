@@ -1,0 +1,248 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiler": {
+    "flags": [
+      "-j1",
+      "-M",
+      "2400"
+    ],
+    "kernel_verified": true,
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lean_version": "4.35.0",
+    "mathlib": "none (self-contained Lean 4.35.0 Init core)"
+  },
+  "distinct_axioms_used": [
+    "Quot.sound",
+    "propext"
+  ],
+  "files": {
+    "AXIOMS.txt": "4e7950cd46ed733dc32e5471ca9583f0223c1bb903d448f679c645e0bfe933ce",
+    "DiagonalCompanion.lean": "fcf880702b024a320ffeaf646fa2a04629357b2fd9762f2eab50f2bcb5bbffb5"
+  },
+  "gate": "G6",
+  "no_sorry_or_escape_tokens": true,
+  "scope_note": "Kernel-verified finite memory consistency, witness bijection/signed sum, aux-bit counterexamples, initializer copy, selector identity, two-error combination, and explicit-bound diagonal contradiction. Full CAT(0)/ultralimit geometry proof remains separate.",
+  "status": "PASS",
+  "theorems": [
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G1/G6",
+      "name": "ArithRamDiagonal.chron_implies_addrChain",
+      "summary": "Chronological consistency implies per-address chain consistency"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G1/G6",
+      "name": "ArithRamDiagonal.addrChains_imply_chron",
+      "summary": "Per-address chain consistency implies chronological consistency"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G1/G6",
+      "name": "ArithRamDiagonal.chron_iff_all_addr_chains",
+      "summary": "Exact iff equivalence: chronological vs all address chains"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G1/G6",
+      "name": "ArithRamDiagonal.sorted_filter_eq_of_strict_time",
+      "summary": "Any (addr,time)-sorted permutation preserves per-address time order"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G1/G6",
+      "name": "ArithRamDiagonal.chron_iff_sorted_addr_chains",
+      "summary": "Full sorted-trace memory consistency theorem (Sec 9 L2740-2756)"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G1/G4/G6",
+      "name": "ArithRamDiagonal.readonly_preserved",
+      "summary": "Read-only memory region [0, roEnd) is invariant across consistent traces"
+    },
+    {
+      "axioms": [],
+      "gate": "G1/G6",
+      "name": "ArithRamDiagonal.first_access_tamper_rejected",
+      "summary": "Mutating initial-value read at head breaks chronological consistency"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G2/G6",
+      "name": "ArithRamDiagonal.signedSum_append",
+      "summary": "Additivity of integer signed sum over list concatenation"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G2/G6",
+      "name": "ArithRamDiagonal.signedSum_perm",
+      "summary": "Permutation invariance of finite integer signed sum"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G2/G6",
+      "name": "ArithRamDiagonal.signedSum_map",
+      "summary": "Reindexing lemma for finite integer signed sums"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G1/G2/G6",
+      "name": "ArithRamDiagonal.signedSum_bijection",
+      "summary": "Exact witness bijection preserves signed integer sum (Sec 9 L2627-2630)"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G2/G6",
+      "name": "ArithRamDiagonal.signedSum_unconstrained_aux_doubles",
+      "summary": "Unconstrained auxiliary bit exactly doubles signed sum"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G2/G6",
+      "name": "ArithRamDiagonal.signedSum_pinned_aux_restores",
+      "summary": "Pinning auxiliary bit to false restores exact signed sum"
+    },
+    {
+      "axioms": [],
+      "gate": "G2/G6",
+      "name": "ArithRamDiagonal.signedSum_asymmetric_aux_breaks_cancel",
+      "summary": "Asymmetric aux bit turns canceling (+1,-1)=0 into 1"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G4/G6",
+      "name": "ArithRamDiagonal.initRowsMatch_iff_eq",
+      "summary": "Initializer row checker accepts iff rows equal exact indexed code copy"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G4/G6",
+      "name": "ArithRamDiagonal.initRowsMatch_self_accepts",
+      "summary": "Read-only self-initializer copy always passes (Sec 15 L5480-5495)"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G4/G6",
+      "name": "ArithRamDiagonal.initRowsMatch_substitution_rejects",
+      "summary": "Any single-word code substitution is rejected by initializer checker"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G4/G6",
+      "name": "ArithRamDiagonal.selector_identity_exact",
+      "summary": "Exact selector identity Z(u) - F(u) = I (Sec 15 L5510-5514)"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G4/G6",
+      "name": "ArithRamDiagonal.descriptor_multiplicity_additive",
+      "summary": "Descriptor concatenation adds entries without deduplication"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G4/G6",
+      "name": "ArithRamDiagonal.repeated_descriptor_pair_preserved",
+      "summary": "Repeated identical-pin descriptor pairs contribute 2*w (Sec 15 L5310)"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G4/G6",
+      "name": "ArithRamDiagonal.two_copy_message_unique",
+      "summary": "Valid zero-padded two-copy message has unique equal copies (Sec 15 L5500)"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G5/G6",
+      "name": "ArithRamDiagonal.two_error_combine_exact",
+      "summary": "Combining Z-Zhat=C+G1+L1, F-Zhat=G2+L2, Z=I+F yields I-C=(G1-G2)+(L1-L2)"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "gate": "G5/G6",
+      "name": "ArithRamDiagonal.low_first_divisibility_survival",
+      "summary": "High divisibility survives denominator clearing when z + b <= cH"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G5/G6",
+      "name": "ArithRamDiagonal.elementary_diagonal_contradiction",
+      "summary": "Lower bound 2E-loss and upper bound 2E-gap with loss<gap yield False"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "gate": "G5/G6",
+      "name": "ArithRamDiagonal.explicit_section15_numeric_margin",
+      "summary": "Concrete Section 15 margin at E=65536, h=16, d*=1/100 yields False"
+    },
+    {
+      "axioms": [],
+      "gate": "G5/G6",
+      "name": "ArithRamDiagonal.multiplicity_two_escapes_isolation",
+      "summary": "Formal counterexample: Z=I+2F lets C=Z-Zhat=0 != I escape isolation"
+    }
+  ],
+  "theorems_verified": 26
+}
