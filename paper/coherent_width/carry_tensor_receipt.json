@@ -1,0 +1,226 @@
+{
+  "status": "EXACT_CPU_CHECKS",
+  "parent": "eb5c8d2327b184d10556548720b1a24944059c86",
+  "tests": {
+    "cases": 100,
+    "amplitude_comparisons": 17152,
+    "observable_comparisons": 500,
+    "normalizations": 100
+  },
+  "ranks": {
+    "prime": 1009,
+    "certificates": [
+      {
+        "adders": 1,
+        "bond": 2,
+        "left_ranks": [
+          2
+        ],
+        "right_ranks": [
+          2
+        ],
+        "min_prefix_sites": 1,
+        "min_suffix_sites": 1,
+        "exact_rank_on_all_qualifying_cuts": 2
+      },
+      {
+        "adders": 2,
+        "bond": 4,
+        "left_ranks": [
+          4
+        ],
+        "right_ranks": [
+          4
+        ],
+        "min_prefix_sites": 1,
+        "min_suffix_sites": 1,
+        "exact_rank_on_all_qualifying_cuts": 4
+      },
+      {
+        "adders": 3,
+        "bond": 8,
+        "left_ranks": [
+          7,
+          8
+        ],
+        "right_ranks": [
+          8
+        ],
+        "min_prefix_sites": 2,
+        "min_suffix_sites": 1,
+        "exact_rank_on_all_qualifying_cuts": 8
+      },
+      {
+        "adders": 4,
+        "bond": 16,
+        "left_ranks": [
+          11,
+          16
+        ],
+        "right_ranks": [
+          16
+        ],
+        "min_prefix_sites": 2,
+        "min_suffix_sites": 1,
+        "exact_rank_on_all_qualifying_cuts": 16
+      },
+      {
+        "adders": 5,
+        "bond": 32,
+        "left_ranks": [
+          14,
+          31,
+          32
+        ],
+        "right_ranks": [
+          16,
+          32
+        ],
+        "min_prefix_sites": 3,
+        "min_suffix_sites": 2,
+        "exact_rank_on_all_qualifying_cuts": 32
+      },
+      {
+        "adders": 6,
+        "bond": 64,
+        "left_ranks": [
+          15,
+          60,
+          64
+        ],
+        "right_ranks": [
+          16,
+          64
+        ],
+        "min_prefix_sites": 3,
+        "min_suffix_sites": 2,
+        "exact_rank_on_all_qualifying_cuts": 64
+      },
+      {
+        "adders": 7,
+        "bond": 128,
+        "left_ranks": [
+          16,
+          117,
+          127,
+          128
+        ],
+        "right_ranks": [
+          16,
+          128
+        ],
+        "min_prefix_sites": 4,
+        "min_suffix_sites": 2,
+        "exact_rank_on_all_qualifying_cuts": 128
+      },
+      {
+        "adders": 8,
+        "bond": 256,
+        "left_ranks": [
+          16,
+          209,
+          252,
+          256
+        ],
+        "right_ranks": [
+          16,
+          254,
+          256
+        ],
+        "min_prefix_sites": 4,
+        "min_suffix_sites": 3,
+        "exact_rank_on_all_qualifying_cuts": 256
+      }
+    ],
+    "four_adder_minor": {
+      "prefix_words": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "suffix_symbols": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "integer_determinant": "124615124604835863084731911901282304",
+      "determinant_mod_prime": 54
+    }
+  },
+  "qpu_seconds": 0,
+  "native_compilations": 0
+}
