@@ -2,17 +2,18 @@
 
 The new stopping bound controls the scalar score alpha*f-cost. For a
 positive per-action lower tariff delta it uses B=alpha/delta and the
-sharp residual-count probability envelope p_B. At K counted actions,
-the certified score gap is at most (alpha-delta)_+ p_B(K+1). This is
+sharp residual-count probability envelope p_B. The pre-action condition
+improves the score gap to (alpha-delta) p_(B-1)(K) for alpha>delta,
+and zero otherwise. This is
 stronger than the earlier block Markov estimate. With alpha=1 and a
 score tolerance 1/1000:
 
 | Minimum tariff | Block-Markov cutoff | New cutoff |
 |---:|---:|---:|
-| 1/2 | 40 | 17 |
-| 1/4 | 80 | 33 |
-| 1/10 | 200 | 81 |
-| 1/100 | 2000 | 793 |
+| 1/2 | 40 | 10 |
+| 1/4 | 80 | 27 |
+| 1/10 | 200 | 74 |
+| 1/100 | 2000 | 786 |
 
 The count envelope is sharp under its conditional moment constraints;
 we have not established optimality of the score-gap bound itself.
@@ -31,7 +32,7 @@ rank-three nonflat reference with two reusable port types, checking
 only three count vectors. Measuring the input Schmidt label and
 classically reconstructing it attains that value.
 
-Eight CPU tests and deterministic local replay passed. Python is stdlib
+Nine CPU tests and deterministic local replay passed. Python is stdlib
 only. No GPU, QPU, Colab or training runs; Lean/Lake were unavailable.
 All quantum operator/network statements are analytical proofs pending
 independent audit. The preparation does not solve the original free

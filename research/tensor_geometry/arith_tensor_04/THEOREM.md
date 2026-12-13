@@ -54,12 +54,28 @@ S_{L-i} >= s b_i, hence s <= 1/b_L. For i<=q the sequence b_i is one.
 Then b_{q+1}=(q+1)/B; subsequently the second term is active and the
 sequence grows by the factor 1+1/B. Conversely S_{L-i}=b_i/b_L for
 0<=i<=L, and S_j=0 beyond L, is decreasing, normalized and satisfies
-(1). It defines a finite count distribution with those conditional
-residual-count inequalities. A scalar stopping tree with terminal
-reward alpha on all leaves and cost delta per action realizes it and
-has nonnegative conditional value everywhere. This establishes sharpness
-of the tail envelope given only (1); it does not establish sharpness of
-the optimal-value gap in a specific quantum model.
+(1). This establishes sharpness of the envelope given only (1).
+
+The pre-action stopping history gives a stronger condition. For k>=1,
+condition immediately before the k-th counted action, including that
+action in the remaining count. Then
+
+    sum_{j>=k} S_j <= B S_k.                      (1a)
+
+If B<1 no counted action survives pruning. For B>=1 and S_1>0, the
+conditional survival sequence of N-1 given N>=1 satisfies (1) with
+B replaced by B-1. Hence
+
+    S_L <= p_(B-1)(L-1),   L>=1, B>=1.            (1b)
+
+This is sharp under (1a): take S_1=1 and use the extremal distribution
+above for the remaining count with parameter B-1. At B=1 use exactly
+one action. A scalar stopping tree with cost delta at each action,
+terminal reward alpha on all leaves, and continuation coins after
+actions realizes this distribution. Every pre-action conditional
+expected count is <=B by (1a), and all other continuation values are
+nonnegative. Neither envelope establishes sharpness of the optimal-value
+gap in a specific quantum model.
 
 Truncate the pruned tree immediately before the (K+1)-st counted action,
 if such an action is reached. At a truncation node the expected net
@@ -68,7 +84,9 @@ least delta and all later charges are nonnegative. If delta>=alpha,
 such an action is never needed for a positive improvement. Retain every
 other continuation. The difference in scalar score is at most
 
-    0 <= V-V_K <= max(0,alpha-delta) * p_B(K+1). (2)
+    0 <= V-V_K <= (alpha-delta) * p_(B-1)(K),   alpha>delta. (2)
+
+If alpha<=delta the gap is zero.
 
 Indeed the bound applies to every finite protocol after pruning, and
 one may take its supremum without assuming that an optimizer exists.
@@ -95,7 +113,8 @@ At any subnormalized history S of mass p, let U(S,h) be an upper-witness
 candidate on future scalar reward, including the current control state h.
 Require U>=alpha times joint terminal overlap for all permitted terminal
 operations, including U>=0 for an immediate abort. A complete local split
-must obey sum U(children)<=U(parent)+eta*charged_mass; a transfer must obey
+must obey sum U(children)-actual charge<=U(parent)+eta*charged_mass;
+a transfer must obey
 U(next)-actual charge<=U(parent)+eta*charged_mass. Here charged_mass is p
 for a counted action and zero otherwise. For arbitrary positive eta the
 local inequalities must still hold exactly at free actions. Sum them

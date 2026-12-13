@@ -27,10 +27,21 @@ def extremal(B, L):
     return [x/b[-1] for x in reversed(b)]
 
 
+def pre_tail_cap(B, L):
+    """Sharp count envelope using the history just before each counted action."""
+    B = Q(B)
+    assert B >= 0 and L >= 0
+    if L == 0:
+        return Q(1)
+    if B < 1:
+        return Q(0)
+    return tail_cap(B-1,L-1)
+
+
 def gap(alpha, delta, K):
     alpha, delta = Q(alpha), Q(delta)
     assert alpha >= 0 and delta > 0 and K >= 0
-    return max(Q(0), alpha-delta)*tail_cap(alpha/delta, K+1)
+    return max(Q(0), alpha-delta)*pre_tail_cap(alpha/delta, K+1)
 
 
 def cutoff(alpha, delta, eps):
@@ -146,6 +157,16 @@ class Tests(unittest.TestCase):
         self.assertEqual(tail_cap(0,0),1)
         self.assertEqual(tail_cap(0,1),0)
 
+    def test_pre_action_sharpness(self):
+        self.assertEqual(pre_tail_cap(Q(1,2),1),0)
+        self.assertEqual(pre_tail_cap(1,1),1)
+        self.assertEqual(pre_tail_cap(1,2),0)
+        for B in (Q(3,2),Q(2),Q(7,3),Q(5),Q(21,2)):
+            for L in range(1,20):
+                s=[Q(1)]+extremal(B-1,L-1)
+                self.assertEqual(s[-1],pre_tail_cap(B,L))
+                self.assertTrue(all(sum(s[k:])<=B*s[k] for k in range(1,L+1)))
+
     def test_cutoff(self):
         for d in (Q(1,10),Q(1,4),Q(2,3),Q(1),Q(2)):
             for eps in (Q(1,10),Q(1,1000),Q(1,1000000)):
@@ -163,7 +184,7 @@ class Tests(unittest.TestCase):
             v,n,s=stats(y)
             self.assertGreaterEqual(v,stats(x)[0])
             self.assertEqual(sum(s[1:]),n)
-            self.assertTrue(all(t<=tail_cap(1/d,k) for k,t in enumerate(s)))
+            self.assertTrue(all(t<=pre_tail_cap(1/d,k) for k,t in enumerate(s)))
             for K in range(8):
                 self.assertLessEqual(v-stats(truncate(y,K))[0],gap(1,d,K))
 

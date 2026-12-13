@@ -17,7 +17,7 @@ Python 3.9+ standard library; no accelerators or paid services.
     cmp PREFLIGHT.json replay.json
     sha256sum -c SHA256SUMS
 
-Eight CPU tests passed, including 120 randomized scalar trees and 120
+Nine CPU tests passed, including 120 randomized scalar trees and 120
 rational diagonal crossing checks. The receipt uses rational arithmetic
 except explicitly rounded decimal cutoff diagnostics. Exact rational
 results determine the certificate. No general complex-matrix tests,
