@@ -1,0 +1,3651 @@
+{
+  "schema": "tgb29-v1",
+  "tests": {
+    "relationChecks": 748,
+    "componentChecks": 7042,
+    "edgeChecks": 31796,
+    "dagChecks": 45,
+    "oracleCases": 63,
+    "oneShotOracles": 126,
+    "recomputeOracles": 63,
+    "oracleTraceChecks": 105,
+    "completeScheduleChecks": 579,
+    "signedReplays": 196,
+    "bruteChecks": 32,
+    "lowerChecks": 624,
+    "blockedSchedules": 284,
+    "recursiveRecomputeChecks": 8,
+    "unfoldedBounds": 8,
+    "materialOrderChecks": 12,
+    "nontrivialGapCertificate": 1
+  },
+  "small": [
+    {
+      "n": 1,
+      "case": 0,
+      "tasks": 3,
+      "depth": 2,
+      "lower": 3,
+      "serialPeak": 3,
+      "cost": 31
+    },
+    {
+      "n": 1,
+      "case": 1,
+      "tasks": 3,
+      "depth": 2,
+      "lower": 3,
+      "serialPeak": 3,
+      "cost": 0
+    },
+    {
+      "n": 1,
+      "case": 2,
+      "tasks": 3,
+      "depth": 2,
+      "lower": 3,
+      "serialPeak": 3,
+      "cost": null
+    },
+    {
+      "n": 1,
+      "case": 3,
+      "tasks": 3,
+      "depth": 2,
+      "lower": 3,
+      "serialPeak": 3,
+      "cost": 43
+    },
+    {
+      "n": 1,
+      "case": 4,
+      "tasks": 3,
+      "depth": 2,
+      "lower": 3,
+      "serialPeak": 3,
+      "cost": null
+    },
+    {
+      "n": 1,
+      "case": 5,
+      "tasks": 3,
+      "depth": 2,
+      "lower": 3,
+      "serialPeak": 3,
+      "cost": null
+    },
+    {
+      "n": 1,
+      "case": 6,
+      "tasks": 3,
+      "depth": 2,
+      "lower": 3,
+      "serialPeak": 3,
+      "cost": null
+    },
+    {
+      "n": 1,
+      "case": 7,
+      "tasks": 1,
+      "depth": 1,
+      "lower": 1,
+      "serialPeak": 1,
+      "cost": 37
+    },
+    {
+      "n": 2,
+      "case": 0,
+      "tasks": 15,
+      "depth": 4,
+      "lower": 3,
+      "serialPeak": 5,
+      "cost": 0
+    },
+    {
+      "n": 2,
+      "case": 1,
+      "tasks": 3,
+      "depth": 2,
+      "lower": 3,
+      "serialPeak": 3,
+      "cost": null
+    },
+    {
+      "n": 2,
+      "case": 2,
+      "tasks": 15,
+      "depth": 4,
+      "lower": 3,
+      "serialPeak": 5,
+      "cost": null
+    },
+    {
+      "n": 2,
+      "case": 3,
+      "tasks": 7,
+      "depth": 3,
+      "lower": 3,
+      "serialPeak": 4,
+      "cost": null
+    },
+    {
+      "n": 2,
+      "case": 4,
+      "tasks": 7,
+      "depth": 3,
+      "lower": 3,
+      "serialPeak": 4,
+      "cost": null
+    },
+    {
+      "n": 2,
+      "case": 5,
+      "tasks": 7,
+      "depth": 3,
+      "lower": 3,
+      "serialPeak": 4,
+      "cost": null
+    },
+    {
+      "n": 2,
+      "case": 6,
+      "tasks": 3,
+      "depth": 2,
+      "lower": 3,
+      "serialPeak": 3,
+      "cost": 41
+    },
+    {
+      "n": 2,
+      "case": 7,
+      "tasks": 7,
+      "depth": 3,
+      "lower": 3,
+      "serialPeak": 4,
+      "cost": 57
+    },
+    {
+      "n": 3,
+      "case": 0,
+      "tasks": 15,
+      "depth": 5,
+      "lower": 4,
+      "serialPeak": 8,
+      "cost": null
+    },
+    {
+      "n": 3,
+      "case": 1,
+      "tasks": 19,
+      "depth": 5,
+      "lower": 3,
+      "serialPeak": 5,
+      "cost": 0
+    },
+    {
+      "n": 3,
+      "case": 2,
+      "tasks": 7,
+      "depth": 4,
+      "lower": 3,
+      "serialPeak": 4,
+      "cost": null
+    },
+    {
+      "n": 3,
+      "case": 3,
+      "tasks": 19,
+      "depth": 5,
+      "lower": 3,
+      "serialPeak": 5,
+      "cost": null
+    },
+    {
+      "n": 3,
+      "case": 4,
+      "tasks": 21,
+      "depth": 5,
+      "lower": 3,
+      "serialPeak": 6,
+      "cost": null
+    },
+    {
+      "n": 3,
+      "case": 5,
+      "tasks": 31,
+      "depth": 6,
+      "lower": 4,
+      "serialPeak": 12,
+      "cost": 107
+    },
+    {
+      "n": 3,
+      "case": 6,
+      "tasks": 9,
+      "depth": 4,
+      "lower": 3,
+      "serialPeak": 5,
+      "cost": 97
+    },
+    {
+      "n": 3,
+      "case": 7,
+      "tasks": 21,
+      "depth": 5,
+      "lower": 3,
+      "serialPeak": 6,
+      "cost": null
+    },
+    {
+      "n": 4,
+      "case": 0,
+      "tasks": 27,
+      "depth": 5,
+      "lower": 4,
+      "serialPeak": 9,
+      "cost": null
+    },
+    {
+      "n": 4,
+      "case": 1,
+      "tasks": 47,
+      "depth": 8,
+      "lower": 4,
+      "serialPeak": 13,
+      "cost": 85
+    },
+    {
+      "n": 4,
+      "case": 2,
+      "tasks": 13,
+      "depth": 4,
+      "lower": 3,
+      "serialPeak": 5,
+      "cost": null
+    },
+    {
+      "n": 4,
+      "case": 3,
+      "tasks": 37,
+      "depth": 7,
+      "lower": 4,
+      "serialPeak": 12,
+      "cost": null
+    },
+    {
+      "n": 4,
+      "case": 4,
+      "tasks": 15,
+      "depth": 4,
+      "lower": 3,
+      "serialPeak": 5,
+      "cost": null
+    },
+    {
+      "n": 4,
+      "case": 5,
+      "tasks": 41,
+      "depth": 7,
+      "lower": 4,
+      "serialPeak": 14,
+      "cost": 129
+    },
+    {
+      "n": 4,
+      "case": 6,
+      "tasks": 37,
+      "depth": 6,
+      "lower": 4,
+      "serialPeak": 10,
+      "cost": null
+    },
+    {
+      "n": 4,
+      "case": 7,
+      "tasks": 35,
+      "depth": 7,
+      "lower": 4,
+      "serialPeak": 8,
+      "cost": null
+    }
+  ],
+  "oracles": [
+    {
+      "label": "signed-2-0",
+      "tasks": 15,
+      "depth": 4,
+      "bicliqueLower": 3,
+      "rows": [
+        {
+          "M": 1,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            9,
+            9,
+            9
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 2,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            37,
+            37,
+            37
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 3,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            181,
+            181,
+            241
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 4,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            443,
+            443,
+            1257
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 5,
+          "one": 15,
+          "parallel2": 10,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            605,
+            605,
+            3337
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 6,
+          "one": 15,
+          "parallel2": 9,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            664,
+            664,
+            6609
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 7,
+          "one": 15,
+          "parallel2": 9,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            676,
+            676,
+            10556
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 8,
+          "one": 15,
+          "parallel2": 8,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            677,
+            677,
+            14409
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 9,
+          "one": 15,
+          "parallel2": 8,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            677,
+            677,
+            17387
+          ],
+          "recomputed": 0
+        }
+      ]
+    },
+    {
+      "label": "signed-2-2",
+      "tasks": 15,
+      "depth": 4,
+      "bicliqueLower": 3,
+      "rows": [
+        {
+          "M": 1,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            9,
+            9,
+            9
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 2,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            37,
+            37,
+            37
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 3,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            181,
+            181,
+            241
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 4,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            443,
+            443,
+            1257
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 5,
+          "one": 15,
+          "parallel2": 10,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            605,
+            605,
+            3337
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 6,
+          "one": 15,
+          "parallel2": 9,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            664,
+            664,
+            6609
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 7,
+          "one": 15,
+          "parallel2": 9,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            676,
+            676,
+            10556
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 8,
+          "one": 15,
+          "parallel2": 8,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            677,
+            677,
+            14409
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 9,
+          "one": 15,
+          "parallel2": 8,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            677,
+            677,
+            17387
+          ],
+          "recomputed": 0
+        }
+      ]
+    },
+    {
+      "label": "signed-3-0",
+      "tasks": 15,
+      "depth": 5,
+      "bicliqueLower": 4,
+      "rows": [
+        {
+          "M": 1,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            7,
+            7,
+            7
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 2,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            22,
+            22,
+            22
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 3,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 1,
+          "states": [
+            46,
+            46,
+            130
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 4,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            77,
+            77,
+            991
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 5,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": 16,
+          "regenLower": 0,
+          "states": [
+            123,
+            123,
+            3211
+          ],
+          "recomputed": 1
+        },
+        {
+          "M": 6,
+          "one": 15,
+          "parallel2": 9,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            216,
+            216,
+            6565
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 7,
+          "one": 15,
+          "parallel2": 8,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            244,
+            244,
+            10571
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 8,
+          "one": 15,
+          "parallel2": 8,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            246,
+            246,
+            14413
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 9,
+          "one": 15,
+          "parallel2": 8,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            246,
+            246,
+            17387
+          ],
+          "recomputed": 0
+        }
+      ]
+    },
+    {
+      "label": "signed-4-4",
+      "tasks": 15,
+      "depth": 4,
+      "bicliqueLower": 3,
+      "rows": [
+        {
+          "M": 1,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            9,
+            9,
+            9
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 2,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            37,
+            37,
+            37
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 3,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            181,
+            181,
+            241
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 4,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            443,
+            443,
+            1257
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 5,
+          "one": 15,
+          "parallel2": 10,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            605,
+            605,
+            3337
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 6,
+          "one": 15,
+          "parallel2": 9,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            664,
+            664,
+            6609
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 7,
+          "one": 15,
+          "parallel2": 9,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            676,
+            676,
+            10556
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 8,
+          "one": 15,
+          "parallel2": 8,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            677,
+            677,
+            14409
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 9,
+          "one": 15,
+          "parallel2": 8,
+          "recompute": 15,
+          "regenLower": 0,
+          "states": [
+            677,
+            677,
+            17387
+          ],
+          "recomputed": 0
+        }
+      ]
+    },
+    {
+      "label": "signed-4-2",
+      "tasks": 13,
+      "depth": 4,
+      "bicliqueLower": 3,
+      "rows": [
+        {
+          "M": 1,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            7,
+            7,
+            7
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 2,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            22,
+            22,
+            22
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 3,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            62,
+            62,
+            130
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 4,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            115,
+            115,
+            631
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 5,
+          "one": 13,
+          "parallel2": 10,
+          "recompute": 13,
+          "regenLower": 0,
+          "states": [
+            179,
+            179,
+            1522
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 6,
+          "one": 13,
+          "parallel2": 8,
+          "recompute": 13,
+          "regenLower": 0,
+          "states": [
+            189,
+            189,
+            2647
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 7,
+          "one": 13,
+          "parallel2": 7,
+          "recompute": 13,
+          "regenLower": 0,
+          "states": [
+            189,
+            189,
+            3667
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 8,
+          "one": 13,
+          "parallel2": 7,
+          "recompute": 13,
+          "regenLower": 0,
+          "states": [
+            189,
+            189,
+            4428
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 9,
+          "one": 13,
+          "parallel2": 7,
+          "recompute": 13,
+          "regenLower": 0,
+          "states": [
+            189,
+            189,
+            4864
+          ],
+          "recomputed": 0
+        }
+      ]
+    },
+    {
+      "label": "signed-3-6",
+      "tasks": 9,
+      "depth": 4,
+      "bicliqueLower": 3,
+      "rows": [
+        {
+          "M": 1,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            6,
+            6,
+            6
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 2,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            16,
+            16,
+            16
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 3,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            40,
+            40,
+            58
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 4,
+          "one": 9,
+          "parallel2": 6,
+          "recompute": 9,
+          "regenLower": 0,
+          "states": [
+            52,
+            52,
+            170
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 5,
+          "one": 9,
+          "parallel2": 6,
+          "recompute": 9,
+          "regenLower": 0,
+          "states": [
+            53,
+            53,
+            241
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 6,
+          "one": 9,
+          "parallel2": 5,
+          "recompute": 9,
+          "regenLower": 0,
+          "states": [
+            53,
+            53,
+            289
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 7,
+          "one": 9,
+          "parallel2": 5,
+          "recompute": 9,
+          "regenLower": 0,
+          "states": [
+            53,
+            53,
+            312
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 8,
+          "one": 9,
+          "parallel2": 5,
+          "recompute": 9,
+          "regenLower": 0,
+          "states": [
+            53,
+            53,
+            319
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 9,
+          "one": 9,
+          "parallel2": 5,
+          "recompute": 9,
+          "regenLower": 0,
+          "states": [
+            53,
+            53,
+            320
+          ],
+          "recomputed": 0
+        }
+      ]
+    },
+    {
+      "label": "artificial-K2,2",
+      "tasks": 11,
+      "depth": 4,
+      "bicliqueLower": 4,
+      "rows": [
+        {
+          "M": 1,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            5,
+            5,
+            5
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 2,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": null,
+          "states": [
+            11,
+            11,
+            11
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 3,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 1,
+          "states": [
+            19,
+            19,
+            59
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 4,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": "infeasible",
+          "regenLower": 0,
+          "states": [
+            28,
+            28,
+            270
+          ],
+          "recomputed": null
+        },
+        {
+          "M": 5,
+          "one": "infeasible",
+          "parallel2": "infeasible",
+          "recompute": 12,
+          "regenLower": 0,
+          "states": [
+            40,
+            40,
+            610
+          ],
+          "recomputed": 1
+        },
+        {
+          "M": 6,
+          "one": 11,
+          "parallel2": 7,
+          "recompute": 11,
+          "regenLower": 0,
+          "states": [
+            55,
+            55,
+            918
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 7,
+          "one": 11,
+          "parallel2": 6,
+          "recompute": 11,
+          "regenLower": 0,
+          "states": [
+            57,
+            57,
+            1130
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 8,
+          "one": 11,
+          "parallel2": 6,
+          "recompute": 11,
+          "regenLower": 0,
+          "states": [
+            57,
+            57,
+            1232
+          ],
+          "recomputed": 0
+        },
+        {
+          "M": 9,
+          "one": 11,
+          "parallel2": 6,
+          "recompute": 11,
+          "regenLower": 0,
+          "states": [
+            57,
+            57,
+            1270
+          ],
+          "recomputed": 0
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "label": "signed-3-0",
+      "M": 5,
+      "one": "infeasible",
+      "parallel2": "infeasible",
+      "recompute": 16,
+      "regenLower": 0,
+      "states": [
+        123,
+        123,
+        3211
+      ],
+      "recomputed": 1
+    },
+    {
+      "label": "artificial-K2,2",
+      "M": 5,
+      "one": "infeasible",
+      "parallel2": "infeasible",
+      "recompute": 12,
+      "regenLower": 0,
+      "states": [
+        40,
+        40,
+        610
+      ],
+      "recomputed": 1
+    }
+  ],
+  "witness": {
+    "n": 3,
+    "tree": [
+      0,
+      [
+        1,
+        2
+      ]
+    ],
+    "generators": [
+      [
+        2,
+        "XZI"
+      ],
+      [
+        0,
+        "IZX"
+      ]
+    ],
+    "target": [
+      0,
+      "ZII"
+    ],
+    "physicalCost": 36,
+    "tasks": [
+      {
+        "id": 0,
+        "kind": "leaf",
+        "deps": []
+      },
+      {
+        "id": 1,
+        "kind": "leaf",
+        "deps": []
+      },
+      {
+        "id": 2,
+        "kind": "leaf",
+        "deps": []
+      },
+      {
+        "id": 3,
+        "kind": "leaf",
+        "deps": []
+      },
+      {
+        "id": 4,
+        "kind": "leaf",
+        "deps": []
+      },
+      {
+        "id": 5,
+        "kind": "leaf",
+        "deps": []
+      },
+      {
+        "id": 6,
+        "kind": "tuple",
+        "deps": [
+          2,
+          4
+        ]
+      },
+      {
+        "id": 7,
+        "kind": "tuple",
+        "deps": [
+          3,
+          5
+        ]
+      },
+      {
+        "id": 8,
+        "kind": "min",
+        "deps": [
+          6,
+          7
+        ]
+      },
+      {
+        "id": 9,
+        "kind": "tuple",
+        "deps": [
+          3,
+          4
+        ]
+      },
+      {
+        "id": 10,
+        "kind": "tuple",
+        "deps": [
+          2,
+          5
+        ]
+      },
+      {
+        "id": 11,
+        "kind": "min",
+        "deps": [
+          9,
+          10
+        ]
+      },
+      {
+        "id": 12,
+        "kind": "tuple",
+        "deps": [
+          0,
+          8
+        ]
+      },
+      {
+        "id": 13,
+        "kind": "tuple",
+        "deps": [
+          1,
+          11
+        ]
+      },
+      {
+        "id": 14,
+        "kind": "min",
+        "deps": [
+          12,
+          13
+        ]
+      }
+    ],
+    "oneShotInfeasibleStates": 123,
+    "recomputeStates": 3211,
+    "peak": 5,
+    "work": 16,
+    "operations": [
+      {
+        "kind": "compute",
+        "i": 2
+      },
+      {
+        "kind": "compute",
+        "i": 4
+      },
+      {
+        "kind": "compute",
+        "i": 6
+      },
+      {
+        "kind": "drop",
+        "i": 2
+      },
+      {
+        "kind": "compute",
+        "i": 3
+      },
+      {
+        "kind": "compute",
+        "i": 9
+      },
+      {
+        "kind": "drop",
+        "i": 4
+      },
+      {
+        "kind": "compute",
+        "i": 5
+      },
+      {
+        "kind": "compute",
+        "i": 7
+      },
+      {
+        "kind": "drop",
+        "i": 3
+      },
+      {
+        "kind": "compute",
+        "i": 8
+      },
+      {
+        "kind": "drop",
+        "i": 6
+      },
+      {
+        "kind": "drop",
+        "i": 7
+      },
+      {
+        "kind": "compute",
+        "i": 2
+      },
+      {
+        "kind": "compute",
+        "i": 10
+      },
+      {
+        "kind": "drop",
+        "i": 2
+      },
+      {
+        "kind": "drop",
+        "i": 5
+      },
+      {
+        "kind": "compute",
+        "i": 11
+      },
+      {
+        "kind": "drop",
+        "i": 9
+      },
+      {
+        "kind": "drop",
+        "i": 10
+      },
+      {
+        "kind": "compute",
+        "i": 0
+      },
+      {
+        "kind": "compute",
+        "i": 12
+      },
+      {
+        "kind": "drop",
+        "i": 0
+      },
+      {
+        "kind": "drop",
+        "i": 8
+      },
+      {
+        "kind": "compute",
+        "i": 1
+      },
+      {
+        "kind": "compute",
+        "i": 13
+      },
+      {
+        "kind": "compute",
+        "i": 14
+      }
+    ]
+  },
+  "scale": [
+    {
+      "label": "path-balanced",
+      "n": 64,
+      "k": 63,
+      "tasks": 3069,
+      "tuples": 2064,
+      "mins": 1005,
+      "depth": 17,
+      "oneShotLower": 6,
+      "maxBlock": {
+        "leftRows": 4,
+        "rightRows": 4,
+        "tuples": 16,
+        "leftBlock": 4,
+        "rightBlock": 4,
+        "components": 1
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 241
+        },
+        {
+          "kind": "reverse",
+          "peak": 242
+        },
+        {
+          "kind": "heavy",
+          "peak": 233
+        },
+        {
+          "kind": "material-affine",
+          "peak": 64
+        }
+      ],
+      "affineChoices": {
+        "numeric": 94,
+        "affine": 33,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 184
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 6,
+          "lower": 3069,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 64,
+          "lower": 3069,
+          "rounds": 3069,
+          "peak": 64,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 3069,
+          "rounds": 3069,
+          "peak": 64,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 6,
+          "lower": 768,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 64,
+          "lower": 768,
+          "rounds": 1205,
+          "peak": 64,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 768,
+          "rounds": 770,
+          "peak": 68,
+          "method": "release"
+        },
+        {
+          "P": 16,
+          "M": 6,
+          "lower": 192,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 64,
+          "lower": 192,
+          "rounds": 1087,
+          "peak": 64,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 192,
+          "rounds": 200,
+          "peak": 90,
+          "method": "release"
+        },
+        {
+          "P": 64,
+          "M": 6,
+          "lower": 48,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 64,
+          "lower": 48,
+          "rounds": 1074,
+          "peak": 64,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 48,
+          "rounds": 62,
+          "peak": 203,
+          "method": "release"
+        }
+      ],
+      "recursive": null
+    },
+    {
+      "label": "path-comb",
+      "n": 256,
+      "k": 255,
+      "tasks": 4057,
+      "tuples": 3046,
+      "mins": 1011,
+      "depth": 511,
+      "oneShotLower": 4,
+      "maxBlock": {
+        "leftRows": 4,
+        "rightRows": 4,
+        "tuples": 8,
+        "leftBlock": 2,
+        "rightBlock": 2,
+        "components": 2
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 16
+        },
+        {
+          "kind": "reverse",
+          "peak": 270
+        },
+        {
+          "kind": "heavy",
+          "peak": 16
+        },
+        {
+          "kind": "material-affine",
+          "peak": 11
+        }
+      ],
+      "affineChoices": {
+        "numeric": 260,
+        "affine": 251,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 4,
+          "lower": 4057,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 16,
+          "lower": 4057,
+          "rounds": 4057,
+          "peak": 11,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 64,
+          "lower": 4057,
+          "rounds": 4057,
+          "peak": 11,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 4057,
+          "rounds": 4057,
+          "peak": 11,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 4,
+          "lower": 1015,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 16,
+          "lower": 1015,
+          "rounds": 1016,
+          "peak": 14,
+          "method": "priority"
+        },
+        {
+          "P": 4,
+          "M": 64,
+          "lower": 1015,
+          "rounds": 1016,
+          "peak": 14,
+          "method": "priority"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 1015,
+          "rounds": 1016,
+          "peak": 14,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 4,
+          "lower": 511,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 16,
+          "lower": 511,
+          "rounds": 1267,
+          "peak": 14,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 64,
+          "lower": 511,
+          "rounds": 512,
+          "peak": 64,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 511,
+          "rounds": 512,
+          "peak": 256,
+          "method": "priority"
+        },
+        {
+          "P": 64,
+          "M": 4,
+          "lower": 511,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 16,
+          "lower": 511,
+          "rounds": 1267,
+          "peak": 14,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 64,
+          "lower": 511,
+          "rounds": 1267,
+          "peak": 14,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 511,
+          "rounds": 512,
+          "peak": 256,
+          "method": "priority"
+        }
+      ],
+      "recursive": null
+    },
+    {
+      "label": "path-balanced",
+      "n": 256,
+      "k": 255,
+      "tasks": 15565,
+      "tuples": 10192,
+      "mins": 5373,
+      "depth": 23,
+      "oneShotLower": 6,
+      "maxBlock": {
+        "leftRows": 4,
+        "rightRows": 4,
+        "tuples": 16,
+        "leftBlock": 4,
+        "rightBlock": 4,
+        "components": 1
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 539
+        },
+        {
+          "kind": "reverse",
+          "peak": 540
+        },
+        {
+          "kind": "heavy",
+          "peak": 499
+        },
+        {
+          "kind": "material-affine",
+          "peak": 96
+        }
+      ],
+      "affineChoices": {
+        "numeric": 380,
+        "affine": 131,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 1080
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 6,
+          "lower": 15565,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 96,
+          "lower": 15565,
+          "rounds": 15565,
+          "peak": 96,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 15565,
+          "rounds": 15565,
+          "peak": 96,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 6,
+          "lower": 3892,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 96,
+          "lower": 3892,
+          "rounds": 6161,
+          "peak": 96,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 3892,
+          "rounds": 3894,
+          "peak": 100,
+          "method": "release"
+        },
+        {
+          "P": 16,
+          "M": 6,
+          "lower": 973,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 96,
+          "lower": 973,
+          "rounds": 5659,
+          "peak": 96,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 973,
+          "rounds": 984,
+          "peak": 128,
+          "method": "ready"
+        },
+        {
+          "P": 64,
+          "M": 6,
+          "lower": 244,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 96,
+          "lower": 244,
+          "rounds": 5598,
+          "peak": 96,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 244,
+          "rounds": 262,
+          "peak": 246,
+          "method": "release"
+        }
+      ],
+      "recursive": null
+    },
+    {
+      "label": "complete-balanced",
+      "n": 64,
+      "k": 63,
+      "tasks": 997,
+      "tuples": 750,
+      "mins": 247,
+      "depth": 14,
+      "oneShotLower": 4,
+      "maxBlock": {
+        "leftRows": 4,
+        "rightRows": 4,
+        "tuples": 8,
+        "leftBlock": 2,
+        "rightBlock": 2,
+        "components": 2
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 41
+        },
+        {
+          "kind": "reverse",
+          "peak": 41
+        },
+        {
+          "kind": "heavy",
+          "peak": 41
+        },
+        {
+          "kind": "material-affine",
+          "peak": 27
+        }
+      ],
+      "affineChoices": {
+        "numeric": 66,
+        "affine": 61,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 4,
+          "lower": 997,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 27,
+          "lower": 997,
+          "rounds": 997,
+          "peak": 27,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 64,
+          "lower": 997,
+          "rounds": 997,
+          "peak": 27,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 997,
+          "rounds": 997,
+          "peak": 27,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 4,
+          "lower": 250,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 27,
+          "lower": 250,
+          "rounds": 259,
+          "peak": 27,
+          "method": "release"
+        },
+        {
+          "P": 4,
+          "M": 64,
+          "lower": 250,
+          "rounds": 251,
+          "peak": 30,
+          "method": "ready"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 250,
+          "rounds": 251,
+          "peak": 30,
+          "method": "ready"
+        },
+        {
+          "P": 16,
+          "M": 4,
+          "lower": 63,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 27,
+          "lower": 63,
+          "rounds": 290,
+          "peak": 27,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 64,
+          "lower": 63,
+          "rounds": 71,
+          "peak": 48,
+          "method": "release"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 63,
+          "rounds": 71,
+          "peak": 48,
+          "method": "release"
+        },
+        {
+          "P": 64,
+          "M": 4,
+          "lower": 16,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 27,
+          "lower": 16,
+          "rounds": 290,
+          "peak": 27,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 64,
+          "lower": 16,
+          "rounds": 281,
+          "peak": 30,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 16,
+          "rounds": 26,
+          "peak": 136,
+          "method": "release"
+        }
+      ],
+      "recursive": null
+    },
+    {
+      "label": "random-balanced",
+      "n": 10,
+      "k": 9,
+      "tasks": 2269,
+      "tuples": 1758,
+      "mins": 511,
+      "depth": 14,
+      "oneShotLower": 10,
+      "maxBlock": {
+        "leftRows": 16,
+        "rightRows": 64,
+        "tuples": 512,
+        "leftBlock": 8,
+        "rightBlock": 32,
+        "components": 2
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 117
+        },
+        {
+          "kind": "reverse",
+          "peak": 117
+        },
+        {
+          "kind": "heavy",
+          "peak": 117
+        },
+        {
+          "kind": "material-affine",
+          "peak": 1026
+        }
+      ],
+      "affineChoices": {
+        "numeric": 16,
+        "affine": 3,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 390
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 20
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 10,
+          "lower": 2269,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 117,
+          "lower": 2269,
+          "rounds": 2269,
+          "peak": 117,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 2269,
+          "rounds": 2269,
+          "peak": 117,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 10,
+          "lower": 568,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 117,
+          "lower": 568,
+          "rounds": 1225,
+          "peak": 117,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 568,
+          "rounds": 574,
+          "peak": 123,
+          "method": "release"
+        },
+        {
+          "P": 16,
+          "M": 10,
+          "lower": 142,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 117,
+          "lower": 142,
+          "rounds": 1225,
+          "peak": 117,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 142,
+          "rounds": 151,
+          "peak": 158,
+          "method": "release"
+        },
+        {
+          "P": 64,
+          "M": 10,
+          "lower": 36,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 117,
+          "lower": 36,
+          "rounds": 1225,
+          "peak": 117,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 36,
+          "rounds": 45,
+          "peak": 256,
+          "method": "release"
+        }
+      ],
+      "recursive": {
+        "unfoldedWork": "10239",
+        "unfoldedRows": 14,
+        "peak": 14,
+        "work": 10239,
+        "extraWork": 7970,
+        "extraLower": 0,
+        "cost": 85
+      }
+    },
+    {
+      "label": "random-balanced",
+      "n": 12,
+      "k": 11,
+      "tasks": 4429,
+      "tuples": 2894,
+      "mins": 1535,
+      "depth": 15,
+      "oneShotLower": 18,
+      "maxBlock": {
+        "leftRows": 64,
+        "rightRows": 64,
+        "tuples": 1024,
+        "leftBlock": 16,
+        "rightBlock": 16,
+        "components": 4
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 202
+        },
+        {
+          "kind": "reverse",
+          "peak": 202
+        },
+        {
+          "kind": "heavy",
+          "peak": 202
+        },
+        {
+          "kind": "material-affine",
+          "peak": 1029
+        }
+      ],
+      "affineChoices": {
+        "numeric": 16,
+        "affine": 7,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 844
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 120
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 12
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 18,
+          "lower": 4429,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 202,
+          "lower": 4429,
+          "rounds": 4429,
+          "peak": 202,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 4429,
+          "rounds": 4429,
+          "peak": 202,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 18,
+          "lower": 1108,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 202,
+          "lower": 1108,
+          "rounds": 2343,
+          "peak": 202,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 1108,
+          "rounds": 1114,
+          "peak": 208,
+          "method": "release"
+        },
+        {
+          "P": 16,
+          "M": 18,
+          "lower": 277,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 202,
+          "lower": 277,
+          "rounds": 2343,
+          "peak": 202,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 277,
+          "rounds": 287,
+          "peak": 229,
+          "method": "release"
+        },
+        {
+          "P": 64,
+          "M": 18,
+          "lower": 70,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 202,
+          "lower": 70,
+          "rounds": 2343,
+          "peak": 202,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 70,
+          "rounds": 129,
+          "peak": 256,
+          "method": "release"
+        }
+      ],
+      "recursive": {
+        "unfoldedWork": "24575",
+        "unfoldedRows": 15,
+        "peak": 15,
+        "work": 24575,
+        "extraWork": 20146,
+        "extraLower": 18,
+        "cost": 99
+      }
+    }
+  ],
+  "stress": [
+    {
+      "label": "Bell-crossed-r1",
+      "n": 4,
+      "k": 4,
+      "tasks": 79,
+      "tuples": 64,
+      "mins": 15,
+      "depth": 7,
+      "oneShotLower": 6,
+      "maxBlock": {
+        "leftRows": 4,
+        "rightRows": 4,
+        "tuples": 16,
+        "leftBlock": 4,
+        "rightBlock": 4,
+        "components": 1
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 15
+        },
+        {
+          "kind": "reverse",
+          "peak": 15
+        },
+        {
+          "kind": "heavy",
+          "peak": 15
+        },
+        {
+          "kind": "material-affine",
+          "peak": 34
+        }
+      ],
+      "affineChoices": {
+        "numeric": 7,
+        "affine": 0,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 4
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 6,
+          "lower": 79,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 16,
+          "lower": 79,
+          "rounds": 79,
+          "peak": 15,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 64,
+          "lower": 79,
+          "rounds": 79,
+          "peak": 15,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 79,
+          "rounds": 79,
+          "peak": 15,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 6,
+          "lower": 20,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 16,
+          "lower": 20,
+          "rounds": 48,
+          "peak": 16,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 64,
+          "lower": 20,
+          "rounds": 21,
+          "peak": 38,
+          "method": "priority"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 20,
+          "rounds": 21,
+          "peak": 38,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 6,
+          "lower": 7,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 16,
+          "lower": 7,
+          "rounds": 48,
+          "peak": 16,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 64,
+          "lower": 7,
+          "rounds": 8,
+          "peak": 48,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 7,
+          "rounds": 8,
+          "peak": 48,
+          "method": "priority"
+        },
+        {
+          "P": 64,
+          "M": 6,
+          "lower": 7,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 16,
+          "lower": 7,
+          "rounds": 48,
+          "peak": 16,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 64,
+          "lower": 7,
+          "rounds": 7,
+          "peak": 48,
+          "method": "priority"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 7,
+          "rounds": 7,
+          "peak": 48,
+          "method": "priority"
+        }
+      ],
+      "recursive": {
+        "unfoldedWork": "127",
+        "unfoldedRows": 8,
+        "peak": 8,
+        "work": 127,
+        "extraWork": 48,
+        "extraLower": 0,
+        "cost": 0
+      }
+    },
+    {
+      "label": "Bell-paired-r1",
+      "n": 4,
+      "k": 4,
+      "tasks": 31,
+      "tuples": 25,
+      "mins": 6,
+      "depth": 5,
+      "oneShotLower": 3,
+      "maxBlock": {
+        "leftRows": 4,
+        "rightRows": 4,
+        "tuples": 4,
+        "leftBlock": 1,
+        "rightBlock": 1,
+        "components": 4
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 6
+        },
+        {
+          "kind": "reverse",
+          "peak": 6
+        },
+        {
+          "kind": "heavy",
+          "peak": 6
+        },
+        {
+          "kind": "material-affine",
+          "peak": 10
+        }
+      ],
+      "affineChoices": {
+        "numeric": 7,
+        "affine": 0,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 3,
+          "lower": 31,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 16,
+          "lower": 31,
+          "rounds": 31,
+          "peak": 6,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 64,
+          "lower": 31,
+          "rounds": 31,
+          "peak": 6,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 31,
+          "rounds": 31,
+          "peak": 6,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 3,
+          "lower": 8,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 16,
+          "lower": 8,
+          "rounds": 11,
+          "peak": 10,
+          "method": "release"
+        },
+        {
+          "P": 4,
+          "M": 64,
+          "lower": 8,
+          "rounds": 9,
+          "peak": 20,
+          "method": "priority"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 8,
+          "rounds": 9,
+          "peak": 20,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 3,
+          "lower": 5,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 16,
+          "lower": 5,
+          "rounds": 16,
+          "peak": 7,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 64,
+          "lower": 5,
+          "rounds": 5,
+          "peak": 24,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 5,
+          "rounds": 5,
+          "peak": 24,
+          "method": "priority"
+        },
+        {
+          "P": 64,
+          "M": 3,
+          "lower": 5,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 16,
+          "lower": 5,
+          "rounds": 16,
+          "peak": 7,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 64,
+          "lower": 5,
+          "rounds": 5,
+          "peak": 24,
+          "method": "priority"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 5,
+          "rounds": 5,
+          "peak": 24,
+          "method": "priority"
+        }
+      ],
+      "recursive": {
+        "unfoldedWork": "31",
+        "unfoldedRows": 6,
+        "peak": 6,
+        "work": 31,
+        "extraWork": 0,
+        "extraLower": 0,
+        "cost": 0
+      }
+    },
+    {
+      "label": "Bell-crossed-r2",
+      "n": 8,
+      "k": 8,
+      "tasks": 1119,
+      "tuples": 864,
+      "mins": 255,
+      "depth": 12,
+      "oneShotLower": 18,
+      "maxBlock": {
+        "leftRows": 16,
+        "rightRows": 16,
+        "tuples": 256,
+        "leftBlock": 16,
+        "rightBlock": 16,
+        "components": 1
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 57
+        },
+        {
+          "kind": "reverse",
+          "peak": 57
+        },
+        {
+          "kind": "heavy",
+          "peak": 57
+        },
+        {
+          "kind": "material-affine",
+          "peak": 514
+        }
+      ],
+      "affineChoices": {
+        "numeric": 15,
+        "affine": 0,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 200
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 22
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 4
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 18,
+          "lower": 1119,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 57,
+          "lower": 1119,
+          "rounds": 1119,
+          "peak": 57,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 64,
+          "lower": 1119,
+          "rounds": 1119,
+          "peak": 57,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 1119,
+          "rounds": 1119,
+          "peak": 57,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 18,
+          "lower": 280,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 57,
+          "lower": 280,
+          "rounds": 606,
+          "peak": 57,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 64,
+          "lower": 280,
+          "rounds": 286,
+          "peak": 62,
+          "method": "release"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 280,
+          "rounds": 286,
+          "peak": 62,
+          "method": "release"
+        },
+        {
+          "P": 16,
+          "M": 18,
+          "lower": 70,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 57,
+          "lower": 70,
+          "rounds": 606,
+          "peak": 57,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 64,
+          "lower": 70,
+          "rounds": 157,
+          "peak": 64,
+          "method": "release"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 70,
+          "rounds": 78,
+          "peak": 88,
+          "method": "release"
+        },
+        {
+          "P": 64,
+          "M": 18,
+          "lower": 18,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 57,
+          "lower": 18,
+          "rounds": 606,
+          "peak": 57,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 64,
+          "lower": 18,
+          "rounds": 602,
+          "peak": 58,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 18,
+          "rounds": 26,
+          "peak": 192,
+          "method": "release"
+        }
+      ],
+      "recursive": {
+        "unfoldedWork": "4095",
+        "unfoldedRows": 13,
+        "peak": 13,
+        "work": 4095,
+        "extraWork": 2976,
+        "extraLower": 10,
+        "cost": 0
+      }
+    },
+    {
+      "label": "Bell-paired-r2",
+      "n": 8,
+      "k": 8,
+      "tasks": 63,
+      "tuples": 51,
+      "mins": 12,
+      "depth": 6,
+      "oneShotLower": 3,
+      "maxBlock": {
+        "leftRows": 4,
+        "rightRows": 4,
+        "tuples": 4,
+        "leftBlock": 1,
+        "rightBlock": 1,
+        "components": 4
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 7
+        },
+        {
+          "kind": "reverse",
+          "peak": 7
+        },
+        {
+          "kind": "heavy",
+          "peak": 7
+        },
+        {
+          "kind": "material-affine",
+          "peak": 11
+        }
+      ],
+      "affineChoices": {
+        "numeric": 15,
+        "affine": 0,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 3,
+          "lower": 63,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 16,
+          "lower": 63,
+          "rounds": 63,
+          "peak": 7,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 64,
+          "lower": 63,
+          "rounds": 63,
+          "peak": 7,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 63,
+          "rounds": 63,
+          "peak": 7,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 3,
+          "lower": 16,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 16,
+          "lower": 16,
+          "rounds": 20,
+          "peak": 12,
+          "method": "release"
+        },
+        {
+          "P": 4,
+          "M": 64,
+          "lower": 16,
+          "rounds": 17,
+          "peak": 36,
+          "method": "priority"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 16,
+          "rounds": 17,
+          "peak": 36,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 3,
+          "lower": 6,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 16,
+          "lower": 6,
+          "rounds": 32,
+          "peak": 8,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 64,
+          "lower": 6,
+          "rounds": 7,
+          "peak": 48,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 6,
+          "rounds": 7,
+          "peak": 48,
+          "method": "priority"
+        },
+        {
+          "P": 64,
+          "M": 3,
+          "lower": 6,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 16,
+          "lower": 6,
+          "rounds": 32,
+          "peak": 8,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 64,
+          "lower": 6,
+          "rounds": 6,
+          "peak": 48,
+          "method": "priority"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 6,
+          "rounds": 6,
+          "peak": 48,
+          "method": "priority"
+        }
+      ],
+      "recursive": {
+        "unfoldedWork": "63",
+        "unfoldedRows": 7,
+        "peak": 7,
+        "work": 63,
+        "extraWork": 0,
+        "extraLower": 0,
+        "cost": 0
+      }
+    },
+    {
+      "label": "Bell-crossed-r3",
+      "n": 12,
+      "k": 12,
+      "tasks": 16751,
+      "tuples": 12656,
+      "mins": 4095,
+      "depth": 17,
+      "oneShotLower": 66,
+      "maxBlock": {
+        "leftRows": 64,
+        "rightRows": 64,
+        "tuples": 4096,
+        "leftBlock": 64,
+        "rightBlock": 64,
+        "components": 1
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 180
+        },
+        {
+          "kind": "reverse",
+          "peak": 180
+        },
+        {
+          "kind": "heavy",
+          "peak": 180
+        },
+        {
+          "kind": "material-affine",
+          "peak": 8194
+        }
+      ],
+      "affineChoices": {
+        "numeric": 23,
+        "affine": 0,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 3896
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 1110
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 330
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 68
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 4
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 66,
+          "lower": 16751,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 180,
+          "lower": 16751,
+          "rounds": 16751,
+          "peak": 180,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 16751,
+          "rounds": 16751,
+          "peak": 180,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 66,
+          "lower": 4188,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 180,
+          "lower": 4188,
+          "rounds": 8556,
+          "peak": 180,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 4188,
+          "rounds": 4197,
+          "peak": 186,
+          "method": "release"
+        },
+        {
+          "P": 16,
+          "M": 66,
+          "lower": 1047,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 180,
+          "lower": 1047,
+          "rounds": 8556,
+          "peak": 180,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 1047,
+          "rounds": 1059,
+          "peak": 209,
+          "method": "release"
+        },
+        {
+          "P": 64,
+          "M": 66,
+          "lower": 262,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 180,
+          "lower": 262,
+          "rounds": 8556,
+          "peak": 180,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 262,
+          "rounds": 396,
+          "peak": 256,
+          "method": "release"
+        }
+      ],
+      "recursive": {
+        "unfoldedWork": "98303",
+        "unfoldedRows": 17,
+        "peak": 17,
+        "work": 98303,
+        "extraWork": 81552,
+        "extraLower": 292,
+        "cost": 0
+      }
+    },
+    {
+      "label": "Bell-paired-r3",
+      "n": 12,
+      "k": 12,
+      "tasks": 95,
+      "tuples": 77,
+      "mins": 18,
+      "depth": 7,
+      "oneShotLower": 3,
+      "maxBlock": {
+        "leftRows": 4,
+        "rightRows": 4,
+        "tuples": 4,
+        "leftBlock": 1,
+        "rightBlock": 1,
+        "components": 4
+      },
+      "serial": [
+        {
+          "kind": "forward",
+          "peak": 8
+        },
+        {
+          "kind": "reverse",
+          "peak": 7
+        },
+        {
+          "kind": "heavy",
+          "peak": 7
+        },
+        {
+          "kind": "material-affine",
+          "peak": 11
+        }
+      ],
+      "affineChoices": {
+        "numeric": 23,
+        "affine": 0,
+        "greedy": 0
+      },
+      "regeneration": [
+        {
+          "M": 4,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 8,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 16,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 32,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 64,
+          "extraTaskLower": 0
+        },
+        {
+          "M": 128,
+          "extraTaskLower": 0
+        }
+      ],
+      "runs": [
+        {
+          "P": 1,
+          "M": 3,
+          "lower": 95,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 1,
+          "M": 16,
+          "lower": 95,
+          "rounds": 95,
+          "peak": 7,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 64,
+          "lower": 95,
+          "rounds": 95,
+          "peak": 7,
+          "method": "prefix"
+        },
+        {
+          "P": 1,
+          "M": 256,
+          "lower": 95,
+          "rounds": 95,
+          "peak": 7,
+          "method": "prefix"
+        },
+        {
+          "P": 4,
+          "M": 3,
+          "lower": 24,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 4,
+          "M": 16,
+          "lower": 24,
+          "rounds": 28,
+          "peak": 12,
+          "method": "release"
+        },
+        {
+          "P": 4,
+          "M": 64,
+          "lower": 24,
+          "rounds": 25,
+          "peak": 36,
+          "method": "priority"
+        },
+        {
+          "P": 4,
+          "M": 256,
+          "lower": 24,
+          "rounds": 25,
+          "peak": 36,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 3,
+          "lower": 7,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 16,
+          "M": 16,
+          "lower": 7,
+          "rounds": 48,
+          "peak": 8,
+          "method": "prefix"
+        },
+        {
+          "P": 16,
+          "M": 64,
+          "lower": 7,
+          "rounds": 9,
+          "peak": 48,
+          "method": "priority"
+        },
+        {
+          "P": 16,
+          "M": 256,
+          "lower": 7,
+          "rounds": 9,
+          "peak": 48,
+          "method": "priority"
+        },
+        {
+          "P": 64,
+          "M": 3,
+          "lower": 7,
+          "blocked": "NO_POLICY_FOUND"
+        },
+        {
+          "P": 64,
+          "M": 16,
+          "lower": 7,
+          "rounds": 48,
+          "peak": 8,
+          "method": "prefix"
+        },
+        {
+          "P": 64,
+          "M": 64,
+          "lower": 7,
+          "rounds": 7,
+          "peak": 64,
+          "method": "priority"
+        },
+        {
+          "P": 64,
+          "M": 256,
+          "lower": 7,
+          "rounds": 7,
+          "peak": 72,
+          "method": "priority"
+        }
+      ],
+      "recursive": {
+        "unfoldedWork": "95",
+        "unfoldedRows": 7,
+        "peak": 7,
+        "work": 95,
+        "extraWork": 0,
+        "extraLower": 0,
+        "cost": 0
+      }
+    }
+  ],
+  "qpu_seconds": 0
+}
