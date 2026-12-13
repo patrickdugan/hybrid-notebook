@@ -1,0 +1,1215 @@
+{
+  "status": "RANK_FREE_SIGNED_PROJECTION_PASS",
+  "literal_count_checks": 48,
+  "input_class_checks": 12,
+  "exact_n4": {
+    "mux:0": {
+      "accepted": 16,
+      "rejected": 8,
+      "positive_terms": 32,
+      "negative_terms": 16,
+      "assignments": 6144
+    },
+    "mux:32": {
+      "accepted": 24,
+      "rejected": 0,
+      "positive_terms": 40,
+      "negative_terms": 16,
+      "assignments": 24576
+    },
+    "xor:0": {
+      "accepted": 16,
+      "rejected": 8,
+      "positive_terms": 32,
+      "negative_terms": 16,
+      "assignments": 6144
+    },
+    "xor:32": {
+      "accepted": 24,
+      "rejected": 0,
+      "positive_terms": 40,
+      "negative_terms": 16,
+      "assignments": 24576
+    }
+  },
+  "restricted_parity": {
+    "n4": 384,
+    "n8": 201600
+  },
+  "n8": {
+    "all_permutations": 40320,
+    "coverage_by_root_bits_0_1_2": [
+      8192,
+      27648,
+      40320
+    ],
+    "physical_honest": 256,
+    "physical_cancellation_pairs": 256,
+    "parent_root_inheritance_counterexample": {
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "child_pair": 0,
+      "parent_roots": [
+        0,
+        1
+      ],
+      "child_top_permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "matched_g7": [
+    {
+      "n": 16,
+      "W": 86,
+      "K": 21,
+      "mux": {
+        "signed_composite": 81482,
+        "prior_canonical": 82372,
+        "prior_bitonic": 114700,
+        "ratio_bitonic_signed": 1.4076728602636166,
+        "ratio_prior_canonical_signed": 1.010922657764905,
+        "metadata_bit_switches": 248,
+        "free_root_mask_bits": 72,
+        "routing_gate_model": {
+          "routing": 62462,
+          "order": 2460,
+          "total": 64922,
+          "metadata_bit_switches": 248,
+          "free_root_mask_bits": 72,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "w": 3,
+              "ancestor_masks": 0,
+              "packet_bits": 86,
+              "gates": 16912
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "w": 2,
+              "ancestor_masks": 1,
+              "packet_bits": 90,
+              "gates": 17786
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "w": 1,
+              "ancestor_masks": 2,
+              "packet_bits": 93,
+              "gates": 18508
+            },
+            {
+              "m": 2,
+              "nodes": 8,
+              "w": 0,
+              "ancestor_masks": 3,
+              "packet_bits": 95,
+              "gates": 9256
+            }
+          ]
+        }
+      },
+      "xor": {
+        "signed_composite": 61114,
+        "prior_canonical": 61588,
+        "prior_bitonic": 87020,
+        "ratio_bitonic_signed": 1.4238963249010046,
+        "ratio_prior_canonical_signed": 1.0077559969892331,
+        "metadata_bit_switches": 248,
+        "free_root_mask_bits": 72,
+        "routing_gate_model": {
+          "routing": 42094,
+          "order": 2460,
+          "total": 44554,
+          "metadata_bit_switches": 248,
+          "free_root_mask_bits": 72,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "w": 3,
+              "ancestor_masks": 0,
+              "packet_bits": 86,
+              "gates": 11376
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "w": 2,
+              "ancestor_masks": 1,
+              "packet_bits": 90,
+              "gates": 11994
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "w": 1,
+              "ancestor_masks": 2,
+              "packet_bits": 93,
+              "gates": 12524
+            },
+            {
+              "m": 2,
+              "nodes": 8,
+              "w": 0,
+              "ancestor_masks": 3,
+              "packet_bits": 95,
+              "gates": 6200
+            }
+          ]
+        }
+      },
+      "cap1_xor": {
+        "promise_only": true,
+        "gate_model": 59853,
+        "metadata_bit_switches": 144
+      }
+    },
+    {
+      "n": 64,
+      "W": 88,
+      "K": 23,
+      "mux": {
+        "signed_composite": 512970,
+        "prior_canonical": 535644,
+        "prior_bitonic": 908300,
+        "ratio_bitonic_signed": 1.7706688500302161,
+        "ratio_prior_canonical_signed": 1.0442014152874437,
+        "metadata_bit_switches": 3840,
+        "free_root_mask_bits": 640,
+        "routing_gate_model": {
+          "routing": 435262,
+          "order": 11340,
+          "total": 446602,
+          "metadata_bit_switches": 3840,
+          "free_root_mask_bits": 640,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "w": 5,
+              "ancestor_masks": 0,
+              "packet_bits": 88,
+              "gates": 70036
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "w": 4,
+              "ancestor_masks": 1,
+              "packet_bits": 94,
+              "gates": 75002
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "w": 3,
+              "ancestor_masks": 2,
+              "packet_bits": 99,
+              "gates": 79240
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "w": 2,
+              "ancestor_masks": 3,
+              "packet_bits": 103,
+              "gates": 82808
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "w": 1,
+              "ancestor_masks": 4,
+              "packet_bits": 106,
+              "gates": 85840
+            },
+            {
+              "m": 2,
+              "nodes": 32,
+              "w": 0,
+              "ancestor_masks": 5,
+              "packet_bits": 108,
+              "gates": 42336
+            }
+          ]
+        }
+      },
+      "xor": {
+        "signed_composite": 373002,
+        "prior_canonical": 386716,
+        "prior_bitonic": 670412,
+        "ratio_bitonic_signed": 1.7973415692141061,
+        "ratio_prior_canonical_signed": 1.0367665588924455,
+        "metadata_bit_switches": 3840,
+        "free_root_mask_bits": 640,
+        "routing_gate_model": {
+          "routing": 295294,
+          "order": 11340,
+          "total": 306634,
+          "metadata_bit_switches": 3840,
+          "free_root_mask_bits": 640,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "w": 5,
+              "ancestor_masks": 0,
+              "packet_bits": 88,
+              "gates": 47380
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "w": 4,
+              "ancestor_masks": 1,
+              "packet_bits": 94,
+              "gates": 50810
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "w": 3,
+              "ancestor_masks": 2,
+              "packet_bits": 99,
+              "gates": 53768
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "w": 2,
+              "ancestor_masks": 3,
+              "packet_bits": 103,
+              "gates": 56312
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "w": 1,
+              "ancestor_masks": 4,
+              "packet_bits": 106,
+              "gates": 58576
+            },
+            {
+              "m": 2,
+              "nodes": 32,
+              "w": 0,
+              "ancestor_masks": 5,
+              "packet_bits": 108,
+              "gates": 28448
+            }
+          ]
+        }
+      },
+      "cap1_xor": {
+        "promise_only": true,
+        "gate_model": 349733,
+        "metadata_bit_switches": 1600
+      }
+    },
+    {
+      "n": 256,
+      "W": 90,
+      "K": 25,
+      "mux": {
+        "signed_composite": 2983882,
+        "prior_canonical": 3262524,
+        "prior_bitonic": 6195772,
+        "ratio_bitonic_signed": 2.0764132093695395,
+        "ratio_prior_canonical_signed": 1.0933823790619066,
+        "metadata_bit_switches": 38528,
+        "free_root_mask_bits": 4480,
+        "routing_gate_model": {
+          "routing": 2667918,
+          "order": 49980,
+          "total": 2717898,
+          "metadata_bit_switches": 38528,
+          "free_root_mask_bits": 4480,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "w": 7,
+              "ancestor_masks": 0,
+              "packet_bits": 90,
+              "gates": 289732
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "w": 6,
+              "ancestor_masks": 1,
+              "packet_bits": 98,
+              "gates": 315674
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "w": 5,
+              "ancestor_masks": 2,
+              "packet_bits": 105,
+              "gates": 338584
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "w": 4,
+              "ancestor_masks": 3,
+              "packet_bits": 111,
+              "gates": 358520
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "w": 3,
+              "ancestor_masks": 4,
+              "packet_bits": 116,
+              "gates": 375616
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "w": 2,
+              "ancestor_masks": 5,
+              "packet_bits": 120,
+              "gates": 390176
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "w": 1,
+              "ancestor_masks": 6,
+              "packet_bits": 123,
+              "gates": 402880
+            },
+            {
+              "m": 2,
+              "nodes": 128,
+              "w": 0,
+              "ancestor_masks": 7,
+              "packet_bits": 125,
+              "gates": 196736
+            }
+          ]
+        }
+      },
+      "xor": {
+        "signed_composite": 2134730,
+        "prior_canonical": 2309436,
+        "prior_bitonic": 4527676,
+        "ratio_bitonic_signed": 2.1209595592885284,
+        "ratio_prior_canonical_signed": 1.0818398579679867,
+        "metadata_bit_switches": 38528,
+        "free_root_mask_bits": 4480,
+        "routing_gate_model": {
+          "routing": 1818766,
+          "order": 49980,
+          "total": 1868746,
+          "metadata_bit_switches": 38528,
+          "free_root_mask_bits": 4480,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "w": 7,
+              "ancestor_masks": 0,
+              "packet_bits": 90,
+              "gates": 197060
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "w": 6,
+              "ancestor_masks": 1,
+              "packet_bits": 98,
+              "gates": 214810
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "w": 5,
+              "ancestor_masks": 2,
+              "packet_bits": 105,
+              "gates": 230552
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "w": 4,
+              "ancestor_masks": 3,
+              "packet_bits": 111,
+              "gates": 244344
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "w": 3,
+              "ancestor_masks": 4,
+              "packet_bits": 116,
+              "gates": 256320
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "w": 2,
+              "ancestor_masks": 5,
+              "packet_bits": 120,
+              "gates": 266784
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "w": 1,
+              "ancestor_masks": 6,
+              "packet_bits": 123,
+              "gates": 276416
+            },
+            {
+              "m": 2,
+              "nodes": 128,
+              "w": 0,
+              "ancestor_masks": 7,
+              "packet_bits": 125,
+              "gates": 132480
+            }
+          ]
+        }
+      },
+      "cap1_xor": {
+        "promise_only": true,
+        "gate_model": 1883829,
+        "metadata_bit_switches": 12544
+      }
+    },
+    {
+      "n": 1024,
+      "W": 92,
+      "K": 27,
+      "mux": {
+        "signed_composite": 16599098,
+        "prior_canonical": 19108396,
+        "prior_bitonic": 38341420,
+        "ratio_bitonic_signed": 2.30984960749072,
+        "ratio_prior_canonical_signed": 1.1511707443380357,
+        "metadata_bit_switches": 310272,
+        "free_root_mask_bits": 27648,
+        "routing_gate_model": {
+          "routing": 15316238,
+          "order": 216876,
+          "total": 15533114,
+          "metadata_bit_switches": 310272,
+          "free_root_mask_bits": 27648,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "w": 9,
+              "ancestor_masks": 0,
+              "packet_bits": 92,
+              "gates": 1197316
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "w": 8,
+              "ancestor_masks": 1,
+              "packet_bits": 102,
+              "gates": 1325594
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "w": 7,
+              "ancestor_masks": 2,
+              "packet_bits": 111,
+              "gates": 1441624
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "w": 6,
+              "ancestor_masks": 3,
+              "packet_bits": 119,
+              "gates": 1545464
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "w": 5,
+              "ancestor_masks": 4,
+              "packet_bits": 126,
+              "gates": 1637248
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "w": 4,
+              "ancestor_masks": 5,
+              "packet_bits": 132,
+              "gates": 1717280
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "w": 3,
+              "ancestor_masks": 6,
+              "packet_bits": 137,
+              "gates": 1786240
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "w": 2,
+              "ancestor_masks": 7,
+              "packet_bits": 141,
+              "gates": 1845632
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "w": 1,
+              "ancestor_masks": 8,
+              "packet_bits": 144,
+              "gates": 1898752
+            },
+            {
+              "m": 2,
+              "nodes": 512,
+              "w": 0,
+              "ancestor_masks": 9,
+              "packet_bits": 146,
+              "gates": 921088
+            }
+          ]
+        }
+      },
+      "xor": {
+        "signed_composite": 11758650,
+        "prior_canonical": 13358636,
+        "prior_bitonic": 27922220,
+        "ratio_bitonic_signed": 2.3746110310282216,
+        "ratio_prior_canonical_signed": 1.1360688514412793,
+        "metadata_bit_switches": 310272,
+        "free_root_mask_bits": 27648,
+        "routing_gate_model": {
+          "routing": 10475790,
+          "order": 216876,
+          "total": 10692666,
+          "metadata_bit_switches": 310272,
+          "free_root_mask_bits": 27648,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "w": 9,
+              "ancestor_masks": 0,
+              "packet_bits": 92,
+              "gates": 818436
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "w": 8,
+              "ancestor_masks": 1,
+              "packet_bits": 102,
+              "gates": 905754
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "w": 7,
+              "ancestor_masks": 2,
+              "packet_bits": 111,
+              "gates": 984920
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "w": 6,
+              "ancestor_masks": 3,
+              "packet_bits": 119,
+              "gates": 1055992
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "w": 5,
+              "ancestor_masks": 4,
+              "packet_bits": 126,
+              "gates": 1119104
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "w": 4,
+              "ancestor_masks": 5,
+              "packet_bits": 132,
+              "gates": 1174560
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "w": 3,
+              "ancestor_masks": 6,
+              "packet_bits": 137,
+              "gates": 1223040
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "w": 2,
+              "ancestor_masks": 7,
+              "packet_bits": 141,
+              "gates": 1266048
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "w": 1,
+              "ancestor_masks": 8,
+              "packet_bits": 144,
+              "gates": 1306880
+            },
+            {
+              "m": 2,
+              "nodes": 512,
+              "w": 0,
+              "ancestor_masks": 9,
+              "packet_bits": 146,
+              "gates": 621056
+            }
+          ]
+        }
+      },
+      "cap1_xor": {
+        "promise_only": true,
+        "gate_model": 9653541,
+        "metadata_bit_switches": 82944
+      }
+    },
+    {
+      "n": 4096,
+      "W": 94,
+      "K": 29,
+      "mux": {
+        "signed_composite": 89583402,
+        "prior_canonical": 108558108,
+        "prior_bitonic": 221818652,
+        "ratio_bitonic_signed": 2.4761132871466525,
+        "ratio_prior_canonical_signed": 1.2118105092726887,
+        "metadata_bit_switches": 2185216,
+        "free_root_mask_bits": 157696,
+        "routing_gate_model": {
+          "routing": 84377614,
+          "order": 933660,
+          "total": 85311274,
+          "metadata_bit_switches": 2185216,
+          "free_root_mask_bits": 157696,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "w": 11,
+              "ancestor_masks": 0,
+              "packet_bits": 94,
+              "gates": 4942852
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "w": 10,
+              "ancestor_masks": 1,
+              "packet_bits": 106,
+              "gates": 5554202
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "w": 9,
+              "ancestor_masks": 2,
+              "packet_bits": 117,
+              "gates": 6116440
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "w": 8,
+              "ancestor_masks": 3,
+              "packet_bits": 127,
+              "gates": 6629624
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "w": 7,
+              "ancestor_masks": 4,
+              "packet_bits": 136,
+              "gates": 7093888
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "w": 6,
+              "ancestor_masks": 5,
+              "packet_bits": 144,
+              "gates": 7509536
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "w": 5,
+              "ancestor_masks": 6,
+              "packet_bits": 151,
+              "gates": 7877248
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "w": 4,
+              "ancestor_masks": 7,
+              "packet_bits": 157,
+              "gates": 8198528
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "w": 3,
+              "ancestor_masks": 8,
+              "packet_bits": 162,
+              "gates": 8476672
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "w": 2,
+              "ancestor_masks": 9,
+              "packet_bits": 166,
+              "gates": 8718848
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "w": 1,
+              "ancestor_masks": 10,
+              "packet_bits": 169,
+              "gates": 8940544
+            },
+            {
+              "m": 2,
+              "nodes": 2048,
+              "w": 0,
+              "ancestor_masks": 11,
+              "packet_bits": 171,
+              "gates": 4319232
+            }
+          ]
+        }
+      },
+      "xor": {
+        "signed_composite": 63037226,
+        "prior_canonical": 75253532,
+        "prior_bitonic": 161435420,
+        "ratio_bitonic_signed": 2.560953745014097,
+        "ratio_prior_canonical_signed": 1.1937951076717748,
+        "metadata_bit_switches": 2185216,
+        "free_root_mask_bits": 157696,
+        "routing_gate_model": {
+          "routing": 57831438,
+          "order": 933660,
+          "total": 58765098,
+          "metadata_bit_switches": 2185216,
+          "free_root_mask_bits": 157696,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "w": 11,
+              "ancestor_masks": 0,
+              "packet_bits": 94,
+              "gates": 3394564
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "w": 10,
+              "ancestor_masks": 1,
+              "packet_bits": 106,
+              "gates": 3809306
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "w": 9,
+              "ancestor_masks": 2,
+              "packet_bits": 117,
+              "gates": 4191320
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "w": 8,
+              "ancestor_masks": 3,
+              "packet_bits": 127,
+              "gates": 4540664
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "w": 7,
+              "ancestor_masks": 4,
+              "packet_bits": 136,
+              "gates": 4857472
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "w": 6,
+              "ancestor_masks": 5,
+              "packet_bits": 144,
+              "gates": 5142048
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "w": 5,
+              "ancestor_masks": 6,
+              "packet_bits": 151,
+              "gates": 5395072
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "w": 4,
+              "ancestor_masks": 7,
+              "packet_bits": 157,
+              "gates": 5618048
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "w": 3,
+              "ancestor_masks": 8,
+              "packet_bits": 162,
+              "gates": 5814272
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "w": 2,
+              "ancestor_masks": 9,
+              "packet_bits": 166,
+              "gates": 5990912
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "w": 1,
+              "ancestor_masks": 10,
+              "packet_bits": 169,
+              "gates": 6163456
+            },
+            {
+              "m": 2,
+              "nodes": 2048,
+              "w": 0,
+              "ancestor_masks": 11,
+              "packet_bits": 171,
+              "gates": 2914304
+            }
+          ]
+        }
+      },
+      "cap1_xor": {
+        "promise_only": true,
+        "gate_model": 47806229,
+        "metadata_bit_switches": 495616
+      }
+    },
+    {
+      "n": 16384,
+      "W": 96,
+      "K": 31,
+      "mux": {
+        "signed_composite": 472362778,
+        "prior_canonical": 600592140,
+        "prior_bitonic": 1221902092,
+        "ratio_bitonic_signed": 2.5867874204093195,
+        "ratio_prior_canonical_signed": 1.2714637307853245,
+        "metadata_bit_switches": 14057472,
+        "free_root_mask_bits": 851968,
+        "routing_gate_model": {
+          "routing": 451244046,
+          "order": 3997452,
+          "total": 455241498,
+          "metadata_bit_switches": 14057472,
+          "free_root_mask_bits": 851968,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "w": 13,
+              "ancestor_masks": 0,
+              "packet_bits": 96,
+              "gates": 20385796
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "w": 12,
+              "ancestor_masks": 1,
+              "packet_bits": 110,
+              "gates": 23224346
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "w": 11,
+              "ancestor_masks": 2,
+              "packet_bits": 123,
+              "gates": 25866328
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "w": 10,
+              "ancestor_masks": 3,
+              "packet_bits": 135,
+              "gates": 28311800
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "w": 9,
+              "ancestor_masks": 4,
+              "packet_bits": 146,
+              "gates": 30560896
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "w": 8,
+              "ancestor_masks": 5,
+              "packet_bits": 156,
+              "gates": 32613920
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "w": 7,
+              "ancestor_masks": 6,
+              "packet_bits": 165,
+              "gates": 34471552
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "w": 6,
+              "ancestor_masks": 7,
+              "packet_bits": 173,
+              "gates": 36135296
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "w": 5,
+              "ancestor_masks": 8,
+              "packet_bits": 180,
+              "gates": 37608448
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "w": 4,
+              "ancestor_masks": 9,
+              "packet_bits": 186,
+              "gates": 38898176
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "w": 3,
+              "ancestor_masks": 10,
+              "packet_bits": 191,
+              "gates": 40019968
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "w": 2,
+              "ancestor_masks": 11,
+              "packet_bits": 195,
+              "gates": 41007104
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "w": 1,
+              "ancestor_masks": 12,
+              "packet_bits": 198,
+              "gates": 41930752
+            },
+            {
+              "m": 2,
+              "nodes": 8192,
+              "w": 0,
+              "ancestor_masks": 13,
+              "packet_bits": 200,
+              "gates": 20209664
+            }
+          ]
+        }
+      },
+      "xor": {
+        "signed_composite": 330755866,
+        "prior_canonical": 413830924,
+        "prior_bitonic": 889880332,
+        "ratio_bitonic_signed": 2.6904445951685707,
+        "ratio_prior_canonical_signed": 1.251167300537007,
+        "metadata_bit_switches": 14057472,
+        "free_root_mask_bits": 851968,
+        "routing_gate_model": {
+          "routing": 309637134,
+          "order": 3997452,
+          "total": 313634586,
+          "metadata_bit_switches": 14057472,
+          "free_root_mask_bits": 851968,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "w": 13,
+              "ancestor_masks": 0,
+              "packet_bits": 96,
+              "gates": 14061572
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "w": 12,
+              "ancestor_masks": 1,
+              "packet_bits": 110,
+              "gates": 15982618
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "w": 11,
+              "ancestor_masks": 2,
+              "packet_bits": 123,
+              "gates": 17772632
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "w": 10,
+              "ancestor_masks": 3,
+              "packet_bits": 135,
+              "gates": 19431672
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "w": 9,
+              "ancestor_masks": 4,
+              "packet_bits": 146,
+              "gates": 20959872
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "w": 8,
+              "ancestor_masks": 5,
+              "packet_bits": 156,
+              "gates": 22357536
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "w": 7,
+              "ancestor_masks": 6,
+              "packet_bits": 165,
+              "gates": 23625344
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "w": 6,
+              "ancestor_masks": 7,
+              "packet_bits": 173,
+              "gates": 24764800
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "w": 5,
+              "ancestor_masks": 8,
+              "packet_bits": 180,
+              "gates": 25779200
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "w": 4,
+              "ancestor_masks": 9,
+              "packet_bits": 186,
+              "gates": 26675712
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "w": 3,
+              "ancestor_masks": 10,
+              "packet_bits": 191,
+              "gates": 27469824
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "w": 2,
+              "ancestor_masks": 11,
+              "packet_bits": 195,
+              "gates": 28194816
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "w": 1,
+              "ancestor_masks": 12,
+              "packet_bits": 198,
+              "gates": 28921856
+            },
+            {
+              "m": 2,
+              "nodes": 8192,
+              "w": 0,
+              "ancestor_masks": 13,
+              "packet_bits": 200,
+              "gates": 13639680
+            }
+          ]
+        }
+      },
+      "cap1_xor": {
+        "promise_only": true,
+        "gate_model": 230874885,
+        "metadata_bit_switches": 2768896
+      }
+    }
+  ],
+  "scope": "Exact signed sum; not parsimonious. Literal graphs up to n=16; large n composite counts inherited common RAM terms. Bounded-root promise only for O(n log^2 n) metadata; unrestricted root fields still O(n log^3 n)."
+}
