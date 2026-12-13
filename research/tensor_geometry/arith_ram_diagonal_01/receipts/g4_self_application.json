@@ -1,0 +1,161 @@
+{
+  "alt_program_same_advice_verified": true,
+  "executable_ram_self_initializer": {
+    "cap": 500,
+    "honest_accesses": 2938,
+    "honest_bitonic_comparators": 159744,
+    "honest_direct_sign": 1,
+    "honest_verifier_sign": 1,
+    "honest_verifier_valid": true,
+    "program_words": 52,
+    "substitution_controls": [
+      {
+        "direct_sign": 0,
+        "rejected_as_zero_sign": true,
+        "substituted_word_index": 0,
+        "verifier_sign": 0
+      },
+      {
+        "direct_sign": 0,
+        "rejected_as_zero_sign": true,
+        "substituted_word_index": 20,
+        "verifier_sign": 0
+      },
+      {
+        "direct_sign": 0,
+        "rejected_as_zero_sign": true,
+        "substituted_word_index": 51,
+        "verifier_sign": 0
+      }
+    ]
+  },
+  "gate": "G4",
+  "honest_self_application_eval": {
+    "F_rational": [
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1/2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1/4"
+      ]
+    ],
+    "Z_minus_F_true_equals_I": true,
+    "Z_rational": [
+      [
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "3/2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "3/4"
+      ]
+    ],
+    "accepted": true,
+    "advice_sha256": "08fedcf07ba752b9fb3e640651b212722f1d1dd4cb2ca89126fb4de9a4803407",
+    "dropped_high_pairs": 1,
+    "dropped_low_pairs": 1,
+    "init_steps": 128,
+    "kept_pairs": 7,
+    "max_dyadic_denominator": 4,
+    "max_exponent": 2,
+    "min_exponent": -3,
+    "reason": "ok",
+    "repeated_pin_collisions": 2,
+    "step_cap": 512
+  },
+  "negative_controls": {
+    "deduplicating_repeated_pins_breaks_identity": {
+      "Z_minus_F_true_equals_I": false,
+      "corrupted_F_00": "1/2",
+      "corrupted_F_11": "2"
+    },
+    "malformed_program_padding_rejected": {
+      "accepted": false,
+      "reason": "malformed program padding at addr 63"
+    },
+    "substituted_code_rejected": {
+      "accepted": false,
+      "reason": "substituted code byte at addr 0: expected 1, got 0"
+    },
+    "two_copy_message_controls": [
+      {
+        "case": "copy_mismatch",
+        "reason": "two-copy mismatch at bit 1",
+        "rejected": true
+      },
+      {
+        "case": "nonzero_padding_tail",
+        "reason": "nonzero padding bit at 2 >= ell=2",
+        "rejected": true
+      },
+      {
+        "case": "ell_not_multiple_of_Q",
+        "reason": "ell=3 not a multiple of Q=2",
+        "rejected": true
+      },
+      {
+        "case": "ell_exceeds_lambda",
+        "reason": "ell=6 out of [0, 4]",
+        "rejected": true
+      },
+      {
+        "case": "wrong_buffer_len",
+        "reason": "copy lengths (2, 2) != lambda=4",
+        "rejected": true
+      }
+    ]
+  },
+  "resource_budget": {
+    "advice_bits_used": 1016,
+    "advice_independent_of_u": true,
+    "advice_limit_D": 2048,
+    "advice_sha256": "08fedcf07ba752b9fb3e640651b212722f1d1dd4cb2ca89126fb4de9a4803407",
+    "aux_limit_B": 1024,
+    "code_padded_words": 64,
+    "controller_step_cap_m": 512,
+    "exp_window": [
+      -8,
+      8
+    ],
+    "factor_step_cap": 1024,
+    "init_steps_used": 128,
+    "interval_quantum_Q": 2,
+    "message_max_bits_lambda": 4,
+    "num_rails_E": 2
+  },
+  "status": "PASS"
+}
