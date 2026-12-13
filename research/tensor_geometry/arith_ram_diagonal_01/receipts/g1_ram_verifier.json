@@ -1,0 +1,301 @@
+{
+  "corpus": [
+    {
+      "accepting_neg": 1,
+      "accepting_pos": 1,
+      "cross_check_match": true,
+      "illegal_branches": 0,
+      "legal_paths": 2,
+      "name": "cancellation_pair_zero",
+      "signed_sum": 0,
+      "zero_sign_legal": 0
+    },
+    {
+      "accepting_neg": 2,
+      "accepting_pos": 2,
+      "cross_check_match": true,
+      "illegal_branches": 0,
+      "legal_paths": 4,
+      "name": "read_only_input_and_xor_sub_cmp",
+      "signed_sum": 0,
+      "zero_sign_legal": 0
+    },
+    {
+      "accepting_neg": 0,
+      "accepting_pos": 1,
+      "cross_check_match": true,
+      "illegal_branches": 1,
+      "legal_paths": 1,
+      "name": "read_only_input_write_rejected",
+      "signed_sum": 1,
+      "zero_sign_legal": 0
+    },
+    {
+      "accepting_neg": 4,
+      "accepting_pos": 4,
+      "cross_check_match": true,
+      "illegal_branches": 0,
+      "legal_paths": 8,
+      "name": "shifts_and_mask",
+      "signed_sum": 0,
+      "zero_sign_legal": 0
+    },
+    {
+      "accepting_neg": 2,
+      "accepting_pos": 1,
+      "cross_check_match": true,
+      "illegal_branches": 0,
+      "legal_paths": 4,
+      "name": "explicit_reject_and_branch",
+      "signed_sum": -1,
+      "zero_sign_legal": 1
+    },
+    {
+      "accepting_neg": 0,
+      "accepting_pos": 0,
+      "cross_check_match": true,
+      "illegal_branches": 0,
+      "legal_paths": 1,
+      "name": "cap_exhaustion_loop",
+      "signed_sum": 0,
+      "zero_sign_legal": 1
+    },
+    {
+      "accepting_neg": 1,
+      "accepting_pos": 0,
+      "cross_check_match": true,
+      "illegal_branches": 1,
+      "legal_paths": 1,
+      "name": "invalid_opcode_branch",
+      "signed_sum": -1,
+      "zero_sign_legal": 0
+    },
+    {
+      "accepting_neg": 0,
+      "accepting_pos": 0,
+      "cross_check_match": true,
+      "illegal_branches": 1,
+      "legal_paths": 0,
+      "name": "oob_pc_fallthrough",
+      "signed_sum": 0,
+      "zero_sign_legal": 0
+    },
+    {
+      "accepting_neg": 1,
+      "accepting_pos": 0,
+      "cross_check_match": true,
+      "illegal_branches": 0,
+      "legal_paths": 1,
+      "name": "self_read_instruction",
+      "signed_sum": -1,
+      "zero_sign_legal": 0
+    }
+  ],
+  "corpus_programs_verified": 9,
+  "exhaustive_multiplicity_cases": [
+    {
+      "candidates_tested": 1297,
+      "case": "cancel_g0",
+      "sign": 1,
+      "valid_witnesses": 1
+    },
+    {
+      "candidates_tested": 1297,
+      "case": "cancel_g1",
+      "sign": -1,
+      "valid_witnesses": 1
+    },
+    {
+      "candidates_tested": 200705,
+      "case": "add_sign_4bit_exhaustive",
+      "sign": -1,
+      "valid_witnesses": 1
+    },
+    {
+      "candidates_tested": 6,
+      "case": "explicit_reject_halt0",
+      "sign": 0,
+      "valid_witnesses": 1
+    },
+    {
+      "candidates_tested": 4,
+      "case": "cap_exhaustion_loop",
+      "sign": 0,
+      "valid_witnesses": 1
+    },
+    {
+      "candidates_tested": 1,
+      "case": "illegal_ro_write",
+      "sign": 0,
+      "valid_witnesses": 0
+    }
+  ],
+  "gate": "G1",
+  "invalid_program_checks": [
+    {
+      "case": "empty_program",
+      "direct_rejected": true,
+      "verifier_rejected": true
+    },
+    {
+      "case": "unaligned_program",
+      "direct_rejected": true,
+      "verifier_rejected": true
+    },
+    {
+      "case": "oversized_program",
+      "direct_rejected": true,
+      "verifier_rejected": true
+    },
+    {
+      "case": "word_out_of_range",
+      "direct_rejected": true,
+      "verifier_rejected": true
+    }
+  ],
+  "mutation_controls_rejected": 22,
+  "mutations": [
+    {
+      "mutation": "stale_read",
+      "reason": "write post-value mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "initializer_code_sub",
+      "reason": "unused guess nonzero",
+      "rejected": true
+    },
+    {
+      "mutation": "write_after_sub",
+      "reason": "write post-value mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "write_before_sub",
+      "reason": "memory: initial memory mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "timestamp_gap",
+      "reason": "read header mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "timestamp_duplicate",
+      "reason": "read header mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "extra_access",
+      "reason": "extra access record",
+      "rejected": true
+    },
+    {
+      "mutation": "missing_access",
+      "reason": "missing write record",
+      "rejected": true
+    },
+    {
+      "mutation": "swap_kind_r_to_w",
+      "reason": "read header mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "read_mutates_val",
+      "reason": "read value mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "unused_guess_nonzero",
+      "reason": "unused guess nonzero",
+      "rejected": true
+    },
+    {
+      "mutation": "padding_guess_nonzero",
+      "reason": "padding guess nonzero",
+      "rejected": true
+    },
+    {
+      "mutation": "padding_access_added",
+      "reason": "padding rows nonempty",
+      "rejected": true
+    },
+    {
+      "mutation": "padding_pc_drift",
+      "reason": "padding state drift",
+      "rejected": true
+    },
+    {
+      "mutation": "padding_sign_drift",
+      "reason": "padding state drift",
+      "rejected": true
+    },
+    {
+      "mutation": "terminal_sign_flip",
+      "reason": "next state mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "guess_exceeds_width",
+      "reason": "guess width or args",
+      "rejected": true
+    },
+    {
+      "mutation": "guess_negative",
+      "reason": "guess domain",
+      "rejected": true
+    },
+    {
+      "mutation": "state_chain_break",
+      "reason": "state chain mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "cap_truncated",
+      "reason": "cap mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "cap_extended",
+      "reason": "cap mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "unhalted_nonzero_sign",
+      "reason": "state chain mismatch",
+      "rejected": true
+    }
+  ],
+  "preflight_cross_check": {
+    "matches_preflight_json": true,
+    "paths": [
+      {
+        "accesses": 34,
+        "comparators": 672,
+        "sign": 1,
+        "valid": true
+      },
+      {
+        "accesses": 34,
+        "comparators": 672,
+        "sign": -1,
+        "valid": true
+      },
+      {
+        "accesses": 34,
+        "comparators": 672,
+        "sign": -1,
+        "valid": true
+      },
+      {
+        "accesses": 34,
+        "comparators": 672,
+        "sign": -1,
+        "valid": true
+      }
+    ],
+    "signed_sum": -2
+  },
+  "single_record_sorted_vs_chronological_controls": 34,
+  "status": "PASS"
+}
