@@ -1,0 +1,491 @@
+{
+  "status": "CPU_PREFLIGHT",
+  "parent": "9c9b78d2f9c78bd1a5ed506ec5e3ee089fb121ba",
+  "parent_receipt_blob": "4dab78442c50d678e46d6a1276fd2e2e15882ac1",
+  "qpu_seconds": 0,
+  "fixture_count": 4,
+  "canonical_and_inactive_basis_cases": 3276,
+  "signed_projector_entry_checks": 21629346,
+  "public_scalar_fixtures": 66,
+  "orders": [
+    {
+      "q": 11,
+      "mirror_mean": "4175/11",
+      "mirror_min": 157,
+      "mirror_max": 539,
+      "mirror_peak": 15,
+      "mirror_operations_by_c": [
+        539,
+        407,
+        439,
+        279,
+        469,
+        341,
+        373,
+        245,
+        527,
+        399,
+        157
+      ],
+      "row_cost_upper": 8578,
+      "range_check_cost": 560,
+      "profiles": [
+        {
+          "name": "bilateral_mirror",
+          "gap": "1/4",
+          "row_weight": "0",
+          "hard_bits": 4,
+          "mean": "5760944428076/1500736107019",
+          "mean_decimal": 3.838745800232195,
+          "dual": [
+            "-54497055571924/1500736107019",
+            "60500000000000/1500736107019"
+          ],
+          "primal": [
+            3,
+            4,
+            "1258736107019/1500736107019"
+          ],
+          "excluded_cap_rejection": "1500736107019/242000000000000",
+          "mean_ops_upper": "10335/11",
+          "mean_ops_decimal": 939.5454545454545,
+          "improvement_vs_inherited_row": 307.93330108047087
+        },
+        {
+          "name": "gap_optimal_hybrid",
+          "gap": "1023/3070",
+          "row_weight": "512/1535",
+          "hard_bits": 4,
+          "mean": "541388831811068/139568457952767",
+          "mean_decimal": 3.8790199429894523,
+          "dual": [
+            "-54497055571924/1500736107019",
+            "60500000000000/1500736107019"
+          ],
+          "primal": [
+            3,
+            4,
+            "122683457952767/139568457952767"
+          ],
+          "excluded_cap_rejection": "139568457952767/16885000000000000",
+          "mean_ops_upper": "5639811/1535",
+          "mean_ops_decimal": 3674.143973941368,
+          "improvement_vs_inherited_row": 78.74414704086124
+        },
+        {
+          "name": "two_rows",
+          "gap": "1023/2048",
+          "row_weight": "1",
+          "hard_bits": 4,
+          "mean": "547009831811068/139568457952767",
+          "mean_decimal": 3.9192940857467096,
+          "dual": [
+            "-54497055571924/1500736107019",
+            "60500000000000/1500736107019"
+          ],
+          "primal": [
+            3,
+            4,
+            "128304457952767/139568457952767"
+          ],
+          "excluded_cap_rejection": "139568457952767/11264000000000000",
+          "mean_ops_upper": "9138",
+          "mean_ops_decimal": 9138,
+          "improvement_vs_inherited_row": 31.66090318815204
+        },
+        {
+          "name": "matched_gap_hybrid",
+          "gap": "341/1024",
+          "row_weight": "1/3",
+          "hard_bits": 4,
+          "mean": "180459277270356/46522819317589",
+          "mean_decimal": 3.878941128620064,
+          "dual": [
+            "-54497055571924/1500736107019",
+            "60500000000000/1500736107019"
+          ],
+          "primal": [
+            3,
+            4,
+            "40890819317589/46522819317589"
+          ],
+          "excluded_cap_rejection": "46522819317589/5632000000000000",
+          "mean_ops_upper": "40396/11",
+          "mean_ops_decimal": 3672.3636363636365,
+          "improvement_vs_inherited_row": 78.78232168201473
+        }
+      ]
+    },
+    {
+      "q": 13,
+      "mirror_mean": "4761/13",
+      "mirror_min": 157,
+      "mirror_max": 569,
+      "mirror_peak": 15,
+      "mirror_operations_by_c": [
+        569,
+        377,
+        409,
+        249,
+        499,
+        311,
+        373,
+        245,
+        557,
+        369,
+        401,
+        245,
+        157
+      ],
+      "row_cost_upper": 10292,
+      "range_check_cost": 560,
+      "profiles": [
+        {
+          "name": "bilateral_mirror",
+          "gap": "1/4",
+          "row_weight": "0",
+          "hard_bits": 4,
+          "mean": "331202246108/83300561527",
+          "mean_decimal": 3.9759905580066017,
+          "dual": [
+            "-166797753892/83300561527",
+            "500000000000/83300561527"
+          ],
+          "primal": [
+            3,
+            4,
+            "81300561527/83300561527"
+          ],
+          "excluded_cap_rejection": "83300561527/2000000000000",
+          "mean_ops_upper": "12041/13",
+          "mean_ops_decimal": 926.2307692307693,
+          "improvement_vs_inherited_row": 312.9191373916895
+        },
+        {
+          "name": "gap_optimal_hybrid",
+          "gap": "4095/12286",
+          "row_weight": "2048/6143",
+          "hard_bits": 4,
+          "mean": "271664039562452/68223159890613",
+          "mean_decimal": 3.981991452727052,
+          "dual": [
+            "-166797753892/83300561527",
+            "500000000000/83300561527"
+          ],
+          "primal": [
+            3,
+            4,
+            "66994559890613/68223159890613"
+          ],
+          "excluded_cap_rejection": "68223159890613/1228600000000000",
+          "mean_ops_upper": "26017811/6143",
+          "mean_ops_decimal": 4235.359107927723,
+          "improvement_vs_inherited_row": 68.43229250403374
+        },
+        {
+          "name": "two_rows",
+          "gap": "4095/8192",
+          "row_weight": "1",
+          "hard_bits": 4,
+          "mean": "272073439562452/68223159890613",
+          "mean_decimal": 3.987992347447502,
+          "dual": [
+            "-166797753892/83300561527",
+            "500000000000/83300561527"
+          ],
+          "primal": [
+            3,
+            4,
+            "67403959890613/68223159890613"
+          ],
+          "excluded_cap_rejection": "68223159890613/819200000000000",
+          "mean_ops_upper": "10852",
+          "mean_ops_decimal": 10852,
+          "improvement_vs_inherited_row": 26.708010812139083
+        },
+        {
+          "name": "matched_gap_hybrid",
+          "gap": "1365/4096",
+          "row_weight": "1/3",
+          "hard_bits": 4,
+          "mean": "90554613187484/22741053296871",
+          "mean_decimal": 3.981988521171253,
+          "dual": [
+            "-166797753892/83300561527",
+            "500000000000/83300561527"
+          ],
+          "primal": [
+            3,
+            4,
+            "22331453296871/22741053296871"
+          ],
+          "excluded_cap_rejection": "22741053296871/409600000000000",
+          "mean_ops_upper": "165158/39",
+          "mean_ops_decimal": 4234.820512820513,
+          "improvement_vs_inherited_row": 68.44099589484009
+        }
+      ]
+    },
+    {
+      "q": 17,
+      "mirror_mean": "8712/17",
+      "mirror_min": 192,
+      "mirror_max": 802,
+      "mirror_peak": 18,
+      "mirror_operations_by_c": [
+        802,
+        546,
+        668,
+        384,
+        698,
+        446,
+        598,
+        286,
+        758,
+        506,
+        628,
+        348,
+        658,
+        410,
+        532,
+        252,
+        192
+      ],
+      "row_cost_upper": 8777,
+      "range_check_cost": 692,
+      "profiles": [
+        {
+          "name": "bilateral_mirror",
+          "gap": "1/4",
+          "row_weight": "0",
+          "hard_bits": 4,
+          "mean": "335777933443444/83996483360861",
+          "mean_decimal": 3.9975237058543702,
+          "dual": [
+            "-48014066556556/83996483360861",
+            "1156000000000000/251989450082583"
+          ],
+          "primal": [
+            0,
+            4,
+            "83944483360861/83996483360861"
+          ],
+          "excluded_cap_rejection": "33047834928621/578000000000000",
+          "mean_ops_upper": "20476/17",
+          "mean_ops_decimal": 1204.4705882352941,
+          "improvement_vs_inherited_row": 330.77962818258777
+        },
+        {
+          "name": "gap_optimal_hybrid",
+          "gap": "255/766",
+          "row_weight": "128/383",
+          "hard_bits": 5,
+          "mean": "30989/7500",
+          "mean_decimal": 4.131866666666666,
+          "dual": [
+            "-284",
+            "289"
+          ],
+          "primal": [
+            4,
+            5,
+            "989/7500"
+          ],
+          "excluded_cap_rejection": "15/13022",
+          "mean_ops_upper": "1519172/383",
+          "mean_ops_decimal": 3966.5065274151434,
+          "improvement_vs_inherited_row": 100.44464331008383
+        },
+        {
+          "name": "two_rows",
+          "gap": "255/512",
+          "row_weight": "1",
+          "hard_bits": 5,
+          "mean": "8287/1875",
+          "mean_decimal": 4.419733333333333,
+          "dual": [
+            "-284",
+            "289"
+          ],
+          "primal": [
+            4,
+            5,
+            "787/1875"
+          ],
+          "excluded_cap_rejection": "15/8704",
+          "mean_ops_upper": "9469",
+          "mean_ops_decimal": 9469,
+          "improvement_vs_inherited_row": 42.07565036786708
+        },
+        {
+          "name": "matched_gap_hybrid",
+          "gap": "85/256",
+          "row_weight": "1/3",
+          "hard_bits": 5,
+          "mean": "2581/625",
+          "mean_decimal": 4.1296,
+          "dual": [
+            "-284",
+            "289"
+          ],
+          "primal": [
+            4,
+            5,
+            "81/625"
+          ],
+          "excluded_cap_rejection": "5/4352",
+          "mean_ops_upper": "201925/51",
+          "mean_ops_decimal": 3959.3137254901962,
+          "improvement_vs_inherited_row": 100.62711897981924
+        },
+        {
+          "name": "margin_030_hybrid",
+          "gap": "3/10",
+          "row_weight": "128/425",
+          "hard_bits": 5,
+          "mean": "1211/300",
+          "mean_decimal": 4.036666666666667,
+          "dual": [
+            "-284",
+            "289"
+          ],
+          "primal": [
+            4,
+            5,
+            "11/300"
+          ],
+          "excluded_cap_rejection": "3/2890",
+          "mean_ops_upper": "26685916/7225",
+          "mean_ops_decimal": 3693.5523875432527,
+          "improvement_vs_inherited_row": 107.86751926871588
+        }
+      ]
+    },
+    {
+      "q": 29,
+      "mirror_mean": "15272/29",
+      "mirror_min": 196,
+      "mirror_max": 862,
+      "mirror_peak": 18,
+      "mirror_operations_by_c": [
+        862,
+        606,
+        608,
+        384,
+        698,
+        446,
+        508,
+        316,
+        788,
+        536,
+        568,
+        348,
+        658,
+        410,
+        472,
+        312,
+        846,
+        594,
+        596,
+        376,
+        686,
+        438,
+        500,
+        312,
+        776,
+        528,
+        560,
+        344,
+        196
+      ],
+      "row_cost_upper": 11496,
+      "range_check_cost": 700,
+      "profiles": [
+        {
+          "name": "bilateral_mirror",
+          "gap": "1/4",
+          "row_weight": "0",
+          "hard_bits": 5,
+          "mean": "245773444814295/49491088962859",
+          "mean_decimal": 4.966014083843209,
+          "dual": [
+            "-173044555185705/49491088962859",
+            "420500000000000/49491088962859"
+          ],
+          "primal": [
+            4,
+            5,
+            "47809088962859/49491088962859"
+          ],
+          "excluded_cap_rejection": "49491088962859/1682000000000000",
+          "mean_ops_upper": "35572/29",
+          "mean_ops_decimal": 1226.6206896551723,
+          "improvement_vs_inherited_row": 326.6703961917613
+        },
+        {
+          "name": "gap_optimal_hybrid",
+          "gap": "1015/3054",
+          "row_weight": "512/1527",
+          "hard_bits": 5,
+          "mean": "1723331513700065/346437622740013",
+          "mean_decimal": 4.974435224644621,
+          "dual": [
+            "-173044555185705/49491088962859",
+            "420500000000000/49491088962859"
+          ],
+          "primal": [
+            4,
+            5,
+            "337581022740013/346437622740013"
+          ],
+          "excluded_cap_rejection": "346437622740013/8856600000000000",
+          "mean_ops_upper": "7489372/1527",
+          "mean_ops_decimal": 4904.6313032089065,
+          "improvement_vs_inherited_row": 81.6984278521617
+        },
+        {
+          "name": "two_rows",
+          "gap": "1015/2048",
+          "row_weight": "1",
+          "hard_bits": 5,
+          "mean": "1726248913700065/346437622740013",
+          "mean_decimal": 4.9828563654460325,
+          "dual": [
+            "-173044555185705/49491088962859",
+            "420500000000000/49491088962859"
+          ],
+          "primal": [
+            4,
+            5,
+            "340498422740013/346437622740013"
+          ],
+          "excluded_cap_rejection": "346437622740013/5939200000000000",
+          "mean_ops_upper": "12196",
+          "mean_ops_decimal": 12196,
+          "improvement_vs_inherited_row": 32.85508910025145
+        },
+        {
+          "name": "matched_gap_hybrid",
+          "gap": "1015/3072",
+          "row_weight": "1/3",
+          "hard_bits": 5,
+          "mean": "1723279313700065/346437622740013",
+          "mean_decimal": 4.974284548169049,
+          "dual": [
+            "-173044555185705/49491088962859",
+            "420500000000000/49491088962859"
+          ],
+          "primal": [
+            4,
+            5,
+            "337528822740013/346437622740013"
+          ],
+          "excluded_cap_rejection": "346437622740013/8908800000000000",
+          "mean_ops_upper": "424828/87",
+          "mean_ops_decimal": 4883.080459770115,
+          "improvement_vs_inherited_row": 82.05899328669486
+        }
+      ]
+    }
+  ]
+}
