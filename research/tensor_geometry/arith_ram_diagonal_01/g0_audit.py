@@ -44,23 +44,20 @@ def verify_preflight_bundle() -> dict:
             raise ValueError(f"On-disk {pinned} drifted from preflight bundle")
 
     # Replay preflight.js using Node if available
-    node_version = None
     replay_exact = False
     try:
-        node_version = subprocess.check_output(["node", "--version"], text=True).strip()
         out = subprocess.check_output(["node", str(ROOT / "preflight.js")])
         ref = (ROOT / "PREFLIGHT.json").read_bytes()
         replay_exact = (out == ref)
         if not replay_exact:
             raise ValueError("Node replay of preflight.js did not match PREFLIGHT.json byte-for-byte")
     except FileNotFoundError:
-        node_version = "NOT_ON_PATH"
+        replay_exact = False
 
     preflight_data = json.loads((ROOT / "PREFLIGHT.json").read_text("utf-8"))
     return {
         "bundle_sha256": bundle_sha,
         "bundle_members": file_checks,
-        "node_version": node_version,
         "replay_byte_exact": replay_exact,
         "preflight_tests_passed": preflight_data["tests_passed"],
         "preflight_status": preflight_data["status"],
