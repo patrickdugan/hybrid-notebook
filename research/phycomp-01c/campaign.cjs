@@ -1,5 +1,5 @@
 "use strict";
-function campaign() {
+function campaign(stage, fit, familyIndex) {
  const F=10,A=7,budgets=[512,1024], names=["gibbs","global","graph07","graph14","graph21","pair","color"];
  const checks={}, audit=(k,b)=>{if(!b)throw Error(k);checks[k]=(checks[k]||0)+1};
  const rnd=s=>{let x=s>>>0;return()=>{x^=x<<13;x^=x>>>17;x^=x<<5;return(x>>>0)/4294967296}};
@@ -177,10 +177,11 @@ function campaign() {
   return {f,built,qs,x,curves,unit:n+f.edges.length};
  }
  let train=[],dev=[],test=[];
- for(let j=0;j<5;j++){
+ if(stage==="fit")for(let j=0;j<5;j++){
   for(let i=0;i<8;i++)train.push(make("train",8,3100+100*j+i,j));
   for(let i=0;i<4;i++)dev.push(make("dev",8,4100+100*j+i,j));
  }
+ if(stage!=="fit"&&stage!=="test")throw Error("stage must be fit or test");
  function featureGroup(j){return j<10?0:1+Math.floor((j-10)/5)}
  function price(r,mask,depth){let p=0;for(let g=0;g<4;g++)if(mask&(1<<g))p+=(g===0?4:1)*r.unit;return p+depth}
  function leaf(rs,mask,depth){let scores=menu.map((_,a)=>{work.tree_leaf_scores+=rs.length;return sum(rs.map(r=>at(r.curves[a],512,price(r,mask,depth))))});let a=argmin(scores);return {node:{a},score:scores[a]}}
@@ -198,12 +199,12 @@ function campaign() {
   if(!best)return l.node;
   return {j:best.j,t:best.t,left:fitTree(best.left,maxDepth,maxFeature,best.next,depth+1),right:fitTree(best.right,maxDepth,maxFeature,best.next,depth+1)};
  }
- const trees={tree_old:fitTree(train,2,10),tree1:fitTree(train,1,25),tree2:fitTree(train,2,25)};
+ const trees=stage==="fit"?{tree_old:fitTree(train,2,10),tree1:fitTree(train,1,25),tree2:fitTree(train,2,25)}:fit.model.trees;
  function treeAction(r,node){let mask=0,d=0;while(node.a===undefined){mask|=1<<featureGroup(node.j);d++;node=r.x[node.j]<=node.t?node.left:node.right}return {a:node.a,charge:price(r,mask,d),mask,depth:d}}
- const center=Array.from({length:25},(_,i)=>mean(train.map(r=>r.x[i]))),scale=center.map((m,i)=>Math.sqrt(Math.max(1e-6,mean(train.map(r=>(r.x[i]-m)**2)))));
- const norm=x=>x.map((v,i)=>(v-center[i])/scale[i]),trainNorm=train.map(r=>norm(r.x));
- const knnPrice=r=>7*r.unit+2*25*train.length/16+train.length;
- const trainY=train.map(r=>r.curves.map(c=>at(c,512,knnPrice(r))));
+ const center=stage==="fit"?Array.from({length:25},(_,i)=>mean(train.map(r=>r.x[i]))):fit.model.center,scale=stage==="fit"?center.map((m,i)=>Math.sqrt(Math.max(1e-6,mean(train.map(r=>(r.x[i]-m)**2))))):fit.model.scale;
+ const norm=x=>x.map((v,i)=>(v-center[i])/scale[i]),trainNorm=stage==="fit"?train.map(r=>norm(r.x)):fit.model.trainNorm;
+ const knnPrice=r=>7*r.unit+2*25*trainNorm.length/16+trainNorm.length;
+ const trainY=stage==="fit"?train.map(r=>r.curves.map(c=>at(c,512,knnPrice(r)))):fit.model.trainY;
  function nearest(r,k){
   let x=norm(r.x),ids=trainNorm.map((v,i)=>({i,d:sum(v.map((a,j)=>(a-x[j])**2))})).sort((a,b)=>a.d-b.d||a.i-b.i).slice(0,k).map(z=>z.i);
   return {scores:menu.map((_,a)=>mean(ids.map(i=>trainY[i][a]))),ids};
@@ -221,18 +222,21 @@ function campaign() {
   return {action:menu[a]+"~"+menu[b],weight:w,charge,neighbors:p.ids,results:budgets.map(z=>actual(c,z,charge))};
  }
  function fixedPolicies(r){return {...Object.fromEntries(Object.entries(trees).map(([k,v])=>[k,pure(r,treeAction(r,v))])),mlp_frozen:pure(r,frozenAction(r,"mlp")),rnn_frozen:pure(r,frozenAction(r,"rnn"))}}
- let devRows=dev.map(r=>{
+ let devRows=stage==="fit"?dev.map(r=>{
   let policies=fixedPolicies(r);
   for(let k of [1,3,5]){policies["knn"+k]=knn(r,k);for(let t of [.03,.1])policies["soft"+k+"_"+t]=soft(r,k,t,"dev_soft")}
   return {seed:r.f.seed,family:r.f.family,policies};
- });
- const devScores=Object.fromEntries(Object.keys(devRows[0].policies).map(k=>[k,mean(devRows.map(r=>r.policies[k].results[0].tv))]));
+ }):[];
+ const devScores=stage==="fit"?Object.fromEntries(Object.keys(devRows[0].policies).map(k=>[k,mean(devRows.map(r=>r.policies[k].results[0].tv))])):fit.devScores;
  const pick=keys=>keys.reduce((a,b)=>devScores[b]<devScores[a]?b:a);
  const bestK=pick(Object.keys(devScores).filter(k=>k.startsWith("knn"))),bestS=pick(Object.keys(devScores).filter(k=>k.startsWith("soft")));
  const finalNames=["tree_old","tree1","tree2","mlp_frozen","rnn_frozen",bestK,bestS],chosen=pick(finalNames);
+ if(stage==="fit")return {study:"PHYCOMP-01C fit",budgets,grid,menu,train:train.map(r=>({seed:r.f.seed,hashed_seed:r.f.hashed_seed,family:r.f.family,features:r.x,static512:r.curves.map(c=>at(c,512,0)),charged512:r.curves.map(c=>at(c,512,knnPrice(r)))})),model:{trees,center,scale,trainNorm,trainY},devRows,devScores,bestK,bestS,chosen,allSeeds,work,checks};
  // Test set is constructed only after all policy and hyperparameter choices.
- for(let j=0;j<5;j++)for(let i=0;i<6;i++){test.push(make("test",8,5100+100*j+i,j));test.push(make("test",10,6100+100*j+i,j))}
- audit("seed_disjoint",new Set(allSeeds.map(a=>a[0])).size===allSeeds.length&&new Set(allSeeds.map(a=>a[1])).size===allSeeds.length);
+ audit("fit_frozen",chosen===fit.chosen&&bestK===fit.bestK&&bestS===fit.bestS);
+ if(!Number.isInteger(familyIndex)||familyIndex<0||familyIndex>=5)throw Error("familyIndex");
+ const j=familyIndex;for(let i=0;i<6;i++){test.push(make("test",8,5100+100*j+i,j));test.push(make("test",10,6100+100*j+i,j))}
+ const combined=[...fit.allSeeds,...allSeeds];audit("seed_disjoint",new Set(combined.map(a=>a[0])).size===combined.length&&new Set(combined.map(a=>a[1])).size===combined.length);
  function oracle(r,b,over){
   let a=r.curves.map((c,i)=>b>=over+c.prep?at(c,b,over):Infinity),j=argmin(a);
   return Number.isFinite(a[j])?{tv:a[j],action:menu[j]}:{tv:r.curves[0].vals[0],action:null};
@@ -254,8 +258,7 @@ function campaign() {
   const ds=rr.map(r=>r.stat[base][0]-r.policies[chosen].results[0].tv),reg=rr.map(r=>{let a=r.stat[base][0],b=r.policies[chosen].results[0].tv;return a<1e-6&&b<1e-6?0:(b-a)/Math.max(a,1e-6)}).sort((a,b)=>a-b);
   return {n:rr.length,staticMeans,policyMeans,baselines,chosen,relative_gain:b<1e-6?null:1-p/b,median_regression:(reg[Math.floor((reg.length-1)/2)]+reg[Math.floor(reg.length/2)])/2,paired_improvement_ci:bootstrap(ds,seed),oracleMeans,headroom,maxOver,mean_chosen_charge:mean(rr.map(r=>r.policies[chosen].charge)),chosen_action_counts:Object.fromEntries([...new Set(rr.map(r=>r.policies[chosen].action))].map(a=>[a,rr.filter(r=>r.policies[chosen].action===a).length])),pt_n8:rr.some(r=>r.pt)?budgets.map((_,j)=>mean(rr.filter(r=>r.pt).map(r=>r.pt.tv[j]))):null};
  }
- const summary={};for(let j=0;j<5;j++){let rr=rows.filter(r=>r.family===fams[j]);summary[fams[j]]={pooled:summarize(rr,7000+j),n8:summarize(rr.filter(r=>r.n===8),7100+j),n10:summarize(rr.filter(r=>r.n===10),7200+j)}}
- let pass=summary.modular.pooled.relative_gain>=.2&&summary.grid.pooled.relative_gain>=.2&&summary.glass.pooled.median_regression<=.05&&summary.independent.pooled.median_regression<=.05;
- return {study:"PHYCOMP-01C",budgets,grid,menu,train:train.map(r=>({seed:r.f.seed,hashed_seed:r.f.hashed_seed,family:r.f.family,features:r.x,static512:r.curves.map(c=>at(c,512,0)),charged512:r.curves.map(c=>at(c,512,knnPrice(r)))})),trees,devRows,devScores,bestK,bestS,chosen,rows,summary,work,checks,verdict:pass?"PROXY_GATE_PASS":"PROXY_GATE_FAIL"};
+ const summary={pooled:summarize(rows,7000+familyIndex),n8:summarize(rows.filter(r=>r.n===8),7100+familyIndex),n10:summarize(rows.filter(r=>r.n===10),7200+familyIndex)};
+ return {study:"PHYCOMP-01C test",family:fams[familyIndex],budgets,grid,menu,chosen,bestK,bestS,rows,summary,allSeeds,work,checks};
 }
-console.log(JSON.stringify(campaign(),(k,v)=>typeof v==="number"?+v.toFixed(9):v,2));
+if(typeof require!=="undefined"&&require.main===module){const stage=process.argv[2],fit=stage==="test"?JSON.parse(require("node:fs").readFileSync(process.argv[3],"utf8")):null;console.log(JSON.stringify(campaign(stage,fit,Number(process.argv[4])),null,2));}
