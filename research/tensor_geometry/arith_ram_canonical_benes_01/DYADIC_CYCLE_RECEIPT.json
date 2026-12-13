@@ -46,6 +46,7 @@
   ],
   "gadgets": [
     {
+      "arm": "internal",
       "h": 2,
       "free_bits": 5,
       "assignments": 64,
@@ -58,6 +59,7 @@
       "gates": 56
     },
     {
+      "arm": "internal",
       "h": 4,
       "free_bits": 12,
       "assignments": 16384,
@@ -70,13 +72,108 @@
       ],
       "denominator": "128",
       "gates": 219
+    },
+    {
+      "arm": "balanced",
+      "h": 2,
+      "free_bits": 5,
+      "assignments": 64,
+      "coefficients": [
+        "3",
+        "6",
+        "-1"
+      ],
+      "denominator": "8",
+      "gates": 349
+    },
+    {
+      "arm": "balanced",
+      "h": 4,
+      "free_bits": 13,
+      "assignments": 32768,
+      "coefficients": [
+        "35",
+        "140",
+        "-70",
+        "28",
+        "-5"
+      ],
+      "denominator": "128",
+      "gates": 870
     }
   ],
-  "literal_composition_checks": 48,
+  "coefficient_scaling": [
+    {
+      "h": 2,
+      "sequential": 56,
+      "balanced": 349
+    },
+    {
+      "h": 4,
+      "sequential": 219,
+      "balanced": 870
+    },
+    {
+      "h": 8,
+      "sequential": 650,
+      "balanced": 1943
+    },
+    {
+      "h": 16,
+      "sequential": 1713,
+      "balanced": 4120
+    },
+    {
+      "h": 32,
+      "sequential": 4232,
+      "balanced": 8505
+    },
+    {
+      "h": 64,
+      "sequential": 10047,
+      "balanced": 17306
+    },
+    {
+      "h": 128,
+      "sequential": 23222,
+      "balanced": 34939
+    },
+    {
+      "h": 256,
+      "sequential": 52653,
+      "balanced": 70236
+    },
+    {
+      "h": 512,
+      "sequential": 117668,
+      "balanced": 140861
+    },
+    {
+      "h": 1024,
+      "sequential": 259995,
+      "balanced": 282142
+    },
+    {
+      "h": 2048,
+      "sequential": 569234,
+      "balanced": 564735
+    },
+    {
+      "h": 4096,
+      "sequential": 1236873,
+      "balanced": 1129952
+    },
+    {
+      "h": 8192,
+      "sequential": 2670464,
+      "balanced": 2260417
+    }
+  ],
+  "literal_composition_checks": 64,
   "exact4": {
-    "mux": {
+    "internal:mux": {
       "permutations": 24,
-      "assignments": 0,
+      "assignments": 196608,
       "free_bits": 13,
       "positive_terms": 384,
       "negative_terms": 192,
@@ -88,9 +185,37 @@
       },
       "tied_nonzero": 0
     },
-    "xor": {
+    "internal:xor": {
       "permutations": 24,
-      "assignments": 0,
+      "assignments": 196608,
+      "free_bits": 13,
+      "positive_terms": 384,
+      "negative_terms": 192,
+      "raw_net": 192,
+      "normalization": 8,
+      "positive_negative_histogram": {
+        "24:16": 8,
+        "12:4": 16
+      },
+      "tied_nonzero": 0
+    },
+    "balanced:mux": {
+      "permutations": 24,
+      "assignments": 196608,
+      "free_bits": 13,
+      "positive_terms": 384,
+      "negative_terms": 192,
+      "raw_net": 192,
+      "normalization": 8,
+      "positive_negative_histogram": {
+        "24:16": 8,
+        "12:4": 16
+      },
+      "tied_nonzero": 0
+    },
+    "balanced:xor": {
+      "permutations": 24,
+      "assignments": 196608,
       "free_bits": 13,
       "positive_terms": 384,
       "negative_terms": 192,
@@ -200,6 +325,54 @@
           "composite": 80769,
           "ratio_bitonic": 1.4200992955217968,
           "ratio_previous_signed": 1.00882764426946
+        },
+        "balanced": {
+          "total": 67976,
+          "switch_gates": 60016,
+          "label_eq_and_fanout": 421,
+          "coefficient_gates": 5079,
+          "strict_order": 2460,
+          "metadata_bit_switches": 176,
+          "free_label_bits": 48,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 75,
+          "normalization_exponent": 41,
+          "cycle_degree": 24,
+          "scaled_absolute_mass_log2_upper": 96,
+          "levels": [
+            {
+              "l": 4,
+              "packet": 86,
+              "w": 3,
+              "swg": 16544,
+              "label_eq_and_fanout": 229,
+              "coefficient": 1943
+            },
+            {
+              "l": 3,
+              "packet": 89,
+              "w": 2,
+              "swg": 17120,
+              "label_eq_and_fanout": 140,
+              "coefficient": 1740
+            },
+            {
+              "l": 2,
+              "packet": 91,
+              "w": 1,
+              "swg": 17504,
+              "label_eq_and_fanout": 52,
+              "coefficient": 1396
+            },
+            {
+              "l": 1,
+              "packet": 92,
+              "swg": 8848
+            }
+          ],
+          "composite": 84536,
+          "ratio_bitonic": 1.356818396895997,
+          "ratio_previous_signed": 0.9638733793886628
         },
         "node_external": {
           "total": 62897,
@@ -349,6 +522,54 @@
           "composite": 60689,
           "ratio_bitonic": 1.4338677519814134,
           "ratio_previous_signed": 1.0070029165087577
+        },
+        "balanced": {
+          "total": 47896,
+          "switch_gates": 39936,
+          "label_eq_and_fanout": 421,
+          "coefficient_gates": 5079,
+          "strict_order": 2460,
+          "metadata_bit_switches": 176,
+          "free_label_bits": 48,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 75,
+          "normalization_exponent": 41,
+          "cycle_degree": 24,
+          "scaled_absolute_mass_log2_upper": 96,
+          "levels": [
+            {
+              "l": 4,
+              "packet": 86,
+              "w": 3,
+              "swg": 11008,
+              "label_eq_and_fanout": 229,
+              "coefficient": 1943
+            },
+            {
+              "l": 3,
+              "packet": 89,
+              "w": 2,
+              "swg": 11392,
+              "label_eq_and_fanout": 140,
+              "coefficient": 1740
+            },
+            {
+              "l": 2,
+              "packet": 91,
+              "w": 1,
+              "swg": 11648,
+              "label_eq_and_fanout": 52,
+              "coefficient": 1396
+            },
+            {
+              "l": 1,
+              "packet": 92,
+              "swg": 5888
+            }
+          ],
+          "composite": 64456,
+          "ratio_bitonic": 1.3500682636216954,
+          "ratio_previous_signed": 0.9481506764304332
         },
         "node_external": {
           "total": 42817,
@@ -520,6 +741,70 @@
           "composite": 504093,
           "ratio_bitonic": 1.801850055446118,
           "ratio_previous_signed": 1.0176098458022627
+        },
+        "balanced": {
+          "total": 461880,
+          "switch_gates": 408896,
+          "label_eq_and_fanout": 4583,
+          "coefficient_gates": 37061,
+          "strict_order": 11340,
+          "metadata_bit_switches": 3040,
+          "free_label_bits": 480,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 547,
+          "normalization_exponent": 289,
+          "cycle_degree": 160,
+          "scaled_absolute_mass_log2_upper": 800,
+          "levels": [
+            {
+              "l": 6,
+              "packet": 88,
+              "w": 5,
+              "swg": 67712,
+              "label_eq_and_fanout": 1627,
+              "coefficient": 8505
+            },
+            {
+              "l": 5,
+              "packet": 93,
+              "w": 4,
+              "swg": 71552,
+              "label_eq_and_fanout": 1272,
+              "coefficient": 8240
+            },
+            {
+              "l": 4,
+              "packet": 97,
+              "w": 3,
+              "swg": 74624,
+              "label_eq_and_fanout": 916,
+              "coefficient": 7772
+            },
+            {
+              "l": 3,
+              "packet": 100,
+              "w": 2,
+              "swg": 76928,
+              "label_eq_and_fanout": 560,
+              "coefficient": 6960
+            },
+            {
+              "l": 2,
+              "packet": 102,
+              "w": 1,
+              "swg": 78464,
+              "label_eq_and_fanout": 208,
+              "coefficient": 5584
+            },
+            {
+              "l": 1,
+              "packet": 103,
+              "swg": 39616
+            }
+          ],
+          "composite": 528248,
+          "ratio_bitonic": 1.7194575275249504,
+          "ratio_previous_signed": 0.9710779785252381
         },
         "node_external": {
           "total": 424819,
@@ -717,6 +1002,70 @@
           "composite": 367325,
           "ratio_bitonic": 1.8251194446334988,
           "ratio_previous_signed": 1.0154549785612197
+        },
+        "balanced": {
+          "total": 325112,
+          "switch_gates": 272128,
+          "label_eq_and_fanout": 4583,
+          "coefficient_gates": 37061,
+          "strict_order": 11340,
+          "metadata_bit_switches": 3040,
+          "free_label_bits": 480,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 547,
+          "normalization_exponent": 289,
+          "cycle_degree": 160,
+          "scaled_absolute_mass_log2_upper": 800,
+          "levels": [
+            {
+              "l": 6,
+              "packet": 88,
+              "w": 5,
+              "swg": 45056,
+              "label_eq_and_fanout": 1627,
+              "coefficient": 8505
+            },
+            {
+              "l": 5,
+              "packet": 93,
+              "w": 4,
+              "swg": 47616,
+              "label_eq_and_fanout": 1272,
+              "coefficient": 8240
+            },
+            {
+              "l": 4,
+              "packet": 97,
+              "w": 3,
+              "swg": 49664,
+              "label_eq_and_fanout": 916,
+              "coefficient": 7772
+            },
+            {
+              "l": 3,
+              "packet": 100,
+              "w": 2,
+              "swg": 51200,
+              "label_eq_and_fanout": 560,
+              "coefficient": 6960
+            },
+            {
+              "l": 2,
+              "packet": 102,
+              "w": 1,
+              "swg": 52224,
+              "label_eq_and_fanout": 208,
+              "coefficient": 5584
+            },
+            {
+              "l": 1,
+              "packet": 103,
+              "swg": 26368
+            }
+          ],
+          "composite": 391480,
+          "ratio_bitonic": 1.7125063860222745,
+          "ratio_previous_signed": 0.952799632165117
         },
         "node_external": {
           "total": 288051,
@@ -936,6 +1285,86 @@
           "composite": 2911009,
           "ratio_bitonic": 2.128393282191845,
           "ratio_previous_signed": 1.0250335880102055
+        },
+        "balanced": {
+          "total": 2767880,
+          "switch_gates": 2464512,
+          "label_eq_and_fanout": 35593,
+          "coefficient_gates": 217795,
+          "strict_order": 49980,
+          "metadata_bit_switches": 32256,
+          "free_label_bits": 3584,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 3203,
+          "normalization_exponent": 1665,
+          "cycle_degree": 896,
+          "scaled_absolute_mass_log2_upper": 5376,
+          "levels": [
+            {
+              "l": 8,
+              "packet": 90,
+              "w": 7,
+              "swg": 276992,
+              "label_eq_and_fanout": 9337,
+              "coefficient": 34939
+            },
+            {
+              "l": 7,
+              "packet": 97,
+              "w": 6,
+              "swg": 298496,
+              "label_eq_and_fanout": 7924,
+              "coefficient": 34612
+            },
+            {
+              "l": 6,
+              "packet": 103,
+              "w": 5,
+              "swg": 316928,
+              "label_eq_and_fanout": 6508,
+              "coefficient": 34020
+            },
+            {
+              "l": 5,
+              "packet": 108,
+              "w": 4,
+              "swg": 332288,
+              "label_eq_and_fanout": 5088,
+              "coefficient": 32960
+            },
+            {
+              "l": 4,
+              "packet": 112,
+              "w": 3,
+              "swg": 344576,
+              "label_eq_and_fanout": 3664,
+              "coefficient": 31088
+            },
+            {
+              "l": 3,
+              "packet": 115,
+              "w": 2,
+              "swg": 353792,
+              "label_eq_and_fanout": 2240,
+              "coefficient": 27840
+            },
+            {
+              "l": 2,
+              "packet": 117,
+              "w": 1,
+              "swg": 359936,
+              "label_eq_and_fanout": 832,
+              "coefficient": 22336
+            },
+            {
+              "l": 1,
+              "packet": 118,
+              "swg": 181504
+            }
+          ],
+          "composite": 3033864,
+          "ratio_bitonic": 2.0422049241495333,
+          "ratio_previous_signed": 0.9835252997497581
         },
         "node_external": {
           "total": 2550085,
@@ -1181,6 +1610,86 @@
           "composite": 2086945,
           "ratio_bitonic": 2.169523394243739,
           "ratio_previous_signed": 1.0228971055777705
+        },
+        "balanced": {
+          "total": 1943816,
+          "switch_gates": 1640448,
+          "label_eq_and_fanout": 35593,
+          "coefficient_gates": 217795,
+          "strict_order": 49980,
+          "metadata_bit_switches": 32256,
+          "free_label_bits": 3584,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 3203,
+          "normalization_exponent": 1665,
+          "cycle_degree": 896,
+          "scaled_absolute_mass_log2_upper": 5376,
+          "levels": [
+            {
+              "l": 8,
+              "packet": 90,
+              "w": 7,
+              "swg": 184320,
+              "label_eq_and_fanout": 9337,
+              "coefficient": 34939
+            },
+            {
+              "l": 7,
+              "packet": 97,
+              "w": 6,
+              "swg": 198656,
+              "label_eq_and_fanout": 7924,
+              "coefficient": 34612
+            },
+            {
+              "l": 6,
+              "packet": 103,
+              "w": 5,
+              "swg": 210944,
+              "label_eq_and_fanout": 6508,
+              "coefficient": 34020
+            },
+            {
+              "l": 5,
+              "packet": 108,
+              "w": 4,
+              "swg": 221184,
+              "label_eq_and_fanout": 5088,
+              "coefficient": 32960
+            },
+            {
+              "l": 4,
+              "packet": 112,
+              "w": 3,
+              "swg": 229376,
+              "label_eq_and_fanout": 3664,
+              "coefficient": 31088
+            },
+            {
+              "l": 3,
+              "packet": 115,
+              "w": 2,
+              "swg": 235520,
+              "label_eq_and_fanout": 2240,
+              "coefficient": 27840
+            },
+            {
+              "l": 2,
+              "packet": 117,
+              "w": 1,
+              "swg": 239616,
+              "label_eq_and_fanout": 832,
+              "coefficient": 22336
+            },
+            {
+              "l": 1,
+              "packet": 118,
+              "swg": 120832
+            }
+          ],
+          "composite": 2209800,
+          "ratio_bitonic": 2.0489075934473706,
+          "ratio_previous_signed": 0.9660285998732917
         },
         "node_external": {
           "total": 1726021,
@@ -1448,6 +1957,102 @@
           "composite": 16104357,
           "ratio_bitonic": 2.3808103608234714,
           "ratio_previous_signed": 1.030720940923006
+        },
+        "balanced": {
+          "total": 15588152,
+          "switch_gates": 13984768,
+          "label_eq_and_fanout": 233995,
+          "coefficient_gates": 1152513,
+          "strict_order": 216876,
+          "metadata_bit_switches": 268800,
+          "free_label_bits": 23040,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 16899,
+          "normalization_exponent": 8705,
+          "cycle_degree": 4608,
+          "scaled_absolute_mass_log2_upper": 32256,
+          "levels": [
+            {
+              "l": 10,
+              "packet": 92,
+              "w": 9,
+              "swg": 1132544,
+              "label_eq_and_fanout": 48631,
+              "coefficient": 140861
+            },
+            {
+              "l": 9,
+              "packet": 101,
+              "w": 8,
+              "swg": 1243136,
+              "label_eq_and_fanout": 42992,
+              "coefficient": 140472
+            },
+            {
+              "l": 8,
+              "packet": 109,
+              "w": 7,
+              "swg": 1341440,
+              "label_eq_and_fanout": 37348,
+              "coefficient": 139756
+            },
+            {
+              "l": 7,
+              "packet": 116,
+              "w": 6,
+              "swg": 1427456,
+              "label_eq_and_fanout": 31696,
+              "coefficient": 138448
+            },
+            {
+              "l": 6,
+              "packet": 122,
+              "w": 5,
+              "swg": 1501184,
+              "label_eq_and_fanout": 26032,
+              "coefficient": 136080
+            },
+            {
+              "l": 5,
+              "packet": 127,
+              "w": 4,
+              "swg": 1562624,
+              "label_eq_and_fanout": 20352,
+              "coefficient": 131840
+            },
+            {
+              "l": 4,
+              "packet": 131,
+              "w": 3,
+              "swg": 1611776,
+              "label_eq_and_fanout": 14656,
+              "coefficient": 124352
+            },
+            {
+              "l": 3,
+              "packet": 134,
+              "w": 2,
+              "swg": 1648640,
+              "label_eq_and_fanout": 8960,
+              "coefficient": 111360
+            },
+            {
+              "l": 2,
+              "packet": 136,
+              "w": 1,
+              "swg": 1673216,
+              "label_eq_and_fanout": 3328,
+              "coefficient": 89344
+            },
+            {
+              "l": 1,
+              "packet": 137,
+              "swg": 842752
+            }
+          ],
+          "composite": 16654136,
+          "ratio_bitonic": 2.302216098151234,
+          "ratio_previous_signed": 0.9966952353457423
         },
         "node_external": {
           "total": 14435639,
@@ -1741,6 +2346,102 @@
           "composite": 11429797,
           "ratio_bitonic": 2.442932276050047,
           "ratio_previous_signed": 1.0287715521106806
+        },
+        "balanced": {
+          "total": 10913592,
+          "switch_gates": 9310208,
+          "label_eq_and_fanout": 233995,
+          "coefficient_gates": 1152513,
+          "strict_order": 216876,
+          "metadata_bit_switches": 268800,
+          "free_label_bits": 23040,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 16899,
+          "normalization_exponent": 8705,
+          "cycle_degree": 4608,
+          "scaled_absolute_mass_log2_upper": 32256,
+          "levels": [
+            {
+              "l": 10,
+              "packet": 92,
+              "w": 9,
+              "swg": 753664,
+              "label_eq_and_fanout": 48631,
+              "coefficient": 140861
+            },
+            {
+              "l": 9,
+              "packet": 101,
+              "w": 8,
+              "swg": 827392,
+              "label_eq_and_fanout": 42992,
+              "coefficient": 140472
+            },
+            {
+              "l": 8,
+              "packet": 109,
+              "w": 7,
+              "swg": 892928,
+              "label_eq_and_fanout": 37348,
+              "coefficient": 139756
+            },
+            {
+              "l": 7,
+              "packet": 116,
+              "w": 6,
+              "swg": 950272,
+              "label_eq_and_fanout": 31696,
+              "coefficient": 138448
+            },
+            {
+              "l": 6,
+              "packet": 122,
+              "w": 5,
+              "swg": 999424,
+              "label_eq_and_fanout": 26032,
+              "coefficient": 136080
+            },
+            {
+              "l": 5,
+              "packet": 127,
+              "w": 4,
+              "swg": 1040384,
+              "label_eq_and_fanout": 20352,
+              "coefficient": 131840
+            },
+            {
+              "l": 4,
+              "packet": 131,
+              "w": 3,
+              "swg": 1073152,
+              "label_eq_and_fanout": 14656,
+              "coefficient": 124352
+            },
+            {
+              "l": 3,
+              "packet": 134,
+              "w": 2,
+              "swg": 1097728,
+              "label_eq_and_fanout": 8960,
+              "coefficient": 111360
+            },
+            {
+              "l": 2,
+              "packet": 136,
+              "w": 1,
+              "swg": 1114112,
+              "label_eq_and_fanout": 3328,
+              "coefficient": 89344
+            },
+            {
+              "l": 1,
+              "packet": 137,
+              "swg": 561152
+            }
+          ],
+          "composite": 11979576,
+          "ratio_bitonic": 2.3308187201283252,
+          "ratio_previous_signed": 0.9815581119064648
         },
         "node_external": {
           "total": 9761079,
@@ -2056,6 +2757,118 @@
           "composite": 86575017,
           "ratio_bitonic": 2.562155454153708,
           "ratio_previous_signed": 1.0347488814238408
+        },
+        "balanced": {
+          "total": 84541800,
+          "switch_gates": 76476416,
+          "label_eq_and_fanout": 1392653,
+          "coefficient_gates": 5739071,
+          "strict_order": 933660,
+          "metadata_bit_switches": 1937408,
+          "free_label_bits": 135168,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 83971,
+          "normalization_exponent": 43009,
+          "cycle_degree": 22528,
+          "scaled_absolute_mass_log2_upper": 180224,
+          "levels": [
+            {
+              "l": 12,
+              "packet": 94,
+              "w": 11,
+              "swg": 4628480,
+              "label_eq_and_fanout": 239605,
+              "coefficient": 564735
+            },
+            {
+              "l": 11,
+              "packet": 105,
+              "w": 10,
+              "swg": 5169152,
+              "label_eq_and_fanout": 217068,
+              "coefficient": 564284
+            },
+            {
+              "l": 10,
+              "packet": 115,
+              "w": 9,
+              "swg": 5660672,
+              "label_eq_and_fanout": 194524,
+              "coefficient": 563444
+            },
+            {
+              "l": 9,
+              "packet": 124,
+              "w": 8,
+              "swg": 6103040,
+              "label_eq_and_fanout": 171968,
+              "coefficient": 561888
+            },
+            {
+              "l": 8,
+              "packet": 132,
+              "w": 7,
+              "swg": 6496256,
+              "label_eq_and_fanout": 149392,
+              "coefficient": 559024
+            },
+            {
+              "l": 7,
+              "packet": 139,
+              "w": 6,
+              "swg": 6840320,
+              "label_eq_and_fanout": 126784,
+              "coefficient": 553792
+            },
+            {
+              "l": 6,
+              "packet": 145,
+              "w": 5,
+              "swg": 7135232,
+              "label_eq_and_fanout": 104128,
+              "coefficient": 544320
+            },
+            {
+              "l": 5,
+              "packet": 150,
+              "w": 4,
+              "swg": 7380992,
+              "label_eq_and_fanout": 81408,
+              "coefficient": 527360
+            },
+            {
+              "l": 4,
+              "packet": 154,
+              "w": 3,
+              "swg": 7577600,
+              "label_eq_and_fanout": 58624,
+              "coefficient": 497408
+            },
+            {
+              "l": 3,
+              "packet": 157,
+              "w": 2,
+              "swg": 7725056,
+              "label_eq_and_fanout": 35840,
+              "coefficient": 445440
+            },
+            {
+              "l": 2,
+              "packet": 159,
+              "w": 1,
+              "swg": 7823360,
+              "label_eq_and_fanout": 13312,
+              "coefficient": 357376
+            },
+            {
+              "l": 1,
+              "packet": 160,
+              "swg": 3936256
+            }
+          ],
+          "composite": 88813928,
+          "ratio_bitonic": 2.497566057431893,
+          "ratio_previous_signed": 1.008663888844101
         },
         "node_external": {
           "total": 78802729,
@@ -2397,6 +3210,118 @@
           "composite": 61020073,
           "ratio_bitonic": 2.6456117153448835,
           "ratio_previous_signed": 1.0330572039794184
+        },
+        "balanced": {
+          "total": 58986856,
+          "switch_gates": 50921472,
+          "label_eq_and_fanout": 1392653,
+          "coefficient_gates": 5739071,
+          "strict_order": 933660,
+          "metadata_bit_switches": 1937408,
+          "free_label_bits": 135168,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 83971,
+          "normalization_exponent": 43009,
+          "cycle_degree": 22528,
+          "scaled_absolute_mass_log2_upper": 180224,
+          "levels": [
+            {
+              "l": 12,
+              "packet": 94,
+              "w": 11,
+              "swg": 3080192,
+              "label_eq_and_fanout": 239605,
+              "coefficient": 564735
+            },
+            {
+              "l": 11,
+              "packet": 105,
+              "w": 10,
+              "swg": 3440640,
+              "label_eq_and_fanout": 217068,
+              "coefficient": 564284
+            },
+            {
+              "l": 10,
+              "packet": 115,
+              "w": 9,
+              "swg": 3768320,
+              "label_eq_and_fanout": 194524,
+              "coefficient": 563444
+            },
+            {
+              "l": 9,
+              "packet": 124,
+              "w": 8,
+              "swg": 4063232,
+              "label_eq_and_fanout": 171968,
+              "coefficient": 561888
+            },
+            {
+              "l": 8,
+              "packet": 132,
+              "w": 7,
+              "swg": 4325376,
+              "label_eq_and_fanout": 149392,
+              "coefficient": 559024
+            },
+            {
+              "l": 7,
+              "packet": 139,
+              "w": 6,
+              "swg": 4554752,
+              "label_eq_and_fanout": 126784,
+              "coefficient": 553792
+            },
+            {
+              "l": 6,
+              "packet": 145,
+              "w": 5,
+              "swg": 4751360,
+              "label_eq_and_fanout": 104128,
+              "coefficient": 544320
+            },
+            {
+              "l": 5,
+              "packet": 150,
+              "w": 4,
+              "swg": 4915200,
+              "label_eq_and_fanout": 81408,
+              "coefficient": 527360
+            },
+            {
+              "l": 4,
+              "packet": 154,
+              "w": 3,
+              "swg": 5046272,
+              "label_eq_and_fanout": 58624,
+              "coefficient": 497408
+            },
+            {
+              "l": 3,
+              "packet": 157,
+              "w": 2,
+              "swg": 5144576,
+              "label_eq_and_fanout": 35840,
+              "coefficient": 445440
+            },
+            {
+              "l": 2,
+              "packet": 159,
+              "w": 1,
+              "swg": 5210112,
+              "label_eq_and_fanout": 13312,
+              "coefficient": 357376
+            },
+            {
+              "l": 1,
+              "packet": 160,
+              "swg": 2621440
+            }
+          ],
+          "composite": 63258984,
+          "ratio_bitonic": 2.5519761746410596,
+          "ratio_previous_signed": 0.9964944425917431
         },
         "node_external": {
           "total": 53247785,
@@ -2760,6 +3685,134 @@
           "composite": 455344045,
           "ratio_bitonic": 2.6834700166112855,
           "ratio_previous_signed": 1.0373755475379063
+        },
+        "balanced": {
+          "total": 446554520,
+          "switch_gates": 407322624,
+          "label_eq_and_fanout": 7757839,
+          "coefficient_gates": 27476605,
+          "strict_order": 3997452,
+          "metadata_bit_switches": 12673024,
+          "free_label_bits": 745472,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 401411,
+          "normalization_exponent": 204801,
+          "cycle_degree": 106496,
+          "scaled_absolute_mass_log2_upper": 958464,
+          "levels": [
+            {
+              "l": 14,
+              "packet": 96,
+              "w": 13,
+              "swg": 18907136,
+              "label_eq_and_fanout": 1138675,
+              "coefficient": 2260417
+            },
+            {
+              "l": 13,
+              "packet": 109,
+              "w": 12,
+              "swg": 21463040,
+              "label_eq_and_fanout": 1048552,
+              "coefficient": 2259904
+            },
+            {
+              "l": 12,
+              "packet": 121,
+              "w": 11,
+              "swg": 23822336,
+              "label_eq_and_fanout": 958420,
+              "coefficient": 2258940
+            },
+            {
+              "l": 11,
+              "packet": 132,
+              "w": 10,
+              "swg": 25985024,
+              "label_eq_and_fanout": 868272,
+              "coefficient": 2257136
+            },
+            {
+              "l": 10,
+              "packet": 142,
+              "w": 9,
+              "swg": 27951104,
+              "label_eq_and_fanout": 778096,
+              "coefficient": 2253776
+            },
+            {
+              "l": 9,
+              "packet": 151,
+              "w": 8,
+              "swg": 29720576,
+              "label_eq_and_fanout": 687872,
+              "coefficient": 2247552
+            },
+            {
+              "l": 8,
+              "packet": 159,
+              "w": 7,
+              "swg": 31293440,
+              "label_eq_and_fanout": 597568,
+              "coefficient": 2236096
+            },
+            {
+              "l": 7,
+              "packet": 166,
+              "w": 6,
+              "swg": 32669696,
+              "label_eq_and_fanout": 507136,
+              "coefficient": 2215168
+            },
+            {
+              "l": 6,
+              "packet": 172,
+              "w": 5,
+              "swg": 33849344,
+              "label_eq_and_fanout": 416512,
+              "coefficient": 2177280
+            },
+            {
+              "l": 5,
+              "packet": 177,
+              "w": 4,
+              "swg": 34832384,
+              "label_eq_and_fanout": 325632,
+              "coefficient": 2109440
+            },
+            {
+              "l": 4,
+              "packet": 181,
+              "w": 3,
+              "swg": 35618816,
+              "label_eq_and_fanout": 234496,
+              "coefficient": 1989632
+            },
+            {
+              "l": 3,
+              "packet": 184,
+              "w": 2,
+              "swg": 36208640,
+              "label_eq_and_fanout": 143360,
+              "coefficient": 1781760
+            },
+            {
+              "l": 2,
+              "packet": 186,
+              "w": 1,
+              "swg": 36601856,
+              "label_eq_and_fanout": 53248,
+              "coefficient": 1429504
+            },
+            {
+              "l": 1,
+              "packet": 187,
+              "swg": 18399232
+            }
+          ],
+          "composite": 463675800,
+          "ratio_bitonic": 2.635250949046726,
+          "ratio_previous_signed": 1.018735025636447
         },
         "node_external": {
           "total": 419077915,
@@ -3149,6 +4202,134 @@
           "composite": 319274925,
           "ratio_bitonic": 2.787191421311899,
           "ratio_previous_signed": 1.0359594196130497
+        },
+        "balanced": {
+          "total": 310485400,
+          "switch_gates": 271253504,
+          "label_eq_and_fanout": 7757839,
+          "coefficient_gates": 27476605,
+          "strict_order": 3997452,
+          "metadata_bit_switches": 12673024,
+          "free_label_bits": 745472,
+          "external_selector_bits": 0,
+          "coefficient_free_bits": 401411,
+          "normalization_exponent": 204801,
+          "cycle_degree": 106496,
+          "scaled_absolute_mass_log2_upper": 958464,
+          "levels": [
+            {
+              "l": 14,
+              "packet": 96,
+              "w": 13,
+              "swg": 12582912,
+              "label_eq_and_fanout": 1138675,
+              "coefficient": 2260417
+            },
+            {
+              "l": 13,
+              "packet": 109,
+              "w": 12,
+              "swg": 14286848,
+              "label_eq_and_fanout": 1048552,
+              "coefficient": 2259904
+            },
+            {
+              "l": 12,
+              "packet": 121,
+              "w": 11,
+              "swg": 15859712,
+              "label_eq_and_fanout": 958420,
+              "coefficient": 2258940
+            },
+            {
+              "l": 11,
+              "packet": 132,
+              "w": 10,
+              "swg": 17301504,
+              "label_eq_and_fanout": 868272,
+              "coefficient": 2257136
+            },
+            {
+              "l": 10,
+              "packet": 142,
+              "w": 9,
+              "swg": 18612224,
+              "label_eq_and_fanout": 778096,
+              "coefficient": 2253776
+            },
+            {
+              "l": 9,
+              "packet": 151,
+              "w": 8,
+              "swg": 19791872,
+              "label_eq_and_fanout": 687872,
+              "coefficient": 2247552
+            },
+            {
+              "l": 8,
+              "packet": 159,
+              "w": 7,
+              "swg": 20840448,
+              "label_eq_and_fanout": 597568,
+              "coefficient": 2236096
+            },
+            {
+              "l": 7,
+              "packet": 166,
+              "w": 6,
+              "swg": 21757952,
+              "label_eq_and_fanout": 507136,
+              "coefficient": 2215168
+            },
+            {
+              "l": 6,
+              "packet": 172,
+              "w": 5,
+              "swg": 22544384,
+              "label_eq_and_fanout": 416512,
+              "coefficient": 2177280
+            },
+            {
+              "l": 5,
+              "packet": 177,
+              "w": 4,
+              "swg": 23199744,
+              "label_eq_and_fanout": 325632,
+              "coefficient": 2109440
+            },
+            {
+              "l": 4,
+              "packet": 181,
+              "w": 3,
+              "swg": 23724032,
+              "label_eq_and_fanout": 234496,
+              "coefficient": 1989632
+            },
+            {
+              "l": 3,
+              "packet": 184,
+              "w": 2,
+              "swg": 24117248,
+              "label_eq_and_fanout": 143360,
+              "coefficient": 1781760
+            },
+            {
+              "l": 2,
+              "packet": 186,
+              "w": 1,
+              "swg": 24379392,
+              "label_eq_and_fanout": 53248,
+              "coefficient": 1429504
+            },
+            {
+              "l": 1,
+              "packet": 187,
+              "swg": 12255232
+            }
+          ],
+          "composite": 327606680,
+          "ratio_bitonic": 2.716307042335034,
+          "ratio_previous_signed": 1.0096127038679432
         },
         "node_external": {
           "total": 283008795,
