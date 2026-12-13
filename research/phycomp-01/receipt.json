@@ -1,0 +1,2176 @@
+{
+  "study": "PHYCOMP-01A",
+  "contract": "finite-state full-law propagation in float64; expected structural cost, two stress starts; exploratory",
+  "train_seeds": [
+    101,
+    102,
+    103,
+    104
+  ],
+  "budgets": [
+    128,
+    512
+  ],
+  "candidates": [
+    {
+      "threshold": 0.7,
+      "p": 0.15,
+      "score": 0.191902561,
+      "training_state_move_visits": 983040
+    },
+    {
+      "threshold": 0.7,
+      "p": 0.35,
+      "score": 0.087659588,
+      "training_state_move_visits": 798720
+    },
+    {
+      "threshold": 0.7,
+      "p": 0.65,
+      "score": 0.056768372,
+      "training_state_move_visits": 614400
+    },
+    {
+      "threshold": 1.4,
+      "p": 0.15,
+      "score": 0.191902561,
+      "training_state_move_visits": 983040
+    },
+    {
+      "threshold": 1.4,
+      "p": 0.35,
+      "score": 0.087659588,
+      "training_state_move_visits": 798720
+    },
+    {
+      "threshold": 1.4,
+      "p": 0.65,
+      "score": 0.056768372,
+      "training_state_move_visits": 614400
+    },
+    {
+      "threshold": 2.1,
+      "p": 0.15,
+      "score": 0.582164938,
+      "training_state_move_visits": 1060352
+    },
+    {
+      "threshold": 2.1,
+      "p": 0.35,
+      "score": 0.583446216,
+      "training_state_move_visits": 946176
+    },
+    {
+      "threshold": 2.1,
+      "p": 0.65,
+      "score": 0.594162337,
+      "training_state_move_visits": 806912
+    }
+  ],
+  "selected": {
+    "threshold": 0.7,
+    "p": 0.65,
+    "score": 0.056768372,
+    "training_state_move_visits": 614400
+  },
+  "training_state_move_visits": 7605760,
+  "rows": [
+    {
+      "seed": 201,
+      "family": "ring",
+      "n": 10,
+      "beta": 0.907778381,
+      "edges": 10,
+      "starts": [
+        168,
+        855
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 4,
+          "steps": [
+            32,
+            128
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.52337629,
+              0.505766749
+            ],
+            [
+              0.57912043,
+              0.560700927
+            ]
+          ],
+          "tv": [
+            0.57912043,
+            0.560700927
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 2621440
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 9.6,
+          "steps": [
+            13,
+            53
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.123010639,
+              0.111765123
+            ],
+            [
+              0.123062668,
+              0.111784001
+            ]
+          ],
+          "tv": [
+            0.123062668,
+            0.111784001
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1193984
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 20,
+          "mean_cost": 6.8,
+          "steps": [
+            15,
+            72
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.313160551,
+              0.056490496
+            ],
+            [
+              0.348558107,
+              0.061539748
+            ]
+          ],
+          "tv": [
+            0.348558107,
+            0.061539748
+          ],
+          "cost_to_tv_0_1": 400.8,
+          "state_move_visits": 1769472
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 11.8,
+          "steps": [
+            8,
+            40
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.535007361,
+              0.528718109
+            ],
+            [
+              0.58953515,
+              0.584291274
+            ]
+          ],
+          "tv": [
+            0.58953515,
+            0.584291274
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 983040
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 20,
+          "mean_cost": 9.2,
+          "steps": [
+            11,
+            53
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.271121095,
+              0.038033493
+            ],
+            [
+              0.300850385,
+              0.038835393
+            ]
+          ],
+          "tv": [
+            0.300850385,
+            0.038835393
+          ],
+          "cost_to_tv_0_1": 314.4,
+          "state_move_visits": 1302528
+        }
+      }
+    },
+    {
+      "seed": 202,
+      "family": "ring",
+      "n": 10,
+      "beta": 1.07465192,
+      "edges": 10,
+      "starts": [
+        748,
+        275
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 4,
+          "steps": [
+            32,
+            128
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.657791399,
+              0.648781472
+            ],
+            [
+              0.457206632,
+              0.449100245
+            ]
+          ],
+          "tv": [
+            0.657791399,
+            0.648781472
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 2621440
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 9.6,
+          "steps": [
+            13,
+            53
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.129871078,
+              0.120240595
+            ],
+            [
+              0.129794133,
+              0.120220826
+            ]
+          ],
+          "tv": [
+            0.129871078,
+            0.120240595
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1193984
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 20,
+          "mean_cost": 6.8,
+          "steps": [
+            15,
+            72
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.345346455,
+              0.035914629
+            ],
+            [
+              0.238643712,
+              0.027448121
+            ]
+          ],
+          "tv": [
+            0.345346455,
+            0.035914629
+          ],
+          "cost_to_tv_0_1": 332.8,
+          "state_move_visits": 1769472
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 10.5,
+          "steps": [
+            9,
+            45
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.663546052,
+              0.659880847
+            ],
+            [
+              0.467037403,
+              0.460474976
+            ]
+          ],
+          "tv": [
+            0.663546052,
+            0.659880847
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1105920
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 20,
+          "mean_cost": 9.2,
+          "steps": [
+            11,
+            53
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.281638201,
+              0.021501007
+            ],
+            [
+              0.197236028,
+              0.0221778
+            ]
+          ],
+          "tv": [
+            0.281638201,
+            0.0221778
+          ],
+          "cost_to_tv_0_1": 259.2,
+          "state_move_visits": 1302528
+        }
+      }
+    },
+    {
+      "seed": 203,
+      "family": "ring",
+      "n": 10,
+      "beta": 1.069795207,
+      "edges": 10,
+      "starts": [
+        248,
+        775
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 4,
+          "steps": [
+            32,
+            128
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.641350922,
+              0.604497633
+            ],
+            [
+              0.561902222,
+              0.527851473
+            ]
+          ],
+          "tv": [
+            0.641350922,
+            0.604497633
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 2621440
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 9.6,
+          "steps": [
+            13,
+            53
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.246439558,
+              0.219425911
+            ],
+            [
+              0.246570003,
+              0.219460865
+            ]
+          ],
+          "tv": [
+            0.246570003,
+            0.219460865
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1193984
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 20,
+          "mean_cost": 6.8,
+          "steps": [
+            15,
+            72
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.193428585,
+              0.020293414
+            ],
+            [
+              0.171833532,
+              0.021062885
+            ]
+          ],
+          "tv": [
+            0.193428585,
+            0.021062885
+          ],
+          "cost_to_tv_0_1": 190,
+          "state_move_visits": 1769472
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 11.8,
+          "steps": [
+            8,
+            40
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.663785909,
+              0.65194681
+            ],
+            [
+              0.58668366,
+              0.572967083
+            ]
+          ],
+          "tv": [
+            0.663785909,
+            0.65194681
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 983040
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 20,
+          "mean_cost": 9.2,
+          "steps": [
+            11,
+            53
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.144304823,
+              0.049172683
+            ],
+            [
+              0.134605958,
+              0.049705946
+            ]
+          ],
+          "tv": [
+            0.144304823,
+            0.049705946
+          ],
+          "cost_to_tv_0_1": 158,
+          "state_move_visits": 1302528
+        }
+      }
+    },
+    {
+      "seed": 204,
+      "family": "ring",
+      "n": 10,
+      "beta": 1.049663165,
+      "edges": 10,
+      "starts": [
+        228,
+        795
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 4,
+          "steps": [
+            32,
+            128
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.572633004,
+              0.557918681
+            ],
+            [
+              0.580744982,
+              0.565682458
+            ]
+          ],
+          "tv": [
+            0.580744982,
+            0.565682458
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 2621440
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 9.6,
+          "steps": [
+            13,
+            53
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.176733982,
+              0.161694894
+            ],
+            [
+              0.176862178,
+              0.161750695
+            ]
+          ],
+          "tv": [
+            0.176862178,
+            0.161750695
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1193984
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 20,
+          "mean_cost": 6.8,
+          "steps": [
+            15,
+            72
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.232547934,
+              0.014222052
+            ],
+            [
+              0.236401296,
+              0.014814441
+            ]
+          ],
+          "tv": [
+            0.236401296,
+            0.014814441
+          ],
+          "cost_to_tv_0_1": 237.6,
+          "state_move_visits": 1769472
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 11.8,
+          "steps": [
+            8,
+            40
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.586299538,
+              0.578183888
+            ],
+            [
+              0.592809324,
+              0.585761245
+            ]
+          ],
+          "tv": [
+            0.592809324,
+            0.585761245
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 983040
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 20,
+          "mean_cost": 9.2,
+          "steps": [
+            11,
+            53
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.181987472,
+              0.028407499
+            ],
+            [
+              0.184344725,
+              0.028714679
+            ]
+          ],
+          "tv": [
+            0.184344725,
+            0.028714679
+          ],
+          "cost_to_tv_0_1": 185.6,
+          "state_move_visits": 1302528
+        }
+      }
+    },
+    {
+      "seed": 301,
+      "family": "chord",
+      "n": 10,
+      "beta": 1.121965794,
+      "edges": 20,
+      "starts": [
+        1010,
+        13
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 6,
+          "steps": [
+            21,
+            85
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.695571255,
+              0.692656168
+            ],
+            [
+              0.527384607,
+              0.524858822
+            ]
+          ],
+          "tv": [
+            0.695571255,
+            0.692656168
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1740800
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 10.9,
+          "steps": [
+            11,
+            46
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.249165472,
+              0.223443256
+            ],
+            [
+              0.249573267,
+              0.22345129
+            ]
+          ],
+          "tv": [
+            0.249573267,
+            0.22345129
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1036288
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 30,
+          "mean_cost": 9.5,
+          "steps": [
+            10,
+            50
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.258203724,
+              0.021445904
+            ],
+            [
+              0.196615,
+              0.022418302
+            ]
+          ],
+          "tv": [
+            0.258203724,
+            0.022418302
+          ],
+          "cost_to_tv_0_1": 229.5,
+          "state_move_visits": 1228800
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 40,
+          "mean_cost": 17.7,
+          "steps": [
+            4,
+            26
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.713223596,
+              0.696703789
+            ],
+            [
+              0.557759864,
+              0.529114909
+            ]
+          ],
+          "tv": [
+            0.713223596,
+            0.696703789
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 638976
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 12.5,
+          "steps": [
+            7,
+            38
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.210268027,
+              0.046765422
+            ],
+            [
+              0.169496411,
+              0.047434918
+            ]
+          ],
+          "tv": [
+            0.210268027,
+            0.047434918
+          ],
+          "cost_to_tv_0_1": 192.5,
+          "state_move_visits": 933888
+        }
+      }
+    },
+    {
+      "seed": 302,
+      "family": "chord",
+      "n": 10,
+      "beta": 1.137689222,
+      "edges": 20,
+      "starts": [
+        438,
+        585
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 6,
+          "steps": [
+            21,
+            85
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.484259796,
+              0.482083802
+            ],
+            [
+              0.682853511,
+              0.680401683
+            ]
+          ],
+          "tv": [
+            0.682853511,
+            0.680401683
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1740800
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 10.9,
+          "steps": [
+            11,
+            46
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.169740953,
+              0.167670591
+            ],
+            [
+              0.169727224,
+              0.167666406
+            ]
+          ],
+          "tv": [
+            0.169740953,
+            0.167670591
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1036288
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 30,
+          "mean_cost": 9.5,
+          "steps": [
+            10,
+            50
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.232442649,
+              0.025610815
+            ],
+            [
+              0.335329467,
+              0.030940321
+            ]
+          ],
+          "tv": [
+            0.335329467,
+            0.030940321
+          ],
+          "cost_to_tv_0_1": 315,
+          "state_move_visits": 1228800
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 40,
+          "mean_cost": 16.4,
+          "steps": [
+            5,
+            28
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.486299758,
+              0.484771666
+            ],
+            [
+              0.684209481,
+              0.683310642
+            ]
+          ],
+          "tv": [
+            0.684209481,
+            0.683310642
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 688128
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 12.5,
+          "steps": [
+            7,
+            38
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.190598642,
+              0.019973785
+            ],
+            [
+              0.2744568,
+              0.019323082
+            ]
+          ],
+          "tv": [
+            0.2744568,
+            0.019973785
+          ],
+          "cost_to_tv_0_1": 230,
+          "state_move_visits": 933888
+        }
+      }
+    },
+    {
+      "seed": 303,
+      "family": "chord",
+      "n": 10,
+      "beta": 1.018804901,
+      "edges": 20,
+      "starts": [
+        930,
+        93
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 6,
+          "steps": [
+            21,
+            85
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.63329499,
+              0.617084114
+            ],
+            [
+              0.44658729,
+              0.432870506
+            ]
+          ],
+          "tv": [
+            0.63329499,
+            0.617084114
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1740800
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 10.9,
+          "steps": [
+            11,
+            46
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.132315484,
+              0.087861346
+            ],
+            [
+              0.133747319,
+              0.08817649
+            ]
+          ],
+          "tv": [
+            0.133747319,
+            0.08817649
+          ],
+          "cost_to_tv_0_1": 337.9,
+          "state_move_visits": 1036288
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 30,
+          "mean_cost": 9.5,
+          "steps": [
+            10,
+            50
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.487068391,
+              0.168925709
+            ],
+            [
+              0.351001842,
+              0.123720004
+            ]
+          ],
+          "tv": [
+            0.487068391,
+            0.168925709
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1228800
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 40,
+          "mean_cost": 16.4,
+          "steps": [
+            5,
+            28
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.664319367,
+              0.640672918
+            ],
+            [
+              0.484498617,
+              0.453373459
+            ]
+          ],
+          "tv": [
+            0.664319367,
+            0.640672918
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 688128
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 12.5,
+          "steps": [
+            7,
+            38
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.476177541,
+              0.114960294
+            ],
+            [
+              0.346652212,
+              0.097953875
+            ]
+          ],
+          "tv": [
+            0.476177541,
+            0.114960294
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 933888
+        }
+      }
+    },
+    {
+      "seed": 304,
+      "family": "chord",
+      "n": 10,
+      "beta": 1.026734579,
+      "edges": 20,
+      "starts": [
+        166,
+        857
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 6,
+          "steps": [
+            21,
+            85
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.615730776,
+              0.61451792
+            ],
+            [
+              0.70567738,
+              0.704227129
+            ]
+          ],
+          "tv": [
+            0.70567738,
+            0.704227129
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1740800
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 10.9,
+          "steps": [
+            11,
+            46
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.392244104,
+              0.321525189
+            ],
+            [
+              0.39025428,
+              0.321521805
+            ]
+          ],
+          "tv": [
+            0.392244104,
+            0.321525189
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1036288
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 30,
+          "mean_cost": 9.5,
+          "steps": [
+            10,
+            50
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.185327804,
+              0.032182073
+            ],
+            [
+              0.183245642,
+              0.030328866
+            ]
+          ],
+          "tv": [
+            0.185327804,
+            0.032182073
+          ],
+          "cost_to_tv_0_1": 239,
+          "state_move_visits": 1228800
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 40,
+          "mean_cost": 15.1,
+          "steps": [
+            5,
+            31
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.675990974,
+              0.625155225
+            ],
+            [
+              0.754624888,
+              0.711733136
+            ]
+          ],
+          "tv": [
+            0.754624888,
+            0.711733136
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 761856
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 12.5,
+          "steps": [
+            7,
+            38
+          ],
+          "group_sizes": [
+            5,
+            5
+          ],
+          "tv_by_start": [
+            [
+              0.224055339,
+              0.103078369
+            ],
+            [
+              0.220444646,
+              0.101509968
+            ]
+          ],
+          "tv": [
+            0.224055339,
+            0.103078369
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 933888
+        }
+      }
+    },
+    {
+      "seed": 401,
+      "family": "glass",
+      "n": 10,
+      "beta": 0.87217758,
+      "edges": 20,
+      "starts": [
+        84,
+        939
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 6,
+          "steps": [
+            21,
+            85
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.666688913,
+              0.223835944
+            ],
+            [
+              0.67069281,
+              0.271216217
+            ]
+          ],
+          "tv": [
+            0.67069281,
+            0.271216217
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1740800
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 10.9,
+          "steps": [
+            11,
+            46
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.918870083,
+              0.519593666
+            ],
+            [
+              0.918845311,
+              0.519462501
+            ]
+          ],
+          "tv": [
+            0.918870083,
+            0.519593666
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1036288
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 30,
+          "mean_cost": 11.6,
+          "steps": [
+            8,
+            41
+          ],
+          "group_sizes": [
+            9
+          ],
+          "tv_by_start": [
+            [
+              0.955257996,
+              0.543828041
+            ],
+            [
+              0.955002048,
+              0.548357708
+            ]
+          ],
+          "tv": [
+            0.955257996,
+            0.548357708
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 923648
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 40,
+          "mean_cost": 15.1,
+          "steps": [
+            5,
+            31
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.996956043,
+              0.848822519
+            ],
+            [
+              0.996960767,
+              0.8487893
+            ]
+          ],
+          "tv": [
+            0.996960767,
+            0.848822519
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 698368
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 15.1,
+          "steps": [
+            6,
+            31
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.99483296,
+              0.848822519
+            ],
+            [
+              0.994828462,
+              0.8487893
+            ]
+          ],
+          "tv": [
+            0.99483296,
+            0.848822519
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 698368
+        }
+      }
+    },
+    {
+      "seed": 402,
+      "family": "glass",
+      "n": 10,
+      "beta": 0.863425177,
+      "edges": 20,
+      "starts": [
+        528,
+        495
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 6,
+          "steps": [
+            21,
+            85
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.618195333,
+              0.608034487
+            ],
+            [
+              0.397538836,
+              0.36533967
+            ]
+          ],
+          "tv": [
+            0.618195333,
+            0.608034487
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1740800
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 10.9,
+          "steps": [
+            11,
+            46
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.610654942,
+              0.190507945
+            ],
+            [
+              0.610573552,
+              0.190116416
+            ]
+          ],
+          "tv": [
+            0.610654942,
+            0.190507945
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1036288
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 30,
+          "mean_cost": 10.9,
+          "steps": [
+            8,
+            44
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.697315087,
+              0.200271227
+            ],
+            [
+              0.697266513,
+              0.199837142
+            ]
+          ],
+          "tv": [
+            0.697315087,
+            0.200271227
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 991232
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 40,
+          "mean_cost": 15.1,
+          "steps": [
+            5,
+            31
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.863578669,
+              0.479591655
+            ],
+            [
+              0.863629507,
+              0.479478593
+            ]
+          ],
+          "tv": [
+            0.863629507,
+            0.479591655
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 698368
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 15.1,
+          "steps": [
+            6,
+            31
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.847871104,
+              0.479591655
+            ],
+            [
+              0.847928495,
+              0.479478593
+            ]
+          ],
+          "tv": [
+            0.847928495,
+            0.479591655
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 698368
+        }
+      }
+    },
+    {
+      "seed": 403,
+      "family": "glass",
+      "n": 10,
+      "beta": 0.846960278,
+      "edges": 20,
+      "starts": [
+        4,
+        1019
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 6,
+          "steps": [
+            21,
+            85
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.466220007,
+              0.183292881
+            ],
+            [
+              0.491508195,
+              0.204137068
+            ]
+          ],
+          "tv": [
+            0.491508195,
+            0.204137068
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1740800
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 10.9,
+          "steps": [
+            11,
+            46
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.772158206,
+              0.298212456
+            ],
+            [
+              0.772000641,
+              0.298348848
+            ]
+          ],
+          "tv": [
+            0.772158206,
+            0.298348848
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1036288
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 30,
+          "mean_cost": 10.9,
+          "steps": [
+            8,
+            44
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.858912935,
+              0.308614861
+            ],
+            [
+              0.858617246,
+              0.308682213
+            ]
+          ],
+          "tv": [
+            0.858912935,
+            0.308682213
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 991232
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 40,
+          "mean_cost": 15.1,
+          "steps": [
+            5,
+            31
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.970400451,
+              0.63388532
+            ],
+            [
+              0.970393988,
+              0.633856933
+            ]
+          ],
+          "tv": [
+            0.970400451,
+            0.63388532
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 698368
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 15.1,
+          "steps": [
+            6,
+            31
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.96045212,
+              0.63388532
+            ],
+            [
+              0.960402044,
+              0.633856933
+            ]
+          ],
+          "tv": [
+            0.96045212,
+            0.63388532
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 698368
+        }
+      }
+    },
+    {
+      "seed": 404,
+      "family": "glass",
+      "n": 10,
+      "beta": 1.052469243,
+      "edges": 20,
+      "starts": [
+        24,
+        999
+      ],
+      "arms": {
+        "gibbs": {
+          "kind": "gibbs",
+          "threshold": 0,
+          "p": 0,
+          "prep": 0,
+          "mean_cost": 6,
+          "steps": [
+            21,
+            85
+          ],
+          "group_sizes": [],
+          "tv_by_start": [
+            [
+              0.57747282,
+              0.524638915
+            ],
+            [
+              0.500460695,
+              0.434250909
+            ]
+          ],
+          "tv": [
+            0.57747282,
+            0.524638915
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1740800
+        },
+        "global_flip": {
+          "kind": "global",
+          "threshold": 0,
+          "p": 0.35,
+          "prep": 0,
+          "mean_cost": 10.9,
+          "steps": [
+            11,
+            46
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.75324749,
+              0.127379822
+            ],
+            [
+              0.752716277,
+              0.12698763
+            ]
+          ],
+          "tv": [
+            0.75324749,
+            0.127379822
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 1036288
+        },
+        "fixed_graph": {
+          "kind": "graph",
+          "threshold": 1.4,
+          "p": 0.35,
+          "prep": 30,
+          "mean_cost": 10.9,
+          "steps": [
+            8,
+            44
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.838350889,
+              0.142965863
+            ],
+            [
+              0.837923693,
+              0.142548346
+            ]
+          ],
+          "tv": [
+            0.838350889,
+            0.142965863
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 991232
+        },
+        "shuffled_graph": {
+          "kind": "shuffle",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 40,
+          "mean_cost": 15.1,
+          "steps": [
+            5,
+            31
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.959754541,
+              0.596691451
+            ],
+            [
+              0.959791863,
+              0.59648146
+            ]
+          ],
+          "tv": [
+            0.959791863,
+            0.596691451
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 698368
+        },
+        "fitted_graph": {
+          "kind": "graph",
+          "threshold": 0.7,
+          "p": 0.65,
+          "prep": 30,
+          "mean_cost": 15.1,
+          "steps": [
+            6,
+            31
+          ],
+          "group_sizes": [
+            10
+          ],
+          "tv_by_start": [
+            [
+              0.949926603,
+              0.596691451
+            ],
+            [
+              0.949886813,
+              0.59648146
+            ]
+          ],
+          "tv": [
+            0.949926603,
+            0.596691451
+          ],
+          "cost_to_tv_0_1": null,
+          "state_move_visits": 698368
+        }
+      }
+    }
+  ],
+  "summary": {
+    "ring": {
+      "gibbs": {
+        "mean_tv": [
+          0.614751933,
+          0.594915623
+        ],
+        "reached_tv_0_1": 0
+      },
+      "global_flip": {
+        "mean_tv": [
+          0.169091482,
+          0.153309039
+        ],
+        "reached_tv_0_1": 0
+      },
+      "fixed_graph": {
+        "mean_tv": [
+          0.280933611,
+          0.033332926
+        ],
+        "reached_tv_0_1": 4
+      },
+      "shuffled_graph": {
+        "mean_tv": [
+          0.627419109,
+          0.620470044
+        ],
+        "reached_tv_0_1": 0
+      },
+      "fitted_graph": {
+        "mean_tv": [
+          0.227784533,
+          0.034858455
+        ],
+        "reached_tv_0_1": 4
+      }
+    },
+    "chord": {
+      "gibbs": {
+        "mean_tv": [
+          0.679349284,
+          0.673592273
+        ],
+        "reached_tv_0_1": 0
+      },
+      "global_flip": {
+        "mean_tv": [
+          0.236326411,
+          0.20020589
+        ],
+        "reached_tv_0_1": 1
+      },
+      "fixed_graph": {
+        "mean_tv": [
+          0.316482346,
+          0.063616601
+        ],
+        "reached_tv_0_1": 3
+      },
+      "shuffled_graph": {
+        "mean_tv": [
+          0.704094333,
+          0.683105121
+        ],
+        "reached_tv_0_1": 0
+      },
+      "fitted_graph": {
+        "mean_tv": [
+          0.296239427,
+          0.071361841
+        ],
+        "reached_tv_0_1": 2
+      }
+    },
+    "glass": {
+      "gibbs": {
+        "mean_tv": [
+          0.589467289,
+          0.402006672
+        ],
+        "reached_tv_0_1": 0
+      },
+      "global_flip": {
+        "mean_tv": [
+          0.76373268,
+          0.28395757
+        ],
+        "reached_tv_0_1": 0
+      },
+      "fixed_graph": {
+        "mean_tv": [
+          0.837459227,
+          0.300069253
+        ],
+        "reached_tv_0_1": 0
+      },
+      "shuffled_graph": {
+        "mean_tv": [
+          0.947695647,
+          0.639747736
+        ],
+        "reached_tv_0_1": 0
+      },
+      "fitted_graph": {
+        "mean_tv": [
+          0.938285044,
+          0.639747736
+        ],
+        "reached_tv_0_1": 0
+      }
+    }
+  },
+  "gate": {
+    "ring": {
+      "best_baseline": 0.033332926,
+      "relative_tv_reduction": -0.045766429,
+      "passes": false
+    },
+    "chord": {
+      "best_baseline": 0.063616601,
+      "relative_tv_reduction": -0.121748724,
+      "passes": false
+    },
+    "glass": {
+      "best_baseline": 0.28395757,
+      "relative_tv_reduction": -1.25296947,
+      "passes": false
+    }
+  },
+  "verdict": "NO_LEARNED_ADVANTAGE_GATE",
+  "checks": {
+    "normalization": 16,
+    "detailed_balance": 779520,
+    "stochastic_rows": 70656,
+    "stationarity": 96,
+    "propagation_mass": 9834,
+    "tv_contraction": 9834,
+    "budget": 156,
+    "split": 1
+  }
+}
