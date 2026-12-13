@@ -131,7 +131,19 @@ function run(){
       check(B*(M-1n)>=BigInt(m)*(R-1n),"mean convex envelope");envelope++;
       if(b>=1&&b<m){const size=2n*R;check(4n*(size-R)*R===size*size,"restricted equality lower");}
     }
-  }out.tests.equality={hash_enumerations:eq,mean_envelope_cases:envelope};
+  }let tailCases=0;
+  // For delta in (2^(-d-1),2^(-d)], the worst scalar bounds
+  // can be checked at 2^(-d). L is floor(log2 N).
+  for(let d=1;d<=100;d++)for(let L=2;L<=100;L++){
+    const K=Math.min(L-1,d),D=1n<<BigInt(d);
+    // Sum of delta terms = (2^(K+1)-2/3)/D <= 2.
+    check(3n*(1n<<BigInt(K+1))-2n<=6n*D,"transcript tail sum");
+    // eta*(K+1)<=4; eta=min(1,sqrt(8/D)).
+    const J=BigInt(K+1);
+    check(J<=4n||8n*J*J<=16n*D,"transcript stability penalty");
+    tailCases++;
+  }
+  out.tests.equality={hash_enumerations:eq,mean_envelope_cases:envelope,transcript_tail_arithmetic_cases:tailCases};
   let index=[];
   for(let m=2;m<=4;m++){
     const N=2**m*m,A=Array.from({length:N},(_,x)=>Array.from({length:N},(_,y)=>{
