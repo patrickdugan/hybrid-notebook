@@ -99,7 +99,7 @@ For a=b=c=3, U=W=4 (two qubits at both bottlenecks), u=v=(3,1,0), so M=10. The e
 
 This is a strict *one-shot* obstruction to treating the general fractional multicut dual as an exact quantum capacity. Its relative upper-bound gap is 1/6. It persists even though both bottleneck dimensions are powers of two. Three ports suffice; by (5) two cannot exhibit this gap.
 
-For N grouped copies, replace a,b,c by 3^N and U,W by 4^N. The exact retained dimension is floor(4^N/3^N)*3^(2N) + (4^N mod 3^N)^2, since the fill vectors coincide and neither saturates all b entries. It is strictly below 12^N for every finite N>=1 (3^N does not divide 4^N) but their ratio tends to 1. The copy receipt evaluates N=1,2,3,4,8,16 exactly. This illustrates both finite nonbinary geometry and (4).
+For N grouped copies, replace a,b,c by 3^N and U,W by 4^N. The exact retained dimension is floor(4^N/3^N)*3^(2N) + (4^N mod 3^N)^2, since the fill vectors coincide and neither saturates all b entries. It is strictly below 12^N for every finite N>=1 (3^N does not divide 4^N) but their ratio tends to 1. The copy receipt evaluates N=1,2,3,4,8,16 exactly. The verifier evaluates the dot product using quotient and remainder arithmetic, with constant-many BigInt operations rather than allocating a vector of length 3^N. Explicit vectors are checked only on the small fixtures. This illustrates both finite nonbinary geometry and (4).
 
 ## 6. Regularized expected spacetime at constant joint fidelity
 

@@ -72,8 +72,11 @@ function fill(d,b,R0){
 }
 function triangle(a,b,c,U,W){
   [a,b,c,U,W]=[a,b,c,U,W].map(BigInt);
-  const u=fill(a,b,min(U,a*b)),v=fill(c,b,min(W,b*c));
-  return {u,v,M:u.reduce((s,x,i)=>s+x*v[i],0n)};
+  U=min(U,a*b);W=min(W,b*c);
+  const p=U/a,q=W/c,r=U%a,s=W%c;
+  // Dot product of the two fill vectors without allocating b entries.
+  const M=min(p,q)*a*c+(p<q?r*c:p>q?a*s:r*s);
+  return {M};
 }
 function vectors(d,b,cap){
   const out=[];
@@ -89,7 +92,9 @@ function bruteTriangle(a,b,c,U,W){
 // Verify translated diagonal instruments exactly via integer coverage.
 // All complete paths have amplitudes 1/sqrt(M); each input must occur M times.
 function triangleConstruction(a,b,c,U,W){
-  const {u,v,M}=triangle(a,b,c,U,W),mod=(x,n)=>(x%n+n)%n;
+  const {M}=triangle(a,b,c,U,W),mod=(x,n)=>(x%n+n)%n;
+  const u=fill(BigInt(a),BigInt(b),BigInt(U)),v=fill(BigInt(c),BigInt(b),BigInt(W));
+  assert(u.reduce((z,x,i)=>z+x*v[i],0n)===M,"closed form versus explicit fill");
   const uu=u.map(Number),vv=v.map(Number),hit=Array(a*b*c).fill(0n);
   let checks=0;
   for(let x=0;x<a;x++)for(let y=0;y<b;y++){
