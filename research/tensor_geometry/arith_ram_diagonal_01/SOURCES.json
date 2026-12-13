@@ -1,0 +1,517 @@
+{
+  "study": "ARITH-RAM-DIAGONAL-01",
+  "gate": "G0",
+  "audit_date": "2026-12-14",
+  "preparation": {
+    "repo": "https://github.com/patrickdugan/hybrid-notebook",
+    "branch": "research/arith-ram-diagonal-01",
+    "starting_commit": "938b0fbc330b48817e65bdbd14536bc5629a17f4",
+    "draft_pr": 97,
+    "sha256": {
+      "README.md": "7e88028631bfe29ae78996f2f66b7b6056b451e491c2a0486ae6686654e6f8dc",
+      "preflight.js": "bbfa5c4fbd563ca18b33f09b0908239e131f9efd7d0111cded9925a1665ea2d1",
+      "PREFLIGHT.json": "26527b03eb1cdf59d209af876858079ed2f6aa8c253fbc876c246f71a143ee0d",
+      "BUNDLE.json": "80d8fcf62fa88e941b9fb0d8008d07e28a206013fad3fcd8b02deef11b1e62bc",
+      "BUNDLE.sha256": "ca161e8bdc48d944be128ee07e1d19dca03320d461c4982cbf1fcc5912c3e33b"
+    }
+  },
+  "parent_study": {
+    "name": "ARITH-TENSOR-01",
+    "commit": "1ff8e95eb4844cd72a0b5a16cf36fe30183ce84f",
+    "directory": "research/tensor_geometry/arith_tensor_01",
+    "policy": "unchanged",
+    "sha256": {
+      "README.md": "7a53028c8bd705112b665ff0693e5e1ab471b25abc7bc97bcffd5726932d7ec7",
+      "ASSUMPTIONS.md": "a1cbf20e09586f2d6f23886b053fa2bd2219f797e9ece7cd07efd3d6d51517ce",
+      "SOURCES.json": "c9e9a9f3c582d76616e59a86bb5b81b6d99a9b19a4703d14fdaca3a2d8a75211",
+      "Capacity.lean": "ae18e41270b1adacd80ce32ba0fa0fc9636d1af4a0fa66b06f6235cf57766535",
+      "AXIOMS.txt": "a037538af4c1f30c9334e146581d930ac6dbed168a86fe79edb9bf8c858a890c",
+      "RECEIPT.json": "904b9c2dbaeeb3f660169a216b1f19c9d0ed4976335031fb867ee1fbd9c85b72"
+    }
+  },
+  "manuscript": {
+    "title": "Arithmetic tensor geometry",
+    "author": "OpenAI",
+    "release_folder_date": "2026-12-11",
+    "internal_tex_date": "2026-12-09",
+    "repo": "https://github.com/openai/math",
+    "commit": "2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
+    "tex_path": "preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex",
+    "tex_url": "https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex",
+    "tex_blob_sha1": "0a77d073455e0aad605714aed0fc009598b633a6",
+    "tex_sha256": "e2535996d9b9d318fd527f56fff8e0480a20027220c37a196bc02f98a44dee23",
+    "tex_bytes": 428909,
+    "tex_lines": 8156,
+    "pdf_path": "preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf",
+    "pdf_blob_sha1": "cb65493f4f15f8bfd72137a14c37a96dae2e2c3e",
+    "pdf_bytes": 1113805,
+    "offline_bundle_inclusion": false
+  },
+  "predecessor": {
+    "bibkey": "OGeometry",
+    "title": "Euclidean geometry in the asymptotic spectrum of tensors",
+    "author": "OpenAI",
+    "release_folder_date": "2026-11-24",
+    "repo": "https://github.com/openai/math",
+    "commit": "2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
+    "pdf_path": "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+    "pdf_blob_sha1": "454c78cb02f90e80dd10cfa59c3e46ea16a5b818",
+    "pdf_bytes": 861799,
+    "build_tree_sha1": "c24275f97e55d8f09b2a84044e51368839bb3376",
+    "offline_bundle_inclusion": false,
+    "modules": {
+      "main.tex": {
+        "blob_sha1": "724e7c8cb2e5fa6f7045d4698225bab7dc5f214b",
+        "sha256": "97ca6821da2c20587dda3b9a3d56f1813292b118fd198287952521a8fcb86d0a",
+        "lines": 44
+      },
+      "intro.tex": {
+        "blob_sha1": "badaa033ae1b8c48848922d57a6ac5d4e6aaebac",
+        "sha256": "d954afc0f54489e16d5e16b2b3df701f89653bed99e6c6dab822b0637b6b5ccf",
+        "lines": 314
+      },
+      "prices.tex": {
+        "blob_sha1": "408773173318cb2dc09b5d288d021c969b7fed76",
+        "sha256": "46297bc9dde7ccd5e3ceccdad65b08eafde0fc269593d42835d28b8b52180243",
+        "lines": 607
+      },
+      "curvature.tex": {
+        "blob_sha1": "9269654e26f361ff7b130ae3adcc8007db719a04",
+        "sha256": "917a2c4cfd3a17f2a3feadceb4a30067061e7963d140f3a0cf90aee1cab19bd1",
+        "lines": 241
+      },
+      "ew.tex": {
+        "blob_sha1": "d01621a9ee40b50e75f67fb29fc972f6affb6eda",
+        "sha256": "c32803ed338b4a1a98aba982eda5dae4b71bdda5f6789868d7734c342da64c3c",
+        "lines": 295
+      },
+      "hilbert.tex": {
+        "blob_sha1": "0eb6c62cecf2c2efd56adab4b84eb10b47a493ee",
+        "sha256": "1747ba055ba8375259d39b2f5194108efdb6ef0190f0f42094e2655047d0dde3",
+        "lines": 183
+      },
+      "ports.tex": {
+        "blob_sha1": "80a62e15556f00d5b48d4260cb5559d09b50745a",
+        "sha256": "a834dff84d256a69aee8e14af69bbcbcfc77a1f011823b6bff7c1dfc2de26068",
+        "lines": 59
+      },
+      "catalysts.tex": {
+        "blob_sha1": "b3d11c19cc6966defa3a1db4a1015e4e19748a2d",
+        "sha256": "30efc0d823d20ab04f6d39efd50dd75d2c7a7cea65cb10cf73798ffc94caadec",
+        "lines": 93
+      },
+      "protocol.tex": {
+        "blob_sha1": "b43f29840dd3f5d34a75da4fdfaf49e3a1b63d2d",
+        "sha256": "ecc15dcbcf1511eb5b1adfff68aae8eb770246dfbeb00f90ccc31eaf7eb227ba",
+        "lines": 665
+      },
+      "width.tex": {
+        "blob_sha1": "9284d3abd9a8e50a835e7fa9d5e5a363fd119dd1",
+        "sha256": "c2ef6da6927f19ee94b78ace414d4f691502d92f6ad2399dd1ed5f635bb6e4a9",
+        "lines": 441
+      },
+      "compaction.tex": {
+        "blob_sha1": "d507fd728ba34a7b656f7cc62d6d1e3b2e9f489f",
+        "sha256": "bfec64b362c98701dfb0d719462e5845cfd6598c53d6444badae132d1ee3a207",
+        "lines": 57
+      },
+      "port-graphs.tex": {
+        "blob_sha1": "418a2e0442817bb69cbbd22abbf8b3009624c289",
+        "sha256": "e723c3f81c1b8feaae99ab86b5bbe0c81ae34c366426b559f6f9aa705916d394",
+        "lines": 61
+      },
+      "ports-appendix.tex": {
+        "blob_sha1": "2a796f6fa252feab37f094cf58f37f0d1c5bcabc",
+        "sha256": "db6bad346a8e6a66e5844a31e1e70426747674f6fd142c2cc1341f2142aea290",
+        "lines": 243
+      },
+      "compressor.tex": {
+        "blob_sha1": "a5368884147dca2dac0442f715ac8727ed60bd29",
+        "sha256": "1e71b7e2f42fbef493f5d2ce81f75cf8da8962a709abbb9ee78162db6265cf27",
+        "lines": 666
+      },
+      "exact.tex": {
+        "blob_sha1": "b15103db171da47d6d3292d3d0126d1c8a98b9c8",
+        "sha256": "4c117e5c81545968d813a26e964b0c955afb80cb91ee15c51ea8f4e9e52ee7b4",
+        "lines": 268
+      },
+      "descent.tex": {
+        "blob_sha1": "5cb781b316dd549f789f528e639fbaba64fb5433",
+        "sha256": "26867c00ed067eaa95326e15111707e203985ac9a20db4890fa0182fbb3b49ed",
+        "lines": 246
+      },
+      "diagonal.tex": {
+        "blob_sha1": "e69332dc1b12d4c5bc4033b6a38262b9aececb09",
+        "sha256": "8b3c04de3d98467850fb17e449cd1888bd679f7986c16bc35125e9b12f12cd0e",
+        "lines": 324
+      },
+      "trace-appendix.tex": {
+        "blob_sha1": "652ecbca74d8f0466ea39fcf7dfd00db5444e893",
+        "sha256": "ebe26324f439ce802028104558e8629bcd017f570e976b2c213806721658e8e8",
+        "lines": 106
+      }
+    }
+  },
+  "theorems": [
+    {
+      "id": "thm:geometric-cost",
+      "section": "1",
+      "kind": "theorem",
+      "title": "Planar spectral functionals and the two-error bound",
+      "lines": [234, 268],
+      "proof_lines": [5539, 5555],
+      "depends_on": ["modular:thm:flat", "modular:thm:modular-hyper", "spatial:prop:spectral", "spatial:thm:flatlaw"],
+      "predecessor_refs": ["OGeometry Theorems 1.1 and 5.3"],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "cor:no-saving",
+      "section": "1",
+      "kind": "corollary",
+      "title": "Lower bound per copy",
+      "lines": [279, 288],
+      "proof_lines": [289, 301],
+      "depends_on": ["thm:geometric-cost"],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "thm:robust-cut-rank",
+      "section": "2",
+      "kind": "theorem",
+      "title": "Rank under a norm error and a divisible error",
+      "lines": [457, 473],
+      "proof_lines": [475, 518],
+      "depends_on": [],
+      "predecessor_refs": ["Zhou Lemma 2.26"],
+      "gate_coverage": ["G0", "G5", "G6"],
+      "audit_status": "INDEPENDENTLY_AUDITABLE_ELEMENTARY"
+    },
+    {
+      "id": "modular:def:modorder",
+      "section": "5",
+      "kind": "definition",
+      "title": "Asymptotic dyadic modular preorder",
+      "lines": [938, 949],
+      "proof_lines": null,
+      "depends_on": [],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "DEFINITION"
+    },
+    {
+      "id": "modular:lem:modorder",
+      "section": "5",
+      "kind": "lemma",
+      "title": "Semiring preorder properties of modular comparison",
+      "lines": [959, 964],
+      "proof_lines": [965, 1045],
+      "depends_on": ["modular:def:modorder"],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "MANUSCRIPT_CLAIM_AUDITED_QUANTIFIERS"
+    },
+    {
+      "id": "modular:lem:strict",
+      "section": "5",
+      "kind": "lemma",
+      "title": "Spectral comparison via Strassen theorem",
+      "lines": [1057, 1064],
+      "proof_lines": [1065, 1094],
+      "depends_on": ["modular:lem:modorder"],
+      "predecessor_refs": ["WigdersonZuiddam Theorem 3.22"],
+      "gate_coverage": ["G0"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:lem:radix",
+      "section": "5",
+      "kind": "lemma",
+      "title": "Even radices imply dyadic comparison",
+      "lines": [1101, 1109],
+      "proof_lines": [1110, 1118],
+      "depends_on": ["modular:def:modorder"],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "MANUSCRIPT_CLAIM_AUDITED_QUANTIFIERS"
+    },
+    {
+      "id": "modular:lem:insert",
+      "section": "5",
+      "kind": "lemma",
+      "title": "Insertion on a segment",
+      "lines": [1144, 1150],
+      "proof_lines": [1151, 1217],
+      "depends_on": ["modular:lem:strict", "modular:lem:modorder"],
+      "predecessor_refs": ["OGeometry Theorem 3.1(1)"],
+      "gate_coverage": ["G0"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:lem:central-flat",
+      "section": "5",
+      "kind": "lemma",
+      "title": "Filling a cube",
+      "lines": [1225, 1229],
+      "proof_lines": [1230, 1233],
+      "depends_on": [],
+      "predecessor_refs": ["OGeometry Section 4.4"],
+      "gate_coverage": ["G0"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:prop:geometry",
+      "section": "5",
+      "kind": "proposition",
+      "title": "Extension of a modular spectral space and uniform cube exclusion",
+      "lines": [1235, 1242],
+      "proof_lines": [1243, 1272],
+      "depends_on": ["modular:lem:insert", "modular:lem:central-flat", "spatial:lem:convexity", "spatial:prop:plane", "spatial:thm:cat0-midpoint"],
+      "predecessor_refs": ["OGeometry Section 7"],
+      "gate_coverage": ["G0"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:thm:flat",
+      "section": "5",
+      "kind": "theorem",
+      "title": "Euclidean flats for modular comparison",
+      "lines": [1279, 1281],
+      "proof_lines": [2528, 5533],
+      "depends_on": ["modular:prop:geometry", "modular:cor:coordinate-barrier", "modular:thm:accelerate", "modular:sec:controller"],
+      "predecessor_refs": ["OGeometry Theorem 1.2 (thm:flats)"],
+      "gate_coverage": ["G0", "G5", "G6"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:lem:templates",
+      "section": "5",
+      "kind": "lemma",
+      "title": "Wire templates with separate low/high precision bounds",
+      "lines": [1344, 1364],
+      "proof_lines": [1365, 1412],
+      "depends_on": ["modular:lem:strict"],
+      "predecessor_refs": ["OGeometry Theorem 12.1"],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "MANUSCRIPT_CLAIM_AUDITED_QUANTIFIERS"
+    },
+    {
+      "id": "modular:cor:batch-templates",
+      "section": "5",
+      "kind": "corollary",
+      "title": "Products of templates (low-first then high-divisibility truncation)",
+      "lines": [1420, 1428],
+      "proof_lines": [1429, 1436],
+      "depends_on": ["modular:lem:templates"],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0", "G5", "G6"],
+      "audit_status": "INDEPENDENTLY_AUDITABLE_ALGEBRAIC"
+    },
+    {
+      "id": "modular:thm:diagonals",
+      "section": "6",
+      "kind": "theorem",
+      "title": "Lower bound at high precision with denominator price log2(2+h_m)",
+      "lines": [1483, 1502],
+      "proof_lines": [1513, 1569],
+      "depends_on": ["modular:lem:diagonal-lift", "spatial:prop:spectral"],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:lem:diagonal-lift",
+      "section": "6",
+      "kind": "lemma",
+      "title": "From a subsequence to modular comparison",
+      "lines": [1571, 1589],
+      "proof_lines": [1600, 1698],
+      "depends_on": ["modular:def:modorder", "spatial:prop:spectral"],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:lem:flux",
+      "section": "7",
+      "kind": "lemma",
+      "title": "Boundary flux lower bound",
+      "lines": [1741, 1758],
+      "proof_lines": [1910, 1998],
+      "depends_on": ["modular:thm:diagonals", "spatial:thm:cat0-midpoint"],
+      "predecessor_refs": ["OGeometry Lemma 3.2, Propositions 3.3 and 5.2", "AKP Theorem 5.4"],
+      "gate_coverage": ["G0"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:lem:transfer-probes",
+      "section": "8",
+      "kind": "lemma",
+      "title": "Testing an upper bound by wires (auxiliary probes)",
+      "lines": [2074, 2084],
+      "proof_lines": [2085, 2102],
+      "depends_on": ["spatial:prop:plane"],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:thm:modular-hyper",
+      "section": "8",
+      "kind": "theorem",
+      "title": "Modular approximation of shared labels (two-error bound)",
+      "lines": [2030, 2064],
+      "proof_lines": [2112, 2371],
+      "depends_on": ["modular:lem:flux", "modular:lem:transfer-probes"],
+      "predecessor_refs": ["Forney normal graph realization"],
+      "gate_coverage": ["G0", "G5", "G6"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:cor:coordinate-barrier",
+      "section": "8",
+      "kind": "corollary",
+      "title": "Opposite coordinate terminals (chi=0 barrier)",
+      "lines": [2500, 2512],
+      "proof_lines": [2513, 2523],
+      "depends_on": ["modular:thm:modular-hyper"],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0", "G5", "G6"],
+      "audit_status": "INDEPENDENTLY_AUDITABLE_CONDITIONAL_ALGEBRA"
+    },
+    {
+      "id": "modular:thm:accelerate",
+      "section": "9",
+      "kind": "theorem",
+      "title": "Acceleration under cube exclusion",
+      "lines": [2675, 2704],
+      "proof_lines": [5044, 5100],
+      "depends_on": ["modular:lem:descent", "modular:lem:speed"],
+      "predecessor_refs": ["OGeometry Sections 8-16", "Benes Section IV Theorem 1"],
+      "gate_coverage": ["G0", "G1", "G2", "G3", "G5"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:sec:ram-verifier",
+      "section": "9",
+      "kind": "construction",
+      "title": "Signed bounded RAM verification via Batcher bitonic sort and canonical padding",
+      "lines": [2727, 2764],
+      "proof_lines": [2727, 2764],
+      "depends_on": [],
+      "predecessor_refs": ["GS Theorem 2", "Batcher pp. 309-310", "OGeometry Sections 10.4 and 16.2"],
+      "gate_coverage": ["G1", "G2", "G3", "G6"],
+      "audit_status": "INDEPENDENTLY_VERIFIABLE_FINITE_MODEL"
+    },
+    {
+      "id": "modular:lem:digits",
+      "section": "9",
+      "kind": "lemma",
+      "title": "Substitution at a prescribed exponent",
+      "lines": [2776, 2804],
+      "proof_lines": [2805, 2856],
+      "depends_on": ["modular:lem:templates", "modular:cor:batch-templates"],
+      "predecessor_refs": [],
+      "gate_coverage": ["G0", "G5", "G6"],
+      "audit_status": "INDEPENDENTLY_AUDITABLE_ALGEBRAIC"
+    },
+    {
+      "id": "modular:lem:compressor",
+      "section": "10",
+      "kind": "lemma",
+      "title": "Compression to prescribed precision",
+      "lines": [2935, 2989],
+      "proof_lines": [2991, 3814],
+      "depends_on": ["modular:prop:geometry", "modular:lem:templates", "modular:lem:digits"],
+      "predecessor_refs": ["OGeometry Proposition 11.2, Lemma 11.3, Theorem 12.1, Lemma 12.2, Lemma 13.2, Lemma 13.3, Section 13.4"],
+      "gate_coverage": ["G0", "G4", "G5"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:lem:compaction",
+      "section": "10",
+      "kind": "lemma",
+      "title": "Linear-time sparse compaction",
+      "lines": [3825, 3833],
+      "proof_lines": null,
+      "depends_on": [],
+      "predecessor_refs": ["OGeometry Lemma 10.2 (compaction.tex)"],
+      "gate_coverage": ["G0"],
+      "audit_status": "CITED_FROM_PREDECESSOR"
+    },
+    {
+      "id": "modular:lem:sort-lifting",
+      "section": "10",
+      "kind": "lemma",
+      "title": "Lifting a short sorter (Leighton columnsort)",
+      "lines": [3843, 3855],
+      "proof_lines": null,
+      "depends_on": [],
+      "predecessor_refs": ["LeightonColumnsort Section 2", "OGeometry Lemma 14.2 (exact.tex)"],
+      "gate_coverage": ["G0", "G3"],
+      "audit_status": "CITED_FROM_PREDECESSOR"
+    },
+    {
+      "id": "modular:lem:speed",
+      "section": "11",
+      "kind": "lemma",
+      "title": "One compression step (exact tagged permutation calls)",
+      "lines": [3910, 3925],
+      "proof_lines": [3927, 4082],
+      "depends_on": ["modular:lem:compressor", "modular:lem:sort-lifting"],
+      "predecessor_refs": ["OGeometry Definition 8.1, Proposition 14.1"],
+      "gate_coverage": ["G0", "G2", "G3"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:thm:activation",
+      "section": "12",
+      "kind": "theorem",
+      "title": "Distance changes forced by probes (Bregman divergence)",
+      "lines": [4253, 4277],
+      "proof_lines": [4278, 4361],
+      "depends_on": ["modular:prop:geometry"],
+      "predecessor_refs": ["OGeometry Sections 9.1-9.5, Proposition 9.3, Lemmas 9.4-9.5"],
+      "gate_coverage": ["G0"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:lem:routing",
+      "section": "13",
+      "kind": "lemma",
+      "title": "One layer of tagged routing",
+      "lines": [4390, 4418],
+      "proof_lines": [4434, 4776],
+      "depends_on": ["modular:thm:activation", "modular:lem:templates", "modular:lem:digits", "modular:lem:compaction", "modular:lem:sort-lifting"],
+      "predecessor_refs": ["OGeometry Proposition 9.3, Proposition 10.4, Lemma 10.5", "MatrixExponent Section 18.2"],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:lem:descent",
+      "section": "14",
+      "kind": "lemma",
+      "title": "Descent to a smaller trivalent stage",
+      "lines": [4794, 4815],
+      "proof_lines": [4817, 5042],
+      "depends_on": ["modular:lem:speed", "modular:lem:routing", "modular:lem:compaction"],
+      "predecessor_refs": ["OGeometry Lemmas 15.2-15.3, Section 16.1", "Batcher"],
+      "gate_coverage": ["G0", "G5"],
+      "audit_status": "CONDITIONAL_ON_EXTERNAL_GEOMETRY"
+    },
+    {
+      "id": "modular:sec:controller",
+      "section": "15",
+      "kind": "construction_and_contradiction",
+      "title": "Deterministic controller, read-only self-application, Z(u)=I+F(u), and coordinate barrier contradiction",
+      "lines": [5102, 5533],
+      "proof_lines": [5102, 5533],
+      "depends_on": ["modular:thm:accelerate", "modular:lem:compressor", "modular:lem:compaction", "modular:cor:coordinate-barrier"],
+      "predecessor_refs": ["Kleene p. 153", "Valiant", "OGeometry Section 16.3 (diagonal.tex)"],
+      "gate_coverage": ["G0", "G4", "G5", "G6"],
+      "audit_status": "CONDITIONAL_ALGEBRA_AND_SELF_APPLICATION_VERIFIABLE"
+    }
+  ]
+}
