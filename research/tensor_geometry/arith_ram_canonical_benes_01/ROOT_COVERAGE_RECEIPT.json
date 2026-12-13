@@ -1,0 +1,958 @@
+{
+  "status": "COVERAGE_AUDIT_PASS",
+  "perfect_matchings_exhausted": 146599,
+  "matching_cases": [
+    {
+      "h": 1,
+      "total": 1,
+      "max_minimum_histogram": [
+        1
+      ]
+    },
+    {
+      "h": 2,
+      "total": 3,
+      "max_minimum_histogram": [
+        2,
+        1
+      ]
+    },
+    {
+      "h": 3,
+      "total": 15,
+      "max_minimum_histogram": [
+        8,
+        4,
+        3
+      ]
+    },
+    {
+      "h": 4,
+      "total": 105,
+      "max_minimum_histogram": [
+        48,
+        24,
+        18,
+        15
+      ]
+    },
+    {
+      "h": 5,
+      "total": 945,
+      "max_minimum_histogram": [
+        384,
+        192,
+        144,
+        120,
+        105
+      ]
+    },
+    {
+      "h": 6,
+      "total": 10395,
+      "max_minimum_histogram": [
+        3840,
+        1920,
+        1440,
+        1200,
+        1050,
+        945
+      ]
+    },
+    {
+      "h": 7,
+      "total": 135135,
+      "max_minimum_histogram": [
+        46080,
+        23040,
+        17280,
+        14400,
+        12600,
+        11340,
+        10395
+      ]
+    }
+  ],
+  "uniform_top_level_probabilities": [
+    {
+      "n": 16,
+      "h": 8,
+      "top_coverage_B1": 0.3182595182595182,
+      "top_coverage_B2": 0.4773892773892773,
+      "top_coverage_B16": 1
+    },
+    {
+      "n": 64,
+      "h": 32,
+      "top_coverage_B1": 0.15727740877813795,
+      "top_coverage_B2": 0.23591611316720684,
+      "top_coverage_B16": 0.704350815762226
+    },
+    {
+      "n": 256,
+      "h": 128,
+      "top_coverage_B1": 0.07840866697552733,
+      "top_coverage_B2": 0.11761300046329104,
+      "top_coverage_B16": 0.3511452088134745
+    },
+    {
+      "n": 1024,
+      "h": 512,
+      "top_coverage_B1": 0.03917562998494906,
+      "top_coverage_B2": 0.05876344497742353,
+      "top_coverage_B16": 0.17544405870026997
+    },
+    {
+      "n": 4096,
+      "h": 2048,
+      "top_coverage_B1": 0.019584228685522887,
+      "top_coverage_B2": 0.029376343028284214,
+      "top_coverage_B16": 0.0877059684406462
+    },
+    {
+      "n": 16384,
+      "h": 8192,
+      "top_coverage_B1": 0.009791666105604946,
+      "top_coverage_B2": 0.014687499158407466,
+      "top_coverage_B16": 0.04385097683598649
+    },
+    {
+      "n": 65536,
+      "h": 32768,
+      "top_coverage_B1": 0.004895777024760226,
+      "top_coverage_B2": 0.0073436655371403635,
+      "top_coverage_B16": 0.021925237502126493
+    }
+  ],
+  "g7_address_key_profiles": [
+    {
+      "n": 16,
+      "minimum_uniform_root_bits_for_this_permutation": 3,
+      "full_root_bits": 3,
+      "top_max_root": 7,
+      "cap1_covered": false,
+      "conditional_composite": 61114,
+      "levels": [
+        {
+          "node_size": 16,
+          "nodes": 1,
+          "cycles": 5,
+          "max_root": 7,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 8,
+          "nodes": 2,
+          "cycles": 5,
+          "max_root": 2,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 4,
+          "nodes": 4,
+          "cycles": 5,
+          "max_root": 1,
+          "zero_root_nodes": 3,
+          "roots_above": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "n": 64,
+      "minimum_uniform_root_bits_for_this_permutation": 4,
+      "full_root_bits": 5,
+      "top_max_root": 15,
+      "cap1_covered": false,
+      "conditional_composite": 369594,
+      "levels": [
+        {
+          "node_size": 64,
+          "nodes": 1,
+          "cycles": 3,
+          "max_root": 15,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            2,
+            2,
+            2,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 32,
+          "nodes": 2,
+          "cycles": 8,
+          "max_root": 9,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            6,
+            5,
+            4,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 16,
+          "nodes": 4,
+          "cycles": 9,
+          "max_root": 6,
+          "zero_root_nodes": 1,
+          "roots_above": [
+            5,
+            4,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 8,
+          "nodes": 8,
+          "cycles": 15,
+          "max_root": 2,
+          "zero_root_nodes": 3,
+          "roots_above": [
+            7,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 4,
+          "nodes": 16,
+          "cycles": 22,
+          "max_root": 1,
+          "zero_root_nodes": 10,
+          "roots_above": [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "n": 256,
+      "minimum_uniform_root_bits_for_this_permutation": 5,
+      "full_root_bits": 7,
+      "top_max_root": 18,
+      "cap1_covered": false,
+      "conditional_composite": 2083258,
+      "levels": [
+        {
+          "node_size": 256,
+          "nodes": 1,
+          "cycles": 6,
+          "max_root": 18,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            5,
+            4,
+            3,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 128,
+          "nodes": 2,
+          "cycles": 4,
+          "max_root": 17,
+          "zero_root_nodes": 1,
+          "roots_above": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 64,
+          "nodes": 4,
+          "cycles": 9,
+          "max_root": 7,
+          "zero_root_nodes": 1,
+          "roots_above": [
+            5,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 32,
+          "nodes": 8,
+          "cycles": 16,
+          "max_root": 9,
+          "zero_root_nodes": 1,
+          "roots_above": [
+            8,
+            5,
+            3,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 16,
+          "nodes": 16,
+          "cycles": 21,
+          "max_root": 5,
+          "zero_root_nodes": 11,
+          "roots_above": [
+            5,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 8,
+          "nodes": 32,
+          "cycles": 57,
+          "max_root": 3,
+          "zero_root_nodes": 13,
+          "roots_above": [
+            25,
+            21,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 4,
+          "nodes": 64,
+          "cycles": 86,
+          "max_root": 1,
+          "zero_root_nodes": 42,
+          "roots_above": [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "n": 1024,
+      "minimum_uniform_root_bits_for_this_permutation": 8,
+      "full_root_bits": 9,
+      "top_max_root": 18,
+      "cap1_covered": false,
+      "conditional_composite": 11660602,
+      "levels": [
+        {
+          "node_size": 1024,
+          "nodes": 1,
+          "cycles": 6,
+          "max_root": 18,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            5,
+            5,
+            4,
+            4,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 512,
+          "nodes": 2,
+          "cycles": 37,
+          "max_root": 223,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            35,
+            35,
+            35,
+            33,
+            30,
+            28,
+            23
+          ]
+        },
+        {
+          "node_size": 256,
+          "nodes": 4,
+          "cycles": 17,
+          "max_root": 98,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            13,
+            11,
+            10,
+            8,
+            5,
+            3,
+            3
+          ]
+        },
+        {
+          "node_size": 128,
+          "nodes": 8,
+          "cycles": 23,
+          "max_root": 35,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            15,
+            13,
+            11,
+            7,
+            4,
+            1,
+            0
+          ]
+        },
+        {
+          "node_size": 64,
+          "nodes": 16,
+          "cycles": 37,
+          "max_root": 18,
+          "zero_root_nodes": 2,
+          "roots_above": [
+            21,
+            12,
+            7,
+            5,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 32,
+          "nodes": 32,
+          "cycles": 82,
+          "max_root": 15,
+          "zero_root_nodes": 6,
+          "roots_above": [
+            50,
+            40,
+            29,
+            13,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 16,
+          "nodes": 64,
+          "cycles": 127,
+          "max_root": 7,
+          "zero_root_nodes": 22,
+          "roots_above": [
+            63,
+            42,
+            22,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 8,
+          "nodes": 128,
+          "cycles": 209,
+          "max_root": 3,
+          "zero_root_nodes": 66,
+          "roots_above": [
+            81,
+            39,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 4,
+          "nodes": 256,
+          "cycles": 344,
+          "max_root": 1,
+          "zero_root_nodes": 168,
+          "roots_above": [
+            88,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4096,
+      "minimum_uniform_root_bits_for_this_permutation": 9,
+      "full_root_bits": 11,
+      "top_max_root": 4,
+      "cap1_covered": false,
+      "conditional_composite": 61712938,
+      "levels": [
+        {
+          "node_size": 4096,
+          "nodes": 1,
+          "cycles": 2,
+          "max_root": 4,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 2048,
+          "nodes": 2,
+          "cycles": 6,
+          "max_root": 64,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            4,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "node_size": 1024,
+          "nodes": 4,
+          "cycles": 52,
+          "max_root": 490,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            48,
+            46,
+            44,
+            42,
+            42,
+            40,
+            37
+          ]
+        },
+        {
+          "node_size": 512,
+          "nodes": 8,
+          "cycles": 41,
+          "max_root": 204,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            33,
+            30,
+            26,
+            22,
+            17,
+            16,
+            13
+          ]
+        },
+        {
+          "node_size": 256,
+          "nodes": 16,
+          "cycles": 47,
+          "max_root": 106,
+          "zero_root_nodes": 2,
+          "roots_above": [
+            31,
+            24,
+            19,
+            16,
+            15,
+            12,
+            4
+          ]
+        },
+        {
+          "node_size": 128,
+          "nodes": 32,
+          "cycles": 87,
+          "max_root": 46,
+          "zero_root_nodes": 4,
+          "roots_above": [
+            55,
+            46,
+            38,
+            23,
+            11,
+            4,
+            0
+          ]
+        },
+        {
+          "node_size": 64,
+          "nodes": 64,
+          "cycles": 146,
+          "max_root": 28,
+          "zero_root_nodes": 18,
+          "roots_above": [
+            82,
+            61,
+            46,
+            30,
+            14,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 32,
+          "nodes": 128,
+          "cycles": 308,
+          "max_root": 15,
+          "zero_root_nodes": 22,
+          "roots_above": [
+            180,
+            132,
+            82,
+            35,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 16,
+          "nodes": 256,
+          "cycles": 521,
+          "max_root": 7,
+          "zero_root_nodes": 81,
+          "roots_above": [
+            265,
+            189,
+            93,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 8,
+          "nodes": 512,
+          "cycles": 861,
+          "max_root": 3,
+          "zero_root_nodes": 230,
+          "roots_above": [
+            349,
+            185,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 4,
+          "nodes": 1024,
+          "cycles": 1356,
+          "max_root": 1,
+          "zero_root_nodes": 692,
+          "roots_above": [
+            332,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "n": 16384,
+      "minimum_uniform_root_bits_for_this_permutation": 12,
+      "full_root_bits": 13,
+      "top_max_root": 1,
+      "cap1_covered": false,
+      "conditional_composite": 328490778,
+      "levels": [
+        {
+          "node_size": 16384,
+          "nodes": 1,
+          "cycles": 2,
+          "max_root": 1,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 8192,
+          "nodes": 2,
+          "cycles": 423,
+          "max_root": 4062,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            421,
+            419,
+            418,
+            416,
+            416,
+            416,
+            412
+          ]
+        },
+        {
+          "node_size": 4096,
+          "nodes": 4,
+          "cycles": 112,
+          "max_root": 2021,
+          "zero_root_nodes": 0,
+          "roots_above": [
+            108,
+            105,
+            103,
+            102,
+            101,
+            100,
+            99
+          ]
+        },
+        {
+          "node_size": 2048,
+          "nodes": 8,
+          "cycles": 116,
+          "max_root": 969,
+          "zero_root_nodes": 2,
+          "roots_above": [
+            108,
+            103,
+            102,
+            101,
+            99,
+            98,
+            93
+          ]
+        },
+        {
+          "node_size": 1024,
+          "nodes": 16,
+          "cycles": 135,
+          "max_root": 497,
+          "zero_root_nodes": 4,
+          "roots_above": [
+            119,
+            114,
+            108,
+            104,
+            98,
+            93,
+            86
+          ]
+        },
+        {
+          "node_size": 512,
+          "nodes": 32,
+          "cycles": 148,
+          "max_root": 232,
+          "zero_root_nodes": 4,
+          "roots_above": [
+            116,
+            102,
+            89,
+            79,
+            72,
+            64,
+            51
+          ]
+        },
+        {
+          "node_size": 256,
+          "nodes": 64,
+          "cycles": 229,
+          "max_root": 119,
+          "zero_root_nodes": 6,
+          "roots_above": [
+            165,
+            148,
+            134,
+            109,
+            95,
+            69,
+            32
+          ]
+        },
+        {
+          "node_size": 128,
+          "nodes": 128,
+          "cycles": 332,
+          "max_root": 55,
+          "zero_root_nodes": 23,
+          "roots_above": [
+            204,
+            163,
+            123,
+            95,
+            42,
+            21,
+            0
+          ]
+        },
+        {
+          "node_size": 64,
+          "nodes": 256,
+          "cycles": 607,
+          "max_root": 31,
+          "zero_root_nodes": 58,
+          "roots_above": [
+            351,
+            262,
+            191,
+            128,
+            53,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 32,
+          "nodes": 512,
+          "cycles": 1196,
+          "max_root": 15,
+          "zero_root_nodes": 118,
+          "roots_above": [
+            684,
+            503,
+            325,
+            148,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 16,
+          "nodes": 1024,
+          "cycles": 2081,
+          "max_root": 7,
+          "zero_root_nodes": 323,
+          "roots_above": [
+            1057,
+            713,
+            362,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 8,
+          "nodes": 2048,
+          "cycles": 3373,
+          "max_root": 3,
+          "zero_root_nodes": 983,
+          "roots_above": [
+            1325,
+            668,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node_size": 4,
+          "nodes": 4096,
+          "cycles": 5494,
+          "max_root": 1,
+          "zero_root_nodes": 2698,
+          "roots_above": [
+            1398,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Matching theorem checked exhaustively h<=7. G7 address-only reconstruction from source, not independent full RAM replay. Root budget selected from observed permutation is diagnostic and cannot be used to assume coverage of other witnesses."
+}
