@@ -426,13 +426,15 @@ tail-sum identity for the nonnegative integer crossing count gives
     E_{psi_0} B >= (K+1)(1-eta)-2.
 
 Indeed, sum the first K+1 tails; the sum of the delta terms is
-delta(2^{K+1}-2/3)<=2. The term eta(K+1) is bounded by an
-absolute constant, since sqrt(delta) log(1/delta) is bounded.
+delta(2^{K+1}-2/3)<=2. In fact eta(K+1)<=4: with d=floor(log2(1/delta)), this follows
+from K+1<=d+1, eta<=1 and (d+1)^2<=2^{d+1} for d>=3.
 Combining with the hard-budget hash upper bound, we obtain
 
     Qbar_delta(E) = min(log2 N, log2(1/delta)) + O(1),
 
 with uniform additive constants for N>=4 and 0<delta<1/2.
+Explicitly, writing W=min(log2 N,log2(1/delta)), the lower and
+upper estimates give W-7 <= Qbar_delta(E) <= W+3.
 The lower bound actually holds on every fixed pure input; the
 worst-input mean conclusion follows immediately. This strengthens
 the single-subset LP. It needs no premise that the adaptive
@@ -628,7 +630,8 @@ target. It includes all 1,024 selected sign matrices (all 3x3 and
 normalized 4x4), 87,072 branch coefficient checks, 512 binary bilinear
 matrices and 32,768 Gram entries, 64 Hadamard phase pairs, 98,304
 four-point permutation/phase cases, all binary hash matrices for
-n=2,3,4 and k=1,2,3, 858 mean-envelope cases, three index-product
+n=2,3,4 and k=1,2,3, 858 mean-envelope cases, 9,900 transcript-tail arithmetic cases,
+three index-product
 fixtures, and all 141,312 masks at orders 11,13,17. It checks the
 binary gcd at order 29 and samples 437 masks there. It also verifies
 the exact prime-order ranks for all 66 inherited nonzero d, and
