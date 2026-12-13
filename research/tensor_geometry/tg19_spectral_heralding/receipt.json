@@ -1,0 +1,90 @@
+{
+  "direct_filter_first_flight3": "3",
+  "epsilon_squared": "1/16",
+  "link_cases": [
+    {
+      "alpha": "0",
+      "b": "0",
+      "consumed_link_flight3": "infinite",
+      "trials": "infinite",
+      "worst_p": "0"
+    },
+    {
+      "alpha": "17/256",
+      "b": "1/256",
+      "consumed_link_flight3": "12288/17",
+      "trials": "4096/17",
+      "worst_p": "17/4096"
+    },
+    {
+      "alpha": "17/64",
+      "b": "1/64",
+      "consumed_link_flight3": "3072/17",
+      "trials": "1024/17",
+      "worst_p": "17/1024"
+    },
+    {
+      "alpha": "1",
+      "b": "1/17",
+      "consumed_link_flight3": "48",
+      "trials": "16",
+      "worst_p": "1/16"
+    },
+    {
+      "alpha": "1",
+      "b": "1/2",
+      "consumed_link_flight3": "48",
+      "trials": "16",
+      "worst_p": "1/16"
+    }
+  ],
+  "parent": "003d70de267eef8955b6d997bc9a3f7475b57963",
+  "qpu_seconds": 0,
+  "scope": "exact rational CPU; synthetic flight costs",
+  "triangle": {
+    "cut_ranks": [
+      2,
+      2,
+      2
+    ],
+    "edges": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ]
+    ],
+    "euclidean_price": 6,
+    "min_connected_cost": 7,
+    "prefix_cases": [
+      {
+        "mean": "7/16",
+        "p": "1/16",
+        "per_delivery": "7",
+        "prefix": 0
+      },
+      {
+        "mean": "13/4",
+        "p": "1/16",
+        "per_delivery": "52",
+        "prefix": 1
+      },
+      {
+        "mean": "7",
+        "p": "1/16",
+        "per_delivery": "112",
+        "prefix": 2
+      }
+    ]
+  }
+}
