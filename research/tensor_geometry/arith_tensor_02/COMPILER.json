@@ -1,0 +1,423 @@
+{
+  "conditional_split": [
+    {
+      "cost": [
+        1927,
+        842,
+        0,
+        286,
+        120592912,
+        5481496
+      ],
+      "strategy": "conventional",
+      "twice_score": 421466316
+    },
+    {
+      "cost": [
+        1337,
+        586,
+        0,
+        204,
+        85966496,
+        3907568
+      ],
+      "strategy": "gate",
+      "twice_score": 300286760
+    },
+    {
+      "cost": [
+        1383,
+        632,
+        0,
+        158,
+        67054240,
+        3047920
+      ],
+      "strategy": "optimized",
+      "twice_score": 236069196
+    }
+  ],
+  "exact": {
+    "short": {
+      "cartesian_pairs": 2288382,
+      "flights": [
+        {
+          "arrival": 12,
+          "integrated_twice": 2,
+          "mean": "1/2",
+          "rails": 1,
+          "resident": 19,
+          "start": 10
+        },
+        {
+          "arrival": 13,
+          "integrated_twice": 3,
+          "mean": "1/2",
+          "rails": 1,
+          "resident": 20,
+          "start": 10
+        }
+      ],
+      "rows": [
+        {
+          "cost": [
+            3,
+            2,
+            21,
+            15,
+            4
+          ],
+          "flight": 2,
+          "frames": [
+            1,
+            0,
+            0
+          ],
+          "modules": [
+            [
+              [
+                "CX01"
+              ]
+            ],
+            [
+              [
+                "CX10"
+              ]
+            ]
+          ],
+          "post": [],
+          "pre": [
+            "H1"
+          ]
+        },
+        {
+          "cost": [
+            3,
+            2,
+            23,
+            16,
+            3
+          ],
+          "flight": 3,
+          "frames": [
+            1,
+            0,
+            0
+          ],
+          "modules": [
+            [
+              [
+                "CX01"
+              ]
+            ],
+            [
+              [
+                "CX10"
+              ]
+            ]
+          ],
+          "post": [],
+          "pre": [
+            "H1"
+          ]
+        }
+      ],
+      "winners": [
+        {
+          "index": 1,
+          "prices": [
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            0
+          ],
+          "twice_score": 120
+        },
+        {
+          "index": 1,
+          "prices": [
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            2
+          ],
+          "twice_score": 126
+        },
+        {
+          "index": 0,
+          "prices": [
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            6
+          ],
+          "twice_score": 136
+        }
+      ]
+    },
+    "tradeoff": {
+      "cartesian_pairs": 2225894,
+      "flights": [
+        {
+          "arrival": 20,
+          "integrated_twice": 2,
+          "mean": "1/2",
+          "rails": 1,
+          "resident": 35,
+          "start": 18
+        },
+        {
+          "arrival": 21,
+          "integrated_twice": 3,
+          "mean": "1/2",
+          "rails": 1,
+          "resident": 36,
+          "start": 18
+        },
+        {
+          "arrival": 15,
+          "integrated_twice": 2,
+          "mean": "1/2",
+          "rails": 1,
+          "resident": 25,
+          "start": 13
+        },
+        {
+          "arrival": 16,
+          "integrated_twice": 3,
+          "mean": "1/2",
+          "rails": 1,
+          "resident": 26,
+          "start": 13
+        }
+      ],
+      "rows": [
+        {
+          "cost": [
+            7,
+            4,
+            37,
+            23,
+            4
+          ],
+          "flight": 2,
+          "frames": [
+            8,
+            182,
+            0
+          ],
+          "modules": [
+            [
+              [
+                "CX01"
+              ],
+              [
+                "H0"
+              ],
+              [
+                "CX01"
+              ]
+            ],
+            [
+              [
+                "CX01"
+              ],
+              [
+                "D1"
+              ],
+              [
+                "CX01"
+              ]
+            ]
+          ],
+          "post": [],
+          "pre": [
+            "S0"
+          ]
+        },
+        {
+          "cost": [
+            7,
+            4,
+            39,
+            24,
+            3
+          ],
+          "flight": 3,
+          "frames": [
+            8,
+            182,
+            0
+          ],
+          "modules": [
+            [
+              [
+                "CX01"
+              ],
+              [
+                "H0"
+              ],
+              [
+                "CX01"
+              ]
+            ],
+            [
+              [
+                "CX01"
+              ],
+              [
+                "D1"
+              ],
+              [
+                "CX01"
+              ]
+            ]
+          ],
+          "post": [],
+          "pre": [
+            "S0"
+          ]
+        },
+        {
+          "cost": [
+            9,
+            2,
+            27,
+            18,
+            4
+          ],
+          "flight": 2,
+          "frames": [
+            4,
+            75,
+            8
+          ],
+          "modules": [
+            [
+              [
+                "D0"
+              ],
+              [
+                "CX01"
+              ],
+              [
+                "H0",
+                "S1"
+              ]
+            ],
+            [
+              [
+                "CX01"
+              ],
+              [
+                "D0",
+                "H1"
+              ]
+            ]
+          ],
+          "post": [
+            "D0"
+          ],
+          "pre": [
+            "H0"
+          ]
+        },
+        {
+          "cost": [
+            9,
+            2,
+            29,
+            19,
+            3
+          ],
+          "flight": 3,
+          "frames": [
+            4,
+            75,
+            8
+          ],
+          "modules": [
+            [
+              [
+                "D0"
+              ],
+              [
+                "CX01"
+              ],
+              [
+                "H0",
+                "S1"
+              ]
+            ],
+            [
+              [
+                "CX01"
+              ],
+              [
+                "D0",
+                "H1"
+              ]
+            ]
+          ],
+          "post": [
+            "D0"
+          ],
+          "pre": [
+            "H0"
+          ]
+        }
+      ],
+      "winners": [
+        {
+          "index": 3,
+          "prices": [
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            0
+          ],
+          "twice_score": 150
+        },
+        {
+          "index": 3,
+          "prices": [
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            2
+          ],
+          "twice_score": 156
+        },
+        {
+          "index": 2,
+          "prices": [
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            6
+          ],
+          "twice_score": 166
+        }
+      ]
+    }
+  },
+  "pin": "856b4ac025d2f9e7bf0f3c12f62e448435dad495"
+}
