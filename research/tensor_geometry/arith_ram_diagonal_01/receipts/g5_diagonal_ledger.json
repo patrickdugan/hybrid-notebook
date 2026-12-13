@@ -1,0 +1,200 @@
+{
+  "conditional_diagonal_and_controls": {
+    "positive_conditional_diagonal_regime": [
+      {
+        "Q_over_E": 20,
+        "contradiction_triggered": true,
+        "h": 16,
+        "log2_B_over_E": 16.0,
+        "log2_E": 16,
+        "loose_log2_3_deficit_from_2E": 20780.760339,
+        "sharp_lower_deficit_from_2E": 52.483948,
+        "upper_gap_dstar_E_over_2": 327.68
+      },
+      {
+        "Q_over_E": 20,
+        "contradiction_triggered": true,
+        "h": 20,
+        "log2_B_over_E": 17.2877,
+        "log2_E": 20,
+        "loose_log2_3_deficit_from_2E": 50725.139873,
+        "sharp_lower_deficit_from_2E": 57.634278,
+        "upper_gap_dstar_E_over_2": 5242.88
+      },
+      {
+        "Q_over_E": 20,
+        "contradiction_triggered": true,
+        "h": 24,
+        "log2_B_over_E": 18.3399,
+        "log2_E": 24,
+        "loose_log2_3_deficit_from_2E": 105176.843578,
+        "sharp_lower_deficit_from_2E": 61.842642,
+        "upper_gap_dstar_E_over_2": 83886.08
+      },
+      {
+        "Q_over_E": 20,
+        "contradiction_triggered": true,
+        "h": 32,
+        "log2_B_over_E": 20.0,
+        "log2_E": 32,
+        "loose_log2_3_deficit_from_2E": 332397.067682,
+        "sharp_lower_deficit_from_2E": 68.483123,
+        "upper_gap_dstar_E_over_2": 21474836.48
+      },
+      {
+        "Q_over_E": 20,
+        "contradiction_triggered": true,
+        "h": 64,
+        "log2_B_over_E": 24.0,
+        "log2_E": 64,
+        "loose_log2_3_deficit_from_2E": 5318257.985157,
+        "sharp_lower_deficit_from_2E": 84.483071,
+        "upper_gap_dstar_E_over_2": 9.223372036854776e+16
+      }
+    ],
+    "premise_breaking_negative_controls": {
+      "break_P2_P4_u_dependent_accelerator": {
+        "contradiction_triggered": false,
+        "mechanism": "If accelerator hardware/error bound depends on u after fixing u, adversary returns Z_hat(u_self)=Z(u_self) with C=0 only by violating size/uniformity on u_self, or sets P_k(C_{u_self})=2E.",
+        "premise_broken": "P2/P4: universal factor, advice Y, and uniform acceleration constants fixed BEFORE choosing u"
+      },
+      "break_P2_nonuniform_vanishing_gap": {
+        "E": 1048576,
+        "contradiction_triggered": false,
+        "d_star_nonuniform": 9.5367431640625e-07,
+        "premise_broken": "P2: uniform constant gap d_* > 0 independent of h",
+        "sharp_lower_deficit": 57.634278,
+        "upper_gap": 0.5
+      },
+      "break_P3_excessive_absolute_error_L": {
+        "E": 1000,
+        "contradiction_triggered": false,
+        "log2_linf": 0.0,
+        "premise_broken": "P3: small absolute error ||L||_inf <= 2^{-4E} (Z=0, G=0, L=I trivially gives alpha >= 1)",
+        "theta_positive": false
+      },
+      "break_P3_insufficient_congruence_Q": {
+        "B": 16000,
+        "E": 1000,
+        "Q": 1,
+        "contradiction_triggered": false,
+        "premise_broken": "P3: congruence precision Q >= 4E (theta = 1 - alpha - beta <= 0)",
+        "theta_positive": false
+      },
+      "break_P4_witness_multiplicity_2x": {
+        "contradiction_triggered": false,
+        "isolated_tensor_rank": 0,
+        "isolates_identity": false,
+        "premise_broken": "P4: exact witness multiplicity 1 required for Z(u) - F(u) = I",
+        "relation": "Z(u) = I + 2*F(u) with F(u) = Z_hat(u) = -I",
+        "target_I_rank": 4
+      },
+      "break_P5_exponential_denominator": {
+        "E": 1000,
+        "contradiction_triggered": false,
+        "log2_B": 200,
+        "premise_broken": "P5: sub-exponential denominator height B <= E h^{O(1)}",
+        "sharp_lower_deficit": 742.8492,
+        "upper_gap": 5.0
+      }
+    },
+    "premises_explicitly_separated": [
+      "P1: k-flat two-error coordinate barrier (Cor 8.4, conditional on external geometry)",
+      "P2: Uniform acceleration Z(u)-Z_hat(u)=C+G1+L1 with P_k(C)<=2E-d_*E/2 (Thm 9.1, conditional)",
+      "P3: Compression window F(u)-Z_hat(u) in 2^{20E}Z+[-2^{-19E},2^{-19E}] (Sec 15, conditional)",
+      "P4: Exact self-application Z(u)=I+F(u) with multiplicity 1 and u-independent Y (Sec 15)",
+      "P5: Sub-exponential dyadic denominator height B <= E h^{O(1)} (Sec 14-15)"
+    ],
+    "sharp_entropy_vs_loose_log2_3_comparison": {
+      "B": 11728124029610,
+      "E": 16777216,
+      "Q": 67108864,
+      "h": 24,
+      "improvement_factor": 14688.6,
+      "loose_log2_3_loss": 1107975.432614,
+      "sharp_entropy_loss": 75.430947
+    }
+  },
+  "gate": "G5",
+  "robust_cut_rank_and_denom_sharpness": {
+    "exponential_denominator_counterexample_A_ij_L_pow_i_minus_j": [
+      {
+        "J": 4,
+        "clearing_exponent_B": 12,
+        "congruence_Q": 4,
+        "denom_price_exceeds_m": true,
+        "exact_rational_rank_A": 1,
+        "expected_B_formula": 12,
+        "m": 2,
+        "max_abs_L": "1/16",
+        "q0": 4,
+        "sec6_log2_2_plus_B": 3.807355,
+        "thm2_rank_lower_bound": 0.978055
+      },
+      {
+        "J": 8,
+        "clearing_exponent_B": 63,
+        "congruence_Q": 9,
+        "denom_price_exceeds_m": true,
+        "exact_rational_rank_A": 1,
+        "expected_B_formula": 63,
+        "m": 3,
+        "max_abs_L": "1/512",
+        "q0": 9,
+        "sec6_log2_2_plus_B": 6.022368,
+        "thm2_rank_lower_bound": 0.999704
+      },
+      {
+        "J": 16,
+        "clearing_exponent_B": 240,
+        "congruence_Q": 16,
+        "denom_price_exceeds_m": true,
+        "exact_rational_rank_A": 1,
+        "expected_B_formula": 240,
+        "m": 4,
+        "max_abs_L": "1/65536",
+        "q0": 16,
+        "sec6_log2_2_plus_B": 7.918863,
+        "thm2_rank_lower_bound": 0.999999
+      }
+    ],
+    "positive_rank_barrier_check": {
+      "b": 0,
+      "bound_holds": true,
+      "eps_sq": "1/8",
+      "exact_rank_Z": 7,
+      "q": 40,
+      "r": 8,
+      "thm2_lower_bound": 6.919056
+    }
+  },
+  "scope_disclaimer": "Verifies exact rational algebra, two-error truncation ordering, denominator sharpness, and conditional diagonal deduction/falsification. Does NOT prove the external CAT(0)/ultralimit geometric theorems (modular:thm:flat, modular:thm:accelerate, modular:cor:coordinate-barrier).",
+  "status": "PASS",
+  "truncation_order_lem_digits": {
+    "manuscript_low_then_high": {
+      "exact_identity_holds": true,
+      "high_error_2adic_valuation": 75,
+      "high_error_is_integer": true,
+      "high_error_meets_z": true,
+      "low_error_abs_le_2_neg_z": true,
+      "low_error_log2_upper": -29.4151
+    },
+    "negative_control_insufficient_c_H": {
+      "c_H_broken": 20,
+      "denominator_loss_3_cL": 48,
+      "high_error_denominator": 33554432,
+      "high_error_fails_integrality": true
+    },
+    "negative_control_naive_ungrouped_order": {
+      "destroys_absolute_bound": true,
+      "mixed_term_log2_abs": 211.58
+    },
+    "parameters": {
+      "G_magnitude_log2": 120,
+      "c_H": 84,
+      "c_L": 16,
+      "factors": 4,
+      "target_z": 20
+    }
+  }
+}

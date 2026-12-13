@@ -1,0 +1,322 @@
+{
+  "benes_multiplicity_counterexample": {
+    "breaks_unique_witness_multiplicity": true,
+    "distinct_settings_realizing_identity": 4,
+    "example_settings": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    "n": 4,
+    "permutation": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "total_switch_settings_tested": 64
+  },
+  "external_repo_branch_decision": {
+    "reason": "Audited local stark-bridge-feasibility (GOATNetwork/bitcoin-stark-verifier): it verifies standalone WHIR multilinear polynomial openings with no RAM AIR. Moreover, in algebraic STARK/WHIR compilation, O(n) Fiat-Shamir grand-product / LogUp memory checking strictly dominates O(n log^2 n) bitonic sorting and O(n log n) Benes Boolean networks. Preserving this negative result avoids unjustified complexity claims.",
+    "stark_bridge_feasibility_branch_justified": false
+  },
+  "gate": "G7",
+  "matched_interface_comparison": [
+    {
+      "all_four_honest_accept": true,
+      "all_four_tamper_reject": true,
+      "benes_sec14": {
+        "deterministic_zero_soundness_error": true,
+        "gate_ratio_vs_bitonic": 1.472,
+        "gates_per_access": 4764.9,
+        "linear_key_cmps": 15,
+        "switches": 56,
+        "trivalent_gates": 76238,
+        "unique_witness_multiplicity": false,
+        "witness_comm_bytes": 179
+      },
+      "bitonic_sec9": {
+        "comparators": 80,
+        "deterministic_zero_soundness_error": true,
+        "gates_per_access": 7015.0,
+        "trivalent_gates": 112240,
+        "unique_witness_multiplicity": true,
+        "witness_comm_bytes": 172
+      },
+      "grand_product_stark_incumbent": {
+        "field_mults": 160,
+        "field_prime": "2^127 - 1",
+        "requires_randomness_fiat_shamir": true,
+        "soundness_error_bound": "<= 16 / 2^127",
+        "witness_comm_bytes": 376
+      },
+      "mem_size": 65536,
+      "merkle_sha256_bitvm_incumbent": {
+        "comm_ratio_vs_benes": 46.73,
+        "conservative_boolean_gates": 6907338,
+        "gate_ratio_vs_benes": 90.6,
+        "gate_ratio_vs_bitonic": 61.54,
+        "gates_per_access": 431708.6,
+        "sha256_hashes_verified": 306,
+        "single_step_bisection_hashes": 34,
+        "tree_depth": 16,
+        "witness_comm_bytes": 8364
+      },
+      "n_accesses": 16,
+      "record_bits": 86,
+      "word_bits": 32
+    },
+    {
+      "all_four_honest_accept": true,
+      "all_four_tamper_reject": true,
+      "benes_sec14": {
+        "deterministic_zero_soundness_error": true,
+        "gate_ratio_vs_bitonic": 2.007,
+        "gates_per_access": 6982.4,
+        "linear_key_cmps": 63,
+        "switches": 352,
+        "trivalent_gates": 446874,
+        "unique_witness_multiplicity": false,
+        "witness_comm_bytes": 748
+      },
+      "bitonic_sec9": {
+        "comparators": 672,
+        "deterministic_zero_soundness_error": true,
+        "gates_per_access": 14015.0,
+        "trivalent_gates": 896960,
+        "unique_witness_multiplicity": true,
+        "witness_comm_bytes": 704
+      },
+      "grand_product_stark_incumbent": {
+        "field_mults": 640,
+        "field_prime": "2^127 - 1",
+        "requires_randomness_fiat_shamir": true,
+        "soundness_error_bound": "<= 64 / 2^127",
+        "witness_comm_bytes": 1440
+      },
+      "mem_size": 65536,
+      "merkle_sha256_bitvm_incumbent": {
+        "comm_ratio_vs_benes": 44.75,
+        "conservative_boolean_gates": 27629352,
+        "gate_ratio_vs_benes": 61.83,
+        "gate_ratio_vs_bitonic": 30.8,
+        "gates_per_access": 431708.6,
+        "sha256_hashes_verified": 1224,
+        "single_step_bisection_hashes": 34,
+        "tree_depth": 16,
+        "witness_comm_bytes": 33472
+      },
+      "n_accesses": 64,
+      "record_bits": 88,
+      "word_bits": 32
+    },
+    {
+      "all_four_honest_accept": true,
+      "all_four_tamper_reject": true,
+      "benes_sec14": {
+        "deterministic_zero_soundness_error": true,
+        "gate_ratio_vs_bitonic": 2.584,
+        "gates_per_access": 9291.9,
+        "linear_key_cmps": 255,
+        "switches": 1920,
+        "trivalent_gates": 2378734,
+        "unique_witness_multiplicity": false,
+        "witness_comm_bytes": 3120
+      },
+      "bitonic_sec9": {
+        "comparators": 4608,
+        "deterministic_zero_soundness_error": true,
+        "gates_per_access": 24007.0,
+        "trivalent_gates": 6145792,
+        "unique_witness_multiplicity": true,
+        "witness_comm_bytes": 2880
+      },
+      "grand_product_stark_incumbent": {
+        "field_mults": 2560,
+        "field_prime": "2^127 - 1",
+        "requires_randomness_fiat_shamir": true,
+        "soundness_error_bound": "<= 256 / 2^127",
+        "witness_comm_bytes": 5792
+      },
+      "mem_size": 65536,
+      "merkle_sha256_bitvm_incumbent": {
+        "comm_ratio_vs_benes": 42.93,
+        "conservative_boolean_gates": 110901149,
+        "gate_ratio_vs_benes": 46.62,
+        "gate_ratio_vs_bitonic": 18.05,
+        "gates_per_access": 433207.6,
+        "sha256_hashes_verified": 4913,
+        "single_step_bisection_hashes": 34,
+        "tree_depth": 16,
+        "witness_comm_bytes": 133952
+      },
+      "n_accesses": 256,
+      "record_bits": 90,
+      "word_bits": 32
+    },
+    {
+      "all_four_honest_accept": true,
+      "all_four_tamper_reject": true,
+      "benes_sec14": {
+        "deterministic_zero_soundness_error": true,
+        "gate_ratio_vs_bitonic": 3.183,
+        "gates_per_access": 11696.3,
+        "linear_key_cmps": 1023,
+        "switches": 9728,
+        "trivalent_gates": 11977058,
+        "unique_witness_multiplicity": false,
+        "witness_comm_bytes": 12992
+      },
+      "bitonic_sec9": {
+        "comparators": 28160,
+        "deterministic_zero_soundness_error": true,
+        "gates_per_access": 37231.0,
+        "trivalent_gates": 38124544,
+        "unique_witness_multiplicity": true,
+        "witness_comm_bytes": 11776
+      },
+      "grand_product_stark_incumbent": {
+        "field_mults": 10240,
+        "field_prime": "2^127 - 1",
+        "requires_randomness_fiat_shamir": true,
+        "soundness_error_bound": "<= 1024 / 2^127",
+        "witness_comm_bytes": 23584
+      },
+      "mem_size": 65536,
+      "merkle_sha256_bitvm_incumbent": {
+        "comm_ratio_vs_benes": 41.26,
+        "conservative_boolean_gates": 443220855,
+        "gate_ratio_vs_benes": 37.01,
+        "gate_ratio_vs_bitonic": 11.63,
+        "gates_per_access": 432832.9,
+        "sha256_hashes_verified": 19635,
+        "single_step_bisection_hashes": 34,
+        "tree_depth": 16,
+        "witness_comm_bytes": 536064
+      },
+      "n_accesses": 1024,
+      "record_bits": 92,
+      "word_bits": 32
+    },
+    {
+      "all_four_honest_accept": true,
+      "all_four_tamper_reject": true,
+      "benes_sec14": {
+        "deterministic_zero_soundness_error": true,
+        "gate_ratio_vs_bitonic": 3.799,
+        "gates_per_access": 14196.5,
+        "linear_key_cmps": 4095,
+        "switches": 47104,
+        "trivalent_gates": 58148694,
+        "unique_witness_multiplicity": false,
+        "witness_comm_bytes": 54016
+      },
+      "bitonic_sec9": {
+        "comparators": 159744,
+        "deterministic_zero_soundness_error": true,
+        "gates_per_access": 53927.0,
+        "trivalent_gates": 220884992,
+        "unique_witness_multiplicity": true,
+        "witness_comm_bytes": 48128
+      },
+      "grand_product_stark_incumbent": {
+        "field_mults": 40960,
+        "field_prime": "2^127 - 1",
+        "requires_randomness_fiat_shamir": true,
+        "soundness_error_bound": "<= 4096 / 2^127",
+        "witness_comm_bytes": 96288
+      },
+      "mem_size": 65536,
+      "merkle_sha256_bitvm_incumbent": {
+        "comm_ratio_vs_benes": 39.72,
+        "conservative_boolean_gates": 1773267161,
+        "gate_ratio_vs_benes": 30.5,
+        "gate_ratio_vs_bitonic": 8.03,
+        "gates_per_access": 432926.6,
+        "sha256_hashes_verified": 78557,
+        "single_step_bisection_hashes": 34,
+        "tree_depth": 16,
+        "witness_comm_bytes": 2145280
+      },
+      "n_accesses": 4096,
+      "record_bits": 94,
+      "word_bits": 32
+    },
+    {
+      "all_four_honest_accept": true,
+      "all_four_tamper_reject": true,
+      "benes_sec14": {
+        "deterministic_zero_soundness_error": true,
+        "gate_ratio_vs_bitonic": 4.427,
+        "gates_per_access": 16792.5,
+        "linear_key_cmps": 16383,
+        "switches": 221184,
+        "trivalent_gates": 275128138,
+        "unique_witness_multiplicity": false,
+        "witness_comm_bytes": 224256
+      },
+      "bitonic_sec9": {
+        "comparators": 860160,
+        "deterministic_zero_soundness_error": true,
+        "gates_per_access": 74335.0,
+        "trivalent_gates": 1217904640,
+        "unique_witness_multiplicity": true,
+        "witness_comm_bytes": 196608
+      },
+      "grand_product_stark_incumbent": {
+        "field_mults": 163840,
+        "field_prime": "2^127 - 1",
+        "requires_randomness_fiat_shamir": true,
+        "soundness_error_bound": "<= 16384 / 2^127",
+        "witness_comm_bytes": 393248
+      },
+      "mem_size": 65536,
+      "merkle_sha256_bitvm_incumbent": {
+        "comm_ratio_vs_benes": 38.28,
+        "conservative_boolean_gates": 7093068644,
+        "gate_ratio_vs_benes": 25.78,
+        "gate_ratio_vs_bitonic": 5.82,
+        "gates_per_access": 432926.6,
+        "sha256_hashes_verified": 314228,
+        "single_step_bisection_hashes": 34,
+        "tree_depth": 16,
+        "witness_comm_bytes": 8585216
+      },
+      "n_accesses": 16384,
+      "record_bits": 96,
+      "word_bits": 32
+    }
+  ],
+  "status": "PASS_WITH_MIXED_AND_NEGATIVE_FINDINGS",
+  "summary_findings": {
+    "negative_benes_signed_multiplicity": "Unconstrained Benes switch bits admit multiple valid switchings per permutation (4 distinct settings for the 4-element identity), breaking exact witness multiplicity 1 required by Sec 9 signed RAM counting unless canonical coloring is also verified.",
+    "negative_vs_bitvm_single_step_bisection": "Online SHA-256 Merkle memory checking requires only 2*(log2 M + 1) = 34 hashes on-chain to bisect/disprove a single RAM step, independent of trace length n; whole-trace sorting cannot isolate one step without committing intermediate sorting layers.",
+    "negative_vs_stark_whir_algebraic": "Bitonic sorting (O(n log^2 n * W) gates) and Benes routing (O(n log n * W) gates) do NOT improve over O(n)-field-op Fiat-Shamir grand-product/LogUp memory checking in algebraic STARK/WHIR verifiers.",
+    "positive_pure_boolean_whole_trace_regime": "In pure zero-randomness whole-trace Boolean / garbled-circuit compilation at W=32, M=65536 over n=16..16384, Batcher bitonic sorting uses 5.82x-61.54x fewer Boolean gates than conservative online SHA-256 Merkle checking (22,573 AND-gates/hash), and Sec 14 Benes routing + linear scan beats Batcher bitonic by 1.472x-4.427x in trivalent gates (and beats SHA-256 Merkle by 25.78x-90.6x in gates and 38.28x-46.73x in witness communication bytes) with zero cryptographic assumptions and zero soundness error."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "cpu_count": 20,
+  "gate": "G7_TIMING",
+  "note": "Machine-dependent single-CPU Python timings on identical G1 traces, separate from deterministic receipt.",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "timings": [
+    {
+      "benes_prove_ms": 0.1421,
+      "benes_verify_ms": 0.042,
+      "bitonic_prove_ms": 0.0019,
+      "bitonic_verify_ms": 0.0946,
+      "grand_product_prove_ms": 0.2072,
+      "grand_product_verify_ms": 0.0625,
+      "merkle_prove_ms": 4.4454,
+      "merkle_verify_ms": 0.5835,
+      "n_accesses": 16
+    },
+    {
+      "benes_prove_ms": 0.3799,
+      "benes_verify_ms": 0.1509,
+      "bitonic_prove_ms": 0.0017,
+      "bitonic_verify_ms": 0.2953,
+      "grand_product_prove_ms": 0.2781,
+      "grand_product_verify_ms": 0.2236,
+      "merkle_prove_ms": 3.4897,
+      "merkle_verify_ms": 1.6021,
+      "n_accesses": 64
+    },
+    {
+      "benes_prove_ms": 2.8127,
+      "benes_verify_ms": 0.7714,
+      "bitonic_prove_ms": 0.0049,
+      "bitonic_verify_ms": 1.9556,
+      "grand_product_prove_ms": 1.575,
+      "grand_product_verify_ms": 1.1095,
+      "merkle_prove_ms": 5.8179,
+      "merkle_verify_ms": 6.1339,
+      "n_accesses": 256
+    },
+    {
+      "benes_prove_ms": 13.3663,
+      "benes_verify_ms": 3.376,
+      "bitonic_prove_ms": 0.0266,
+      "bitonic_verify_ms": 15.0401,
+      "grand_product_prove_ms": 6.7399,
+      "grand_product_verify_ms": 7.8936,
+      "merkle_prove_ms": 10.1273,
+      "merkle_verify_ms": 28.8044,
+      "n_accesses": 1024
+    },
+    {
+      "benes_prove_ms": 95.3839,
+      "benes_verify_ms": 21.8888,
+      "bitonic_prove_ms": 0.0574,
+      "bitonic_verify_ms": 165.6159,
+      "grand_product_prove_ms": 33.0555,
+      "grand_product_verify_ms": 32.1684,
+      "merkle_prove_ms": 42.0831,
+      "merkle_verify_ms": 118.0511,
+      "n_accesses": 4096
+    },
+    {
+      "benes_prove_ms": 1238.1638,
+      "benes_verify_ms": 133.2192,
+      "bitonic_prove_ms": 0.276,
+      "bitonic_verify_ms": 1031.6296,
+      "grand_product_prove_ms": 157.5527,
+      "grand_product_verify_ms": 138.8222,
+      "merkle_prove_ms": 216.0133,
+      "merkle_verify_ms": 442.0398,
+      "n_accesses": 16384
+    }
+  ]
+}

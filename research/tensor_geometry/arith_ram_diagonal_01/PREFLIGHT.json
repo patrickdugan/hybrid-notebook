@@ -1,0 +1,86 @@
+{
+  "status": "FINITE_PREFLIGHT_PASS",
+  "word_bits": 8,
+  "step_cap": 8,
+  "guess_bits": 2,
+  "signed_count": -2,
+  "paths": [
+    {
+      "valid": true,
+      "sign": 1,
+      "accesses": 34,
+      "comparators": 672
+    },
+    {
+      "valid": true,
+      "sign": -1,
+      "accesses": 34,
+      "comparators": 672
+    },
+    {
+      "valid": true,
+      "sign": -1,
+      "accesses": 34,
+      "comparators": 672
+    },
+    {
+      "valid": true,
+      "sign": -1,
+      "accesses": 34,
+      "comparators": 672
+    }
+  ],
+  "sorting_cases": 66,
+  "memory_tamper_controls": 34,
+  "F": [
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "Z": [
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "tests_passed": 27,
+  "tests": [
+    "four valid paths",
+    "signed count -2",
+    "deterministic replay",
+    "independent memory oracle",
+    "stale read",
+    "initializer substitution",
+    "write substitution",
+    "timestamp substitution",
+    "extra access",
+    "missing access",
+    "unused guess",
+    "padding guess",
+    "padding access",
+    "terminal sign",
+    "guess range",
+    "cap exhaustion",
+    "explicit reject",
+    "bounded loop",
+    "branch",
+    "modular add",
+    "bitonic schedule and native sort",
+    "sorted/chronological tamper agreement",
+    "self initializer copy",
+    "substituted self initializer",
+    "program reads its own instruction",
+    "descriptor multiplicity",
+    "selector identity"
+  ],
+  "scope": "Finite toy; shared instruction semantics; no tensor compiler, spectral acceleration, Lean or complexity separation."
+}
