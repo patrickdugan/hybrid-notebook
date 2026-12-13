@@ -1,30 +1,89 @@
-# ARITH-TENSOR-02 | Energy prices for coherent cut capacity
+# ARITH-TENSOR-02 · Adaptive spectral energy prices
 
-Parent: `1ff8e95eb4844cd72a0b5a16cf36fe30183ce84f` (AT-01, draft PR #90). New study confined to this directory. Read parent THEOREM.md and ASSUMPTIONS.md for the cut and verifier contract. No AGENTS.md was present at the root, research/, or research/tensor_geometry/ on the pinned parent.
+**Feedback cannot lower the optimal cost below joint encoding for a
+fixed set of independent additive ports.** This holds at imperfect
+fidelity and permits both directions. Under an expected-count budget
+a mixture of different batch lengths can strictly beat the fixed batch.
+The difference is visible already at rank 256.
 
-## Deliverables
+[Results](REPORT.md) · [Adaptive theorem and exact mixture program](ADAPTIVE.md)
+· [Single crossing and entropy bounds](THEOREM.md)
+· [Assumptions and formal scope](ASSUMPTIONS.md)
+· [Lean](Frontier.lean) · [Axioms](AXIOMS.txt)
+· [Optimization receipt](RECEIPT.json) · [Compiler receipt](COMPILER.json)
 
-- THEOREM.md: exact one-message energy/fidelity frontier via Schmidt tails and a scalar dual; integrated leakage; repeated adaptive entropy budget; batch asymptotics and limits.
-- energy.py: pure-stdlib exact rational certificates for the dual family, floating illustrations of frontiers, exact bosonic shell counts and independent convolution checks.
-- PREFLIGHT.json: deterministic receipts. Toy spectrum is the parent's rounded proxy, not a gravity reproduction. Numeric entropy bounds are rounded evaluations of analytic formulas; the asymptotic proxy is not certified at finite budget. No paid compute.
-- REPORT.md: interpreted results, verification scope and limitations.
-- SHA256SUMS: source bundle manifest (the commit-pinned directory is the reproducibility bundle).
+[Offline archive](arith_tensor_02.zip) · [Archive checksum](BUNDLE.sha256)
+· [Payload checksums](SHA256SUMS) · [Pins](PINS.json)
 
-Run Python 3.9+:
+## Reproduction
 
+Use Python 3.12 with the two packages in [requirements.txt](requirements.txt).
+The full replay also needs Lean 4.35.0 with a built mathlib at
+`56a005855ea17e0b0958f73ec801ae140b0a1679`. Run from this directory.
+The scripts set numerical libraries to one worker. Keep assertions enabled.
+
+```sh
+python -B replay.py
+python -B replay.py --full --parent
 ```
-python energy.py --test
-python energy.py > replay.json
-cmp PREFLIGHT.json replay.json
-sha256sum -c SHA256SUMS
+
+The first command verifies the file manifest, the pinned compiler
+inputs, both experimental receipts, 26 tests, the stored axiom list
+and a byte-identical rebuild of the ZIP. The full option recompiles
+Lean, compares every axiom line and reruns TGB-18 label verification,
+both compiler searches and pricing. The parent option needs the
+[preparation commit](https://github.com/patrickdugan/hybrid-notebook/tree/eee408d375dbf60d4cfc8bea888e2f28eacf154e/research/tensor_geometry/arith_tensor_02)
+in Git history and the adjacent AT-01 directory. It checks all six
+preparation hashes and the three AT-01 mathematical inputs.
+
+Set `LEAN` to an absolute Lean executable if needed. Set `LEAN_PATH`
+to the compiled mathlib and dependency libraries, or run under
+`lake env` from a matching mathlib checkout, passing the absolute
+path of `replay.py`. The direct kernel check is
+`lean -j1 -M 2400 Frontier.lean`. The compiler and dependencies are
+external to the ZIP. No network or device is needed once installed.
+
+### From the downloaded ZIP
+
+First compare the downloaded file with `BUNDLE.sha256`. Extract in an
+empty directory. Run in that directory
+
+```sh
+python -B replay.py --payload --full
 ```
 
-The integer counts and rational dual certificates are exact; floating outputs are rounded, and cross-platform math-library variations may require checking numeric fields with tolerance. Record such differences, never silently rewrite the baseline.
+Without Lean, omit `--full` and run `python -B link_tgb.py` separately
+for the original physical compiler. The inner `compiler_inputs.zip`
+holds only the seven hash-pinned TGB files required to replay the
+comparison. These are unpacked to a temporary directory. No predecessor
+checkout is edited. The extracted mode checks every payload member
+without requiring its containing ZIP.
 
-## Astra continuation (CPU only; maximum 6 hours)
+### Intentional regeneration
 
-1. Verify the pinned prep commit and manifest; rerun the eight CPU tests. Audit the proof of the single-crossing frontier, especially Schmidt-tail monotonicity on all refined branches, fixed-reference feasibility, cost degeneracy and the endpoint t->infinity. Add independent finite matrix/instrument tests, including noncommuting Kraus operators, rank-deficient messages, nonflat targets and forced aborts. Check the exact dual with rational certificates and independent convex optimization. Record any counterexample.
-2. Formalize the scalar dual, gap-sum/majorization and heat-bound optimization steps in existing Lean/mathlib if available. Compile and print axioms. Keep analytic network and quantum-information assumptions in a separate ledger. No unproved axioms or sorry/admit. The prep has no compiled Lean results.
-3. Investigate the imperfect-fidelity adaptive gap between f^(4/3) and f for fixed T using two and three transmissions, finite spectra and actual instruments. Test whether any feedback policy beats the one-batch frontier; if none, give a bounded negative result. Do not assume a joint spectrum describes adaptive traffic. Allow both directions only with the original cut contract; keep reference marginals and failure flags. For fixed small alphabets, compare exact optimization and certified relaxations, and preserve an explicit attainable strategy. Extend to heterogeneous port spectra and bounded expected uses. The perfect-fidelity leading coefficient already matches for fixed T under the toy heat asymptotic, so focus on finite-size and imperfect-fidelity gaps.
-4. Connect the energy budget to the latest TGB compiler through explicit additive flight costs, latency, physical rails and no-bypass assumptions. Read its pinned source and instructions before integration; keep independent studies unchanged. Compare exact tiny scheduling cases to independently enumerated schedules, and include an instantaneous/free bypass counterexample. Use the actual toy alphabet multiplicities, not just log rank or a gate-count proxy.
-5. Extend toy counts only as useful; verify the global heat constant separately from the asymptotic one. Preserve the arithmetic infinite-low-window obstruction. The gravitational implication stays conditional on a physical cost operator and capacity/heat-trace correspondence. No QPU/GPU/Colab use; at most four CPU threads and 4 GiB incremental RAM, no interference with existing training. Use the last 30 minutes for deterministic replay, unit tests, Lean status, hash manifest, privacy/size audit, report, commit/push to the same branch, verify remote bundle/commit, and update its draft PR. Preserve useful negative or partial results. No copied manuscripts or secrets in Git.
+`python -B link_tgb.py --write` refreshes the compiler receipt.
+`python -B replay.py --build` regenerates the experiment receipt,
+manifest, archive and external digest. To reconstruct even the inner
+archive, use `python -B link_tgb.py --freeze PATH` where PATH is
+`research/tensor_geometry` at the TGB-18 geometry pin. The archive
+formats use sorted paths, stored entries, fixed permissions and fixed
+timestamps. The original `energy.py` and `PREFLIGHT.json` remain
+byte-identical. The check fails on numerical drift. Inspect local
+versions before regenerating any receipt.
+
+## Source map
+
+- [frontier.py](frontier.py) builds rational witnesses, ordered tuples,
+  prefix gates, a count-price certificate and the finite separation.
+- [instruments.py](instruments.py) implements the complex instrument
+  audit, explicit circuit replay, feedback optimization and primal solver.
+- [limits.py](limits.py) checks heat constants, finite brackets and
+  counterexamples.
+- [calendar_cost.py](calendar_cost.py) and [link_tgb.py](link_tgb.py)
+  price flight energy-time, excitation, physical rails and occupancy.
+- [test_frontier.py](test_frontier.py) adds 18 tests to the original
+  eight. For focused work run `python -B -m unittest energy test_frontier -v`.
+
+The earlier [execution contract](https://github.com/patrickdugan/hybrid-notebook/blob/eee408d375dbf60d4cfc8bea888e2f28eacf154e/research/tensor_geometry/arith_tensor_02/README.md)
+and [initial report](https://github.com/patrickdugan/hybrid-notebook/blob/eee408d375dbf60d4cfc8bea888e2f28eacf154e/research/tensor_geometry/arith_tensor_02/REPORT.md)
+remain available at the pinned starting commit.
