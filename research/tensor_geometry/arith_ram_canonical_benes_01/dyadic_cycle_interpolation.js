@@ -104,8 +104,9 @@ function makeStudy(Builder){
    for(let i=0;i<w;i++){code.push(b.xor(q[i],c));if(i+1<w)c=b.and(c,b.not(q[i]));}
    b.emit("SIGN_BIT",[code[0]]);return code;
  }
- const internal=arm=>arm==="internal"||arm==="balanced";
- function coefficientGadget(b,w,arm){return arm==="balanced"?coefficientBalanced(b,w):coefficientSequential(b,w);}
+ const internal=arm=>arm==="internal"||arm==="balanced"||arm==="hybrid";
+ function coefficientArm(w,arm){return arm==="hybrid"?(coeffCost(w,"balanced")<coeffCost(w,"internal")?"balanced":"internal"):arm;}
+ function coefficientGadget(b,w,arm){return coefficientArm(w,arm)==="balanced"?coefficientBalanced(b,w):coefficientSequential(b,w);}
  function label(b,q){const r=b.freeWord(q.length);b.pin(b.gt(r,q),0);return r;}
  function route(b,x,mode,arm,globalQ=null){
    const n=x.length,h=n/2,W=x[0].length;
@@ -145,7 +146,7 @@ function makeStudy(Builder){
  function cmpCost(K){return memo("cmp:"+K,()=>{const b=new Builder();b.pin(b.gt(b.openWord(K),b.openWord(K)),1);return b.count();});}
  function model(n,W,K,mode,arm){
    const k=Math.log2(n),D=n/2*(k-1),B=2*D-(n/2-1);
-   let P=W,g=0,check=0,coeff=0,meta=0,sel=0,labels=0,globalConsumers=0;
+   let P=W,g=0,check=0,coeff=0,meta=0,sel=0,labels=0,globalConsumers=0,coefficientFree=0;
    const levels=[];
    for(let l=k;l>=1;l--){
      const sw=l===1?n/2:n,nodes=n/2**l,h=2**(l-1);
@@ -153,7 +154,7 @@ function makeStudy(Builder){
      if(l===1){levels.push({l,packet:P,swg});break;}
      const w=arm==="global_external"?Math.ceil(Math.log2(D)):l-1;
      let c=0,v=0;
-     if(internal(arm))c=nodes*coeffCost(w,arm);
+     if(internal(arm)){const a=coefficientArm(w,arm);c=nodes*coeffCost(w,a);coefficientFree+=nodes*(a==="balanced"?4*h-3:w+3*h-2);}
      if(arm==="global_external")globalConsumers+=n/2;
      else v=nodes*(h-1)*w;
      v+=n/2*(labelCost(w)+w);
@@ -164,7 +165,7 @@ function makeStudy(Builder){
    const order=(n-1)*(cmpCost(K)+2*K);
    return {total:g+check+coeff+order,switch_gates:g,label_eq_and_fanout:check,coefficient_gates:coeff,strict_order:order,
      metadata_bit_switches:meta,free_label_bits:labels,external_selector_bits:internal(arm)?0:sel,
-     coefficient_free_bits:arm==="balanced"?4*D-3*(n/2-1):arm==="internal"?3*D-k+1:0,
+     coefficient_free_bits:coefficientFree,
      normalization_exponent:arm==="global_external"?Math.max(0,2*D-1):B,
      cycle_degree:D,scaled_absolute_mass_log2_upper:arm==="global_external"?(D?D*(2+Math.ceil(Math.log2(D))):0):D*2+n*k*(k-1)/4,levels};
  }
@@ -235,7 +236,7 @@ function makeStudy(Builder){
      gadgets.push({arm,h,free_bits:b.frees.length,assignments,coefficients:num.map(String),denominator:String(D),gates:coeffCost(w,arm)});
    }
    let literalChecks=0;
-   for(const mode of ["mux","xor"])for(const arm of ["internal","balanced","node_external","global_external"])for(const n of [2,4,8,16])for(const W of [Math.log2(n),Math.log2(n)+5]){
+   for(const mode of ["mux","xor"])for(const arm of ["internal","balanced","hybrid","node_external","global_external"])for(const n of [2,4,8,16])for(const W of [Math.log2(n),Math.log2(n)+5]){
      const K=Math.log2(n),a=literal(n,W,K,mode,arm),z=model(n,W,K,mode,arm);
      must(a.graph.g.length===z.total,"literal "+JSON.stringify({n,W,mode,arm,actual:a.graph.g.length,model:z.total}));
      if(internal(arm))must(a.b.frees.length===z.coefficient_free_bits+z.free_label_bits+n*(2*Math.log2(n)-1)/2,"free sources");
@@ -260,13 +261,13 @@ function makeStudy(Builder){
    const rows=ledger.matched_g7_model.map((x,i)=>{
      const a=old.matched_g7[i],o={n:x.n,W:x.W,K:x.K,common:x.parent_common_model};
      for(const mode of ["mux","xor"]){
-       const z={};for(const arm of ["internal","balanced","node_external","global_external"]){
+       const z={};for(const arm of ["internal","balanced","hybrid","node_external","global_external"]){
          const v=model(x.n,x.W,x.K,mode,arm);z[arm]={...v,composite:v.total+x.parent_common_model,ratio_bitonic:x[mode].bitonic_composite/(v.total+x.parent_common_model),ratio_previous_signed:a[mode].signed_composite/(v.total+x.parent_common_model)};
        }
        o[mode]={...z,previous_signed:a[mode].signed_composite,previous_parsimonious:x[mode].canonical_composite,bitonic:x[mode].bitonic_composite};
      }return o;
    });
-   const coefficient_scaling=[];for(let w=1;w<=13;w++)coefficient_scaling.push({h:2**w,sequential:coeffCost(w,"internal"),balanced:coeffCost(w,"balanced")});
+   const coefficient_scaling=[];for(let w=1;w<=13;w++)coefficient_scaling.push({h:2**w,sequential:coeffCost(w,"internal"),balanced:coeffCost(w,"balanced"),hybrid_choice:coefficientArm(w,"hybrid")});
    return {status:"DYADIC_CYCLE_INTERPOLATION_PASS",moments,gadgets,coefficient_scaling,literal_composition_checks:literalChecks,exact4,all_switch_settings:audits,matched_g7:rows,
      scope:"One scaled signed integer graph; not parsimonious and not an unscaled integer replacement. Physical source enumeration at n=4, literal graph builds through n=16, larger composite gate counts. Global external q arm requires D terms and excludes invalid selector values externally. No Lean or full RAM execution."};
  }
