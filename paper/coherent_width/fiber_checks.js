@@ -188,5 +188,63 @@ function checkFibers(){
   }
   return {fixtures,paths,paired_paths:pairedPaths,fiber_pairs:pairs,zero_weight_pairs:zeros,cross_sector_pairs:crossSector};
 }
-function run(){return {status:"EXACT_CPU_CHECKS",parent:"8a1096c9c5617e4db402aa8d70b1343df8faf6a9",symplectic:algebra(),paired_fibers:checkFibers(),qpu_seconds:0,native_compilations:0};}
+
+function arithmetic(){
+  let shiftMasks=0,phaseMasks=0,transportCases=0,oddMasks=0;
+  const binary=[],odd=[];
+  for(let m=1;m<=5;m++){
+    const N=1<<m,mask=N-1,top=N>>1;
+    let shifts=[],chars=[];
+    for(let a=0;a<N;a++)for(let b=0;b<N;b++){
+      const c=(a+b)&mask;
+      let ok=true;
+      for(let x=0;x<N&&ok;x++)for(let y=0;y<N;y++){
+        if((((x^a)+(y^b))&mask)!==(((x+y)&mask)^c)){ok=false;break;}
+      }
+      const want=(a&(top-1))===0&&(b&(top-1))===0;
+      check(ok===want,"binary addition shift classification");shiftMasks++;
+      if(ok)shifts.push([a,b,c]);
+    }
+    for(let l=0;l<N;l++){
+      let ok=true;for(let x=0;x<N&&ok;x++)for(let y=0;y<N;y++){
+        if((pop(l&((x+y)&mask))&1)!==((pop(l&x)+pop(l&y))&1)){ok=false;break;}
+      }
+      check(ok===(l<2),"binary addition character");phaseMasks++;
+      if(ok)chars.push(l);
+    }
+    for(const [a,b,c] of shifts)for(let l=0;l<N;l++)for(const r of chars){
+      for(let x=0;x<N;x++)for(let y=0;y<N;y++){
+        const j=(x+y)&mask;
+        check((((x^a)+(y^b))&mask)===(j^c),"output shift");
+        check(((pop(l&x)+pop(r&y))&1)===((pop((l^r)&x)+pop(r&j))&1),"output phase");transportCases++;
+      }
+    }
+    const ps=[top,top<<m]; // X on most significant bit of each port
+    const n=2*m;
+    for(let j=0;j<m;j++)ps.push(1<<(n+j));
+    ps.push(1<<(n+m));
+    const W=hyper(ps,n);
+    check(basis(ps).length===m+3&&W.pairs.length===(m===1?2:1),"transport algebra");
+    binary.push({m,shift_pairs:shifts.length,phase_mask_pairs:N*chars.length,
+      pauli_dimension:basis(ps).length,symplectic_rank:2*W.pairs.length,
+      max_commuting_charges:basis(ps).length-W.pairs.length});
+  }
+  for(const q of [3,5,7,9,11,13,17,29,31]){
+    const m=Math.ceil(Math.log2(q)),N=1<<m;
+    let shifts=0,chars=0;
+    for(let a=0;a<N;a++){
+      const ok=Array.from({length:q},(_,x)=>(x^a)<q).every(Boolean);
+      check(ok===(a===0),"odd code shift");shifts+=Number(ok);oddMasks++;
+    }
+    for(let l=0;l<N;l++){
+      let ok=true;for(let x=0;x<q&&ok;x++)for(let y=0;y<q;y++){
+        if((pop(l&((x+y)%q))&1)!==((pop(l&x)+pop(l&y))&1)){ok=false;break;}
+      }
+      check(ok===(l===0),"odd addition character");chars+=Number(ok);oddMasks++;
+    }
+    odd.push({q,m,code_preserving_shifts:shifts,group_characters:chars,max_commuting_charges:m});
+  }
+  return {binary,odd,shift_masks:shiftMasks,phase_masks:phaseMasks,transport_basis_cases:transportCases,odd_mask_checks:oddMasks};
+}
+function run(){return {status:"EXACT_CPU_CHECKS",parent:"8a1096c9c5617e4db402aa8d70b1343df8faf6a9",symplectic:algebra(),paired_fibers:checkFibers(),arithmetic_transport:arithmetic(),qpu_seconds:0,native_compilations:0};}
 if(typeof module!=="undefined"&&require.main===module)console.log(JSON.stringify(run(),null,2));
