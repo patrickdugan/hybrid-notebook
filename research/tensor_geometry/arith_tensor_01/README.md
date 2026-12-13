@@ -1,42 +1,69 @@
-# ARITH-TENSOR-01 | Arithmetic filters and coercive quantum interfaces
+# ARITH-TENSOR-01 · Spectral limits on coherent interfaces
 
-Status: CPU preflight, overnight campaign not run. Base: TGB-15, `9c9b78d2f9c78bd1a5ed506ec5e3ee089fb121ba`. Independent research branch; do not modify earlier studies.
+**A unique vacuum can coexist with infinite capacity at every positive
+energy cutoff.** A finite spectral subspace bounds the rank transmitted
+through one port. For several adaptive crossings, multiply the actual
+admitted dimensions along each history and average the resulting
+Schmidt fidelity limits, keeping failures. Approximate cuts admit a
+correction controlled by the total discarded probability.
 
-## Sources and scope
+[Results and negative controls](REPORT.md) · [Interface theorem](THEOREM.md)
+· [Mathematical derivations](GEOMETRY.md) · [Assumptions and sources](ASSUMPTIONS.md)
+· [Lean proofs](Capacity.lean) · [Axioms](AXIOMS.txt)
+· [Receipt](RECEIPT.json) · [Offline ZIP](arith_tensor_01.zip)
+· [Archive hash](BUNDLE.sha256)
 
-- *The Intrinsic Geometry of Electromagnetism Is the Poincare Homology Sphere*, Zenodo record 24616012, 29-page PDF supplied by the researcher; SHA-256 `042e4de4cad525a66dbae6692657ff031c99121856b6e044081e44c0bf2388a8`. See pp. 1, 5-6, 13, 21-26. Public locator: https://zenodo.org/records/24616012. Do not commit the PDF or personal contact details.
-- V. Chandrasekaran, *An algebraic quantization of gravity from the null cone*, https://arxiv.org/abs/2611.34924. Obtain and pin the precise version and audit its hypotheses before describing any result as a reproduction. The preflight implements a toy positive cost spectrum, not a gravity calculation.
-- TGB-15 trusted terminal verification: `../tg15_terminal_locality/THEOREM.md` (pinned base above). Use its cut contract, including aborts and reference marginal.
+## Reproduce on CPU
 
-## Mathematical targets and controls
-
-1. **Arithmetic filter.** On bosonic Fock space with number operator N, the group average P_m = (1/m) sum_{r=0}^{m-1} exp(2 pi i r N/m) selects multiples of m. The product over prime powers <= B is Q_B = P_{D_B}, D_B = lcm(1,...,B). With total occupation <= M and s finite modes the exact dimension is sum_{j=0}^{floor(M/D_B)} binom(j D_B+s-1,s-1). For s=1 this is 1+floor(M/D_B). Check degeneracy, M=0 and B=1. For infinitely many modes even N=1 has infinite multiplicity.
-2. **Energy counterexample.** H = sum w_{p,k}(I-P_{p^k}), all weights positive and summable. Vacuum is unique. For any epsilon>0, choose a finite set whose remaining weight is < epsilon and take its LCM D. All |jD>, j>=1, lie below epsilon; infinitely many orthogonal witnesses. The bounded positive H has divergent Gibbs trace at every finite beta>0 on infinite-dimensional Fock space. H+lambda N, lambda>0, restores finite low-energy dimension in finitely many modes. An infinite mode set needs a separate finite-multiplicity/coercivity condition. No gravitational conclusion follows from this artificial Hamiltonian alone.
-3. **Approximate interface.** If a normalized state has mean occupation mu and accepts Q_B with probability p>0, the conditional tail above M is <= mu/[p(M+1)]. A normalized hard truncation has trace distance <= sqrt(tail) (use purification). Propagate p, error, flags and aborts explicitly. For an exact linear map factoring through Q_B R_M, rank <= its dimension. Never turn a mean-energy restriction into a uniform exact rank bound; classical histories can add rank to an aggregate and a global projector can itself be a nonlocal resource. For a trusted TGB-15 witness, derive the corrected acceptance inequality per branch and average the actual branch capacity credits. Retain every discarded run.
-4. **Coercive spectral toy.** Cost c(j,k)=ceil(k+j(j+1)/k), j>=0, k>=1, multiplicity 2j+1, one polarization. This is an integer-rounded proxy with positive radial indices, not the paper's precise graviton spectrum. Mode count G(E)=Theta(E^3): for an upper bound k<=E, j<=E/2; for a lower bound restrict k in [E/4,E/2] and j<=E/4 for sufficiently large E. Bosonic partition product yields log Z(beta)=O(beta^-3) and log d(E)<=beta E+log Z(beta)=O(E^3/4). Establish constants and boundary treatment; compare exact rational cost on small grids. A fitted slope alone cannot prove the bound or quantum gravity. Evaluate control spectra with alternate exponents, bounded costs and zero-cost modes. Distinguish natural logs and bits.
-5. **Icosahedral invariants.** Compare the Hilbert series (1+q^30)/((1-q^12)(1-q^20)) with exact character averaging in Z[phi], phi^2=phi+1. Scalar harmonics have multiplicity (n+1) times the invariant dimension. Validate character data independently by enumerating 600-cell unit quaternions, then compare trivial, cyclic and binary dihedral groups. The paper's global null Maxwell solution extends to any finite left quotient of SU(2); amplitude is freely scalable at fixed physical R. No unique physical topology or discrete classical energies follow. Optional benchmark direct invariant coordinates vs projection with preparation/conversion included; no speed claim based on dimension alone.
-6. **Analytic negative control.** Finite centered divisor characters have imaginary-axis zeros. cosh(z)+2 shows this property need not survive positive sums. The Dirichlet identity in the source holds in its absolute convergence region; analytic continuation requires a new argument to infer zeros of Xi. Treat RH as open. Particle masses, CMB calibration and metaphysical claims are out of scope. The assumed bouncing fluid p=-2u/3 is separate from traceless Maxwell stress-energy.
-
-## Reproduction
-
-Python 3.9+ (stdlib only):
+Use CPython 3.12 in this directory. Standard library only for the
+deterministic Python replay. Do not use optimized mode.
 
 ```sh
-python preflight.py --test
-python preflight.py > replay.json
-cmp PREFLIGHT.json replay.json
-sha256sum -c SHA256SUMS
+python -B replay.py
 ```
 
-Preflight: 8 local tests passed; six published one-mode survivor counts reproduced; 513 degrees agree by independent Hilbert-series and character recurrences given the class counts. Integer toy costs counted through budget 512 by an exact generating-function recurrence; small cases checked by brute force. No QPU or GPU used. `log2_states` is a rounded floating diagnostic; integer state counts are exact. All tests cover the explicitly bounded domains. SHA256SUMS covers the source, expected receipt and this plan. The commit-pinned directory is the source reproducibility bundle.
+This runs the original eight tests and 23 new tests, rebuilds both
+experimental receipts in memory, checks [SHA256SUMS](SHA256SUMS) and
+compares every archive byte. With the adjacent TGB-15 directory, add
+`--parent` to check the three parent input hashes. To work offline
+from the ZIP, verify `BUNDLE.sha256` against the downloaded archive,
+extract into an empty directory and run there
 
-## Astra overnight execution contract (6-8h maximum)
+```sh
+python -B replay.py --payload
+```
 
-- Stage A (30 min): check out the pinned prep commit on its research branch, inspect AGENTS.md at root and relevant ancestors if present, verify preflight and input hashes, fingerprint host/toolchain, inventory existing Lean and TGB scripts. Read original sources and record version/hash/page locators. If arXiv is inaccessible, record it and keep the gravity comparison conditional.
-- Stage B (90 min): prove filter and multiplicity formulas, infinite low-energy dimension and coercivity repair; write a theorem/assumption ledger. Extend tests to finite multi-mode and infinite degeneracy controls, quantitative conditional tail and direct-sum counterexamples. Use exact arithmetic and deterministic seeds. Construct a small phase-filter circuit with an explicit ancilla and compare direct modulo predicate, QFT/phase and streaming factor checks; count controlled operations, ancilla width, resets, classical bits, success/abort probability. Verify matrices on small n, include a nonlocal-register cut and charge routing. A circuit that only accepts a classical label does not certify coherent filtering.
-- Stage C (90 min): expand exact bosonic counts, compare generating-function recurrence against independent DP at small budgets; use exact rational/rounded cost comparison, fitted exponents across doubling budgets and analytic upper/lower mode-count bounds. Cap budgets adaptively by RAM/time, preserve partial receipts. Reproduce source gravity equations only with documented correspondence of radial, angular, polarization, boundary and zero-mode conventions; otherwise mark TOY_ONLY.
-- Stage D (90 min): independently enumerate finite groups, verify closure/character multiplicities (exact algebraic arithmetic), compare Hilbert-series and full scalar multiplicities. Formalize the descending Maxwell construction algebraically; record geometric assumptions separately. Add timing/accuracy measurements for direct invariant-coordinate workloads if meaningful, including conversion and dense baseline. If no gain, publish it.
-- Stage E (90 min): integrate the exact and approximate interface lemmas with TGB-15. Work out at least one explicit finite-cut toy target and a reference-preserving adaptive instrument with flagged failures. Prove or reject any proposed mean communication or qubit-time implication using the TGB-15 resource contract. For one-mode cutoff M and Q_B, construct a hard-rank fidelity bound against a flat target and a nonflat target; compare to a separable control. Add Lean files for finite arithmetic/rank lemmas where mathlib/toolchain permits, compile without sorry/admit/new unproved axioms, report `#print axioms`; clearly label conditional mathematical proofs, kernel-checked lemmas and experiments. No toolchain install unless already available and permitted.
-- Final (30-45 min): save REPORT.md, THEOREM.md, ASSUMPTIONS.md, exact machine-readable receipts, negative results, tests and deterministic replay bundle (manifest and hashes). Record actual elapsed time, CPU/RAM, tests and any skipped stages. Run unit tests, replay and privacy/size audit; commit and push to the existing branch without rewriting any base, verify remote SHA and bundle, update draft PR. If blocked, leave recoverable local bundle and exact blocker. Stop at wall-clock deadline or resource pressure; provide useful partial results.
+The ZIP uses sorted allowlisted paths, stored entries, fixed timestamps
+and Unix modes. It includes the payload manifest. The archive and its
+external checksum are excluded from the payload to avoid self-reference.
+Only `python -B replay.py --build` writes generated receipts, the
+manifest, ZIP and external checksum. Rebuilding reuses the frozen
+timing observation, source audit and axiom record.
 
-Default compute: CPU only, <=4 worker threads and <=4 GiB incremental RSS (lower if host busy), no paid services, no QPU, no TPU/GPU jobs, no competing training interruptions. No external publication beyond the requested draft research PR; no secrets, protected data or copied PDF in Git. Do not present quantum-gravity, RH, or particle-physics claims as established. Primary success is a rigorously scoped cut-capacity lemma plus verified negative controls; a clean negative result meets the goal.
+## Verify the formal subset
+
+In an existing mathlib environment at commit
+`56a005855ea17e0b0958f73ec801ae140b0a1679` with Lean 4.35.0 on PATH
+and the environment's compiled library paths in `LEAN_PATH`, run
+`python -B replay.py --lean` (or `--payload --lean` in the ZIP).
+The optional `LEAN` variable selects an explicit compiler executable.
+The check runs `lean -j1 -M 2400 Capacity.lean` and compares all
+17 axiom reports. From the matching mathlib checkout an alternative is
+
+```sh
+lake env lean -j1 -M 2400 /absolute/path/to/Capacity.lean
+```
+
+Without `--lean` the replay audits only the recorded dependencies
+and declarations. The compiler, library and source manuscripts are
+external inputs. See [SOURCES.json](SOURCES.json) for pins.
+The optional `python -B timing.py` requires NumPy and threadpoolctl,
+uses one BLAS thread and prints a fresh machine-dependent sample.
+
+## Lineage
+
+[Prepared plan and four original files](https://github.com/patrickdugan/hybrid-notebook/tree/9196566355594c73ada6beda70632060e0614f85/research/tensor_geometry/arith_tensor_01)
+· [TGB-15 trusted verification](https://github.com/patrickdugan/hybrid-notebook/tree/9c9b78d2f9c78bd1a5ed506ec5e3ee089fb121ba/research/tensor_geometry/tg15_terminal_locality).
+The original preflight script and receipt remain byte-identical.
+The current manifest covers the expanded study. No accelerator,
+external account, device session or source PDF is required.
