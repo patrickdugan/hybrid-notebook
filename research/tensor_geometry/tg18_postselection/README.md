@@ -1,0 +1,41 @@
+# TGB-18: postselection-aware physical cost (CPU pilot)
+
+Parent: TGB-17, 036ed2c3f8a8b406e3475d69e55339bb75fbad21. The TGB-17 route receipt is the source of the controlled and direct scores below. This standalone study does not change the predecessor compiler. Synthetic units, ideal gates, no hardware runs.
+
+## Restart accounting
+
+Let (C_i,S_i) be iid trials, C_i a nonnegative integrable resource vector and S_i the success bit with probability p>0. C_i may depend on S_i. For N the first successful index, trial i is reached with probability (1-p)^(i-1), independently of C_i. By Tonelli, E[sum_{i<=N} C_i]=E[C]/p. With a cap n, delivery probability is 1-(1-p)^n and expected cost is E[C]*(1-(1-p)^n)/p. Equivalently, with c_s and c_f the conditional costs, expected cost per delivery is c_s+(1-p)c_f/p. This charges early failures at their actual cost. Peak memory is a separate maximum, not an additive cost. The restart formula requires the ability to reproduce the complete input contract; an arbitrary unknown quantum input consumed on failure generally cannot be retried. For such inputs use a deterministic protocol or an explicitly probabilistic channel.
+
+Postselection surprisal I=-log2(p) is additive along a specified path via the conditional-probability chain rule. It is not an additive price for arbitrary unions of successful histories. Ordinary restarts cost 2^I trials in expectation. Coherent amplitude amplification has O(2^(I/2)) query cost under coherent access to the preparation and appropriate reflections; that expression by itself prices neither the inverse nor physical memory/communication. See Aaronson (quant-ph/0412187, PostBQP=PP) and Brassard et al. (quant-ph/0005055).
+
+## A norm-aware obstruction
+
+Suppose the required exact accepted linear map is T up to a scalar, with T nonzero; each accepted Kraus operator is K_h=c_h T. Completeness gives (sum_h |c_h|^2) T^*T <= I. Therefore p(psi) <= ||T psi||^2/||T||_op^2 for every unit input. For a square full-rank T the largest possible worst-input probability is (sigma_min/sigma_max)^2=1/kappa(T)^2, attained by the contraction T/||T||_op (complete it with a failure operator). A singular T has zero worst-input success. For full-rank tensor products, the optimal worst-input success factors because extremal singular values multiply. The bound assumes exact proportional Kraus maps, including preservation on reference-extended inputs. It does not bound approximate transformations or unrestricted nonlinear conditional tasks. With reproducible inputs, worst-input expected trials are at least kappa(T)^2. No nonzero lower bound on p can follow from rank alone: scaling a nonzero contraction K by 2^-m leaves ranks unchanged and reduces every branch probability by 4^-m. A normalized accepted state forgets this scale. The diagonal examples in the receipt use exact rational arithmetic.
+
+## Exact Bell instrument and finite frontier
+
+Input I arrives at site 0 at tick 7; prepare A,B locally (layout 0-1, init 1-3, H_A 3-4, CX_AB 4-7). Send B to site 3 during 7-10; concurrently apply CX_IA, then H_I 10-11. Measure IA at 11-13, reset them 13-14, transmit both bits to site 3 during 13-16. Each accepted outcome (a,b) applies X^b then Z^a to B. Each native Pauli costs one gate and d ticks; the receiver must deliver a physical conventional-frame output. Rejected B is released at 16 and reset by 17. Receiver holds B until delivery; external input preparation and post-delivery storage are outside this declared clock. No preshared entanglement. Each shot peaks at three live qubits. B flight is included in live volume once. Both bits are sent even on rejection. No free frame tracking, free teleportation, or communication substitution.
+
+The four unnormalized maps K_ab = X^b Z^a / 2 are checked on both input columns by independent integer state-vector enumeration. Their corrected maps are I/2, including on arbitrary reference-extended inputs. Every outcome has probability 1/4. Accepted masks use bit (2*a+b). For accepted k=a+b the ledger (work, live volume, latency, quantum distance, classical bit-distance) is (4+k,29+k*d,16+k*d,3,6); a rejected branch is (4,29,17,3,6). Live intervals I:[7,13), A:[3,13), B:[3,16+k*d) give the volume. Score W+V+T uses TGB-17's unit prices; communication is disclosed separately. Expected scores for every nonempty mask are computed exactly. For s accepted outcomes and total accepted corrections k, score per delivery is (49*s+50*(4-s)+(1+2*d)*k)/s. This is a finite policy optimum, not global synthesis or hardware optimization.
+
+| d | accept 00 only | accept 00,01,10 | accept all | best restart mask |
+|---:|---:|---:|---:|---:|
+| 1 | 199 | 203/3 | 52 | 15 |
+| 24 | 199 | 295/3 | 98 | 15 |
+| 25 | 199 | 299/3 | 100 | 7 |
+| 99 | 199 | 595/3 | 248 | 7 |
+| 100 | 199 | 599/3 | 250 | 1 |
+
+At nominal d=1, accepted-only accounting favors mask 1 (49 vs 52) but charging all shots changes the winner. A mask accepting only 00 consumes 12 quantum-distance and 24 classical bit-distance units per delivery; deterministic feed-forward uses 3 and 6. At d=25 and d=100 the best fixed restart policy changes. These deliberately slow synthetic native pulses establish a counterexample to a universal claim that every valid history should always be accepted. Any restart policy with p<1 is limited to reproducible inputs, and a tracked output frame could change this comparison.
+
+## Coherent alternative with its inverse charged
+
+Let A be the unmeasured Bell circuit above. Reflect with phase -1 on IA=00 (R_good) and on AB=00 (R_in, independent of I). The oblivious iterate -A R_in A^dagger R_good A gives exactly |00>_IA times the input on B for both input basis columns, checked with integer numerators over 8. The global minus is irrelevant to the channel; include its phase in any controlled use. The receipt schedules A, its inverse and A again, with B returned from site 3 to site 0 for inverse CX_AB and sent out again. The two zero-controlled phase reflections are declared native two-wire gates at three ticks each. There are 14 gates, 95 live qubit-ticks, 38 elapsed ticks, nine quantum-distance units and six classical bit-distance units (the final verification bits are charged). Score 147, success one, peak three. This is an attainable schedule in the declared reversible-link/primitive model, not an optimal synthesis. It requires coherent return transport, which the ordinary adaptive plan does not require. At d=1 it is more expensive than feed-forward; at d=100 it is cheaper than the best fixed restart mask in this model. The comparison is conditional on the phase-gate price remaining fixed as Pauli durations change. If direct input transmission or a different interface is allowed, include those alternatives before claiming any advantage.
+
+## TGB-17 route fixture
+
+The parent controlled schedule costs 205 per shot and has branch operators (1 +/- exp(i*pi/4))*U/2. The flag probabilities are (2 +/- sqrt(2))/4, independent of the input. With reproducible inputs the mean score to obtain the minus flag is 820+410*sqrt(2), and the plus flag is 820-410*sqrt(2). Accepting the union costs 205 if only the normalized data channel matters. The parent's direct cost is 57 for the same data operation/readout; it does not reproduce the coherent route flag. These figures use the parent's fixed full-shot schedule, not a new optimization. If a contract requires the flag or its coherence, the direct alternative is ineligible. No claim of a PostBQP physical speedup follows.
+
+## Replay and open work
+
+Python 3.11+; standard library. Run `python study.py -v` and `sha256sum -c SHA256SUMS`. The receipt is deterministic; `python study.py --write` regenerates it. Local tests: 10/10 passed, including 1,800 mask/delay cases and 1,014 cap/probability cases. The Lean file is a candidate proof of the denominator-cleared finite-cap identity; Lean 4.35.0 was unavailable in the execution environment, so the proof is UNVERIFIED. Run `lean Restart.lean` with the pinned toolchain. Full probabilistic/quantum Lean formalization, compiler integration, arbitrary Clifford+T synthesis, noisy-link models, and hardware experiments remain open. No `sorry` or admitted theorem is intended as evidence.
