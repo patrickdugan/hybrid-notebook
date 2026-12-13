@@ -1,0 +1,9161 @@
+{
+  "schema": "tgb28-v1",
+  "tests": {
+    "rootChecks": 311,
+    "bruteChecks": 70,
+    "directRows": 12926,
+    "relationJoins": 1119,
+    "relationTuples": 23901,
+    "localOrderOracles": 23,
+    "localOrderTraces": 73,
+    "streamCases": 322,
+    "workChecks": 158,
+    "materializedChecks": 79,
+    "affinePartitionChecks": 1119,
+    "uncachedPredictionChecks": 78,
+    "deltaTelescopeChecks": 79,
+    "pricedScheduleChecks": 79
+  },
+  "small": [
+    {
+      "label": "small-0",
+      "n": 1,
+      "k": 1,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": 0,
+      "pin": 2,
+      "stream": 2,
+      "span": 2,
+      "serialSpan": 3,
+      "priced": {
+        "rounds": 2,
+        "processors": 2,
+        "rows": 3,
+        "work": 3,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 2,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 4,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 8,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 16,
+            "lower": 2,
+            "upper": 2
+          }
+        ]
+      },
+      "tupleWork": 2,
+      "reductionWork": 1,
+      "totalRowWork": 3,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 1,
+      "uncachedTuples": "2",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-1",
+      "n": 1,
+      "k": 1,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": 0,
+      "pin": 2,
+      "stream": 2,
+      "span": 2,
+      "serialSpan": 3,
+      "priced": {
+        "rounds": 2,
+        "processors": 2,
+        "rows": 3,
+        "work": 3,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 2,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 4,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 8,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 16,
+            "lower": 2,
+            "upper": 2
+          }
+        ]
+      },
+      "tupleWork": 2,
+      "reductionWork": 1,
+      "totalRowWork": 3,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 1,
+      "uncachedTuples": "2",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-2",
+      "n": 1,
+      "k": 0,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": null,
+      "pin": 2,
+      "stream": 2,
+      "span": 1,
+      "serialSpan": 1,
+      "priced": {
+        "rounds": 1,
+        "processors": 1,
+        "rows": 1,
+        "work": 1,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 2,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 4,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 8,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 16,
+            "lower": 1,
+            "upper": 1
+          }
+        ]
+      },
+      "tupleWork": 1,
+      "reductionWork": 0,
+      "totalRowWork": 1,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 0,
+      "uncachedTuples": "1",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-3",
+      "n": 1,
+      "k": 1,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": 48,
+      "pin": 2,
+      "stream": 2,
+      "span": 2,
+      "serialSpan": 3,
+      "priced": {
+        "rounds": 2,
+        "processors": 2,
+        "rows": 3,
+        "work": 3,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 2,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 4,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 8,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 16,
+            "lower": 2,
+            "upper": 2
+          }
+        ]
+      },
+      "tupleWork": 2,
+      "reductionWork": 1,
+      "totalRowWork": 3,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 1,
+      "uncachedTuples": "2",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 48,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 48,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 48,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 48,
+            "weight": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-4",
+      "n": 1,
+      "k": 0,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": 37,
+      "pin": 2,
+      "stream": 2,
+      "span": 1,
+      "serialSpan": 1,
+      "priced": {
+        "rounds": 1,
+        "processors": 1,
+        "rows": 1,
+        "work": 1,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 2,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 4,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 8,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 16,
+            "lower": 1,
+            "upper": 1
+          }
+        ]
+      },
+      "tupleWork": 1,
+      "reductionWork": 0,
+      "totalRowWork": 1,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 0,
+      "uncachedTuples": "1",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 37,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 37,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 37,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 37,
+            "weight": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-5",
+      "n": 1,
+      "k": 1,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": null,
+      "pin": 2,
+      "stream": 2,
+      "span": 2,
+      "serialSpan": 3,
+      "priced": {
+        "rounds": 2,
+        "processors": 2,
+        "rows": 3,
+        "work": 3,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 2,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 4,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 8,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 16,
+            "lower": 2,
+            "upper": 2
+          }
+        ]
+      },
+      "tupleWork": 2,
+      "reductionWork": 1,
+      "totalRowWork": 3,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 1,
+      "uncachedTuples": "2",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-6",
+      "n": 1,
+      "k": 1,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": null,
+      "pin": 2,
+      "stream": 2,
+      "span": 2,
+      "serialSpan": 3,
+      "priced": {
+        "rounds": 2,
+        "processors": 2,
+        "rows": 3,
+        "work": 3,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 2,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 4,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 8,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 16,
+            "lower": 2,
+            "upper": 2
+          }
+        ]
+      },
+      "tupleWork": 2,
+      "reductionWork": 1,
+      "totalRowWork": 3,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 1,
+      "uncachedTuples": "2",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-7",
+      "n": 1,
+      "k": 0,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": 59,
+      "pin": 2,
+      "stream": 2,
+      "span": 1,
+      "serialSpan": 1,
+      "priced": {
+        "rounds": 1,
+        "processors": 1,
+        "rows": 1,
+        "work": 1,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 2,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 4,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 8,
+            "lower": 1,
+            "upper": 1
+          },
+          {
+            "P": 16,
+            "lower": 1,
+            "upper": 1
+          }
+        ]
+      },
+      "tupleWork": 1,
+      "reductionWork": 0,
+      "totalRowWork": 1,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 0,
+      "uncachedTuples": "1",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 59,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 59,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 59,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 1,
+          "merges": 0,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 59,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-8",
+      "n": 1,
+      "k": 1,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": 0,
+      "pin": 2,
+      "stream": 2,
+      "span": 2,
+      "serialSpan": 3,
+      "priced": {
+        "rounds": 2,
+        "processors": 2,
+        "rows": 3,
+        "work": 3,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 2,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 4,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 8,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 16,
+            "lower": 2,
+            "upper": 2
+          }
+        ]
+      },
+      "tupleWork": 2,
+      "reductionWork": 1,
+      "totalRowWork": 3,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 1,
+      "uncachedTuples": "2",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": {
+            "cost": 0,
+            "weight": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-9",
+      "n": 1,
+      "k": 1,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": null,
+      "pin": 2,
+      "stream": 2,
+      "span": 2,
+      "serialSpan": 3,
+      "priced": {
+        "rounds": 2,
+        "processors": 2,
+        "rows": 3,
+        "work": 3,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 2,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 4,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 8,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 16,
+            "lower": 2,
+            "upper": 2
+          }
+        ]
+      },
+      "tupleWork": 2,
+      "reductionWork": 1,
+      "totalRowWork": 3,
+      "depth": 0,
+      "localPinnedFloor": 1,
+      "maxFanout": 1,
+      "maxMatching": 0,
+      "maxBlockMultiplicity": 0,
+      "sumDelta": 1,
+      "uncachedTuples": "2",
+      "uncachedRows": "1",
+      "allCertified": true,
+      "maxPlannerStates": 0,
+      "maxLocalRows": 0,
+      "tableRows": 1,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 2,
+          "merges": 1,
+          "rows": 1,
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "peak": 2,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-0",
+      "n": 2,
+      "k": 2,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 10,
+      "stream": 10,
+      "span": 4,
+      "serialSpan": 11,
+      "priced": {
+        "rounds": 4,
+        "processors": 8,
+        "rows": 12,
+        "work": 15,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 15,
+            "upper": 15
+          },
+          {
+            "P": 2,
+            "lower": 8,
+            "upper": 8
+          },
+          {
+            "P": 4,
+            "lower": 4,
+            "upper": 5
+          },
+          {
+            "P": 8,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 16,
+            "lower": 4,
+            "upper": 4
+          }
+        ]
+      },
+      "tupleWork": 12,
+      "reductionWork": 3,
+      "totalRowWork": 15,
+      "depth": 1,
+      "localPinnedFloor": 9,
+      "maxFanout": 1,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 2,
+      "uncachedTuples": "12",
+      "uncachedRows": "9",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 10,
+      "tableRows": 9,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 10,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 6,
+          "peak": 6,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-1",
+      "n": 2,
+      "k": 1,
+      "width": 1,
+      "joinWidth": 1,
+      "baseCost": null,
+      "pin": 6,
+      "stream": 6,
+      "span": 3,
+      "serialSpan": 5,
+      "priced": {
+        "rounds": 3,
+        "processors": 4,
+        "rows": 6,
+        "work": 7,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 7,
+            "upper": 7
+          },
+          {
+            "P": 2,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 4,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 8,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 16,
+            "lower": 3,
+            "upper": 3
+          }
+        ]
+      },
+      "tupleWork": 6,
+      "reductionWork": 1,
+      "totalRowWork": 7,
+      "depth": 1,
+      "localPinnedFloor": 5,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 1,
+      "uncachedTuples": "6",
+      "uncachedRows": "5",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 6,
+      "tableRows": 5,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 2,
+          "peak": 6,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-2",
+      "n": 2,
+      "k": 1,
+      "width": 1,
+      "joinWidth": 1,
+      "baseCost": 204,
+      "pin": 6,
+      "stream": 6,
+      "span": 3,
+      "serialSpan": 5,
+      "priced": {
+        "rounds": 3,
+        "processors": 4,
+        "rows": 6,
+        "work": 7,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 7,
+            "upper": 7
+          },
+          {
+            "P": 2,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 4,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 8,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 16,
+            "lower": 3,
+            "upper": 3
+          }
+        ]
+      },
+      "tupleWork": 6,
+      "reductionWork": 1,
+      "totalRowWork": 7,
+      "depth": 1,
+      "localPinnedFloor": 5,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 1,
+      "uncachedTuples": "6",
+      "uncachedRows": "5",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 6,
+      "tableRows": 5,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 204,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 204,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 204,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 2,
+          "peak": 6,
+          "best": {
+            "cost": 204,
+            "weight": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-3",
+      "n": 2,
+      "k": 2,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 10,
+      "stream": 10,
+      "span": 4,
+      "serialSpan": 11,
+      "priced": {
+        "rounds": 4,
+        "processors": 8,
+        "rows": 12,
+        "work": 15,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 15,
+            "upper": 15
+          },
+          {
+            "P": 2,
+            "lower": 8,
+            "upper": 8
+          },
+          {
+            "P": 4,
+            "lower": 4,
+            "upper": 5
+          },
+          {
+            "P": 8,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 16,
+            "lower": 4,
+            "upper": 4
+          }
+        ]
+      },
+      "tupleWork": 12,
+      "reductionWork": 3,
+      "totalRowWork": 15,
+      "depth": 1,
+      "localPinnedFloor": 9,
+      "maxFanout": 1,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 2,
+      "uncachedTuples": "12",
+      "uncachedRows": "9",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 10,
+      "tableRows": 9,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 10,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 6,
+          "peak": 6,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-4",
+      "n": 2,
+      "k": 1,
+      "width": 1,
+      "joinWidth": 1,
+      "baseCost": 58,
+      "pin": 6,
+      "stream": 6,
+      "span": 3,
+      "serialSpan": 5,
+      "priced": {
+        "rounds": 3,
+        "processors": 4,
+        "rows": 6,
+        "work": 7,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 7,
+            "upper": 7
+          },
+          {
+            "P": 2,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 4,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 8,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 16,
+            "lower": 3,
+            "upper": 3
+          }
+        ]
+      },
+      "tupleWork": 6,
+      "reductionWork": 1,
+      "totalRowWork": 7,
+      "depth": 1,
+      "localPinnedFloor": 5,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 1,
+      "uncachedTuples": "6",
+      "uncachedRows": "5",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 6,
+      "tableRows": 5,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 58,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 58,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 58,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 2,
+          "peak": 6,
+          "best": {
+            "cost": 58,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-5",
+      "n": 2,
+      "k": 1,
+      "width": 1,
+      "joinWidth": 1,
+      "baseCost": 137,
+      "pin": 6,
+      "stream": 6,
+      "span": 3,
+      "serialSpan": 5,
+      "priced": {
+        "rounds": 3,
+        "processors": 4,
+        "rows": 6,
+        "work": 7,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 7,
+            "upper": 7
+          },
+          {
+            "P": 2,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 4,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 8,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 16,
+            "lower": 3,
+            "upper": 3
+          }
+        ]
+      },
+      "tupleWork": 6,
+      "reductionWork": 1,
+      "totalRowWork": 7,
+      "depth": 1,
+      "localPinnedFloor": 5,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 1,
+      "uncachedTuples": "6",
+      "uncachedRows": "5",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 6,
+      "tableRows": 5,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 137,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 137,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 137,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 2,
+          "peak": 6,
+          "best": {
+            "cost": 137,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-6",
+      "n": 2,
+      "k": 1,
+      "width": 1,
+      "joinWidth": 1,
+      "baseCost": 57,
+      "pin": 6,
+      "stream": 6,
+      "span": 3,
+      "serialSpan": 5,
+      "priced": {
+        "rounds": 3,
+        "processors": 4,
+        "rows": 6,
+        "work": 7,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 7,
+            "upper": 7
+          },
+          {
+            "P": 2,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 4,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 8,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 16,
+            "lower": 3,
+            "upper": 3
+          }
+        ]
+      },
+      "tupleWork": 6,
+      "reductionWork": 1,
+      "totalRowWork": 7,
+      "depth": 1,
+      "localPinnedFloor": 5,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 1,
+      "uncachedTuples": "6",
+      "uncachedRows": "5",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 6,
+      "tableRows": 5,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 57,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 57,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 57,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 2,
+          "peak": 6,
+          "best": {
+            "cost": 57,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-7",
+      "n": 2,
+      "k": 2,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": null,
+      "pin": 4,
+      "stream": 4,
+      "span": 3,
+      "serialSpan": 4,
+      "priced": {
+        "rounds": 3,
+        "processors": 4,
+        "rows": 6,
+        "work": 7,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 7,
+            "upper": 7
+          },
+          {
+            "P": 2,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 4,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 8,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 16,
+            "lower": 3,
+            "upper": 3
+          }
+        ]
+      },
+      "tupleWork": 5,
+      "reductionWork": 2,
+      "totalRowWork": 7,
+      "depth": 1,
+      "localPinnedFloor": 3,
+      "maxFanout": 1,
+      "maxMatching": 1,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 2,
+      "uncachedTuples": "5",
+      "uncachedRows": "3",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 4,
+      "tableRows": 3,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 5,
+          "merges": 2,
+          "rows": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 5,
+          "merges": 2,
+          "rows": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 5,
+          "merges": 2,
+          "rows": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 5,
+          "merges": 2,
+          "rows": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-8",
+      "n": 2,
+      "k": 1,
+      "width": 1,
+      "joinWidth": 1,
+      "baseCost": null,
+      "pin": 6,
+      "stream": 6,
+      "span": 3,
+      "serialSpan": 5,
+      "priced": {
+        "rounds": 3,
+        "processors": 4,
+        "rows": 6,
+        "work": 7,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 7,
+            "upper": 7
+          },
+          {
+            "P": 2,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 4,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 8,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 16,
+            "lower": 3,
+            "upper": 3
+          }
+        ]
+      },
+      "tupleWork": 6,
+      "reductionWork": 1,
+      "totalRowWork": 7,
+      "depth": 1,
+      "localPinnedFloor": 5,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 1,
+      "uncachedTuples": "6",
+      "uncachedRows": "5",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 6,
+      "tableRows": 5,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 0,
+          "peak": 4,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 6,
+          "merges": 1,
+          "rows": 5,
+          "hits": 0,
+          "misses": 5,
+          "evictions": 2,
+          "peak": 6,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-9",
+      "n": 2,
+      "k": 0,
+      "width": 0,
+      "joinWidth": 0,
+      "baseCost": 86,
+      "pin": 4,
+      "stream": 4,
+      "span": 2,
+      "serialSpan": 2,
+      "priced": {
+        "rounds": 2,
+        "processors": 2,
+        "rows": 3,
+        "work": 3,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 3,
+            "upper": 3
+          },
+          {
+            "P": 2,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 4,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 8,
+            "lower": 2,
+            "upper": 2
+          },
+          {
+            "P": 16,
+            "lower": 2,
+            "upper": 2
+          }
+        ]
+      },
+      "tupleWork": 3,
+      "reductionWork": 0,
+      "totalRowWork": 3,
+      "depth": 1,
+      "localPinnedFloor": 3,
+      "maxFanout": 1,
+      "maxMatching": 1,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 0,
+      "uncachedTuples": "3",
+      "uncachedRows": "3",
+      "allCertified": true,
+      "maxPlannerStates": 2,
+      "maxLocalRows": 4,
+      "tableRows": 3,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 3,
+          "merges": 0,
+          "rows": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 86,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 3,
+          "merges": 0,
+          "rows": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 86,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 3,
+          "merges": 0,
+          "rows": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 86,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 3,
+          "merges": 0,
+          "rows": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "peak": 4,
+          "best": {
+            "cost": 86,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-0",
+      "n": 3,
+      "k": 2,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 11,
+      "stream": 10,
+      "span": 5,
+      "serialSpan": 15,
+      "priced": {
+        "rounds": 5,
+        "processors": 10,
+        "rows": 14,
+        "work": 21,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 21,
+            "upper": 21
+          },
+          {
+            "P": 2,
+            "lower": 11,
+            "upper": 11
+          },
+          {
+            "P": 4,
+            "lower": 6,
+            "upper": 7
+          },
+          {
+            "P": 8,
+            "lower": 5,
+            "upper": 6
+          },
+          {
+            "P": 16,
+            "lower": 5,
+            "upper": 5
+          }
+        ]
+      },
+      "tupleWork": 18,
+      "reductionWork": 3,
+      "totalRowWork": 21,
+      "depth": 2,
+      "localPinnedFloor": 10,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 2,
+      "uncachedTuples": "20",
+      "uncachedRows": "17",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 10,
+      "tableRows": 15,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 18,
+          "merges": 3,
+          "rows": 15,
+          "hits": 0,
+          "misses": 15,
+          "evictions": 0,
+          "peak": 10,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 18,
+          "merges": 3,
+          "rows": 15,
+          "hits": 2,
+          "misses": 15,
+          "evictions": 0,
+          "peak": 7,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 14,
+          "peak": 7,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-1",
+      "n": 3,
+      "k": 1,
+      "width": 1,
+      "joinWidth": 1,
+      "baseCost": 107,
+      "pin": 7,
+      "stream": 6,
+      "span": 4,
+      "serialSpan": 7,
+      "priced": {
+        "rounds": 4,
+        "processors": 6,
+        "rows": 8,
+        "work": 11,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 11,
+            "upper": 11
+          },
+          {
+            "P": 2,
+            "lower": 6,
+            "upper": 6
+          },
+          {
+            "P": 4,
+            "lower": 4,
+            "upper": 5
+          },
+          {
+            "P": 8,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 16,
+            "lower": 4,
+            "upper": 4
+          }
+        ]
+      },
+      "tupleWork": 10,
+      "reductionWork": 1,
+      "totalRowWork": 11,
+      "depth": 2,
+      "localPinnedFloor": 6,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 1,
+      "uncachedTuples": "10",
+      "uncachedRows": "9",
+      "allCertified": true,
+      "maxPlannerStates": 4,
+      "maxLocalRows": 6,
+      "tableRows": 9,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 107,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 5,
+          "best": {
+            "cost": 107,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 5,
+          "best": {
+            "cost": 107,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 6,
+          "peak": 7,
+          "best": {
+            "cost": 107,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-2",
+      "n": 3,
+      "k": 2,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": 43,
+      "pin": 11,
+      "stream": 10,
+      "span": 5,
+      "serialSpan": 15,
+      "priced": {
+        "rounds": 5,
+        "processors": 10,
+        "rows": 14,
+        "work": 21,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 21,
+            "upper": 21
+          },
+          {
+            "P": 2,
+            "lower": 11,
+            "upper": 11
+          },
+          {
+            "P": 4,
+            "lower": 6,
+            "upper": 7
+          },
+          {
+            "P": 8,
+            "lower": 5,
+            "upper": 6
+          },
+          {
+            "P": 16,
+            "lower": 5,
+            "upper": 5
+          }
+        ]
+      },
+      "tupleWork": 18,
+      "reductionWork": 3,
+      "totalRowWork": 21,
+      "depth": 2,
+      "localPinnedFloor": 10,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 2,
+      "uncachedTuples": "20",
+      "uncachedRows": "17",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 10,
+      "tableRows": 15,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 18,
+          "merges": 3,
+          "rows": 15,
+          "hits": 0,
+          "misses": 15,
+          "evictions": 0,
+          "peak": 10,
+          "best": {
+            "cost": 43,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 18,
+          "merges": 3,
+          "rows": 15,
+          "hits": 2,
+          "misses": 15,
+          "evictions": 0,
+          "peak": 7,
+          "best": {
+            "cost": 43,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 43,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 14,
+          "peak": 7,
+          "best": {
+            "cost": 43,
+            "weight": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-3",
+      "n": 3,
+      "k": 2,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 11,
+      "stream": 10,
+      "span": 5,
+      "serialSpan": 13,
+      "priced": {
+        "rounds": 5,
+        "processors": 10,
+        "rows": 14,
+        "work": 19,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 19,
+            "upper": 19
+          },
+          {
+            "P": 2,
+            "lower": 10,
+            "upper": 10
+          },
+          {
+            "P": 4,
+            "lower": 5,
+            "upper": 7
+          },
+          {
+            "P": 8,
+            "lower": 5,
+            "upper": 6
+          },
+          {
+            "P": 16,
+            "lower": 5,
+            "upper": 5
+          }
+        ]
+      },
+      "tupleWork": 16,
+      "reductionWork": 3,
+      "totalRowWork": 19,
+      "depth": 2,
+      "localPinnedFloor": 10,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 2,
+      "uncachedTuples": "16",
+      "uncachedRows": "13",
+      "allCertified": true,
+      "maxPlannerStates": 4,
+      "maxLocalRows": 10,
+      "tableRows": 13,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 16,
+          "merges": 3,
+          "rows": 13,
+          "hits": 0,
+          "misses": 13,
+          "evictions": 0,
+          "peak": 10,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 16,
+          "merges": 3,
+          "rows": 13,
+          "hits": 0,
+          "misses": 13,
+          "evictions": 0,
+          "peak": 5,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 16,
+          "merges": 3,
+          "rows": 13,
+          "hits": 0,
+          "misses": 13,
+          "evictions": 0,
+          "peak": 5,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 16,
+          "merges": 3,
+          "rows": 13,
+          "hits": 0,
+          "misses": 13,
+          "evictions": 10,
+          "peak": 7,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-4",
+      "n": 3,
+      "k": 3,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 145,
+      "pin": 13,
+      "stream": 11,
+      "span": 6,
+      "serialSpan": 23,
+      "priced": {
+        "rounds": 6,
+        "processors": 12,
+        "rows": 20,
+        "work": 31,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 31,
+            "upper": 31
+          },
+          {
+            "P": 2,
+            "lower": 16,
+            "upper": 16
+          },
+          {
+            "P": 4,
+            "lower": 8,
+            "upper": 9
+          },
+          {
+            "P": 8,
+            "lower": 6,
+            "upper": 7
+          },
+          {
+            "P": 16,
+            "lower": 6,
+            "upper": 6
+          }
+        ]
+      },
+      "tupleWork": 24,
+      "reductionWork": 7,
+      "totalRowWork": 31,
+      "depth": 2,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 3,
+      "uncachedTuples": "32",
+      "uncachedRows": "25",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 17,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 24,
+          "merges": 7,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 145,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 24,
+          "merges": 7,
+          "rows": 17,
+          "hits": 8,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 12,
+          "best": {
+            "cost": 145,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 32,
+          "merges": 7,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 145,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 32,
+          "merges": 7,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 22,
+          "peak": 8,
+          "best": {
+            "cost": 145,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-5",
+      "n": 3,
+      "k": 1,
+      "width": 1,
+      "joinWidth": 1,
+      "baseCost": null,
+      "pin": 7,
+      "stream": 6,
+      "span": 4,
+      "serialSpan": 7,
+      "priced": {
+        "rounds": 4,
+        "processors": 6,
+        "rows": 8,
+        "work": 11,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 11,
+            "upper": 11
+          },
+          {
+            "P": 2,
+            "lower": 6,
+            "upper": 6
+          },
+          {
+            "P": 4,
+            "lower": 4,
+            "upper": 5
+          },
+          {
+            "P": 8,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 16,
+            "lower": 4,
+            "upper": 4
+          }
+        ]
+      },
+      "tupleWork": 10,
+      "reductionWork": 1,
+      "totalRowWork": 11,
+      "depth": 2,
+      "localPinnedFloor": 6,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 1,
+      "uncachedTuples": "10",
+      "uncachedRows": "9",
+      "allCertified": true,
+      "maxPlannerStates": 4,
+      "maxLocalRows": 6,
+      "tableRows": 9,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 5,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 5,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 6,
+          "peak": 7,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-6",
+      "n": 3,
+      "k": 2,
+      "width": 1,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 7,
+      "stream": 7,
+      "span": 5,
+      "serialSpan": 11,
+      "priced": {
+        "rounds": 5,
+        "processors": 6,
+        "rows": 10,
+        "work": 15,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 15,
+            "upper": 15
+          },
+          {
+            "P": 2,
+            "lower": 8,
+            "upper": 8
+          },
+          {
+            "P": 4,
+            "lower": 5,
+            "upper": 6
+          },
+          {
+            "P": 8,
+            "lower": 5,
+            "upper": 5
+          },
+          {
+            "P": 16,
+            "lower": 5,
+            "upper": 5
+          }
+        ]
+      },
+      "tupleWork": 12,
+      "reductionWork": 3,
+      "totalRowWork": 15,
+      "depth": 2,
+      "localPinnedFloor": 6,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 2,
+      "uncachedTuples": "16",
+      "uncachedRows": "13",
+      "allCertified": true,
+      "maxPlannerStates": 4,
+      "maxLocalRows": 7,
+      "tableRows": 9,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 7,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 12,
+          "merges": 3,
+          "rows": 9,
+          "hits": 4,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 16,
+          "merges": 3,
+          "rows": 13,
+          "hits": 0,
+          "misses": 13,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 16,
+          "merges": 3,
+          "rows": 13,
+          "hits": 0,
+          "misses": 13,
+          "evictions": 10,
+          "peak": 8,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-7",
+      "n": 3,
+      "k": 3,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 134,
+      "pin": 13,
+      "stream": 11,
+      "span": 6,
+      "serialSpan": 23,
+      "priced": {
+        "rounds": 6,
+        "processors": 12,
+        "rows": 20,
+        "work": 31,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 31,
+            "upper": 31
+          },
+          {
+            "P": 2,
+            "lower": 16,
+            "upper": 16
+          },
+          {
+            "P": 4,
+            "lower": 8,
+            "upper": 9
+          },
+          {
+            "P": 8,
+            "lower": 6,
+            "upper": 7
+          },
+          {
+            "P": 16,
+            "lower": 6,
+            "upper": 6
+          }
+        ]
+      },
+      "tupleWork": 24,
+      "reductionWork": 7,
+      "totalRowWork": 31,
+      "depth": 2,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 3,
+      "uncachedTuples": "32",
+      "uncachedRows": "25",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 17,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 24,
+          "merges": 7,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 134,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 24,
+          "merges": 7,
+          "rows": 17,
+          "hits": 8,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 12,
+          "best": {
+            "cost": 134,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 32,
+          "merges": 7,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 5,
+          "best": {
+            "cost": 134,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 32,
+          "merges": 7,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 22,
+          "peak": 7,
+          "best": {
+            "cost": 134,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-8",
+      "n": 3,
+      "k": 3,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 70,
+      "pin": 13,
+      "stream": 11,
+      "span": 6,
+      "serialSpan": 23,
+      "priced": {
+        "rounds": 6,
+        "processors": 12,
+        "rows": 20,
+        "work": 31,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 31,
+            "upper": 31
+          },
+          {
+            "P": 2,
+            "lower": 16,
+            "upper": 16
+          },
+          {
+            "P": 4,
+            "lower": 8,
+            "upper": 9
+          },
+          {
+            "P": 8,
+            "lower": 6,
+            "upper": 7
+          },
+          {
+            "P": 16,
+            "lower": 6,
+            "upper": 6
+          }
+        ]
+      },
+      "tupleWork": 24,
+      "reductionWork": 7,
+      "totalRowWork": 31,
+      "depth": 2,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 3,
+      "uncachedTuples": "32",
+      "uncachedRows": "25",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 17,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 24,
+          "merges": 7,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 70,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 24,
+          "merges": 7,
+          "rows": 17,
+          "hits": 8,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 12,
+          "best": {
+            "cost": 70,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 32,
+          "merges": 7,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 70,
+            "weight": 0
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 32,
+          "merges": 7,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 22,
+          "peak": 8,
+          "best": {
+            "cost": 70,
+            "weight": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-9",
+      "n": 3,
+      "k": 1,
+      "width": 1,
+      "joinWidth": 1,
+      "baseCost": null,
+      "pin": 7,
+      "stream": 6,
+      "span": 4,
+      "serialSpan": 7,
+      "priced": {
+        "rounds": 4,
+        "processors": 6,
+        "rows": 8,
+        "work": 11,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 11,
+            "upper": 11
+          },
+          {
+            "P": 2,
+            "lower": 6,
+            "upper": 6
+          },
+          {
+            "P": 4,
+            "lower": 4,
+            "upper": 5
+          },
+          {
+            "P": 8,
+            "lower": 4,
+            "upper": 4
+          },
+          {
+            "P": 16,
+            "lower": 4,
+            "upper": 4
+          }
+        ]
+      },
+      "tupleWork": 10,
+      "reductionWork": 1,
+      "totalRowWork": 11,
+      "depth": 2,
+      "localPinnedFloor": 6,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 1,
+      "uncachedTuples": "10",
+      "uncachedRows": "9",
+      "allCertified": true,
+      "maxPlannerStates": 4,
+      "maxLocalRows": 6,
+      "tableRows": 9,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 5,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "peak": 5,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 10,
+          "merges": 1,
+          "rows": 9,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 6,
+          "peak": 7,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-0",
+      "n": 4,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 229,
+      "pin": 17,
+      "stream": 15,
+      "span": 6,
+      "serialSpan": 23,
+      "priced": {
+        "rounds": 6,
+        "processors": 16,
+        "rows": 32,
+        "work": 47,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 47,
+            "upper": 47
+          },
+          {
+            "P": 2,
+            "lower": 24,
+            "upper": 24
+          },
+          {
+            "P": 4,
+            "lower": 12,
+            "upper": 13
+          },
+          {
+            "P": 8,
+            "lower": 6,
+            "upper": 8
+          },
+          {
+            "P": 16,
+            "lower": 6,
+            "upper": 6
+          }
+        ]
+      },
+      "tupleWork": 36,
+      "reductionWork": 11,
+      "totalRowWork": 47,
+      "depth": 2,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "52",
+      "uncachedRows": "41",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 25,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 36,
+          "merges": 11,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 15,
+          "best": {
+            "cost": 229,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 36,
+          "merges": 11,
+          "rows": 25,
+          "hits": 16,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 16,
+          "best": {
+            "cost": 229,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 52,
+          "merges": 11,
+          "rows": 41,
+          "hits": 0,
+          "misses": 41,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 229,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 52,
+          "merges": 11,
+          "rows": 41,
+          "hits": 0,
+          "misses": 41,
+          "evictions": 38,
+          "peak": 8,
+          "best": {
+            "cost": 229,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-1",
+      "n": 4,
+      "k": 3,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 13,
+      "stream": 11,
+      "span": 7,
+      "serialSpan": 27,
+      "priced": {
+        "rounds": 7,
+        "processors": 14,
+        "rows": 20,
+        "work": 37,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 37,
+            "upper": 37
+          },
+          {
+            "P": 2,
+            "lower": 19,
+            "upper": 19
+          },
+          {
+            "P": 4,
+            "lower": 10,
+            "upper": 11
+          },
+          {
+            "P": 8,
+            "lower": 7,
+            "upper": 8
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 7
+          }
+        ]
+      },
+      "tupleWork": 30,
+      "reductionWork": 7,
+      "totalRowWork": 37,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 3,
+      "uncachedTuples": "48",
+      "uncachedRows": "41",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 23,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 30,
+          "merges": 7,
+          "rows": 23,
+          "hits": 0,
+          "misses": 23,
+          "evictions": 0,
+          "peak": 11,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 30,
+          "merges": 7,
+          "rows": 23,
+          "hits": 10,
+          "misses": 23,
+          "evictions": 0,
+          "peak": 12,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 48,
+          "merges": 7,
+          "rows": 41,
+          "hits": 0,
+          "misses": 41,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 48,
+          "merges": 7,
+          "rows": 41,
+          "hits": 0,
+          "misses": 41,
+          "evictions": 38,
+          "peak": 8,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-2",
+      "n": 4,
+      "k": 2,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 11,
+      "stream": 10,
+      "span": 5,
+      "serialSpan": 13,
+      "priced": {
+        "rounds": 5,
+        "processors": 12,
+        "rows": 18,
+        "work": 23,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 23,
+            "upper": 23
+          },
+          {
+            "P": 2,
+            "lower": 12,
+            "upper": 12
+          },
+          {
+            "P": 4,
+            "lower": 6,
+            "upper": 8
+          },
+          {
+            "P": 8,
+            "lower": 5,
+            "upper": 6
+          },
+          {
+            "P": 16,
+            "lower": 5,
+            "upper": 5
+          }
+        ]
+      },
+      "tupleWork": 20,
+      "reductionWork": 3,
+      "totalRowWork": 23,
+      "depth": 2,
+      "localPinnedFloor": 10,
+      "maxFanout": 1,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 2,
+      "uncachedTuples": "20",
+      "uncachedRows": "17",
+      "allCertified": true,
+      "maxPlannerStates": 4,
+      "maxLocalRows": 10,
+      "tableRows": 17,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 10,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 14,
+          "peak": 7,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-3",
+      "n": 4,
+      "k": 3,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 13,
+      "stream": 11,
+      "span": 7,
+      "serialSpan": 25,
+      "priced": {
+        "rounds": 7,
+        "processors": 14,
+        "rows": 22,
+        "work": 35,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 35,
+            "upper": 35
+          },
+          {
+            "P": 2,
+            "lower": 18,
+            "upper": 18
+          },
+          {
+            "P": 4,
+            "lower": 9,
+            "upper": 11
+          },
+          {
+            "P": 8,
+            "lower": 7,
+            "upper": 8
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 7
+          }
+        ]
+      },
+      "tupleWork": 28,
+      "reductionWork": 7,
+      "totalRowWork": 35,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 3,
+      "uncachedTuples": "36",
+      "uncachedRows": "29",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 21,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 28,
+          "merges": 7,
+          "rows": 21,
+          "hits": 0,
+          "misses": 21,
+          "evictions": 0,
+          "peak": 11,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 28,
+          "merges": 7,
+          "rows": 21,
+          "hits": 8,
+          "misses": 21,
+          "evictions": 0,
+          "peak": 13,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 36,
+          "merges": 7,
+          "rows": 29,
+          "hits": 0,
+          "misses": 29,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 36,
+          "merges": 7,
+          "rows": 29,
+          "hits": 0,
+          "misses": 29,
+          "evictions": 26,
+          "peak": 8,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-4",
+      "n": 4,
+      "k": 3,
+      "width": 3,
+      "joinWidth": 3,
+      "baseCost": 348,
+      "pin": 23,
+      "stream": 19,
+      "span": 6,
+      "serialSpan": 27,
+      "priced": {
+        "rounds": 6,
+        "processors": 16,
+        "rows": 28,
+        "work": 43,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 43,
+            "upper": 43
+          },
+          {
+            "P": 2,
+            "lower": 22,
+            "upper": 22
+          },
+          {
+            "P": 4,
+            "lower": 11,
+            "upper": 12
+          },
+          {
+            "P": 8,
+            "lower": 6,
+            "upper": 8
+          },
+          {
+            "P": 16,
+            "lower": 6,
+            "upper": 6
+          }
+        ]
+      },
+      "tupleWork": 36,
+      "reductionWork": 7,
+      "totalRowWork": 43,
+      "depth": 2,
+      "localPinnedFloor": 17,
+      "maxFanout": 4,
+      "maxMatching": 8,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 3,
+      "uncachedTuples": "56",
+      "uncachedRows": "49",
+      "allCertified": true,
+      "maxPlannerStates": 256,
+      "maxLocalRows": 18,
+      "tableRows": 29,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 36,
+          "merges": 7,
+          "rows": 29,
+          "hits": 0,
+          "misses": 29,
+          "evictions": 0,
+          "peak": 19,
+          "best": {
+            "cost": 348,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 36,
+          "merges": 7,
+          "rows": 29,
+          "hits": 20,
+          "misses": 29,
+          "evictions": 0,
+          "peak": 13,
+          "best": {
+            "cost": 348,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 56,
+          "merges": 7,
+          "rows": 49,
+          "hits": 0,
+          "misses": 49,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 348,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 56,
+          "merges": 7,
+          "rows": 49,
+          "hits": 0,
+          "misses": 49,
+          "evictions": 46,
+          "peak": 7,
+          "best": {
+            "cost": 348,
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-5",
+      "n": 4,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 49,
+      "pin": 13,
+      "stream": 11,
+      "span": 8,
+      "serialSpan": 35,
+      "priced": {
+        "rounds": 8,
+        "processors": 16,
+        "rows": 24,
+        "work": 47,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 47,
+            "upper": 47
+          },
+          {
+            "P": 2,
+            "lower": 24,
+            "upper": 24
+          },
+          {
+            "P": 4,
+            "lower": 12,
+            "upper": 13
+          },
+          {
+            "P": 8,
+            "lower": 8,
+            "upper": 9
+          },
+          {
+            "P": 16,
+            "lower": 8,
+            "upper": 8
+          }
+        ]
+      },
+      "tupleWork": 36,
+      "reductionWork": 11,
+      "totalRowWork": 47,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "72",
+      "uncachedRows": "57",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 25,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 36,
+          "merges": 11,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 49,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 36,
+          "merges": 11,
+          "rows": 25,
+          "hits": 16,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 14,
+          "best": {
+            "cost": 49,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 72,
+          "merges": 15,
+          "rows": 57,
+          "hits": 0,
+          "misses": 57,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 49,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 72,
+          "merges": 15,
+          "rows": 57,
+          "hits": 0,
+          "misses": 57,
+          "evictions": 54,
+          "peak": 8,
+          "best": {
+            "cost": 49,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-6",
+      "n": 4,
+      "k": 3,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": 46,
+      "pin": 11,
+      "stream": 10,
+      "span": 5,
+      "serialSpan": 13,
+      "priced": {
+        "rounds": 5,
+        "processors": 12,
+        "rows": 20,
+        "work": 27,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 27,
+            "upper": 27
+          },
+          {
+            "P": 2,
+            "lower": 14,
+            "upper": 14
+          },
+          {
+            "P": 4,
+            "lower": 7,
+            "upper": 8
+          },
+          {
+            "P": 8,
+            "lower": 5,
+            "upper": 6
+          },
+          {
+            "P": 16,
+            "lower": 5,
+            "upper": 5
+          }
+        ]
+      },
+      "tupleWork": 22,
+      "reductionWork": 5,
+      "totalRowWork": 27,
+      "depth": 2,
+      "localPinnedFloor": 10,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 3,
+      "uncachedTuples": "26",
+      "uncachedRows": "21",
+      "allCertified": true,
+      "maxPlannerStates": 4,
+      "maxLocalRows": 10,
+      "tableRows": 17,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 22,
+          "merges": 5,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 10,
+          "best": {
+            "cost": 46,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 22,
+          "merges": 5,
+          "rows": 17,
+          "hits": 4,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 9,
+          "best": {
+            "cost": 46,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 26,
+          "merges": 5,
+          "rows": 21,
+          "hits": 0,
+          "misses": 21,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 46,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 26,
+          "merges": 5,
+          "rows": 21,
+          "hits": 0,
+          "misses": 21,
+          "evictions": 18,
+          "peak": 8,
+          "best": {
+            "cost": 46,
+            "weight": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-7",
+      "n": 4,
+      "k": 2,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": 503,
+      "pin": 9,
+      "stream": 8,
+      "span": 6,
+      "serialSpan": 15,
+      "priced": {
+        "rounds": 6,
+        "processors": 8,
+        "rows": 12,
+        "work": 21,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 21,
+            "upper": 21
+          },
+          {
+            "P": 2,
+            "lower": 11,
+            "upper": 11
+          },
+          {
+            "P": 4,
+            "lower": 6,
+            "upper": 7
+          },
+          {
+            "P": 8,
+            "lower": 6,
+            "upper": 6
+          },
+          {
+            "P": 16,
+            "lower": 6,
+            "upper": 6
+          }
+        ]
+      },
+      "tupleWork": 18,
+      "reductionWork": 3,
+      "totalRowWork": 21,
+      "depth": 3,
+      "localPinnedFloor": 8,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 2,
+      "uncachedTuples": "24",
+      "uncachedRows": "21",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 8,
+      "tableRows": 15,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 18,
+          "merges": 3,
+          "rows": 15,
+          "hits": 0,
+          "misses": 15,
+          "evictions": 0,
+          "peak": 8,
+          "best": {
+            "cost": 503,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 18,
+          "merges": 3,
+          "rows": 15,
+          "hits": 6,
+          "misses": 15,
+          "evictions": 0,
+          "peak": 9,
+          "best": {
+            "cost": 503,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 24,
+          "merges": 3,
+          "rows": 21,
+          "hits": 0,
+          "misses": 21,
+          "evictions": 0,
+          "peak": 6,
+          "best": {
+            "cost": 503,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 24,
+          "merges": 3,
+          "rows": 21,
+          "hits": 0,
+          "misses": 21,
+          "evictions": 18,
+          "peak": 8,
+          "best": {
+            "cost": 503,
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-8",
+      "n": 4,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 17,
+      "stream": 15,
+      "span": 6,
+      "serialSpan": 23,
+      "priced": {
+        "rounds": 6,
+        "processors": 16,
+        "rows": 32,
+        "work": 47,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 47,
+            "upper": 47
+          },
+          {
+            "P": 2,
+            "lower": 24,
+            "upper": 24
+          },
+          {
+            "P": 4,
+            "lower": 12,
+            "upper": 13
+          },
+          {
+            "P": 8,
+            "lower": 6,
+            "upper": 8
+          },
+          {
+            "P": 16,
+            "lower": 6,
+            "upper": 6
+          }
+        ]
+      },
+      "tupleWork": 36,
+      "reductionWork": 11,
+      "totalRowWork": 47,
+      "depth": 2,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "52",
+      "uncachedRows": "41",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 25,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 36,
+          "merges": 11,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 15,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 36,
+          "merges": 11,
+          "rows": 25,
+          "hits": 16,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 20,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 52,
+          "merges": 11,
+          "rows": 41,
+          "hits": 0,
+          "misses": 41,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 52,
+          "merges": 11,
+          "rows": 41,
+          "hits": 0,
+          "misses": 41,
+          "evictions": 38,
+          "peak": 8,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-9",
+      "n": 4,
+      "k": 2,
+      "width": 1,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 7,
+      "stream": 7,
+      "span": 6,
+      "serialSpan": 13,
+      "priced": {
+        "rounds": 6,
+        "processors": 8,
+        "rows": 12,
+        "work": 19,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 19,
+            "upper": 19
+          },
+          {
+            "P": 2,
+            "lower": 10,
+            "upper": 10
+          },
+          {
+            "P": 4,
+            "lower": 6,
+            "upper": 7
+          },
+          {
+            "P": 8,
+            "lower": 6,
+            "upper": 6
+          },
+          {
+            "P": 16,
+            "lower": 6,
+            "upper": 6
+          }
+        ]
+      },
+      "tupleWork": 16,
+      "reductionWork": 3,
+      "totalRowWork": 19,
+      "depth": 3,
+      "localPinnedFloor": 6,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 2,
+      "uncachedTuples": "20",
+      "uncachedRows": "17",
+      "allCertified": true,
+      "maxPlannerStates": 4,
+      "maxLocalRows": 7,
+      "tableRows": 13,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 16,
+          "merges": 3,
+          "rows": 13,
+          "hits": 0,
+          "misses": 13,
+          "evictions": 0,
+          "peak": 7,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 16,
+          "merges": 3,
+          "rows": 13,
+          "hits": 4,
+          "misses": 13,
+          "evictions": 0,
+          "peak": 9,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "peak": 6,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 20,
+          "merges": 3,
+          "rows": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 14,
+          "peak": 8,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-0",
+      "n": 5,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 13,
+      "stream": 12,
+      "span": 7,
+      "serialSpan": 19,
+      "priced": {
+        "rounds": 7,
+        "processors": 18,
+        "rows": 26,
+        "work": 39,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 39,
+            "upper": 39
+          },
+          {
+            "P": 2,
+            "lower": 20,
+            "upper": 20
+          },
+          {
+            "P": 4,
+            "lower": 10,
+            "upper": 12
+          },
+          {
+            "P": 8,
+            "lower": 7,
+            "upper": 9
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 8
+          }
+        ]
+      },
+      "tupleWork": 32,
+      "reductionWork": 7,
+      "totalRowWork": 39,
+      "depth": 3,
+      "localPinnedFloor": 10,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "46",
+      "uncachedRows": "37",
+      "allCertified": true,
+      "maxPlannerStates": 4,
+      "maxLocalRows": 10,
+      "tableRows": 25,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 32,
+          "merges": 7,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 12,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 32,
+          "merges": 7,
+          "rows": 25,
+          "hits": 4,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 10,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 46,
+          "merges": 9,
+          "rows": 37,
+          "hits": 0,
+          "misses": 37,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 46,
+          "merges": 9,
+          "rows": 37,
+          "hits": 0,
+          "misses": 37,
+          "evictions": 34,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-1",
+      "n": 5,
+      "k": 5,
+      "width": 4,
+      "joinWidth": 5,
+      "baseCost": 114,
+      "pin": 37,
+      "stream": 23,
+      "span": 10,
+      "serialSpan": 103,
+      "priced": {
+        "rounds": 10,
+        "processors": 32,
+        "rows": 60,
+        "work": 119,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 119,
+            "upper": 119
+          },
+          {
+            "P": 2,
+            "lower": 60,
+            "upper": 60
+          },
+          {
+            "P": 4,
+            "lower": 30,
+            "upper": 31
+          },
+          {
+            "P": 8,
+            "lower": 15,
+            "upper": 18
+          },
+          {
+            "P": 16,
+            "lower": 10,
+            "upper": 12
+          }
+        ]
+      },
+      "tupleWork": 88,
+      "reductionWork": 31,
+      "totalRowWork": 119,
+      "depth": 4,
+      "localPinnedFloor": 36,
+      "maxFanout": 8,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 5,
+      "uncachedTuples": "200",
+      "uncachedRows": "169",
+      "allCertified": true,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 23,
+      "tableRows": 57,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 88,
+          "merges": 31,
+          "rows": 57,
+          "hits": 0,
+          "misses": 57,
+          "evictions": 0,
+          "peak": 23,
+          "best": {
+            "cost": 114,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 88,
+          "merges": 31,
+          "rows": 57,
+          "hits": 80,
+          "misses": 57,
+          "evictions": 0,
+          "peak": 31,
+          "best": {
+            "cost": 114,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 200,
+          "merges": 31,
+          "rows": 169,
+          "hits": 0,
+          "misses": 169,
+          "evictions": 0,
+          "peak": 7,
+          "best": {
+            "cost": 114,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 200,
+          "merges": 31,
+          "rows": 169,
+          "hits": 0,
+          "misses": 169,
+          "evictions": 166,
+          "peak": 9,
+          "best": {
+            "cost": 114,
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-2",
+      "n": 5,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 15,
+      "stream": 12,
+      "span": 8,
+      "serialSpan": 35,
+      "priced": {
+        "rounds": 8,
+        "processors": 18,
+        "rows": 30,
+        "work": 53,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 53,
+            "upper": 53
+          },
+          {
+            "P": 2,
+            "lower": 27,
+            "upper": 27
+          },
+          {
+            "P": 4,
+            "lower": 14,
+            "upper": 15
+          },
+          {
+            "P": 8,
+            "lower": 8,
+            "upper": 11
+          },
+          {
+            "P": 16,
+            "lower": 8,
+            "upper": 9
+          }
+        ]
+      },
+      "tupleWork": 42,
+      "reductionWork": 11,
+      "totalRowWork": 53,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "80",
+      "uncachedRows": "65",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 31,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 42,
+          "merges": 11,
+          "rows": 31,
+          "hits": 0,
+          "misses": 31,
+          "evictions": 0,
+          "peak": 12,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 42,
+          "merges": 11,
+          "rows": 31,
+          "hits": 18,
+          "misses": 31,
+          "evictions": 0,
+          "peak": 18,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 80,
+          "merges": 15,
+          "rows": 65,
+          "hits": 0,
+          "misses": 65,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 80,
+          "merges": 15,
+          "rows": 65,
+          "hits": 0,
+          "misses": 65,
+          "evictions": 62,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-3",
+      "n": 5,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 13,
+      "stream": 11,
+      "span": 9,
+      "serialSpan": 37,
+      "priced": {
+        "rounds": 9,
+        "processors": 18,
+        "rows": 26,
+        "work": 51,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 51,
+            "upper": 51
+          },
+          {
+            "P": 2,
+            "lower": 26,
+            "upper": 26
+          },
+          {
+            "P": 4,
+            "lower": 13,
+            "upper": 15
+          },
+          {
+            "P": 8,
+            "lower": 9,
+            "upper": 11
+          },
+          {
+            "P": 16,
+            "lower": 9,
+            "upper": 10
+          }
+        ]
+      },
+      "tupleWork": 40,
+      "reductionWork": 11,
+      "totalRowWork": 51,
+      "depth": 4,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "76",
+      "uncachedRows": "61",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 29,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 40,
+          "merges": 11,
+          "rows": 29,
+          "hits": 0,
+          "misses": 29,
+          "evictions": 0,
+          "peak": 11,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 40,
+          "merges": 11,
+          "rows": 29,
+          "hits": 16,
+          "misses": 29,
+          "evictions": 0,
+          "peak": 17,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 76,
+          "merges": 15,
+          "rows": 61,
+          "hits": 0,
+          "misses": 61,
+          "evictions": 0,
+          "peak": 7,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 76,
+          "merges": 15,
+          "rows": 61,
+          "hits": 0,
+          "misses": 61,
+          "evictions": 58,
+          "peak": 9,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-4",
+      "n": 5,
+      "k": 5,
+      "width": 4,
+      "joinWidth": 5,
+      "baseCost": 327,
+      "pin": 41,
+      "stream": 35,
+      "span": 9,
+      "serialSpan": 99,
+      "priced": {
+        "rounds": 9,
+        "processors": 32,
+        "rows": 68,
+        "work": 131,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 131,
+            "upper": 131
+          },
+          {
+            "P": 2,
+            "lower": 66,
+            "upper": 66
+          },
+          {
+            "P": 4,
+            "lower": 33,
+            "upper": 34
+          },
+          {
+            "P": 8,
+            "lower": 17,
+            "upper": 19
+          },
+          {
+            "P": 16,
+            "lower": 9,
+            "upper": 12
+          }
+        ]
+      },
+      "tupleWork": 100,
+      "reductionWork": 31,
+      "totalRowWork": 131,
+      "depth": 3,
+      "localPinnedFloor": 36,
+      "maxFanout": 8,
+      "maxMatching": 16,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 5,
+      "uncachedTuples": "224",
+      "uncachedRows": "193",
+      "allCertified": true,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 34,
+      "tableRows": 69,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 100,
+          "merges": 31,
+          "rows": 69,
+          "hits": 0,
+          "misses": 69,
+          "evictions": 0,
+          "peak": 35,
+          "best": {
+            "cost": 327,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 100,
+          "merges": 31,
+          "rows": 69,
+          "hits": 92,
+          "misses": 69,
+          "evictions": 0,
+          "peak": 24,
+          "best": {
+            "cost": 327,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 224,
+          "merges": 31,
+          "rows": 193,
+          "hits": 0,
+          "misses": 193,
+          "evictions": 0,
+          "peak": 8,
+          "best": {
+            "cost": 327,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 224,
+          "merges": 31,
+          "rows": 193,
+          "hits": 0,
+          "misses": 193,
+          "evictions": 190,
+          "peak": 9,
+          "best": {
+            "cost": 327,
+            "weight": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-5",
+      "n": 5,
+      "k": 5,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 13,
+      "stream": 11,
+      "span": 10,
+      "serialSpan": 47,
+      "priced": {
+        "rounds": 10,
+        "processors": 20,
+        "rows": 28,
+        "work": 63,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 63,
+            "upper": 63
+          },
+          {
+            "P": 2,
+            "lower": 32,
+            "upper": 32
+          },
+          {
+            "P": 4,
+            "lower": 16,
+            "upper": 17
+          },
+          {
+            "P": 8,
+            "lower": 10,
+            "upper": 12
+          },
+          {
+            "P": 16,
+            "lower": 10,
+            "upper": 11
+          }
+        ]
+      },
+      "tupleWork": 48,
+      "reductionWork": 15,
+      "totalRowWork": 63,
+      "depth": 4,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 5,
+      "uncachedTuples": "152",
+      "uncachedRows": "121",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 33,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 48,
+          "merges": 15,
+          "rows": 33,
+          "hits": 0,
+          "misses": 33,
+          "evictions": 0,
+          "peak": 11,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 48,
+          "merges": 15,
+          "rows": 33,
+          "hits": 24,
+          "misses": 33,
+          "evictions": 0,
+          "peak": 15,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 152,
+          "merges": 31,
+          "rows": 121,
+          "hits": 0,
+          "misses": 121,
+          "evictions": 0,
+          "peak": 7,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 152,
+          "merges": 31,
+          "rows": 121,
+          "hits": 0,
+          "misses": 121,
+          "evictions": 118,
+          "peak": 9,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-6",
+      "n": 5,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 17,
+      "stream": 15,
+      "span": 7,
+      "serialSpan": 27,
+      "priced": {
+        "rounds": 7,
+        "processors": 18,
+        "rows": 30,
+        "work": 53,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 53,
+            "upper": 53
+          },
+          {
+            "P": 2,
+            "lower": 27,
+            "upper": 27
+          },
+          {
+            "P": 4,
+            "lower": 14,
+            "upper": 15
+          },
+          {
+            "P": 8,
+            "lower": 7,
+            "upper": 11
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 8
+          }
+        ]
+      },
+      "tupleWork": 42,
+      "reductionWork": 11,
+      "totalRowWork": 53,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "68",
+      "uncachedRows": "57",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 31,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 42,
+          "merges": 11,
+          "rows": 31,
+          "hits": 0,
+          "misses": 31,
+          "evictions": 0,
+          "peak": 15,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 42,
+          "merges": 11,
+          "rows": 31,
+          "hits": 18,
+          "misses": 31,
+          "evictions": 0,
+          "peak": 18,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 68,
+          "merges": 11,
+          "rows": 57,
+          "hits": 0,
+          "misses": 57,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 68,
+          "merges": 11,
+          "rows": 57,
+          "hits": 0,
+          "misses": 57,
+          "evictions": 54,
+          "peak": 9,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-7",
+      "n": 5,
+      "k": 2,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 9,
+      "stream": 8,
+      "span": 7,
+      "serialSpan": 17,
+      "priced": {
+        "rounds": 7,
+        "processors": 10,
+        "rows": 14,
+        "work": 25,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 25,
+            "upper": 25
+          },
+          {
+            "P": 2,
+            "lower": 13,
+            "upper": 13
+          },
+          {
+            "P": 4,
+            "lower": 7,
+            "upper": 9
+          },
+          {
+            "P": 8,
+            "lower": 7,
+            "upper": 8
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 7
+          }
+        ]
+      },
+      "tupleWork": 22,
+      "reductionWork": 3,
+      "totalRowWork": 25,
+      "depth": 4,
+      "localPinnedFloor": 8,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 2,
+      "uncachedTuples": "28",
+      "uncachedRows": "25",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 8,
+      "tableRows": 19,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 22,
+          "merges": 3,
+          "rows": 19,
+          "hits": 0,
+          "misses": 19,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 22,
+          "merges": 3,
+          "rows": 19,
+          "hits": 6,
+          "misses": 19,
+          "evictions": 0,
+          "peak": 10,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 28,
+          "merges": 3,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 0,
+          "peak": 7,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 28,
+          "merges": 3,
+          "rows": 25,
+          "hits": 0,
+          "misses": 25,
+          "evictions": 22,
+          "peak": 9,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-8",
+      "n": 5,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 17,
+      "stream": 15,
+      "span": 7,
+      "serialSpan": 27,
+      "priced": {
+        "rounds": 7,
+        "processors": 18,
+        "rows": 30,
+        "work": 53,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 53,
+            "upper": 53
+          },
+          {
+            "P": 2,
+            "lower": 27,
+            "upper": 27
+          },
+          {
+            "P": 4,
+            "lower": 14,
+            "upper": 15
+          },
+          {
+            "P": 8,
+            "lower": 7,
+            "upper": 11
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 8
+          }
+        ]
+      },
+      "tupleWork": 42,
+      "reductionWork": 11,
+      "totalRowWork": 53,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "68",
+      "uncachedRows": "57",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 31,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 42,
+          "merges": 11,
+          "rows": 31,
+          "hits": 0,
+          "misses": 31,
+          "evictions": 0,
+          "peak": 15,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 42,
+          "merges": 11,
+          "rows": 31,
+          "hits": 18,
+          "misses": 31,
+          "evictions": 0,
+          "peak": 22,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 68,
+          "merges": 11,
+          "rows": 57,
+          "hits": 0,
+          "misses": 57,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 68,
+          "merges": 11,
+          "rows": 57,
+          "hits": 0,
+          "misses": 57,
+          "evictions": 54,
+          "peak": 9,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-9",
+      "n": 5,
+      "k": 5,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 13,
+      "stream": 11,
+      "span": 10,
+      "serialSpan": 47,
+      "priced": {
+        "rounds": 10,
+        "processors": 20,
+        "rows": 28,
+        "work": 63,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 63,
+            "upper": 63
+          },
+          {
+            "P": 2,
+            "lower": 32,
+            "upper": 32
+          },
+          {
+            "P": 4,
+            "lower": 16,
+            "upper": 17
+          },
+          {
+            "P": 8,
+            "lower": 10,
+            "upper": 12
+          },
+          {
+            "P": 16,
+            "lower": 10,
+            "upper": 11
+          }
+        ]
+      },
+      "tupleWork": 48,
+      "reductionWork": 15,
+      "totalRowWork": 63,
+      "depth": 4,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 5,
+      "uncachedTuples": "152",
+      "uncachedRows": "121",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 33,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 48,
+          "merges": 15,
+          "rows": 33,
+          "hits": 0,
+          "misses": 33,
+          "evictions": 0,
+          "peak": 11,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 48,
+          "merges": 15,
+          "rows": 33,
+          "hits": 24,
+          "misses": 33,
+          "evictions": 0,
+          "peak": 19,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 152,
+          "merges": 31,
+          "rows": 121,
+          "hits": 0,
+          "misses": 121,
+          "evictions": 0,
+          "peak": 7,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 152,
+          "merges": 31,
+          "rows": 121,
+          "hits": 0,
+          "misses": 121,
+          "evictions": 118,
+          "peak": 9,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-0",
+      "n": 6,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 64,
+      "pin": 13,
+      "stream": 11,
+      "span": 7,
+      "serialSpan": 25,
+      "priced": {
+        "rounds": 7,
+        "processors": 18,
+        "rows": 30,
+        "work": 49,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 49,
+            "upper": 49
+          },
+          {
+            "P": 2,
+            "lower": 25,
+            "upper": 25
+          },
+          {
+            "P": 4,
+            "lower": 13,
+            "upper": 15
+          },
+          {
+            "P": 8,
+            "lower": 7,
+            "upper": 10
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 8
+          }
+        ]
+      },
+      "tupleWork": 40,
+      "reductionWork": 9,
+      "totalRowWork": 49,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "54",
+      "uncachedRows": "45",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 31,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 40,
+          "merges": 9,
+          "rows": 31,
+          "hits": 0,
+          "misses": 31,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 64,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 40,
+          "merges": 9,
+          "rows": 31,
+          "hits": 14,
+          "misses": 31,
+          "evictions": 0,
+          "peak": 20,
+          "best": {
+            "cost": 64,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 54,
+          "merges": 9,
+          "rows": 45,
+          "hits": 0,
+          "misses": 45,
+          "evictions": 0,
+          "peak": 8,
+          "best": {
+            "cost": 64,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 54,
+          "merges": 9,
+          "rows": 45,
+          "hits": 0,
+          "misses": 45,
+          "evictions": 42,
+          "peak": 10,
+          "best": {
+            "cost": 64,
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-1",
+      "n": 6,
+      "k": 6,
+      "width": 6,
+      "joinWidth": 6,
+      "baseCost": null,
+      "pin": 85,
+      "stream": 70,
+      "span": 12,
+      "serialSpan": 231,
+      "priced": {
+        "rounds": 12,
+        "processors": 64,
+        "rows": 140,
+        "work": 251,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 251,
+            "upper": 251
+          },
+          {
+            "P": 2,
+            "lower": 126,
+            "upper": 126
+          },
+          {
+            "P": 4,
+            "lower": 63,
+            "upper": 64
+          },
+          {
+            "P": 8,
+            "lower": 32,
+            "upper": 34
+          },
+          {
+            "P": 16,
+            "lower": 16,
+            "upper": 20
+          }
+        ]
+      },
+      "tupleWork": 188,
+      "reductionWork": 63,
+      "totalRowWork": 251,
+      "depth": 5,
+      "localPinnedFloor": 84,
+      "maxFanout": 16,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 6,
+      "uncachedTuples": "488",
+      "uncachedRows": "425",
+      "allCertified": false,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 70,
+      "tableRows": 125,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 188,
+          "merges": 63,
+          "rows": 125,
+          "hits": 0,
+          "misses": 125,
+          "evictions": 0,
+          "peak": 70,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 188,
+          "merges": 63,
+          "rows": 125,
+          "hits": 204,
+          "misses": 125,
+          "evictions": 0,
+          "peak": 27,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 488,
+          "merges": 63,
+          "rows": 425,
+          "hits": 0,
+          "misses": 425,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 488,
+          "merges": 63,
+          "rows": 425,
+          "hits": 0,
+          "misses": 425,
+          "evictions": 422,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-2",
+      "n": 6,
+      "k": 5,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 17,
+      "stream": 15,
+      "span": 8,
+      "serialSpan": 35,
+      "priced": {
+        "rounds": 8,
+        "processors": 22,
+        "rows": 34,
+        "work": 69,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 69,
+            "upper": 69
+          },
+          {
+            "P": 2,
+            "lower": 35,
+            "upper": 35
+          },
+          {
+            "P": 4,
+            "lower": 18,
+            "upper": 19
+          },
+          {
+            "P": 8,
+            "lower": 9,
+            "upper": 13
+          },
+          {
+            "P": 16,
+            "lower": 8,
+            "upper": 9
+          }
+        ]
+      },
+      "tupleWork": 54,
+      "reductionWork": 15,
+      "totalRowWork": 69,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 5,
+      "uncachedTuples": "108",
+      "uncachedRows": "89",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 39,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 54,
+          "merges": 15,
+          "rows": 39,
+          "hits": 0,
+          "misses": 39,
+          "evictions": 0,
+          "peak": 15,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 54,
+          "merges": 15,
+          "rows": 39,
+          "hits": 26,
+          "misses": 39,
+          "evictions": 0,
+          "peak": 16,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 108,
+          "merges": 19,
+          "rows": 89,
+          "hits": 0,
+          "misses": 89,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 108,
+          "merges": 19,
+          "rows": 89,
+          "hits": 0,
+          "misses": 89,
+          "evictions": 86,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-3",
+      "n": 6,
+      "k": 3,
+      "width": 2,
+      "joinWidth": 2,
+      "baseCost": null,
+      "pin": 11,
+      "stream": 10,
+      "span": 9,
+      "serialSpan": 22,
+      "priced": {
+        "rounds": 9,
+        "processors": 16,
+        "rows": 20,
+        "work": 34,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 34,
+            "upper": 34
+          },
+          {
+            "P": 2,
+            "lower": 17,
+            "upper": 18
+          },
+          {
+            "P": 4,
+            "lower": 9,
+            "upper": 12
+          },
+          {
+            "P": 8,
+            "lower": 9,
+            "upper": 10
+          },
+          {
+            "P": 16,
+            "lower": 9,
+            "upper": 9
+          }
+        ]
+      },
+      "tupleWork": 30,
+      "reductionWork": 4,
+      "totalRowWork": 34,
+      "depth": 5,
+      "localPinnedFloor": 10,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 3,
+      "uncachedTuples": "56",
+      "uncachedRows": "49",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 10,
+      "tableRows": 26,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 30,
+          "merges": 4,
+          "rows": 26,
+          "hits": 0,
+          "misses": 26,
+          "evictions": 0,
+          "peak": 10,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 30,
+          "merges": 4,
+          "rows": 26,
+          "hits": 3,
+          "misses": 26,
+          "evictions": 0,
+          "peak": 9,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 56,
+          "merges": 7,
+          "rows": 49,
+          "hits": 0,
+          "misses": 49,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 56,
+          "merges": 7,
+          "rows": 49,
+          "hits": 0,
+          "misses": 49,
+          "evictions": 46,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-4",
+      "n": 6,
+      "k": 4,
+      "width": 4,
+      "joinWidth": 4,
+      "baseCost": 296,
+      "pin": 43,
+      "stream": 35,
+      "span": 8,
+      "serialSpan": 59,
+      "priced": {
+        "rounds": 8,
+        "processors": 32,
+        "rows": 54,
+        "work": 97,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 97,
+            "upper": 97
+          },
+          {
+            "P": 2,
+            "lower": 49,
+            "upper": 49
+          },
+          {
+            "P": 4,
+            "lower": 25,
+            "upper": 26
+          },
+          {
+            "P": 8,
+            "lower": 13,
+            "upper": 15
+          },
+          {
+            "P": 16,
+            "lower": 8,
+            "upper": 10
+          }
+        ]
+      },
+      "tupleWork": 82,
+      "reductionWork": 15,
+      "totalRowWork": 97,
+      "depth": 3,
+      "localPinnedFloor": 33,
+      "maxFanout": 8,
+      "maxMatching": 16,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 4,
+      "uncachedTuples": "176",
+      "uncachedRows": "161",
+      "allCertified": true,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 34,
+      "tableRows": 67,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 82,
+          "merges": 15,
+          "rows": 67,
+          "hits": 0,
+          "misses": 67,
+          "evictions": 0,
+          "peak": 35,
+          "best": {
+            "cost": 296,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 82,
+          "merges": 15,
+          "rows": 67,
+          "hits": 62,
+          "misses": 67,
+          "evictions": 0,
+          "peak": 28,
+          "best": {
+            "cost": 296,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 176,
+          "merges": 15,
+          "rows": 161,
+          "hits": 0,
+          "misses": 161,
+          "evictions": 0,
+          "peak": 8,
+          "best": {
+            "cost": 296,
+            "weight": 2
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 176,
+          "merges": 15,
+          "rows": 161,
+          "hits": 0,
+          "misses": 161,
+          "evictions": 158,
+          "peak": 8,
+          "best": {
+            "cost": 296,
+            "weight": 2
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-5",
+      "n": 6,
+      "k": 6,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 13,
+      "stream": 11,
+      "span": 12,
+      "serialSpan": 59,
+      "priced": {
+        "rounds": 12,
+        "processors": 24,
+        "rows": 32,
+        "work": 79,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 79,
+            "upper": 79
+          },
+          {
+            "P": 2,
+            "lower": 40,
+            "upper": 40
+          },
+          {
+            "P": 4,
+            "lower": 20,
+            "upper": 21
+          },
+          {
+            "P": 8,
+            "lower": 12,
+            "upper": 14
+          },
+          {
+            "P": 16,
+            "lower": 12,
+            "upper": 13
+          }
+        ]
+      },
+      "tupleWork": 60,
+      "reductionWork": 19,
+      "totalRowWork": 79,
+      "depth": 5,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 6,
+      "uncachedTuples": "312",
+      "uncachedRows": "249",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 41,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 60,
+          "merges": 19,
+          "rows": 41,
+          "hits": 0,
+          "misses": 41,
+          "evictions": 0,
+          "peak": 11,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 60,
+          "merges": 19,
+          "rows": 41,
+          "hits": 32,
+          "misses": 41,
+          "evictions": 0,
+          "peak": 16,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 312,
+          "merges": 63,
+          "rows": 249,
+          "hits": 0,
+          "misses": 249,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 312,
+          "merges": 63,
+          "rows": 249,
+          "hits": 0,
+          "misses": 249,
+          "evictions": 246,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-6",
+      "n": 6,
+      "k": 3,
+      "width": 3,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 17,
+      "stream": 14,
+      "span": 7,
+      "serialSpan": 29,
+      "priced": {
+        "rounds": 7,
+        "processors": 16,
+        "rows": 25,
+        "work": 44,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 44,
+            "upper": 44
+          },
+          {
+            "P": 2,
+            "lower": 22,
+            "upper": 23
+          },
+          {
+            "P": 4,
+            "lower": 11,
+            "upper": 14
+          },
+          {
+            "P": 8,
+            "lower": 7,
+            "upper": 10
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 7
+          }
+        ]
+      },
+      "tupleWork": 37,
+      "reductionWork": 7,
+      "totalRowWork": 44,
+      "depth": 3,
+      "localPinnedFloor": 16,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 3,
+      "uncachedTuples": "52",
+      "uncachedRows": "45",
+      "allCertified": true,
+      "maxPlannerStates": 256,
+      "maxLocalRows": 14,
+      "tableRows": 30,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 37,
+          "merges": 7,
+          "rows": 30,
+          "hits": 0,
+          "misses": 30,
+          "evictions": 0,
+          "peak": 14,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 37,
+          "merges": 7,
+          "rows": 30,
+          "hits": 13,
+          "misses": 30,
+          "evictions": 0,
+          "peak": 16,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 52,
+          "merges": 7,
+          "rows": 45,
+          "hits": 0,
+          "misses": 45,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 52,
+          "merges": 7,
+          "rows": 45,
+          "hits": 0,
+          "misses": 45,
+          "evictions": 42,
+          "peak": 8,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-7",
+      "n": 6,
+      "k": 3,
+      "width": 3,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 19,
+      "stream": 12,
+      "span": 9,
+      "serialSpan": 47,
+      "priced": {
+        "rounds": 9,
+        "processors": 15,
+        "rows": 25,
+        "work": 58,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 58,
+            "upper": 58
+          },
+          {
+            "P": 2,
+            "lower": 29,
+            "upper": 30
+          },
+          {
+            "P": 4,
+            "lower": 15,
+            "upper": 16
+          },
+          {
+            "P": 8,
+            "lower": 9,
+            "upper": 10
+          },
+          {
+            "P": 16,
+            "lower": 9,
+            "upper": 9
+          }
+        ]
+      },
+      "tupleWork": 51,
+      "reductionWork": 7,
+      "totalRowWork": 58,
+      "depth": 5,
+      "localPinnedFloor": 18,
+      "maxFanout": 8,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 3,
+      "uncachedTuples": "80",
+      "uncachedRows": "73",
+      "allCertified": true,
+      "maxPlannerStates": 256,
+      "maxLocalRows": 12,
+      "tableRows": 44,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 51,
+          "merges": 7,
+          "rows": 44,
+          "hits": 0,
+          "misses": 44,
+          "evictions": 0,
+          "peak": 12,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 51,
+          "merges": 7,
+          "rows": 44,
+          "hits": 29,
+          "misses": 44,
+          "evictions": 0,
+          "peak": 14,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 80,
+          "merges": 7,
+          "rows": 73,
+          "hits": 0,
+          "misses": 73,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 80,
+          "merges": 7,
+          "rows": 73,
+          "hits": 0,
+          "misses": 73,
+          "evictions": 70,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-8",
+      "n": 6,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 476,
+      "pin": 17,
+      "stream": 15,
+      "span": 7,
+      "serialSpan": 27,
+      "priced": {
+        "rounds": 7,
+        "processors": 20,
+        "rows": 32,
+        "work": 59,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 59,
+            "upper": 59
+          },
+          {
+            "P": 2,
+            "lower": 30,
+            "upper": 30
+          },
+          {
+            "P": 4,
+            "lower": 15,
+            "upper": 16
+          },
+          {
+            "P": 8,
+            "lower": 8,
+            "upper": 10
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 8
+          }
+        ]
+      },
+      "tupleWork": 48,
+      "reductionWork": 11,
+      "totalRowWork": 59,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "84",
+      "uncachedRows": "73",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 37,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 48,
+          "merges": 11,
+          "rows": 37,
+          "hits": 0,
+          "misses": 37,
+          "evictions": 0,
+          "peak": 15,
+          "best": {
+            "cost": 476,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 48,
+          "merges": 11,
+          "rows": 37,
+          "hits": 20,
+          "misses": 37,
+          "evictions": 0,
+          "peak": 22,
+          "best": {
+            "cost": 476,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 84,
+          "merges": 11,
+          "rows": 73,
+          "hits": 0,
+          "misses": 73,
+          "evictions": 0,
+          "peak": 8,
+          "best": {
+            "cost": 476,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 84,
+          "merges": 11,
+          "rows": 73,
+          "hits": 0,
+          "misses": 73,
+          "evictions": 70,
+          "peak": 9,
+          "best": {
+            "cost": 476,
+            "weight": 3
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-9",
+      "n": 6,
+      "k": 5,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 13,
+      "stream": 11,
+      "span": 11,
+      "serialSpan": 51,
+      "priced": {
+        "rounds": 11,
+        "processors": 22,
+        "rows": 28,
+        "work": 69,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 69,
+            "upper": 69
+          },
+          {
+            "P": 2,
+            "lower": 35,
+            "upper": 35
+          },
+          {
+            "P": 4,
+            "lower": 18,
+            "upper": 19
+          },
+          {
+            "P": 8,
+            "lower": 11,
+            "upper": 13
+          },
+          {
+            "P": 16,
+            "lower": 11,
+            "upper": 12
+          }
+        ]
+      },
+      "tupleWork": 54,
+      "reductionWork": 15,
+      "totalRowWork": 69,
+      "depth": 5,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 5,
+      "uncachedTuples": "216",
+      "uncachedRows": "185",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 39,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 54,
+          "merges": 15,
+          "rows": 39,
+          "hits": 0,
+          "misses": 39,
+          "evictions": 0,
+          "peak": 11,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 54,
+          "merges": 15,
+          "rows": 39,
+          "hits": 26,
+          "misses": 39,
+          "evictions": 0,
+          "peak": 19,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 216,
+          "merges": 31,
+          "rows": 185,
+          "hits": 0,
+          "misses": 185,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 216,
+          "merges": 31,
+          "rows": 185,
+          "hits": 0,
+          "misses": 185,
+          "evictions": 182,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-0",
+      "n": 7,
+      "k": 4,
+      "width": 3,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 21,
+      "stream": 16,
+      "span": 7,
+      "serialSpan": 31,
+      "priced": {
+        "rounds": 7,
+        "processors": 21,
+        "rows": 39,
+        "work": 70,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 70,
+            "upper": 70
+          },
+          {
+            "P": 2,
+            "lower": 35,
+            "upper": 36
+          },
+          {
+            "P": 4,
+            "lower": 18,
+            "upper": 20
+          },
+          {
+            "P": 8,
+            "lower": 9,
+            "upper": 12
+          },
+          {
+            "P": 16,
+            "lower": 7,
+            "upper": 9
+          }
+        ]
+      },
+      "tupleWork": 59,
+      "reductionWork": 11,
+      "totalRowWork": 70,
+      "depth": 3,
+      "localPinnedFloor": 16,
+      "maxFanout": 4,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 4,
+      "uncachedTuples": "100",
+      "uncachedRows": "89",
+      "allCertified": true,
+      "maxPlannerStates": 256,
+      "maxLocalRows": 12,
+      "tableRows": 48,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 59,
+          "merges": 11,
+          "rows": 48,
+          "hits": 0,
+          "misses": 48,
+          "evictions": 0,
+          "peak": 16,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 59,
+          "merges": 11,
+          "rows": 48,
+          "hits": 29,
+          "misses": 48,
+          "evictions": 0,
+          "peak": 21,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 100,
+          "merges": 11,
+          "rows": 89,
+          "hits": 0,
+          "misses": 89,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 100,
+          "merges": 11,
+          "rows": 89,
+          "hits": 0,
+          "misses": 89,
+          "evictions": 86,
+          "peak": 9,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-1",
+      "n": 7,
+      "k": 4,
+      "width": 4,
+      "joinWidth": 4,
+      "baseCost": null,
+      "pin": 29,
+      "stream": 22,
+      "span": 11,
+      "serialSpan": 73,
+      "priced": {
+        "rounds": 11,
+        "processors": 22,
+        "rows": 42,
+        "work": 93,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 93,
+            "upper": 93
+          },
+          {
+            "P": 2,
+            "lower": 47,
+            "upper": 47
+          },
+          {
+            "P": 4,
+            "lower": 24,
+            "upper": 25
+          },
+          {
+            "P": 8,
+            "lower": 12,
+            "upper": 15
+          },
+          {
+            "P": 16,
+            "lower": 11,
+            "upper": 12
+          }
+        ]
+      },
+      "tupleWork": 78,
+      "reductionWork": 15,
+      "totalRowWork": 93,
+      "depth": 6,
+      "localPinnedFloor": 28,
+      "maxFanout": 4,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 4,
+      "uncachedTuples": "168",
+      "uncachedRows": "153",
+      "allCertified": true,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 22,
+      "tableRows": 63,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 78,
+          "merges": 15,
+          "rows": 63,
+          "hits": 0,
+          "misses": 63,
+          "evictions": 0,
+          "peak": 22,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 78,
+          "merges": 15,
+          "rows": 63,
+          "hits": 50,
+          "misses": 63,
+          "evictions": 0,
+          "peak": 26,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 168,
+          "merges": 15,
+          "rows": 153,
+          "hits": 0,
+          "misses": 153,
+          "evictions": 0,
+          "peak": 9,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 168,
+          "merges": 15,
+          "rows": 153,
+          "hits": 0,
+          "misses": 153,
+          "evictions": 150,
+          "peak": 11,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-2",
+      "n": 7,
+      "k": 5,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 17,
+      "stream": 15,
+      "span": 8,
+      "serialSpan": 35,
+      "priced": {
+        "rounds": 8,
+        "processors": 24,
+        "rows": 40,
+        "work": 75,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 75,
+            "upper": 75
+          },
+          {
+            "P": 2,
+            "lower": 38,
+            "upper": 38
+          },
+          {
+            "P": 4,
+            "lower": 19,
+            "upper": 20
+          },
+          {
+            "P": 8,
+            "lower": 10,
+            "upper": 13
+          },
+          {
+            "P": 16,
+            "lower": 8,
+            "upper": 9
+          }
+        ]
+      },
+      "tupleWork": 60,
+      "reductionWork": 15,
+      "totalRowWork": 75,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 5,
+      "uncachedTuples": "124",
+      "uncachedRows": "105",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 45,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 60,
+          "merges": 15,
+          "rows": 45,
+          "hits": 0,
+          "misses": 45,
+          "evictions": 0,
+          "peak": 15,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 60,
+          "merges": 15,
+          "rows": 45,
+          "hits": 28,
+          "misses": 45,
+          "evictions": 0,
+          "peak": 25,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 124,
+          "merges": 19,
+          "rows": 105,
+          "hits": 0,
+          "misses": 105,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 124,
+          "merges": 19,
+          "rows": 105,
+          "hits": 0,
+          "misses": 105,
+          "evictions": 102,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-3",
+      "n": 7,
+      "k": 5,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 403,
+      "pin": 13,
+      "stream": 11,
+      "span": 12,
+      "serialSpan": 42,
+      "priced": {
+        "rounds": 12,
+        "processors": 22,
+        "rows": 30,
+        "work": 60,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 60,
+            "upper": 60
+          },
+          {
+            "P": 2,
+            "lower": 30,
+            "upper": 31
+          },
+          {
+            "P": 4,
+            "lower": 15,
+            "upper": 19
+          },
+          {
+            "P": 8,
+            "lower": 12,
+            "upper": 14
+          },
+          {
+            "P": 16,
+            "lower": 12,
+            "upper": 13
+          }
+        ]
+      },
+      "tupleWork": 48,
+      "reductionWork": 12,
+      "totalRowWork": 60,
+      "depth": 6,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 2,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 5,
+      "uncachedTuples": "160",
+      "uncachedRows": "129",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 36,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 48,
+          "merges": 12,
+          "rows": 36,
+          "hits": 0,
+          "misses": 36,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 403,
+            "weight": 4
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 48,
+          "merges": 12,
+          "rows": 36,
+          "hits": 17,
+          "misses": 36,
+          "evictions": 0,
+          "peak": 19,
+          "best": {
+            "cost": 403,
+            "weight": 4
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 160,
+          "merges": 31,
+          "rows": 129,
+          "hits": 0,
+          "misses": 129,
+          "evictions": 0,
+          "peak": 9,
+          "best": {
+            "cost": 403,
+            "weight": 4
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 160,
+          "merges": 31,
+          "rows": 129,
+          "hits": 0,
+          "misses": 129,
+          "evictions": 126,
+          "peak": 11,
+          "best": {
+            "cost": 403,
+            "weight": 4
+          }
+        }
+      ]
+    },
+    {
+      "label": "small-4",
+      "n": 7,
+      "k": 5,
+      "width": 3,
+      "joinWidth": 4,
+      "baseCost": null,
+      "pin": 23,
+      "stream": 19,
+      "span": 8,
+      "serialSpan": 47,
+      "priced": {
+        "rounds": 8,
+        "processors": 24,
+        "rows": 48,
+        "work": 91,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 91,
+            "upper": 91
+          },
+          {
+            "P": 2,
+            "lower": 46,
+            "upper": 46
+          },
+          {
+            "P": 4,
+            "lower": 23,
+            "upper": 24
+          },
+          {
+            "P": 8,
+            "lower": 12,
+            "upper": 15
+          },
+          {
+            "P": 16,
+            "lower": 8,
+            "upper": 11
+          }
+        ]
+      },
+      "tupleWork": 72,
+      "reductionWork": 19,
+      "totalRowWork": 91,
+      "depth": 3,
+      "localPinnedFloor": 20,
+      "maxFanout": 4,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 5,
+      "uncachedTuples": "148",
+      "uncachedRows": "129",
+      "allCertified": true,
+      "maxPlannerStates": 256,
+      "maxLocalRows": 19,
+      "tableRows": 53,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 72,
+          "merges": 19,
+          "rows": 53,
+          "hits": 0,
+          "misses": 53,
+          "evictions": 0,
+          "peak": 19,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 72,
+          "merges": 19,
+          "rows": 53,
+          "hits": 44,
+          "misses": 53,
+          "evictions": 0,
+          "peak": 31,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 148,
+          "merges": 19,
+          "rows": 129,
+          "hits": 0,
+          "misses": 129,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 148,
+          "merges": 19,
+          "rows": 129,
+          "hits": 0,
+          "misses": 129,
+          "evictions": 126,
+          "peak": 9,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-5",
+      "n": 7,
+      "k": 4,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 13,
+      "stream": 11,
+      "span": 11,
+      "serialSpan": 47,
+      "priced": {
+        "rounds": 11,
+        "processors": 22,
+        "rows": 26,
+        "work": 65,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 65,
+            "upper": 65
+          },
+          {
+            "P": 2,
+            "lower": 33,
+            "upper": 33
+          },
+          {
+            "P": 4,
+            "lower": 17,
+            "upper": 18
+          },
+          {
+            "P": 8,
+            "lower": 11,
+            "upper": 13
+          },
+          {
+            "P": 16,
+            "lower": 11,
+            "upper": 12
+          }
+        ]
+      },
+      "tupleWork": 54,
+      "reductionWork": 11,
+      "totalRowWork": 65,
+      "depth": 6,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 4,
+      "uncachedTuples": "168",
+      "uncachedRows": "153",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 43,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 54,
+          "merges": 11,
+          "rows": 43,
+          "hits": 0,
+          "misses": 43,
+          "evictions": 0,
+          "peak": 11,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 54,
+          "merges": 11,
+          "rows": 43,
+          "hits": 22,
+          "misses": 43,
+          "evictions": 0,
+          "peak": 17,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 168,
+          "merges": 15,
+          "rows": 153,
+          "hits": 0,
+          "misses": 153,
+          "evictions": 0,
+          "peak": 9,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 168,
+          "merges": 15,
+          "rows": 153,
+          "hits": 0,
+          "misses": 153,
+          "evictions": 150,
+          "peak": 11,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-6",
+      "n": 7,
+      "k": 6,
+      "width": 4,
+      "joinWidth": 4,
+      "baseCost": null,
+      "pin": 29,
+      "stream": 23,
+      "span": 9,
+      "serialSpan": 55,
+      "priced": {
+        "rounds": 9,
+        "processors": 32,
+        "rows": 58,
+        "work": 109,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 109,
+            "upper": 109
+          },
+          {
+            "P": 2,
+            "lower": 55,
+            "upper": 55
+          },
+          {
+            "P": 4,
+            "lower": 28,
+            "upper": 29
+          },
+          {
+            "P": 8,
+            "lower": 14,
+            "upper": 18
+          },
+          {
+            "P": 16,
+            "lower": 9,
+            "upper": 12
+          }
+        ]
+      },
+      "tupleWork": 86,
+      "reductionWork": 23,
+      "totalRowWork": 109,
+      "depth": 3,
+      "localPinnedFloor": 24,
+      "maxFanout": 4,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 6,
+      "uncachedTuples": "204",
+      "uncachedRows": "169",
+      "allCertified": true,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 22,
+      "tableRows": 63,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 86,
+          "merges": 23,
+          "rows": 63,
+          "hits": 0,
+          "misses": 63,
+          "evictions": 0,
+          "peak": 23,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 86,
+          "merges": 23,
+          "rows": 63,
+          "hits": 58,
+          "misses": 63,
+          "evictions": 0,
+          "peak": 25,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 204,
+          "merges": 35,
+          "rows": 169,
+          "hits": 0,
+          "misses": 169,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 204,
+          "merges": 35,
+          "rows": 169,
+          "hits": 0,
+          "misses": 169,
+          "evictions": 166,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-7",
+      "n": 7,
+      "k": 5,
+      "width": 5,
+      "joinWidth": 5,
+      "baseCost": null,
+      "pin": 53,
+      "stream": 38,
+      "span": 12,
+      "serialSpan": 141,
+      "priced": {
+        "rounds": 12,
+        "processors": 32,
+        "rows": 78,
+        "work": 161,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 161,
+            "upper": 161
+          },
+          {
+            "P": 2,
+            "lower": 81,
+            "upper": 81
+          },
+          {
+            "P": 4,
+            "lower": 41,
+            "upper": 42
+          },
+          {
+            "P": 8,
+            "lower": 21,
+            "upper": 23
+          },
+          {
+            "P": 16,
+            "lower": 12,
+            "upper": 15
+          }
+        ]
+      },
+      "tupleWork": 130,
+      "reductionWork": 31,
+      "totalRowWork": 161,
+      "depth": 6,
+      "localPinnedFloor": 52,
+      "maxFanout": 16,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 5,
+      "uncachedTuples": "276",
+      "uncachedRows": "245",
+      "allCertified": false,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 38,
+      "tableRows": 99,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 130,
+          "merges": 31,
+          "rows": 99,
+          "hits": 0,
+          "misses": 99,
+          "evictions": 0,
+          "peak": 38,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 130,
+          "merges": 31,
+          "rows": 99,
+          "hits": 114,
+          "misses": 99,
+          "evictions": 0,
+          "peak": 40,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 276,
+          "merges": 31,
+          "rows": 245,
+          "hits": 0,
+          "misses": 245,
+          "evictions": 0,
+          "peak": 9,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 276,
+          "merges": 31,
+          "rows": 245,
+          "hits": 0,
+          "misses": 245,
+          "evictions": 242,
+          "peak": 11,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-8",
+      "n": 7,
+      "k": 7,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": null,
+      "pin": 17,
+      "stream": 15,
+      "span": 8,
+      "serialSpan": 35,
+      "priced": {
+        "rounds": 8,
+        "processors": 28,
+        "rows": 52,
+        "work": 95,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 95,
+            "upper": 95
+          },
+          {
+            "P": 2,
+            "lower": 48,
+            "upper": 48
+          },
+          {
+            "P": 4,
+            "lower": 24,
+            "upper": 25
+          },
+          {
+            "P": 8,
+            "lower": 12,
+            "upper": 15
+          },
+          {
+            "P": 16,
+            "lower": 8,
+            "upper": 10
+          }
+        ]
+      },
+      "tupleWork": 72,
+      "reductionWork": 23,
+      "totalRowWork": 95,
+      "depth": 3,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 7,
+      "uncachedTuples": "172",
+      "uncachedRows": "137",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 49,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 72,
+          "merges": 23,
+          "rows": 49,
+          "hits": 0,
+          "misses": 49,
+          "evictions": 0,
+          "peak": 15,
+          "best": null
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 72,
+          "merges": 23,
+          "rows": 49,
+          "hits": 40,
+          "misses": 49,
+          "evictions": 0,
+          "peak": 27,
+          "best": null
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 172,
+          "merges": 35,
+          "rows": 137,
+          "hits": 0,
+          "misses": 137,
+          "evictions": 0,
+          "peak": 8,
+          "best": null
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 172,
+          "merges": 35,
+          "rows": 137,
+          "hits": 0,
+          "misses": 137,
+          "evictions": 134,
+          "peak": 10,
+          "best": null
+        }
+      ]
+    },
+    {
+      "label": "small-9",
+      "n": 7,
+      "k": 7,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 698,
+      "pin": 13,
+      "stream": 11,
+      "span": 14,
+      "serialSpan": 71,
+      "priced": {
+        "rounds": 14,
+        "processors": 28,
+        "rows": 36,
+        "work": 95,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 95,
+            "upper": 95
+          },
+          {
+            "P": 2,
+            "lower": 48,
+            "upper": 48
+          },
+          {
+            "P": 4,
+            "lower": 24,
+            "upper": 25
+          },
+          {
+            "P": 8,
+            "lower": 14,
+            "upper": 17
+          },
+          {
+            "P": 16,
+            "lower": 14,
+            "upper": 15
+          }
+        ]
+      },
+      "tupleWork": 72,
+      "reductionWork": 23,
+      "totalRowWork": 95,
+      "depth": 6,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 7,
+      "uncachedTuples": "632",
+      "uncachedRows": "505",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 49,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 72,
+          "merges": 23,
+          "rows": 49,
+          "hits": 0,
+          "misses": 49,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 698,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 72,
+          "merges": 23,
+          "rows": 49,
+          "hits": 40,
+          "misses": 49,
+          "evictions": 0,
+          "peak": 21,
+          "best": {
+            "cost": 698,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 632,
+          "merges": 127,
+          "rows": 505,
+          "hits": 0,
+          "misses": 505,
+          "evictions": 0,
+          "peak": 9,
+          "best": {
+            "cost": 698,
+            "weight": 3
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 3,
+          "tuples": 632,
+          "merges": 127,
+          "rows": 505,
+          "hits": 0,
+          "misses": 505,
+          "evictions": 502,
+          "peak": 11,
+          "best": {
+            "cost": 698,
+            "weight": 3
+          }
+        }
+      ]
+    }
+  ],
+  "large": [
+    {
+      "label": "path-balanced",
+      "n": 32,
+      "k": 31,
+      "width": 4,
+      "joinWidth": 6,
+      "baseCost": 239,
+      "pin": 55,
+      "stream": 49,
+      "span": 14,
+      "serialSpan": 205,
+      "priced": {
+        "rounds": 14,
+        "processors": 328,
+        "rows": 552,
+        "work": 1173,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 1173,
+            "upper": 1173
+          },
+          {
+            "P": 2,
+            "lower": 587,
+            "upper": 587
+          },
+          {
+            "P": 4,
+            "lower": 294,
+            "upper": 295
+          },
+          {
+            "P": 8,
+            "lower": 147,
+            "upper": 149
+          },
+          {
+            "P": 16,
+            "lower": 74,
+            "upper": 78
+          }
+        ]
+      },
+      "tupleWork": 816,
+      "reductionWork": 357,
+      "totalRowWork": 1173,
+      "depth": 5,
+      "localPinnedFloor": 48,
+      "maxFanout": 4,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 31,
+      "uncachedTuples": "8082",
+      "uncachedRows": "6949",
+      "allCertified": true,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 37,
+      "tableRows": 459,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 816,
+          "merges": 357,
+          "rows": 459,
+          "hits": 0,
+          "misses": 459,
+          "evictions": 0,
+          "peak": 49,
+          "best": {
+            "cost": 239,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 816,
+          "merges": 357,
+          "rows": 459,
+          "hits": 922,
+          "misses": 459,
+          "evictions": 0,
+          "peak": 141,
+          "best": {
+            "cost": 239,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 16,
+          "tuples": 6674,
+          "merges": 1133,
+          "rows": 5541,
+          "hits": 1408,
+          "misses": 5541,
+          "evictions": 5525,
+          "peak": 26,
+          "best": {
+            "cost": 239,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 64,
+          "tuples": 3442,
+          "merges": 941,
+          "rows": 2501,
+          "hits": 2528,
+          "misses": 2501,
+          "evictions": 2437,
+          "peak": 72,
+          "best": {
+            "cost": 239,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 8082,
+          "merges": 1133,
+          "rows": 6949,
+          "hits": 0,
+          "misses": 6949,
+          "evictions": 0,
+          "peak": 12,
+          "best": {
+            "cost": 239,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "path-balanced",
+      "n": 128,
+      "k": 127,
+      "width": 4,
+      "joinWidth": 6,
+      "baseCost": 911,
+      "pin": 87,
+      "stream": 81,
+      "span": 20,
+      "serialSpan": 429,
+      "priced": {
+        "rounds": 20,
+        "processors": 1864,
+        "rows": 2856,
+        "work": 7141,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 7141,
+            "upper": 7141
+          },
+          {
+            "P": 2,
+            "lower": 3571,
+            "upper": 3571
+          },
+          {
+            "P": 4,
+            "lower": 1786,
+            "upper": 1787
+          },
+          {
+            "P": 8,
+            "lower": 893,
+            "upper": 895
+          },
+          {
+            "P": 16,
+            "lower": 447,
+            "upper": 452
+          }
+        ]
+      },
+      "tupleWork": 4720,
+      "reductionWork": 2421,
+      "totalRowWork": 7141,
+      "depth": 7,
+      "localPinnedFloor": 48,
+      "maxFanout": 4,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 127,
+      "uncachedTuples": "480402",
+      "uncachedRows": "420133",
+      "allCertified": true,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 37,
+      "tableRows": 2299,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 4720,
+          "merges": 2421,
+          "rows": 2299,
+          "hits": 0,
+          "misses": 2299,
+          "evictions": 0,
+          "peak": 81,
+          "best": {
+            "cost": 911,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 4720,
+          "merges": 2421,
+          "rows": 2299,
+          "hits": 6122,
+          "misses": 2299,
+          "evictions": 0,
+          "peak": 377,
+          "best": {
+            "cost": 911,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 16,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 30000,
+          "peak": 29
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 64,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 30000,
+          "peak": 75
+        },
+        {
+          "mode": "none",
+          "cacheRows": 0,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 10000,
+          "peak": 14
+        }
+      ]
+    },
+    {
+      "label": "path-balanced",
+      "n": 256,
+      "k": 255,
+      "width": 4,
+      "joinWidth": 6,
+      "baseCost": 1807,
+      "pin": 103,
+      "stream": 97,
+      "span": 23,
+      "serialSpan": 541,
+      "priced": {
+        "rounds": 23,
+        "processors": 3912,
+        "rows": 5928,
+        "work": 15565,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 15565,
+            "upper": 15565
+          },
+          {
+            "P": 2,
+            "lower": 7783,
+            "upper": 7783
+          },
+          {
+            "P": 4,
+            "lower": 3892,
+            "upper": 3893
+          },
+          {
+            "P": 8,
+            "lower": 1946,
+            "upper": 1948
+          },
+          {
+            "P": 16,
+            "lower": 973,
+            "upper": 979
+          }
+        ]
+      },
+      "tupleWork": 10192,
+      "reductionWork": 5373,
+      "totalRowWork": 15565,
+      "depth": 8,
+      "localPinnedFloor": 48,
+      "maxFanout": 4,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 255,
+      "uncachedTuples": "3794066",
+      "uncachedRows": "3328293",
+      "allCertified": true,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 37,
+      "tableRows": 4819,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 10192,
+          "merges": 5373,
+          "rows": 4819,
+          "hits": 0,
+          "misses": 4819,
+          "evictions": 0,
+          "peak": 97,
+          "best": {
+            "cost": 1807,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 10192,
+          "merges": 5373,
+          "rows": 4819,
+          "hits": 13522,
+          "misses": 4819,
+          "evictions": 0,
+          "peak": 543,
+          "best": {
+            "cost": 1807,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 16,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 30000,
+          "peak": 30
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 64,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 30000,
+          "peak": 76
+        },
+        {
+          "mode": "none",
+          "cacheRows": 0,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 10000,
+          "peak": 15
+        }
+      ]
+    },
+    {
+      "label": "path-comb",
+      "n": 32,
+      "k": 31,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 239,
+      "pin": 13,
+      "stream": 11,
+      "span": 63,
+      "serialSpan": 351,
+      "priced": {
+        "rounds": 63,
+        "processors": 126,
+        "rows": 134,
+        "work": 473,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 473,
+            "upper": 473
+          },
+          {
+            "P": 2,
+            "lower": 237,
+            "upper": 237
+          },
+          {
+            "P": 4,
+            "lower": 119,
+            "upper": 121
+          },
+          {
+            "P": 8,
+            "lower": 63,
+            "upper": 78
+          },
+          {
+            "P": 16,
+            "lower": 63,
+            "upper": 70
+          }
+        ]
+      },
+      "tupleWork": 358,
+      "reductionWork": 115,
+      "totalRowWork": 473,
+      "depth": 31,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 31,
+      "uncachedTuples": "10737483768",
+      "uncachedRows": "8590000121",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 243,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 358,
+          "merges": 115,
+          "rows": 243,
+          "hits": 0,
+          "misses": 243,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 239,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 358,
+          "merges": 115,
+          "rows": 243,
+          "hits": 222,
+          "misses": 243,
+          "evictions": 0,
+          "peak": 46,
+          "best": {
+            "cost": 239,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 16,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 30000,
+          "peak": 49
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 64,
+          "tuples": 358,
+          "merges": 115,
+          "rows": 243,
+          "hits": 222,
+          "misses": 243,
+          "evictions": 179,
+          "peak": 90,
+          "best": {
+            "cost": 239,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": 0,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 10000,
+          "peak": 34
+        }
+      ]
+    },
+    {
+      "label": "path-comb",
+      "n": 128,
+      "k": 127,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 911,
+      "pin": 13,
+      "stream": 11,
+      "span": 255,
+      "serialSpan": 1503,
+      "priced": {
+        "rounds": 255,
+        "processors": 510,
+        "rows": 518,
+        "work": 2009,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 2009,
+            "upper": 2009
+          },
+          {
+            "P": 2,
+            "lower": 1005,
+            "upper": 1005
+          },
+          {
+            "P": 4,
+            "lower": 503,
+            "upper": 505
+          },
+          {
+            "P": 8,
+            "lower": 255,
+            "upper": 318
+          },
+          {
+            "P": 16,
+            "lower": 255,
+            "upper": 286
+          }
+        ]
+      },
+      "tupleWork": 1510,
+      "reductionWork": 499,
+      "totalRowWork": 2009,
+      "depth": 127,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 127,
+      "uncachedTuples": "850705917302346158676883262653130080248",
+      "uncachedRows": "680564733841876926945195958937245974521",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 1011,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 1510,
+          "merges": 499,
+          "rows": 1011,
+          "hits": 0,
+          "misses": 1011,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 911,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 1510,
+          "merges": 499,
+          "rows": 1011,
+          "hits": 990,
+          "misses": 1011,
+          "evictions": 0,
+          "peak": 142,
+          "best": {
+            "cost": 911,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 16,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 30000,
+          "peak": 145
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 64,
+          "tuples": 1510,
+          "merges": 499,
+          "rows": 1011,
+          "hits": 990,
+          "misses": 1011,
+          "evictions": 947,
+          "peak": 186,
+          "best": {
+            "cost": 911,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": 0,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 10000,
+          "peak": 130
+        }
+      ]
+    },
+    {
+      "label": "path-comb",
+      "n": 256,
+      "k": 255,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 1807,
+      "pin": 13,
+      "stream": 11,
+      "span": 511,
+      "serialSpan": 3039,
+      "priced": {
+        "rounds": 511,
+        "processors": 1022,
+        "rows": 1030,
+        "work": 4057,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 4057,
+            "upper": 4057
+          },
+          {
+            "P": 2,
+            "lower": 2029,
+            "upper": 2029
+          },
+          {
+            "P": 4,
+            "lower": 1015,
+            "upper": 1017
+          },
+          {
+            "P": 8,
+            "lower": 511,
+            "upper": 638
+          },
+          {
+            "P": 16,
+            "lower": 511,
+            "upper": 574
+          }
+        ]
+      },
+      "tupleWork": 3046,
+      "reductionWork": 1011,
+      "totalRowWork": 4057,
+      "depth": 255,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 255,
+      "uncachedTuples": "289480223093290488558927462521719769633515244031022348562107334627214592311288",
+      "uncachedRows": "231584178474632390847141970017375815706880251698202066542378542623258027491321",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 2035,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 3046,
+          "merges": 1011,
+          "rows": 2035,
+          "hits": 0,
+          "misses": 2035,
+          "evictions": 0,
+          "peak": 11,
+          "best": {
+            "cost": 1807,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 3046,
+          "merges": 1011,
+          "rows": 2035,
+          "hits": 2014,
+          "misses": 2035,
+          "evictions": 0,
+          "peak": 270,
+          "best": {
+            "cost": 1807,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "complete-balanced",
+      "n": 64,
+      "k": 63,
+      "width": 2,
+      "joinWidth": 3,
+      "baseCost": 463,
+      "pin": 31,
+      "stream": 28,
+      "span": 14,
+      "serialSpan": 71,
+      "priced": {
+        "rounds": 14,
+        "processors": 254,
+        "rows": 506,
+        "work": 997,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 997,
+            "upper": 997
+          },
+          {
+            "P": 2,
+            "lower": 499,
+            "upper": 499
+          },
+          {
+            "P": 4,
+            "lower": 250,
+            "upper": 251
+          },
+          {
+            "P": 8,
+            "lower": 125,
+            "upper": 128
+          },
+          {
+            "P": 16,
+            "lower": 63,
+            "upper": 66
+          }
+        ]
+      },
+      "tupleWork": 750,
+      "reductionWork": 247,
+      "totalRowWork": 997,
+      "depth": 6,
+      "localPinnedFloor": 12,
+      "maxFanout": 2,
+      "maxMatching": 4,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 63,
+      "uncachedTuples": "13460",
+      "uncachedRows": "10793",
+      "allCertified": true,
+      "maxPlannerStates": 16,
+      "maxLocalRows": 11,
+      "tableRows": 503,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 750,
+          "merges": 247,
+          "rows": 503,
+          "hits": 0,
+          "misses": 503,
+          "evictions": 0,
+          "peak": 28,
+          "best": {
+            "cost": 463,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 750,
+          "merges": 247,
+          "rows": 503,
+          "hits": 490,
+          "misses": 503,
+          "evictions": 0,
+          "peak": 45,
+          "best": {
+            "cost": 463,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 16,
+          "tuples": 9460,
+          "merges": 2667,
+          "rows": 6793,
+          "hits": 4000,
+          "misses": 6793,
+          "evictions": 6777,
+          "peak": 27,
+          "best": {
+            "cost": 463,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 64,
+          "tuples": 2876,
+          "merges": 923,
+          "rows": 1953,
+          "hits": 1768,
+          "misses": 1953,
+          "evictions": 1889,
+          "peak": 73,
+          "best": {
+            "cost": 463,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": 0,
+          "blocked": "STREAM_TUPLE_CAP",
+          "tuples": 10000,
+          "peak": 14
+        }
+      ]
+    },
+    {
+      "label": "random-balanced",
+      "n": 10,
+      "k": 9,
+      "width": 9,
+      "joinWidth": 9,
+      "baseCost": 85,
+      "pin": 1097,
+      "stream": 1027,
+      "span": 14,
+      "serialSpan": 1619,
+      "priced": {
+        "rounds": 14,
+        "processors": 1024,
+        "rows": 1536,
+        "work": 2269,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 2269,
+            "upper": 2269
+          },
+          {
+            "P": 2,
+            "lower": 1135,
+            "upper": 1135
+          },
+          {
+            "P": 4,
+            "lower": 568,
+            "upper": 569
+          },
+          {
+            "P": 8,
+            "lower": 284,
+            "upper": 286
+          },
+          {
+            "P": 16,
+            "lower": 142,
+            "upper": 146
+          }
+        ]
+      },
+      "tupleWork": 1758,
+      "reductionWork": 511,
+      "totalRowWork": 2269,
+      "depth": 4,
+      "localPinnedFloor": 1025,
+      "maxFanout": 64,
+      "maxMatching": 512,
+      "maxBlockMultiplicity": 1,
+      "sumDelta": 9,
+      "uncachedTuples": "9728",
+      "uncachedRows": "9217",
+      "allCertified": false,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 1026,
+      "tableRows": 1247,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 1758,
+          "merges": 511,
+          "rows": 1247,
+          "hits": 0,
+          "misses": 1247,
+          "evictions": 0,
+          "peak": 1027,
+          "best": {
+            "cost": 85,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 1758,
+          "merges": 511,
+          "rows": 1247,
+          "hits": 2194,
+          "misses": 1247,
+          "evictions": 0,
+          "peak": 81,
+          "best": {
+            "cost": 85,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 16,
+          "tuples": 6528,
+          "merges": 511,
+          "rows": 6017,
+          "hits": 1664,
+          "misses": 6017,
+          "evictions": 6001,
+          "peak": 22,
+          "best": {
+            "cost": 85,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 64,
+          "tuples": 2347,
+          "merges": 511,
+          "rows": 1836,
+          "hits": 2221,
+          "misses": 1836,
+          "evictions": 1772,
+          "peak": 70,
+          "best": {
+            "cost": 85,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 9728,
+          "merges": 511,
+          "rows": 9217,
+          "hits": 0,
+          "misses": 9217,
+          "evictions": 0,
+          "peak": 10,
+          "best": {
+            "cost": 85,
+            "weight": 1
+          }
+        }
+      ]
+    },
+    {
+      "label": "random-balanced",
+      "n": 12,
+      "k": 11,
+      "width": 9,
+      "joinWidth": 10,
+      "baseCost": 99,
+      "pin": 1121,
+      "stream": 1032,
+      "span": 15,
+      "serialSpan": 2643,
+      "priced": {
+        "rounds": 15,
+        "processors": 2048,
+        "rows": 3072,
+        "work": 4429,
+        "finite": [
+          {
+            "P": 1,
+            "lower": 4429,
+            "upper": 4429
+          },
+          {
+            "P": 2,
+            "lower": 2215,
+            "upper": 2215
+          },
+          {
+            "P": 4,
+            "lower": 1108,
+            "upper": 1109
+          },
+          {
+            "P": 8,
+            "lower": 554,
+            "upper": 556
+          },
+          {
+            "P": 16,
+            "lower": 277,
+            "upper": 280
+          }
+        ]
+      },
+      "tupleWork": 2894,
+      "reductionWork": 1535,
+      "totalRowWork": 4429,
+      "depth": 4,
+      "localPinnedFloor": 1025,
+      "maxFanout": 32,
+      "maxMatching": 512,
+      "maxBlockMultiplicity": 2,
+      "sumDelta": 11,
+      "uncachedTuples": "23040",
+      "uncachedRows": "21505",
+      "allCertified": false,
+      "maxPlannerStates": 65536,
+      "maxLocalRows": 1026,
+      "tableRows": 1359,
+      "runs": [
+        {
+          "mode": "materialized",
+          "cacheRows": null,
+          "tuples": 2894,
+          "merges": 1535,
+          "rows": 1359,
+          "hits": 0,
+          "misses": 1359,
+          "evictions": 0,
+          "peak": 1032,
+          "best": {
+            "cost": 99,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "last",
+          "cacheRows": null,
+          "tuples": 2894,
+          "merges": 1535,
+          "rows": 1359,
+          "hits": 4338,
+          "misses": 1359,
+          "evictions": 0,
+          "peak": 189,
+          "best": {
+            "cost": 99,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 16,
+          "tuples": 20992,
+          "merges": 1535,
+          "rows": 19457,
+          "hits": 1024,
+          "misses": 19457,
+          "evictions": 19441,
+          "peak": 22,
+          "best": {
+            "cost": 99,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "lru",
+          "cacheRows": 64,
+          "tuples": 8430,
+          "merges": 1535,
+          "rows": 6895,
+          "hits": 5778,
+          "misses": 6895,
+          "evictions": 6831,
+          "peak": 70,
+          "best": {
+            "cost": 99,
+            "weight": 1
+          }
+        },
+        {
+          "mode": "none",
+          "cacheRows": null,
+          "tuples": 23040,
+          "merges": 1535,
+          "rows": 21505,
+          "hits": 0,
+          "misses": 21505,
+          "evictions": 0,
+          "peak": 10,
+          "best": {
+            "cost": 99,
+            "weight": 1
+          }
+        }
+      ]
+    }
+  ],
+  "localPlanPatterns": 73,
+  "qpu_seconds": 0
+}
