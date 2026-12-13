@@ -1,0 +1,48 @@
+{
+  "status": "EXACT_CPU_CHECKS",
+  "parent": "8a1096c9c5617e4db402aa8d70b1343df8faf6a9",
+  "symplectic": {
+    "pauli_sets": 32768,
+    "lagrangian_projections": 491520,
+    "examples": [
+      {
+        "n": 2,
+        "shift_rank": 2,
+        "star_active_qubits": 1,
+        "global_rotation_component_width": 2,
+        "after_one_exception": 1
+      },
+      {
+        "n": 4,
+        "shift_rank": 4,
+        "star_active_qubits": 1,
+        "global_rotation_component_width": 4,
+        "after_one_exception": 1
+      },
+      {
+        "n": 8,
+        "shift_rank": 8,
+        "star_active_qubits": 1,
+        "global_rotation_component_width": 8,
+        "after_one_exception": 1
+      },
+      {
+        "n": 12,
+        "shift_rank": 12,
+        "star_active_qubits": 1,
+        "global_rotation_component_width": 12,
+        "after_one_exception": 1
+      }
+    ]
+  },
+  "paired_fibers": {
+    "fixtures": 128,
+    "paths": 512,
+    "paired_paths": 2048,
+    "fiber_pairs": 12288,
+    "zero_weight_pairs": 524,
+    "cross_sector_pairs": 10496
+  },
+  "qpu_seconds": 0,
+  "native_compilations": 0
+}
