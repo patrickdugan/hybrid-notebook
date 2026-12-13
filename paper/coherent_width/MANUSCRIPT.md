@@ -21,8 +21,9 @@ phases. The four inherited toy orders have no nontrivial cancellation
 modulo global sign. This creates a discrete jump from no crossing to
 ceil(log2 q) crossings. Approximation breaks this rigidity: the equality
 phase oracle on N labels admits a shared-hash protocol and matching
-order-of-growth lower bound in diamond distance, with a near-matching
-worst-input mean communication bound. Random translated residuals
+order-of-growth lower bound in diamond distance. A transcript
+stability argument closes the worst-input mean bound to an additive
+constant, uniformly in the label count and error. Random translated residuals
 typically retain a logarithmic crossing floor at constant error.
 We then isolate sufficient conditions for classical simulation, including
 a Clifford-frame Pauli support invariant and the computationally
@@ -379,10 +380,76 @@ largest power of two at most 1/(delta K). Then
 
     K-log2 K-O(1) <= Qbar_delta(E) <= K+O(1).
 
-For fixed delta with N growing, the exact and approximate prices
-therefore diverge, and the hard and mean approximate costs have the
-same leading logarithmic behavior as delta tends to zero. The
-remaining additive log-log gap for the mean is an open target here.
+The single-input bound leaves an additive log-log gap. We can close
+it by comparing the transcript distributions of different test inputs.
+
+**Transcript stability lemma.** Let a channel Lambda be within half
+diamond distance delta of a unitary U. For any two pure inputs psi,
+phi and any classical record of an implementation (including variable
+crossing count), their record distributions differ in TV by at most
+
+    eta = min(1, sqrt(8 delta)).
+
+To prove this, compose the output with U^dagger and let V be an
+isometric dilation retaining the entire record in its environment.
+On the reference-flagged input
+Omega=(|0> psi+|1> phi)/sqrt(2), the reduced system-reference output
+has overlap squared at least 1-delta with Omega. Project the full
+output onto Omega and normalize the resulting environment vector e.
+Its squared Euclidean distance from Omega tensor e is
+2(1-||projection||)<=2 delta. Orthogonality of the flag states yields
+
+    ||V psi-psi tensor e||^2 + ||V phi-phi tensor e||^2 <= 4 delta.
+
+The trace distance of two pure states is bounded by their Euclidean
+distance, and measuring the environment cannot increase it. Applying
+the triangle and Cauchy-Schwarz inequalities gives eta. This argument
+requires the uniform channel guarantee on the flagged input. A
+separate approximation guarantee for each individual basis input
+would not suffice.
+
+For any fixed pure input psi_0 and each integer k>=1 with
+2^{k+1}<=N, use the uniform-subset product input of size 2^{k+1}
+from the spectral lower bound. On any branch with B<=k its target
+fidelity is at most 1-2^{-k}. Therefore
+
+    Pr_{psi_0}(B<=k) <= delta 2^k + eta.
+
+For k=0, the size-four test gives Pr_{psi_0}(B=0)<=4 delta/3+eta.
+The transcript stability lemma lets us transfer each threshold to
+the *same* fixed input before adding them; separate expected-count
+lower bounds cannot otherwise be summed.
+
+Let K=min(floor(log2 N)-1, floor(log2(1/delta))). Using the
+tail-sum identity for the nonnegative integer crossing count gives
+
+    E_{psi_0} B >= (K+1)(1-eta)-2.
+
+Indeed, sum the first K+1 tails; the sum of the delta terms is
+delta(2^{K+1}-2/3)<=2. The term eta(K+1) is bounded by an
+absolute constant, since sqrt(delta) log(1/delta) is bounded.
+Combining with the hard-budget hash upper bound, we obtain
+
+    Qbar_delta(E) = min(log2 N, log2(1/delta)) + O(1),
+
+with uniform additive constants for N>=4 and 0<delta<1/2.
+The lower bound actually holds on every fixed pure input; the
+worst-input mean conclusion follows immediately. This strengthens
+the single-subset LP. It needs no premise that the adaptive
+protocol has an input-independent running time.
+
+More generally, let d_k be the supremum, over allowed product
+inputs, of the deficit of the largest 2^k squared Schmidt weights
+of the ideal output. Whenever d_k>0, the same argument yields
+Pr(B<=k)<=min(1, delta/d_k+eta) on any fixed pure input.
+Summing a finite set of these tails is a reusable mean-price bound
+that can combine distinct spectral tests under one uniform
+channel guarantee.
+
+For fixed delta and growing N, the exact and approximate prices
+therefore diverge. The equality phase establishes the logarithmic
+approximate cost, including adaptive variable-length protocols, up
+to an additive constant.
 
 These examples show why a single approximate Choi rank is inadequate:
 the sparse equality defect has full exact rank and a cheap approximate
@@ -528,9 +595,9 @@ bound on individual approximate output-state ranks is insufficient
 without one common protocol for all inputs, including references.
 Rank and approximate rank of ordinary communication matrices, Choi
 fidelity, and this weighted spectral invariant must be kept distinct.
-The additive log-log gap for the worst-input mean equality price
-is a narrower concrete subproblem. We have no proof closing either
-gap. See also the known exact entanglement-cost distinctions [3,4].
+The equality mean lower bound above already closes its log-log gap.
+The general uniform spectral upper bound remains open here. See also
+the known exact entanglement-cost distinctions [3,4].
 
 **B. Global interference width after phase transport.** Find a
 compositional invariant for interleaved Clifford frames and efficiently
