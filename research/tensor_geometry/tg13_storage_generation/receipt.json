@@ -1,0 +1,192 @@
+{
+  "arbitrary_calendar": {
+    "nodes": [
+      3,
+      3,
+      7,
+      14,
+      14,
+      68
+    ],
+    "volume": 20,
+    "widths": [
+      2,
+      2,
+      3,
+      4,
+      4,
+      7
+    ]
+  },
+  "binary_budget_sweep": [
+    {
+      "budget": 0,
+      "mean_rate_one_lower": "693228841307364303/8589934592",
+      "rate_one": {
+        "input_bits": 7,
+        "used": 0,
+        "volume": 92751260
+      },
+      "rate_two": {
+        "input_bits": 7,
+        "used": 0,
+        "volume": 92751260
+      }
+    },
+    {
+      "budget": 1,
+      "mean_rate_one_lower": "579410670365072335/8589934592",
+      "rate_one": {
+        "input_bits": 6,
+        "used": 1,
+        "volume": 79501081
+      },
+      "rate_two": {
+        "input_bits": 6,
+        "used": 1,
+        "volume": 79501081
+      }
+    },
+    {
+      "budget": 2,
+      "mean_rate_one_lower": "465592508012714959/8589934592",
+      "rate_one": {
+        "input_bits": 5,
+        "used": 2,
+        "volume": 66250903
+      },
+      "rate_two": {
+        "input_bits": 5,
+        "used": 2,
+        "volume": 66250902
+      }
+    },
+    {
+      "budget": 3,
+      "mean_rate_one_lower": "351774354250292175/8589934592",
+      "rate_one": {
+        "input_bits": 4,
+        "used": 3,
+        "volume": 53000726
+      },
+      "rate_two": {
+        "input_bits": 4,
+        "used": 3,
+        "volume": 53000724
+      }
+    },
+    {
+      "budget": 4,
+      "mean_rate_one_lower": "237956209077803983/8589934592",
+      "rate_one": {
+        "input_bits": 3,
+        "used": 4,
+        "volume": 39750550
+      },
+      "rate_two": {
+        "input_bits": 3,
+        "used": 4,
+        "volume": 39750546
+      }
+    },
+    {
+      "budget": 5,
+      "mean_rate_one_lower": "124138072495250383/8589934592",
+      "rate_one": {
+        "input_bits": 2,
+        "used": 5,
+        "volume": 26500375
+      },
+      "rate_two": {
+        "input_bits": 2,
+        "used": 5,
+        "volume": 26500369
+      }
+    },
+    {
+      "budget": 6,
+      "mean_rate_one_lower": "10319944502631375/8589934592",
+      "rate_one": {
+        "input_bits": 1,
+        "used": 6,
+        "volume": 13250201
+      },
+      "rate_two": {
+        "input_bits": 1,
+        "used": 6,
+        "volume": 13250192
+      }
+    },
+    {
+      "budget": 7,
+      "mean_rate_one_lower": "3716810064429/171798691840",
+      "rate_one": {
+        "input_bits": 0,
+        "used": 7,
+        "volume": 28
+      },
+      "rate_two": {
+        "input_bits": 0,
+        "used": 7,
+        "volume": 16
+      }
+    }
+  ],
+  "cases": {
+    "compiled_target": {
+      "continuous": {
+        "adaptive_bits_lower": "304801682855225795249144981735356309854311243880347/55686124653282214371793193757784046204145351250000",
+        "example_width": 5,
+        "hard_bits_lower": "59169/10000",
+        "moment": "1164231497245099766865005434713096863694368417/19268555243350247187471693341793787613891125",
+        "required_rotation_count": 33,
+        "rotation_amplification": "10201/10001"
+      },
+      "delta": "5575186299632655785383929568162090376495104/5568612465328221437179319375778404620414535125",
+      "support_mean": "25827053694500375732584363399858264799824519119/4232145473649448292256282725591587511515046695"
+    },
+    "ideal_target": {
+      "continuous": {
+        "adaptive_bits_lower": "469967221750903981/85899345920000000",
+        "example_width": 5,
+        "hard_bits_lower": "59121/10000",
+        "moment": "258642437470037/4294967296000",
+        "required_rotation_count": 32,
+        "rotation_amplification": "10201/10001"
+      },
+      "delta": "11593659467/8589934592000",
+      "support_mean": "1046368941867/171798691840"
+    }
+  },
+  "clock_only_ticks": 13250180,
+  "continuous_example": {
+    "assumed_budget": 8,
+    "assumed_duration": 8,
+    "assumed_rate": 1,
+    "mean_volume_lower": "220869189520263355940670390681648361/14757395258967641292800000000000000"
+  },
+  "frozen_arithmetic_elementary_generation": 2709520,
+  "lower_score_pivots": [
+    "40",
+    "315/8",
+    "12358/315",
+    "2373781/61790",
+    "90262940/2373781",
+    "681834615/18052588",
+    "25113032678/681834615",
+    "4472986605121/125565163390",
+    "157428207133704/4472986605121",
+    "5538590695093727/157428207133704",
+    "191951530428260926/5538590695093727",
+    "6488948285019366845/191951530428260926",
+    "203097694430465328996/6488948285019366845",
+    "77041355804258536315/2507378943585991716",
+    "2350766557255237790626/77041355804258536315",
+    "5769847730616347873335097/190412091137674261040706",
+    "58629973362140/1968224578571"
+  ],
+  "parent": "edcf7f520c9aecb26c3eeb348fe0df28ac54ff01",
+  "qpu_seconds": 0,
+  "target_support": 68,
+  "verified_forward_optima": 31
+}
