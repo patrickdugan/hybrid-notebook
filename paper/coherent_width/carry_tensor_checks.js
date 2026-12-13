@@ -36,8 +36,9 @@ function spanStep(rows,T,transpose,D){
     if(transpose){
       for(let j=0;j<D;j++){let s=0;for(let i=0;i<D;i++)s+=row[i]*mat[j][i];v[j]=mod(s);}
     }else{
-      for(let i=0;i<D;i++){const a=row[i];if(a)for(let j=0;j<D;j++)v[j]+=a*mat[i][j];}
-      for(let j=0;j<D;j++)v[j]=mod(v[j]);
+      const sums=new Float64Array(D);
+      for(let i=0;i<D;i++){const a=row[i];if(a)for(let j=0;j<D;j++)sums[j]+=a*mat[i][j];}
+      for(let j=0;j<D;j++){check(Number.isSafeInteger(sums[j]),"integer accumulator");v[j]=mod(sums[j]);}
     }
     for(let k=0;k<D;k++){
       const a=v[k];if(!a)continue;
@@ -75,10 +76,11 @@ function rankCertificates(){
 function directAdder(v,m){
   const w=Array(v.length).fill(0n);
   for(let i=0;i<v.length;i++){
-    let c=0,o=0;
-    for(let j=0;j<m;j++){
-      const a=(i>>(2*j))&3,x=a&1,y=a>>1,s=x+y+c;c=s>>1;o|=(x|((s&1)<<1))<<(2*j);
-    }w[o]=v[i];
+    let x=0,y=0,o=0;
+    for(let j=0;j<m;j++){const a=(i>>(2*j))&3;x|=(a&1)<<j;y|=(a>>1)<<j;}
+    const s=(x+y)&((1<<m)-1);
+    for(let j=0;j<m;j++)o|=(((x>>j)&1)|(((s>>j)&1)<<1))<<(2*j);
+    w[o]=v[i];
   }return w;
 }
 function directH(v){
