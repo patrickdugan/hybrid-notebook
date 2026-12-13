@@ -1,0 +1,38 @@
+name: TGB-15 trusted terminal locality CPU
+
+on:
+  push:
+    branches: ['research/tgb15-terminal-locality-*']
+    paths:
+      - 'research/tensor_geometry/tg15_terminal_locality/**'
+      - '.github/workflows/tgb15-terminal-locality.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/tg15_terminal_locality/**'
+      - '.github/workflows/tgb15-terminal-locality.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check recovered objects, archive and CPU receipts
+        working-directory: research/tensor_geometry/tg15_terminal_locality
+        run: |
+          python -m pip install -r requirements.txt
+          python bundle.py --check-git
+          python bundle.py --replay
