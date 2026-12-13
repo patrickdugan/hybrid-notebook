@@ -1,0 +1,1049 @@
+{
+  "study": "01E timing",
+  "family": "ring",
+  "clock": "Date.now",
+  "steps": 3000,
+  "warmup": 300,
+  "rows": [
+    {
+      "seed": 13100,
+      "n": 8,
+      "edges": 8,
+      "trials": {
+        "signed_cluster": [
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1705,
+            "accept": 1,
+            "final": 106
+          },
+          {
+            "ms": 23,
+            "setup": 1,
+            "changes": 1693,
+            "accept": 1,
+            "final": 149
+          },
+          {
+            "ms": 22,
+            "setup": 0,
+            "changes": 1737,
+            "accept": 1,
+            "final": 139
+          }
+        ],
+        "half": [
+          {
+            "ms": 39,
+            "setup": 0,
+            "changes": 1231,
+            "accept": 0.6896666666666667,
+            "final": 106
+          },
+          {
+            "ms": 38,
+            "setup": 0,
+            "changes": 1222,
+            "accept": 0.677,
+            "final": 139
+          },
+          {
+            "ms": 36,
+            "setup": 0,
+            "changes": 1157,
+            "accept": 0.6756666666666666,
+            "final": 116
+          }
+        ],
+        "cut07": [
+          {
+            "ms": 27,
+            "setup": 0,
+            "changes": 1336,
+            "accept": 0.7156666666666667,
+            "final": 116
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 1327,
+            "accept": 0.7226666666666667,
+            "final": 149
+          },
+          {
+            "ms": 25,
+            "setup": 0,
+            "changes": 1351,
+            "accept": 0.7303333333333333,
+            "final": 106
+          }
+        ],
+        "cut14": [
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 1406,
+            "accept": 0.7386666666666667,
+            "final": 98
+          },
+          {
+            "ms": 25,
+            "setup": 0,
+            "changes": 1330,
+            "accept": 0.7256666666666667,
+            "final": 106
+          },
+          {
+            "ms": 24,
+            "setup": 0,
+            "changes": 1297,
+            "accept": 0.7103333333333334,
+            "final": 106
+          }
+        ],
+        "forest0": [
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1736,
+            "accept": 1,
+            "final": 106
+          },
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1711,
+            "accept": 1,
+            "final": 98
+          },
+          {
+            "ms": 22,
+            "setup": 1,
+            "changes": 1710,
+            "accept": 1,
+            "final": 145
+          }
+        ],
+        "forest25": [
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 1703,
+            "accept": 1,
+            "final": 106
+          },
+          {
+            "ms": 22,
+            "setup": 0,
+            "changes": 1706,
+            "accept": 1,
+            "final": 106
+          },
+          {
+            "ms": 27,
+            "setup": 0,
+            "changes": 1691,
+            "accept": 1,
+            "final": 149
+          }
+        ],
+        "field": [
+          {
+            "ms": 28,
+            "setup": 0,
+            "changes": 36,
+            "accept": 0.016,
+            "final": 116
+          },
+          {
+            "ms": 27,
+            "setup": 0,
+            "changes": 43,
+            "accept": 0.019666666666666666,
+            "final": 106
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 56,
+            "accept": 0.021666666666666667,
+            "final": 106
+          }
+        ],
+        "global+graph14": [
+          {
+            "ms": 6,
+            "setup": 1,
+            "changes": 578,
+            "accept": null,
+            "final": 106
+          },
+          {
+            "ms": 6,
+            "setup": 1,
+            "changes": 527,
+            "accept": null,
+            "final": 106
+          },
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 529,
+            "accept": null,
+            "final": 106
+          }
+        ],
+        "gibbs+global": [
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 400,
+            "accept": null,
+            "final": 106
+          },
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 315,
+            "accept": null,
+            "final": 202
+          },
+          {
+            "ms": 4,
+            "setup": 0,
+            "changes": 311,
+            "accept": null,
+            "final": 194
+          }
+        ],
+        "color": [
+          {
+            "ms": 28,
+            "setup": 0,
+            "changes": 388,
+            "accept": null,
+            "final": 149
+          },
+          {
+            "ms": 29,
+            "setup": 0,
+            "changes": 276,
+            "accept": null,
+            "final": 149
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 295,
+            "accept": null,
+            "final": 139
+          }
+        ],
+        "tuned_pt": [
+          {
+            "ms": 78,
+            "setup": 0,
+            "changes": 495,
+            "accept": null,
+            "final": 149
+          },
+          {
+            "ms": 77,
+            "setup": 0,
+            "changes": 538,
+            "accept": null,
+            "final": 116
+          },
+          {
+            "ms": 72,
+            "setup": 0,
+            "changes": 516,
+            "accept": null,
+            "final": 106
+          }
+        ]
+      }
+    },
+    {
+      "seed": 13101,
+      "n": 8,
+      "edges": 8,
+      "trials": {
+        "signed_cluster": [
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1532,
+            "accept": 1,
+            "final": 62
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1571,
+            "accept": 1,
+            "final": 62
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1605,
+            "accept": 1,
+            "final": 98
+          }
+        ],
+        "half": [
+          {
+            "ms": 36,
+            "setup": 0,
+            "changes": 1275,
+            "accept": 0.7663333333333333,
+            "final": 62
+          },
+          {
+            "ms": 36,
+            "setup": 0,
+            "changes": 1245,
+            "accept": 0.7653333333333333,
+            "final": 62
+          },
+          {
+            "ms": 36,
+            "setup": 0,
+            "changes": 1250,
+            "accept": 0.772,
+            "final": 62
+          }
+        ],
+        "cut07": [
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1323,
+            "accept": 0.7816666666666666,
+            "final": 62
+          },
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1336,
+            "accept": 0.7683333333333333,
+            "final": 62
+          },
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1324,
+            "accept": 0.788,
+            "final": 62
+          }
+        ],
+        "cut14": [
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1385,
+            "accept": 0.794,
+            "final": 62
+          },
+          {
+            "ms": 24,
+            "setup": 0,
+            "changes": 1407,
+            "accept": 0.7933333333333333,
+            "final": 193
+          },
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1344,
+            "accept": 0.7863333333333333,
+            "final": 98
+          }
+        ],
+        "forest0": [
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1546,
+            "accept": 1,
+            "final": 62
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1518,
+            "accept": 1,
+            "final": 62
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1576,
+            "accept": 1,
+            "final": 193
+          }
+        ],
+        "forest25": [
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1576,
+            "accept": 1,
+            "final": 62
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1548,
+            "accept": 1,
+            "final": 193
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1521,
+            "accept": 1,
+            "final": 98
+          }
+        ],
+        "field": [
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 65,
+            "accept": 0.025333333333333333,
+            "final": 98
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 45,
+            "accept": 0.020666666666666667,
+            "final": 62
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 25,
+            "accept": 0.014333333333333333,
+            "final": 62
+          }
+        ],
+        "global+graph14": [
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 521,
+            "accept": null,
+            "final": 98
+          },
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 533,
+            "accept": null,
+            "final": 62
+          },
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 473,
+            "accept": null,
+            "final": 62
+          }
+        ],
+        "gibbs+global": [
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 280,
+            "accept": null,
+            "final": 62
+          },
+          {
+            "ms": 4,
+            "setup": 0,
+            "changes": 234,
+            "accept": null,
+            "final": 188
+          },
+          {
+            "ms": 4,
+            "setup": 0,
+            "changes": 206,
+            "accept": null,
+            "final": 62
+          }
+        ],
+        "color": [
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 48,
+            "accept": null,
+            "final": 62
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 103,
+            "accept": null,
+            "final": 193
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 69,
+            "accept": null,
+            "final": 62
+          }
+        ],
+        "tuned_pt": [
+          {
+            "ms": 72,
+            "setup": 0,
+            "changes": 318,
+            "accept": null,
+            "final": 98
+          },
+          {
+            "ms": 74,
+            "setup": 0,
+            "changes": 319,
+            "accept": null,
+            "final": 224
+          },
+          {
+            "ms": 73,
+            "setup": 0,
+            "changes": 335,
+            "accept": null,
+            "final": 193
+          }
+        ]
+      }
+    },
+    {
+      "seed": 13102,
+      "n": 8,
+      "edges": 8,
+      "trials": {
+        "signed_cluster": [
+          {
+            "ms": 22,
+            "setup": 0,
+            "changes": 1697,
+            "accept": 1,
+            "final": 51
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1656,
+            "accept": 1,
+            "final": 204
+          },
+          {
+            "ms": 24,
+            "setup": 0,
+            "changes": 1684,
+            "accept": 1,
+            "final": 240
+          }
+        ],
+        "half": [
+          {
+            "ms": 36,
+            "setup": 0,
+            "changes": 1293,
+            "accept": 0.7713333333333333,
+            "final": 204
+          },
+          {
+            "ms": 38,
+            "setup": 0,
+            "changes": 1363,
+            "accept": 0.7686666666666667,
+            "final": 51
+          },
+          {
+            "ms": 37,
+            "setup": 0,
+            "changes": 1295,
+            "accept": 0.757,
+            "final": 204
+          }
+        ],
+        "cut07": [
+          {
+            "ms": 24,
+            "setup": 0,
+            "changes": 1060,
+            "accept": 0.5743333333333334,
+            "final": 240
+          },
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1097,
+            "accept": 0.6026666666666667,
+            "final": 51
+          },
+          {
+            "ms": 23,
+            "setup": 1,
+            "changes": 1019,
+            "accept": 0.5816666666666667,
+            "final": 51
+          }
+        ],
+        "cut14": [
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1053,
+            "accept": 0.595,
+            "final": 204
+          },
+          {
+            "ms": 23,
+            "setup": 1,
+            "changes": 1018,
+            "accept": 0.5806666666666667,
+            "final": 204
+          },
+          {
+            "ms": 24,
+            "setup": 0,
+            "changes": 1083,
+            "accept": 0.586,
+            "final": 204
+          }
+        ],
+        "forest0": [
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1643,
+            "accept": 1,
+            "final": 51
+          },
+          {
+            "ms": 22,
+            "setup": 0,
+            "changes": 1725,
+            "accept": 1,
+            "final": 204
+          },
+          {
+            "ms": 21,
+            "setup": 1,
+            "changes": 1699,
+            "accept": 1,
+            "final": 204
+          }
+        ],
+        "forest25": [
+          {
+            "ms": 22,
+            "setup": 0,
+            "changes": 1698,
+            "accept": 1,
+            "final": 51
+          },
+          {
+            "ms": 22,
+            "setup": 0,
+            "changes": 1720,
+            "accept": 1,
+            "final": 51
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1660,
+            "accept": 1,
+            "final": 51
+          }
+        ],
+        "field": [
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 20,
+            "accept": 0.009333333333333334,
+            "final": 204
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 29,
+            "accept": 0.013,
+            "final": 204
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 17,
+            "accept": 0.007666666666666666,
+            "final": 204
+          }
+        ],
+        "global+graph14": [
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 588,
+            "accept": null,
+            "final": 204
+          },
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 595,
+            "accept": null,
+            "final": 204
+          },
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 645,
+            "accept": null,
+            "final": 204
+          }
+        ],
+        "gibbs+global": [
+          {
+            "ms": 4,
+            "setup": 0,
+            "changes": 502,
+            "accept": null,
+            "final": 204
+          },
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 498,
+            "accept": null,
+            "final": 51
+          },
+          {
+            "ms": 4,
+            "setup": 0,
+            "changes": 480,
+            "accept": null,
+            "final": 51
+          }
+        ],
+        "color": [
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 215,
+            "accept": null,
+            "final": 51
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 149,
+            "accept": null,
+            "final": 204
+          },
+          {
+            "ms": 27,
+            "setup": 0,
+            "changes": 149,
+            "accept": null,
+            "final": 51
+          }
+        ],
+        "tuned_pt": [
+          {
+            "ms": 74,
+            "setup": 0,
+            "changes": 361,
+            "accept": null,
+            "final": 51
+          },
+          {
+            "ms": 73,
+            "setup": 0,
+            "changes": 366,
+            "accept": null,
+            "final": 204
+          },
+          {
+            "ms": 73,
+            "setup": 0,
+            "changes": 327,
+            "accept": null,
+            "final": 51
+          }
+        ]
+      }
+    },
+    {
+      "seed": 13103,
+      "n": 8,
+      "edges": 8,
+      "trials": {
+        "signed_cluster": [
+          {
+            "ms": 22,
+            "setup": 0,
+            "changes": 1844,
+            "accept": 1,
+            "final": 215
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1834,
+            "accept": 1,
+            "final": 125
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1819,
+            "accept": 1,
+            "final": 40
+          }
+        ],
+        "half": [
+          {
+            "ms": 37,
+            "setup": 0,
+            "changes": 1168,
+            "accept": 0.6206666666666667,
+            "final": 40
+          },
+          {
+            "ms": 37,
+            "setup": 0,
+            "changes": 1214,
+            "accept": 0.6383333333333333,
+            "final": 32
+          },
+          {
+            "ms": 36,
+            "setup": 0,
+            "changes": 1209,
+            "accept": 0.638,
+            "final": 40
+          }
+        ],
+        "cut07": [
+          {
+            "ms": 24,
+            "setup": 0,
+            "changes": 1368,
+            "accept": 0.6786666666666666,
+            "final": 215
+          },
+          {
+            "ms": 24,
+            "setup": 0,
+            "changes": 1245,
+            "accept": 0.647,
+            "final": 40
+          },
+          {
+            "ms": 24,
+            "setup": 0,
+            "changes": 1328,
+            "accept": 0.6723333333333333,
+            "final": 215
+          }
+        ],
+        "cut14": [
+          {
+            "ms": 24,
+            "setup": 0,
+            "changes": 1358,
+            "accept": 0.6763333333333333,
+            "final": 125
+          },
+          {
+            "ms": 23,
+            "setup": 0,
+            "changes": 1361,
+            "accept": 0.692,
+            "final": 130
+          },
+          {
+            "ms": 25,
+            "setup": 0,
+            "changes": 1260,
+            "accept": 0.6486666666666666,
+            "final": 215
+          }
+        ],
+        "forest0": [
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1813,
+            "accept": 1,
+            "final": 215
+          },
+          {
+            "ms": 22,
+            "setup": 0,
+            "changes": 1813,
+            "accept": 1,
+            "final": 40
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1790,
+            "accept": 1,
+            "final": 215
+          }
+        ],
+        "forest25": [
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1859,
+            "accept": 1,
+            "final": 215
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1866,
+            "accept": 1,
+            "final": 215
+          },
+          {
+            "ms": 21,
+            "setup": 0,
+            "changes": 1831,
+            "accept": 1,
+            "final": 40
+          }
+        ],
+        "field": [
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 83,
+            "accept": 0.030333333333333334,
+            "final": 40
+          },
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 37,
+            "accept": 0.015333333333333332,
+            "final": 40
+          },
+          {
+            "ms": 25,
+            "setup": 0,
+            "changes": 57,
+            "accept": 0.02266666666666667,
+            "final": 40
+          }
+        ],
+        "global+graph14": [
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 679,
+            "accept": null,
+            "final": 40
+          },
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 624,
+            "accept": null,
+            "final": 215
+          },
+          {
+            "ms": 5,
+            "setup": 0,
+            "changes": 610,
+            "accept": null,
+            "final": 40
+          }
+        ],
+        "gibbs+global": [
+          {
+            "ms": 4,
+            "setup": 0,
+            "changes": 452,
+            "accept": null,
+            "final": 215
+          },
+          {
+            "ms": 4,
+            "setup": 0,
+            "changes": 403,
+            "accept": null,
+            "final": 125
+          },
+          {
+            "ms": 4,
+            "setup": 0,
+            "changes": 458,
+            "accept": null,
+            "final": 40
+          }
+        ],
+        "color": [
+          {
+            "ms": 26,
+            "setup": 0,
+            "changes": 535,
+            "accept": null,
+            "final": 215
+          },
+          {
+            "ms": 26,
+            "setup": 1,
+            "changes": 550,
+            "accept": null,
+            "final": 125
+          },
+          {
+            "ms": 25,
+            "setup": 0,
+            "changes": 557,
+            "accept": null,
+            "final": 215
+          }
+        ],
+        "tuned_pt": [
+          {
+            "ms": 73,
+            "setup": 0,
+            "changes": 629,
+            "accept": null,
+            "final": 215
+          },
+          {
+            "ms": 72,
+            "setup": 0,
+            "changes": 719,
+            "accept": null,
+            "final": 40
+          },
+          {
+            "ms": 72,
+            "setup": 0,
+            "changes": 679,
+            "accept": null,
+            "final": 40
+          }
+        ]
+      }
+    }
+  ]
+}
