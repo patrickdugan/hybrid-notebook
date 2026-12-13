@@ -53,6 +53,39 @@ function spanStep(rows,T,transpose,D){
   }
   return piv.filter(x=>x!==null);
 }
+
+function fourAdderMinor(){
+  const {D,T}=makeMPO(4),rows=[],words=[],piv=Array(D).fill(null);
+  for(let a=0;a<16&&rows.length<D;a++)for(let b=0;b<16&&rows.length<D;b++){
+    const row=Array(D).fill(0n);
+    for(let j=0;j<D;j++)for(let i=0;i<D;i++)row[j]+=BigInt(T[a][0][i])*BigInt(T[b][i][j]);
+    const v=row.map(x=>mod(Number(x)));
+    for(let k=0;k<D;k++){
+      if(!v[k])continue;
+      if(piv[k]){const t=v[k];for(let j=k;j<D;j++)v[j]=mod(v[j]-t*piv[k][j]);}
+      else{
+        const t=inv(v[k]);for(let j=k;j<D;j++)v[j]=v[j]*t%P;
+        piv[k]=v;rows.push(row);words.push([a,b]);break;
+      }
+    }
+  }
+  check(rows.length===D,"four-adder prefix witness");
+  const cols=T.map(M=>M.map(r=>Array.from(r).reduce((s,x)=>s+BigInt(x),0n)));
+  const A=rows.map(r=>cols.map(c=>r.reduce((s,x,i)=>s+x*c[i],0n)));
+  const B=A.map(r=>r.slice());let sign=1n,den=1n;
+  for(let k=0;k<D-1;k++){
+    let p=k;while(p<D&&!B[p][k])p++;check(p<D,"minor pivot");
+    if(p!==k){[B[k],B[p]]=[B[p],B[k]];sign=-sign;}
+    const u=B[k][k];
+    for(let i=k+1;i<D;i++)for(let j=k+1;j<D;j++){
+      const z=B[i][j]*u-B[i][k]*B[k][j];check(z%den===0n,"exact Bareiss division");B[i][j]=z/den;
+    }
+    for(let i=k+1;i<D;i++)B[i][k]=0n;
+    den=u;
+  }
+  const det=sign*B[D-1][D-1];check(det!==0n&&det%BigInt(P)!==0n,"minor determinant");
+  return {prefix_words:words,suffix_symbols:Array.from({length:D},(_,i)=>i),integer_determinant:String(det),determinant_mod_prime:mod(Number(det%BigInt(P)))};
+}
 function rankCertificates(){
   for(let d=2;d*d<=P;d++)check(P%d!==0,"prime field");
   const out=[];
@@ -71,7 +104,7 @@ function rankCertificates(){
     out.push({adders:L,bond:D,left_ranks:left,right_ranks:right,
       min_prefix_sites:left.length,min_suffix_sites:right.length,
       exact_rank_on_all_qualifying_cuts:D});
-  }return {prime:P,certificates:out};
+  }return {prime:P,certificates:out,four_adder_minor:fourAdderMinor()};
 }
 function directAdder(v,m){
   const w=Array(v.length).fill(0n);
