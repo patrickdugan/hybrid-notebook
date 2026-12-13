@@ -1,0 +1,138 @@
+{
+  "study": "PHYCOMP-01G frozen fit",
+  "tree": {
+    "feature": 4,
+    "threshold": 0.7916666666666667,
+    "left": "eighth_graph",
+    "right": "graphmix"
+  },
+  "passes": 8,
+  "meanWorstScore": 0.5898314390059973,
+  "candidates": 1544,
+  "fit_ms": 2,
+  "dev_count": 8,
+  "featureNames": [
+    "n",
+    "m_over_n",
+    "max_degree_fraction",
+    "gauge_frustration",
+    "largest07",
+    "largest14",
+    "beta_mean_abs_J"
+  ],
+  "static": {
+    "graphmix": {
+      "passes": 7,
+      "meanWorstScore": 0.6385464180272357
+    },
+    "graphmix07": {
+      "passes": 4,
+      "meanWorstScore": 1.0860586528125014
+    },
+    "full": {
+      "passes": 2,
+      "meanWorstScore": 6.497485895194183
+    },
+    "quarter": {
+      "passes": 6,
+      "meanWorstScore": 0.786950867055723
+    },
+    "half_graph": {
+      "passes": 5,
+      "meanWorstScore": 0.9467407115599006
+    },
+    "half_gibbs": {
+      "passes": 6,
+      "meanWorstScore": 1.0443888641172443
+    },
+    "eighth_graph": {
+      "passes": 7,
+      "meanWorstScore": 0.7353162556391672
+    },
+    "quarter_graph": {
+      "passes": 6,
+      "meanWorstScore": 0.7056989799188668
+    },
+    "pt4": {
+      "passes": 3,
+      "meanWorstScore": 1.8871919105175028
+    }
+  },
+  "seeds": [
+    [
+      21300,
+      913674641
+    ],
+    [
+      21301,
+      3548759199
+    ],
+    [
+      21302,
+      3309736575
+    ],
+    [
+      21303,
+      799778950
+    ],
+    [
+      21700,
+      1147006307
+    ],
+    [
+      21701,
+      2033998544
+    ],
+    [
+      21702,
+      4254292500
+    ],
+    [
+      21703,
+      1097666926
+    ]
+  ],
+  "devPin": "091c56d43a128129f8a70d928f67aae25be74e6d",
+  "devFiles": [
+    {
+      "path": "dev-12-0.json",
+      "sha": "89af04bddea6fa2bab947c9fbc112eb54a5ed36c",
+      "bytes": 82464
+    },
+    {
+      "path": "dev-12-1.json",
+      "sha": "769582c7417bd0201abe714a7725652747ec52e0",
+      "bytes": 82102
+    },
+    {
+      "path": "dev-12-2.json",
+      "sha": "0f9e78c2c6c92e9e2fdc81293885874d5297a372",
+      "bytes": 82765
+    },
+    {
+      "path": "dev-12-3.json",
+      "sha": "779ce34ab6365ab44f7206d116d27e5dea61f6e9",
+      "bytes": 82680
+    },
+    {
+      "path": "dev-16-0.json",
+      "sha": "e92872a1417d43f0fdd975a9049dead6d190ed37",
+      "bytes": 87911
+    },
+    {
+      "path": "dev-16-1.json",
+      "sha": "9cb4c6d910ba7c82e267664a9000df579eca3997",
+      "bytes": 87333
+    },
+    {
+      "path": "dev-16-2.json",
+      "sha": "df2db981865e4b52fe342436792bcd7671ed9284",
+      "bytes": 87648
+    },
+    {
+      "path": "dev-16-3.json",
+      "sha": "c96bbe587bacce38f352e76c301b0aa21a73ac14",
+      "bytes": 87064
+    }
+  ]
+}
