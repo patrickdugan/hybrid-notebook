@@ -1,0 +1,304 @@
+{
+  "status": "PASS",
+  "assertions": 8371,
+  "packing_cases": 2612,
+  "cardinality_checks": 5752,
+  "integer_tensor_cases": 160,
+  "integer_tensor_cut_checks": 8576,
+  "zero_tensor_draws": 0,
+  "examples": {
+    "crossing": {
+      "intervals": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "caps": [
+        1,
+        2,
+        1
+      ],
+      "maximum_routes": 2,
+      "deficit": 0,
+      "dual_cut_indices": [],
+      "frontier": [
+        [
+          "1/4",
+          "0"
+        ],
+        [
+          "1",
+          "4"
+        ]
+      ],
+      "target": "3/4",
+      "cost": "8/3"
+    },
+    "crossing_cap_one": {
+      "intervals": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "caps": [
+        1,
+        1,
+        1
+      ],
+      "maximum_routes": 1,
+      "deficit": 1,
+      "dual_cut_indices": [
+        1
+      ],
+      "frontier": [
+        [
+          "1/4",
+          "0"
+        ],
+        [
+          "1/2",
+          "2"
+        ]
+      ],
+      "target": "3/4",
+      "cost": "INFEASIBLE"
+    },
+    "crossing_cap_one_half": {
+      "intervals": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "caps": [
+        1,
+        1,
+        1
+      ],
+      "maximum_routes": 1,
+      "deficit": 1,
+      "dual_cut_indices": [
+        1
+      ],
+      "frontier": [
+        [
+          "1/4",
+          "0"
+        ],
+        [
+          "1/2",
+          "2"
+        ]
+      ],
+      "target": "1/2",
+      "cost": "2"
+    },
+    "unequal_durations": {
+      "intervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          11
+        ]
+      ],
+      "caps": [
+        1,
+        1
+      ],
+      "maximum_routes": 2,
+      "deficit": 0,
+      "dual_cut_indices": [],
+      "frontier": [
+        [
+          "1/4",
+          "0"
+        ],
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "1",
+          "11"
+        ]
+      ],
+      "target": "1/2",
+      "cost": "1"
+    },
+    "three_nested": {
+      "intervals": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "caps": [
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "maximum_routes": 3,
+      "deficit": 0,
+      "dual_cut_indices": [],
+      "frontier": [
+        [
+          "1/8",
+          "0"
+        ],
+        [
+          "1",
+          "12"
+        ]
+      ],
+      "target": "3/4",
+      "cost": "60/7"
+    },
+    "disjoint_eight": {
+      "intervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "caps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "maximum_routes": 8,
+      "deficit": 0,
+      "dual_cut_indices": [],
+      "frontier": [
+        [
+          "1/256",
+          "0"
+        ],
+        [
+          "1",
+          "8"
+        ]
+      ],
+      "target": "1/2",
+      "cost": "1016/255"
+    },
+    "cap_variable": {
+      "intervals": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "caps": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "maximum_routes": 2,
+      "deficit": 3,
+      "dual_cut_indices": [
+        2,
+        5
+      ],
+      "frontier": [
+        [
+          "1/32",
+          "0"
+        ],
+        [
+          "1/8",
+          "5"
+        ]
+      ],
+      "target": "1/2",
+      "cost": "INFEASIBLE"
+    }
+  },
+  "nonbinary": {
+    "joint_rank": 8,
+    "product_rank_max": 6,
+    "joint_acceptance": "8/9",
+    "product_acceptance": "2/3"
+  },
+  "qpu_seconds": 0
+}
