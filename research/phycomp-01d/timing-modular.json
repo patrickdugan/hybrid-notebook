@@ -1,0 +1,197 @@
+{
+  "study": "PHYCOMP-01D timing",
+  "clock": "Date.now",
+  "transitions_per_trial": 10000,
+  "warmup": 1000,
+  "fraction": 0.2,
+  "rows": [
+    {
+      "n": 8,
+      "family": "modular",
+      "edges": 16,
+      "seed": 10408,
+      "setup_ms_all": 0,
+      "trials": {
+        "signed_cluster": [
+          {
+            "ms": 145,
+            "final": 232,
+            "hot": 233
+          },
+          {
+            "ms": 148,
+            "final": 232,
+            "hot": 181
+          },
+          {
+            "ms": 123,
+            "final": 23,
+            "hot": 171
+          }
+        ],
+        "global+graph14": [
+          {
+            "ms": 25,
+            "final": 232,
+            "hot": 216
+          },
+          {
+            "ms": 30,
+            "final": 23,
+            "hot": 82
+          },
+          {
+            "ms": 24,
+            "final": 23,
+            "hot": 13
+          }
+        ],
+        "gibbs+global": [
+          {
+            "ms": 31,
+            "final": 23,
+            "hot": 1
+          },
+          {
+            "ms": 23,
+            "final": 23,
+            "hot": 150
+          },
+          {
+            "ms": 21,
+            "final": 246,
+            "hot": 234
+          }
+        ],
+        "color": [
+          {
+            "ms": 216,
+            "final": 246,
+            "hot": 92
+          },
+          {
+            "ms": 160,
+            "final": 23,
+            "hot": 212
+          },
+          {
+            "ms": 154,
+            "final": 232,
+            "hot": 143
+          }
+        ],
+        "tuned_pt": [
+          {
+            "ms": 584,
+            "final": 232,
+            "hot": 246
+          },
+          {
+            "ms": 467,
+            "final": 232,
+            "hot": 9
+          },
+          {
+            "ms": 469,
+            "final": 232,
+            "hot": 234
+          }
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "family": "modular",
+      "edges": 144,
+      "seed": 10424,
+      "setup_ms_all": 2,
+      "trials": {
+        "signed_cluster": [
+          {
+            "ms": 843,
+            "final": 11466691,
+            "hot": 9451916
+          },
+          {
+            "ms": 1128,
+            "final": 5137260,
+            "hot": 3633858
+          },
+          {
+            "ms": 856,
+            "final": 10473906,
+            "hot": 15633417
+          }
+        ],
+        "global+graph14": [
+          {
+            "ms": 72,
+            "final": 6581100,
+            "hot": 5175123
+          },
+          {
+            "ms": 50,
+            "final": 6280058,
+            "hot": 4914986
+          },
+          {
+            "ms": 55,
+            "final": 6581100,
+            "hot": 3517322
+          }
+        ],
+        "gibbs+global": [
+          {
+            "ms": 68,
+            "final": 10196115,
+            "hot": 5756888
+          },
+          {
+            "ms": 49,
+            "final": 6280058,
+            "hot": 4473966
+          },
+          {
+            "ms": 46,
+            "final": 10497157,
+            "hot": 2537962
+          }
+        ],
+        "color": [
+          {
+            "ms": 1151,
+            "final": 10497157,
+            "hot": 11667756
+          },
+          {
+            "ms": 1192,
+            "final": 10196115,
+            "hot": 1330843
+          },
+          {
+            "ms": 1038,
+            "final": 6581100,
+            "hot": 7830169
+          }
+        ],
+        "tuned_pt": [
+          {
+            "ms": 3406,
+            "final": 10196115,
+            "hot": 10497157
+          },
+          {
+            "ms": 3543,
+            "final": 6280058,
+            "hot": 6280058
+          },
+          {
+            "ms": 3086,
+            "final": 6280058,
+            "hot": 6280058
+          }
+        ]
+      }
+    }
+  ]
+}
