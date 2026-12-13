@@ -1,0 +1,150 @@
+{
+  "status": "PASS",
+  "exhaustive_triple_cases": 864,
+  "random_triple_cases": 700,
+  "binary_grid_profiles": 8100,
+  "strict_combined_gap_profiles": 22,
+  "worst_combined_gap": {
+    "M": "10",
+    "U": "12",
+    "departure": [
+      0,
+      1,
+      2
+    ],
+    "caps": [
+      4,
+      4,
+      16,
+      4,
+      4
+    ],
+    "bounds": {
+      "multicut": "12",
+      "forward": "12",
+      "reverse": "12",
+      "combined": "12"
+    }
+  },
+  "tensor_fixtures": 36,
+  "nonzero_bell_overlap_fixtures": 36,
+  "exact_completeness_entries": 1506,
+  "branch_histories": 1992,
+  "branch_amplitudes": 136064,
+  "mean_frontier": {
+    "cases": 405,
+    "vertices": [
+      {
+        "f": "1/27",
+        "cost": "0",
+        "widths": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "f": "8/27",
+        "cost": "9",
+        "widths": [
+          1,
+          2,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "f": "10/27",
+        "cost": "12",
+        "widths": [
+          2,
+          2,
+          4,
+          2,
+          2
+        ]
+      }
+    ],
+    "target": "10/27",
+    "cost": "12"
+  },
+  "lower_peak_infeasible": {
+    "cases": 324,
+    "vertices": [
+      {
+        "f": "1/27",
+        "cost": "0",
+        "widths": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "f": "8/27",
+        "cost": "9",
+        "widths": [
+          1,
+          2,
+          3,
+          2,
+          1
+        ]
+      }
+    ],
+    "target": "1/3",
+    "cost": "INFEASIBLE"
+  },
+  "synthetic_order17": {
+    "dims": [
+      17,
+      289,
+      17
+    ],
+    "retained": "8674",
+    "acceptance": "8674/83521"
+  },
+  "grouping": {
+    "binding": [
+      1,
+      3
+    ],
+    "classes": [
+      {
+        "first": 0,
+        "last": 0,
+        "ids": [
+          0
+        ],
+        "dimension": "3"
+      },
+      {
+        "first": 0,
+        "last": 1,
+        "ids": [
+          1
+        ],
+        "dimension": "3"
+      },
+      {
+        "first": 1,
+        "last": 1,
+        "ids": [
+          2
+        ],
+        "dimension": "3"
+      }
+    ],
+    "free": [
+      3,
+      4
+    ],
+    "acceptance": "10/27"
+  },
+  "qpu_seconds": 0
+}
