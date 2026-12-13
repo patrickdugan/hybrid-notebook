@@ -95,6 +95,40 @@ function homogeneousWitness(){
   }
   return {width_depth_fixtures:cases,histories,additions};
 }
+function siteLocalWitness(){
+  // In the order a=x+2y, U=CX_{y->x} H_x and P=|+><+|_x tensor I.
+  // U P has the action |b,c> -> |c,c>/sqrt(2).
+  // Check the numerator of U P on each basis word, with sqrt(2) omitted.
+  for(let a=0;a<4;a++)for(let o=0;o<4;o++){
+    let sum=0;
+    for(let p=0;p<4;p++){
+      const px=p&1,py=p>>1,oy=o>>1,ox=o&1;
+      if(py!==(a>>1)||py!==oy)continue;
+      // U's Hadamard numerator followed by y->x CX.
+      sum+=((px&(ox^oy))?-1:1);
+    }
+    check(sum===2*Number(o===3*(a>>1)),"partial isometry numerator");
+  }
+  let cases=0,words=0,additions=0;
+  for(let t=1;t<=8;t++)for(let u=1;u<=8;u++)for(let L=1;L<=Math.min(t,u);L++){
+    const m=t+u,mask=(1<<m)-1,high=new Set();
+    for(let a=0;a<2**L;a++){
+      const initial=a<<(t-L);let b=initial,x=0,y=0;
+      for(let j=0;j<L;j++){
+        x=b;y=(b+b)&mask;additions++;
+        check(y===((b<<1)&mask),"adder shift on equal pairs");
+        if(j+1<L)b=y; // |x,y> -> |y,y> per site, common scalar omitted.
+      }
+      check(x===(initial<<(L-1))&&y===(initial<<L),"no lost selected bits");
+      const outx=x>>t,outy=y>>t;
+      check(outy===a&&outx===(a>>1),"high history");
+      high.add(outx*(1<<u)+outy);words++;
+    }
+    check(high.size===2**L,"distinct high histories with low references");
+    cases++;
+  }
+  return {width_depth_fixtures:cases,selected_words:words,additions,partial_isometry_entries:16};
+}
 function run(){const configs=[[1,2,1/4,5/16],[2,3,1/8,17/128],[3,4,5/128,21/512],[4,5,13/1024,27/2048],[5,5,1/512,33/16384]];
-  return {status:"EXACT_DYADIC_RESIDUAL_CERTIFICATES",parent:"516f7e1f38e8ed9cc4a7266df996cf8616ef4063",rows:configs.map(x=>positive(...x)),homogeneous_witness:homogeneousWitness(),qpu_seconds:0,native_compilations:0};}
+  return {status:"EXACT_DYADIC_RESIDUAL_CERTIFICATES",parent:"516f7e1f38e8ed9cc4a7266df996cf8616ef4063",rows:configs.map(x=>positive(...x)),homogeneous_witness:homogeneousWitness(),site_local_witness:siteLocalWitness(),qpu_seconds:0,native_compilations:0};}
 if(typeof module!=="undefined"&&require.main===module)console.log(JSON.stringify(run(),null,2));
