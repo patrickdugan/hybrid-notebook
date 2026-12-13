@@ -1,0 +1,867 @@
+{
+  "stage": "dev",
+  "n": 16,
+  "replayed": 4,
+  "rows": [
+    {
+      "path": "dev-16-0.json",
+      "sha": "e92872a1417d43f0fdd975a9049dead6d190ed37",
+      "stage": "dev",
+      "n": 16,
+      "j": 0,
+      "family": "sparse",
+      "seed": 21700,
+      "hashed_seed": 1147006307,
+      "states": 65536,
+      "features": [
+        16,
+        3,
+        0.625,
+        0.25983805438749025,
+        1,
+        0.875,
+        0.8871747507659967
+      ],
+      "checks": {
+        "gray_direct": 16,
+        "normalization": 1
+      },
+      "rows": {
+        "graphmix": {
+          "graphPass": true,
+          "worstScore": 0.5492117517660322,
+          "worstEnergy": 0.02746058758830161,
+          "worstSpin": 0.0432836611548823,
+          "maxBetweenSpinMAE": 0.06560658847813267,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 25416,
+          "repeats": [
+            true
+          ],
+          "chosen": "graphmix",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 3,
+          "burn": 33456,
+          "samples": 101664,
+          "chains": 4,
+          "meanAcceptance": null
+        },
+        "graphmix07": {
+          "graphPass": true,
+          "worstScore": 0.42697938336953456,
+          "worstEnergy": 0.021348969168476728,
+          "worstSpin": 0.03593714670336989,
+          "maxBetweenSpinMAE": 0.05443307088223375,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 28004,
+          "repeats": [
+            true
+          ],
+          "chosen": "graphmix07",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 3,
+          "burn": 34952,
+          "samples": 112016,
+          "chains": 4,
+          "meanAcceptance": null
+        },
+        "full": {
+          "graphPass": false,
+          "worstScore": 3.023348251375742,
+          "worstEnergy": 0.059943102697545436,
+          "worstSpin": 0.3023348251375742,
+          "maxBetweenSpinMAE": 0.35351895655650317,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 2262,
+          "repeats": [
+            false
+          ],
+          "chosen": "full",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 2928,
+          "samples": 9048,
+          "chains": 4,
+          "meanAcceptance": 1
+        },
+        "quarter": {
+          "graphPass": true,
+          "worstScore": 0.7703055449281804,
+          "worstEnergy": 0.02983738139316272,
+          "worstSpin": 0.07703055449281804,
+          "maxBetweenSpinMAE": 0.13020473280124015,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 1688,
+          "repeats": [
+            true
+          ],
+          "chosen": "quarter",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 3,
+          "burn": 2208,
+          "samples": 6752,
+          "chains": 4,
+          "meanAcceptance": 0.24169979785839507
+        },
+        "half_graph": {
+          "graphPass": false,
+          "worstScore": 1.184729704075842,
+          "worstEnergy": 0.0592364852037921,
+          "worstSpin": 0.0759128766103793,
+          "maxBetweenSpinMAE": 0.12707205530540117,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 3144,
+          "repeats": [
+            false
+          ],
+          "chosen": "half_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 3,
+          "burn": 3944,
+          "samples": 12576,
+          "chains": 4,
+          "meanAcceptance": 0.7449166691406156
+        },
+        "half_gibbs": {
+          "graphPass": true,
+          "worstScore": 0.8523605120187333,
+          "worstEnergy": 0.027956643789666114,
+          "worstSpin": 0.08523605120187333,
+          "maxBetweenSpinMAE": 0.13120146353729575,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 3204,
+          "repeats": [
+            true
+          ],
+          "chosen": "half_gibbs",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 4200,
+          "samples": 12816,
+          "chains": 4,
+          "meanAcceptance": 0.7443542074494598
+        },
+        "eighth_graph": {
+          "graphPass": true,
+          "worstScore": 0.7512193782771304,
+          "worstEnergy": 0.03756096891385652,
+          "worstSpin": 0.04524547052811449,
+          "maxBetweenSpinMAE": 0.044588346193650506,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 8912,
+          "repeats": [
+            true
+          ],
+          "chosen": "eighth_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 11728,
+          "samples": 35648,
+          "chains": 4,
+          "meanAcceptance": 0.744123032082716
+        },
+        "quarter_graph": {
+          "graphPass": true,
+          "worstScore": 0.5698050219130473,
+          "worstEnergy": 0.024243865187983715,
+          "worstSpin": 0.05698050219130473,
+          "maxBetweenSpinMAE": 0.08964710021903617,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 5590,
+          "repeats": [
+            true
+          ],
+          "chosen": "quarter_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 7360,
+          "samples": 22360,
+          "chains": 4,
+          "meanAcceptance": 0.7402120150117162
+        },
+        "pt4": {
+          "graphPass": false,
+          "worstScore": 2.225118097679384,
+          "worstEnergy": 0.018242894755822636,
+          "worstSpin": 0.22251180976793838,
+          "maxBetweenSpinMAE": 0.3375744872505544,
+          "invalid": 0,
+          "passChains": 1,
+          "meanSamples": 354,
+          "repeats": [
+            false
+          ],
+          "chosen": "pt4",
+          "elapsed": 321,
+          "maxElapsed": 81,
+          "zeroSetup": 4,
+          "burn": 472,
+          "samples": 1416,
+          "chains": 4,
+          "meanAcceptance": null
+        }
+      }
+    },
+    {
+      "path": "dev-16-1.json",
+      "sha": "9cb4c6d910ba7c82e267664a9000df579eca3997",
+      "stage": "dev",
+      "n": 16,
+      "j": 1,
+      "family": "geometric",
+      "seed": 21701,
+      "hashed_seed": 2033998544,
+      "states": 65536,
+      "features": [
+        16,
+        3.0625,
+        0.625,
+        0.2419816282623457,
+        1,
+        0.5,
+        1.5229652953593125
+      ],
+      "checks": {
+        "gray_direct": 16,
+        "normalization": 1
+      },
+      "rows": {
+        "graphmix": {
+          "graphPass": true,
+          "worstScore": 0.8753156648190361,
+          "worstEnergy": 0.002441947177298953,
+          "worstSpin": 0.08753156648190362,
+          "maxBetweenSpinMAE": 0.06565412452209986,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 22740,
+          "repeats": [
+            true
+          ],
+          "chosen": "graphmix",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 30016,
+          "samples": 90960,
+          "chains": 4,
+          "meanAcceptance": null
+        },
+        "graphmix07": {
+          "graphPass": false,
+          "worstScore": 2.7904100008893407,
+          "worstEnergy": 0.027688695000833263,
+          "worstSpin": 0.27904100008893407,
+          "maxBetweenSpinMAE": 0.16889444466732753,
+          "invalid": 0,
+          "passChains": 0,
+          "meanSamples": 29180,
+          "repeats": [
+            false
+          ],
+          "chosen": "graphmix07",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 38016,
+          "samples": 116720,
+          "chains": 4,
+          "meanAcceptance": null
+        },
+        "full": {
+          "graphPass": false,
+          "worstScore": 9.931516043441617,
+          "worstEnergy": 0.36378342010029296,
+          "worstSpin": 0.5514926974212011,
+          "maxBetweenSpinMAE": 0.8849703285844592,
+          "invalid": 0,
+          "passChains": 0,
+          "meanSamples": 2100,
+          "repeats": [
+            false
+          ],
+          "chosen": "full",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 2,
+          "burn": 2800,
+          "samples": 8400,
+          "chains": 4,
+          "meanAcceptance": 1
+        },
+        "quarter": {
+          "graphPass": false,
+          "worstScore": 1.3977561891153645,
+          "worstEnergy": 0.06249390916516129,
+          "worstSpin": 0.13977561891153645,
+          "maxBetweenSpinMAE": 0.12083391437735322,
+          "invalid": 0,
+          "passChains": 2,
+          "meanSamples": 1668,
+          "repeats": [
+            false
+          ],
+          "chosen": "quarter",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 2232,
+          "samples": 6672,
+          "chains": 4,
+          "meanAcceptance": 0.5926648780840114
+        },
+        "half_graph": {
+          "graphPass": true,
+          "worstScore": 0.8885598272080726,
+          "worstEnergy": 0.022934042493146123,
+          "worstSpin": 0.08885598272080726,
+          "maxBetweenSpinMAE": 0.14885800283286127,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 2906,
+          "repeats": [
+            true
+          ],
+          "chosen": "half_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 3976,
+          "samples": 11624,
+          "chains": 4,
+          "meanAcceptance": 0.9723668974465671
+        },
+        "half_gibbs": {
+          "graphPass": false,
+          "worstScore": 3.7197661009043346,
+          "worstEnergy": 0.014192228567577736,
+          "worstSpin": 0.3719766100904335,
+          "maxBetweenSpinMAE": 0.6847862603462808,
+          "invalid": 0,
+          "passChains": 0,
+          "meanSamples": 3012,
+          "repeats": [
+            false
+          ],
+          "chosen": "half_gibbs",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 3952,
+          "samples": 12048,
+          "chains": 4,
+          "meanAcceptance": 0.9654847232188035
+        },
+        "eighth_graph": {
+          "graphPass": false,
+          "worstScore": 1.5128254940529522,
+          "worstEnergy": 0.006029767733999769,
+          "worstSpin": 0.15128254940529523,
+          "maxBetweenSpinMAE": 0.24886478901009107,
+          "invalid": 0,
+          "passChains": 2,
+          "meanSamples": 8250,
+          "repeats": [
+            false
+          ],
+          "chosen": "eighth_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 11080,
+          "samples": 33000,
+          "chains": 4,
+          "meanAcceptance": 0.9717515617950305
+        },
+        "quarter_graph": {
+          "graphPass": true,
+          "worstScore": 0.9733526326789569,
+          "worstEnergy": 0.008609342765160122,
+          "worstSpin": 0.0973352632678957,
+          "maxBetweenSpinMAE": 0.17399006492303867,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 5092,
+          "repeats": [
+            true
+          ],
+          "chosen": "quarter_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 6752,
+          "samples": 20368,
+          "chains": 4,
+          "meanAcceptance": 0.9682313627643061
+        },
+        "pt4": {
+          "graphPass": false,
+          "worstScore": 2.1076080846792427,
+          "worstEnergy": 0.014669364721697331,
+          "worstSpin": 0.21076080846792428,
+          "maxBetweenSpinMAE": 0.34965277777777765,
+          "invalid": 0,
+          "passChains": 1,
+          "meanSamples": 358,
+          "repeats": [
+            false
+          ],
+          "chosen": "pt4",
+          "elapsed": 322,
+          "maxElapsed": 81,
+          "zeroSetup": 4,
+          "burn": 480,
+          "samples": 1432,
+          "chains": 4,
+          "meanAcceptance": null
+        }
+      }
+    },
+    {
+      "path": "dev-16-2.json",
+      "sha": "df2db981865e4b52fe342436792bcd7671ed9284",
+      "stage": "dev",
+      "n": 16,
+      "j": 2,
+      "family": "heterodegree",
+      "seed": 21702,
+      "hashed_seed": 4254292500,
+      "states": 65536,
+      "features": [
+        16,
+        2.0625,
+        0.5,
+        0.1783211881182029,
+        0.6875,
+        0.375,
+        1.2080721581949716
+      ],
+      "checks": {
+        "gray_direct": 16,
+        "normalization": 1
+      },
+      "rows": {
+        "graphmix": {
+          "graphPass": false,
+          "worstScore": 1.2544980702089827,
+          "worstEnergy": 0.009075984744445265,
+          "worstSpin": 0.12544980702089828,
+          "maxBetweenSpinMAE": 0.19865890121205879,
+          "invalid": 0,
+          "passChains": 2,
+          "meanSamples": 28600,
+          "repeats": [
+            false
+          ],
+          "chosen": "graphmix",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 36000,
+          "samples": 114400,
+          "chains": 4,
+          "meanAcceptance": null
+        },
+        "graphmix07": {
+          "graphPass": false,
+          "worstScore": 1.0298275475562089,
+          "worstEnergy": 0.008755731291688384,
+          "worstSpin": 0.1029827547556209,
+          "maxBetweenSpinMAE": 0.1253620061542101,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 29886,
+          "repeats": [
+            false
+          ],
+          "chosen": "graphmix07",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 39296,
+          "samples": 119544,
+          "chains": 4,
+          "meanAcceptance": null
+        },
+        "full": {
+          "graphPass": false,
+          "worstScore": 5.505374365481499,
+          "worstEnergy": 0.07685665387031038,
+          "worstSpin": 0.5505374365481407,
+          "maxBetweenSpinMAE": 0.6996280982321852,
+          "invalid": 0,
+          "passChains": 0,
+          "meanSamples": 2910,
+          "repeats": [
+            false
+          ],
+          "chosen": "full",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 3752,
+          "samples": 11640,
+          "chains": 4,
+          "meanAcceptance": 1
+        },
+        "quarter": {
+          "graphPass": true,
+          "worstScore": 0.8925492159876921,
+          "worstEnergy": 0.01643948427934805,
+          "worstSpin": 0.08925492159876922,
+          "maxBetweenSpinMAE": 0.12156785785486446,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 2220,
+          "repeats": [
+            true
+          ],
+          "chosen": "quarter",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 2936,
+          "samples": 8880,
+          "chains": 4,
+          "meanAcceptance": 0.3212432523616734
+        },
+        "half_graph": {
+          "graphPass": true,
+          "worstScore": 0.5971460073480567,
+          "worstEnergy": 0.012620258770630777,
+          "worstSpin": 0.05971460073480567,
+          "maxBetweenSpinMAE": 0.08886187597125096,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 4016,
+          "repeats": [
+            true
+          ],
+          "chosen": "half_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 3,
+          "burn": 5280,
+          "samples": 16064,
+          "chains": 4,
+          "meanAcceptance": 0.684877653266021
+        },
+        "half_gibbs": {
+          "graphPass": true,
+          "worstScore": 0.9688069070961184,
+          "worstEnergy": 0.012493499173951594,
+          "worstSpin": 0.09688069070961185,
+          "maxBetweenSpinMAE": 0.1756463347746243,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 4178,
+          "repeats": [
+            true
+          ],
+          "chosen": "half_gibbs",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 3,
+          "burn": 5376,
+          "samples": 16712,
+          "chains": 4,
+          "meanAcceptance": 0.6878915063496623
+        },
+        "eighth_graph": {
+          "graphPass": true,
+          "worstScore": 0.5873844943304177,
+          "worstEnergy": 0.009272091392763526,
+          "worstSpin": 0.058738449433041774,
+          "maxBetweenSpinMAE": 0.08785844543868193,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 10656,
+          "repeats": [
+            true
+          ],
+          "chosen": "eighth_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 14440,
+          "samples": 42624,
+          "chains": 4,
+          "meanAcceptance": 0.6859757280066522
+        },
+        "quarter_graph": {
+          "graphPass": false,
+          "worstScore": 1.3203347254811364,
+          "worstEnergy": 0.007124684653316615,
+          "worstSpin": 0.13203347254811365,
+          "maxBetweenSpinMAE": 0.16405511549409613,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 6972,
+          "repeats": [
+            false
+          ],
+          "chosen": "quarter_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 3,
+          "burn": 8920,
+          "samples": 27888,
+          "chains": 4,
+          "meanAcceptance": 0.6859769418228363
+        },
+        "pt4": {
+          "graphPass": true,
+          "worstScore": 0.9548217857350473,
+          "worstEnergy": 0.0062851637739314015,
+          "worstSpin": 0.09548217857350473,
+          "maxBetweenSpinMAE": 0.15425907258064514,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 478,
+          "repeats": [
+            true
+          ],
+          "chosen": "pt4",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 648,
+          "samples": 1912,
+          "chains": 4,
+          "meanAcceptance": null
+        }
+      }
+    },
+    {
+      "path": "dev-16-3.json",
+      "sha": "c96bbe587bacce38f352e76c301b0aa21a73ac14",
+      "stage": "dev",
+      "n": 16,
+      "j": 3,
+      "family": "overlap",
+      "seed": 21703,
+      "hashed_seed": 1097666926,
+      "states": 65536,
+      "features": [
+        16,
+        3.625,
+        0.625,
+        0.36782416550374314,
+        1,
+        0.875,
+        1.1112266563415751
+      ],
+      "checks": {
+        "gray_direct": 16,
+        "normalization": 1
+      },
+      "rows": {
+        "graphmix": {
+          "graphPass": true,
+          "worstScore": 0.6917762404194047,
+          "worstEnergy": 0.030083126807203264,
+          "worstSpin": 0.06917762404194047,
+          "maxBetweenSpinMAE": 0.06640145146774099,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 22046,
+          "repeats": [
+            true
+          ],
+          "chosen": "graphmix",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 30208,
+          "samples": 88184,
+          "chains": 4,
+          "meanAcceptance": null
+        },
+        "graphmix07": {
+          "graphPass": true,
+          "worstScore": 0.3032957653902124,
+          "worstEnergy": 0.009245300422568103,
+          "worstSpin": 0.03032957653902124,
+          "maxBetweenSpinMAE": 0.04375847558349851,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 27092,
+          "repeats": [
+            true
+          ],
+          "chosen": "graphmix07",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 34984,
+          "samples": 108368,
+          "chains": 4,
+          "meanAcceptance": null
+        },
+        "full": {
+          "graphPass": false,
+          "worstScore": 27.16824886732467,
+          "worstEnergy": 1.3584124433662337,
+          "worstSpin": 0.631729421836384,
+          "maxBetweenSpinMAE": 0.9310259257803287,
+          "invalid": 0,
+          "passChains": 0,
+          "meanSamples": 1794,
+          "repeats": [
+            false
+          ],
+          "chosen": "full",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 3,
+          "burn": 2520,
+          "samples": 7176,
+          "chains": 4,
+          "meanAcceptance": 1
+        },
+        "quarter": {
+          "graphPass": true,
+          "worstScore": 0.4325830835671665,
+          "worstEnergy": 0.009423547235808627,
+          "worstSpin": 0.04325830835671665,
+          "maxBetweenSpinMAE": 0.05942500098282027,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 1360,
+          "repeats": [
+            true
+          ],
+          "chosen": "quarter",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 2,
+          "burn": 1784,
+          "samples": 5440,
+          "chains": 4,
+          "meanAcceptance": 0.571432544830646
+        },
+        "half_graph": {
+          "graphPass": false,
+          "worstScore": 1.894956750250859,
+          "worstEnergy": 0.06913263097065991,
+          "worstSpin": 0.17262422546987935,
+          "maxBetweenSpinMAE": 0.1951802966749389,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 2688,
+          "repeats": [
+            false
+          ],
+          "chosen": "half_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 3376,
+          "samples": 10752,
+          "chains": 4,
+          "meanAcceptance": 0.9381718949045168
+        },
+        "half_gibbs": {
+          "graphPass": false,
+          "worstScore": 1.0888116832916601,
+          "worstEnergy": 0.01610958959795772,
+          "worstSpin": 0.10888116832916603,
+          "maxBetweenSpinMAE": 0.1429912418797387,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 2658,
+          "repeats": [
+            false
+          ],
+          "chosen": "half_gibbs",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 3,
+          "burn": 3448,
+          "samples": 10632,
+          "chains": 4,
+          "meanAcceptance": 0.9310902765783304
+        },
+        "eighth_graph": {
+          "graphPass": true,
+          "worstScore": 0.5545393828308135,
+          "worstEnergy": 0.02015814501569624,
+          "worstSpin": 0.05545393828308135,
+          "maxBetweenSpinMAE": 0.08003997542488786,
+          "invalid": 0,
+          "passChains": 4,
+          "meanSamples": 7622,
+          "repeats": [
+            true
+          ],
+          "chosen": "eighth_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 4,
+          "burn": 9840,
+          "samples": 30488,
+          "chains": 4,
+          "meanAcceptance": 0.9375752670456929
+        },
+        "quarter_graph": {
+          "graphPass": false,
+          "worstScore": 1.0984292242658455,
+          "worstEnergy": 0.04540615636550838,
+          "worstSpin": 0.0750319465691058,
+          "maxBetweenSpinMAE": 0.06988020087639375,
+          "invalid": 0,
+          "passChains": 3,
+          "meanSamples": 4628,
+          "repeats": [
+            false
+          ],
+          "chosen": "quarter_graph",
+          "elapsed": 320,
+          "maxElapsed": 80,
+          "zeroSetup": 2,
+          "burn": 6008,
+          "samples": 18512,
+          "chains": 4,
+          "meanAcceptance": 0.9327058482087826
+        },
+        "pt4": {
+          "graphPass": false,
+          "worstScore": 5.101708533670863,
+          "worstEnergy": 0.012989130662342863,
+          "worstSpin": 0.5101708533670863,
+          "maxBetweenSpinMAE": 0.6810581140350876,
+          "invalid": 0,
+          "passChains": 1,
+          "meanSamples": 294,
+          "repeats": [
+            false
+          ],
+          "chosen": "pt4",
+          "elapsed": 323,
+          "maxElapsed": 81,
+          "zeroSetup": 4,
+          "burn": 408,
+          "samples": 1176,
+          "chains": 4,
+          "meanAcceptance": null
+        }
+      }
+    }
+  ]
+}
