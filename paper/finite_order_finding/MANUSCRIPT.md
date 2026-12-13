@@ -1,6 +1,6 @@
 # The Hybrid Notebook: Benchmarking a New Paradigm of Classical-Quantum Computing Through Tensor Geometry-Inspired Shor Experiments
 
-**Working manuscript v0.4 | December 9, 2026**
+**Working manuscript v0.5 | December 13, 2026**
 
 Author order, affiliations, contribution, funding and AI-assistance declarations require human review. This paper introduces the Hybrid Notebook as a research architecture and uses finite Shor-style order-finding and generic spectator experiments as its first benchmark campaign. The reported experimental evidence stands independently of unresolved mathematical conjectures. Original hardware source snapshot: `e208b65c4d676e5836b2d84ebba7a02b23ccf989`. Exploratory parity-sector hardware source: `ebd39732b7a7f5dca4d64fd760919ba80f154dc3`.
 
@@ -369,6 +369,24 @@ Reproduce from the manuscript directory:
 ### A.6 Synthesis and disposition
 
 Appendix A separates the mathematical preservation of joint quantum coherence, the identification of fidelity from specified observables, and statistical confidence under finite sampling. Its sharp exact-input intervals resolve the information question for the chosen populations and real anchor coherences. On the matched synthetic roster, exact data suffice for 15 of 19 high-fidelity fixtures; four high-fidelity and six low-fidelity fixtures are intrinsically ambiguous at the retained threshold. The finite-shot study, despite conservative nominal coverage under its assumptions, certifies no high-fidelity fixture at the tested budgets. The result limits the claims that can be made about sparse state diagnostics. It provides no inference about the quantum width, runtime, or practical feasibility of a distributed cryptographic computation. The physical acquisition of the stipulated joint observables is untested. The [CPU closeout and replay index](distributed_boundary/README.md) fixes the evidence and ends this synthetic investigation without further hardware use.
+
+## Appendix B. Physical costs of phase-sensitive compilation (CPU-only)
+
+The preceding hardware campaigns used small order-finding and spectator circuits. Here we ask a separate question about the cost of implementing exact interfaces in the order-17 Fourier sampler. The [TGB-18 report](../../research/tensor_geometry/tg18_physical_cost_geometry/REPORT.md) gives the cost model, proofs, source pins and replay instructions. No additional hardware jobs or shots enter the experimental ledger.
+
+For a finite two-module Clifford network we preserved the unitary including its scalar phase, charged the two physical adapters and enumerated the Pareto frontier over gates, CX gates, coherent wire-time, latency and message distance. On the direct link the seven-gate plan uses four CX gates, 39 live qubit-ticks and 24 elapsed ticks. The nine-gate plan uses two CX gates, 29 live qubit-ticks and 19 elapsed ticks. If the module boundary may disappear, the same matrix requires only five gates. Both plans attain the same one-wire communication floor for the exact Bell target. That floor presupposes product inputs and a trusted premeasurement state contract.
+
+We then compiled the existing 120-wire arithmetic circuit and its terminal sampler. A separate finite search enumerated parity networks for the diagonal core of each Toffoli. The resulting implementation can trade extra logical interactions for fewer nonlocal ones. On the 20-wire modular adder, using a fixed connected subgraph of the Fez topology, the following counts include the full cost of restoring intermediate routing wires.
+
+| Synthesis policy | Logical gates | Logical CX | Adjacent CX equivalents | Serial duration proxy (ns) |
+|---|---:|---:|---:|---:|
+| Original lowering | 1,927 | 842 | 13,798 | 1,606,448 |
+| Minimum per-gadget gate count after cancellation | 1,337 | 586 | 10,130 | 1,178,656 |
+| Geometry-aware lowering | 1,481 | 730 | 8,822 | 1,026,928 |
+
+All 289 canonical pairs were replayed with exact amplitudes, including scratch cleanup. The phase tape agreed with direct public point evaluation on all 1,024 padded scalar pairs. The final measurement and feed-forward contract is unchanged. The separate randomized-reflection verifier retains its private setting, mandatory range checks and joint tagged-law criterion. Its source communication bound applies under the original trusted-handoff assumptions. The raw Fourier output law alone supplies no such bound.
+
+The [resource ledger](../../research/tensor_geometry/tg18_physical_cost_geometry/results/ledger.csv) uses a serial schedule and extrapolates archived instruction durations from a small patch across the layout. The [price sweep](../../research/tensor_geometry/tg18_physical_cost_geometry/results/prices.csv) shows where charging logical work more heavily removes the advantage. The full circuit estimates exceed plausible coherent execution times. The demonstrated saving concerns routed resource expenditure in a specified model, with no fidelity, wall-clock or large-instance complexity claim.
 
 ## Data and code availability
 
