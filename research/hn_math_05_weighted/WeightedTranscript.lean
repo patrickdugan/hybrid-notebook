@@ -34,7 +34,7 @@ theorem spectral_budget (lam f : ι → ℝ) (d : ℕ) (t : ℝ) (ht : 0 ≤ t)
       have hh := mul_nonneg hz (sub_nonneg.mpr (hf1 i))
       nlinarith
   calc
-    (∑ i, lam i*f i) ≤ (∑ i, t*f i+max (lam i-t) 0) :=
+    (∑ i, lam i*f i) ≤ (∑ i, (t*f i+max (lam i-t) 0)) :=
       Finset.sum_le_sum (fun i _ => hp i)
     _ = t*(∑ i, f i)+∑ i, max (lam i-t) 0 := by
       rw [Finset.sum_add_distrib,Finset.mul_sum]
