@@ -1,0 +1,257 @@
+{
+  "status": "ROUTED_FIBER_BOUND_PASS",
+  "routePerms": 24,
+  "routeVectors": 64,
+  "routeMax": 4,
+  "n8Routes": 528,
+  "malformedChecks": 1280,
+  "physicalCases": 690,
+  "assignments": 1005568,
+  "zero": 36,
+  "tighter": 646,
+  "categories": {
+    "P:": 1,
+    "P:master": 4,
+    "P:port-lane": 8,
+    "P:port-label": 2,
+    "P:lane-payload": 192,
+    "P:terminal": 12,
+    "P:label": 27,
+    "P:lane-plane": 44,
+    "P:check": 22,
+    "P-duplicate:master": 1,
+    "P-all-same:master": 1,
+    "P-duplicate:port-lane": 2,
+    "P-all-same:port-lane": 2,
+    "P-duplicate:port-label": 1,
+    "P-all-same:port-label": 1,
+    "P-duplicate:lane-payload": 1,
+    "P-all-same:lane-payload": 1,
+    "P-duplicate:terminal": 1,
+    "P-all-same:terminal": 1,
+    "P-duplicate:label": 1,
+    "P-all-same:label": 1,
+    "P-duplicate:lane-plane": 1,
+    "P-all-same:lane-plane": 1,
+    "P-duplicate:check": 1,
+    "P-all-same:check": 1,
+    "P-pair:master+port-lane": 2,
+    "P-pair:master+port-label": 1,
+    "P-pair:lane-payload+master": 1,
+    "P-pair:master+terminal": 1,
+    "P-pair:label+master": 1,
+    "P-pair:lane-plane+master": 1,
+    "P-pair:check+master": 1,
+    "P-pair:port-label+port-lane": 2,
+    "P-pair:port-lane+port-lane": 1,
+    "P-pair:lane-payload+port-lane": 2,
+    "P-pair:port-lane+terminal": 2,
+    "P-pair:label+port-lane": 2,
+    "P-pair:lane-plane+port-lane": 2,
+    "P-pair:check+port-lane": 2,
+    "P-pair:lane-payload+port-label": 1,
+    "P-pair:port-label+terminal": 1,
+    "P-pair:label+port-label": 1,
+    "P-pair:lane-plane+port-label": 1,
+    "P-pair:check+port-label": 1,
+    "P-pair:lane-payload+terminal": 1,
+    "P-pair:label+lane-payload": 1,
+    "P-pair:lane-payload+lane-plane": 1,
+    "P-pair:check+lane-payload": 1,
+    "P-pair:label+terminal": 1,
+    "P-pair:lane-plane+terminal": 1,
+    "P-pair:check+terminal": 1,
+    "P-pair:label+lane-plane": 1,
+    "P-pair:check+label": 1,
+    "P-pair:check+lane-plane": 1,
+    "S:": 1,
+    "S:master": 4,
+    "S:port-lane": 8,
+    "S:port-label": 2,
+    "S:lane-payload": 192,
+    "S:terminal": 12,
+    "S:label": 13,
+    "S:lane-plane": 32,
+    "S:check": 4,
+    "S-duplicate:master": 1,
+    "S-all-same:master": 1,
+    "S-duplicate:port-lane": 2,
+    "S-all-same:port-lane": 2,
+    "S-duplicate:port-label": 1,
+    "S-all-same:port-label": 1,
+    "S-duplicate:lane-payload": 1,
+    "S-all-same:lane-payload": 1,
+    "S-duplicate:terminal": 1,
+    "S-all-same:terminal": 1,
+    "S-duplicate:label": 1,
+    "S-all-same:label": 1,
+    "S-duplicate:lane-plane": 1,
+    "S-all-same:lane-plane": 1,
+    "S-duplicate:check": 1,
+    "S-all-same:check": 1,
+    "S-pair:master+port-lane": 2,
+    "S-pair:master+port-label": 1,
+    "S-pair:lane-payload+master": 1,
+    "S-pair:master+terminal": 1,
+    "S-pair:label+master": 1,
+    "S-pair:lane-plane+master": 1,
+    "S-pair:check+master": 1,
+    "S-pair:port-label+port-lane": 2,
+    "S-pair:port-lane+port-lane": 1,
+    "S-pair:lane-payload+port-lane": 2,
+    "S-pair:port-lane+terminal": 2,
+    "S-pair:label+port-lane": 2,
+    "S-pair:lane-plane+port-lane": 2,
+    "S-pair:check+port-lane": 2,
+    "S-pair:lane-payload+port-label": 1,
+    "S-pair:port-label+terminal": 1,
+    "S-pair:label+port-label": 1,
+    "S-pair:lane-plane+port-label": 1,
+    "S-pair:check+port-label": 1,
+    "S-pair:lane-payload+terminal": 1,
+    "S-pair:label+lane-payload": 1,
+    "S-pair:lane-payload+lane-plane": 1,
+    "S-pair:check+lane-payload": 1,
+    "S-pair:label+terminal": 1,
+    "S-pair:lane-plane+terminal": 1,
+    "S-pair:check+terminal": 1,
+    "S-pair:label+lane-plane": 1,
+    "S-pair:check+label": 1,
+    "S-pair:check+lane-plane": 1,
+    "direct:port-direct": 1,
+    "direct:direct": 1
+  },
+  "rows": [
+    {
+      "arm": "P",
+      "internal": 311,
+      "representativeTypes": 9
+    },
+    {
+      "arm": "S",
+      "internal": 267,
+      "representativeTypes": 9
+    }
+  ],
+  "eight": [
+    {
+      "schedule": "SS",
+      "cuts": [],
+      "routes": 16,
+      "conditionalCases": 16,
+      "raw": "3",
+      "signed": "1",
+      "bound": "945"
+    },
+    {
+      "schedule": "SS",
+      "cuts": [
+        1028
+      ],
+      "routes": 16,
+      "conditionalCases": 32,
+      "raw": "6",
+      "signed": "2",
+      "bound": "60480"
+    },
+    {
+      "schedule": "SS",
+      "cuts": [
+        1031
+      ],
+      "routes": 16,
+      "conditionalCases": 32,
+      "raw": "3",
+      "signed": "1",
+      "bound": "73728"
+    },
+    {
+      "schedule": "SS",
+      "cuts": [
+        1224
+      ],
+      "routes": 16,
+      "conditionalCases": 32,
+      "raw": "3",
+      "signed": "1",
+      "bound": "15120"
+    },
+    {
+      "schedule": "SS",
+      "cuts": [
+        1028,
+        1031
+      ],
+      "routes": 16,
+      "conditionalCases": 64,
+      "raw": "6",
+      "signed": "2",
+      "bound": "147456"
+    },
+    {
+      "schedule": "SP",
+      "cuts": [],
+      "routes": 16,
+      "conditionalCases": 16,
+      "raw": "1",
+      "signed": "1",
+      "bound": "105"
+    },
+    {
+      "schedule": "SP",
+      "cuts": [
+        1028
+      ],
+      "routes": 16,
+      "conditionalCases": 32,
+      "raw": "2",
+      "signed": "2",
+      "bound": "6720"
+    },
+    {
+      "schedule": "SP",
+      "cuts": [
+        1031
+      ],
+      "routes": 16,
+      "conditionalCases": 32,
+      "raw": "1",
+      "signed": "1",
+      "bound": "8192"
+    },
+    {
+      "schedule": "SP",
+      "cuts": [
+        1224
+      ],
+      "routes": 16,
+      "conditionalCases": 32,
+      "raw": "1",
+      "signed": "1",
+      "bound": "1680"
+    },
+    {
+      "schedule": "SP",
+      "cuts": [
+        1028,
+        1031
+      ],
+      "routes": 16,
+      "conditionalCases": 64,
+      "raw": "2",
+      "signed": "2",
+      "bound": "16384"
+    }
+  ],
+  "budget": {
+    "n": 16384,
+    "g": 14,
+    "w": 16,
+    "R": 262144,
+    "S": 221184,
+    "old": 787,
+    "general": 3360,
+    "assertionOnly": 4946,
+    "scope": "All-P fixed boundary, private certificate cuts only, cap C+R; old arbitrary-cut sufficient capacity. New general uses h^(4C)(h+1)^(2C); assertion-only uses (2h^4)^C."
+  }
+}
