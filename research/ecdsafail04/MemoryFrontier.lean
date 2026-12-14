@@ -53,11 +53,13 @@ theorem support_zero (D : ℝ) (k K : ℕ) (hK : K ≤ k+1) (s : ℝ)
   by_cases hmk : m ≤ k
   · apply (min_le_right D _).trans
     apply (exponential_chord m k hmk).trans
-    exact add_le_add_left (mul_le_mul_of_nonneg_right hslope (by positivity)) _
+    have hm0 : 0 ≤ (m : ℝ) := by positivity
+    have hh := mul_le_mul_of_nonneg_right hslope hm0
+    linarith
   · have hKm : K ≤ m := hK.trans (Nat.succ_le_of_lt (Nat.lt_of_not_ge hmk))
     have hm : (K : ℝ) ≤ m := by exact_mod_cast hKm
-    exact (min_le_left D _).trans
-      (hsat.trans (add_le_add_left (mul_le_mul_of_nonneg_left hm hs) _))
+    have hh := mul_le_mul_of_nonneg_left hm hs
+    exact (min_le_left D _).trans (hsat.trans (by linarith))
 
 /-- Straight hull: one supporting line is sufficient. -/
 theorem straight_support (D : ℝ) (k K : ℕ) (hD : 1 ≤ D)
