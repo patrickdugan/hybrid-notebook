@@ -1,0 +1,27 @@
+{
+  "schema": "arith-amplification-11/git-blob-manifest-v1",
+  "content_commit": "1f1c5cd1edac1d84ec0374447579dd6579bcc051",
+  "files": {
+    "README.md": "20564b4bf49c3a6075057cb237dd0e4265149c8b",
+    "check.mjs": "e66e1c144a141e301bfbbc14ca7849a961feffee",
+    "receipt.json": "850d5c924f0f748196e8765d4a939451f5b69159"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "gate": {
+    "independent_output_elimination": "exact extra-share identity; both fields",
+    "high_quotient_reduction": "actual tagged z, bounded carry and collar error",
+    "defect_criterion": "e_v=A v I_F log(q)-(d_high+d_prefix)/n+O_K(1)+o(1)",
+    "pad_leakage": "nonnegative monotone in reveal depth; lower bounds high deficit",
+    "final_fan_routing": "exact local reorientation, pre-attachment independence and attachment leakage ledger",
+    "uniform_seed": "local sufficient unit-box condition; full parameter integration open",
+    "literal_power": "negative linear excess theorem for two-site substitute, outside tag gate",
+    "joint_positive_excess_subquadratic_gate": "OPEN",
+    "Lean": "not run; primary source not independently certified"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs, compare receipt.json."
+}
