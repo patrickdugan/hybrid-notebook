@@ -1,0 +1,347 @@
+{
+  "status": "PASS_TRACE_NORM_AND_SPARSE_BELL_CERTIFICATES",
+  "block": {
+    "u": [
+      0,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0
+    ],
+    "v": [
+      0,
+      -1,
+      1,
+      2,
+      -1,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ],
+    "norm_square": 12,
+    "normalizing_denominator": 192,
+    "integer_matrix": [
+      [
+        "-58",
+        "60",
+        "32",
+        "-22"
+      ],
+      [
+        "20",
+        "-30",
+        "-62",
+        "0"
+      ],
+      [
+        "24",
+        "-62",
+        "-166",
+        "92"
+      ],
+      [
+        "30",
+        "44",
+        "0",
+        "-22"
+      ]
+    ],
+    "characteristic_coefficients": [
+      "1",
+      "276",
+      "16784",
+      "515776",
+      "21504000"
+    ],
+    "root_signs": [
+      [
+        "-204",
+        "3512832"
+      ],
+      [
+        "-203",
+        "-2222843"
+      ],
+      [
+        "-67",
+        "-569083"
+      ],
+      [
+        "-66",
+        "199728"
+      ]
+    ],
+    "dominant_root_bracket": [
+      -204,
+      -203
+    ],
+    "second_root_bracket": [
+      -67,
+      -66
+    ],
+    "remaining_modulus_upper": 41,
+    "norm_lower_samples": [
+      {
+        "depth": 8,
+        "lower_millionths": "139733"
+      },
+      {
+        "depth": 80,
+        "lower_millionths": "380895"
+      },
+      {
+        "depth": 160,
+        "lower_millionths": "1160652"
+      },
+      {
+        "depth": 256,
+        "lower_millionths": "4419547"
+      },
+      {
+        "depth": 400,
+        "lower_millionths": "32839076"
+      }
+    ]
+  },
+  "transfers": {
+    "reversal_entries": 87380,
+    "repeated_block_checks": 4,
+    "repeated": [
+      {
+        "depth": 4,
+        "sign": 1,
+        "unnormalized_contraction": "-276",
+        "normalized_overlap": "-23/64"
+      },
+      {
+        "depth": 4,
+        "sign": -1,
+        "unnormalized_contraction": "-276",
+        "normalized_overlap": "-23/64"
+      },
+      {
+        "depth": 8,
+        "sign": 1,
+        "unnormalized_contraction": "42608",
+        "normalized_overlap": "2663/9216"
+      },
+      {
+        "depth": 8,
+        "sign": -1,
+        "unnormalized_contraction": "42608",
+        "normalized_overlap": "2663/9216"
+      }
+    ],
+    "exact_cp_and_trace_checks": 32,
+    "modular_period_checks": [
+      {
+        "depth": 1,
+        "eigenvalue_sign": -1,
+        "prime": 1009,
+        "rank": 2
+      },
+      {
+        "depth": 1,
+        "eigenvalue_sign": 1,
+        "prime": 1009,
+        "rank": 2
+      },
+      {
+        "depth": 2,
+        "eigenvalue_sign": -1,
+        "prime": 1009,
+        "rank": 4
+      },
+      {
+        "depth": 2,
+        "eigenvalue_sign": 1,
+        "prime": 1009,
+        "rank": 4
+      },
+      {
+        "depth": 3,
+        "eigenvalue_sign": -1,
+        "prime": 1009,
+        "rank": 8
+      },
+      {
+        "depth": 3,
+        "eigenvalue_sign": 1,
+        "prime": 1009,
+        "rank": 8
+      },
+      {
+        "depth": 4,
+        "eigenvalue_sign": -1,
+        "prime": 1009,
+        "rank": 16
+      },
+      {
+        "depth": 4,
+        "eigenvalue_sign": 1,
+        "prime": 1009,
+        "rank": 16
+      },
+      {
+        "depth": 5,
+        "eigenvalue_sign": -1,
+        "prime": 1009,
+        "rank": 32
+      },
+      {
+        "depth": 5,
+        "eigenvalue_sign": 1,
+        "prime": 1009,
+        "rank": 32
+      },
+      {
+        "depth": 6,
+        "eigenvalue_sign": -1,
+        "prime": 1009,
+        "rank": 64
+      },
+      {
+        "depth": 6,
+        "eigenvalue_sign": 1,
+        "prime": 1009,
+        "rank": 64
+      },
+      {
+        "depth": 7,
+        "eigenvalue_sign": -1,
+        "prime": 1009,
+        "rank": 128
+      },
+      {
+        "depth": 7,
+        "eigenvalue_sign": 1,
+        "prime": 1009,
+        "rank": 128
+      },
+      {
+        "depth": 8,
+        "eigenvalue_sign": -1,
+        "prime": 1009,
+        "rank": 256
+      },
+      {
+        "depth": 8,
+        "eigenvalue_sign": 1,
+        "prime": 1009,
+        "rank": 256
+      }
+    ]
+  },
+  "graph": {
+    "noncontiguous_pauli_checks": 6,
+    "integer_terms": 6291456,
+    "independent_block_checks": 6,
+    "rows": [
+      {
+        "sign": -1,
+        "depth": 1,
+        "full_sparse_bell": "1/512",
+        "product_bell": "1/256"
+      },
+      {
+        "sign": -1,
+        "depth": 2,
+        "full_sparse_bell": "7/1024",
+        "product_bell": "1/256"
+      },
+      {
+        "sign": -1,
+        "depth": 3,
+        "full_sparse_bell": "15/4096",
+        "product_bell": "13/512"
+      },
+      {
+        "sign": 1,
+        "depth": 1,
+        "full_sparse_bell": "1/512",
+        "product_bell": "1/256"
+      },
+      {
+        "sign": 1,
+        "depth": 2,
+        "full_sparse_bell": "7/1024",
+        "product_bell": "1/256"
+      },
+      {
+        "sign": 1,
+        "depth": 3,
+        "full_sparse_bell": "15/4096",
+        "product_bell": "13/512"
+      }
+    ]
+  },
+  "conditional_packing_schedules": [
+    {
+      "depth": 1,
+      "assumed_failure_at_least": "1/2",
+      "target_fidelity": "1/100",
+      "tests": 8,
+      "buffer": 28,
+      "interval_sites": 400
+    },
+    {
+      "depth": 1,
+      "assumed_failure_at_least": "1/4",
+      "target_fidelity": "1/100",
+      "tests": 19,
+      "buffer": 30,
+      "interval_sites": 1099
+    },
+    {
+      "depth": 10,
+      "assumed_failure_at_least": "1/2",
+      "target_fidelity": "1/100",
+      "tests": 8,
+      "buffer": 34,
+      "interval_sites": 4768
+    },
+    {
+      "depth": 10,
+      "assumed_failure_at_least": "1/4",
+      "target_fidelity": "1/100",
+      "tests": 19,
+      "buffer": 38,
+      "interval_sites": 13699
+    },
+    {
+      "depth": 100,
+      "assumed_failure_at_least": "1/2",
+      "target_fidelity": "1/100",
+      "tests": 8,
+      "buffer": 42,
+      "interval_sites": 58808
+    },
+    {
+      "depth": 100,
+      "assumed_failure_at_least": "1/4",
+      "target_fidelity": "1/100",
+      "tests": 19,
+      "buffer": 44,
+      "interval_sites": 158419
+    }
+  ]
+}
