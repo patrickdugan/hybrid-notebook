@@ -1,0 +1,62 @@
+name: CBS-16 stationary dominance and multistage report timers
+on:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_16/**'
+      - '.github/workflows/cbs16.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_16/**'
+      - '.github/workflows/cbs16.yml'
+permissions:
+  contents: read
+jobs:
+  cpu-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - shard: algebra
+            args: algebra
+          - shard: parent-small
+            args: parent cap3-serial cap3-full
+          - shard: parent-large
+            args: parent cap4-full cap4-skew-full
+          - shard: parent-strict
+            args: parent cap4-strict-full
+          - shard: timer-small
+            args: timer parent-timer life3-two-slot phase-two-slot
+          - shard: timer-life4
+            args: timer life4-one-slot life4-two-slot
+          - shard: timer-cap4
+            args: timer cap4-two-slot
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_16
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node audit.js ${{ matrix.args }} > /tmp/cbs16-receipt.json
+          diff -u ${{ matrix.shard }}.json /tmp/cbs16-receipt.json
+  lean-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile and audit axioms
+        shell: bash
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_16
+        run: |
+          set -o pipefail
+          lean --version
+          lean DominanceTimers.lean 2>&1 | tee /tmp/cbs16-lean.log
+          test "$(grep -c 'depends on axioms:\|does not depend on any axioms' /tmp/cbs16-lean.log)" -eq 9
+          ! grep -E 'sorryAx|declaration uses .sorry.' /tmp/cbs16-lean.log
