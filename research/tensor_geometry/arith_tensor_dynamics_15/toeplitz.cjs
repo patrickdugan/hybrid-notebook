@@ -33,7 +33,7 @@ function certMain(sample){
    }
    D0=D1;D1=D2;observe(m+1);
   }
-  return {passed:true,signs,determinant_bits:abs(D1).toString(2).length,min_prediction_energy_scaled_twice:minE,max_det_bits:maxBits,exactDivisions,pivots};
+  return {passed:true,signs,small_exact_determinant:save?null:D1,determinant_bits:abs(D1).toString(2).length,min_prediction_energy_scaled_twice:minE,max_det_bits:maxBits,exactDivisions,pivots};
  }
  function bareiss(t){
   const n=t.length,A=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>t[Math.abs(i-j)])),d=[];let prev=1n;
@@ -48,7 +48,14 @@ function certMain(sample){
   const d=bareiss(t),p=prediction(t),first=d.findIndex(x=>x<=0n);
   ck(p.passed===(first<0),'small exact Sylvester comparison');
   if(first>=0)ck(p.firstFailure===first+1,'first failure index');
-  else ck(p.determinant_bits===d.at(-1).toString(2).length,'last determinant size');
+  else ck(p.small_exact_determinant===d.at(-1),'exact last determinant');
+ }
+ // Exhaust small signed Toeplitz inputs, including singular and indefinite cases.
+ for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let c=-2;c<=2;c++){
+  const t=[3n,BigInt(a),BigInt(b),BigInt(c)],d=bareiss(t),p=prediction(t),first=d.findIndex(x=>x<=0n);
+  ck(p.passed===(first<0),'exhaustive small Sylvester agreement');
+  if(first>=0)ck(p.firstFailure===first+1,'exhaustive first failure agreement');
+  else ck(p.small_exact_determinant===d.at(-1),'exhaustive exact determinant agreement');
  }
  ck(sample.schema==='ATD-15-sampler/v1'&&sample.step_denominator===64&&sample.B.length===769,'sample contract');
  const rows=[];
