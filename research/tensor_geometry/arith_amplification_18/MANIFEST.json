@@ -1,0 +1,26 @@
+{
+  "schema": "arith-amplification-18/git-blob-manifest-v1",
+  "content_commit": "34dd82352d3dacea375d464cbb7fff3c74725468",
+  "files": {
+    "README.md": "02a102372d18e6244fc3dc790185592b713c2975",
+    "check.mjs": "4221a645fff69e20f4bed8872e244388947f9391",
+    "receipt.json": "e586ff14f3197f2b16b811a1ac2deb8ee6d17e20"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "gate": {
+    "frozen_cube_criterion": "necessary and sufficient three-share linear feasibility for specified independent-idempotent coefficient-spectrum models, arbitrary finite bit count, signed rays, nonlinear share maps, original circuit frozen",
+    "two_bit_threshold": "endcap L<=4 rejected, L>4 not rejected in <=2-bit class",
+    "all_bit_threshold": "endcap L<=10 rejected, L>10 not rejected by any finite frozen independent-idempotent cube",
+    "positive_spectral_candidate": "L=16, integral min(F,h_U)<=18/m^10, e_v=A v Delta log(q)+O_K(1)+o(1) from cited spectral lemmas",
+    "size_budget": "unchanged original near-linear angular budget and output height; bounded exact carry at stated R slack",
+    "universal_tag_test": "OPEN; witness-class non-rejection does not establish admissibility",
+    "original_active_only_sign": "OPEN",
+    "Lean": "not run; published primary spectral lemmas not independently certified"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs and compare receipt.json."
+}
