@@ -1,0 +1,174 @@
+{
+  "status": "GENERIC_VERIFICATION_CONTINUATION",
+  "astra_session": "NOT_LAUNCHED_NO_SEPARATE_MODEL_INVOCATION",
+  "scope": "abstract finite-dimensional quantum information and correctness audit only",
+  "challenge_submission": "NOT_PERFORMED",
+  "cryptographic_circuit_optimization": "NOT_PERFORMED",
+  "preflight": {
+    "commit": "626a716ea3e32c1926d874eddc741a3e95f3df7b",
+    "run": 49310903570,
+    "offline_replay": "success",
+    "synthetic_controls": 10
+  },
+  "prior_verified_declarations": 90,
+  "cyclic_module": {
+    "compile": "PASS",
+    "source_commit": "fefcfbd38cdd31b2121cbf654385f0ff9ad76ea5",
+    "blob": "1a05054b6f0a3ca9e3def9d17fd374d5ba6ca2c2",
+    "workflow_run": 49308774740,
+    "job_id": 151720537501,
+    "full_job_conclusion": "failure",
+    "axiom_reports": 27,
+    "allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reports": {
+      "CyclicInstrument.subShift": [],
+      "CyclicInstrument.reflectShift": [
+        "propext"
+      ],
+      "CyclicInstrument.sum_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.sum_shift_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.sum_reflect_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.scale_norm_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.kraus": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.kraus_apply": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.trace_preserving": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.kraus_basis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.targetK": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.target_trace_preserving": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.target_energy": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.target_amplitude": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.target_amplitude_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.target_mass": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.target_fidelity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.pack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.pack_at": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.unpack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.pack_unpack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.padEmbedding": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.target_factor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.cyclicWindow": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.cyclicWindow_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CyclicInstrument.cap_attain": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "note": "Strict compile completed and runner entered the next module; later StoppedChannel errors prevented the aggregate gate from completing."
+  },
+  "stopped_channel_repair": {
+    "commit": "78b7e5815689a668ddfff5480e3af6c20e4838ee",
+    "blob": "404cb961d5ede57b5959c461340fdd998ce2420f",
+    "status": "CI_PENDING_AT_SNAPSHOT",
+    "run": 49313023936,
+    "changes": [
+      "unused finite-dimensional section instance omitted",
+      "positive-multiplier cancellation proved explicitly",
+      "real-valued dimension abbreviation unfolded before exact cast"
+    ]
+  },
+  "full_55_declaration_gate": "PENDING",
+  "full_entrant_replay": "NOT_RUN",
+  "hardware": "NOT_RUN"
+}
