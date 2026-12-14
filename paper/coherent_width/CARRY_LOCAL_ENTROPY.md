@@ -25,8 +25,8 @@ unique dominant scalar pole exponent lambda, with
     0.5548 < lambda < 0.5549,
     p_L = c lambda^L + O(0.5548^L),   c>0.
 
-At every depth, a stronger explicit finite-size bound than the
-previous rank-one-reset lower bound is
+An explicit all-depth bound, improving the preceding asymptotic
+rank-growth rate and the finite-size lower counts at many depths, is
 
     p_L <= (101/100) (5549/10000)^L.
 
@@ -323,6 +323,8 @@ At epsilon=0 the homogeneous certified lower counts are:
 The degree-64 bound exceeds the preceding rank-one-reset count
 by over two orders of magnitude, primarily through the improved
 finite-size prefactor rather than a large change in asymptotic rate.
+At depths where the reset certificate is stronger (for example L=10),
+retain the maximum of the two rigorous lower bounds.
 For the fixed all-addition quotient, (4) and the already established
 existence of mu imply mu>=1/lambda. The forbidden-word upper bound
 remains 1.98664. No exact identification of mu or the Hilbert
