@@ -15,6 +15,7 @@ variable {E M : Type*}
   [NormedAddCommGroup M] [InnerProductSpace ℂ M] [FiniteDimensional ℂ M]
 variable {ι κ : Type*} [Fintype ι] [Fintype κ]
 
+omit [FiniteDimensional ℂ M] in
 /-- Hilbert-Schmidt trace inequality in any finite orthonormal basis. -/
 theorem trace_sq_le_energy (c : OrthonormalBasis κ ℂ M) (T : M →ₗ[ℂ] M) :
     ‖LinearMap.trace ℂ M T‖^2 ≤
@@ -129,7 +130,7 @@ variable [Fintype Z]
 def numerator (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E) : ℝ :=
   ∑ z, overlap (A z) (B z)
 
-def fidelity (b : OrthonormalBasis ι ℂ E)
+def fidelity (_b : OrthonormalBasis ι ℂ E)
     (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E) : ℝ :=
   numerator A B / (Fintype.card ι : ℝ)^2
 
