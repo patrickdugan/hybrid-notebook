@@ -1,0 +1,210 @@
+{
+  "status": "ECDSAFAIL05_LEAN_VERIFIED",
+  "verified_commit": "278a076d8afd35658c533d637ac4fe8f9119e0b0",
+  "workflow_run": 49304521280,
+  "workflow_job": 151705311153,
+  "job_conclusion": "success",
+  "upstream": "7040f80fddec92401c34587050963fea21e8788f",
+  "lean": "4.28.0",
+  "mathlib": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+  "blobs": {
+    "MemoryFidelity.lean": "428b3d0db91e38f2984a4c49e5305d67d2e9c362",
+    "MemoryFrontier.lean": "aae600ff6dcea7f03dae2c3cb24b962a7230f552",
+    "MemoryChannel.lean": "6e58bb869649d6267d325e9d9ee0bc543337cf0c",
+    "verify.sh": "55e85e59d1ef2f05e36bb0c33e0a5ec481de8923",
+    "frontier.mjs": "3a5edbf3bef66f7be2d0b81b0f19f5a1092c8c42",
+    "receipt.json": "56a41330809dd8c806521f029412873fc2010383"
+  },
+  "axiom_reports": 36,
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "reports": {
+    "MemoryFidelity.energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.amplitude": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.energy_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.amplitude_eq_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.amplitude_sq_le_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.amplitude_sq_le_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.fidelity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.mass_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.mass_total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFidelity.fidelity_le_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.slope_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.slope_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.slope_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.exponential_chord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.support_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.straight_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.split_support_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.split_support_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.avg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.avg_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.avg_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.cost_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.bound_from_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.straight_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.split_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.exact_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.finite_time_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryFrontier.mix_interpolation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryChannel.straight_channel_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryChannel.split_channel_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MemoryChannel.exact_channel_history": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "prior_exact_frontier_regression": "PASS",
+  "quantum_achievability": "ANALYTIC",
+  "full_entrant_replay": "NOT_RUN",
+  "hardware": "NOT_RUN"
+}
