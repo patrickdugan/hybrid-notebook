@@ -206,6 +206,18 @@ In particular all U with h_U<=s_+ on the aperture lie in the class. For an admis
 
 For arbitrary larger endpoint supports, (15) still gives an explicit sufficient failure condition, but (17) is not asserted without the endpoint bound. For example at t<=5/2 it suffices that H2/3<=G and (2/3)[(1-a0) h_U(1,t)+a0 H3]<=G, together with h_U(1,t)<=G, where H_i denotes the corresponding endpoint support. Large endpoint walls might evade this particular countermodel while permitting shallower interior clipping. Whether such a noise shape passes the *universal* test is open; evading this witness is not a sufficiency theorem. The source holding proof would still require support >G at every target not covered by K_y.
 
+### 5.5. A finite feasibility test for nonhorizontal noise
+
+For a fixed target P*=(1,t) in the aperture and choice of j=2 or 3, one need not fix the preceding 2/3 and 1/3 split. Let P2 be the unknown two-coordinate vector and P1=P*-P2. The following is a finite linear feasibility problem (one inequality per noise vertex):
+    P1,P2 belong to the closed positive aperture cone,
+    s(P1)<=G,   E_j.P2<=G,
+    u.P1<=G, u.P2<=G, u.P*<=G for every vertex u of U.
+Any feasible point gives the same four-label countermodel, with bit 2 assigned to share j. All conditions in its proof were precisely these linear support constraints. Therefore admissibility requires infeasibility for every such target and j; feasibility is a rigorous rejection certificate. No optimizer of H or J, no virtual-algebra enumeration, and no spectral assumptions are needed for this test.
+
+There is an explicit shape illustrating the remaining limitation. Let U be the symmetric segment with endpoints +/-L(-5/2,1), so h_U(1,t)=L|t-5/2|. At t=5/2 its support is zero. For the above feasibility problem, s(P2)>=1-G=1/4. If j=2 and z2 is its slope, E2.P2=s(P2)[2+L0(z2-2)]<=G forces z2<=2+1/L0; if j=3 it forces z2>=3-1/L0. With L0>=10 and L>=8, either way
+    h_U(P2)>=L(1/4)(1/2-1/L0)>G.
+Thus neither of these two-ray positive-aperture feasibility problems can reject this shape, even at its zero-support center. This is an exact limitation of the specified witness class; it does not certify actual admissibility. Its clipped profile also retains almost the full aperture: the interval on which min(1,L|t-5/2|)<1 has length 2/L, and the missing weighted angular mass is O(1/L) by the slope density. More complicated shapes or virtual witnesses are needed to exploit or rule out such large endpoint supports.
+
 ## 6. Status and continuation
 
 PASS:
