@@ -13,14 +13,14 @@ theorem residual_repair (d raw safe δ e : Int)
 /-- The local corrected cap is feasible and below the proposal. -/
 theorem cap_sound (proposal rhs : Int) :
     min proposal rhs ≤ proposal ∧ min proposal rhs ≤ rhs := by
-  exact ⟨min_le_left _ _, min_le_right _ _⟩
+  omega
 
 /-- Every other downward repair respecting the action bound lies below
 the maximal local cap. -/
 theorem cap_greatest (proposal rhs l : Int)
     (hp : l ≤ proposal) (hr : l ≤ rhs) :
     l ≤ min proposal rhs := by
-  exact le_min hp hr
+  omega
 
 /-- Exact two-destination probability-error identity, with a signed
 mass difference. This is the local algebra behind the TV/span bound. -/
