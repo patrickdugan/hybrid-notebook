@@ -1,0 +1,155 @@
+{
+  "status": "HN_MATH_03_04_LEAN_VERIFIED",
+  "verified_commit": "3da37595fde45515d47278e1af336b89c0b00eb3",
+  "workflow_run": 49330014730,
+  "workflow_job": 151796289349,
+  "job_conclusion": "success",
+  "mathlib": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+  "lean": "4.28.0",
+  "blobs": {
+    "WordKernel.lean": "6c938440aa43d8cd59892883da74812947fffeb8",
+    "TensorCertificate.lean": "49145be3cbc3a3022e476a2497a6c78f3567c445",
+    "verify.sh": "9a4f81730711f953f742a721d65861ff0fef9b22",
+    "receipt.json": "11f6dfa3b88f9fce709d8482555b210afc6a3307",
+    "exact_regression.mjs": "c122cea54c778d159f65065f067ae33818ef78c6"
+  },
+  "axiom_reports": 27,
+  "reports": {
+    "WordKernel.step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WordKernel.mem_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WordKernel.step_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WordKernel.nulls": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WordKernel.next_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WordKernel.nulls_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WordKernel.act": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WordKernel.mem_nulls_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WordKernel.plateau": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WordKernel.zero_persists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WordKernel.dimension_of_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WordKernel.stabilized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WordKernel.stable_contains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WordKernel.stable_mem_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.tensor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.tensor_outer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.independent_choi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.independent_target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.strict_tensor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.tensor_eq_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.tensor_anchor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.phase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.flip": [
+      "propext"
+    ],
+    "TensorCertificate.correlated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.anticorrelated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.same_marginal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TensorCertificate.different_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "recompiled_parent_declarations": 21,
+  "exact_regression": "PASS",
+  "scope": "abstract finite linear spaces and tensor arrays"
+}
