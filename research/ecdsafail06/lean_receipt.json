@@ -1,0 +1,88 @@
+{
+  "status": "ECDSAFAIL06_LEAN_AFFINE_TIME_VERIFIED",
+  "verified_commit": "c8f138ebee654b36323b77ecbbd63af46f2e054f",
+  "workflow_run": 49304934923,
+  "workflow_job": 151706958558,
+  "job_conclusion": "success",
+  "upstream": "7040f80fddec92401c34587050963fea21e8788f",
+  "lean": "4.28.0",
+  "mathlib": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+  "blobs": {
+    "StoppingMemory.lean": "09fd6b6b6172c80a8c5c14a87bbdb6adfdc22b6c",
+    "verify.sh": "a3fa4a6430927167699b56388543a56b30acea65",
+    "stopping_frontier.mjs": "2326ed71b61dbea46821a5e6520f3bb77ae15590",
+    "receipt.json": "27223ef2685d1f9b180297591b7f9253d9386ffd"
+  },
+  "axiom_reports": 12,
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "reports": {
+    "StoppingMemory.mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.mean_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.mean_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.mean_const_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.mean_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.deficit_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.stopped_affine_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.stopped_cost_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.finite_live_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.integral_live_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.integral_stopped_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StoppingMemory.exact_time_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exact_stopping_frontier_regression": "PASS",
+  "sharp_frontier_achievability": "ANALYTIC",
+  "full_entrant_replay": "NOT_RUN",
+  "hardware": "NOT_RUN"
+}
