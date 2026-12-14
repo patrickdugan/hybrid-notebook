@@ -60,26 +60,26 @@ function main(core,model,risk,th,bell,sparse,asyncModel,timers,order,stat,old){
    }
    return {status:"CERTIFIED",winning:w.W.length,root:s.root,steps:s.cert.steps[g.start],certificate:s.cert,partition:Q.proof,quotient:{stats:Q.stats,checks:Q.checks,work:Q.work,trace:Q.trace,solver:s.quotient.trace},exact,reference:reference?"CONCRETE_ALL_STATE":frozen?"FROZEN_ALL_STATE":"LIFTED_ALL_STATE",supports,deadlines};
  }
- function parentAudit(){
+ function parentAudit(names=selected){
    const rows=[];
-   for(const S of asyncModel.specs().filter(x=>selected.includes(x.name))){
+   for(const S of asyncModel.specs().filter(x=>names.includes(x.name))){
      const g=asyncModel.build(S),frozen=old.asynchronous.rows.find(x=>x.name===S.name);
      rows.push({name:S.name,spec:S,stats:g.stats,...solve(g,{frozen,exactCompare:true,thresholds:S.name==="cap4-strict-full",directThresholds:S.name==="cap4-strict-full"})});
    }
    return rows;
  }
- function timerCases(){
+ function timerCases(names=null){
    const rows=[],specs=timers.specs();
    const a=asyncModel.build(asyncModel.specs().find(x=>x.name==="cap3-full")),b=timers.build(specs[0]),parent=embedding(a,b);
-   for(const S of specs){
+   for(const S of specs.filter(x=>!names||names.includes(x.name))){
      const g=S===specs[0]?b:timers.build(S),audit=timers.timerAudit(g),frozen=S.name==="parent-timer"?old.asynchronous.rows.find(x=>x.name==="cap3-full"):null;
      rows.push({name:S.name,spec:S,stats:g.stats,timerAudit:audit,...solve(g,{frozen,reference:["life3-two-slot","phase-two-slot"].includes(S.name),exactCompare:S.name==="life4-two-slot",thresholds:S.name==="cap4-two-slot"})});
    }
    const get=n=>rows.find(x=>x.name===n);
-   ok(get("parent-timer").root===old.asynchronous.rows.find(x=>x.name==="cap3-full").root,"parent timer parity");
-   ok(get("life3-two-slot").stats.maxRemaining===1,"delay expires before possible launch");
-   ok(get("life4-two-slot").stats.maxRemaining===2&&get("life4-two-slot").timerAudit.deferred>0,"actual second pending slot");
-   ok(get("cap4-two-slot").stats.maxRemaining===2&&get("cap4-two-slot").timerAudit.jointChecks>0&&get("cap4-two-slot").status==="CERTIFIED","independent multistage reports");
+   if(get("parent-timer"))ok(get("parent-timer").root===old.asynchronous.rows.find(x=>x.name==="cap3-full").root,"parent timer parity");
+   if(get("life3-two-slot"))ok(get("life3-two-slot").stats.maxRemaining===1,"delay expires before possible launch");
+   if(get("life4-two-slot"))ok(get("life4-two-slot").stats.maxRemaining===2&&get("life4-two-slot").timerAudit.deferred>0,"actual second pending slot");
+   if(get("cap4-two-slot"))ok(get("cap4-two-slot").stats.maxRemaining===2&&get("cap4-two-slot").timerAudit.jointChecks>0&&get("cap4-two-slot").status==="CERTIFIED","independent multistage reports");
    return {parent,rows};
  }
  function summarize(rows){
@@ -120,7 +120,7 @@ function main(core,model,risk,th,bell,sparse,asyncModel,timers,order,stat,old){
    }
    return {scope:"prebuilt graph; stationary compile/verify, SSP, six support queries and concrete certificate checks; no prefix reuse; diagnostic only",node:process.version,rows:out};
  }
- return {audit,benchmark,parentAudit,timerCases};
+ return {audit,benchmark,parentAudit,timerCases,summarize};
 }
 if(typeof module!=="undefined"&&require.main===module){
  const core=require("../compactness_bound_synthesis_08/rational.js");
@@ -128,6 +128,8 @@ if(typeof module!=="undefined"&&require.main===module){
  const model=require("../compactness_bound_synthesis_10/model.js").main(core),risk=require("../compactness_bound_synthesis_10/risk.js").main(core,model),th=require("../compactness_bound_synthesis_11/threshold.js").main(core,risk),bell=require("../compactness_bound_synthesis_12/purify.js").main(core),sparse=require("../compactness_bound_synthesis_14/sparse.js").main(core,model,risk),asyncModel=require("../compactness_bound_synthesis_15/async.js").main(core,bell),timers=require("./timers.js").main(core,bell),order=require("./bell_order.js").main(core,bell),stat=require("./stationary.js").main(core,model,risk,sparse,th);
  const app=main(core,model,risk,th,bell,sparse,asyncModel,timers,order,stat,require("../compactness_bound_synthesis_15/receipt.json"));
  if(process.argv[2]==="bench")console.log("CBS16_TIMING "+JSON.stringify(app.benchmark()));
+ else if(process.argv[2]==="parent")console.log(JSON.stringify(app.parentAudit(process.argv.slice(3))));
+ else if(process.argv[2]==="timer")console.log(JSON.stringify(app.timerCases(process.argv.slice(3))));
  else console.log(JSON.stringify(app.audit()));
 }
 if(typeof module!=="undefined")module.exports={main};
