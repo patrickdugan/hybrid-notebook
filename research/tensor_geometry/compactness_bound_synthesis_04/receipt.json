@@ -1,0 +1,4006 @@
+{
+  "status": "CBS04_REFERENCE_PASS",
+  "model": "3-qubit chain with explicit allocation, cut and phase",
+  "parent_audit": {
+    "states": 1080,
+    "nontrivial_cuts": 3,
+    "rank_checks": 3240,
+    "amplitude_transitions": 22320,
+    "unitary": 16200,
+    "measurement_branches": 6120,
+    "half_probability": 5760,
+    "impossible_outcomes": 360,
+    "rank_loss_branches": 4320,
+    "fixed_cut_charge_checks": 66960
+  },
+  "tariff_order": [
+    "slots",
+    "live_slots",
+    "crossing_CX",
+    "same_side_CX",
+    "switch",
+    "local",
+    "measurement"
+  ],
+  "results": [
+    {
+      "schedule": "static_same",
+      "states": 2558,
+      "actions": 51292,
+      "outcomes": 57652,
+      "tariffs": [
+        {
+          "name": "storage",
+          "t": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "robust": 48,
+          "optimistic": 48,
+          "gap": 0,
+          "iterations": [
+            10,
+            10
+          ],
+          "first": [
+            8,
+            8
+          ],
+          "certificate_checks": 153850,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 6,
+              "checks": 51292
+            },
+            {
+              "feature": "schedule",
+              "classes": 17,
+              "root": 14,
+              "checks": 51292
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 29,
+              "root": 36,
+              "checks": 51292
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 66,
+              "root": 44,
+              "checks": 51292
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 29,
+              "root": 48,
+              "checks": 51292
+            }
+          ],
+          "robust_witness": {
+            "cost": 48,
+            "resources": [
+              8,
+              18,
+              2,
+              1,
+              0,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 6
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 7
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 7
+              }
+            ],
+            "policy_states": 9,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          },
+          "optimistic_witness": {
+            "cost": 48,
+            "resources": [
+              8,
+              18,
+              2,
+              1,
+              0,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 6
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 7
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 7
+              }
+            ],
+            "policy_states": 9,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          }
+        },
+        {
+          "name": "crossing",
+          "t": [
+            1,
+            1,
+            30,
+            1,
+            1,
+            1,
+            1
+          ],
+          "robust": 36,
+          "optimistic": 36,
+          "gap": 0,
+          "iterations": [
+            11,
+            11
+          ],
+          "first": [
+            8,
+            8
+          ],
+          "certificate_checks": 153850,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 4,
+              "checks": 51292
+            },
+            {
+              "feature": "schedule",
+              "classes": 17,
+              "root": 9,
+              "checks": 51292
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 29,
+              "root": 28,
+              "checks": 51292
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 66,
+              "root": 34,
+              "checks": 51292
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 28,
+              "root": 36,
+              "checks": 51292
+            }
+          ],
+          "robust_witness": {
+            "cost": 36,
+            "resources": [
+              10,
+              20,
+              0,
+              3,
+              2,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 0,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CUT0",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX2>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 11,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          },
+          "optimistic_witness": {
+            "cost": 36,
+            "resources": [
+              10,
+              20,
+              0,
+              3,
+              2,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 0,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CUT0",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX2>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 11,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          }
+        },
+        {
+          "name": "expensive_CX",
+          "t": [
+            1,
+            1,
+            40,
+            40,
+            1,
+            1,
+            0
+          ],
+          "robust": 120,
+          "optimistic": 112,
+          "gap": 8,
+          "iterations": [
+            13,
+            11
+          ],
+          "first": [
+            8,
+            8
+          ],
+          "certificate_checks": 153850,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 4,
+              "checks": 51292
+            },
+            {
+              "feature": "schedule",
+              "classes": 17,
+              "root": 9,
+              "checks": 51292
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 29,
+              "root": 100,
+              "checks": 51292
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 66,
+              "root": 105,
+              "checks": 51292
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 61,
+              "root": 120,
+              "checks": 51292
+            }
+          ],
+          "robust_witness": {
+            "cost": 120,
+            "resources": [
+              11,
+              25,
+              1,
+              1,
+              0,
+              4,
+              1
+            ],
+            "path": [
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "Z0",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 43
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 44
+              },
+              {
+                "action": "H1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "M1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 2,
+                "cost": 4
+              },
+              {
+                "action": "X1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 14,
+            "policy_uses_measurement": true,
+            "branch_probability_denominator": 2
+          },
+          "optimistic_witness": {
+            "cost": 112,
+            "resources": [
+              9,
+              21,
+              1,
+              1,
+              0,
+              2,
+              1
+            ],
+            "path": [
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "H1",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 44
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 44
+              },
+              {
+                "action": "M1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 2,
+                "cost": 4
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 10,
+            "policy_uses_measurement": true,
+            "branch_probability_denominator": 2
+          }
+        },
+        {
+          "name": "expensive_switch",
+          "t": [
+            1,
+            1,
+            30,
+            1,
+            30,
+            1,
+            1
+          ],
+          "robust": 59,
+          "optimistic": 59,
+          "gap": 0,
+          "iterations": [
+            11,
+            10
+          ],
+          "first": [
+            8,
+            8
+          ],
+          "certificate_checks": 153850,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 4,
+              "checks": 51292
+            },
+            {
+              "feature": "schedule",
+              "classes": 17,
+              "root": 9,
+              "checks": 51292
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 29,
+              "root": 51,
+              "checks": 51292
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 66,
+              "root": 56,
+              "checks": 51292
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 45,
+              "root": 59,
+              "checks": 51292
+            }
+          ],
+          "robust_witness": {
+            "cost": 59,
+            "resources": [
+              8,
+              18,
+              1,
+              2,
+              0,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 33
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX2>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 9,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          },
+          "optimistic_witness": {
+            "cost": 59,
+            "resources": [
+              8,
+              18,
+              1,
+              2,
+              0,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 33
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX2>1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 0,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 9,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          }
+        }
+      ],
+      "frontier": {
+        "universal_optimistic_base": 27,
+        "records": [
+          {
+            "measurement": true,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 2,
+            "robust": {
+              "base": 40,
+              "resources": [
+                11,
+                25,
+                1,
+                1,
+                0,
+                4,
+                1
+              ],
+              "uses_measurement": true
+            },
+            "optimistic": {
+              "base": 32,
+              "resources": [
+                9,
+                21,
+                1,
+                1,
+                0,
+                2,
+                1
+              ],
+              "uses_measurement": true
+            }
+          },
+          {
+            "measurement": true,
+            "b": 3,
+            "robust": {
+              "base": 27,
+              "resources": [
+                8,
+                18,
+                2,
+                1,
+                0,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 27,
+              "resources": [
+                8,
+                18,
+                2,
+                1,
+                0,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          },
+          {
+            "measurement": false,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 2,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 3,
+            "robust": {
+              "base": 27,
+              "resources": [
+                8,
+                18,
+                2,
+                1,
+                0,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 27,
+              "resources": [
+                8,
+                18,
+                2,
+                1,
+                0,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          }
+        ],
+        "exact_all_lambda_formula": {
+          "three_CX_base": 27,
+          "two_CX_robust_base": 40,
+          "two_CX_optimistic_base": 32,
+          "robust_break_even": 13,
+          "optimistic_break_even": 5,
+          "sweeps": [
+            {
+              "lambda": 0,
+              "robust": 27,
+              "optimistic": 27
+            },
+            {
+              "lambda": 1,
+              "robust": 30,
+              "optimistic": 30
+            },
+            {
+              "lambda": 4,
+              "robust": 39,
+              "optimistic": 39
+            },
+            {
+              "lambda": 5,
+              "robust": 42,
+              "optimistic": 42
+            },
+            {
+              "lambda": 6,
+              "robust": 45,
+              "optimistic": 44
+            },
+            {
+              "lambda": 12,
+              "robust": 63,
+              "optimistic": 56
+            },
+            {
+              "lambda": 13,
+              "robust": 66,
+              "optimistic": 58
+            },
+            {
+              "lambda": 14,
+              "robust": 68,
+              "optimistic": 60
+            },
+            {
+              "lambda": 40,
+              "robust": 120,
+              "optimistic": 112
+            },
+            {
+              "lambda": 100,
+              "robust": 240,
+              "optimistic": 232
+            }
+          ]
+        },
+        "certificate_checks": 1802971
+      }
+    },
+    {
+      "schedule": "static_other",
+      "states": 2558,
+      "actions": 51292,
+      "outcomes": 57652,
+      "tariffs": [
+        {
+          "name": "storage",
+          "t": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "robust": 50,
+          "optimistic": 50,
+          "gap": 0,
+          "iterations": [
+            10,
+            10
+          ],
+          "first": [
+            9,
+            9
+          ],
+          "certificate_checks": 153850,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 6,
+              "checks": 51292
+            },
+            {
+              "feature": "schedule",
+              "classes": 17,
+              "root": 14,
+              "checks": 51292
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 29,
+              "root": 38,
+              "checks": 51292
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 66,
+              "root": 46,
+              "checks": 51292
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 31,
+              "root": 50,
+              "checks": 51292
+            }
+          ],
+          "robust_witness": {
+            "cost": 50,
+            "resources": [
+              9,
+              18,
+              1,
+              2,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 0,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 6
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 7
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 7
+              }
+            ],
+            "policy_states": 10,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          },
+          "optimistic_witness": {
+            "cost": 50,
+            "resources": [
+              9,
+              18,
+              1,
+              2,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 0,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 6
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 7
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 7
+              }
+            ],
+            "policy_states": 10,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          }
+        },
+        {
+          "name": "crossing",
+          "t": [
+            1,
+            1,
+            30,
+            1,
+            1,
+            1,
+            1
+          ],
+          "robust": 34,
+          "optimistic": 34,
+          "gap": 0,
+          "iterations": [
+            11,
+            11
+          ],
+          "first": [
+            9,
+            9
+          ],
+          "certificate_checks": 153850,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 4,
+              "checks": 51292
+            },
+            {
+              "feature": "schedule",
+              "classes": 17,
+              "root": 9,
+              "checks": 51292
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 29,
+              "root": 26,
+              "checks": 51292
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 66,
+              "root": 32,
+              "checks": 51292
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 26,
+              "root": 34,
+              "checks": 51292
+            }
+          ],
+          "robust_witness": {
+            "cost": 34,
+            "resources": [
+              9,
+              20,
+              0,
+              3,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H1",
+                "phase": 0,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 2,
+                "to_live": 6,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 6,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 10,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          },
+          "optimistic_witness": {
+            "cost": 34,
+            "resources": [
+              9,
+              20,
+              0,
+              3,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H1",
+                "phase": 0,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 2,
+                "to_live": 6,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 6,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 10,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          }
+        },
+        {
+          "name": "expensive_CX",
+          "t": [
+            1,
+            1,
+            40,
+            40,
+            1,
+            1,
+            0
+          ],
+          "robust": 122,
+          "optimistic": 114,
+          "gap": 8,
+          "iterations": [
+            13,
+            11
+          ],
+          "first": [
+            9,
+            9
+          ],
+          "certificate_checks": 153850,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 4,
+              "checks": 51292
+            },
+            {
+              "feature": "schedule",
+              "classes": 17,
+              "root": 9,
+              "checks": 51292
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 29,
+              "root": 102,
+              "checks": 51292
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 66,
+              "root": 107,
+              "checks": 51292
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 63,
+              "root": 122,
+              "checks": 51292
+            }
+          ],
+          "robust_witness": {
+            "cost": 122,
+            "resources": [
+              12,
+              25,
+              1,
+              1,
+              1,
+              4,
+              1
+            ],
+            "path": [
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 0,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "Z0",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 43
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 44
+              },
+              {
+                "action": "H1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "M1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 2,
+                "cost": 4
+              },
+              {
+                "action": "X1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 15,
+            "policy_uses_measurement": true,
+            "branch_probability_denominator": 2
+          },
+          "optimistic_witness": {
+            "cost": 114,
+            "resources": [
+              10,
+              21,
+              1,
+              1,
+              1,
+              2,
+              1
+            ],
+            "path": [
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 0,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H0",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "H1",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 3,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 1,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 44
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 44
+              },
+              {
+                "action": "M1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 2,
+                "cost": 4
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 11,
+            "policy_uses_measurement": true,
+            "branch_probability_denominator": 2
+          }
+        },
+        {
+          "name": "expensive_switch",
+          "t": [
+            1,
+            1,
+            30,
+            1,
+            30,
+            1,
+            1
+          ],
+          "robust": 63,
+          "optimistic": 63,
+          "gap": 0,
+          "iterations": [
+            11,
+            10
+          ],
+          "first": [
+            9,
+            9
+          ],
+          "certificate_checks": 153850,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 4,
+              "checks": 51292
+            },
+            {
+              "feature": "schedule",
+              "classes": 17,
+              "root": 38,
+              "checks": 51292
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 29,
+              "root": 55,
+              "checks": 51292
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 66,
+              "root": 61,
+              "checks": 51292
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 49,
+              "root": 63,
+              "checks": 51292
+            }
+          ],
+          "robust_witness": {
+            "cost": 63,
+            "resources": [
+              9,
+              20,
+              0,
+              3,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H1",
+                "phase": 0,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 2,
+                "to_live": 6,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 33
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 6,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 10,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          },
+          "optimistic_witness": {
+            "cost": 63,
+            "resources": [
+              9,
+              20,
+              0,
+              3,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H1",
+                "phase": 0,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 2,
+                "to_live": 6,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX1>2",
+                "phase": 0,
+                "cut": 0,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CUT1",
+                "phase": 0,
+                "cut": 0,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 33
+              },
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 1,
+                "live": 6,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 10,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          }
+        }
+      ],
+      "frontier": {
+        "universal_optimistic_base": 29,
+        "records": [
+          {
+            "measurement": true,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 2,
+            "robust": {
+              "base": 42,
+              "resources": [
+                12,
+                25,
+                1,
+                1,
+                1,
+                4,
+                1
+              ],
+              "uses_measurement": true
+            },
+            "optimistic": {
+              "base": 34,
+              "resources": [
+                10,
+                21,
+                1,
+                1,
+                1,
+                2,
+                1
+              ],
+              "uses_measurement": true
+            }
+          },
+          {
+            "measurement": true,
+            "b": 3,
+            "robust": {
+              "base": 29,
+              "resources": [
+                9,
+                18,
+                1,
+                2,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 29,
+              "resources": [
+                9,
+                18,
+                1,
+                2,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          },
+          {
+            "measurement": false,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 2,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 3,
+            "robust": {
+              "base": 29,
+              "resources": [
+                9,
+                18,
+                1,
+                2,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 29,
+              "resources": [
+                9,
+                18,
+                1,
+                2,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          }
+        ],
+        "exact_all_lambda_formula": {
+          "three_CX_base": 29,
+          "two_CX_robust_base": 42,
+          "two_CX_optimistic_base": 34,
+          "robust_break_even": 13,
+          "optimistic_break_even": 5,
+          "sweeps": [
+            {
+              "lambda": 0,
+              "robust": 29,
+              "optimistic": 29
+            },
+            {
+              "lambda": 1,
+              "robust": 32,
+              "optimistic": 32
+            },
+            {
+              "lambda": 4,
+              "robust": 41,
+              "optimistic": 41
+            },
+            {
+              "lambda": 5,
+              "robust": 44,
+              "optimistic": 44
+            },
+            {
+              "lambda": 6,
+              "robust": 47,
+              "optimistic": 46
+            },
+            {
+              "lambda": 12,
+              "robust": 65,
+              "optimistic": 58
+            },
+            {
+              "lambda": 13,
+              "robust": 68,
+              "optimistic": 60
+            },
+            {
+              "lambda": 14,
+              "robust": 70,
+              "optimistic": 62
+            },
+            {
+              "lambda": 40,
+              "robust": 122,
+              "optimistic": 114
+            },
+            {
+              "lambda": 100,
+              "robust": 242,
+              "optimistic": 234
+            }
+          ]
+        },
+        "certificate_checks": 1802971
+      }
+    },
+    {
+      "schedule": "windowed",
+      "states": 7674,
+      "actions": 116048,
+      "outcomes": 122408,
+      "tariffs": [
+        {
+          "name": "storage",
+          "t": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "robust": 52,
+          "optimistic": 52,
+          "gap": 0,
+          "iterations": [
+            13,
+            13
+          ],
+          "first": [
+            9,
+            9
+          ],
+          "certificate_checks": 348078,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 6,
+              "checks": 116048
+            },
+            {
+              "feature": "schedule",
+              "classes": 51,
+              "root": 14,
+              "checks": 116048
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 87,
+              "root": 41,
+              "checks": 116048
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 198,
+              "root": 48,
+              "checks": 116048
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 40,
+              "root": 52,
+              "checks": 116048
+            }
+          ],
+          "robust_witness": {
+            "cost": 52,
+            "resources": [
+              9,
+              19,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CUT1",
+                "phase": 2,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 1,
+                "live": 2,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX1>2",
+                "phase": 1,
+                "cut": 1,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 6
+              },
+              {
+                "action": "A0",
+                "phase": 2,
+                "cut": 1,
+                "live": 6,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 7
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "CX2>1",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "R1",
+                "phase": 2,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 7
+              }
+            ],
+            "policy_states": 10,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          },
+          "optimistic_witness": {
+            "cost": 52,
+            "resources": [
+              9,
+              19,
+              2,
+              1,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CUT1",
+                "phase": 2,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 1,
+                "live": 2,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX1>2",
+                "phase": 1,
+                "cut": 1,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 6
+              },
+              {
+                "action": "A0",
+                "phase": 2,
+                "cut": 1,
+                "live": 6,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 7
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "CX2>1",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 8
+              },
+              {
+                "action": "R1",
+                "phase": 2,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 7
+              }
+            ],
+            "policy_states": 10,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          }
+        },
+        {
+          "name": "crossing",
+          "t": [
+            1,
+            1,
+            30,
+            1,
+            1,
+            1,
+            1
+          ],
+          "robust": 44,
+          "optimistic": 41,
+          "gap": 3,
+          "iterations": [
+            14,
+            13
+          ],
+          "first": [
+            9,
+            9
+          ],
+          "certificate_checks": 348078,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 4,
+              "checks": 116048
+            },
+            {
+              "feature": "schedule",
+              "classes": 51,
+              "root": 9,
+              "checks": 116048
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 87,
+              "root": 29,
+              "checks": 116048
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 198,
+              "root": 33,
+              "checks": 116048
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 39,
+              "root": 44,
+              "checks": 116048
+            }
+          ],
+          "robust_witness": {
+            "cost": 44,
+            "resources": [
+              11,
+              28,
+              0,
+              3,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A0",
+                "phase": 2,
+                "cut": 0,
+                "live": 2,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 1,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CUT1",
+                "phase": 2,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "WAIT",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "WAIT",
+                "phase": 2,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 12,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          },
+          "optimistic_witness": {
+            "cost": 41,
+            "resources": [
+              10,
+              25,
+              0,
+              2,
+              1,
+              2,
+              1
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A0",
+                "phase": 2,
+                "cut": 0,
+                "live": 2,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 1,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CUT1",
+                "phase": 2,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "M1",
+                "phase": 2,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 2,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 11,
+            "policy_uses_measurement": true,
+            "branch_probability_denominator": 2
+          }
+        },
+        {
+          "name": "expensive_CX",
+          "t": [
+            1,
+            1,
+            40,
+            40,
+            1,
+            1,
+            0
+          ],
+          "robust": 124,
+          "optimistic": 115,
+          "gap": 9,
+          "iterations": [
+            14,
+            13
+          ],
+          "first": [
+            9,
+            9
+          ],
+          "certificate_checks": 348078,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 4,
+              "checks": 116048
+            },
+            {
+              "feature": "schedule",
+              "classes": 51,
+              "root": 9,
+              "checks": 116048
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 87,
+              "root": 104,
+              "checks": 116048
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 198,
+              "root": 109,
+              "checks": 116048
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 81,
+              "root": 124,
+              "checks": 116048
+            }
+          ],
+          "robust_witness": {
+            "cost": 124,
+            "resources": [
+              14,
+              25,
+              1,
+              1,
+              1,
+              4,
+              1
+            ],
+            "path": [
+              {
+                "action": "WAIT",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 0,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 1
+              },
+              {
+                "action": "WAIT",
+                "phase": 1,
+                "cut": 0,
+                "live": 0,
+                "to_live": 0,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 1
+              },
+              {
+                "action": "CUT1",
+                "phase": 2,
+                "cut": 0,
+                "live": 0,
+                "to_live": 0,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 1,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 1,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "Z1",
+                "phase": 2,
+                "cut": 1,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 1,
+                "live": 2,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CX1>2",
+                "phase": 1,
+                "cut": 1,
+                "live": 6,
+                "to_live": 6,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 43
+              },
+              {
+                "action": "A0",
+                "phase": 2,
+                "cut": 1,
+                "live": 6,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 44
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "M1",
+                "phase": 2,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 2,
+                "cost": 4
+              },
+              {
+                "action": "X1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 17,
+            "policy_uses_measurement": true,
+            "branch_probability_denominator": 2
+          },
+          "optimistic_witness": {
+            "cost": 115,
+            "resources": [
+              10,
+              22,
+              1,
+              1,
+              1,
+              2,
+              1
+            ],
+            "path": [
+              {
+                "action": "A0",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H0",
+                "phase": 1,
+                "cut": 0,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "CUT1",
+                "phase": 2,
+                "cut": 0,
+                "live": 1,
+                "to_live": 1,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 1,
+                "live": 1,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "H2",
+                "phase": 1,
+                "cut": 1,
+                "live": 5,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "A1",
+                "phase": 2,
+                "cut": 1,
+                "live": 5,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 44
+              },
+              {
+                "action": "CX2>1",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 44
+              },
+              {
+                "action": "M1",
+                "phase": 2,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 2,
+                "cost": 4
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 11,
+            "policy_uses_measurement": true,
+            "branch_probability_denominator": 2
+          }
+        },
+        {
+          "name": "expensive_switch",
+          "t": [
+            1,
+            1,
+            30,
+            1,
+            30,
+            1,
+            1
+          ],
+          "robust": 73,
+          "optimistic": 70,
+          "gap": 3,
+          "iterations": [
+            14,
+            13
+          ],
+          "first": [
+            9,
+            9
+          ],
+          "certificate_checks": 348078,
+          "abstraction": [
+            {
+              "feature": "terminal",
+              "classes": 2,
+              "root": 4,
+              "checks": 116048
+            },
+            {
+              "feature": "schedule",
+              "classes": 51,
+              "root": 38,
+              "checks": 116048
+            },
+            {
+              "feature": "rank_profile",
+              "classes": 87,
+              "root": 58,
+              "checks": 116048
+            },
+            {
+              "feature": "signed_overlap",
+              "classes": 198,
+              "root": 62,
+              "checks": 116048
+            },
+            {
+              "feature": "clipped_value",
+              "classes": 64,
+              "root": 73,
+              "checks": 116048
+            }
+          ],
+          "robust_witness": {
+            "cost": 73,
+            "resources": [
+              11,
+              28,
+              0,
+              3,
+              1,
+              1,
+              0
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A0",
+                "phase": 2,
+                "cut": 0,
+                "live": 2,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 1,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CUT1",
+                "phase": 2,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 34
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "WAIT",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "WAIT",
+                "phase": 2,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX0>1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 12,
+            "policy_uses_measurement": false,
+            "branch_probability_denominator": 1
+          },
+          "optimistic_witness": {
+            "cost": 70,
+            "resources": [
+              10,
+              25,
+              0,
+              2,
+              1,
+              2,
+              1
+            ],
+            "path": [
+              {
+                "action": "A1",
+                "phase": 0,
+                "cut": 0,
+                "live": 0,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 2
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 0,
+                "live": 2,
+                "to_live": 2,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A0",
+                "phase": 2,
+                "cut": 0,
+                "live": 2,
+                "to_live": 3,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 3
+              },
+              {
+                "action": "A2",
+                "phase": 0,
+                "cut": 0,
+                "live": 3,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 4
+              },
+              {
+                "action": "CX1>2",
+                "phase": 1,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 0,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "CUT1",
+                "phase": 2,
+                "cut": 0,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 34
+              },
+              {
+                "action": "CX1>0",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "H1",
+                "phase": 1,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 5
+              },
+              {
+                "action": "M1",
+                "phase": 2,
+                "cut": 1,
+                "live": 7,
+                "to_live": 7,
+                "to_cut": 1,
+                "den": 2,
+                "cost": 5
+              },
+              {
+                "action": "R1",
+                "phase": 0,
+                "cut": 1,
+                "live": 7,
+                "to_live": 5,
+                "to_cut": 1,
+                "den": 1,
+                "cost": 4
+              }
+            ],
+            "policy_states": 11,
+            "policy_uses_measurement": true,
+            "branch_probability_denominator": 2
+          }
+        }
+      ],
+      "frontier": {
+        "universal_optimistic_base": 30,
+        "records": [
+          {
+            "measurement": true,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 2,
+            "robust": {
+              "base": 44,
+              "resources": [
+                14,
+                25,
+                1,
+                1,
+                1,
+                4,
+                1
+              ],
+              "uses_measurement": true
+            },
+            "optimistic": {
+              "base": 35,
+              "resources": [
+                10,
+                22,
+                1,
+                1,
+                1,
+                2,
+                1
+              ],
+              "uses_measurement": true
+            }
+          },
+          {
+            "measurement": true,
+            "b": 3,
+            "robust": {
+              "base": 30,
+              "resources": [
+                9,
+                19,
+                2,
+                1,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 30,
+              "resources": [
+                9,
+                19,
+                2,
+                1,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          },
+          {
+            "measurement": false,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 2,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 3,
+            "robust": {
+              "base": 30,
+              "resources": [
+                9,
+                19,
+                2,
+                1,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 30,
+              "resources": [
+                9,
+                19,
+                2,
+                1,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          }
+        ],
+        "exact_all_lambda_formula": {
+          "three_CX_base": 30,
+          "two_CX_robust_base": 44,
+          "two_CX_optimistic_base": 35,
+          "robust_break_even": 14,
+          "optimistic_break_even": 5,
+          "sweeps": [
+            {
+              "lambda": 0,
+              "robust": 30,
+              "optimistic": 30
+            },
+            {
+              "lambda": 1,
+              "robust": 33,
+              "optimistic": 33
+            },
+            {
+              "lambda": 4,
+              "robust": 42,
+              "optimistic": 42
+            },
+            {
+              "lambda": 5,
+              "robust": 45,
+              "optimistic": 45
+            },
+            {
+              "lambda": 6,
+              "robust": 48,
+              "optimistic": 47
+            },
+            {
+              "lambda": 13,
+              "robust": 69,
+              "optimistic": 61
+            },
+            {
+              "lambda": 14,
+              "robust": 72,
+              "optimistic": 63
+            },
+            {
+              "lambda": 15,
+              "robust": 74,
+              "optimistic": 65
+            },
+            {
+              "lambda": 40,
+              "robust": 124,
+              "optimistic": 115
+            },
+            {
+              "lambda": 100,
+              "robust": 244,
+              "optimistic": 235
+            }
+          ]
+        },
+        "certificate_checks": 4198203
+      }
+    }
+  ]
+}
