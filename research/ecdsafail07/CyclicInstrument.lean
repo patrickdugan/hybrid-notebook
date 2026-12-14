@@ -123,7 +123,7 @@ theorem target_energy (S : Finset G) (hd : 0 < S.card)
         ∑ i : G, if i-h ∈ S then ‖scale S.card‖^2 else 0 := by
       apply Finset.sum_congr rfl
       intro i _
-      split_ifs <;> simp [norm_smul, OrthonormalBasis.norm_eq_one]
+      split_ifs <;> simp [norm_smul]
     _ = (S.card : ℝ)*‖scale S.card‖^2 := sum_shift_window S h _
     _ = 1 := by rw [scale_norm_sq]; field_simp
 
@@ -140,7 +140,7 @@ theorem target_amplitude (S : Finset G) (U : V G →ₗᵢ[ℂ] Y) (h : G) :
         ∑ i : G, if i-h ∈ S then scale S.card else 0 := by
       apply Finset.sum_congr rfl
       intro i _
-      split_ifs <;> simp [inner_smul_right, OrthonormalBasis.inner_eq_one]
+      split_ifs <;> simp [inner_smul_right]
     _ = _ := sum_shift_window S h _
 
 theorem target_amplitude_sq (S : Finset G) (hd : 0 < S.card)
@@ -187,6 +187,7 @@ def pack {N : ℕ} {S : Finset G} (j : S ↪ Fin N) (h : G) : V G →ₗ[ℂ] V 
     intro x _
     split_ifs <;> simp
 
+omit [DecidableEq G] in
 @[simp] theorem pack_at {N : ℕ} {S : Finset G} (j : S ↪ Fin N)
     (h : G) (v : V G) (x : S) :
     pack j h v (j x) = v (h+x.val) := by
@@ -232,7 +233,7 @@ def padEmbedding (S : Finset G) (N : ℕ) (hN : S.card ≤ N) : S ↪ Fin N wher
     intro x y h
     apply S.equivFin.injective
     apply Fin.ext
-    exact congrArg Fin.val h
+    exact congrArg (fun z : Fin N => z.val) h
 
 theorem target_factor (S : Finset G) (U : V G →ₗᵢ[ℂ] Y)
     (m : ℕ) (hN : S.card ≤ 2^m) (h : G) :
@@ -250,7 +251,7 @@ def cyclicWindow (D d : ℕ) [NeZero D] (hd : d ≤ D) : Finset (ZMod D) :=
       inj' := by
         intro i j he
         apply Fin.ext
-        exact congrArg Fin.val ((ZMod.finEquiv D).injective he) }
+        exact congrArg (fun z : Fin D => z.val) ((ZMod.finEquiv D).injective he) }
 
 theorem cyclicWindow_card (D d : ℕ) [NeZero D] (hd : d ≤ D) :
     (cyclicWindow D d hd).card = d := by
