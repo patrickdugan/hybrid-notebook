@@ -120,6 +120,21 @@ for(let den=1n;den<=100n;den++)for(let k=2n*den;k<=3n*den;k++){
 const tall=[[0n,0n],[100n,-40n],[-100n,40n]];
 assert(h(tall,[2n,5n])===0n,"tall endpoint center zero");
 assert(h(tall,[4n,11n])>36n&&h(tall,[2n,4n])>36n,"tall collar defeats selected rays");shape++;
+// Tall V-shaped noise: check the analytic obstruction to the
+// entire two-ray positive-aperture witness class, not just one split.
+let tallFeasibility=0;
+for(const L0 of [10n,20n,100n])for(const L of [8n,12n,20n])
+for(let den=4n;den<=80n;den+=4n)
+for(let s2=den/4n;s2<=den;s2++)for(let r2=2n*s2;r2<=3n*s2;r2++){
+ for(const j of [2n,3n]){
+  const pair=2n*s2+L0*(j===2n?r2-2n*s2:3n*s2-r2);
+  if(4n*pair<=3n*den){
+   assert(j===2n?L0*(r2-2n*s2)<=s2:L0*(3n*s2-r2)<=s2,"share forces endpoint slope");
+   // h_U(P2)=L |2*r2-5*s2|/(2*den)>3/4
+   assert(2n*L*abs(2n*r2-5n*s2)>3n*den,"tall collar rejects positive-aperture two-ray certificate");tallFeasibility++;
+  }
+ }
+}
 // Quadratic split-prime arithmetic, alpha=3+sqrt(2), norm 7.
 const za=(a,b)=>[a[0]+b[0],a[1]+b[1]],zs=(a,b)=>[a[0]-b[0],a[1]-b[1]];
 const zm=(a,b)=>[a[0]*b[0]+2n*a[1]*b[1],a[0]*b[1]+a[1]*b[0]];
@@ -190,5 +205,5 @@ assert(40n*(237n*200n-179n*250n)>2n*250n*200n,"Delta>1/40");
 assert(2n*7n**2n<10n**2n,"omega<3/20");
 assert(3n*4000n<20000n,"theta=1/2000 sufficient margin");margin++;
 console.log(JSON.stringify({status:"PASS",arithmetic:"exact BigInt, finite label counts, rational geometry, and quadratic ideal arithmetic",
- translation,fullUniform,highShift,maskLedger,profile,geometry,shape,mixedWitness,integerLabels,quadraticLabels,quadraticMixed,idempotentInterior,idempotentBoundary,mobius,margin,
- total:translation+fullUniform+highShift+maskLedger+profile+geometry+shape+mixedWitness+integerLabels+quadraticLabels+quadraticMixed+idempotentInterior+idempotentBoundary+mobius+margin}));
+ translation,fullUniform,highShift,maskLedger,profile,geometry,shape,mixedWitness,integerLabels,quadraticLabels,quadraticMixed,idempotentInterior,idempotentBoundary,mobius,margin,tallFeasibility,
+ total:translation+fullUniform+highShift+maskLedger+profile+geometry+shape+mixedWitness+integerLabels+quadraticLabels+quadraticMixed+idempotentInterior+idempotentBoundary+mobius+margin+tallFeasibility}));
