@@ -106,7 +106,8 @@ function updateRow(cache,i,row,c,m){
   const v=rows[i].map((p,j)=>ms(p,row[j],m)),col=F.map(r=>r[i]),right=Array.from({length:n},(_,j)=>mt(v,F.map(r=>r[j]),m));
   const den=ma(R(1),right[i],m);
   if(den[0]===0n)return {singular:true};
-  const next=F.map((r,j)=>r.map((x,k)=>ms(x,mm(md(col[j],den,m),right[k],m),m)));
+  const scaled=col.map(x=>md(x,den,m));
+  const next=F.map((r,j)=>r.map((x,k)=>ms(x,mm(scaled[j],right[k],m),m)));
   cache.F=next;rows[i]=row;cache.c[i]=c;m.row_updates++;
   return {den:fmt(den),changed:true};
 }
