@@ -29,7 +29,7 @@ function main(core,risk,th){
      const level=[],P=[],lift=[],keys=new Map();
      for(let u=0;u<g.n;u++){
        const terminal=u===g.n-1;
-       let k,s,actions=null,exact=null;
+       let k,s,actions=null,exact=null,stateTV=Z;
        if(terminal||h===0){
          const p=terminal?O:Z,c=terminal?Z:R((V[u][0]/(V[u][1]*BigInt(bin)))*BigInt(bin));
          ok(cmp(V[u],Z)>=0&&cmp(c,V[u])<=0,"boundary rounding");
@@ -38,17 +38,18 @@ function main(core,risk,th){
          const sm=new Map(),em=new Map();
          for(let j=0;j<g.actions[u].length;j++){
            const a=g.actions[u][j],out=distribution(a,ids[h-1]),q=quantize(out,grid),sig=signature(q),es=signature(out);
-           maxTV=max(maxTV,tv(out,q));stats.rawActions++;stats.terms+=a.out.length;
+           stateTV=max(stateTV,tv(out,q));maxTV=max(maxTV,stateTV);stats.rawActions++;stats.terms+=a.out.length;
            const x={c:a.c,out:q,j,sig},y={c:a.c,out};
            if(!sm.has(sig)||a.c<sm.get(sig).c)sm.set(sig,x);
            if(!em.has(es)||a.c<em.get(es).c)em.set(es,y);
          }
          actions=[...sm.values()].sort((a,b)=>a.sig<b.sig?-1:a.sig>b.sig?1:a.c-b.c);exact=em;
          k="I|"+actions.map(x=>x.c+"@"+x.sig).join(";");
-         s={boundary:false,actions:actions.map(({c,out})=>({c,out})),exact:new Map()};
+         s={boundary:false,actions:actions.map(({c,out})=>({c,out})),exact:new Map(),tv:Z};
        }
        if(!keys.has(k)){keys.set(k,level.length);level.push(s);}
        const c=keys.get(k);P.push(c);lift.push(actions?actions.map(x=>x.j):null);
+       if(exact)level[c].tv=max(level[c].tv,stateTV);
        if(exact)for(const [sig,a] of exact){
          const m=level[c].exact;if(!m.has(sig)||a.c<m.get(sig).c)m.set(sig,a);
        }
@@ -83,6 +84,8 @@ function main(core,risk,th){
          const raw=add(R(x.c),exp(x,D[h-1])),safe=add(R(x.c),exp(x,L[h-1]));work.repair++;
          res=max(res,sub(best,raw));cap=min(cap,safe);
        }
+       const span=sub(D[h-1].reduce(max),D[h-1].reduce(min));
+       ok(cmp(res,mul(s.tv,span))<=0,"TV oscillation bound");
        peakResidual=max(peakResidual,res);
        const maxE=Eglobal[h-1].reduce(max,Z),global=add(res,maxE),err=sub(best,cap);
        ok(cmp(err,Z)>=0&&cmp(err,global)<=0,"localized propagation dominates uniform");
@@ -126,6 +129,22 @@ function main(core,risk,th){
    // feasible candidates. Exact max DP is separately metered, not attributed
    // to approximation. No exact support oracle is used in this search.
    const m=th.maxReach(g,V,H);points.push({...m.point,policy:m.policy});
+   // The all-state optimal continuation supplies an exact lambda=0 lower
+   // bound and a concrete cheap policy, even if the rounded oracle is loose.
+   const pi=g.actions.map((as,u)=>u===g.n-1?-1:as.findIndex(a=>eq(add(R(a.c),sum(a.out.map(([v,w])=>mul(R(w,a.d),V[v])))),V[u])));
+   ok(pi.slice(0,-1).every(i=>i>=0),"optimal continuation action");
+   const nodes=[],ids=new Map();
+   function visit(h,u){
+     const k=h+"|"+u;if(ids.has(k))return ids.get(k);
+     const i=nodes.length;ids.set(k,i);nodes.push(null);
+     const a=h===0||u===g.n-1?-1:pi[u];
+     nodes[i]={h,u,a,kids:a<0?[]:g.actions[u][a].out.map(([v])=>visit(h-1,v))};return i;
+   }
+   const cheap={root:visit(H,g.start),nodes},cp=risk.evalPolicy(g,V,H,cheap);
+   ok(eq(cp.c,V[g.start]),"cheap continuation");
+   points.push({...cp,policy:cheap});
+   const base={lambda:Z,lower:V[g.start],labels:Array.from({length:H+1},()=>V.map(fmt))};
+   const duals=[base,...faces];
    const results=[];
    for(const alpha of alphas){
      if(cmp(m.point.p,alpha)<0){
@@ -134,7 +153,7 @@ function main(core,risk,th){
        results.push({target:fmt(alpha),status:"INFEASIBLE",max_probability:cert.max_probability});continue;
      }
      let dual=null,bestL=null,upper=null,witness=null;
-     for(const f of faces){const l=add(f.lower,mul(f.lambda,alpha));if(bestL===null||cmp(l,bestL)>0){bestL=l;dual=f;}}
+     for(const f of duals){const l=add(f.lower,mul(f.lambda,alpha));if(bestL===null||cmp(l,bestL)>0){bestL=l;dual=f;}}
      for(const a of points)for(const b of points){
        if(cmp(a.p,b.p)>0||cmp(b.p,alpha)<0)continue;
        const beta=cmp(a.p,alpha)>=0?Z:eq(a.p,b.p)?O:div(sub(alpha,a.p),sub(b.p,a.p));
