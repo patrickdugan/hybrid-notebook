@@ -53,7 +53,8 @@ theorem residual_vanishes [Fintype H] (u : X → ℂ) (v : H → X → ℂ)
     residual u (v h) a i = 0 := by
   classical
   have hs : ((∑ k, Complex.normSq (residual u (v k) a i) : ℝ) : ℂ) = 0 := by
-    rw [residual_sum,he,outer,outer,outer,outer]
+    rw [residual_sum,he]
+    simp only [outer]
     ring
   have hz : (∑ k, Complex.normSq (residual u (v k) a i)) = 0 := by
     apply Complex.ofReal_injective
@@ -88,8 +89,9 @@ theorem choi_scaled [Fintype H] (u : X → ℂ) (v : H → X → ℂ) (c : H →
       apply Finset.sum_congr rfl
       intro h _
       unfold outer
-      rw [hv h i,hv h j,star_mul,← Complex.mul_conj (c h)]
-      rw [← Complex.star_def]
+      have hc : (Complex.normSq (c h) : ℂ) = c h * star (c h) := by
+        rw [Complex.star_def,Complex.mul_conj]
+      rw [hv h i,hv h j,star_mul,hc]
       ring
     _ = _ := by rw [Complex.ofReal_sum,Finset.sum_mul]
 
@@ -156,7 +158,10 @@ theorem record_anchor_iff [Fintype H] (u : X → ℂ) (v : H → X → ℂ)
   · intro hv h
     exact hv h a
   · intro hv h i
-    rw [branch_collinear u v a ha he,hv h,mul_div_cancel_right₀ _ ha]
+    have hc : v h a / u a = w h := by
+      apply (div_eq_iff ha).2
+      exact hv h
+    rw [branch_collinear u v a ha he,hc]
 
 /-! Exact two-by-two controls. Pair Choi is unnormalized: equal weights
 are represented by comparing it with twice the reference outer product. -/
