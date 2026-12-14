@@ -61,7 +61,8 @@ theorem residual_vanishes [Fintype H] (u : X → ℂ) (v : H → X → ℂ)
     simpa only [Complex.ofReal_zero] using hs
   have hl : Complex.normSq (residual u (v h) a i) ≤
       ∑ k, Complex.normSq (residual u (v k) a i) :=
-    Finset.single_le_sum (fun k _ => Complex.normSq_nonneg _) (Finset.mem_univ h)
+    Finset.single_le_sum (fun k _ => Complex.normSq_nonneg (residual u (v k) a i))
+      (Finset.mem_univ h)
   rw [hz] at hl
   exact Complex.normSq_eq_zero.mp (le_antisymm hl (Complex.normSq_nonneg _))
 
@@ -142,7 +143,7 @@ theorem choi_zero_iff [Fintype H] (v : H → X → ℂ) :
       rw [Complex.ofReal_sum,Complex.ofReal_zero]
       exact hs
     have hl : Complex.normSq (v h i) ≤ ∑ k, Complex.normSq (v k i) :=
-      Finset.single_le_sum (fun k _ => Complex.normSq_nonneg _) (Finset.mem_univ h)
+      Finset.single_le_sum (fun k _ => Complex.normSq_nonneg (v k i)) (Finset.mem_univ h)
     rw [hz] at hl
     exact Complex.normSq_eq_zero.mp (le_antisymm hl (Complex.normSq_nonneg _))
   · intro hv
