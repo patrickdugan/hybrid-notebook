@@ -1,0 +1,28 @@
+name: Carry sparse return tail exact replay
+on:
+  push:
+    branches: ['research/coherent-width-fiber-separators']
+    paths:
+      - 'paper/coherent_width/carry_return_tail_checks.py'
+      - 'paper/coherent_width/carry_return_tail_receipt.json'
+      - '.github/workflows/coherent-width-return-tail.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'numpy==2.3.5'
+      - name: Replay exact return prefix and sparse tail
+        working-directory: paper/coherent_width
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: python carry_return_tail_checks.py --verify
