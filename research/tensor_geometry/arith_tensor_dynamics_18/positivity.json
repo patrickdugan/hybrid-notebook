@@ -1,0 +1,212 @@
+{
+  "schema": "ATD-18-positivity/v1",
+  "checks": 9,
+  "scale": "100000000000000000000",
+  "rows": [
+    {
+      "stride": 8,
+      "meshDenominator": 16,
+      "periodicDimension": 193,
+      "rowError": "193",
+      "correction": "0",
+      "attempts": [
+        {
+          "correction": "0",
+          "passed": true,
+          "steps": 192,
+          "reason": null,
+          "strictOutside": null
+        }
+      ],
+      "certificate": {
+        "passed": true,
+        "steps": 192,
+        "updates": 36672,
+        "bits": 1536,
+        "minReflectionGapLower": "121413571629",
+        "minDenominatorLower": "579799260576145",
+        "maxErrorBits": 394,
+        "pivots": []
+      },
+      "fullGrid": {
+        "dimension": 193,
+        "rowError": "328255201182",
+        "margin": "1000000",
+        "passed": false,
+        "certifiedLeadingDimension": 112,
+        "reason": "reflection coefficient not certified inside unit disk",
+        "steps": 111
+      },
+      "paddingControl": {
+        "dimension": 203,
+        "correction": "100000000000",
+        "rowError": "203",
+        "passed": false,
+        "steps": 130,
+        "reason": "denominator not certified positive",
+        "strictOutside": null
+      }
+    },
+    {
+      "stride": 4,
+      "meshDenominator": 32,
+      "periodicDimension": 385,
+      "rowError": "385",
+      "correction": "0",
+      "attempts": [
+        {
+          "correction": "0",
+          "passed": true,
+          "steps": 384,
+          "reason": null,
+          "strictOutside": null
+        }
+      ],
+      "certificate": {
+        "passed": true,
+        "steps": 384,
+        "updates": 147072,
+        "bits": 1536,
+        "minReflectionGapLower": "147513831980",
+        "minDenominatorLower": "15913850270425",
+        "maxErrorBits": 844,
+        "pivots": []
+      },
+      "fullGrid": {
+        "dimension": 385,
+        "rowError": "654809598210",
+        "margin": "1000000",
+        "passed": false,
+        "certifiedLeadingDimension": 52,
+        "reason": "reflection coefficient not certified inside unit disk",
+        "steps": 51
+      },
+      "paddingControl": {
+        "dimension": 395,
+        "correction": "100000000000",
+        "rowError": "395",
+        "passed": false,
+        "steps": 125,
+        "reason": "denominator not certified positive",
+        "strictOutside": null
+      }
+    },
+    {
+      "stride": 2,
+      "meshDenominator": 64,
+      "periodicDimension": 769,
+      "rowError": "769",
+      "correction": "10000000",
+      "attempts": [
+        {
+          "correction": "0",
+          "passed": false,
+          "steps": 622,
+          "reason": "reflection coefficient not certified inside unit disk",
+          "strictOutside": true
+        },
+        {
+          "correction": "100000",
+          "passed": false,
+          "steps": 764,
+          "reason": "reflection coefficient not certified inside unit disk",
+          "strictOutside": true
+        },
+        {
+          "correction": "10000000",
+          "passed": true,
+          "steps": 768,
+          "reason": null,
+          "strictOutside": null
+        }
+      ],
+      "certificate": {
+        "passed": true,
+        "steps": 768,
+        "updates": 589056,
+        "bits": 2560,
+        "minReflectionGapLower": "39280371987",
+        "minDenominatorLower": "53344881894",
+        "maxErrorBits": 1469,
+        "pivots": []
+      },
+      "fullGrid": {
+        "dimension": 769,
+        "rowError": "1307918392248",
+        "margin": "1000000",
+        "passed": false,
+        "certifiedLeadingDimension": 66,
+        "reason": "reflection coefficient not certified inside unit disk",
+        "steps": 65
+      },
+      "paddingControl": {
+        "dimension": 779,
+        "correction": "100000000000",
+        "rowError": "779",
+        "passed": false,
+        "steps": 260,
+        "reason": "denominator not certified positive",
+        "strictOutside": null
+      }
+    },
+    {
+      "stride": 1,
+      "meshDenominator": 128,
+      "periodicDimension": 1537,
+      "rowError": "1537",
+      "correction": "10000000",
+      "attempts": [
+        {
+          "correction": "0",
+          "passed": false,
+          "steps": 323,
+          "reason": "reflection coefficient not certified inside unit disk",
+          "strictOutside": true
+        },
+        {
+          "correction": "100000",
+          "passed": false,
+          "steps": 1378,
+          "reason": "reflection coefficient not certified inside unit disk",
+          "strictOutside": true
+        },
+        {
+          "correction": "10000000",
+          "passed": true,
+          "steps": 1536,
+          "reason": null,
+          "strictOutside": null
+        }
+      ],
+      "certificate": {
+        "passed": true,
+        "steps": 1536,
+        "updates": 2357760,
+        "bits": 4608,
+        "minReflectionGapLower": "10001469846",
+        "minDenominatorLower": "922739568",
+        "maxErrorBits": 3417,
+        "pivots": []
+      },
+      "fullGrid": {
+        "dimension": 1537,
+        "rowError": "2614135980360",
+        "margin": "1000000",
+        "passed": false,
+        "certifiedLeadingDimension": 84,
+        "reason": "reflection coefficient not certified inside unit disk",
+        "steps": 83
+      },
+      "paddingControl": {
+        "dimension": 1547,
+        "correction": "100000000000",
+        "rowError": "1547",
+        "passed": false,
+        "steps": 535,
+        "reason": "denominator not certified positive",
+        "strictOutside": null
+      }
+    }
+  ],
+  "scope": "Certified diagonal repairs of the truncated periodic sample sections; separate strict-margin attempts on full infinite smoothed and padded periodic sample sections."
+}
