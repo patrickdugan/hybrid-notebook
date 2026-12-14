@@ -25,11 +25,11 @@ function main(core,parent){
     }
     return {Q:[...Q,R(0)],ties};
   }
-  function cegar(g,{tie="support",maxRounds=1000}={}){
+  function cegar(g,{tie="support",maxRounds=1000,sparse=false}={}){
     validate(g);const concreteSeed=supportSeed(g);
     if(!concreteSeed.proper)return {status:"NO_ALL_STATE_PROPER_SEED",bad:concreteSeed.bad};
     const P=Array(g.n-1).fill(0);let k=1,qcache=null,ccache=null,previous=null;
-    const work=meter(),full=meter(),concreteWork=meter(),concreteFull=meter(),trace=[];
+    const work=meter(sparse),full=meter(sparse),concreteWork=meter(sparse),concreteFull=meter(sparse),trace=[];
     let localScores=0,abstractScores=0;
     for(let i=0;i<maxRounds;i++){
       const qg=quotient(g,P,k),a=optimize(qg,qcache,work,full);qcache=a.cache;
@@ -126,10 +126,10 @@ function main(core,parent){
     }
     return out;
   }
-  function run(parentGraphs,freshGraphs){
+  function run(parentGraphs,freshGraphs,{sparse=false}={}){
     const rows=[];
     for(const [split,graphs] of [["parent",parentGraphs],["fresh",freshGraphs]])for(const g of graphs){
-      const x=cegar(g);
+      const x=cegar(g,{sparse});
       ok(x.status==="CERTIFIED","certified");
       // Exact independent CBS-07 concrete optimizer is called only after
       // the abstraction has produced a checked root certificate.
@@ -151,7 +151,10 @@ function main(core,parent){
   function audit(parentGraphs){
     const controls=fixture(),graphs=fresh(),rows=run(parentGraphs,graphs);
     const summary={parent:summarize(rows.filter(x=>x.split==="parent")),fresh:summarize(rows.filter(x=>x.split==="fresh")),all:summarize(rows)};
-    return {status:"CBS08_CYCLIC_CEGAR_PASS",scope:"finite positive-cost full-information rational SSP; all-state proper policy exists",matrix_control:core.controls(),controls,summary,rows};
+    const sparseRows=run(parentGraphs,graphs,{sparse:true});
+    ok(rows.every((x,i)=>JSON.stringify(x.cert)===JSON.stringify(sparseRows[i].cert)&&JSON.stringify(x.trace)===JSON.stringify(sparseRows[i].trace)),"dense/sparse exact parity");
+    const sparse={parent:summarize(sparseRows.filter(x=>x.split==="parent")),fresh:summarize(sparseRows.filter(x=>x.split==="fresh")),all:summarize(sparseRows),rows:sparseRows.map(x=>({id:x.id,work:x.work,full:x.full,concreteWork:x.concreteWork,concreteFull:x.concreteFull}))};
+    return {status:"CBS08_CYCLIC_CEGAR_PASS",sparse,scope:"finite positive-cost full-information rational SSP; all-state proper policy exists",matrix_control:core.controls(),controls,summary,rows};
   }
   return {quotient,choose,cegar,fixture,fresh,run,summarize,audit};
 }
