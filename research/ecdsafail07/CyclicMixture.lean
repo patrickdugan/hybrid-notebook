@@ -31,6 +31,7 @@ def mixtureK (w : J → ℝ) (S : J → Finset G)
     (U : V G →ₗᵢ[ℂ] Y) (j : J × G) : V G →ₗ[ℂ] Y :=
   (Real.sqrt (w j.1) : ℂ) • targetK (S j.1) U j.2
 
+omit [Fintype J] in
 theorem mixture_norm_sq (w : J → ℝ) (hw : ∀ j, 0 ≤ w j)
     (S : J → Finset G) (U : V G →ₗᵢ[ℂ] Y) (j : J × G) (v : V G) :
     ‖mixtureK w S U j v‖^2 = w j.1 * ‖targetK (S j.1) U j.2 v‖^2 := by
@@ -44,6 +45,7 @@ theorem mixture_trace_preserving (w : J → ℝ) (hw : ∀ j, 0 ≤ w j)
   simp_rw [← Finset.mul_sum, target_trace_preserving _ (hd _) U v]
   rw [← Finset.sum_mul, hn, one_mul]
 
+omit [Fintype J] in
 theorem mixture_mass (w : J → ℝ) (hw : ∀ j, 0 ≤ w j)
     (S : J → Finset G) (hd : ∀ j, 0 < (S j).card)
     (U : V G →ₗᵢ[ℂ] Y) (j : J × G) :
@@ -52,6 +54,7 @@ theorem mixture_mass (w : J → ℝ) (hw : ∀ j, 0 ≤ w j)
   rw [MemoryFidelity.mass, mixtureK, energy_smul, sqrt_norm_sq _ (hw _),
     target_energy _ (hd _) U, mul_one]
 
+omit [Fintype J] in
 theorem mixture_amplitude_sq (w : J → ℝ) (hw : ∀ j, 0 ≤ w j)
     (S : J → Finset G) (hd : ∀ j, 0 < (S j).card)
     (U : V G →ₗᵢ[ℂ] Y) (j : J × G) :
@@ -87,6 +90,7 @@ theorem mixture_cost (w : J → ℝ) (hw : ∀ j, 0 ≤ w j)
   intro j _
   field_simp
 
+omit [Fintype J] in
 theorem mixture_factor (w : J → ℝ) (S : J → Finset G)
     (U : V G →ₗᵢ[ℂ] Y) (m : J → ℕ)
     (hN : ∀ j, (S j).card ≤ 2^(m j)) (j : J × G) :
