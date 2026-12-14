@@ -46,7 +46,7 @@ function main(core,model,risk,th,quality,face,quot,purify,old10,old11){
      ok(compare(a,b),"target exact parity "+c.name+" "+H+" "+target);
      verifyChecks+=a.verification;
      rows.push({target,status:a.status,...(a.status==="CERTIFIED"?{cost:a.cost,p:a.p,lambda:a.lambda,beta:a.beta}:{max_probability:a.max_probability}),verification:a.verification,secantCalls:a.trace.length});
-     if(storeWitness&&a.status==="CERTIFIED"&&a.lambda!=="0"&&witness.length===0)witness.push({target,certificate:a});
+     if(storeWitness&&a.status==="CERTIFIED"&&witness.length===0)witness.push({target,certificate:a});
    }
    const old=c.old||direct.counts;
    ok(search.work.calls===old.supportCalls&&search.work.maxCalls===old.maxCalls,"identical query schedule");
@@ -113,6 +113,24 @@ function main(core,model,risk,th,quality,face,quot,purify,old10,old11){
    const ce=cegar.reduce((s,x)=>({cases:s.cases+1,baseline:s.baseline+x.baseline,featureScores:s.featureScores+x.modes.feature.work.scores,fullChecks:s.fullChecks+x.modes.feature.work.fullChecks,rounds:s.rounds+x.modes.feature.rounds,classes:s.classes+x.modes.feature.classes,concrete:s.concrete+x.modes.feature.concrete}),{cases:0,baseline:0,featureScores:0,fullChecks:0,rounds:0,classes:0,concrete:0});
    return {status:"CBS12_REFERENCE_PASS",controls,summary:{...groups,oldAll:summary(rows),purification:summary(p),all:summary([...rows,...p]),cegar:ce},rows,cegar,purity};
  }
+ function query(name,H,alpha){
+   ok(Number.isInteger(H)&&H>=0&&H<=64,"horizon");
+   const S=purify.specs().find(x=>x.name===name);
+   let raw,s;
+   if(S)raw=purify.build(S);
+   else{
+     const a=old10.rows.find(x=>x.name===name),b=old11.quality.rows.find(x=>x.name===name);
+     ok(a||b,"unknown model");
+     raw=a?model.build(a.spec,old10.tariff):quality.build(b.spec,old10.tariff);s=(a||b).ssp;
+   }
+   const w=winning(raw);
+   if(!w.W.includes(raw.start))return {status:"NO_ALMOST_SURE_POLICY",winning:w};
+   const g=model.restrict(raw,w);s=s||risk.ssp(g,{arms:false});
+   ok(risk.verifySSP(g,s.cert),"continuation");
+   const V=s.cert.lower.map(parse),Q=quot.compile(g,V,H),q=face.search(g,V,H,{provider:l=>quot.support(Q,l)}),cert=q.query(alpha);
+   ok(cert.status==="UNKNOWN"||th.verify(g,V,H,alpha,cert).pass,"query witness");
+   return {name,H,target:fmt(alpha),winning:w,continuation:s.cert,quotient:Q.stats,certificate:cert};
+ }
  function benchmark(){
    const cs=cases(),ids=[["immediate-multiplex",8],["phase-skew",8],["keep-two-quality",4],["keep-two-strict",12],["stress-24-8",8]];
    const selected=ids.map(([n,h])=>cs.find(c=>c.name===n&&c.H===h));
@@ -142,12 +160,13 @@ function main(core,model,risk,th,quality,face,quot,purify,old10,old11){
    }
    return {scope:"prebuilt graph and verified continuation; quotient compilation, search and local certificate verification included; timing diagnostic",node:process.version,platform:process.platform,arch:process.arch,samples:5,rows:all};
  }
- return {audit,cases,runCase,benchmark};
+ return {audit,cases,runCase,query,benchmark};
 }
 if(typeof module!=="undefined"&&require.main===module){
  const core=require("../compactness_bound_synthesis_08/rational.js"),model=require("../compactness_bound_synthesis_10/model.js").main(core),risk=require("../compactness_bound_synthesis_10/risk.js").main(core,model),old10=require("../compactness_bound_synthesis_10/receipt.json"),th=require("../compactness_bound_synthesis_11/threshold.js").main(core,risk),quality=require("../compactness_bound_synthesis_11/quality.js").main(core),old11=require("../compactness_bound_synthesis_11/receipt.json"),face=require("./face.js").main(core,risk,th),quot=require("./quotient.js").main(core,risk,th),purify=require("./purify.js").main(core);
  const app=main(core,model,risk,th,quality,face,quot,purify,old10,old11);
  if(process.argv[2]==="bench")console.log("CBS12_TIMING "+JSON.stringify(app.benchmark()));
+ else if(process.argv[2]==="query")console.log(JSON.stringify(app.query(process.argv[3],Number(process.argv[4]),core.parse(process.argv[5]))));
  else console.log(JSON.stringify(app.audit()));
 }
 if(typeof module!=="undefined")module.exports={main};
