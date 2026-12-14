@@ -131,8 +131,8 @@ function main(){
    support_area:areaTotal,bounds,selected:selected[0],trace_repair_upper:selected[1][1]});
  }
  // For a=1/16, b=1/4, the positive shift background has a simple all-time
- // trace bound: ∫ alpha(v) v² dv = 2∑_(k>=0)(2k+5/2)^-3 < 1/5.
- // Integral test: 2[(5/2)^-3 + ∫_0∞ (2x+5/2)^-3 dx] = 26/125? check exact below.
+ // trace bound: ∫ alpha(v) v² dv = 2∑_(k>=0)(2k+5/2)^-3 <= 26/125.
+ // Integral test: 2[(5/2)^-3 + ∫_0∞ (2x+5/2)^-3 dx] = 26/125.
  const archIntegralUpper=add(R(16,125),R(2,25)); // 0.208
  ck(archIntegralUpper[1]<R(1,4)[0],'archimedean shift integral bound');
  const archTracePerT=mul(norm2,archIntegralUpper);
