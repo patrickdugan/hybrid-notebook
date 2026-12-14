@@ -1,0 +1,33 @@
+{
+  "schema": "arith-amplification-06/git-blob-manifest-v1",
+  "content_commit": "5303fe8a1371745f282ba471bb5ecd1639244e4b",
+  "files": {
+    "README.md": "bbc0d0841b99a9595b5875bfda1d67bbdae0cb80",
+    "check.mjs": "a6d592790e51ce431edc559d436aa3a1cd008b6f",
+    "receipt.json": "fe7f204d590c56b6a60c025c132951ff60088943"
+  },
+  "primary_sources": [
+    {
+      "repository": "openai/math",
+      "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+      "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+      "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+    },
+    {
+      "repository": "openai/math",
+      "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+      "path": "preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex",
+      "blob": "0a77d073455e0aad605714aed0fc009598b633a6"
+    }
+  ],
+  "gate": {
+    "abelian_code_bridge": "exact via published Gaussian cut formula",
+    "residue_defect_cost_bound": "proved under code and actual tag-test hypotheses",
+    "general_directional_bridge": "false for arbitrary centered tensors; counterexample even with all geometric cut ranks unchanged",
+    "zero_low_rigidity": "proved over Q using published transfer, activation and extraction theorems",
+    "counterexample_admissibility": "fails actual universal tag test at arbitrarily large primes by rigidity",
+    "full_joint_excess_subquadratic_gate": "OPEN",
+    "Lean": "not run"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs and compare receipt.json."
+}
