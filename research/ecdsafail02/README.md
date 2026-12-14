@@ -1,6 +1,7 @@
 # ECDSAFAIL-02: protected certificate to coherent semantics
 
-Status: CANDIDATE_SUBMITTED_FOR_PINNED_LEAN_REPLAY.
+Status: ECDSAFAIL03_CANDIDATE_SUBMITTED_FOR_PINNED_LEAN_REPLAY.
+The original 16-declaration stage is retained below as historical context. The continuation extends it to 42 targets and addresses both its compiler diagnostics and the supplied-encoding/memory-model gaps.
 The source below is a candidate pending a successful compile and complete
 axiom report. No result in this directory is a new machine-verified theorem
 until the independent gate passes.
@@ -123,3 +124,63 @@ access returns "Could not resolve host: github.com". The connector can read
 and write the repository and trigger Actions. Compilation evidence must
 come from the actual hosted run; it is never inferred from the successful
 file push.
+
+## ECDSAFAIL-03 continuation (2026-12-14)
+
+The first independent Lean run built all 2,551 upstream dependency jobs,
+including RecordedPaths and EncodedBudget. The companion failed on
+arithmetic witnesses in encodes_unique and an unused simp argument. Its
+failure was genuine: the erroneous proof generated sorryAx downstream.
+The follow-up fixed the simp diagnostic but still failed in the range
+witness. We replaced those omega calls on Wire with explicit Nat
+inequalities and subtraction cancellation. The strict gate remains enabled.
+See the [first failing run](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49205604780)
+and [second failing run](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49206640973).
+
+The companion now targets 42 public axiom reports. In particular:
+
+- **Concrete code.** layoutBits packs the control, finite flag, and two
+  little-endian 256-bit coordinates. regValue_of_bits uses the upstream
+  register bit theorem to recover the encoded natural exactly. pointDatum
+  represents infinity and finite points separately. The proposed proofs
+  establish canonical readback, zero workspace, injection, and equality
+  with extend after restriction to any n >= 514. protectedPointFintype is
+  constructed via injection, without assuming the numeric group order.
+  canonical_certificate_code_vector supplies the encoding to the earlier
+  conditional theorem.
+- **Arbitrary linear memory.** branchLinear represents the actual complex
+  branch matrix. If its Gram matrix is a nonzero scalar identity, summing
+  against its adjoint gives a scalar multiple of the input. Hence it is
+  injective. For any complex-linear factorization A = D E through memory
+  with basis M, E must be injective. The finite-dimensional rank inequality
+  gives card(X) <= card(M). Applying this to a certified prefix and
+  M = Bits m yields the proposed theorem
+  canonical_certificate_prefix_linear_memory:
+  2 * card(Point) <= 2^m.
+  The arbitrary maps E and D may be nonunitary. They may depend on the
+  fully refined classical history. The hypothesis is an explicit exact
+  linear no-bypass factorization; it is not a claim that a particular
+  physical architecture satisfies it.
+
+The latter proof does not require recovering classical basis labels from
+the memory. A general complex change of basis can carry the same rank.
+For a complete branch with an injective ideal endpoint, one can also use
+linear_factor_card directly if its operator factors through the cut.
+A general open-system channel must first justify such a fully refined
+linear factorization, including the fate of quantum side information and
+any preshared entanglement. Time coverage and a hardware clock remain
+separate obligations.
+
+### Exact independent regression
+
+    node research/ecdsafail02/encoding_memory_regression.mjs > /tmp/encoding-memory.json
+    diff -u research/ecdsafail02/encoding_memory_receipt.json /tmp/encoding-memory.json
+
+This tests 3,168 synthetic layout cases, 2,174,304 wire positions, three
+dense complex factorization examples, 84 Gram entries and 11
+insufficient-dimension negative controls. It uses BigInt/Gaussian-integer
+arithmetic and tests arbitrary coordinate fields rather than executing
+the curve arithmetic or evaluating a cryptographic entrant.
+These finite checks are independent evidence for the layout and matrix
+identities, not Lean acceptance. The 42-declaration candidate remains
+pending until the current pinned compile and axiom audit finish cleanly.
