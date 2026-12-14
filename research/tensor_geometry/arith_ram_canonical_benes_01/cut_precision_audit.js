@@ -145,9 +145,14 @@ function makeAudit(Builder,TABLE,routeInto,F){
      levels.push({h,w,nodes,arm,coefficient_free_per_node:f});
    }
    must(B===p.dyadic_best.normalization_exponent,"old dyadic height");
-   const old={name:"inverse_dyadic_cut32",switch_bits:switches,label_bits:labels,coefficient_bits:coef,source_bits:switches+labels+coef,denominator:B,uncut_scaled_log2:state.mass.previous_dyadic_exact_max_log2};
-   const newer=[x.best,x.hybrids.find(v=>v.cut===32)].map(z=>({name:"telescoping_cut"+z.cut,switch_bits:switches,label_bits:z.free_label_bits,coefficient_bits:0,source_bits:switches+z.free_label_bits,denominator:0,uncut_scaled_log2:z.absolute_mass_log2}));
-   const arms=[old,...newer],cutRows=[];
+   const old={name:"inverse_dyadic_cut"+cut,switch_bits:switches,label_bits:labels,coefficient_bits:coef,source_bits:switches+labels+coef,denominator:B,uncut_scaled_log2:state.mass.previous_dyadic_exact_max_log2,composite_gates:p.dyadic_best.composite};
+   const newer=[x.best,x.hybrids.find(v=>v.cut===32)].map(z=>({name:"telescoping_cut"+z.cut,switch_bits:switches,label_bits:z.free_label_bits,coefficient_bits:0,source_bits:switches+z.free_label_bits,denominator:0,uncut_scaled_log2:z.absolute_mass_log2,composite_gates:z.composite}));
+   // The manuscript's deterministic Batcher sorter has no extra
+   // free routing bits. A unique-witness Beneš arm is also retained.
+   let canonicalLabels=0;for(let l=Math.log2(p.canonical_best.cut)+1;l<=k;l++)canonicalLabels+=n*(l-1);
+   const canonical={name:"inverse_parsimonious_cut"+p.canonical_best.cut,switch_bits:switches,label_bits:canonicalLabels,coefficient_bits:0,source_bits:switches+canonicalLabels,denominator:0,uncut_scaled_log2:0,composite_gates:p.canonical_best.composite};
+   const bitonic={name:"deterministic_bitonic",switch_bits:0,label_bits:0,coefficient_bits:0,source_bits:0,denominator:0,uncut_scaled_log2:0,composite_gates:x.bitonic};
+   const arms=[bitonic,canonical,old,...newer],cutRows=[];
    for(const C of [0,n,4*n])for(const a of arms){
      const raw=a.source_bits+C,scaled=raw-a.denominator;
      cutRows.push({C,name:a.name,raw_path_log2_upper:raw,scaled_path_log2_upper:scaled,high_error_required_extra_bits:a.denominator,low_error_required_extra_bits:scaled});

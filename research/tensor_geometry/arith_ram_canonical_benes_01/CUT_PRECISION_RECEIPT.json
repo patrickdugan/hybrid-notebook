@@ -175,13 +175,34 @@
     "n": 16384,
     "arms": [
       {
+        "name": "deterministic_bitonic",
+        "switch_bits": 0,
+        "label_bits": 0,
+        "coefficient_bits": 0,
+        "source_bits": 0,
+        "denominator": 0,
+        "uncut_scaled_log2": 0,
+        "composite_gates": 889880332
+      },
+      {
+        "name": "inverse_parsimonious_cut64",
+        "switch_bits": 221184,
+        "label_bits": 1245184,
+        "coefficient_bits": 0,
+        "source_bits": 1466368,
+        "denominator": 0,
+        "uncut_scaled_log2": 0,
+        "composite_gates": 407774732
+      },
+      {
         "name": "inverse_dyadic_cut32",
         "switch_bits": 221184,
         "label_bits": 663552,
         "coefficient_bits": 247707,
         "source_bits": 1132443,
         "denominator": 146945,
-        "uncut_scaled_log2": 761480.5394552657
+        "uncut_scaled_log2": 761480.5394552657,
+        "composite_gates": 316491344
       },
       {
         "name": "telescoping_cut16",
@@ -190,7 +211,8 @@
         "coefficient_bits": 0,
         "source_bits": 917504,
         "denominator": 0,
-        "uncut_scaled_log2": 660563.3579286297
+        "uncut_scaled_log2": 660563.3579286297,
+        "composite_gates": 306588400
       },
       {
         "name": "telescoping_cut32",
@@ -199,7 +221,8 @@
         "coefficient_bits": 0,
         "source_bits": 884736,
         "denominator": 0,
-        "uncut_scaled_log2": 631167.8388592012
+        "uncut_scaled_log2": 631167.8388592012,
+        "composite_gates": 306751216
       }
     ],
     "levels": [
@@ -270,6 +293,22 @@
     "cutRows": [
       {
         "C": 0,
+        "name": "deterministic_bitonic",
+        "raw_path_log2_upper": 0,
+        "scaled_path_log2_upper": 0,
+        "high_error_required_extra_bits": 0,
+        "low_error_required_extra_bits": 0
+      },
+      {
+        "C": 0,
+        "name": "inverse_parsimonious_cut64",
+        "raw_path_log2_upper": 1466368,
+        "scaled_path_log2_upper": 1466368,
+        "high_error_required_extra_bits": 0,
+        "low_error_required_extra_bits": 1466368
+      },
+      {
+        "C": 0,
         "name": "inverse_dyadic_cut32",
         "raw_path_log2_upper": 1132443,
         "scaled_path_log2_upper": 985498,
@@ -294,6 +333,22 @@
       },
       {
         "C": 16384,
+        "name": "deterministic_bitonic",
+        "raw_path_log2_upper": 16384,
+        "scaled_path_log2_upper": 16384,
+        "high_error_required_extra_bits": 0,
+        "low_error_required_extra_bits": 16384
+      },
+      {
+        "C": 16384,
+        "name": "inverse_parsimonious_cut64",
+        "raw_path_log2_upper": 1482752,
+        "scaled_path_log2_upper": 1482752,
+        "high_error_required_extra_bits": 0,
+        "low_error_required_extra_bits": 1482752
+      },
+      {
+        "C": 16384,
         "name": "inverse_dyadic_cut32",
         "raw_path_log2_upper": 1148827,
         "scaled_path_log2_upper": 1001882,
@@ -315,6 +370,22 @@
         "scaled_path_log2_upper": 901120,
         "high_error_required_extra_bits": 0,
         "low_error_required_extra_bits": 901120
+      },
+      {
+        "C": 65536,
+        "name": "deterministic_bitonic",
+        "raw_path_log2_upper": 65536,
+        "scaled_path_log2_upper": 65536,
+        "high_error_required_extra_bits": 0,
+        "low_error_required_extra_bits": 65536
+      },
+      {
+        "C": 65536,
+        "name": "inverse_parsimonious_cut64",
+        "raw_path_log2_upper": 1531904,
+        "scaled_path_log2_upper": 1531904,
+        "high_error_required_extra_bits": 0,
+        "low_error_required_extra_bits": 1531904
       },
       {
         "C": 65536,
@@ -350,6 +421,20 @@
       "assumed_total_multiplicity_at_most": 16384,
       "other_path_sources_assumed_zero": true,
       "rows": [
+        {
+          "name": "deterministic_bitonic",
+          "b": 1,
+          "cL_min": 48,
+          "cH_constant": 424,
+          "cH_M_coefficient": 8
+        },
+        {
+          "name": "inverse_parsimonious_cut64",
+          "b": 91,
+          "cL_min": 3648,
+          "cH_constant": 2657944,
+          "cH_M_coefficient": 728
+        },
         {
           "name": "inverse_dyadic_cut32",
           "b": 71,
