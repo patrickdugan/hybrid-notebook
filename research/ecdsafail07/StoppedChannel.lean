@@ -19,6 +19,7 @@ def branchF (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
   ‖MemoryFidelity.amplitude b U K‖^2 /
     ((Fintype.card ι : ℝ)*MemoryFidelity.energy b K)
 
+omit [FiniteDimensional ℂ E] in
 /-- The per-history fidelity cap holds even if the branch has zero mass. -/
 theorem branchF_le_support (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
     (K : E →ₗ[ℂ] Y) (hD : 0 < Fintype.card ι) (c : ℝ) (hc : 0 ≤ c)
@@ -54,7 +55,10 @@ theorem branchF_le_one (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
   have hD' : 0 < (Fintype.card ι : ℝ) := by exact_mod_cast hD
   have h := branchF_le_support b U K hD (Fintype.card ι) hD'.le
     (amplitude_sq_le_dimension b U K)
-  exact (mul_le_mul_left hD').mp (by simpa only [mul_one] using h)
+  by_contra! hn
+  have hh := mul_lt_mul_of_pos_left hn hD'
+  rw [mul_one] at hh
+  exact (not_lt_of_ge h) hh
 
 theorem branchF_le_cap (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
     (K : E →ₗ[ℂ] Y) (hD : 0 < Fintype.card ι) (m : ℕ)
@@ -162,7 +166,9 @@ theorem channel_stopped_frontier {I : Type*} [MeasurableSpace I]
   let A := StoppingMemory.mean (MemoryFidelity.mass b C)
     (fun h => ∫ t, (m h t : ℝ) ∂mu h)
   change stoppedFrontier D k K L T eps ≤ A
-  have hD' : 1 < D := by exact_mod_cast hD
+  have hD' : 1 < D := by
+    dsimp [D]
+    exact_mod_cast hD
   have hD0 : 0 < Fintype.card ι := by omega
   have hK0 : 0 < K := by omega
   have hK1 : K ≤ k+1 := by omega
