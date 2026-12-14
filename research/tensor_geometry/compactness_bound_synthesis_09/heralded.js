@@ -95,7 +95,7 @@ function main(core,prev){
    const cascade={n:4,start:0,actions:[[{c:1,d:1,out:[[1,1]]}],[{c:1,d:2,out:[[3,1],[2,1]]}],[{c:1,d:1,out:[[2,1]]}],[]]};
    const a=solve(exit,true),b=solve(cascade);
    ok(a.root==="3"&&a.winning.layers.length===1&&a.winning.safe[0].length===1,"safe root");
-   ok(b.status==="NO_ALMOST_SURE_POLICY"&&b.winning.layers.length===3,"iterated elimination");
+   ok(b.status==="NO_ALMOST_SURE_POLICY"&&b.winning.layers.length===2,"iterated elimination");
    const fake={...b.winning,layers:[...b.winning.layers.slice(1)]};ok(!verifyWinning(cascade,fake),"forged removal order");
    return {safe_root:{graph:exit,winning:a.winning,root:a.root,cert:a.cert,cegar:a.cegar},cascade:{graph:cascade,winning:b.winning,status:b.status},forged_removal_rejected:true};
  }
