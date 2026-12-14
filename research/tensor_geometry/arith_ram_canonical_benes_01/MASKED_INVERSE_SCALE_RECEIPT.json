@@ -1,0 +1,128 @@
+{
+  "status": "MASKED_INVERSE_SCALE_PASS",
+  "physical": [
+    {
+      "n": 8,
+      "W": 6,
+      "mode": "xor",
+      "honest": 24,
+      "alternative_rejected": 24,
+      "single_switch_rejected": 24,
+      "random_raw_pruned_agreement": 24,
+      "raw": 1394,
+      "pruned": 1303
+    },
+    {
+      "n": 16,
+      "W": 7,
+      "mode": "xor",
+      "honest": 24,
+      "alternative_rejected": 24,
+      "single_switch_rejected": 24,
+      "random_raw_pruned_agreement": 24,
+      "raw": 5490,
+      "pruned": 5059
+    },
+    {
+      "n": 32,
+      "W": 8,
+      "mode": "xor",
+      "honest": 24,
+      "alternative_rejected": 24,
+      "single_switch_rejected": 24,
+      "random_raw_pruned_agreement": 24,
+      "raw": 19869,
+      "pruned": 18364
+    },
+    {
+      "n": 64,
+      "W": 9,
+      "mode": "xor",
+      "honest": 24,
+      "alternative_rejected": 24,
+      "single_switch_rejected": 24,
+      "random_raw_pruned_agreement": 24,
+      "raw": 70206,
+      "pruned": 65659
+    },
+    {
+      "n": 8,
+      "W": 6,
+      "mode": "mux",
+      "honest": 24,
+      "alternative_rejected": 24,
+      "single_switch_rejected": 24,
+      "random_raw_pruned_agreement": 24,
+      "raw": 2022,
+      "pruned": 1898
+    },
+    {
+      "n": 16,
+      "W": 7,
+      "mode": "mux",
+      "honest": 24,
+      "alternative_rejected": 24,
+      "single_switch_rejected": 24,
+      "random_raw_pruned_agreement": 24,
+      "raw": 7858,
+      "pruned": 7276
+    },
+    {
+      "n": 32,
+      "W": 8,
+      "mode": "mux",
+      "honest": 24,
+      "alternative_rejected": 24,
+      "single_switch_rejected": 24,
+      "random_raw_pruned_agreement": 24,
+      "raw": 27725,
+      "pruned": 25733
+    },
+    {
+      "n": 64,
+      "W": 9,
+      "mode": "mux",
+      "honest": 24,
+      "alternative_rejected": 24,
+      "single_switch_rejected": 24,
+      "random_raw_pruned_agreement": 24,
+      "raw": 94206,
+      "pruned": 88304
+    }
+  ],
+  "larger": [
+    {
+      "cut": 128,
+      "upper": "dyadic",
+      "composite": 323074512,
+      "exponent": 114561,
+      "subtree": 1271014,
+      "previous_best": 316491344
+    },
+    {
+      "cut": 128,
+      "upper": "canonical",
+      "composite": 409457164,
+      "exponent": 0,
+      "subtree": 1736934,
+      "previous_best": 407774732
+    },
+    {
+      "cut": 256,
+      "upper": "dyadic",
+      "composite": 340000848,
+      "exponent": 98241,
+      "subtree": 3164693,
+      "previous_best": 316491344
+    },
+    {
+      "cut": 256,
+      "upper": "canonical",
+      "composite": 420959308,
+      "exponent": 0,
+      "subtree": 4132373,
+      "previous_best": 407774732
+    }
+  ],
+  "scope": "Physical graphs through n=64 on fixed source assignments, not exhaustive. Larger cutoff counts composed from exact payload-linear models."
+}

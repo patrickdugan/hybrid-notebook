@@ -55,7 +55,7 @@ function cases(h){
  {name:"descending_cycle",next:a.map(i=>(i+h-1)%h)},
  {name:"pair_transpositions",next:a.map(i=>i^1)},
  {name:"shuffled_single_cycle",next:long},
- {name:"uniform_permutation",next:shuffle(h)}
+ {name:"seeded_permutation",next:shuffle(h)}
  ];
 }
 function preflight(){

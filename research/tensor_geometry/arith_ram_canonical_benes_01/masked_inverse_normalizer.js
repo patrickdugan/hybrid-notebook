@@ -316,7 +316,12 @@ function makeStudy(Builder,wordMake,dyadic,canonicalCost){
    return {status:"MASKED_INVERSE_PARSIMONIOUS_PASS",literal_composition_checks:literalChecks,literal_examples:literalExamples,exact4,physical8,hybrid_signed_controls:hybridControls,all_switch_settings:wordAudit(),matched_g7:rows,
      scope:"Exact inverse-scatter and masked shrinking elimination; deterministic dead gate pruning on direct subtrees. O(n^2 log n) direct checking remains; inverse replay adds local switched-bit work. Literal hybrid graphs <=32, larger G7 models composed. No full RAM or Lean claim."};
  }
- return {preflight,model,directCount};
+ function rawLiteral(n,W,K,mode,method){
+   const b=new Builder(),x=Array.from({length:n},()=>b.openWord(W)),y=direct(b,x,mode,method);
+   ports(b,y.flat());for(let i=1;i<n;i++)b.pin(b.gt(y[i].slice(0,K),y[i-1].slice(0,K)),1);
+   return {b,graph:b.graph()};
+ }
+ return {preflight,model,directCount,literal,rawLiteral,switches,alt};
 }
 if(typeof module!=="undefined"&&module.exports)module.exports={makeStudy};
 if(typeof require!=="undefined"&&typeof module!=="undefined"&&require.main===module){
