@@ -26,7 +26,7 @@ function main(core,model,risk,th,quality,purify,approx,adaptive,overlap,sparse,o
    return out;
  }
  function adaptiveAudit(){
-   const rows=[],specs=[["adaptive",{tolerance:R(1,20),approxBudget:3}],["gated",{tolerance:R(1,20),approxBudget:3,gated:true}],["exact-fallback",{tolerance:Z,approxBudget:3}]];
+   const rows=[],specs=[["exact-tolerance",{tolerance:R(1,20),approxBudget:0}],["adaptive",{tolerance:R(1,20),approxBudget:3}],["gated",{tolerance:R(1,20),approxBudget:3,gated:true}],["exact-fallback",{tolerance:Z,approxBudget:3}]];
    for(const c of cases()){
      const {g,V,H}=c,arms={};
      // All proposals precede the independent reference optimization.
