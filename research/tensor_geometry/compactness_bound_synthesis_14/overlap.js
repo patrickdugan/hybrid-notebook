@@ -32,12 +32,12 @@ function main(core,prior){
      }
      if(s.report){push("SWAP_REPORT",[1,2,0,0,0,0],1n,[[-1,1n]]);continue;}
      if(s.pending){
-       stats.pending++;const {link,success,source,other}=s.pending,prob=parse(success),q=tick(source),xs=age(other);
+       stats.pending++;const {link,success,source,other}=s.pending,prob=parse(success),q=tick(source);
        ok(q,"pending output must survive");
        // The pending source occupies one slot regardless of the hidden bit.
        for(const held of S.overlap?keep(other):[other]){
          const used=1+held.length;
-         for(let a=0;a<=(S.overlap?1:0);a++)for(let b=0;b<=(S.overlap?2:0);b++){
+         for(let a=0;a<=(S.overlap&&S.sameLink!==false?1:0);a++)for(let b=0;b<=(S.overlap?2:0);b++){
            if(held.length+b>2||used+a+b>S.capacity)continue;
            const f=binom(...S.p[link],a),g=binom(...S.p[1-link],b),M=new Map(),d=prob[1]*f.d*g.d;
            for(const [pass,w] of [[true,prob[0]],[false,prob[1]-prob[0]]])if(w>0n)
@@ -138,6 +138,7 @@ function main(core,prior){
    const b={life:3,capacity:3,raw:[13,1,1,1],noise:[1,0,0,0],p:[[1,2],[3,4]],report:0,target:"18/25",delay:1,unequal:true,depth:2,overlap:false};
    return [
      {...b,name:"life3-blocked"},
+     {...b,name:"life3-other-only",overlap:true,sameLink:false},
      {...b,name:"life3-overlap",overlap:true},
      {...b,name:"life4-blocked",life:4},
      {...b,name:"life4-overlap",life:4,overlap:true},
