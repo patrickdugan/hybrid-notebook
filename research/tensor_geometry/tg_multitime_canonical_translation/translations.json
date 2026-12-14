@@ -1,0 +1,367 @@
+{
+  "total": 328,
+  "roundtrip": 328,
+  "arbitrary": 82,
+  "rows": [
+    {
+      "p": 7,
+      "q": 11,
+      "kind": "affine",
+      "mode": "history",
+      "point_width": 6,
+      "checks": 22,
+      "one": {
+        "peak": 85,
+        "ticks": 412284,
+        "volume": 32671176,
+        "counts": {
+          "X": 13848,
+          "CX": 145116,
+          "CCX": 253320,
+          "Z": 0
+        },
+        "field_calls": {
+          "mul": 108,
+          "add": 212,
+          "sub": 220,
+          "scale": 56,
+          "square": 16
+        },
+        "allocations": 9109,
+        "releases": 9102,
+        "live": 7
+      }
+    },
+    {
+      "p": 7,
+      "q": 11,
+      "kind": "affine",
+      "mode": "bridge",
+      "point_width": 6,
+      "checks": 22,
+      "one": {
+        "peak": 85,
+        "ticks": 406404,
+        "volume": 32233368,
+        "counts": {
+          "X": 13688,
+          "CX": 143524,
+          "CCX": 249192,
+          "Z": 0
+        },
+        "field_calls": {
+          "mul": 104,
+          "add": 212,
+          "sub": 220,
+          "scale": 56,
+          "square": 16
+        },
+        "allocations": 9025,
+        "releases": 9018,
+        "live": 7
+      }
+    },
+    {
+      "p": 7,
+      "q": 11,
+      "kind": "compressed",
+      "mode": "history",
+      "point_width": 4,
+      "checks": 22,
+      "one": {
+        "peak": 85,
+        "ticks": 493192,
+        "volume": 36444750,
+        "counts": {
+          "X": 16104,
+          "CX": 168464,
+          "CCX": 308624,
+          "Z": 0
+        },
+        "field_calls": {
+          "square": 48,
+          "mul": 124,
+          "scale": 64,
+          "add": 220,
+          "offset": 8,
+          "neg": 8,
+          "sub": 220
+        },
+        "allocations": 10489,
+        "releases": 10484,
+        "live": 5
+      }
+    },
+    {
+      "p": 7,
+      "q": 11,
+      "kind": "compressed",
+      "mode": "bridge",
+      "point_width": 4,
+      "checks": 22,
+      "one": {
+        "peak": 82,
+        "ticks": 469624,
+        "volume": 34710450,
+        "counts": {
+          "X": 15464,
+          "CX": 162048,
+          "CCX": 292112,
+          "Z": 0
+        },
+        "field_calls": {
+          "square": 40,
+          "mul": 116,
+          "scale": 64,
+          "add": 220,
+          "offset": 8,
+          "neg": 8,
+          "sub": 220
+        },
+        "allocations": 10129,
+        "releases": 10124,
+        "live": 5
+      }
+    },
+    {
+      "p": 7,
+      "q": 13,
+      "kind": "affine",
+      "mode": "history",
+      "point_width": 6,
+      "checks": 26,
+      "one": {
+        "peak": 85,
+        "ticks": 382184,
+        "volume": 30250184,
+        "counts": {
+          "X": 12696,
+          "CX": 132872,
+          "CCX": 236616,
+          "Z": 0
+        },
+        "field_calls": {
+          "mul": 108,
+          "add": 188,
+          "sub": 196,
+          "scale": 56,
+          "square": 16
+        },
+        "allocations": 8389,
+        "releases": 8382,
+        "live": 7
+      }
+    },
+    {
+      "p": 7,
+      "q": 13,
+      "kind": "affine",
+      "mode": "bridge",
+      "point_width": 6,
+      "checks": 26,
+      "one": {
+        "peak": 85,
+        "ticks": 376304,
+        "volume": 29812376,
+        "counts": {
+          "X": 12536,
+          "CX": 131280,
+          "CCX": 232488,
+          "Z": 0
+        },
+        "field_calls": {
+          "mul": 104,
+          "add": 188,
+          "sub": 196,
+          "scale": 56,
+          "square": 16
+        },
+        "allocations": 8305,
+        "releases": 8298,
+        "live": 7
+      }
+    },
+    {
+      "p": 7,
+      "q": 13,
+      "kind": "compressed",
+      "mode": "history",
+      "point_width": 4,
+      "checks": 26,
+      "one": {
+        "peak": 85,
+        "ticks": 463068,
+        "volume": 34143054,
+        "counts": {
+          "X": 14952,
+          "CX": 156196,
+          "CCX": 291920,
+          "Z": 0
+        },
+        "field_calls": {
+          "square": 48,
+          "mul": 124,
+          "scale": 64,
+          "add": 196,
+          "offset": 8,
+          "neg": 8,
+          "sub": 196
+        },
+        "allocations": 9769,
+        "releases": 9764,
+        "live": 5
+      }
+    },
+    {
+      "p": 7,
+      "q": 13,
+      "kind": "compressed",
+      "mode": "bridge",
+      "point_width": 4,
+      "checks": 26,
+      "one": {
+        "peak": 82,
+        "ticks": 439500,
+        "volume": 32408754,
+        "counts": {
+          "X": 14312,
+          "CX": 149780,
+          "CCX": 275408,
+          "Z": 0
+        },
+        "field_calls": {
+          "square": 40,
+          "mul": 116,
+          "scale": 64,
+          "add": 196,
+          "offset": 8,
+          "neg": 8,
+          "sub": 196
+        },
+        "allocations": 9409,
+        "releases": 9404,
+        "live": 5
+      }
+    },
+    {
+      "p": 11,
+      "q": 17,
+      "kind": "affine",
+      "mode": "history",
+      "point_width": 8,
+      "checks": 34,
+      "one": {
+        "peak": 112,
+        "ticks": 622438,
+        "volume": 64570298,
+        "counts": {
+          "X": 23576,
+          "CX": 208278,
+          "CCX": 390584,
+          "Z": 0
+        },
+        "field_calls": {
+          "mul": 108,
+          "add": 212,
+          "sub": 220,
+          "scale": 88,
+          "square": 24
+        },
+        "allocations": 11681,
+        "releases": 11672,
+        "live": 9
+      }
+    },
+    {
+      "p": 11,
+      "q": 17,
+      "kind": "affine",
+      "mode": "bridge",
+      "point_width": 8,
+      "checks": 34,
+      "one": {
+        "peak": 112,
+        "ticks": 632462,
+        "volume": 65393146,
+        "counts": {
+          "X": 23896,
+          "CX": 210942,
+          "CCX": 397624,
+          "Z": 0
+        },
+        "field_calls": {
+          "mul": 104,
+          "add": 212,
+          "sub": 220,
+          "scale": 88,
+          "square": 32
+        },
+        "allocations": 11805,
+        "releases": 11796,
+        "live": 9
+      }
+    },
+    {
+      "p": 11,
+      "q": 17,
+      "kind": "compressed",
+      "mode": "history",
+      "point_width": 5,
+      "checks": 34,
+      "one": {
+        "peak": 111,
+        "ticks": 819449,
+        "volume": 78497105,
+        "counts": {
+          "X": 29984,
+          "CX": 262549,
+          "CCX": 526916,
+          "Z": 0
+        },
+        "field_calls": {
+          "square": 64,
+          "mul": 140,
+          "scale": 96,
+          "add": 220,
+          "offset": 8,
+          "neg": 8,
+          "sub": 220
+        },
+        "allocations": 14169,
+        "releases": 14163,
+        "live": 6
+      }
+    },
+    {
+      "p": 11,
+      "q": 17,
+      "kind": "compressed",
+      "mode": "bridge",
+      "point_width": 5,
+      "checks": 34,
+      "one": {
+        "peak": 111,
+        "ticks": 799497,
+        "volume": 76303473,
+        "counts": {
+          "X": 29344,
+          "CX": 257317,
+          "CCX": 512836,
+          "Z": 0
+        },
+        "field_calls": {
+          "square": 72,
+          "mul": 124,
+          "scale": 96,
+          "add": 220,
+          "offset": 8,
+          "neg": 8,
+          "sub": 220
+        },
+        "allocations": 13969,
+        "releases": 13963,
+        "live": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "study": "TGB-MT18",
+  "parent": "41852154c72514cd59c93e781bbfbeabcd56c9e3",
+  "verdict": "CLEAN_POLYNOMIAL_CANONICAL_TRANSLATION_NATIVE_PHASE_IMPROVEMENT",
+  "source_blob": "8a022d71e5c630576de10b95509f33cd5baa8d11",
+  "receipt_blobs": {
+    "field": "8deede9a646c9074705bd10eefb0ebf354a4172e",
+    "translations": "221584a18eb27e2698c95165b3e36598f3225c87",
+    "phase": "fe9dcb6807c611818e844c7cf9b536799e3d502c",
+    "guarded": "238f61e645c15b9e5b1d74db6c2457c502847de6",
+    "guarded_phase": "362de2f7f0ba5844c752ad61b9ddea8bb4c2d2ad",
+    "guarded_affine_phase": "a5e947693c879275815bde568f7e17008f31fa28",
+    "power": "2c565dd53b0e81e974979db251b437b3c7ea4791",
+    "large": "37e937757c8ac9349343769044459cdbf8075f07"
+  },
+  "order17": {
+    "p": 11,
+    "q": 17,
+    "public_points": [
+      [
+        0,
+        2
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "padded_pairs_per_phase": 1024,
+    "valid_pairs": 289,
+    "pinned_tgb04": {
+      "peak": 128,
+      "CCX": 2242840
+    },
+    "rcb_compressed": {
+      "point_bits": 5,
+      "peak": 120,
+      "CCX": 9231048,
+      "ticks": 14391009,
+      "volume": 1502983941
+    },
+    "guarded_compressed": {
+      "point_bits": 5,
+      "peak": 95,
+      "CCX": 4280832,
+      "ticks": 6270693,
+      "volume": 482230253
+    },
+    "guarded_affine": {
+      "point_bits": 8,
+      "peak": 77,
+      "CCX": 1861448,
+      "ticks": 2729571,
+      "volume": 198038718
+    },
+    "peak_reduction_pct": 39.84375,
+    "CCX_reduction_pct": 17.00486882702288
+  },
+  "checks": {
+    "field": 1926,
+    "structural_count": 162,
+    "bridge_count": 20,
+    "rcb_forward": 328,
+    "rcb_inverse": 328,
+    "rcb_arbitrary_xor": 82,
+    "guarded_forward": 2152,
+    "guarded_inverse": 2152,
+    "guarded_arbitrary_xor": 1076,
+    "positive_root": 38,
+    "complete_phase_replays": 3
+  },
+  "resource_only_256": {
+    "scope": "one controlled translation with 512 scalar bits live, not complete oracle",
+    "affine": {
+      "peak": 6151,
+      "CCX": 446526326964,
+      "ticks": 605510522470,
+      "volume": 3638727569435204
+    },
+    "compressed": {
+      "peak": 7177,
+      "CCX": 1760124254512,
+      "ticks": 2386807740189,
+      "volume": "15554385660256676"
+    }
+  },
+  "execution": "eight modes separately executed on final source in V8",
+  "qpu_seconds": 0,
+  "limitations": [
+    "large resource-only negative result; initial large direct recursion timed out, structural memoization and exact volume accounting repaired",
+    "toy gate replay only; no large native gate execution",
+    "no new Fourier synthesis, no hardware cost or Lean proof"
+  ]
+}

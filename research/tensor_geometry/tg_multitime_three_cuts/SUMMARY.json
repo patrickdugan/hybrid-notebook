@@ -1,0 +1,69 @@
+{
+  "status": "PASS_EXACT_SCAN_NO_NUMERICAL_ADVANTAGE",
+  "parent": "ab1fb111bfb1a4c174fd0a9f94746ce3650a25f1",
+  "profiles": 17681,
+  "old_certified": 17381,
+  "new_certified": 17618,
+  "strict_improvements": 300,
+  "newly_certified": 237,
+  "strict_layer_improvements": 183,
+  "divisibility_cases": 12662,
+  "residual": 63,
+  "example": {
+    "dimensions": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    "caps": [
+      1,
+      4,
+      4
+    ],
+    "D": 144,
+    "coordinate": 10,
+    "previous_upper": 12,
+    "new_upper": 10
+  },
+  "worst_residual": {
+    "dimensions": [
+      3,
+      2,
+      2,
+      1,
+      2,
+      3
+    ],
+    "caps": [
+      4,
+      2,
+      4
+    ],
+    "D": 72,
+    "coordinate": 12,
+    "previous_upper": 16,
+    "new_upper": 14
+  },
+  "numerical": {
+    "seed": 20261214,
+    "numpy": "2.3.5",
+    "starts_per_profile_per_field": 10,
+    "rounds": 30,
+    "real_starts": 630,
+    "complex_starts": 630,
+    "real_matched": 63,
+    "complex_matched": 63,
+    "strict_candidates": 0,
+    "max_excess_each": 3.979039320256561e-13
+  },
+  "archive_sha256": "e112b2167ee0b1001a62aaceb6849cb859364395a27dbc21dc65876b4c0381d0",
+  "archive_git_blob": "05fdb9638ea07e9adeb0b6c76ca35b0822910eb7",
+  "source_sha256": "6a4d7c862eb7c616837e2ec29dead51ebdd57bf595d0528e52162bc56a69b7aa",
+  "exact_receipt_sha256": "b019c744ebb79c500e7c4e0e09ace98b58806433add49c62074ba67359f8e937",
+  "numerical_receipt_sha256": "5e763e6daddef0bc27aac7c6c1cb24c41abb7981525774d1715d0393b5dd9496",
+  "clean_archive_exact_replay": "byte-identical",
+  "gpu_qpu_usage": 0
+}

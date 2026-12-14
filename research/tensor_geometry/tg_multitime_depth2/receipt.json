@@ -1,0 +1,307 @@
+{
+  "status": "PASS",
+  "forward_relation_cases": 416,
+  "explicit_support_cases": 416,
+  "time_reversal_cases": 416,
+  "global_support_brute_cases": 108,
+  "integer_mps_cases": 160,
+  "zero_tensor_draws": 12,
+  "grid_profiles": 2187,
+  "strict_combined_gap_profiles": 27,
+  "worst_grid_ratio": "3/4",
+  "maximum_weight_antichain": 2,
+  "gap": {
+    "dims": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "caps": [
+      "4",
+      "4",
+      "2",
+      "2",
+      "2",
+      "4",
+      "4"
+    ],
+    "D": "81",
+    "M": "12",
+    "acceptance": "4/27",
+    "forward": "18",
+    "reverse": "18",
+    "multicut": "16",
+    "peak_weights": 2,
+    "generated": 16,
+    "witness": [
+      [
+        {
+          "type": "single",
+          "segments": [
+            0
+          ],
+          "rows": null,
+          "cap": 3
+        },
+        {
+          "type": "switch",
+          "segments": [
+            1
+          ],
+          "rows": [
+            2,
+            2,
+            0
+          ],
+          "cap": 4
+        },
+        {
+          "type": "single",
+          "segments": [
+            2
+          ],
+          "rows": null,
+          "cap": 2
+        },
+        {
+          "type": "switch",
+          "segments": [
+            3
+          ],
+          "rows": [
+            1,
+            1,
+            0
+          ],
+          "cap": 2
+        },
+        {
+          "type": "single",
+          "segments": [
+            4
+          ],
+          "rows": null,
+          "cap": 2
+        },
+        {
+          "type": "switch",
+          "segments": [
+            5
+          ],
+          "rows": [
+            3,
+            1,
+            0
+          ],
+          "cap": 4
+        },
+        {
+          "type": "single",
+          "segments": [
+            6
+          ],
+          "rows": null,
+          "cap": 3
+        }
+      ]
+    ]
+  },
+  "frontier_gap": {
+    "profiles": 648,
+    "frontier": [
+      {
+        "f": "1/81",
+        "cost": "0",
+        "widths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "f": "4/27",
+        "cost": "9",
+        "widths": [
+          1,
+          2,
+          1,
+          1,
+          0,
+          2,
+          2
+        ]
+      }
+    ],
+    "target": "4/27",
+    "cost": "9"
+  },
+  "triangle": {
+    "dims": [
+      3,
+      3,
+      3
+    ],
+    "caps": [
+      "3",
+      "4",
+      "3",
+      "4",
+      "3"
+    ],
+    "D": "27",
+    "M": "10",
+    "acceptance": "10/27",
+    "forward": "10",
+    "reverse": "10",
+    "multicut": "12",
+    "peak_weights": 2,
+    "generated": 10,
+    "witness": [
+      [
+        {
+          "type": "single",
+          "segments": [
+            0
+          ],
+          "rows": null,
+          "cap": 3
+        },
+        {
+          "type": "switch",
+          "segments": [
+            1
+          ],
+          "rows": [
+            2,
+            1,
+            1
+          ],
+          "cap": 4
+        },
+        {
+          "type": "single",
+          "segments": [
+            2
+          ],
+          "rows": null,
+          "cap": 3
+        },
+        {
+          "type": "switch",
+          "segments": [
+            3
+          ],
+          "rows": [
+            3,
+            1,
+            0
+          ],
+          "cap": 4
+        },
+        {
+          "type": "single",
+          "segments": [
+            4
+          ],
+          "rows": null,
+          "cap": 3
+        }
+      ]
+    ]
+  },
+  "laminar": {
+    "dims": [
+      3,
+      3,
+      3
+    ],
+    "caps": [
+      "3",
+      "4",
+      "3",
+      "4",
+      "3"
+    ],
+    "D": "27",
+    "M": "10",
+    "acceptance": "10/27",
+    "forward": "10",
+    "reverse": "10",
+    "multicut": "12",
+    "peak_weights": 1,
+    "generated": 5,
+    "witness": [
+      [
+        {
+          "type": "single",
+          "segments": [
+            0
+          ],
+          "rows": null,
+          "cap": 3
+        },
+        {
+          "type": "nested",
+          "segments": [
+            1
+          ],
+          "rows": [
+            3,
+            1,
+            0
+          ],
+          "cap": 4
+        },
+        {
+          "type": "single",
+          "segments": [
+            2
+          ],
+          "rows": null,
+          "cap": 3
+        },
+        {
+          "type": "nested",
+          "segments": [
+            3
+          ],
+          "rows": [
+            3,
+            1,
+            0
+          ],
+          "cap": 4
+        },
+        {
+          "type": "single",
+          "segments": [
+            4
+          ],
+          "rows": null,
+          "cap": 3
+        }
+      ]
+    ]
+  },
+  "example_antichain": {
+    "peak": 2,
+    "initial_weights": [
+      [
+        "4",
+        "4",
+        "0"
+      ],
+      [
+        "4",
+        "3",
+        "3"
+      ]
+    ]
+  },
+  "qpu_seconds": 0
+}
