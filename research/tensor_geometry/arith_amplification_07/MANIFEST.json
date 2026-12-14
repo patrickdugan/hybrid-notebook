@@ -1,0 +1,25 @@
+{
+  "schema": "arith-amplification-07/git-blob-manifest-v1",
+  "content_commit": "346f366a1de692a84161c9817db4882a58b37c47",
+  "files": {
+    "README.md": "80d33c668069e31484cd83bb864a881dbec45594",
+    "check.mjs": "f3787efcd832245c72a4c34677ffb143828eae86",
+    "receipt.json": "dfed60c9dbb323d8af4d5c4c0894b433c64a6d01"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "gate": {
+    "general_residue_defect_bound": "proved conditional on published pressure and extraction results",
+    "injective_residue_rigidity": "extends to arbitrary centered tensors",
+    "artificial_surplus": "proved under actual all-large-primes tag condition and freely chosen auxiliary scales",
+    "source_band_cost_bound": "O(m^(xi-1) log(m) C/n)+O(m^-2)",
+    "strong_affine_squeeze": "limsup e<=0 for lambda=m^-3/5",
+    "mild_squeeze_and_universal_quadratic_barrier": "OPEN",
+    "Lean": "not run"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs and compare receipt.json."
+}
