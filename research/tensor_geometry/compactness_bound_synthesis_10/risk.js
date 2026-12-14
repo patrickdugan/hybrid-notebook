@@ -20,7 +20,7 @@ function main(core,model){
        if(cmp(U[u],avalue(g,a,U))!==0)return false;
        if(cmp(W[u],add(O,sum(a.out.map(([v,w])=>mul(R(w,a.d),W[v])))))<0)return false;
      }
-     return cmp(L[g.start],U[g.start])===0;
+     return eqvec(L,U);
    }catch{return false;}
  }
  function boundRow(cache,i,row){
@@ -54,7 +54,7 @@ function main(core,model){
        }
        if(next[u]!==pi[u])changed.push(u);
      }
-     const row={value:fmt(v.U[g.start]),changed_actions:changed.length,bits:bs};trace.push(row);
+     const row={value:fmt(v.U[g.start]),policy:pi.slice(),changed_actions:changed.length,bits:bs};trace.push(row);
      if(!changed.length){
        const cert={policy:pi,lower:v.U.map(fmt),upper:v.U.map(fmt),steps:v.W.map(fmt)};
        ok(verifySSP(g,cert),"independent Bellman and drift certificate");
@@ -257,7 +257,10 @@ function main(core,model){
    ok(s.root==="2"&&one.constrained[0].cost==="5/2"&&one.constrained[0].mix.weight_second==="1/2","strict randomization value");
    const b=brute(g,V,2);ok(b.points.length===two.vertices.length&&b.points.every((x,i)=>fmt(x.p)===two.vertices[i].p&&fmt(x.c)===two.vertices[i].c),"brute policy tree parity");
    const fake=JSON.parse(JSON.stringify(one.policies[0]));fake.nodes[0].a=-1;let rejected=false;try{evalPolicy(g,V,1,fake);}catch{rejected=true;}ok(rejected,"forged policy rejected");
-   return {eventual:s.root,one,two,enumerated_policy_tree_prefixes:b.treeCount,forged_policy_rejected:rejected};
+   const h={n:3,start:0,V:[{},{},{}],actions:[[{label:"exit",c:1,d:1,out:[[2,1]]}],[{label:"exit",c:2,d:1,out:[[2,1]]}],[]]};
+   const hc=ssp(h).cert,forged={...hc,lower:["1","0","0"]};
+   ok(verifySSP(h,hc)&&!verifySSP(h,forged),"offroot continuation certificate");
+   return {eventual:s.root,one,two,enumerated_policy_tree_prefixes:b.treeCount,forged_policy_rejected:rejected,forged_offroot_continuation_rejected:true};
  }
  function audit({maxH=8}={}){
    const controls=fixture(),rows=[],targets=[R(1,2),R(3,4),R(9,10),R(19,20)],tariff=[1,2,3,2,1];
@@ -270,7 +273,7 @@ function main(core,model){
    }
    return {status:"CBS10_REFERENCE_PASS",tariff,resource_order:["slots","memory_qubit_slots","channel_attempts","swap","discarded_ready_pairs"],scope:"exact expected total cost with almost-sure optimal continuation after deadline; independent ideal herald channels",controls,rows};
  }
- return {ssp,verifySSP,hull,frontier,scalar,maxProb,policy,evalPolicy,certify,brute,fixture,audit};
+ return {ssp,verifySSP,hull,frontier,scalar,maxProb,policy,evalPolicy,certify,brute,fixture,audit,boundRow,seedCache,bitSize};
 }
 if(typeof module!=="undefined"&&require.main===module){
  const core=require("../compactness_bound_synthesis_08/rational.js"),model=require("./model.js").main(core);
