@@ -31,6 +31,7 @@ function run(core,model,risk,p,quality,old){
    // Small-horizon full-hull oracle, then threshold-only H=8,12.
    const H0=4,F=risk.frontier(g,V,H0),d=risk.certify(g,V,F,H0,targets),a=p.auditCase(g,s,H0,targets,d.constrained);
    ds.push({...compact(a),oldHullVertices:d.vertices.length,oldSupportChecks:d.checks,hullStats:F.stats});
+   if(S.name==="keep-two-quality")examples.push(...a.targets.filter(x=>x.certificate.status==="CERTIFIED"&&x.certificate.lambda!=="0").slice(0,1).map(x=>({name:S.name,H:H0,target:x.target,certificate:x.certificate})));
    for(const H of [8,12]){
      const a=p.auditCase(g,s,H,targets);
      // Independent maximum probability recursion, used only after search.
@@ -52,6 +53,20 @@ function run(core,model,risk,p,quality,old){
 }
 if(typeof module!=="undefined"&&require.main===module){
  const core=require("../compactness_bound_synthesis_08/rational.js"),model=require("../compactness_bound_synthesis_10/model.js").main(core),risk=require("../compactness_bound_synthesis_10/risk.js").main(core,model),p=require("./threshold.js").main(core,risk),quality=require("./quality.js").main(core),old=require("../compactness_bound_synthesis_10/receipt.json");
- console.log(JSON.stringify(run(core,model,risk,p,quality,old)));
+ const cmd=process.argv[2]||"audit";
+ if(cmd==="audit")console.log(JSON.stringify(run(core,model,risk,p,quality,old)));
+ else if(cmd==="query"){
+   const name=process.argv[3],H=Number(process.argv[4]),alpha=core.parse(process.argv[5]);
+   const S=quality.specs().find(x=>x.name===name);
+   if(!S)throw Error("unknown quality specification");
+   const orig=quality.build(S,old.tariff),w=model.winning(orig);
+   core.ok(model.verifyWinning(orig,w),"winning cert");
+   if(!w.W.includes(orig.start))console.log(JSON.stringify({status:"NO_ALMOST_SURE_POLICY",winning:w}));
+   else{
+     const g=model.restrict(orig,w),s=risk.ssp(g,{arms:false}),V=s.cert.lower.map(core.parse);
+     const cert=p.makeSearch(g,V,H).query(alpha);
+     console.log(JSON.stringify({spec:S,H,alpha:core.fmt(alpha),winning:w,continuation:s.cert,certificate:cert}));
+   }
+ }else throw Error("unknown command");
 }
 if(typeof module!=="undefined")module.exports={run};
