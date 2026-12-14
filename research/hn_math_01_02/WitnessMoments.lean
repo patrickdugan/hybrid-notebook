@@ -24,7 +24,7 @@ theorem moments_injective {n : ℕ} (x : Fin n → ℚ) (hx : Function.Injective
   have hd : (Matrix.vandermonde x).det ≠ 0 :=
     Matrix.det_vandermonde_ne_zero_iff.mpr hx
   have hu : IsUnit (Matrix.vandermonde x) :=
-    Matrix.isUnit_iff_isUnit_det.mpr (isUnit_iff_ne_zero.mpr hd)
+    (Matrix.isUnit_iff_isUnit_det (Matrix.vandermonde x)).mpr (isUnit_iff_ne_zero.mpr hd)
   have hi : Function.Injective (Matrix.vandermonde x).vecMul :=
     Matrix.vecMul_injective_iff_isUnit.mpr hu
   intro f g h
