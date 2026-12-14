@@ -9,7 +9,7 @@ noncomputable section
 
 variable {E Y ι H : Type*} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
   [FiniteDimensional ℂ E] [NormedAddCommGroup Y] [InnerProductSpace ℂ Y]
-  [FiniteDimensional ℂ Y] [Fintype ι] [Fintype H]
+  [Fintype ι] [Fintype H]
 
 theorem straight_channel_cost (b : OrthonormalBasis ι ℂ E)
     (U : E →ₗᵢ[ℂ] Y) (K : H → E →ₗ[ℂ] Y) (m : H → ℕ)
