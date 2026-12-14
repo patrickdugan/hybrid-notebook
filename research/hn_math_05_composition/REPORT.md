@@ -1,6 +1,6 @@
 # HN-MATH-05C: serial instrument certificate consistency
 
-Status: ANALYTIC_PROOF_AND_EXACT_REGRESSION_PASS / LEAN_CANDIDATE.
+Status: HN_MATH_05C_LEAN_VERIFIED / EXACT_REGRESSION_PASS.
 Parent: a6a6626b74a364ea71928d493a08952e0b221782 (verified abstract
 flat-source bound). The results concern generic finite-dimensional
 linear maps and necessary information-preservation conditions. No
@@ -112,5 +112,14 @@ physical performance evidence.
 Nine new Lean declaration targets; the verifier rechecks 24 prior
 generic declarations, Lean 4.28.0 and Mathlib
 fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42. Only propext,
-Classical.choice and Quot.sound are allowed. Strict kernel acceptance
-remains outstanding until the hosted gate passes.
+Classical.choice and Quot.sound are allowed. Strict kernel acceptance passed all nine new targets.
+
+## Verified checkpoint
+
+All nine declaration targets passed strict Lean and axiom verification
+at cd46518a82b7943fe1cf5c97910bde77e2f20477 in
+[workflow 49395856351](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49395856351).
+The exact serial regression and 24 dependency declarations passed.
+[lean_receipt.json](lean_receipt.json) records the verified blobs and
+declaration-level axiom reports. The weighted transfer remains analytic
+at this checkpoint.
