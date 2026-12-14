@@ -1,0 +1,47 @@
+name: CBS-05 parallel relay certificates
+on:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_05/**'
+      - '.github/workflows/cbs05.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_05/**'
+      - '.github/workflows/cbs05.yml'
+permissions:
+  contents: read
+jobs:
+  cpu-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_05
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node gym.js audit > /tmp/cbs05-receipt.json
+          diff -u receipt.json /tmp/cbs05-receipt.json
+          node gym.js dataset > /tmp/cbs05-dataset.json
+          node gym.js graph test-00 > /tmp/cbs05-graph.json
+          node -e 'const x=JSON.parse(require("fs").readFileSync("/tmp/cbs05-dataset.json","utf8"))[0];process.stdout.write(JSON.stringify({id:x.id,certificate:x.certificate}))' | node gym.js verify
+  lean-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile and audit axioms
+        shell: bash
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_05
+        run: |
+          set -o pipefail
+          lean --version
+          lean ExpectedBound.lean 2>&1 | tee /tmp/cbs05-lean.log
+          test "$(grep -c 'depends on axioms:\|does not depend on any axioms' /tmp/cbs05-lean.log)" -eq 4
+          ! grep -E 'sorryAx|declaration uses .sorry.' /tmp/cbs05-lean.log
