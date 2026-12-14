@@ -1,0 +1,35 @@
+name: Coherent width Lean certificate
+on:
+  push:
+    branches: ['research/coherent-width-fiber-separators']
+    paths:
+      - 'paper/coherent_width/CarryPrimitiveCertificate.lean'
+      - '.github/workflows/coherent-width-lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernel-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 2 https://github.com/leanprover/lean4/releases/download/v4.35.0/lean-4.35.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          "$RUNNER_TEMP/lean-4.35.0-linux/bin/lean" --version
+          echo "$RUNNER_TEMP/lean-4.35.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Kernel-check the integer pumping certificate
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean paper/coherent_width/CarryPrimitiveCertificate.lean | tee "$RUNNER_TEMP/lean-axioms.txt"
+          if grep -Eq 'sorryAx|Lean.ofReduceBool|Lean.trustCompiler' "$RUNNER_TEMP/lean-axioms.txt"; then
+            echo 'Unexpected axiom in certificate'
+            exit 1
+          fi
