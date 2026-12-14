@@ -19,7 +19,7 @@ function main(core,model,risk,th,bell,sparse,asyncModel,timers,order,stat,old){
    }
    return {states:a.n,actions,bidirectional:true};
  }
- function solve(raw,{frozen=null,reference=false,thresholds=false,exactCompare=false}={}){
+ function solve(raw,{frozen=null,reference=false,thresholds=false,exactCompare=false,directThresholds=false}={}){
    const w=model.winning(raw);ok(model.verifyWinning(raw,w),"winning certificate");
    if(!w.W.includes(raw.start))return {status:"NO_ALMOST_SURE_POLICY",winning:w};
    const g=model.restrict(raw,w),Q=stat.compile(g),s=stat.solve(g,Q),V=s.cert.lower.map(parse);
@@ -50,9 +50,11 @@ function main(core,model,risk,th,bell,sparse,asyncModel,timers,order,stat,old){
      const targets=[];
      if(thresholds&&H!==12)for(const alpha of [R(1,2),R(3,4)]){
        const x=stat.query(g,Q,s,H,alpha),a=x.cert;
-       const b=th.makeSearch(g,V,H).query(alpha);
-       ok(a.status===b.status&&(a.status==="CERTIFIED"?a.cost===b.cost:a.max_probability===b.max_probability),"direct threshold parity");
-       targets.push({target:fmt(alpha),status:a.status,cost:a.cost??null,p:a.p??null,max_probability:a.max_probability??null,lambda:a.lambda??null,beta:a.beta??null,work:x.work});
+       if(directThresholds){
+         const b=th.makeSearch(g,V,H).query(alpha);
+         ok(a.status===b.status&&(a.status==="CERTIFIED"?a.cost===b.cost:a.max_probability===b.max_probability),"direct threshold parity");
+       }
+       targets.push({target:fmt(alpha),status:a.status,cost:a.cost??null,p:a.p??null,max_probability:a.max_probability??null,lambda:a.lambda??null,beta:a.beta??null,comparison:directThresholds?"DIRECT_PARITY":"CONCRETE_CERTIFICATE",work:x.work});
      }
      deadlines.push({H,...wire(x.point),quotientVisits:x.checks,targets});
    }
@@ -62,7 +64,7 @@ function main(core,model,risk,th,bell,sparse,asyncModel,timers,order,stat,old){
    const rows=[];
    for(const S of asyncModel.specs().filter(x=>selected.includes(x.name))){
      const g=asyncModel.build(S),frozen=old.asynchronous.rows.find(x=>x.name===S.name);
-     rows.push({name:S.name,spec:S,stats:g.stats,...solve(g,{frozen,exactCompare:true,thresholds:S.name==="cap4-strict-full"})});
+     rows.push({name:S.name,spec:S,stats:g.stats,...solve(g,{frozen,exactCompare:true,thresholds:S.name==="cap4-strict-full",directThresholds:S.name==="cap4-strict-full"})});
    }
    return rows;
  }
