@@ -1,0 +1,1578 @@
+{
+  "schema": "tgb35-v1",
+  "tests": {
+    "recognitions": 45,
+    "rankFormulaChecks": 31784,
+    "repairJ0Checks": 61,
+    "repairHighExponentChecks": 323,
+    "dpCases": 26,
+    "dpTransitions": 227444,
+    "classOraclePartitions": 31758,
+    "classOracleChecks": 17,
+    "fullWirePartitions": 133159,
+    "fullWireOracleCases": 9,
+    "commonLineCertificates": 26,
+    "commonLineProfileChecks": 124473,
+    "commonLineExhaustiveCases": 5,
+    "gaugeChecks": 22,
+    "rootReplays": 35,
+    "fullRootOracles": 14,
+    "largeRuns": 8,
+    "rejectionControls": 3,
+    "thresholdChecks": 511,
+    "largeRespectingReplays": 5
+  },
+  "small": [
+    {
+      "kind": "common-line",
+      "n": 4,
+      "h": 2,
+      "k": 3,
+      "defect": 1,
+      "global": "9",
+      "respecting": "9",
+      "nonzero": "20",
+      "classOracle": 2,
+      "fullOracle": {
+        "best": "9",
+        "j0": "9",
+        "nonzero": "20",
+        "visits": 15,
+        "nonzeroMinimizers": 0,
+        "repairSample": 15
+      },
+      "chosen": {
+        "F": "9",
+        "E": "8",
+        "A": "1",
+        "j": 0,
+        "q": 0,
+        "q0": 0,
+        "e": 0,
+        "b": 1,
+        "partition": [
+          "f"
+        ]
+      },
+      "run": {
+        "physicalCost": 75,
+        "rootStates": [
+          [
+            1,
+            64
+          ],
+          [
+            5,
+            64
+          ]
+        ],
+        "localCandidates": 8,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 1,
+        "peakSyndrome": 1,
+        "conditions": 1,
+        "slotPairs": 2
+      }
+    },
+    {
+      "kind": "common-line",
+      "n": 6,
+      "h": 3,
+      "k": 4,
+      "defect": 2,
+      "global": "17",
+      "respecting": "17",
+      "nonzero": "24",
+      "classOracle": 5,
+      "fullOracle": {
+        "best": "17",
+        "j0": "17",
+        "nonzero": "24",
+        "visits": 203,
+        "nonzeroMinimizers": 0,
+        "repairSample": 20
+      },
+      "chosen": {
+        "F": "17",
+        "E": "16",
+        "A": "1",
+        "j": 0,
+        "q": 0,
+        "q0": 0,
+        "e": 0,
+        "b": 1,
+        "partition": [
+          "3f"
+        ]
+      },
+      "run": {
+        "physicalCost": 145,
+        "rootStates": [
+          [
+            1,
+            132
+          ],
+          [
+            3,
+            408
+          ],
+          [
+            5,
+            132
+          ],
+          [
+            7,
+            408
+          ]
+        ],
+        "localCandidates": 16,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 1,
+        "peakSyndrome": 1,
+        "conditions": 1,
+        "slotPairs": 4
+      }
+    },
+    {
+      "kind": "common-line",
+      "n": 8,
+      "h": 3,
+      "k": 4,
+      "defect": 2,
+      "global": "17",
+      "respecting": "17",
+      "nonzero": "24",
+      "classOracle": 5,
+      "fullOracle": {
+        "best": "17",
+        "j0": "17",
+        "nonzero": "24",
+        "visits": 4140,
+        "nonzeroMinimizers": 0,
+        "repairSample": 24
+      },
+      "chosen": {
+        "F": "17",
+        "E": "16",
+        "A": "1",
+        "j": 0,
+        "q": 0,
+        "q0": 0,
+        "e": 0,
+        "b": 1,
+        "partition": [
+          "ff"
+        ]
+      },
+      "run": {
+        "physicalCost": 183,
+        "rootStates": [
+          [
+            1,
+            168
+          ],
+          [
+            5,
+            280
+          ],
+          [
+            7,
+            668
+          ]
+        ],
+        "localCandidates": 16,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 1,
+        "peakSyndrome": 1,
+        "conditions": 1,
+        "slotPairs": 3
+      }
+    },
+    {
+      "kind": "common-line",
+      "n": 8,
+      "h": 4,
+      "k": 5,
+      "defect": 3,
+      "global": "24",
+      "respecting": "24",
+      "nonzero": "32",
+      "classOracle": 15,
+      "fullOracle": {
+        "best": "24",
+        "j0": "24",
+        "nonzero": "32",
+        "visits": 4140,
+        "nonzeroMinimizers": 0,
+        "repairSample": 24
+      },
+      "chosen": {
+        "F": "24",
+        "E": "16",
+        "A": "8",
+        "j": 0,
+        "q": 1,
+        "q0": 1,
+        "e": 1,
+        "b": 2,
+        "partition": [
+          "1b",
+          "e4"
+        ]
+      },
+      "run": {
+        "physicalCost": 239,
+        "rootStates": [
+          [
+            1,
+            224
+          ],
+          [
+            5,
+            224
+          ]
+        ],
+        "localCandidates": 16,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 6,
+        "peakSyndrome": 2,
+        "conditions": 1,
+        "slotPairs": 12
+      }
+    },
+    {
+      "kind": "common-line",
+      "n": 10,
+      "h": 5,
+      "k": 6,
+      "defect": 4,
+      "global": "32",
+      "respecting": "32",
+      "nonzero": "36",
+      "classOracle": 52,
+      "fullOracle": {
+        "best": "32",
+        "j0": "32",
+        "nonzero": "36",
+        "visits": 115975,
+        "nonzeroMinimizers": 0,
+        "repairSample": 136
+      },
+      "chosen": {
+        "F": "32",
+        "E": "24",
+        "A": "8",
+        "j": 0,
+        "q": 1,
+        "q0": 1,
+        "e": 1,
+        "b": 2,
+        "partition": [
+          "7b",
+          "384"
+        ]
+      },
+      "run": {
+        "physicalCost": 357,
+        "rootStates": [
+          [
+            1,
+            340
+          ],
+          [
+            3,
+            1040
+          ],
+          [
+            5,
+            340
+          ],
+          [
+            7,
+            1040
+          ]
+        ],
+        "localCandidates": 24,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 6,
+        "peakSyndrome": 2,
+        "conditions": 1,
+        "slotPairs": 20
+      }
+    }
+  ],
+  "general": [
+    {
+      "kind": "independent",
+      "n": 6,
+      "h": 3,
+      "k": 6,
+      "defect": 0,
+      "cost": "15",
+      "q": 0,
+      "blocks": 3,
+      "states": 7,
+      "transitions": 13,
+      "classOracle": 5,
+      "fullOracle": {
+        "best": "15",
+        "j0": "15",
+        "nonzero": "32",
+        "visits": 203,
+        "nonzeroMinimizers": 0,
+        "repairSample": 20
+      },
+      "run": {
+        "physicalCost": 145,
+        "rootStates": [
+          [
+            1,
+            132
+          ],
+          [
+            3,
+            224
+          ],
+          [
+            5,
+            132
+          ],
+          [
+            7,
+            224
+          ]
+        ],
+        "localCandidates": 12,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 3,
+        "peakSyndrome": 1,
+        "conditions": 1,
+        "slotPairs": 18
+      }
+    },
+    {
+      "kind": "syndrome",
+      "n": 6,
+      "h": 3,
+      "k": 5,
+      "defect": 1,
+      "cost": "24",
+      "q": 1,
+      "blocks": 3,
+      "states": 15,
+      "transitions": 23,
+      "classOracle": 5,
+      "fullOracle": {
+        "best": "24",
+        "j0": "24",
+        "nonzero": "36",
+        "visits": 203,
+        "nonzeroMinimizers": 0,
+        "repairSample": 20
+      },
+      "run": {
+        "physicalCost": 145,
+        "rootStates": [
+          [
+            1,
+            132
+          ],
+          [
+            5,
+            132
+          ]
+        ],
+        "localCandidates": 12,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 10,
+        "peakSyndrome": 2,
+        "conditions": 1,
+        "slotPairs": 18
+      }
+    },
+    {
+      "kind": "syndrome",
+      "n": 8,
+      "h": 4,
+      "k": 6,
+      "defect": 2,
+      "cost": "18",
+      "q": 0,
+      "blocks": 2,
+      "states": 66,
+      "transitions": 121,
+      "classOracle": 15,
+      "fullOracle": {
+        "best": "18",
+        "j0": "18",
+        "nonzero": "32",
+        "visits": 4140,
+        "nonzeroMinimizers": 0,
+        "repairSample": 24
+      },
+      "run": {
+        "physicalCost": 239,
+        "rootStates": [
+          [
+            1,
+            224
+          ],
+          [
+            5,
+            224
+          ]
+        ],
+        "localCandidates": 16,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 2,
+        "peakSyndrome": 1,
+        "conditions": 1,
+        "slotPairs": 6
+      }
+    },
+    {
+      "kind": "syndrome",
+      "n": 8,
+      "h": 4,
+      "k": 6,
+      "defect": 2,
+      "cost": "18",
+      "q": 0,
+      "blocks": 2,
+      "states": 66,
+      "transitions": 121,
+      "classOracle": 15,
+      "fullOracle": {
+        "best": "18",
+        "j0": "18",
+        "nonzero": "32",
+        "visits": 4140,
+        "nonzeroMinimizers": 0,
+        "repairSample": 24
+      },
+      "run": {
+        "physicalCost": 239,
+        "rootStates": [
+          [
+            1,
+            224
+          ],
+          [
+            5,
+            224
+          ]
+        ],
+        "localCandidates": 16,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 2,
+        "peakSyndrome": 1,
+        "conditions": 1,
+        "slotPairs": 6
+      }
+    },
+    {
+      "kind": "syndrome",
+      "n": 10,
+      "h": 5,
+      "k": 8,
+      "defect": 2,
+      "cost": "52",
+      "q": 1,
+      "blocks": 3,
+      "states": 117,
+      "transitions": 341,
+      "classOracle": 52,
+      "fullOracle": null,
+      "run": {
+        "physicalCost": 357,
+        "rootStates": [
+          [
+            1,
+            340
+          ],
+          [
+            3,
+            760
+          ],
+          [
+            5,
+            340
+          ],
+          [
+            7,
+            760
+          ]
+        ],
+        "localCandidates": 40,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 10,
+        "peakSyndrome": 2,
+        "conditions": 1,
+        "slotPairs": 26
+      }
+    },
+    {
+      "kind": "syndrome",
+      "n": 12,
+      "h": 6,
+      "k": 9,
+      "defect": 3,
+      "cost": "27",
+      "q": 0,
+      "blocks": 3,
+      "states": 432,
+      "transitions": 1603,
+      "classOracle": 203,
+      "fullOracle": null,
+      "run": {
+        "physicalCost": 499,
+        "rootStates": [
+          [
+            1,
+            480
+          ],
+          [
+            5,
+            480
+          ]
+        ],
+        "localCandidates": 24,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 3,
+        "peakSyndrome": 1,
+        "conditions": 1,
+        "slotPairs": 8
+      }
+    },
+    {
+      "kind": "syndrome",
+      "n": 14,
+      "h": 7,
+      "k": 12,
+      "defect": 2,
+      "cost": "84",
+      "q": 2,
+      "blocks": 4,
+      "states": 423,
+      "transitions": 3185,
+      "classOracle": 877,
+      "fullOracle": null,
+      "run": {
+        "physicalCost": 665,
+        "rootStates": [
+          [
+            1,
+            644
+          ],
+          [
+            3,
+            1208
+          ],
+          [
+            5,
+            644
+          ],
+          [
+            7,
+            1208
+          ]
+        ],
+        "localCandidates": 52,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 18,
+        "peakSyndrome": 4,
+        "conditions": 1,
+        "slotPairs": 58
+      }
+    },
+    {
+      "kind": "syndrome",
+      "n": 16,
+      "h": 8,
+      "k": 13,
+      "defect": 3,
+      "cost": "68",
+      "q": 1,
+      "blocks": 5,
+      "states": 1518,
+      "transitions": 13424,
+      "classOracle": 4140,
+      "fullOracle": null,
+      "run": {
+        "physicalCost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "localCandidates": 52,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 13,
+        "peakSyndrome": 2,
+        "conditions": 1,
+        "slotPairs": 38
+      }
+    },
+    {
+      "kind": "syndrome",
+      "n": 18,
+      "h": 9,
+      "k": 14,
+      "defect": 4,
+      "cost": "72",
+      "q": 1,
+      "blocks": 5,
+      "states": 4518,
+      "transitions": 58341,
+      "classOracle": 21147,
+      "fullOracle": null,
+      "run": {
+        "physicalCost": 1069,
+        "rootStates": [
+          [
+            1,
+            1044
+          ],
+          [
+            3,
+            1752
+          ],
+          [
+            5,
+            1044
+          ],
+          [
+            7,
+            1752
+          ]
+        ],
+        "localCandidates": 56,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 14,
+        "peakSyndrome": 2,
+        "conditions": 1,
+        "slotPairs": 46
+      }
+    }
+  ],
+  "stars": [
+    {
+      "n": 12,
+      "h": 6,
+      "k": 7,
+      "defect": 5,
+      "global": "40",
+      "respecting": "40",
+      "nonzero": "44",
+      "wholeBlocks": 2,
+      "chosen": {
+        "F": "40",
+        "E": "32",
+        "A": "8",
+        "j": 0,
+        "q": 1,
+        "q0": 1,
+        "e": 1,
+        "b": 2,
+        "partition": [
+          "1d6",
+          "e29"
+        ]
+      },
+      "respectingProfile": {
+        "F": "40",
+        "E": "32",
+        "A": "8",
+        "j": 0,
+        "q": 1,
+        "q0": 1,
+        "e": 1,
+        "b": 2,
+        "partition": [
+          "1d6",
+          "e29"
+        ]
+      },
+      "oldHeuristic": {
+        "F": "129",
+        "method": "whole"
+      },
+      "run": {
+        "physicalCost": 499,
+        "rootStates": [
+          [
+            1,
+            480
+          ],
+          [
+            5,
+            480
+          ]
+        ],
+        "localCandidates": 32,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 6,
+        "peakSyndrome": 2,
+        "conditions": 1,
+        "slotPairs": 20
+      },
+      "respectingRun": {
+        "physicalCost": 499,
+        "rootStates": [
+          [
+            1,
+            480
+          ],
+          [
+            5,
+            480
+          ]
+        ],
+        "localCandidates": 32,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 6,
+        "peakSyndrome": 2,
+        "conditions": 1,
+        "slotPairs": 20
+      }
+    },
+    {
+      "n": 14,
+      "h": 7,
+      "k": 8,
+      "defect": 6,
+      "global": "48",
+      "respecting": "56",
+      "nonzero": "48",
+      "wholeBlocks": 2,
+      "chosen": {
+        "F": "48",
+        "E": "32",
+        "A": "16",
+        "j": 2,
+        "q": 4,
+        "q0": 0,
+        "e": 2,
+        "b": 4,
+        "partition": [
+          "51",
+          "224",
+          "c0a",
+          "3180"
+        ]
+      },
+      "respectingProfile": {
+        "F": "56",
+        "E": "48",
+        "A": "8",
+        "j": 0,
+        "q": 1,
+        "q0": 1,
+        "e": 1,
+        "b": 2,
+        "partition": [
+          "67d",
+          "3982"
+        ]
+      },
+      "oldHeuristic": {
+        "F": "257",
+        "method": "whole"
+      },
+      "run": {
+        "physicalCost": 665,
+        "rootStates": [
+          [
+            1,
+            644
+          ],
+          [
+            3,
+            1960
+          ],
+          [
+            5,
+            644
+          ],
+          [
+            7,
+            1960
+          ]
+        ],
+        "localCandidates": 32,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 16,
+        "peakSyndrome": 1,
+        "conditions": 4,
+        "slotPairs": 48
+      },
+      "respectingRun": {
+        "physicalCost": 665,
+        "rootStates": [
+          [
+            1,
+            644
+          ],
+          [
+            3,
+            1960
+          ],
+          [
+            5,
+            644
+          ],
+          [
+            7,
+            1960
+          ]
+        ],
+        "localCandidates": 48,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 6,
+        "peakSyndrome": 2,
+        "conditions": 1,
+        "slotPairs": 20
+      }
+    },
+    {
+      "n": 16,
+      "h": 8,
+      "k": 9,
+      "defect": 7,
+      "global": "56",
+      "respecting": "64",
+      "nonzero": "56",
+      "wholeBlocks": 3,
+      "chosen": {
+        "F": "56",
+        "E": "36",
+        "A": "20",
+        "j": 2,
+        "q": 5,
+        "q0": 0,
+        "e": 2,
+        "b": 5,
+        "partition": [
+          "114",
+          "488",
+          "1a40",
+          "6022",
+          "8001"
+        ]
+      },
+      "respectingProfile": {
+        "F": "64",
+        "E": "40",
+        "A": "24",
+        "j": 0,
+        "q": 2,
+        "q0": 2,
+        "e": 2,
+        "b": 3,
+        "partition": [
+          "59c",
+          "3a60",
+          "c003"
+        ]
+      },
+      "oldHeuristic": {
+        "F": "513",
+        "method": "whole"
+      },
+      "run": {
+        "physicalCost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "localCandidates": 36,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 20,
+        "peakSyndrome": 1,
+        "conditions": 4,
+        "slotPairs": 48
+      },
+      "respectingRun": {
+        "physicalCost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "localCandidates": 40,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 14,
+        "peakSyndrome": 4,
+        "conditions": 1,
+        "slotPairs": 44
+      }
+    },
+    {
+      "n": 32,
+      "h": 16,
+      "k": 17,
+      "defect": 15,
+      "global": "104",
+      "respecting": "192",
+      "nonzero": "104",
+      "wholeBlocks": 4,
+      "chosen": {
+        "F": "104",
+        "E": "68",
+        "A": "36",
+        "j": 2,
+        "q": 9,
+        "q0": 0,
+        "e": 2,
+        "b": 9,
+        "partition": [
+          "8104",
+          "10210",
+          "c2040",
+          "520400",
+          "180000a",
+          "6200020",
+          "18004001",
+          "60001080",
+          "80000800"
+        ]
+      },
+      "respectingProfile": {
+        "F": "192",
+        "E": "128",
+        "A": "64",
+        "j": 0,
+        "q": 3,
+        "q0": 3,
+        "e": 3,
+        "b": 4,
+        "partition": [
+          "5a314",
+          "da0442",
+          "f204028",
+          "f0001881"
+        ]
+      },
+      "oldHeuristic": {
+        "F": "131073",
+        "method": "whole"
+      },
+      "run": {
+        "physicalCost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "localCandidates": 68,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 36,
+        "peakSyndrome": 1,
+        "conditions": 4,
+        "slotPairs": 88
+      },
+      "respectingRun": {
+        "physicalCost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "localCandidates": 128,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 30,
+        "peakSyndrome": 8,
+        "conditions": 1,
+        "slotPairs": 116
+      }
+    },
+    {
+      "n": 64,
+      "h": 32,
+      "k": 33,
+      "defect": 31,
+      "global": "200",
+      "respecting": "896",
+      "nonzero": "200",
+      "wholeBlocks": 6,
+      "chosen": {
+        "F": "200",
+        "E": "132",
+        "A": "68",
+        "j": 2,
+        "q": 17,
+        "q0": 0,
+        "e": 2,
+        "b": 17,
+        "partition": [
+          "20280",
+          "200410",
+          "3001008",
+          "18000042",
+          "220102000",
+          "c04000020",
+          "6040010000",
+          "28000080001",
+          "190000004000",
+          "1201000000100",
+          "a000100000004",
+          "30800000040000",
+          "c0040080000000",
+          "300400000800000",
+          "1800000000408000",
+          "6400000000000800",
+          "8004000000000000"
+        ]
+      },
+      "respectingProfile": {
+        "F": "896",
+        "E": "512",
+        "A": "384",
+        "j": 0,
+        "q": 5,
+        "q0": 5,
+        "e": 5,
+        "b": 6,
+        "partition": [
+          "b22169a",
+          "2e74102060",
+          "1bc000094001",
+          "1ba01100000104",
+          "3e0440080840000",
+          "fc04000000408800"
+        ]
+      },
+      "oldHeuristic": {
+        "F": "8589934593",
+        "method": "whole"
+      },
+      "run": {
+        "physicalCost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "localCandidates": 132,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 68,
+        "peakSyndrome": 1,
+        "conditions": 4,
+        "slotPairs": 200
+      },
+      "respectingRun": {
+        "physicalCost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "localCandidates": 256,
+        "treeTuples": 184,
+        "dualTransitions": 0,
+        "syndromeAssignments": 126,
+        "peakSyndrome": 32,
+        "conditions": 1,
+        "slotPairs": 500
+      }
+    },
+    {
+      "n": 128,
+      "h": 64,
+      "k": 65,
+      "defect": 63,
+      "global": "392",
+      "respecting": "6144",
+      "nonzero": "392",
+      "wholeBlocks": 8,
+      "chosen": {
+        "F": "392",
+        "E": "260",
+        "A": "132",
+        "j": 2,
+        "q": 33,
+        "q0": 0,
+        "e": 2,
+        "b": 33,
+        "partition": [
+          "8028",
+          "30400",
+          "2840800000",
+          "44180000000",
+          "2880001000000",
+          "8c000000004000",
+          "1900000000000040",
+          "30000200000080000",
+          "c0020000000040000",
+          "2500000400000000000",
+          "c000000020400000000",
+          "c0000410000000000000",
+          "501000200000000000000",
+          "2810000000010000000000",
+          "c000000000000008000200",
+          "60000000000000010000800",
+          "600000000000000200000100",
+          "3000000000000000000000005",
+          "c000000000001008000000000",
+          "30000000004000000000000080",
+          "c0000000000000001000001000",
+          "300800020000000000000000000",
+          "c00000200000000000002000000",
+          "3000010000000000000000000010",
+          "c000000000000040000000000002",
+          "70000000000800000000000000000",
+          "180000100000000000000004000000",
+          "600000000000008000000020000000",
+          "1800000000000002000000000200000",
+          "6000000000000000000000000102000",
+          "18000000001000000000100000000000",
+          "60000000000000200000000000400000",
+          "80000000080000000000000000000000"
+        ]
+      },
+      "respectingProfile": {
+        "F": "6144",
+        "E": "4096",
+        "A": "2048",
+        "j": 0,
+        "q": 7,
+        "q0": 7,
+        "e": 7,
+        "b": 8,
+        "partition": [
+          "8c69c0838428",
+          "7198e2000010c4040",
+          "1cf580430420400000000",
+          "26ec10000200010018000b00",
+          "7f400000004001009200000085",
+          "7f80810220000040000002001010",
+          "ff8000100000808000000024200002",
+          "ff000000081000202000100000502000"
+        ]
+      },
+      "oldHeuristic": {
+        "F": "36893488147419103233",
+        "method": "whole"
+      },
+      "run": {
+        "physicalCost": 49799,
+        "rootStates": [
+          [
+            1,
+            49664
+          ],
+          [
+            5,
+            49664
+          ]
+        ],
+        "localCandidates": 260,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 132,
+        "peakSyndrome": 1,
+        "conditions": 4,
+        "slotPairs": 416
+      },
+      "respectingRun": {
+        "physicalCost": 49799,
+        "rootStates": [
+          [
+            1,
+            49664
+          ],
+          [
+            5,
+            49664
+          ]
+        ],
+        "localCandidates": 0,
+        "treeTuples": 880,
+        "dualTransitions": 0,
+        "syndromeAssignments": 510,
+        "peakSyndrome": 128,
+        "conditions": 1,
+        "slotPairs": 2036
+      }
+    },
+    {
+      "n": 256,
+      "h": 128,
+      "k": 129,
+      "defect": 127,
+      "global": "776",
+      "respecting": "90112",
+      "nonzero": "776",
+      "wholeBlocks": 12,
+      "chosen": {
+        "F": "776",
+        "E": "516",
+        "A": "260",
+        "j": 2,
+        "q": 65,
+        "q0": 0,
+        "e": 2,
+        "b": 65,
+        "partition": [
+          "8020200",
+          "84000004",
+          "10810000020",
+          "3840000000000",
+          "600000002000002",
+          "182000000000010000",
+          "11000000002000000100",
+          "2040000000000201000000",
+          "24000400000000000200000",
+          "2080000010000000000000400",
+          "14000000000000080000000080",
+          "280000000000000008020000000",
+          "10840000000000000000000400000",
+          "300000000000000010100000000000",
+          "c40000000000000000000000000800",
+          "3000000000000000800004000000000",
+          "18002000000002000000000000000000",
+          "60000000000100000000000000080000",
+          "2800000000000000020000000000040000",
+          "48000000000000000000140000000000000",
+          "480000000001000000000000000100000000",
+          "18010000000000000000000000400000000000",
+          "a0800000000000000200000000000000000000",
+          "600200000000400000000000000000000000000",
+          "3000000000000000010000040000000000000000",
+          "18000000000000000000008000000000000004000",
+          "a4000000000000000000020000000000000000000",
+          "500000000000000000000000001000000000000001",
+          "1800000000000000000000084000000000000000000",
+          "44000000020004000000000000000000000000000000",
+          "182000000000000000000000000000000000000008000",
+          "600000000001000000000000000800000000000000000",
+          "1800000000000000000000000000000004000400000000",
+          "a000000000000000001020000000000000000000000000",
+          "30008000000000000000000040000000000000000000000",
+          "140000040000000080000000000000000000000000000000",
+          "1200010000000000000000000000000008000000000000000",
+          "6000000000840000000000000000000000000000000000000",
+          "28000000000002000000000000000000000000000000002000",
+          "c0080000200000000000000000000000000000000000000000",
+          "600000000000004000000000000000800000000000000000000",
+          "3000000000000000000000000000001000200000000000000000",
+          "c010000000000000000200000000000000000000000000000000",
+          "50000000000000000000400000000000000000000000000000010",
+          "180000400000000001000000000000000000000000000000000000",
+          "600000000000000000000100000000400000000000000000000000",
+          "3000800000000000000000000004000000000000000000000000000",
+          "14000000000000000000000000008000000000000000000000000040",
+          "60000000800000000000000000000000000000000008000000000000",
+          "180000000000000000000000000000000100000000000001000000000",
+          "600000100000000000000100000000000000000000000000000000000",
+          "1800020000000000000000000000000000000000000000000000001000",
+          "a000000000000000000000004000000000000000000000020000000000",
+          "60000000000000000000000000000000008000000000000000000000008",
+          "180000800000000000000000000000000000000000000000000040000000",
+          "610000000000000000000000000000000000000400000000000000000000",
+          "1800000000000000000000000000000000000200000000020000000000000",
+          "6000000000000004000000000000000000100000000000000000000000000",
+          "18000000000000000000000100000000000000008000000000000000000000",
+          "60004000000000000000000000000000080000000000000000000000000000",
+          "180000000000000000000000000000000020000000000000000000000800000",
+          "600000000000000000020000000000000000000000000000000200000000000",
+          "1800000000000000000000000000000000000000800000004000000000000000",
+          "6000000008000000000000000000000000000000000000000000000000100000",
+          "8000000000000000000000000000000000000000000000000080000000000000"
+        ]
+      },
+      "respectingProfile": {
+        "F": "90112",
+        "E": "40960",
+        "A": "49152",
+        "j": 0,
+        "q": 11,
+        "q0": 11,
+        "e": 11,
+        "b": 12,
+        "partition": [
+          "18260385089e030226",
+          "960a605141000008a201200580",
+          "1bf52a40000002000810104020400800",
+          "384da8600000010003000201404001000c0000",
+          "5bf680a00000000400010028041000000000004001",
+          "3fc7800000021004001000000084800004000400008000",
+          "2f378018040842000080000020040000008000000000002000",
+          "df6d0480000200004000600000000001800200000000000000010",
+          "f770080080000000000100010000c000500000000008000000000040",
+          "ebf00020100000000000000104000000008000000000000021040001008",
+          "3ff10000800000004000000100000000080100208400000020000000000000",
+          "ffc0004008000000000020000000000000020000800000004080200000900000"
+        ]
+      },
+      "oldHeuristic": {
+        "F": "680564733841876926926749214863536422913",
+        "method": "whole"
+      },
+      "run": {
+        "physicalCost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            5,
+            197632
+          ]
+        ],
+        "localCandidates": 516,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 260,
+        "peakSyndrome": 1,
+        "conditions": 4,
+        "slotPairs": 812
+      },
+      "respectingRun": {
+        "physicalCost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            5,
+            197632
+          ]
+        ],
+        "localCandidates": 352,
+        "treeTuples": 624,
+        "dualTransitions": 0,
+        "syndromeAssignments": 8190,
+        "peakSyndrome": 2048,
+        "conditions": 1,
+        "slotPairs": 32756
+      }
+    },
+    {
+      "n": 256,
+      "h": 97,
+      "k": 98,
+      "defect": 96,
+      "global": "588",
+      "respecting": "27648",
+      "nonzero": "588",
+      "wholeBlocks": 10,
+      "chosen": {
+        "F": "588",
+        "E": "392",
+        "A": "196",
+        "j": 2,
+        "q": 49,
+        "q0": 0,
+        "e": 2,
+        "b": 49,
+        "partition": [
+          "200808",
+          "880010",
+          "1000080009000",
+          "2080001000000002",
+          "30000900000000000",
+          "800080200000000000200",
+          "24080000000000000000000040",
+          "8040000000040020000000000000",
+          "410200000000000000000001000000",
+          "20800000000040000000004000000000",
+          "880000000000000000400000000000004",
+          "3000000000000008000000000000020000",
+          "48000001001000000000000000000000000",
+          "480000000000010004000000000000000000",
+          "24800000000000000000004000000000000000",
+          "c0000000002000000000000000000040000000",
+          "3000000000000000000400000000040000000000",
+          "18000000000000008000000000000020000000000",
+          "1240000000000000100000000000000000000000000",
+          "a000000000000000002000000000000000000002000",
+          "30000000000000020000000000000000000008000000",
+          "4400000202000000000000000000000000000000000000",
+          "18040000000000000000000000000000000000000100000",
+          "60000000000000200000000000000000000000004000000",
+          "180000000001000000000000000000000000080000000000",
+          "600000000000204000000000000000000000000000000000",
+          "5000000800000000000000000000000800000000000000000",
+          "50002000020000000000000000000000000000000000000000",
+          "180000000000000000400000000020000000000000000000000",
+          "608000000000000000000000010000000000000000000000000",
+          "1800800000000000000000000000004000000000000000000000",
+          "42000000000000000000000000000000000000000000020010000",
+          "180000000000000000000000000000000000000000000800000020",
+          "608000000000400000000000000000000000000000000000000000",
+          "1800000000000004000000000000000000000000000000000000001",
+          "18000000000000000800000000000400000000000000000000000000",
+          "60000000000000000000000000200000000000000000008000000000",
+          "180000000000000000000000008000000000080000000000000000000",
+          "c00000000000000000000000000000000000000000040010000000000",
+          "6000000000000000000000000000100000000000000000200000000000",
+          "30000000000000080000000000002000000000000000000000000000000",
+          "c0000000000000200000000000000000000000000000000000100000000",
+          "500000000000000000000000000010000000000000000800000000000000",
+          "1800000000000000000000000010000000000400000000000000000000000",
+          "a000200000000000000000000000000000000000000000000000010000000",
+          "50000000000000000000000000000000000000100000000000000000400000",
+          "c00000002000000000000000000000000000000000000000000000000040000",
+          "3000000000000020000000000000100000000000000000000000000000000000",
+          "c3a42090040340020019041805180201450c4880a4b33370911e402602004580"
+        ]
+      },
+      "respectingProfile": {
+        "F": "27648",
+        "E": "17408",
+        "A": "10240",
+        "j": 0,
+        "q": 9,
+        "q0": 9,
+        "e": 9,
+        "b": 10,
+        "partition": [
+          "b2081901080a89a1a",
+          "a0c18264080840040620004001000040",
+          "64ccb80000100101000c004000000040020004",
+          "1b25b08000000002210a000400000000060000002000",
+          "3fc46000020320020000000000000000000008000c100000",
+          "fdd402000820000004400000010024000800000000000000000",
+          "9fcb000800000404800000000000000000000000000000820010021",
+          "6df0000000000000000000000008300400000080000040218000000000",
+          "3df0000000000000280000000010012000000400000000800000110000000",
+          "fffc2092060340220019041805181201450c4880b4b33370911e402602444580"
+        ]
+      },
+      "oldHeuristic": {
+        "F": "1280",
+        "method": "support-2"
+      },
+      "run": {
+        "physicalCost": 150031,
+        "rootStates": [
+          [
+            1,
+            149768
+          ],
+          [
+            3,
+            577412
+          ],
+          [
+            5,
+            149768
+          ],
+          [
+            7,
+            577412
+          ]
+        ],
+        "localCandidates": 392,
+        "treeTuples": 0,
+        "dualTransitions": 0,
+        "syndromeAssignments": 196,
+        "peakSyndrome": 1,
+        "conditions": 4,
+        "slotPairs": 596
+      },
+      "respectingRun": {
+        "physicalCost": 150031,
+        "rootStates": [
+          [
+            1,
+            149768
+          ],
+          [
+            3,
+            577412
+          ],
+          [
+            5,
+            149768
+          ],
+          [
+            7,
+            577412
+          ]
+        ],
+        "localCandidates": 0,
+        "treeTuples": 2008,
+        "dualTransitions": 0,
+        "syndromeAssignments": 2046,
+        "peakSyndrome": 512,
+        "conditions": 1,
+        "slotPairs": 8116
+      }
+    }
+  ],
+  "negative": [
+    {
+      "kind": "independent-not-common-line",
+      "h": 3,
+      "k": 6
+    },
+    {
+      "kind": "rank-one-wire",
+      "rejected": "WIRE_PROJECTION_RANK"
+    }
+  ],
+  "qpu_seconds": 0
+}
