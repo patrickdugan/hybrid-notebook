@@ -1,6 +1,6 @@
 # HN-MATH-01/02: sharp rank-one stability and signed witness moments
 
-Status: ANALYTIC_PROOFS_AND_EXACT_REGRESSION_PASS / LEAN_CANDIDATE.
+Status: HN_MATH_01_02_LEAN_VERIFIED / EXACT_REGRESSION_PASS.
 This branch follows the successful 21-declaration generic AUDIT-02
 checkpoint d1782a89f35321eef7d90c2398dece24276d964f (CI 49319568233).
 All new work concerns abstract Hilbert spaces and labeled multiplicity
@@ -120,8 +120,7 @@ Reproduce from repo root:
     cmp /tmp/hn-math.json research/hn_math_01_02/receipt.json
 
 The 26 new Lean declaration targets (18 stability, 8 moments) are
-submitted to strict standalone Mathlib CI. A successful axiom gate
-is required before counting them as verified. Use a clean checkout
+accepted by strict standalone Mathlib CI. All 26 passed the axiom gate. Use a clean checkout
 of Mathlib fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42 with Lean 4.28.0
 and matching dependencies:
 
@@ -132,10 +131,22 @@ The prior 111 accepted declarations are unchanged.
 
 ## Next research obligations
 
-1. Finish the strict gates on these two modules.
+1. The strict gates on both modules are complete.
 2. Formalize the general truncated-moment sharpness construction.
 3. Extend the stability analysis to nonflat references and constrained
    record amplitudes; distinguish exact from approximate identifiability.
 4. Investigate compositional certificate equality in a separate generic
    category of finite tensor networks. Keep the algebraic model and
    physical resource assumptions explicit.
+
+## Verified checkpoint
+
+All 26 declaration targets passed strict Lean and axiom verification
+at 77ab0def5a2dcff17601bb1dff88a5551c6b87ff in
+[workflow 49330157842](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49330157842).
+The exact regression passed in the same run. The complete
+[lean_receipt.json](lean_receipt.json) identifies the verified blobs
+and declaration-level axiom reports. Earlier failures concerned
+absolute-value parsing and an explicit matrix argument; both were
+corrected without weakening the theorem statements. The general
+truncated-moment sharpness argument remains analytic.
