@@ -87,7 +87,7 @@ theorem choose_live_chord (D L T eps : ℝ) (k K : ℕ)
       · exfalso
         have hEq : D=(2:ℝ)^k := le_antisymm (by simpa only [he] using hceil) hfloor
         apply hs
-        rw [he,hEq,slope]
+        rw [he,hEq,MemoryFrontier.slope]
       · exact he
     have hdelta : 0 < D-(2:ℝ)^k := sub_pos.mpr (hminimal hKsucc)
     have hsk : slope k*k = (2:ℝ)^k-1 := slope_mul k hk
@@ -194,7 +194,7 @@ theorem scalar_stopped_attain (D L T eps : ℝ) (k K : ℕ)
     have hh : (1-r)*D+r*(D-D*T*eps/L)=D*(1-eps) := by
       dsimp [r]
       field_simp
-      <;> ring
+      ; ring
     rw [← hh]
     have hh' := mul_le_mul_of_nonneg_left
       (le_max_right (1:ℝ) (D-D*T*eps/L)) hr0
@@ -234,16 +234,16 @@ theorem quantum_stopped_attain (D : ℕ) [NeZero D] {Y : Type*}
   · rw [hF]
     simp only [Nat.cast_min,Nat.cast_pow,Nat.cast_ofNat] 
     have hD0 : (0:ℝ)<D := by linarith
-    apply (mul_le_mul_left hD0).mp
-    rw [Finset.mul_sum]
     have hh : (∑ j : Fin 3, (D:ℝ)*(w j*(min (D:ℝ) (2:ℝ)^(m j)/(D:ℝ)))) =
         ∑ j : Fin 3, w j*cap D (m j) := by
       apply Finset.sum_congr rfl
       intro j _
       unfold cap
       field_simp
-    rw [hh]
-    exact hfid
+    by_contra! hn
+    have hlt := mul_lt_mul_of_pos_left hn hD0
+    rw [Finset.mul_sum,hh] at hlt
+    exact (not_lt_of_ge hfid) hlt
   · rw [hcost (fun j => tau j*(m j:ℝ))]
     simpa only [mul_assoc] using harea
 
