@@ -137,11 +137,15 @@ connected graph components. For J=0, the signature kernel
 has one bit per connected component, independent of their
 number of wires. A connected graph state has g=1 and only
 one possible block. A disconnected graph state with h
-components has g=h; its direct-component partition minimizes
-the enumerative proxy because combining independent blocks
-replaces 2^a+1 and 2^b+1 by 2^(a+b)+1, which is no smaller
-for a,b>=1 (strict for a+b>2). These are exact statements
-for full graph states, not general stabilizer subcodes.
+components has g=h; if every component has at least two wires, its direct-component
+partition uniquely minimizes the enumerative proxy: combining
+independent blocks replaces 2^a+1 and 2^b+1 by 2^(a+b)+1,
+which is strictly larger for a,b>=1 except a=b=1. If there
+are singleton components, pair as many of those as possible;
+merging two rank-one components saves one unit, and every
+other merge increases F. All tested disconnected path components
+have size at least two. These statements concern full graph
+states and the enumerative proxy at J=0.
 
 For nonzero prescribed J, use a partition into one or two
 separated singleton cuts and the remaining path wires, then
@@ -178,7 +182,7 @@ to separate the constrained partition optimum from
 the final selected physical solver. The whole-code fallback
 does not implement the selected J partition.
 
-The 96-wire eight independent 12-wire path
+The 96-wire instance with eight independent 12-wire path
 components have g=8 and exact J=0 enumerative proxy 32776.
 The mixed proxy is 1064, with 1056 actual leaf tree tuples
 in the parent block-tree solver. The 48-wire six-component
