@@ -51,10 +51,12 @@ theorem excess_nonneg (xs : List (Int × Int))
       have ht : ∀ a ∈ ps, 0 ≤ a.1 ∧ 0 ≤ a.2 := by
         intro a ha
         exact h a (by simp [ha])
-      have h1 := Int.mul_nonneg hp.1 hp.2
-      have h2 := ih ht
-      simp only [excess]
-      omega
+      have hw : 0 ≤ w := hp.1
+      have hv : 0 ≤ v := hp.2
+      have h1 : 0 ≤ w*v := Int.mul_nonneg hw hv
+      have h2 : 0 ≤ excess ps := ih ht
+      change 0 ≤ w*v + excess ps
+      exact Int.add_nonneg h1 h2
 
 /-- At least one positive mass shift from a strictly more expensive
 continuation to terminal creates a strict scalar improvement. -/
