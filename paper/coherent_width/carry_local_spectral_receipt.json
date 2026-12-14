@@ -1,0 +1,52 @@
+{
+  "status": "PASS_LOCAL_AND_JOINT_SPECTRAL_CERTIFICATES",
+  "residual": {
+    "fixtures": 16,
+    "phase_checks": 32,
+    "global_basis_columns": 802816,
+    "global_matrix_terms": 1204224,
+    "local_mask_entries": 2121728
+  },
+  "local_variational": {
+    "sites": 2,
+    "lower_sites": 1,
+    "proposal_steps": 25,
+    "grid_bits": 20,
+    "bound_millionths": [
+      717666,
+      717667
+    ],
+    "residual_squared_upper_trillionths": 81,
+    "certified_gap_denominator": 128
+  },
+  "mixed": {
+    "finite_purity_checks": 80,
+    "basis_columns": 47936,
+    "examples": [
+      {
+        "offset": 0,
+        "numerator": "5",
+        "denominator": "8"
+      },
+      {
+        "offset": 1,
+        "numerator": "13",
+        "denominator": "64"
+      },
+      {
+        "offset": 2,
+        "numerator": "29",
+        "denominator": "512"
+      },
+      {
+        "offset": 3,
+        "numerator": "61",
+        "denominator": "4096"
+      }
+    ],
+    "conditional_moment_bounds": [
+      "19/54",
+      "43/70"
+    ]
+  }
+}
