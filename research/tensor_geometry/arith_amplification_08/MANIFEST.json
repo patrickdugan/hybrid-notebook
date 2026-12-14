@@ -1,0 +1,25 @@
+{
+  "schema": "arith-amplification-08/git-blob-manifest-v1",
+  "content_commit": "ebf526841cdb2cfc0a6170fe3ccc4def17d269c9",
+  "files": {
+    "README.md": "5d9e003e7bee12aba475d44fc5d419cc0d73f071",
+    "check.mjs": "e122762170b71b6ec927c70262d56b220b92116f",
+    "receipt.json": "96eab4a28d71ba2785297a27cdbf25f129f3ad0e"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "gate": {
+    "active_prefix_repair": "proved using published finite knowledge rules",
+    "leading_circuit_repair": "proved",
+    "uniform_squeeze": "e_v <= A v log(q) lambda^2; every polynomial squeeze excluded",
+    "uniform_replication": "quadratic lower bound under common first-block geometry",
+    "selective_squeeze": "tag-admissible near-linear budget O(A m^(1+xi)+m^(12xi))",
+    "selective_excess": "OPEN; original per-digit lower-bound certificate fails",
+    "Lean": "not run"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs and compare receipt.json."
+}
