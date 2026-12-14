@@ -80,9 +80,16 @@ function main(core,risk,th,reuse){
    const H=Math.max(...deadlines.map(x=>x.H)),Q=mode==="identity"?identity(g,V,H):reuse.compile(g,V,H),F=reuse.family(Q),M=maximumFamily(Q);
    const rows=[];
    for(let i=0;i<deadlines.length;i++){
-     const d=deadlines[i],s=search(g,V,d.H,F,M),res=d.targets.map(a=>s.query(typeof a==="string"?parse(a):a));
+     const d=deadlines[i],faces=[],oracle={support:(h,l)=>{
+       const a=F.support(h,l);
+       if(expected){
+         const z=expected[i].supports.find(x=>x.lambda===fmt(l));
+         ok(z&&z.lower===fmt(a.lower)&&z.pmin===fmt(a.lo.p)&&z.pmax===fmt(a.hi.p),"frozen face parity");
+       }
+       faces.push({lambda:fmt(l),lower:fmt(a.lower),pmin:fmt(a.lo.p),pmax:fmt(a.hi.p)});return a;
+     }},s=search(g,V,d.H,oracle,M),res=d.targets.map(a=>s.query(typeof a==="string"?parse(a):a));
      if(expected)ok(res.every((x,j)=>{const y=expected[i].targets[j];return x.status===y.status&&(x.status==="CERTIFIED"?x.cost===y.cost:x.max_probability===y.max_probability);}),"reference query parity");
-     rows.push({H:d.H,targets:res.map(x=>({status:x.status,cost:x.cost??null,max_probability:x.max_probability??null,p:x.p??null,lambda:x.lambda??null,trail:x.trail})),work:s.work});
+     rows.push({H:d.H,faces,targets:res.map(x=>({status:x.status,cost:x.cost??null,max_probability:x.max_probability??null,p:x.p??null,lambda:x.lambda??null,trail:x.trail})),work:s.work});
    }
    return {mode,stats:Q.stats,support:{...F.work},maximum:{...M.work},visits:F.work.checks+M.work.checks,verification:rows.reduce((s,x)=>s+x.work.verification,0),rows};
  }
