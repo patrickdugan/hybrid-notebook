@@ -36,8 +36,7 @@ function main(core,model,risk,th,quality,face,priorQ,purify,parentApp,old10,old1
  function batch(group,{audit=true,mode="reuse"}={}){
    const cs=group.cases,{g,V}=cs[0],H=cs.at(-1).H;
    if(audit)ok(cs.every(c=>sameGraph(cs[0],c)),"shared graph and continuation");
-   // Compilation counters are obtained from the actual compiled object.
-   // For the audit, compile once outside the family construction.
+   // Compile once through the largest horizon for the reuse arm.
    let Q=null,F=null;
    if(mode==="reuse"){Q=reuse.compile(g,V,H);F=reuse.family(Q);}
    let visits=0,verify=0,compileActions=0,compileTerms=0,baseline=0,baseCompile=0,baseTerms=0,baseVisits=0;
@@ -77,9 +76,15 @@ function main(core,model,risk,th,quality,face,priorQ,purify,parentApp,old10,old1
    const prices=[R(0),R(4),R(16),R(64),R(256)],rows=[];
    for(const [name,H] of ids){
      const c=cs.find(x=>x.name===name&&x.H===H),{g,V}=c;
+     const proposals=[{grid:4,bin:4},{grid:16,bin:1}].map(config=>{
+       const Q=approx.compile(g,V,H,config),r=approx.query(Q,c.targets.map(parse),prices);
+       return {config,Q,r};
+     });
+     // Only after both approximate certificates are frozen, consult the
+     // independent exact threshold and support reference.
      const exact=th.makeSearch(g,V,H),oracle=c.targets.map(t=>exact.query(parse(t)));
-     for(const config of [{grid:4,bin:4},{grid:16,bin:1}]){
-       const Q=approx.compile(g,V,H,config),r=approx.query(Q,c.targets.map(parse),prices),supports=[],items=[],witness=[];
+     for(const {config,Q,r} of proposals){
+       const supports=[],items=[],witness=[];
        for(const f of r.faces){
          const b=th.support(g,V,H,f.lambda);
          ok(cmp(f.lower,b.lower)<=0&&cmp(b.lower,f.upper)<=0&&cmp(f.uniformLower,f.lower)<=0,"exact support interval");
