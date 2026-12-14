@@ -55,15 +55,16 @@ theorem encodes_unique {b : Bool} {R : Point} {s t : BasisState}
   by_cases hx : w < 258
   · apply (regValue_eq_iff point.x s t).mp hvals.2.1 w
     change w ∈ (List.range 256).map (· + 2)
-    have hwlo : 2 ≤ w := by omega
-    have hidx : w - 2 < 256 := by omega
+    have hone : 1 ≤ w := Nat.succ_le_of_lt (Nat.pos_of_ne_zero h0)
+    have hwlo : 2 ≤ w := Nat.succ_le_of_lt (lt_of_le_of_ne hone h1.symm)
+    have hidx : w - 2 < 256 := Nat.sub_lt_sub_right hwlo hx
     have heq : w - 2 + 2 = w := Nat.sub_add_cancel hwlo
     exact List.mem_map.mpr ⟨w-2, List.mem_range.mpr hidx, heq⟩
   · apply (regValue_eq_iff point.y s t).mp hvals.2.2 w
     change w ∈ (List.range 256).map (· + 258)
     have hwlo : 258 ≤ w := Nat.le_of_not_gt hx
     have hwup : w < 514 := Nat.lt_of_not_ge hwork
-    have hidx : w - 258 < 256 := by omega
+    have hidx : w - 258 < 256 := Nat.sub_lt_sub_right hwlo hwup
     have heq : w - 258 + 258 = w := Nat.sub_add_cancel hwlo
     exact List.mem_map.mpr ⟨w-258, List.mem_range.mpr hidx, heq⟩
 
@@ -375,9 +376,9 @@ theorem layout_y_read (b finite : Bool) (x y : Nat) (hy : y < 2^256) :
 theorem layout_clean (b finite : Bool) (x y : Nat) :
     clean (layoutBits b finite x y) := by
   intro w hw
-  have h0 : w ≠ 0 := by omega
-  have h1 : w ≠ 1 := by omega
-  have hlo : ¬ w < 258 := by omega
+  have h0 : w ≠ 0 := by intro e; subst w; exact (by decide : ¬ 514 ≤ 0) hw
+  have h1 : w ≠ 1 := by intro e; subst w; exact (by decide : ¬ 514 ≤ 1) hw
+  have hlo : ¬ w < 258 := fun h => (Nat.not_lt_of_ge hw) (h.trans (by decide))
   have hhi : ¬ w < 514 := Nat.not_lt.mpr hw
   simp only [layoutBits, if_neg h0, if_neg h1, if_neg hlo, if_neg hhi]
 
@@ -447,8 +448,7 @@ theorem canonical_encodes (b : Bool) (R : Point) : encodes b R (canonicalBasis b
   change (layoutBits b (pointDatum R).1 (pointDatum R).2.1 (pointDatum R).2.2 point.finite,
     regValue point.x (layoutBits b (pointDatum R).1 (pointDatum R).2.1 (pointDatum R).2.2),
     regValue point.y (layoutBits b (pointDatum R).1 (pointDatum R).2.1 (pointDatum R).2.2)) = pointDatum R
-  rw [hx,hy]
-  rfl
+  rw [hx,hy] <;> rfl
 
 theorem canonicalBasis_injective : Function.Injective
     (fun u : Bool × Point => canonicalBasis u.1 u.2) := by
