@@ -156,16 +156,16 @@ function main(core,risk,threshold){
    }
    return {status:"UNKNOWN",work,trace};
  }
- function search(g,V,H,{mode="feature",budget=10000}={}){
+ function search(g,V,H,{mode="feature",budget=10000,provider=null}={}){
    const memo=new Map(),work={calls:0,cacheHits:0,scores:0,fullChecks:0,rounds:0,reverseVisits:0,memberReads:0,occupancyStates:0,splitScans:0,maxCalls:0,maxChecks:0},records=[];
    let maximum=null;
    function get(lambda){
      const k=fmt(lambda);
      if(memo.has(k)){work.cacheHits++;return memo.get(k);}
-     const a=runSupport(g,V,H,lambda,{mode});
-     ok(a.lower!==undefined,"support budget");memo.set(k,a);work.calls++;work.rounds+=a.rounds;
-     for(const z of ["scores","fullChecks","reverseVisits","memberReads","occupancyStates","splitScans"])work[z]+=a.work[z];
-     records.push({lambda:k,classes:a.classes,initial:a.startClasses,concrete:a.concrete,rounds:a.rounds,lower:fmt(a.lower),lo:fmt(a.lo.p),hi:fmt(a.hi.p),work:a.work});
+     const a=provider?provider(lambda):runSupport(g,V,H,lambda,{mode});
+     ok(a.lower!==undefined,"support budget");memo.set(k,a);work.calls++;work.rounds+=a.rounds||1;
+     for(const z of ["scores","fullChecks","reverseVisits","memberReads","occupancyStates","splitScans"])work[z]+=a.work?.[z]??(z==="scores"?a.checks:0);
+     records.push({lambda:k,classes:a.classes,initial:a.startClasses,concrete:a.concrete,rounds:a.rounds,lower:fmt(a.lower),lo:fmt(a.lo.p),hi:fmt(a.hi.p),work:a.work||{scores:a.checks}});
      return a;
    }
    function query(alpha){
@@ -202,6 +202,15 @@ function main(core,risk,threshold){
    const s=risk.ssp(g,{arms:false}),V=s.cert.lower.map(parse);
    const x=runSupport(g,V,2,Z,{mode:"coarse",reference:threshold.support(g,V,2,Z)});
    ok(fmt(x.lo.p)==="1/2"&&fmt(x.hi.p)==="1","tie extremes");
+   // Pure tie-gap fixture: coarse physical features deliberately merge
+   // equal-cost continuations having different deadline probabilities.
+   const gt={n:5,start:0,V:[{links:[[],[]]},{links:[[0],[]]},{links:[[1],[]]},{links:[[],[0]]},{}],actions:[
+     [{c:1,d:2,out:[[1,1],[2,1]]}],
+     [{c:2,d:1,out:[[4,1]]}],
+     [{c:1,d:1,out:[[3,1]]}],
+     [{c:1,d:1,out:[[4,1]]}],[]]};
+   const vt=risk.ssp(gt,{arms:false}).cert.lower.map(parse),xt=runSupport(gt,vt,2,Z,{reference:threshold.support(gt,vt,2,Z)});
+   ok(xt.trace[0].lo_gap[0]==="0"&&xt.trace[0].hi_gap[0]==="0"&&xt.trace[0].split.weighted[0]==="0"&&fmt(xt.lo.p)==="1/2"&&fmt(xt.hi.p)==="1/2","pure secondary split");
    // Explicit nonuniform outcome duplication must not become equal class mass.
    const m={n:3,start:0,V:[{},{},{}],actions:[
      [{c:1,d:8,out:[[1,2],[1,4],[2,2]]}],
@@ -209,7 +218,7 @@ function main(core,risk,threshold){
    const sm=risk.ssp(m,{arms:false}),v=sm.cert.lower.map(parse);
    const y=runSupport(m,v,1,R(2),{mode:"coarse",reference:threshold.support(m,v,1,R(2))});
    ok(fmt(y.lower)==="13/2"&&fmt(y.lo.p)==="1/4","weighted labels");
-   return {tie:{lo:fmt(x.lo.p),hi:fmt(x.hi.p),rounds:x.rounds,trace:x.trace},weighted:{lower:fmt(y.lower),p:fmt(y.lo.p)},budget:runSupport(g,V,2,Z,{budget:0}).status};
+   return {pure_tie:{trace:xt.trace,lo:fmt(xt.lo.p),hi:fmt(xt.hi.p)},tie:{lo:fmt(x.lo.p),hi:fmt(x.hi.p),rounds:x.rounds,trace:x.trace},weighted:{lower:fmt(y.lower),p:fmt(y.lo.p)},budget:runSupport(g,V,2,Z,{budget:0}).status};
  }
  return {runSupport,search,controls};
 }
