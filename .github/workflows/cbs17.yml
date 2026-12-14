@@ -1,0 +1,88 @@
+name: CBS-17 fixed-basis order and stochastic coupling
+on:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_17/**'
+      - '.github/workflows/cbs17.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_17/**'
+      - '.github/workflows/cbs17.yml'
+permissions:
+  contents: read
+jobs:
+  cpu-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - shard: controls
+            args: controls
+          - shard: cap3-serial
+            args: case cap3-serial
+          - shard: cap3-full
+            args: case cap3-full
+          - shard: phase-two-slot
+            args: case phase-two-slot
+          - shard: cap4-full-direct
+            args: arm cap4-full direct
+          - shard: cap4-full-stationary
+            args: arm cap4-full stationary
+          - shard: cap4-full-coupled
+            args: arm cap4-full coupled
+          - shard: cap4-strict-full-direct
+            args: arm cap4-strict-full direct
+          - shard: cap4-strict-full-stationary
+            args: arm cap4-strict-full stationary
+          - shard: cap4-strict-full-coupled
+            args: arm cap4-strict-full coupled
+          - shard: cap3-serial-proof
+            args: proof cap3-serial
+          - shard: proof-verification
+            args: verify-proof cap3-serial
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_17
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node audit.js ${{ matrix.args }} > /tmp/cbs17-receipt.json
+          diff -u ${{ matrix.shard }}.json /tmp/cbs17-receipt.json
+  lean-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile and audit axioms
+        shell: bash
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_17
+        run: |
+          set -o pipefail
+          lean --version
+          lean CoupledOrder.lean 2>&1 | tee /tmp/cbs17-lean.log
+          test "$(grep -c 'depends on axioms:\|does not depend on any axioms' /tmp/cbs17-lean.log)" -eq 10
+          ! grep -E 'sorryAx|declaration uses .sorry.' /tmp/cbs17-lean.log
+  timing-diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [cap3-full, cap4-full]
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_17
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node audit.js bench ${{ matrix.case }}
