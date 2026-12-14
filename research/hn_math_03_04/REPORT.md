@@ -1,6 +1,6 @@
 # HN-MATH-03/04: abstract word kernels and tensor certificate composition
 
-Status: ANALYTIC_PROOFS_AND_EXACT_REGRESSION_PASS / LEAN_CANDIDATE.
+Status: HN_MATH_03_04_LEAN_VERIFIED / EXACT_REGRESSION_PASS.
 Independent branch from the verified generic RecordAudit checkpoint
 d1782a89f35321eef7d90c2398dece24276d964f. No application-specific
 arithmetic maps, circuit optimization or cryptographic implementation
@@ -111,8 +111,7 @@ reciprocal scalar condition, then checks Cartesian Choi sums.
 
 All passed in the independent exact regression. Lean targets:
 14 in WordKernel and 13 in TensorCertificate. The strict gate
-recompiles the 21-declaration pinned RecordAudit dependency. The new
-modules must pass before their declarations are counted as verified.
+recompiles the 21-declaration pinned RecordAudit dependency. The strict gate passed all new modules and the recompiled dependency.
 
     node research/hn_math_03_04/exact_regression.mjs > /tmp/kernel-tensor.json
     cmp /tmp/kernel-tensor.json research/hn_math_03_04/receipt.json
@@ -123,8 +122,17 @@ The axiom allowlist is propext, Classical.choice and Quot.sound.
 
 ## 5. Remaining obligations
 
-Complete strict replay of the two new modules. A future purely
+Strict replay is complete. A future purely
 mathematical audit can study tensor products of linear-map families
 and conditions for joint certificates under explicitly given record
 couplings. No transfer to any particular arithmetic tensor, resource
 metric, physical circuit or cryptographic benchmark is established.
+
+## Verified checkpoint
+
+All 27 new declaration targets passed strict Lean compilation and the
+axiom audit at 3da37595fde45515d47278e1af336b89c0b00eb3 in
+[workflow 49330014730](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49330014730).
+The verifier recompiled 21 pinned RecordAudit declarations. The exact
+regression receipt also passed. [lean_receipt.json](lean_receipt.json)
+records the audited declarations and source blob identities.
