@@ -1,0 +1,137 @@
+{
+  "status": "PASS_TWO_WALL_SPECTRAL_CERTIFICATES",
+  "ordinary_local": {
+    "signature_words": 10920,
+    "signature_bit_checks": 1198368,
+    "residual_fixtures": 18,
+    "phase_checks": 36,
+    "conditional_entries": 104832,
+    "independent_global_columns": 8064,
+    "independent_global_matrix_terms": 9728
+  },
+  "first_layer": {
+    "configurations": 34,
+    "basis_columns": 71296,
+    "examples": [
+      {
+        "middle_sites": 1,
+        "purity": "85/256"
+      },
+      {
+        "middle_sites": 2,
+        "purity": "289/1024"
+      },
+      {
+        "middle_sites": 3,
+        "purity": "1105/4096"
+      }
+    ]
+  },
+  "pauli_compression": {
+    "exact_checks": 22,
+    "pauli_matrix_terms": 211812352,
+    "rows": [
+      {
+        "sites": 3,
+        "middle_start": 1,
+        "middle_sites": 1,
+        "sign": -1,
+        "purities": [
+          "1/1",
+          "25/64",
+          "199/1024",
+          "3537/32768",
+          "21221/262144"
+        ]
+      },
+      {
+        "sites": 3,
+        "middle_start": 1,
+        "middle_sites": 1,
+        "sign": 1,
+        "purities": [
+          "1/1",
+          "25/64",
+          "199/1024",
+          "3537/32768",
+          "21221/262144"
+        ]
+      },
+      {
+        "sites": 4,
+        "middle_start": 1,
+        "middle_sites": 1,
+        "sign": -1,
+        "purities": [
+          "1/1",
+          "25/64",
+          "3235/16384"
+        ]
+      },
+      {
+        "sites": 4,
+        "middle_start": 1,
+        "middle_sites": 1,
+        "sign": 1,
+        "purities": [
+          "1/1",
+          "25/64",
+          "3235/16384"
+        ]
+      },
+      {
+        "sites": 4,
+        "middle_start": 2,
+        "middle_sites": 1,
+        "sign": -1,
+        "purities": [
+          "1/1",
+          "85/256",
+          "2695/16384"
+        ]
+      },
+      {
+        "sites": 4,
+        "middle_start": 2,
+        "middle_sites": 1,
+        "sign": 1,
+        "purities": [
+          "1/1",
+          "85/256",
+          "2695/16384"
+        ]
+      }
+    ]
+  },
+  "atom_square_bound": {
+    "source_upper_millionths": [
+      1000000,
+      500000,
+      268889,
+      151198,
+      86338,
+      49646,
+      28751,
+      16932,
+      10085,
+      6027,
+      3630
+    ],
+    "trial_weights": [
+      1151,
+      866,
+      855,
+      852,
+      851,
+      850,
+      851,
+      852,
+      855,
+      866,
+      1151
+    ],
+    "weight_denominator": 10000,
+    "atom_square_sum_upper_exact": "3644523925571939443/25000000000000000000",
+    "atom_square_sum_upper_billionths": "145780958"
+  }
+}
