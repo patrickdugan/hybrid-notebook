@@ -17,6 +17,9 @@ open ECDSAAdd.Arithmetic
 
 noncomputable section
 
+-- Concrete register offsets require conversion of 256-element lists.
+set_option maxRecDepth 4096
+
 /-- The fixed interface's postcondition determines the entire basis state. -/
 theorem encodes_unique {b : Bool} {R : Point} {s t : BasisState}
     (hs : encodes b R s) (ht : encodes b R t) : s = t := by
@@ -56,7 +59,7 @@ theorem encodes_unique {b : Bool} {R : Point} {s t : BasisState}
   · apply (regValue_eq_iff point.x s t).mp hvals.2.1 w
     change w ∈ (List.range 256).map (· + 2)
     have hone : 1 ≤ w := Nat.succ_le_of_lt (Nat.pos_of_ne_zero h0)
-    have hwlo : 2 ≤ w := Nat.succ_le_of_lt (lt_of_le_of_ne hone h1.symm)
+    have hwlo : 2 ≤ w := Nat.succ_le_of_lt (lt_of_le_of_ne hone (fun h => h1 h.symm))
     have hidx : w - 2 < 256 := Nat.sub_lt_sub_right hwlo hx
     have heq : w - 2 + 2 = w := Nat.sub_add_cancel hwlo
     exact List.mem_map.mpr ⟨w-2, List.mem_range.mpr hidx, heq⟩
@@ -334,6 +337,7 @@ theorem regValue_of_bits (r : List Wire) (s : BasisState) (v : Nat)
 theorem shifted_getD (o k i : Nat) (hi : i < k) :
     ((List.range k).map (· + o)).getD i 0 = i+o := by
   rw [List.getD_eq_getElem?_getD, List.getElem?_map, List.getElem?_range hi]
+  rfl
 
 def layoutBits (b finite : Bool) (x y : Nat) : BasisState :=
   fun w => if w = 0 then b else if w = 1 then finite else
@@ -448,7 +452,7 @@ theorem canonical_encodes (b : Bool) (R : Point) : encodes b R (canonicalBasis b
   change (layoutBits b (pointDatum R).1 (pointDatum R).2.1 (pointDatum R).2.2 point.finite,
     regValue point.x (layoutBits b (pointDatum R).1 (pointDatum R).2.1 (pointDatum R).2.2),
     regValue point.y (layoutBits b (pointDatum R).1 (pointDatum R).2.1 (pointDatum R).2.2)) = pointDatum R
-  rw [hx,hy] <;> rfl
+  rw [hx,hy]; rfl
 
 theorem canonicalBasis_injective : Function.Injective
     (fun u : Bool × Point => canonicalBasis u.1 u.2) := by
