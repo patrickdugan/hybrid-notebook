@@ -30,7 +30,7 @@ test "$(git hash-object "$tmp/src/StoppingMemory.lean")" = 09fd6b6b6172c80a8c5c1
 cp "$root/"*.lean "$tmp/src/"
 lake env bash -euo pipefail -c '
   export LEAN_PATH="$2:$LEAN_PATH"
-  for name in MemoryFidelity MemoryFrontier StoppingMemory CyclicInstrument StoppedChannel; do
+  for name in MemoryFidelity MemoryFrontier StoppingMemory CyclicInstrument StoppedChannel CyclicMixture StoppedAttain; do
     lean --root="$1" -DwarningAsError=true -o "$2/$name.olean" "$1/$name.lean" 2>&1 | tee "$2/$name.log"
   done
 ' _ "$tmp/src" "$tmp/olean"
@@ -40,7 +40,7 @@ from pathlib import Path
 root,temp=map(Path,sys.argv[1:])
 allowed={"propext","Classical.choice","Quot.sound"}
 new=0
-for mod in ("MemoryFidelity","MemoryFrontier","StoppingMemory","CyclicInstrument","StoppedChannel"):
+for mod in ("MemoryFidelity","MemoryFrontier","StoppingMemory","CyclicInstrument","StoppedChannel","CyclicMixture","StoppedAttain"):
     expected=set(re.findall(r"(?m)^#print axioms (\S+)$",(root/(mod+".lean")).read_text()))
     log=(temp/(mod+".log")).read_text()
     actual={}
@@ -54,7 +54,7 @@ for mod in ("MemoryFidelity","MemoryFrontier","StoppingMemory","CyclicInstrument
     for name,ax in actual.items():
         assert ax<=allowed,(name,ax-allowed)
     print(f"{mod}: {len(actual)} declarations passed")
-    if mod in ("CyclicInstrument","StoppedChannel"):
+    if mod in ("CyclicInstrument","StoppedChannel","CyclicMixture","StoppedAttain"):
         new+=len(actual)
 print(f"ECDSAFAIL07_LEAN_AXIOM_GATE_PASS ({new} new declarations)")
 PY
