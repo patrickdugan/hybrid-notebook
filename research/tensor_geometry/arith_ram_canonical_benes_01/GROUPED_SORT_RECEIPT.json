@@ -1,0 +1,2962 @@
+{
+  "status": "GROUPED_SORT_AND_TAG_PASS",
+  "literal_count_checks": 72,
+  "tag_count_checks": 25,
+  "physical_positive_controls": 291,
+  "physical_rejection_controls": 366,
+  "literal_examples": [
+    {
+      "n": 4,
+      "W": 2,
+      "m": 1,
+      "gates": 166,
+      "free": 0
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "m": 2,
+      "gates": 170,
+      "free": 2
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "m": 4,
+      "gates": 175,
+      "free": 8
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "m": 1,
+      "gates": 938,
+      "free": 0
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "m": 2,
+      "gates": 946,
+      "free": 4
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "m": 4,
+      "gates": 1012,
+      "free": 16
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "m": 8,
+      "gates": 1016,
+      "free": 32
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "m": 1,
+      "gates": 4074,
+      "free": 0
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "m": 2,
+      "gates": 4090,
+      "free": 8
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "m": 4,
+      "gates": 4190,
+      "free": 32
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "m": 8,
+      "gates": 4334,
+      "free": 64
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "m": 16,
+      "gates": 4356,
+      "free": 104
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "m": 1,
+      "gates": 15250,
+      "free": 0
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "m": 2,
+      "gates": 15282,
+      "free": 16
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "m": 4,
+      "gates": 15418,
+      "free": 64
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "m": 8,
+      "gates": 15418,
+      "free": 128
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "m": 16,
+      "gates": 15774,
+      "free": 208
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "m": 32,
+      "gates": 15872,
+      "free": 304
+    }
+  ],
+  "full_tile_fibers": [
+    {
+      "mode": "xor",
+      "permutations": 48,
+      "complete_support_assignments": 130,
+      "max_support_per_input": 9
+    },
+    {
+      "mode": "mux",
+      "permutations": 48,
+      "complete_support_assignments": 120,
+      "max_support_per_input": 9
+    }
+  ],
+  "tag_exact": {
+    "cases": 560,
+    "source_assignments": 143360,
+    "accepted": 25,
+    "rejected": 535,
+    "wrong_payload_controls": 24,
+    "inactive_zero_cases": 24,
+    "signed_gates": 287,
+    "bitonic_gates": 268
+  },
+  "tag_literal": [
+    {
+      "g": 2,
+      "w": 4,
+      "tile": 1,
+      "network": "bitonic",
+      "gates": 372,
+      "free": 0
+    },
+    {
+      "g": 2,
+      "w": 4,
+      "tile": 1,
+      "network": "odd_even",
+      "gates": 314,
+      "free": 0
+    },
+    {
+      "g": 2,
+      "w": 4,
+      "tile": 4,
+      "network": "odd_even",
+      "gates": 391,
+      "free": 8
+    },
+    {
+      "g": 3,
+      "w": 5,
+      "tile": 1,
+      "network": "bitonic",
+      "gates": 2032,
+      "free": 0
+    },
+    {
+      "g": 3,
+      "w": 5,
+      "tile": 1,
+      "network": "odd_even",
+      "gates": 1622,
+      "free": 0
+    },
+    {
+      "g": 3,
+      "w": 5,
+      "tile": 4,
+      "network": "odd_even",
+      "gates": 1776,
+      "free": 16
+    },
+    {
+      "g": 3,
+      "w": 5,
+      "tile": 8,
+      "network": "odd_even",
+      "gates": 1880,
+      "free": 32
+    },
+    {
+      "g": 4,
+      "w": 6,
+      "tile": 1,
+      "network": "bitonic",
+      "gates": 8640,
+      "free": 0
+    },
+    {
+      "g": 4,
+      "w": 6,
+      "tile": 1,
+      "network": "odd_even",
+      "gates": 6838,
+      "free": 0
+    },
+    {
+      "g": 4,
+      "w": 6,
+      "tile": 4,
+      "network": "odd_even",
+      "gates": 7146,
+      "free": 32
+    },
+    {
+      "g": 4,
+      "w": 6,
+      "tile": 8,
+      "network": "odd_even",
+      "gates": 7194,
+      "free": 64
+    },
+    {
+      "g": 4,
+      "w": 6,
+      "tile": 16,
+      "network": "odd_even",
+      "gates": 7204,
+      "free": 104
+    },
+    {
+      "g": 5,
+      "w": 7,
+      "tile": 1,
+      "network": "bitonic",
+      "gates": 31584,
+      "free": 0
+    },
+    {
+      "g": 5,
+      "w": 7,
+      "tile": 1,
+      "network": "odd_even",
+      "gates": 25214,
+      "free": 0
+    },
+    {
+      "g": 5,
+      "w": 7,
+      "tile": 4,
+      "network": "odd_even",
+      "gates": 25830,
+      "free": 64
+    },
+    {
+      "g": 5,
+      "w": 7,
+      "tile": 8,
+      "network": "odd_even",
+      "gates": 25606,
+      "free": 128
+    },
+    {
+      "g": 5,
+      "w": 7,
+      "tile": 16,
+      "network": "odd_even",
+      "gates": 24954,
+      "free": 208
+    },
+    {
+      "g": 5,
+      "w": 7,
+      "tile": 32,
+      "network": "odd_even",
+      "gates": 24320,
+      "free": 304
+    },
+    {
+      "g": 6,
+      "w": 8,
+      "tile": 1,
+      "network": "bitonic",
+      "gates": 104384,
+      "free": 0
+    },
+    {
+      "g": 6,
+      "w": 8,
+      "tile": 1,
+      "network": "odd_even",
+      "gates": 84518,
+      "free": 0
+    },
+    {
+      "g": 6,
+      "w": 8,
+      "tile": 4,
+      "network": "odd_even",
+      "gates": 85750,
+      "free": 128
+    },
+    {
+      "g": 6,
+      "w": 8,
+      "tile": 8,
+      "network": "odd_even",
+      "gates": 84662,
+      "free": 256
+    },
+    {
+      "g": 6,
+      "w": 8,
+      "tile": 16,
+      "network": "odd_even",
+      "gates": 82014,
+      "free": 416
+    },
+    {
+      "g": 6,
+      "w": 8,
+      "tile": 32,
+      "network": "odd_even",
+      "gates": 78666,
+      "free": 608
+    },
+    {
+      "g": 6,
+      "w": 8,
+      "tile": 64,
+      "network": "odd_even",
+      "gates": 75560,
+      "free": 832
+    }
+  ],
+  "matched_g7": [
+    {
+      "n": 16,
+      "W": 86,
+      "K": 21,
+      "bitonic": 87020,
+      "odd_even": 72570,
+      "previous_signed": 59051,
+      "arms": [
+        {
+          "total": 56026,
+          "tiles": 8,
+          "tile": 2,
+          "cut": 2,
+          "tile_gates": 852,
+          "merge_comparators": 55,
+          "merge_gates": 46750,
+          "final_order_gates": 2460,
+          "sources_per_tile": 1,
+          "total_routing_sources": 8,
+          "boundary_bits_per_tile": 344,
+          "composite": 72586,
+          "raw_source_bits": 8,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 8
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 8
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 8
+            },
+            {
+              "internal_cuts": 16,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 8
+            }
+          ]
+        },
+        {
+          "total": 57518,
+          "tiles": 4,
+          "tile": 4,
+          "cut": 4,
+          "tile_gates": 4627,
+          "merge_comparators": 43,
+          "merge_gates": 36550,
+          "final_order_gates": 2460,
+          "sources_per_tile": 6,
+          "total_routing_sources": 24,
+          "boundary_bits_per_tile": 688,
+          "composite": 74078,
+          "raw_source_bits": 24,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 6
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 24
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 24
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 24
+            },
+            {
+              "internal_cuts": 16,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 24
+            }
+          ]
+        },
+        {
+          "total": 53932,
+          "tiles": 2,
+          "tile": 8,
+          "cut": 8,
+          "tile_gates": 15111,
+          "merge_comparators": 25,
+          "merge_gates": 21250,
+          "final_order_gates": 2460,
+          "sources_per_tile": 20,
+          "total_routing_sources": 40,
+          "boundary_bits_per_tile": 1376,
+          "composite": 70492,
+          "raw_source_bits": 40,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 20
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 40
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 40
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 40
+            },
+            {
+              "internal_cuts": 16,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 40
+            }
+          ]
+        },
+        {
+          "total": 42491,
+          "tiles": 1,
+          "tile": 16,
+          "cut": 16,
+          "tile_gates": 42491,
+          "merge_comparators": 0,
+          "merge_gates": 0,
+          "final_order_gates": 0,
+          "sources_per_tile": 56,
+          "total_routing_sources": 56,
+          "boundary_bits_per_tile": 2752,
+          "composite": 59051,
+          "raw_source_bits": 56,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            },
+            {
+              "internal_cuts": 16,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 64,
+      "W": 88,
+      "K": 23,
+      "bitonic": 670412,
+      "odd_even": 556634,
+      "previous_signed": 355420,
+      "arms": [
+        {
+          "total": 490330,
+          "tiles": 32,
+          "tile": 2,
+          "cut": 2,
+          "tile_gates": 884,
+          "merge_comparators": 511,
+          "merge_gates": 450702,
+          "final_order_gates": 11340,
+          "sources_per_tile": 1,
+          "total_routing_sources": 32,
+          "boundary_bits_per_tile": 352,
+          "composite": 556698,
+          "raw_source_bits": 32,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 8
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 32
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 32
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 32
+            }
+          ]
+        },
+        {
+          "total": 496042,
+          "tiles": 16,
+          "tile": 4,
+          "cut": 4,
+          "tile_gates": 4771,
+          "merge_comparators": 463,
+          "merge_gates": 408366,
+          "final_order_gates": 11340,
+          "sources_per_tile": 6,
+          "total_routing_sources": 96,
+          "boundary_bits_per_tile": 704,
+          "composite": 562410,
+          "raw_source_bits": 96,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 6
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 48
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 96
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 96
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 96
+            }
+          ]
+        },
+        {
+          "total": 480546,
+          "tiles": 8,
+          "tile": 8,
+          "cut": 8,
+          "tile_gates": 15543,
+          "merge_comparators": 391,
+          "merge_gates": 344862,
+          "final_order_gates": 11340,
+          "sources_per_tile": 20,
+          "total_routing_sources": 160,
+          "boundary_bits_per_tile": 1408,
+          "composite": 546914,
+          "raw_source_bits": 160,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 20
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 160
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 160
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 160
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 160
+            }
+          ]
+        },
+        {
+          "total": 442510,
+          "tiles": 4,
+          "tile": 16,
+          "cut": 16,
+          "tile_gates": 43627,
+          "merge_comparators": 291,
+          "merge_gates": 256662,
+          "final_order_gates": 11340,
+          "sources_per_tile": 56,
+          "total_routing_sources": 224,
+          "boundary_bits_per_tile": 2816,
+          "composite": 508878,
+          "raw_source_bits": 224,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 224
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 224
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 224
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 224
+            }
+          ]
+        },
+        {
+          "total": 382682,
+          "tiles": 2,
+          "tile": 32,
+          "cut": 16,
+          "tile_gates": 114670,
+          "merge_comparators": 161,
+          "merge_gates": 142002,
+          "final_order_gates": 11340,
+          "sources_per_tile": 208,
+          "total_routing_sources": 416,
+          "boundary_bits_per_tile": 5632,
+          "composite": 449050,
+          "raw_source_bits": 416,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 208
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 416
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 416
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 416
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 416
+            }
+          ]
+        },
+        {
+          "total": 289052,
+          "tiles": 1,
+          "tile": 64,
+          "cut": 16,
+          "tile_gates": 289052,
+          "merge_comparators": 0,
+          "merge_gates": 0,
+          "final_order_gates": 0,
+          "sources_per_tile": 640,
+          "total_routing_sources": 640,
+          "boundary_bits_per_tile": 11264,
+          "composite": 355420,
+          "raw_source_bits": 640,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 640
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 256,
+      "W": 90,
+      "K": 25,
+      "bitonic": 4527676,
+      "odd_even": 3824810,
+      "previous_signed": 2011088,
+      "arms": [
+        {
+          "total": 3559082,
+          "tiles": 128,
+          "tile": 2,
+          "cut": 2,
+          "tile_gates": 916,
+          "merge_comparators": 3711,
+          "merge_gates": 3391854,
+          "final_order_gates": 49980,
+          "sources_per_tile": 1,
+          "total_routing_sources": 128,
+          "boundary_bits_per_tile": 360,
+          "composite": 3825066,
+          "raw_source_bits": 128,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 8
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 64
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 128,
+              "extra_source_bound": 128
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 128,
+              "extra_source_bound": 128
+            }
+          ]
+        },
+        {
+          "total": 3580906,
+          "tiles": 64,
+          "tile": 4,
+          "cut": 4,
+          "tile_gates": 4915,
+          "merge_comparators": 3519,
+          "merge_gates": 3216366,
+          "final_order_gates": 49980,
+          "sources_per_tile": 6,
+          "total_routing_sources": 384,
+          "boundary_bits_per_tile": 720,
+          "composite": 3846890,
+          "raw_source_bits": 384,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 6
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 48
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 384
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 384
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 384
+            }
+          ]
+        },
+        {
+          "total": 3514314,
+          "tiles": 32,
+          "tile": 8,
+          "cut": 8,
+          "tile_gates": 15975,
+          "merge_comparators": 3231,
+          "merge_gates": 2953134,
+          "final_order_gates": 49980,
+          "sources_per_tile": 20,
+          "total_routing_sources": 640,
+          "boundary_bits_per_tile": 1440,
+          "composite": 3780298,
+          "raw_source_bits": 640,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 20
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 160
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 640
+            }
+          ]
+        },
+        {
+          "total": 3353722,
+          "tiles": 16,
+          "tile": 16,
+          "cut": 16,
+          "tile_gates": 44763,
+          "merge_comparators": 2831,
+          "merge_gates": 2587534,
+          "final_order_gates": 49980,
+          "sources_per_tile": 56,
+          "total_routing_sources": 896,
+          "boundary_bits_per_tile": 2880,
+          "composite": 3619706,
+          "raw_source_bits": 896,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 448
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 896
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 896
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 896
+            }
+          ]
+        },
+        {
+          "total": 3101994,
+          "tiles": 8,
+          "tile": 32,
+          "cut": 16,
+          "tile_gates": 117470,
+          "merge_comparators": 2311,
+          "merge_gates": 2112254,
+          "final_order_gates": 49980,
+          "sources_per_tile": 208,
+          "total_routing_sources": 1664,
+          "boundary_bits_per_tile": 5760,
+          "composite": 3367978,
+          "raw_source_bits": 1664,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 208
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 1664
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 1664
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 1664
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 1664
+            }
+          ]
+        },
+        {
+          "total": 2756386,
+          "tiles": 4,
+          "tile": 64,
+          "cut": 16,
+          "tile_gates": 295692,
+          "merge_comparators": 1667,
+          "merge_gates": 1523638,
+          "final_order_gates": 49980,
+          "sources_per_tile": 640,
+          "total_routing_sources": 2560,
+          "boundary_bits_per_tile": 11520,
+          "composite": 3022370,
+          "raw_source_bits": 2560,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 2560
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 2560
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 2560
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 2560
+            }
+          ]
+        },
+        {
+          "total": 2319614,
+          "tiles": 2,
+          "tile": 128,
+          "cut": 16,
+          "tile_gates": 724888,
+          "merge_comparators": 897,
+          "merge_gates": 819858,
+          "final_order_gates": 49980,
+          "sources_per_tile": 1792,
+          "total_routing_sources": 3584,
+          "boundary_bits_per_tile": 23040,
+          "composite": 2585598,
+          "raw_source_bits": 3584,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1792
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 3584
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 3584
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 3584
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 3584
+            }
+          ]
+        },
+        {
+          "total": 1745104,
+          "tiles": 1,
+          "tile": 256,
+          "cut": 16,
+          "tile_gates": 1745104,
+          "merge_comparators": 0,
+          "merge_gates": 0,
+          "final_order_gates": 0,
+          "sources_per_tile": 4736,
+          "total_routing_sources": 4736,
+          "boundary_bits_per_tile": 46080,
+          "composite": 2011088,
+          "raw_source_bits": 4736,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 4736
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 4736
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 4736
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 4736
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 4736
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 1024,
+      "W": 92,
+      "K": 27,
+      "bitonic": 27922220,
+      "odd_even": 24046458,
+      "previous_signed": 10987984,
+      "arms": [
+        {
+          "total": 22981498,
+          "tiles": 512,
+          "tile": 2,
+          "cut": 2,
+          "tile_gates": 948,
+          "merge_comparators": 23551,
+          "merge_gates": 22279246,
+          "final_order_gates": 216876,
+          "sources_per_tile": 1,
+          "total_routing_sources": 512,
+          "boundary_bits_per_tile": 368,
+          "composite": 24047482,
+          "raw_source_bits": 512,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 8
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 64
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 256
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 512,
+              "extra_source_bound": 512
+            }
+          ]
+        },
+        {
+          "total": 23064698,
+          "tiles": 256,
+          "tile": 4,
+          "cut": 4,
+          "tile_gates": 5059,
+          "merge_comparators": 22783,
+          "merge_gates": 21552718,
+          "final_order_gates": 216876,
+          "sources_per_tile": 6,
+          "total_routing_sources": 1536,
+          "boundary_bits_per_tile": 736,
+          "composite": 24130682,
+          "raw_source_bits": 1536,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 6
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 48
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 384
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 1536
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 1536
+            }
+          ]
+        },
+        {
+          "total": 22779898,
+          "tiles": 128,
+          "tile": 8,
+          "cut": 8,
+          "tile_gates": 16407,
+          "merge_comparators": 21631,
+          "merge_gates": 20462926,
+          "final_order_gates": 216876,
+          "sources_per_tile": 20,
+          "total_routing_sources": 2560,
+          "boundary_bits_per_tile": 1472,
+          "composite": 23845882,
+          "raw_source_bits": 2560,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 20
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 160
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 1280
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 128,
+              "extra_source_bound": 2560
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 128,
+              "extra_source_bound": 2560
+            }
+          ]
+        },
+        {
+          "total": 22103738,
+          "tiles": 64,
+          "tile": 16,
+          "cut": 16,
+          "tile_gates": 45899,
+          "merge_comparators": 20031,
+          "merge_gates": 18949326,
+          "final_order_gates": 216876,
+          "sources_per_tile": 56,
+          "total_routing_sources": 3584,
+          "boundary_bits_per_tile": 2944,
+          "composite": 23169722,
+          "raw_source_bits": 3584,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 448
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 3584
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 3584
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 3584
+            }
+          ]
+        },
+        {
+          "total": 21047162,
+          "tiles": 32,
+          "tile": 32,
+          "cut": 16,
+          "tile_gates": 120270,
+          "merge_comparators": 17951,
+          "merge_gates": 16981646,
+          "final_order_gates": 216876,
+          "sources_per_tile": 208,
+          "total_routing_sources": 6656,
+          "boundary_bits_per_tile": 5888,
+          "composite": 22113146,
+          "raw_source_bits": 6656,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 208
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 1664
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 6656
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 6656
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 6656
+            }
+          ]
+        },
+        {
+          "total": 19598938,
+          "tiles": 16,
+          "tile": 64,
+          "cut": 16,
+          "tile_gates": 302332,
+          "merge_comparators": 15375,
+          "merge_gates": 14544750,
+          "final_order_gates": 216876,
+          "sources_per_tile": 640,
+          "total_routing_sources": 10240,
+          "boundary_bits_per_tile": 11776,
+          "composite": 20664922,
+          "raw_source_bits": 10240,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 5120
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 10240
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 10240
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 10240
+            }
+          ]
+        },
+        {
+          "total": 17769802,
+          "tiles": 8,
+          "tile": 128,
+          "cut": 16,
+          "tile_gates": 740232,
+          "merge_comparators": 12295,
+          "merge_gates": 11631070,
+          "final_order_gates": 216876,
+          "sources_per_tile": 1792,
+          "total_routing_sources": 14336,
+          "boundary_bits_per_tile": 23552,
+          "composite": 18835786,
+          "raw_source_bits": 14336,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1792
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 14336
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 14336
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 14336
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 14336
+            }
+          ]
+        },
+        {
+          "total": 15573314,
+          "tiles": 4,
+          "tile": 256,
+          "cut": 16,
+          "tile_gates": 1779904,
+          "merge_comparators": 8707,
+          "merge_gates": 8236822,
+          "final_order_gates": 216876,
+          "sources_per_tile": 4736,
+          "total_routing_sources": 18944,
+          "boundary_bits_per_tile": 47104,
+          "composite": 16639298,
+          "raw_source_bits": 18944,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 4736
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 18944
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 18944
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 18944
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 18944
+            }
+          ]
+        },
+        {
+          "total": 13024446,
+          "tiles": 2,
+          "tile": 512,
+          "cut": 16,
+          "tile_gates": 4223728,
+          "merge_comparators": 4609,
+          "merge_gates": 4360114,
+          "final_order_gates": 216876,
+          "sources_per_tile": 12032,
+          "total_routing_sources": 24064,
+          "boundary_bits_per_tile": 94208,
+          "composite": 14090430,
+          "raw_source_bits": 24064,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 12032
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 24064
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 24064
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 24064
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 24064
+            }
+          ]
+        },
+        {
+          "total": 9922000,
+          "tiles": 1,
+          "tile": 1024,
+          "cut": 16,
+          "tile_gates": 9922000,
+          "merge_comparators": 0,
+          "merge_gates": 0,
+          "final_order_gates": 0,
+          "sources_per_tile": 29696,
+          "total_routing_sources": 29696,
+          "boundary_bits_per_tile": 188416,
+          "composite": 10987984,
+          "raw_source_bits": 29696,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 29696
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 29696
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 29696
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 29696
+            },
+            {
+              "internal_cuts": 1024,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 29696
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4096,
+      "W": 94,
+      "K": 29,
+      "bitonic": 161435420,
+      "odd_even": 141405002,
+      "previous_signed": 58599936,
+      "arms": [
+        {
+          "total": 137136970,
+          "tiles": 2048,
+          "tile": 2,
+          "cut": 2,
+          "tile_gates": 980,
+          "merge_comparators": 137215,
+          "merge_gates": 134196270,
+          "final_order_gates": 933660,
+          "sources_per_tile": 1,
+          "total_routing_sources": 2048,
+          "boundary_bits_per_tile": 376,
+          "composite": 141409098,
+          "raw_source_bits": 2048,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 8
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 64
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 256
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 2048,
+              "extra_source_bound": 2048
+            }
+          ]
+        },
+        {
+          "total": 137453386,
+          "tiles": 1024,
+          "tile": 4,
+          "cut": 4,
+          "tile_gates": 5203,
+          "merge_comparators": 134143,
+          "merge_gates": 131191854,
+          "final_order_gates": 933660,
+          "sources_per_tile": 6,
+          "total_routing_sources": 6144,
+          "boundary_bits_per_tile": 752,
+          "composite": 141725514,
+          "raw_source_bits": 6144,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 6
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 48
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 384
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 1536
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 1024,
+              "extra_source_bound": 6144
+            }
+          ]
+        },
+        {
+          "total": 136240458,
+          "tiles": 512,
+          "tile": 8,
+          "cut": 8,
+          "tile_gates": 16839,
+          "merge_comparators": 129535,
+          "merge_gates": 126685230,
+          "final_order_gates": 933660,
+          "sources_per_tile": 20,
+          "total_routing_sources": 10240,
+          "boundary_bits_per_tile": 1504,
+          "composite": 140512586,
+          "raw_source_bits": 10240,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 20
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 160
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 1280
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 5120
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 512,
+              "extra_source_bound": 10240
+            }
+          ]
+        },
+        {
+          "total": 133400650,
+          "tiles": 256,
+          "tile": 16,
+          "cut": 16,
+          "tile_gates": 47035,
+          "merge_comparators": 123135,
+          "merge_gates": 120426030,
+          "final_order_gates": 933660,
+          "sources_per_tile": 56,
+          "total_routing_sources": 14336,
+          "boundary_bits_per_tile": 3008,
+          "composite": 137672778,
+          "raw_source_bits": 14336,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 448
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 3584
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 14336
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 14336
+            }
+          ]
+        },
+        {
+          "total": 128975690,
+          "tiles": 128,
+          "tile": 32,
+          "cut": 16,
+          "tile_gates": 123070,
+          "merge_comparators": 114815,
+          "merge_gates": 112289070,
+          "final_order_gates": 933660,
+          "sources_per_tile": 208,
+          "total_routing_sources": 26624,
+          "boundary_bits_per_tile": 6016,
+          "composite": 133247818,
+          "raw_source_bits": 26624,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 208
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 1664
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 13312
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 128,
+              "extra_source_bound": 26624
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 128,
+              "extra_source_bound": 26624
+            }
+          ]
+        },
+        {
+          "total": 122919626,
+          "tiles": 64,
+          "tile": 64,
+          "cut": 16,
+          "tile_gates": 308972,
+          "merge_comparators": 104511,
+          "merge_gates": 102211758,
+          "final_order_gates": 933660,
+          "sources_per_tile": 640,
+          "total_routing_sources": 40960,
+          "boundary_bits_per_tile": 12032,
+          "composite": 127191754,
+          "raw_source_bits": 40960,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 5120
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 40960
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 40960
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 40960
+            }
+          ]
+        },
+        {
+          "total": 115274890,
+          "tiles": 32,
+          "tile": 128,
+          "cut": 16,
+          "tile_gates": 755576,
+          "merge_comparators": 92191,
+          "merge_gates": 90162798,
+          "final_order_gates": 933660,
+          "sources_per_tile": 1792,
+          "total_routing_sources": 57344,
+          "boundary_bits_per_tile": 24064,
+          "composite": 119547018,
+          "raw_source_bits": 57344,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1792
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 14336
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 57344
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 57344
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 57344
+            }
+          ]
+        },
+        {
+          "total": 106095466,
+          "tiles": 16,
+          "tile": 256,
+          "cut": 16,
+          "tile_gates": 1814704,
+          "merge_comparators": 77839,
+          "merge_gates": 76126542,
+          "final_order_gates": 933660,
+          "sources_per_tile": 4736,
+          "total_routing_sources": 75776,
+          "boundary_bits_per_tile": 48128,
+          "composite": 110367594,
+          "raw_source_bits": 75776,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 4736
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 37888
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 75776
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 75776
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 75776
+            }
+          ]
+        },
+        {
+          "total": 95441114,
+          "tiles": 8,
+          "tile": 512,
+          "cut": 16,
+          "tile_gates": 4301536,
+          "merge_comparators": 61447,
+          "merge_gates": 60095166,
+          "final_order_gates": 933660,
+          "sources_per_tile": 12032,
+          "total_routing_sources": 96256,
+          "boundary_bits_per_tile": 96256,
+          "composite": 99713242,
+          "raw_source_bits": 96256,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 12032
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 96256
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 96256
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 96256
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 96256
+            }
+          ]
+        },
+        {
+          "total": 83374482,
+          "tiles": 4,
+          "tile": 1024,
+          "cut": 16,
+          "tile_gates": 10094016,
+          "merge_comparators": 43011,
+          "merge_gates": 42064758,
+          "final_order_gates": 933660,
+          "sources_per_tile": 29696,
+          "total_routing_sources": 118784,
+          "boundary_bits_per_tile": 192512,
+          "composite": 87646610,
+          "raw_source_bits": 118784,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 29696
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 118784
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 118784
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 118784
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 118784
+            }
+          ]
+        },
+        {
+          "total": 69959662,
+          "tiles": 2,
+          "tile": 2048,
+          "cut": 16,
+          "tile_gates": 23496320,
+          "merge_comparators": 22529,
+          "merge_gates": 22033362,
+          "final_order_gates": 933660,
+          "sources_per_tile": 71680,
+          "total_routing_sources": 143360,
+          "boundary_bits_per_tile": 385024,
+          "composite": 74231790,
+          "raw_source_bits": 143360,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 71680
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 143360
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 143360
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 143360
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 143360
+            }
+          ]
+        },
+        {
+          "total": 54327808,
+          "tiles": 1,
+          "tile": 4096,
+          "cut": 16,
+          "tile_gates": 54327808,
+          "merge_comparators": 0,
+          "merge_gates": 0,
+          "final_order_gates": 0,
+          "sources_per_tile": 169984,
+          "total_routing_sources": 169984,
+          "boundary_bits_per_tile": 770048,
+          "composite": 58599936,
+          "raw_source_bits": 169984,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 169984
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 169984
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 169984
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 169984
+            },
+            {
+              "internal_cuts": 4096,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 169984
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 16384,
+      "W": 96,
+      "K": 31,
+      "bitonic": 889880332,
+      "odd_even": 790592282,
+      "previous_signed": 306588400,
+      "arms": [
+        {
+          "total": 773487386,
+          "tiles": 8192,
+          "tile": 2,
+          "cut": 2,
+          "tile_gates": 1012,
+          "merge_comparators": 753663,
+          "merge_gates": 761199630,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 1,
+          "total_routing_sources": 8192,
+          "boundary_bits_per_tile": 384,
+          "composite": 790608666,
+          "raw_source_bits": 8192,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 8
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 64
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 256
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 8192,
+              "extra_source_bound": 8192
+            }
+          ]
+        },
+        {
+          "total": 774687514,
+          "tiles": 4096,
+          "tile": 4,
+          "cut": 4,
+          "tile_gates": 5347,
+          "merge_comparators": 741375,
+          "merge_gates": 748788750,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 6,
+          "total_routing_sources": 24576,
+          "boundary_bits_per_tile": 768,
+          "composite": 791808794,
+          "raw_source_bits": 24576,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 6
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 48
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 384
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 1536
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 4096,
+              "extra_source_bound": 24576
+            }
+          ]
+        },
+        {
+          "total": 769540890,
+          "tiles": 2048,
+          "tile": 8,
+          "cut": 8,
+          "tile_gates": 17271,
+          "merge_comparators": 722943,
+          "merge_gates": 730172430,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 20,
+          "total_routing_sources": 40960,
+          "boundary_bits_per_tile": 1536,
+          "composite": 786662170,
+          "raw_source_bits": 40960,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 20
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 160
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 1280
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 5120
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 2048,
+              "extra_source_bound": 40960
+            }
+          ]
+        },
+        {
+          "total": 757640986,
+          "tiles": 1024,
+          "tile": 16,
+          "cut": 16,
+          "tile_gates": 48171,
+          "merge_comparators": 697343,
+          "merge_gates": 704316430,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 56,
+          "total_routing_sources": 57344,
+          "boundary_bits_per_tile": 3072,
+          "composite": 774762266,
+          "raw_source_bits": 57344,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 56
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 448
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 3584
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 14336
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 1024,
+              "extra_source_bound": 57344
+            }
+          ]
+        },
+        {
+          "total": 739146522,
+          "tiles": 512,
+          "tile": 32,
+          "cut": 16,
+          "tile_gates": 125870,
+          "merge_comparators": 664063,
+          "merge_gates": 670703630,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 208,
+          "total_routing_sources": 106496,
+          "boundary_bits_per_tile": 6144,
+          "composite": 756267802,
+          "raw_source_bits": 106496,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 208
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 1664
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 13312
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 53248
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 512,
+              "extra_source_bound": 106496
+            }
+          ]
+        },
+        {
+          "total": 713869594,
+          "tiles": 256,
+          "tile": 64,
+          "cut": 16,
+          "tile_gates": 315612,
+          "merge_comparators": 622847,
+          "merge_gates": 629075470,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 640,
+          "total_routing_sources": 163840,
+          "boundary_bits_per_tile": 12288,
+          "composite": 730990874,
+          "raw_source_bits": 163840,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 640
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 5120
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 40960
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 163840
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 256,
+              "extra_source_bound": 163840
+            }
+          ]
+        },
+        {
+          "total": 681977882,
+          "tiles": 128,
+          "tile": 128,
+          "cut": 16,
+          "tile_gates": 770920,
+          "merge_comparators": 573567,
+          "merge_gates": 579302670,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 1792,
+          "total_routing_sources": 229376,
+          "boundary_bits_per_tile": 24576,
+          "composite": 699099162,
+          "raw_source_bits": 229376,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 1792
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 14336
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 114688
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 128,
+              "extra_source_bound": 229376
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 128,
+              "extra_source_bound": 229376
+            }
+          ]
+        },
+        {
+          "total": 643686298,
+          "tiles": 64,
+          "tile": 256,
+          "cut": 16,
+          "tile_gates": 1849504,
+          "merge_comparators": 516159,
+          "merge_gates": 521320590,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 4736,
+          "total_routing_sources": 303104,
+          "boundary_bits_per_tile": 49152,
+          "composite": 660807578,
+          "raw_source_bits": 303104,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 4736
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 37888
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 303104
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 303104
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 64,
+              "extra_source_bound": 303104
+            }
+          ]
+        },
+        {
+          "total": 599233370,
+          "tiles": 32,
+          "tile": 512,
+          "cut": 16,
+          "tile_gates": 4379344,
+          "merge_comparators": 450591,
+          "merge_gates": 455096910,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 12032,
+          "total_routing_sources": 385024,
+          "boundary_bits_per_tile": 98304,
+          "composite": 616354650,
+          "raw_source_bits": 385024,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 12032
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 96256
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 385024
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 385024
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 32,
+              "extra_source_bound": 385024
+            }
+          ]
+        },
+        {
+          "total": 548869434,
+          "tiles": 16,
+          "tile": 1024,
+          "cut": 16,
+          "tile_gates": 10266032,
+          "merge_comparators": 376847,
+          "merge_gates": 380615470,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 29696,
+          "total_routing_sources": 475136,
+          "boundary_bits_per_tile": 196608,
+          "composite": 565990714,
+          "raw_source_bits": 475136,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 29696
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 237568
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 475136
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 475136
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 16,
+              "extra_source_bound": 475136
+            }
+          ]
+        },
+        {
+          "total": 492850730,
+          "tiles": 8,
+          "tile": 2048,
+          "cut": 16,
+          "tile_gates": 23873136,
+          "merge_comparators": 294919,
+          "merge_gates": 297868190,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 71680,
+          "total_routing_sources": 573440,
+          "boundary_bits_per_tile": 393216,
+          "composite": 509972010,
+          "raw_source_bits": 573440,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 71680
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 573440
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 573440
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 573440
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 8,
+              "extra_source_bound": 573440
+            }
+          ]
+        },
+        {
+          "total": 431436450,
+          "tiles": 4,
+          "tile": 4096,
+          "cut": 16,
+          "tile_gates": 55146992,
+          "merge_comparators": 204803,
+          "merge_gates": 206851030,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 169984,
+          "total_routing_sources": 679936,
+          "boundary_bits_per_tile": 786432,
+          "composite": 448557730,
+          "raw_source_bits": 679936,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 169984
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 679936
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 679936
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 679936
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 4,
+              "extra_source_bound": 679936
+            }
+          ]
+        },
+        {
+          "total": 364887262,
+          "tiles": 2,
+          "tile": 8192,
+          "cut": 16,
+          "tile_gates": 126663920,
+          "merge_comparators": 106497,
+          "merge_gates": 107561970,
+          "final_order_gates": 3997452,
+          "sources_per_tile": 397312,
+          "total_routing_sources": 794624,
+          "boundary_bits_per_tile": 1572864,
+          "composite": 382008542,
+          "raw_source_bits": 794624,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 397312
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 794624
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 794624
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 794624
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 2,
+              "extra_source_bound": 794624
+            }
+          ]
+        },
+        {
+          "total": 289467120,
+          "tiles": 1,
+          "tile": 16384,
+          "cut": 16,
+          "tile_gates": 289467120,
+          "merge_comparators": 0,
+          "merge_gates": 0,
+          "final_order_gates": 0,
+          "sources_per_tile": 917504,
+          "total_routing_sources": 917504,
+          "boundary_bits_per_tile": 3145728,
+          "composite": 306588400,
+          "raw_source_bits": 917504,
+          "dirty_bounds": [
+            {
+              "internal_cuts": 0,
+              "max_dirty_tiles": 0,
+              "extra_source_bound": 0
+            },
+            {
+              "internal_cuts": 1,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 917504
+            },
+            {
+              "internal_cuts": 8,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 917504
+            },
+            {
+              "internal_cuts": 64,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 917504
+            },
+            {
+              "internal_cuts": 256,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 917504
+            },
+            {
+              "internal_cuts": 16384,
+              "max_dirty_tiles": 1,
+              "extra_source_bound": 917504
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Exact unscaled tile tensors, deterministic merge, strict distinct keys. Tag including inactive branch tested exactly at g=2. Large matched G7 counts are composed models; independent tiles do not imply that the manuscript's substitution motifs respect tile boundaries."
+}
