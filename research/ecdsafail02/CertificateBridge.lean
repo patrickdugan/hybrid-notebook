@@ -53,10 +53,17 @@ theorem encodes_unique {b : Bool} {R : Point} {s t : BasisState}
   by_cases hx : w < 258
   · apply (regValue_eq_iff point.x s t).mp hvals.2.1 w
     change w ∈ (List.range 256).map (· + 2)
-    exact List.mem_map.mpr ⟨w-2, List.mem_range.mpr (by omega), by omega⟩
+    have hwlo : 2 ≤ w := by omega
+    have hidx : w - 2 < 256 := by omega
+    have heq : w - 2 + 2 = w := Nat.sub_add_cancel hwlo
+    exact List.mem_map.mpr ⟨w-2, List.mem_range.mpr hidx, heq⟩
   · apply (regValue_eq_iff point.y s t).mp hvals.2.2 w
     change w ∈ (List.range 256).map (· + 258)
-    exact List.mem_map.mpr ⟨w-258, List.mem_range.mpr (by omega), by omega⟩
+    have hwlo : 258 ≤ w := Nat.le_of_not_gt hx
+    have hwup : w < 514 := Nat.lt_of_not_ge hwork
+    have hidx : w - 258 < 256 := by omega
+    have heq : w - 258 + 258 = w := Nat.sub_add_cancel hwlo
+    exact List.mem_map.mpr ⟨w-258, List.mem_range.mpr hidx, heq⟩
 
 /-- Translation, including infinity, is a permutation independent of the program. -/
 def translation (C : Point) : (Bool × Point) ≃ (Bool × Point) where
@@ -248,7 +255,7 @@ theorem prefix_branch_gram {X : Type*} [DecidableEq X] {n l : Nat}
   by_cases hij : i = j
   · subst j
     rw [if_pos rfl, Finset.sum_eq_single (c.resultBits r (input i))]
-    · cases hs : (c.result r (input i)).phase <;> simp [hs, sign]
+    · cases (c.result r (input i)).phase <;> simp [sign]
     · intro y _ hy
       simp [hy]
     · simp
