@@ -120,14 +120,45 @@ function stationarySpectra(){
      const ins=(x,a)=>bit===0?2*x+a:x+4*a;
      ck(eq(add(M[ins(i,0)][ins(j,0)],M[ins(i,1)][ins(j,1)]),Q(i===j?1:0,4)),"adjacent maximally mixed");
    }
-   rows.push({signs:s,correlation:fmt(c),conjugated_correlation:fmt(d),spectrum:eig.map(fmt),purity:fmt(p),adjacent_reductions:"I/4"});
+   const classical=Array.from({length:8},(_,w)=>{
+     let p=Q(0);
+     for(let i=0;i<8;i++)for(let j=0;j<8;j++)p=add(p,mul(M[i][j],Q(parity((i^j)&w)?-1:1,8)));
+     ck(eq(p,Q(6-s[0]*s[2]*(parity(w&5)?-1:1),48)),"exact computational record distribution");
+     return p;
+   });
+   const parityMean=sum(classical.map((p,w)=>mul(p,Q(parity(w&5)?-1:1))));
+   ck(eq(parityMean,Q(-s[0]*s[2],6)),"next-nearest parity mean");
+   rows.push({signs:s,correlation:fmt(c),conjugated_correlation:fmt(d),spectrum:eig.map(fmt),purity:fmt(p),adjacent_reductions:"I/4",computational_probabilities:classical.map(fmt),record_parity_mean:fmt(parityMean)});
  }
  // e^(7/10)>2 by the first four Taylor terms, giving ln2<7/10.
  ck(6000n+4200n+1470n+343n>12000n,"ln2 rational upper");
- return {rows,uniform_entropy_deficit_lower:"17/630",adjacent_reduction_entries:256};
+ return {rows,uniform_entropy_deficit_lower:"17/630",adjacent_reduction_entries:256,computational_probability_checks:64};
+}
+function uniformParity(){
+ let reconstructed=0,signWords=0;
+ for(let L=3;L<=8;L++)for(let s=0;s<2**L;s++){
+   const counts=Array(2**(L-2)).fill(0);
+   for(let w=0;w<2**L;w++){
+     let y=0;
+     for(let i=0;i<L-2;i++)y|=((w>>i^w>>(i+2)^s>>i^s>>(i+2)^1)&1)<<i;
+     // Given the first two record bits and the signed edge bits,
+     // reconstruct all remaining bits in increasing temporal order.
+     let z=w&3;
+     for(let i=0;i<L-2;i++)z|=(((y>>i)^(z>>i)^(s>>i)^(s>>(i+2))^1)&1)<<(i+2);
+     ck(w===z,"signed path reconstruction");
+     counts[y]++;reconstructed++;
+   }
+   ck(counts.every(x=>x===4),"uniform signed edge bits");
+   signWords++;
+ }
+ // With mean 1/6, threshold 1/12, bounded score <=1,
+ // weight >= (1/6-1/12)/(1-1/12)=1/11.
+ ck(eq(mul(Q(1,11),sub(Q(1),Q(1,12))),sub(Q(1,6),Q(1,12))),"mass bound");
+ ck(eq(mul(Q(1,2),sq(Q(1,12))),Q(1,288)),"Chernoff exponent");
+ return {signWords,reconstructed,threshold:"1/12",mass_lower:"1/11",uniform_log_fraction_upper_per_edge:"-1/288"};
 }
 function run(){
  const c=certifiedTransfer();
- return {status:"PASS_EXACT_THREE_TIME_CARRY_LAW",parent:"d442a99c5d13fb4ba43f521ab60f58c4490b0a83",transfers:c.rows,recurrenceChecks:c.recurrenceChecks,independent:independent(c.lookup),stationary:stationarySpectra(),qpu_seconds:0,native_compilations:0};
+ return {status:"PASS_EXACT_THREE_TIME_CARRY_LAW",parent:"d442a99c5d13fb4ba43f521ab60f58c4490b0a83",transfers:c.rows,recurrenceChecks:c.recurrenceChecks,independent:independent(c.lookup),stationary:stationarySpectra(),uniformParity:uniformParity(),qpu_seconds:0,native_compilations:0};
 }
 if(typeof module!=="undefined"&&require.main===module)console.log(JSON.stringify(run(),null,2));
