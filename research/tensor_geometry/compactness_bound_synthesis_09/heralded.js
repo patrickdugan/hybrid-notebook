@@ -1,7 +1,7 @@
 "use strict";
 // CBS-09: root-specific almost-sure reachability and ideal heralded repeater resource/tail certificates.
 function main(core,prev){
- const {ok,R,add,sub,mul,cmp,fmt,parse,sum,dot,eqvec,validate,meter,buildCache,values,optimize,avalue}=core;
+ const {ok,R,add,sub,mul,div,cmp,fmt,parse,sum,dot,eqvec,validate,meter,buildCache,values,optimize,avalue}=core;
  function winning(g){
    validate(g);const t=g.n-1;let C=new Set(Array.from({length:g.n},(_,i)=>i)),layers=[];
    for(;;){
@@ -224,6 +224,37 @@ function main(core,prev){
    ok(K!==null&&quant.every(x=>x!==null)&&bestQuant.every(x=>x!==null),"tail horizon enough");
    return {expected:labels.map(v=>fmt(v[g.start])),steps:fmt(val.W[g.start]),quantile_failure_thresholds:qThreshold.map(fmt),policy_quantile_slots:quant,optimal_deadline_slots:bestQuant,block:{slots:K,alpha:fmt(alpha)},horizon:H,deadline_action_checks:bestChecks,samples};
  }
+ function staticFrontier(){
+   const rows=[];let checks=0,policyChecks=0,positiveCrossovers=0;
+   for(let a=1;a<8;a++)for(let b=a;b<8;b++){
+     const p=R(a,8),q=R(b,8),s=sub(add(p,q),mul(p,q)),ip=div(R(1),p),iq=div(R(1),q);
+     const serial=add(R(1),add(ip,iq)),parallel=sub(serial,div(R(1),s));
+     const A=add(R(4),add(mul(R(2),ip),mul(R(4),iq))),B=add(R(4),add(mul(R(4),ip),mul(R(2),iq))),C=mul(R(4),parallel);
+     ok(cmp(A,B)<=0,"slow-first area");
+     const theta=cmp(C,A)>0?div(p,mul(R(2),sub(s,mul(R(2),p)))):null;
+     if(theta)positiveCrossovers++;
+     const S={name:"static",phases:[[[a,8],[b,8]]]},g=repeater(S,[1,0,0,0]);
+     for(const [mask,time,area] of [[1,serial,A],[2,serial,B],[3,parallel,C]]){
+       const pi=g.actions.map((as,i)=>i===g.n-1?-1:as.findIndex(x=>x.label===(i===0?"ATTEMPT"+mask:i===1?"ATTEMPT2":i===2?"ATTEMPT1":"SWAP")));
+       ok(pi.slice(0,-1).every(i=>i>=0),"static policy");
+       const cache=buildCache(g,pi,meter(true)),val=values(cache,0);
+       const ar=dot(cache.F[0],pi.slice(0,-1).map((j,i)=>R(g.actions[i][j].resources[1])));
+       ok(cmp(val.W[0],time)===0&&cmp(ar,area)===0,"analytic policy parity");policyChecks++;
+     }
+     const prices=[R(0),R(1,16),R(1),R(2),...(theta?[div(theta,R(2)),theta,mul(R(2),theta)]:[])];
+     const checked=[];
+     for(const eta of new Map(prices.map(x=>[fmt(x),x])).values()){
+       const T=[Number(eta[1]),Number(eta[0]),0,0],h=repeater(S,T),x=solve(h);
+       const lines=[add(parallel,mul(eta,C)),add(serial,mul(eta,A)),add(serial,mul(eta,B))],best=lines.reduce((a,b)=>cmp(a,b)<=0?a:b);
+       ok(cmp(parse(x.root),mul(R(eta[1]),best))===0,"all-price analytic parity");checks++;
+       checked.push({eta:fmt(eta),optimal:fmt(best),first:x.h.actions[x.h.start][x.cert.policy[x.h.start]].label});
+     }
+     rows.push({p:fmt(p),q:fmt(q),parallel:{slots:fmt(parallel),area:fmt(C)},slow_first:{slots:fmt(serial),area:fmt(A)},fast_first:{slots:fmt(serial),area:fmt(B)},storage_crossover:theta===null?null:fmt(theta),checked});
+   }
+   const asym=rows.find(x=>x.p==="1/8"&&x.q==="7/8");
+   ok(asym.storage_crossover==="4/41","asymmetric threshold");
+   return {probability_pairs:rows.length,forced_policy_checks:policyChecks,tariff_checks:checks,positive_crossovers:positiveCrossovers,rows};
+ }
  function audit(){
    const cal=[
      {name:"balanced",phases:[[[1,2],[1,2]]]},
@@ -242,7 +273,7 @@ function main(core,prev){
      rows.push({calendar:S.name,tariff:tariff.name,prices:tariff.t,states:g.n,actions:g.actions.reduce((s,x)=>s+x.length,0),root:a.root,first,policy:a.cert.policy.map((x,i)=>x<0?"STOP":a.h.actions[i][x].label),cert:a.cert,cegar:a.cegar,worst:w,tail:p});
    }
    ok(rows[0].tail.steps==="11/3","balanced geometric maximum");
-   return {status:"CBS09_HERALDED_ROOT_PASS",scope:"ideal dyadic heralded Bell generation/swap macro slots; memory area excludes ancillas and controller",instruments:[...heralds.values()],swap:swapAudit(),coinChecks,root_controls:fixtures(),random:randomAudit(),calendars:cal,rows};
+   return {status:"CBS09_HERALDED_ROOT_PASS",scope:"ideal dyadic heralded Bell generation/swap macro slots; memory area excludes ancillas and controller",instruments:[...heralds.values()],swap:swapAudit(),coinChecks,root_controls:fixtures(),random:randomAudit(),static_frontier:staticFrontier(),calendars:cal,rows};
  }
  return {winning,verifyWinning,restrict,verify,solve,oracle,fixtures,randomAudit,herald,swapAudit,repeater,worst,tail,audit};
 }
