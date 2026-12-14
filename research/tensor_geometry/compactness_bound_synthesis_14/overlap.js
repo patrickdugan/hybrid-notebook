@@ -142,7 +142,7 @@ function main(core,prior){
      {...b,name:"life3-overlap",overlap:true},
      {...b,name:"life4-blocked",life:4},
      {...b,name:"life4-overlap",life:4,overlap:true},
-     {...b,name:"life3-overlap-noisy",overlap:true,noise:[253,1,1,1],target:"7/10",structureOnly:true}
+     {...b,name:"life3-overlap-noisy",overlap:true,noise:[253,1,1,1],target:"7/10"}
    ];
  }
  return {build,specs,posteriorAudit};
