@@ -1,0 +1,51 @@
+{
+  "status": "HN_MATH_05D_LEAN_VERIFIED",
+  "verified_commit": "c6c5d1d5c686e8b943be094c3cbfd543335b543b",
+  "workflow_run": 49397700500,
+  "workflow_job": 152038691140,
+  "job_conclusion": "success",
+  "mathlib": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+  "lean": "4.28.0",
+  "blobs": {
+    "WeightedTwoCut.lean": "41ab80ef49b119a470b5728aae4741d2b553fb36",
+    "verify.sh": "2d8730c0644ca02caa81b3f07fcd22535ccffb28",
+    "receipt.json": "5af7e476b83bc8dd8fcb718c7961c006cf4f28cc",
+    "exact_regression.mjs": "a5f27cd8e2dd82333427c2b8f2dad7fba2c708b4"
+  },
+  "axiom_reports": 5,
+  "reports": {
+    "WeightedTwoCut.overlap_same": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeightedTwoCut.prefix_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeightedTwoCut.two_cut_ledger": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeightedTwoCut.two_cut_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeightedTwoCut.two_cut_top_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "recompiled_parent_declarations": 66,
+  "exact_regression": "PASS",
+  "scope": "abstract weighted serial linear maps, public prefix masses and necessary bounds"
+}
