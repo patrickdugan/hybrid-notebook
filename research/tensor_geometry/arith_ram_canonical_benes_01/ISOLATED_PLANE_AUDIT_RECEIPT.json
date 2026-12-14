@@ -1,0 +1,764 @@
+{
+  "status": "ISOLATED_CONDITIONAL_AND_LOWER_PASS",
+  "structural": [
+    {
+      "g": 2,
+      "cut": 4,
+      "schedule": "",
+      "groups": 1,
+      "source_bits": 6,
+      "factors": 93,
+      "control_interfaces": 12
+    },
+    {
+      "g": 2,
+      "cut": 4,
+      "schedule": "",
+      "groups": 1,
+      "source_bits": 6,
+      "factors": 93,
+      "control_interfaces": 12
+    },
+    {
+      "g": 2,
+      "cut": 4,
+      "schedule": "",
+      "groups": 1,
+      "source_bits": 6,
+      "factors": 93,
+      "control_interfaces": 12
+    },
+    {
+      "g": 3,
+      "cut": 4,
+      "schedule": "P",
+      "groups": 2,
+      "source_bits": 36,
+      "factors": 686,
+      "control_interfaces": 48
+    },
+    {
+      "g": 3,
+      "cut": 4,
+      "schedule": "S",
+      "groups": 2,
+      "source_bits": 28,
+      "factors": 524,
+      "control_interfaces": 48
+    },
+    {
+      "g": 3,
+      "cut": 4,
+      "schedule": "P",
+      "groups": 2,
+      "source_bits": 36,
+      "factors": 686,
+      "control_interfaces": 48
+    },
+    {
+      "g": 4,
+      "cut": 4,
+      "schedule": "PP",
+      "groups": 4,
+      "source_bits": 136,
+      "factors": 3184,
+      "control_interfaces": 160
+    },
+    {
+      "g": 4,
+      "cut": 4,
+      "schedule": "SS",
+      "groups": 4,
+      "source_bits": 96,
+      "factors": 2200,
+      "control_interfaces": 160
+    },
+    {
+      "g": 4,
+      "cut": 4,
+      "schedule": "PS",
+      "groups": 4,
+      "source_bits": 120,
+      "factors": 2860,
+      "control_interfaces": 160
+    },
+    {
+      "g": 5,
+      "cut": 4,
+      "schedule": "PPP",
+      "groups": 8,
+      "source_bits": 432,
+      "factors": 12128,
+      "control_interfaces": 480
+    },
+    {
+      "g": 5,
+      "cut": 4,
+      "schedule": "SSS",
+      "groups": 8,
+      "source_bits": 288,
+      "factors": 7924,
+      "control_interfaces": 480
+    },
+    {
+      "g": 5,
+      "cut": 4,
+      "schedule": "PSP",
+      "groups": 8,
+      "source_bits": 384,
+      "factors": 10808,
+      "control_interfaces": 480
+    },
+    {
+      "g": 6,
+      "cut": 4,
+      "schedule": "PPPP",
+      "groups": 16,
+      "source_bits": 1248,
+      "factors": 41072,
+      "control_interfaces": 1344
+    },
+    {
+      "g": 6,
+      "cut": 4,
+      "schedule": "SSSS",
+      "groups": 16,
+      "source_bits": 800,
+      "factors": 25860,
+      "control_interfaces": 1344
+    },
+    {
+      "g": 6,
+      "cut": 4,
+      "schedule": "PSPS",
+      "groups": 16,
+      "source_bits": 1056,
+      "factors": 35304,
+      "control_interfaces": 1344
+    }
+  ],
+  "small": 256,
+  "smallAssignments": 2560,
+  "conditioned": [
+    {
+      "schedule": "PP",
+      "name": "uncut",
+      "cuts": [],
+      "values": [],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "1",
+      "absolute": "1",
+      "factorized_assignments": "16777216",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 16,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "0",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "1",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "PP",
+      "name": "master_unchanged",
+      "cuts": [
+        16
+      ],
+      "values": [
+        0
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "1",
+      "absolute": "1",
+      "factorized_assignments": "16777216",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 16,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "0",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "1",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "PP",
+      "name": "master_flipped",
+      "cuts": [
+        16
+      ],
+      "values": [
+        1
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "0",
+      "absolute": "0",
+      "factorized_assignments": "16777216",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 16,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "0",
+          "source_bits": 4,
+          "net": 0,
+          "absolute": 0
+        },
+        {
+          "plane": "1",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "PP",
+      "name": "root_predicate",
+      "cuts": [
+        1058
+      ],
+      "values": [
+        1
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 8,
+      "outside": 1,
+      "signed": "4",
+      "absolute": "4",
+      "factorized_assignments": "16777216",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 16,
+          "net": 4,
+          "absolute": 4
+        },
+        {
+          "plane": "0",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "1",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "PP",
+      "name": "master_plus_predicate",
+      "cuts": [
+        16,
+        1058
+      ],
+      "values": [
+        1,
+        1
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 8,
+      "outside": 1,
+      "signed": "0",
+      "absolute": "0",
+      "factorized_assignments": "16777216",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 16,
+          "net": 4,
+          "absolute": 4
+        },
+        {
+          "plane": "0",
+          "source_bits": 4,
+          "net": 0,
+          "absolute": 0
+        },
+        {
+          "plane": "1",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "SP",
+      "name": "uncut",
+      "cuts": [],
+      "values": [],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "1",
+      "absolute": "9",
+      "factorized_assignments": "65536",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 8,
+          "net": 1,
+          "absolute": 9
+        },
+        {
+          "plane": "0",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "1",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "SP",
+      "name": "master_unchanged",
+      "cuts": [
+        16
+      ],
+      "values": [
+        0
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "1",
+      "absolute": "9",
+      "factorized_assignments": "65536",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 8,
+          "net": 1,
+          "absolute": 9
+        },
+        {
+          "plane": "0",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "1",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "SP",
+      "name": "master_flipped",
+      "cuts": [
+        16
+      ],
+      "values": [
+        1
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "0",
+      "absolute": "0",
+      "factorized_assignments": "65536",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 8,
+          "net": 1,
+          "absolute": 9
+        },
+        {
+          "plane": "0",
+          "source_bits": 4,
+          "net": 0,
+          "absolute": 0
+        },
+        {
+          "plane": "1",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "SP",
+      "name": "coherent_port_flip",
+      "cuts": [
+        2
+      ],
+      "values": [
+        1
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "0",
+      "absolute": "0",
+      "factorized_assignments": "65536",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 8,
+          "net": 0,
+          "absolute": 0
+        },
+        {
+          "plane": "0",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "1",
+          "source_bits": 4,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "SS",
+      "name": "uncut",
+      "cuts": [],
+      "values": [],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "1",
+      "absolute": "9",
+      "factorized_assignments": "4096",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 8,
+          "net": 1,
+          "absolute": 9
+        },
+        {
+          "plane": "0",
+          "source_bits": 2,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "1",
+          "source_bits": 2,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "SS",
+      "name": "master_unchanged",
+      "cuts": [
+        16
+      ],
+      "values": [
+        0
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "1",
+      "absolute": "9",
+      "factorized_assignments": "4096",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 8,
+          "net": 1,
+          "absolute": 9
+        },
+        {
+          "plane": "0",
+          "source_bits": 2,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "1",
+          "source_bits": 2,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "SS",
+      "name": "master_flipped",
+      "cuts": [
+        16
+      ],
+      "values": [
+        1
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "0",
+      "absolute": "0",
+      "factorized_assignments": "4096",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 8,
+          "net": 1,
+          "absolute": 9
+        },
+        {
+          "plane": "0",
+          "source_bits": 2,
+          "net": 0,
+          "absolute": 0
+        },
+        {
+          "plane": "1",
+          "source_bits": 2,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    },
+    {
+      "schedule": "SS",
+      "name": "coherent_port_flip",
+      "cuts": [
+        2
+      ],
+      "values": [
+        1
+      ],
+      "branch": {
+        "wire": 16,
+        "planes": [
+          "",
+          "0"
+        ],
+        "also_outside": false
+      },
+      "damage": 0,
+      "outside": 1,
+      "signed": "0",
+      "absolute": "0",
+      "factorized_assignments": "4096",
+      "planes": [
+        {
+          "plane": "",
+          "source_bits": 8,
+          "net": 0,
+          "absolute": 0
+        },
+        {
+          "plane": "0",
+          "source_bits": 2,
+          "net": 1,
+          "absolute": 1
+        },
+        {
+          "plane": "1",
+          "source_bits": 2,
+          "net": 1,
+          "absolute": 1
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "n": 4,
+      "root_pair": 1,
+      "cut": 209,
+      "distinct_positive_witnesses": 2,
+      "log2_lower": 1,
+      "damage_bits": 4
+    },
+    {
+      "n": 8,
+      "root_pair": 3,
+      "cut": 1058,
+      "distinct_positive_witnesses": 4,
+      "log2_lower": 2,
+      "damage_bits": 8
+    },
+    {
+      "n": 16,
+      "root_pair": 7,
+      "cut": 3772,
+      "distinct_positive_witnesses": 8,
+      "log2_lower": 3,
+      "damage_bits": 12
+    },
+    {
+      "n": 32,
+      "root_pair": 15,
+      "cut": 11682,
+      "distinct_positive_witnesses": 16,
+      "log2_lower": 4,
+      "damage_bits": 16
+    },
+    {
+      "n": 64,
+      "root_pair": 31,
+      "cut": 33284,
+      "distinct_positive_witnesses": 32,
+      "log2_lower": 5,
+      "damage_bits": 20
+    },
+    {
+      "n": 128,
+      "root_pair": 63,
+      "cut": 89702,
+      "distinct_positive_witnesses": 64,
+      "log2_lower": 6,
+      "damage_bits": 24
+    },
+    {
+      "n": 256,
+      "root_pair": 127,
+      "cut": 232280,
+      "distinct_positive_witnesses": 128,
+      "log2_lower": 7,
+      "damage_bits": 28
+    }
+  ],
+  "multiple": {
+    "n": 16,
+    "pairs": [
+      6,
+      7
+    ],
+    "cuts": [
+      3723,
+      3772
+    ],
+    "distinct_positive_witnesses": 56
+  },
+  "scope": "Exact conditional sums at n=4,8; explicit positive witness lower bounds through n=256. Master bits and downstream cut bits fixed in conditional tests, not full free-source contraction at n=8 or larger."
+}

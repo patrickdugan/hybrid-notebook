@@ -189,7 +189,7 @@ function makeStudy(B,TABLE,make,M,core,glue,A){
    const direct=cut===2?0:n/cut*cached(["direct",cut,mode].join(),()=>directModule(cut,mode).count());
    if(cut>2)uses+=n/cut*swCount(cut);
    // ONE source with t exposed copies uses exactly t physical factors.
-   const source=uses,terminal=tagWidth===null?gateCost(b=>{const a=Array.from({length:n},()=>b.openWord(W));for(let i=1;i<n;i++)b.pin(b.gt(a[i].slice(0,K),a[i-1].slice(0,K)),1);}):n*W;
+   const source=uses,terminal=tagWidth===null?cached(["terminal",n,W,K].join(),()=>gateCost(b=>{const a=Array.from({length:n},()=>b.openWord(W));for(let i=1;i<n;i++)b.pin(b.gt(a[i].slice(0,K),a[i-1].slice(0,K)),1);})):n*W;
    return {total:gates+source+direct+terminal,routing:gates,master:source,direct,terminal,free,levels,cut,schedule};
  }
  function evalClosed(z,input,w){return B.prototype.evaluate.call(z.b,input,w,z.g);}
