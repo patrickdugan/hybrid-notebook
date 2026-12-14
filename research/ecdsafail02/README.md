@@ -184,3 +184,27 @@ the curve arithmetic or evaluating a cryptographic entrant.
 These finite checks are independent evidence for the layout and matrix
 identities, not Lean acceptance. The 42-declaration candidate remains
 pending until the current pinned compile and axiom audit finish cleanly.
+
+## Verified checkpoint
+
+The corrected companion passed the independent [Lean workflow](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49207664672)
+at commit f6f8dc73bb006de5cf871f814937d9a543d872cc. All 42 targeted
+declarations compiled with warnings as errors. Every axiom report contained
+only members of the allowlist. The complete extracted machine-readable
+[receipt](lean_receipt.json) includes the source and verifier blob pins,
+exact workflow identity, and declaration-by-declaration axiom sets.
+
+The last fixes addressed equality orientation, kernel conversion depth for
+the large fixed lists, an Option readback reduction, and a lint diagnostic.
+No theorem hypotheses or statements were weakened. The upstream dependency
+build completed 2,551 jobs, the exact layout/memory regression and the
+original toy regression passed, and the earlier offline workflow passed.
+
+This discharges the canonical clean-code embedding and exact complex-linear
+memory-factorization obligations in the stated model. The protected
+entrant's independent full judge replay and actual physical timing
+contract remain outside the verified gate. The approximate-channel and
+fixed-interval memory-time extension is developed separately in
+[PR #136](https://github.com/patrickdugan/hybrid-notebook/pull/136);
+that extension is an analytic proof with finite exact regression and
+does not inherit the 42-declaration Lean acceptance.
