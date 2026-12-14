@@ -114,30 +114,41 @@ function makeAudit(B,TABLE,make,M,core,cutAudit){
    let cases=0,nontrivial=0;const rows=[];
    function* perms(n){const a=Array.from({length:n},(_,i)=>i);function* rec(k){if(k===n){yield a.slice();return;}for(let j=k;j<n;j++){[a[k],a[j]]=[a[j],a[k]];yield*rec(k+1);[a[k],a[j]]=[a[j],a[k]];}}yield*rec(0);}
    for(const h of [2,4]){
-     let checked=0,max=0;
-     for(const T of perms(h))for(const removed of Array.from({length:2**h},(_,i)=>i)){
-       // Compute components of the remaining functional graph, then
-       // enumerate all h^(2h) root/rank vectors when h<=4. For h=4
-       // use exact factorized path enumeration rather than 65k*384.
+     let checked=0,maxP=0,maxS=0;
+     for(const T of perms(h))for(let bad=0;bad<2**h;bad++)for(let edges=0;edges<2**h;edges++){
+       let removed=edges;for(let p=0;p<h;p++)if((bad>>p&1)||(bad>>T[p]&1))removed|=1<<p;
        const incoming=Array(h).fill(-1),seen=new Set(),paths=[],cycles=[];
        for(let p=0;p<h;p++)if(!(removed>>p&1))incoming[T[p]]=p;
        for(let p=0;p<h;p++)if(incoming[p]===-1){let q=p,a=[];while(true){a.push(q);seen.add(q);if(removed>>q&1)break;q=T[q];}paths.push(a);}
        for(let p=0;p<h;p++)if(!seen.has(p)){let q=p,a=[];do{a.push(q);seen.add(q);q=T[q];}while(q!==p);cycles.push(a);}
-       must(paths.length===bits(removed,h).reduce((a,b)=>a+b,0),"path count");
-       const ok=(p,r,d)=>r<=p&&(d===0)===(p===r);
-       function pathCount(a,cycle){
-         let z=0;
-         // Independent exhaustive assignment of all labels on this
-         // component, including the last-to-first edge for a cycle.
-         function rec(i,v){if(i===a.length){if(!cycle||v.at(-1)[0]===v[0][0]&&(v[0][1]===0||v[0][1]===v.at(-1)[1]+1))z++;return;}
-           for(let r=0;r<h;r++)for(let d=0;d<h;d++)if(ok(a[i],r,d)&&(!i||v.at(-1)[0]===r&&(d===0||d===v.at(-1)[1]+1)))rec(i+1,[...v,[r,d]]);}
-         rec(0,[]);return z;
+       const E=bits(removed,h).reduce((a,b)=>a+b,0);
+       must(paths.length===E,"path count");
+       for(const orient of [0,Math.floor((2**h-1)/3)]){
+         const ok=(p,r,d)=>bad>>p&1||r<=p&&(d===0)===(p===r)&&(p!==r||!(orient>>p&1));
+         const localS=(p,r)=>bad>>p&1||r<p||r===p&&(orient>>p&1)===r%2;
+         function pathCount(a,cycle){
+           let z=0;
+           function rec(i,v){
+             if(i===a.length){if(!cycle||v.at(-1)[0]===v[0][0]&&(v[0][1]===0||v[0][1]===v.at(-1)[1]+1))z++;return;}
+             for(let r=0;r<h;r++)for(let d=0;d<h;d++)if(ok(a[i],r,d)&&(!i||v.at(-1)[0]===r&&(d===0||d===v.at(-1)[1]+1)))rec(i+1,[...v,[r,d]]);
+           }
+           rec(0,[]);return z;
+         }
+         const signedCount=a=>Array.from({length:h},(_,r)=>r).filter(r=>a.every(p=>localS(p,r))).length;
+         let pCount=1,sCount=1;
+         for(const a of cycles){
+           const z=pathCount(a,true),m=Math.min(...a),S=signedCount(a);
+           must(z===((orient>>m&1)?0:1),"clean P cycle");
+           must(S===m+((orient>>m&1)===m%2?1:0),"clean S cycle");
+           pCount*=z;sCount*=S;
+         }
+         for(const a of paths){const z=pathCount(a,false),S=signedCount(a);must(z<=h*h&&S<=h,"path bound");pCount*=z;sCount*=S;}
+         let Ah=1;for(let p=0;p<h;p++)Ah*=2*p+1;
+         must(pCount<=h**(2*E)&&sCount<=Ah*h**E,"whole fault bound");
+         if(pCount>1||sCount>1)nontrivial++;maxP=Math.max(maxP,pCount);maxS=Math.max(maxS,sCount);checked++;
        }
-       let v=1;for(const a of cycles){const z=pathCount(a,true);must(z===1,"clean cycle");v*=z;}
-       for(const a of paths){const z=pathCount(a,false);must(z<=h*h,"path bound");v*=z;}
-       must(v<=h**(2*paths.length),"whole fault bound");if(v>1)nontrivial++;max=Math.max(max,v);checked++;
      }
-     rows.push({h,cases:checked,max_label_assignments:max});cases+=checked;
+     rows.push({h,cases:checked,max_P_label_assignments:maxP,max_S_label_assignments:maxS});cases+=checked;
    }return {cases,nontrivial,rows};
  }
  function preflight(){
