@@ -1,6 +1,6 @@
 # HN-MATH-05B: weighted-source transcript obstruction
 
-Status: ANALYTIC_PROOF_AND_EXACT_REGRESSION_PASS.
+Status: HN_MATH_05B_LEAN_VERIFIED / EXACT_REGRESSION_PASS.
 Parent: 6ac5f1c3b583353cd8018c4e09e799a20468acf5 (flat-source
 transcript audit). This independent continuation concerns abstract
 finite-dimensional Hilbert spaces and necessary conditions on
@@ -126,6 +126,41 @@ Reproduce:
 Formalize the weighted rank bound and the trace-norm duality
 argument, preserving the all-vector normalization conditions,
 the actual private Kraus summation and the no-extra-side-information
-hypothesis. The flat-source Lean audit is separate. No new
-weighted-source Lean acceptance or physical resource measurement
-is claimed.
+hypothesis. The flat-source Lean audit is separate. The original Schatten-norm derivation is retained for comparison. The independently verified threshold proof below establishes the same necessary bounds for supplied finite spectral data. No physical resource measurement is claimed.
+
+## Verified elementary threshold proof
+
+The formal companion uses C_d(t) = d*t + sum_i max(lam_i-t,0)
+for any nonnegative threshold. Projection onto the branch range
+gives the weighted rank estimate by a fractional spectral budget.
+For the per-label alphabet estimate, split each spectral weight
+into min(lam_i,t) and max(lam_i-t,0). The clipped diagonal map
+has operator norm at most t; the scaled flat trace inequality
+bounds the Euclidean vector of its branch overlaps by d*t.
+The remaining contribution is bounded by its total spectral
+weight using the per-coordinate contraction and the triangle
+inequality. Their sum is C_d(t). A supplied top-set threshold
+certificate identifies the leading spectral mass.
+
+All 33 new declaration targets passed strict Lean compilation
+and the axiom audit at 1654d7cf99e10a001fb050c5f3e16a712c8c7e58
+in [workflow 49397135754](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49397135754).
+The same run rechecked 24 dependency declarations and the exact
+weighted receipt. [lean_receipt.json](lean_receipt.json) records
+all verified source hashes and declaration-level axiom reports.
+The first two strict attempts exposed parsing and lint issues;
+the final repair parenthesized the full summand. The proof
+accepts a supplied orthonormal basis, nonnegative normalized
+weights and explicit top-set certificates; the separate
+existence and diagonalization statements are not additional
+verified declarations in this module.
+
+For standalone kernel replay, fetch the pinned dependencies
+and use the matching Mathlib checkout:
+
+    git fetch origin 634dcac1864500d92a2f7d0c04f9a1bd9b488bd3
+    git fetch origin 6ac5f1c3b583353cd8018c4e09e799a20468acf5
+    bash research/hn_math_05_weighted/verify.sh /path/to/pinned/mathlib
+
+The formal results concern necessary information-preservation
+bounds, with no additional side-information path or device claim.
