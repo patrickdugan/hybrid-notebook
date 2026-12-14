@@ -1,0 +1,74 @@
+name: CBS-18 reusable proof contexts and prefix certificates
+on:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_18/**'
+      - '.github/workflows/cbs18.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_18/**'
+      - '.github/workflows/cbs18.yml'
+permissions:
+  contents: read
+jobs:
+  cpu-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - shard: controls
+            args: controls
+          - shard: serial-bundle
+            args: bundle
+          - shard: serial-replay
+            args: replay
+          - shard: cap3-full
+            args: case cap3-full
+          - shard: phase-two-slot
+            args: case phase-two-slot
+          - shard: cap4-full
+            args: case cap4-full
+          - shard: cap4-strict-full
+            args: case cap4-strict-full
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node audit.js ${{ matrix.args }} > /tmp/cbs18-receipt.json
+          diff -u ${{ matrix.shard }}.json /tmp/cbs18-receipt.json
+  timing-diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node audit.js bench
+  lean-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile and audit axioms
+        shell: bash
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_18
+        run: |
+          set -o pipefail
+          lean --version
+          lean PrefixCertificate.lean 2>&1 | tee /tmp/cbs18-lean.log
+          test "$(grep -c 'depends on axioms:\|does not depend on any axioms' /tmp/cbs18-lean.log)" -eq 8
+          ! grep -E 'sorryAx|declaration uses .sorry.' /tmp/cbs18-lean.log
