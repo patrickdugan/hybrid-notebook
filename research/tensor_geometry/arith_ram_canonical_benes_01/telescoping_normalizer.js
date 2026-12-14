@@ -99,7 +99,7 @@ function makeStudy(Builder,wordMake){
  }
  function inline(b,x,masks,mode){
    const a=module(x.length,x[0].length,masks,mode),c=a.b,mp=new Map();
-   c.inputs.forEach((v,i)=>mp.set(v,x.flat()[i]));
+   const flat=x.flat();c.inputs.forEach((v,i)=>mp.set(v,flat[i]));
    for(let i=0;i<c.d.length;i++)if(!mp.has(i))mp.set(i,b.sig());
    for(const g of c.g)b.emit(g.kind,g.a.map(x=>mp.get(x)),g.gen);
    b.frees.push(...c.frees.map(x=>mp.get(x)));
