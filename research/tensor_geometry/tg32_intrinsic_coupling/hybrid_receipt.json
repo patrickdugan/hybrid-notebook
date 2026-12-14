@@ -1,0 +1,2916 @@
+{
+  "schema": "tgb31-v1",
+  "tests": {
+    "oracleCases": 179,
+    "parentCases": 60,
+    "signedSlots": 234,
+    "transportChecks": 7124,
+    "oddTransports": 3445,
+    "scopeChecks": 4093,
+    "sectionChecks": 338,
+    "cacheBounds": 1603,
+    "recursivePlans": 6,
+    "treeLeafCalls": 19,
+    "enumLeafCalls": 3450,
+    "factorCalls": 112,
+    "scaleCases": 6,
+    "capStops": 3,
+    "gaugeChecks": 1,
+    "oldFactorChecks": 4,
+    "dualCalls": 87,
+    "dualOracleCases": 64,
+    "dualScaleCases": 3,
+    "recursiveCouplingChecks": 3,
+    "sparseGaugeControls": 1,
+    "overlapScopeCases": 4,
+    "conditionedDualCases": 2
+  },
+  "small": [
+    {
+      "n": 2,
+      "j": 0,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": [
+        [
+          3,
+          36
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "j": 1,
+      "cost": 0,
+      "r": 0,
+      "width": 0,
+      "rootStates": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          56
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "j": 2,
+      "cost": 24,
+      "r": 0,
+      "width": 0,
+      "rootStates": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "j": 3,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 2,
+      "j": 4,
+      "cost": null,
+      "r": 1,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 2,
+      "j": 5,
+      "cost": 62,
+      "r": 0,
+      "width": 0,
+      "rootStates": [
+        [
+          5,
+          36
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "j": 6,
+      "cost": 32,
+      "r": 1,
+      "width": 0,
+      "rootStates": [
+        [
+          1,
+          22
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "j": 7,
+      "cost": 38,
+      "r": 0,
+      "width": 0,
+      "rootStates": [
+        [
+          3,
+          16
+        ],
+        [
+          5,
+          20
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "j": 0,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": []
+    },
+    {
+      "n": 3,
+      "j": 1,
+      "cost": 122,
+      "r": 0,
+      "width": 0,
+      "rootStates": [
+        [
+          1,
+          102
+        ],
+        [
+          3,
+          58
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "j": 2,
+      "cost": null,
+      "r": 1,
+      "width": 0,
+      "rootStates": [
+        [
+          7,
+          90
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "j": 3,
+      "cost": 38,
+      "r": 0,
+      "width": 0,
+      "rootStates": [
+        [
+          1,
+          24
+        ],
+        [
+          3,
+          40
+        ],
+        [
+          5,
+          36
+        ],
+        [
+          7,
+          28
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "j": 4,
+      "cost": 174,
+      "r": 2,
+      "width": 1,
+      "rootStates": [
+        [
+          5,
+          112
+        ],
+        [
+          7,
+          80
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "j": 5,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 3,
+      "j": 6,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": []
+    },
+    {
+      "n": 3,
+      "j": 7,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 4,
+      "j": 0,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": [
+        [
+          7,
+          78
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "j": 1,
+      "cost": 87,
+      "r": 2,
+      "width": 1,
+      "rootStates": [
+        [
+          5,
+          66
+        ],
+        [
+          7,
+          76
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "j": 2,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": []
+    },
+    {
+      "n": 4,
+      "j": 3,
+      "cost": 322,
+      "r": 0,
+      "width": 0,
+      "rootStates": [
+        [
+          1,
+          248
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "j": 4,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 4,
+      "j": 5,
+      "cost": 22,
+      "r": 2,
+      "width": 1,
+      "rootStates": [
+        [
+          1,
+          12
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "j": 6,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": []
+    },
+    {
+      "n": 4,
+      "j": 7,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 5,
+      "j": 0,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 5,
+      "j": 1,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 5,
+      "j": 2,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": []
+    },
+    {
+      "n": 5,
+      "j": 3,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 5,
+      "j": 4,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 5,
+      "j": 5,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 5,
+      "j": 6,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": []
+    },
+    {
+      "n": 5,
+      "j": 7,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 6,
+      "j": 0,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": [
+        [
+          3,
+          216
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "j": 1,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 6,
+      "j": 2,
+      "cost": 0,
+      "r": 3,
+      "width": 2,
+      "rootStates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          36
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "j": 3,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 6,
+      "j": 4,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": []
+    },
+    {
+      "n": 6,
+      "j": 5,
+      "cost": 504,
+      "r": 4,
+      "width": 3,
+      "rootStates": [
+        [
+          1,
+          406
+        ],
+        [
+          3,
+          444
+        ],
+        [
+          5,
+          444
+        ],
+        [
+          7,
+          368
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "j": 6,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 6,
+      "j": 7,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 7,
+      "j": 0,
+      "cost": 17,
+      "r": 4,
+      "width": 3,
+      "rootStates": [
+        [
+          1,
+          18
+        ],
+        [
+          7,
+          10
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "j": 1,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 7,
+      "j": 2,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 7,
+      "j": 3,
+      "cost": 388,
+      "r": 0,
+      "width": 0,
+      "rootStates": [
+        [
+          1,
+          272
+        ],
+        [
+          3,
+          368
+        ],
+        [
+          7,
+          368
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "j": 4,
+      "cost": null,
+      "r": 4,
+      "width": 3,
+      "rootStates": []
+    },
+    {
+      "n": 7,
+      "j": 5,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": []
+    },
+    {
+      "n": 7,
+      "j": 6,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 7,
+      "j": 7,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 8,
+      "j": 0,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 8,
+      "j": 1,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": [
+        [
+          7,
+          558
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "j": 2,
+      "cost": null,
+      "r": 2,
+      "width": 1,
+      "rootStates": []
+    },
+    {
+      "n": 8,
+      "j": 3,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    },
+    {
+      "n": 8,
+      "j": 4,
+      "cost": null,
+      "r": 4,
+      "width": 3,
+      "rootStates": []
+    },
+    {
+      "n": 8,
+      "j": 5,
+      "cost": null,
+      "r": 5,
+      "width": 4,
+      "rootStates": []
+    },
+    {
+      "n": 8,
+      "j": 6,
+      "cost": null,
+      "r": 3,
+      "width": 2,
+      "rootStates": []
+    },
+    {
+      "n": 8,
+      "j": 7,
+      "cost": null,
+      "r": 0,
+      "width": 0,
+      "rootStates": []
+    }
+  ],
+  "large": [
+    {
+      "kind": "even-X-pair-chain",
+      "n": 8,
+      "k": 7,
+      "r": 3,
+      "oldCrossed": {
+        "tupleWork": "480",
+        "chargedTasks": "607",
+        "stateWidth": 7,
+        "joinExponent": 7,
+        "oneShotLower": "10"
+      },
+      "oldCouplingAssignments": "8",
+      "forced": {
+        "cost": 239,
+        "rootStates": [
+          [
+            1,
+            224
+          ],
+          [
+            5,
+            224
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 3,
+          "width": 1,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "44",
+          "blocks": 4
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 4,
+          "dual": 0,
+          "maxR": 3,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 9
+        },
+        "stats": {
+          "enumCandidates": 16,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 12,
+          "eliminationAssignments": 10,
+          "slotPairs": 58,
+          "folds": 31,
+          "cacheMisses": 9,
+          "cacheHits": 4,
+          "transports": 13,
+          "oddTransports": 6
+        }
+      },
+      "auto": {
+        "cost": 239,
+        "rootStates": [
+          [
+            1,
+            224
+          ],
+          [
+            5,
+            224
+          ]
+        ],
+        "plan": {
+          "kind": "tree",
+          "width": 4,
+          "estimate": "94"
+        },
+        "summary": {
+          "factor": 0,
+          "tree": 1,
+          "enum": 0,
+          "dual": 0,
+          "maxR": 0,
+          "maxWidth": 0,
+          "depth": 0,
+          "cacheRows": 1
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 94,
+          "treeRows": 73,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        }
+      }
+    },
+    {
+      "kind": "even-X-pair-chain",
+      "n": 16,
+      "k": 15,
+      "r": 7,
+      "oldCrossed": {
+        "tupleWork": "99520",
+        "chargedTasks": "132287",
+        "stateWidth": 15,
+        "joinExponent": 15,
+        "oneShotLower": "130"
+      },
+      "oldCouplingAssignments": "128",
+      "forced": {
+        "cost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 7,
+          "width": 1,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "100",
+          "blocks": 8
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 8,
+          "dual": 0,
+          "maxR": 7,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 17
+        },
+        "stats": {
+          "enumCandidates": 32,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 28,
+          "eliminationAssignments": 26,
+          "slotPairs": 146,
+          "folds": 79,
+          "cacheMisses": 17,
+          "cacheHits": 12,
+          "transports": 29,
+          "oddTransports": 14
+        }
+      },
+      "auto": {
+        "cost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 7,
+          "width": 1,
+          "partition": "support-2",
+          "section": "input",
+          "estimate": "100",
+          "blocks": 8
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 8,
+          "dual": 0,
+          "maxR": 7,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 17
+        },
+        "stats": {
+          "enumCandidates": 32,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 28,
+          "eliminationAssignments": 26,
+          "slotPairs": 146,
+          "folds": 79,
+          "cacheMisses": 17,
+          "cacheHits": 12,
+          "transports": 29,
+          "oddTransports": 14
+        }
+      }
+    },
+    {
+      "kind": "even-X-pair-chain",
+      "n": 32,
+      "k": 31,
+      "r": 15,
+      "oldCrossed": {
+        "tupleWork": "6442715520",
+        "chargedTasks": "8590199167",
+        "stateWidth": 31,
+        "joinExponent": 31,
+        "oneShotLower": "32770"
+      },
+      "oldCouplingAssignments": "32768",
+      "forced": {
+        "cost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 15,
+          "width": 1,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "212",
+          "blocks": 16
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 16,
+          "dual": 0,
+          "maxR": 15,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 33
+        },
+        "stats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 60,
+          "eliminationAssignments": 58,
+          "slotPairs": 314,
+          "folds": 175,
+          "cacheMisses": 33,
+          "cacheHits": 28,
+          "transports": 61,
+          "oddTransports": 30
+        }
+      },
+      "auto": {
+        "cost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 15,
+          "width": 1,
+          "partition": "support-2",
+          "section": "input",
+          "estimate": "212",
+          "blocks": 16
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 16,
+          "dual": 0,
+          "maxR": 15,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 33
+        },
+        "stats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 60,
+          "eliminationAssignments": 58,
+          "slotPairs": 314,
+          "folds": 175,
+          "cacheMisses": 33,
+          "cacheHits": 28,
+          "transports": 61,
+          "oddTransports": 30
+        }
+      }
+    },
+    {
+      "kind": "even-X-pair-chain",
+      "n": 64,
+      "k": 63,
+      "r": 31,
+      "oldCrossed": {
+        "tupleWork": "27670116127744725760",
+        "chargedTasks": "36893488164599501567",
+        "stateWidth": 63,
+        "joinExponent": 63,
+        "oneShotLower": "2147483650"
+      },
+      "oldCouplingAssignments": "2147483648",
+      "forced": {
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 31,
+          "width": 1,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "436",
+          "blocks": 32
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 32,
+          "dual": 0,
+          "maxR": 31,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 65
+        },
+        "stats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 124,
+          "eliminationAssignments": 122,
+          "slotPairs": 658,
+          "folds": 367,
+          "cacheMisses": 65,
+          "cacheHits": 60,
+          "transports": 125,
+          "oddTransports": 62
+        }
+      },
+      "auto": {
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 31,
+          "width": 1,
+          "partition": "support-2",
+          "section": "input",
+          "estimate": "436",
+          "blocks": 32
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 32,
+          "dual": 0,
+          "maxR": 31,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 65
+        },
+        "stats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 124,
+          "eliminationAssignments": 122,
+          "slotPairs": 658,
+          "folds": 367,
+          "cacheMisses": 65,
+          "cacheHits": 60,
+          "transports": 125,
+          "oddTransports": 62
+        }
+      }
+    },
+    {
+      "kind": "even-X-pair-chain",
+      "n": 128,
+      "k": 127,
+      "r": 63,
+      "oldCrossed": {
+        "tupleWork": "510423550381407695268848887476851320320",
+        "chargedTasks": "680564733841876927000536191192735426047",
+        "stateWidth": 127,
+        "joinExponent": 127,
+        "oneShotLower": "9223372036854775810"
+      },
+      "oldCouplingAssignments": "9223372036854775808",
+      "forced": {
+        "cost": 49799,
+        "rootStates": [
+          [
+            1,
+            49664
+          ],
+          [
+            5,
+            49664
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 63,
+          "width": 1,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "884",
+          "blocks": 64
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 64,
+          "dual": 0,
+          "maxR": 63,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 129
+        },
+        "stats": {
+          "enumCandidates": 256,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 252,
+          "eliminationAssignments": 250,
+          "slotPairs": 1338,
+          "folds": 751,
+          "cacheMisses": 129,
+          "cacheHits": 124,
+          "transports": 253,
+          "oddTransports": 126
+        }
+      },
+      "auto": {
+        "cost": 49799,
+        "rootStates": [
+          [
+            1,
+            49664
+          ],
+          [
+            5,
+            49664
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 63,
+          "width": 1,
+          "partition": "support-2",
+          "section": "input",
+          "estimate": "884",
+          "blocks": 64
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 64,
+          "dual": 0,
+          "maxR": 63,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 129
+        },
+        "stats": {
+          "enumCandidates": 256,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 252,
+          "eliminationAssignments": 250,
+          "slotPairs": 1338,
+          "folds": 751,
+          "cacheMisses": 129,
+          "cacheHits": 124,
+          "transports": 253,
+          "oddTransports": 126
+        }
+      }
+    },
+    {
+      "kind": "even-X-pair-chain",
+      "n": 256,
+      "k": 255,
+      "r": 127,
+      "oldCrossed": {
+        "tupleWork": "173688133855974293135356477513031861781266106466144599913187448394255165312000",
+        "chargedTasks": "231584178474632390847141970017375815707901098798964881932916240398211730131967",
+        "stateWidth": 255,
+        "joinExponent": 255,
+        "oneShotLower": "170141183460469231731687303715884105730"
+      },
+      "oldCouplingAssignments": "170141183460469231731687303715884105728",
+      "forced": {
+        "cost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            5,
+            197632
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 127,
+          "width": 1,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "1780",
+          "blocks": 128
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 128,
+          "dual": 0,
+          "maxR": 127,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 257
+        },
+        "stats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 508,
+          "eliminationAssignments": 506,
+          "slotPairs": 2706,
+          "folds": 1519,
+          "cacheMisses": 257,
+          "cacheHits": 252,
+          "transports": 509,
+          "oddTransports": 254
+        }
+      },
+      "auto": {
+        "cost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            5,
+            197632
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 127,
+          "width": 1,
+          "partition": "support-2",
+          "section": "input",
+          "estimate": "1780",
+          "blocks": 128
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 128,
+          "dual": 0,
+          "maxR": 127,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 257
+        },
+        "stats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 508,
+          "eliminationAssignments": 506,
+          "slotPairs": 2706,
+          "folds": 1519,
+          "cacheMisses": 257,
+          "cacheHits": 252,
+          "transports": 509,
+          "oddTransports": 254
+        }
+      }
+    }
+  ],
+  "recursive": [
+    {
+      "kind": "two-connected-components",
+      "n": 32,
+      "expected": 3239,
+      "forced": {
+        "cost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 0,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "202",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 3,
+          "tree": 0,
+          "enum": 16,
+          "dual": 0,
+          "maxR": 7,
+          "maxWidth": 1,
+          "depth": 2,
+          "cacheRows": 35
+        },
+        "stats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 58,
+          "eliminationAssignments": 52,
+          "slotPairs": 298,
+          "folds": 160,
+          "cacheMisses": 35,
+          "cacheHits": 24,
+          "transports": 59,
+          "oddTransports": 28
+        }
+      },
+      "auto": {
+        "cost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 14,
+          "width": 1,
+          "partition": "support-2",
+          "section": "input",
+          "estimate": "200",
+          "blocks": 16
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 16,
+          "dual": 0,
+          "maxR": 14,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 33
+        },
+        "stats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 56,
+          "eliminationAssignments": 52,
+          "slotPairs": 294,
+          "folds": 158,
+          "cacheMisses": 33,
+          "cacheHits": 24,
+          "transports": 57,
+          "oddTransports": 28
+        }
+      }
+    },
+    {
+      "kind": "two-connected-components",
+      "n": 96,
+      "expected": 28135,
+      "forced": {
+        "cost": 28135,
+        "rootStates": [
+          [
+            1,
+            28032
+          ],
+          [
+            5,
+            28032
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 0,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "650",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 3,
+          "tree": 0,
+          "enum": 48,
+          "dual": 0,
+          "maxR": 23,
+          "maxWidth": 1,
+          "depth": 2,
+          "cacheRows": 99
+        },
+        "stats": {
+          "enumCandidates": 192,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 186,
+          "eliminationAssignments": 180,
+          "slotPairs": 970,
+          "folds": 544,
+          "cacheMisses": 99,
+          "cacheHits": 88,
+          "transports": 187,
+          "oddTransports": 92
+        }
+      },
+      "auto": {
+        "cost": 28135,
+        "rootStates": [
+          [
+            1,
+            28032
+          ],
+          [
+            5,
+            28032
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 46,
+          "width": 1,
+          "partition": "support-2",
+          "section": "input",
+          "estimate": "648",
+          "blocks": 48
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 48,
+          "dual": 0,
+          "maxR": 46,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 97
+        },
+        "stats": {
+          "enumCandidates": 192,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 184,
+          "eliminationAssignments": 180,
+          "slotPairs": 966,
+          "folds": 542,
+          "cacheMisses": 97,
+          "cacheHits": 88,
+          "transports": 185,
+          "oddTransports": 92
+        }
+      }
+    },
+    {
+      "kind": "two-connected-components",
+      "n": 192,
+      "expected": 111559,
+      "forced": {
+        "cost": 111559,
+        "rootStates": [
+          [
+            1,
+            111360
+          ],
+          [
+            5,
+            111360
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 0,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "1322",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 3,
+          "tree": 0,
+          "enum": 96,
+          "dual": 0,
+          "maxR": 47,
+          "maxWidth": 1,
+          "depth": 2,
+          "cacheRows": 195
+        },
+        "stats": {
+          "enumCandidates": 384,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 378,
+          "eliminationAssignments": 372,
+          "slotPairs": 1994,
+          "folds": 1120,
+          "cacheMisses": 195,
+          "cacheHits": 184,
+          "transports": 379,
+          "oddTransports": 188
+        }
+      },
+      "auto": {
+        "cost": 111559,
+        "rootStates": [
+          [
+            1,
+            111360
+          ],
+          [
+            5,
+            111360
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 94,
+          "width": 1,
+          "partition": "support-2",
+          "section": "input",
+          "estimate": "1320",
+          "blocks": 96
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 96,
+          "dual": 0,
+          "maxR": 94,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 193
+        },
+        "stats": {
+          "enumCandidates": 384,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 376,
+          "eliminationAssignments": 372,
+          "slotPairs": 1990,
+          "folds": 1118,
+          "cacheMisses": 193,
+          "cacheHits": 184,
+          "transports": 377,
+          "oddTransports": 188
+        }
+      }
+    },
+    {
+      "kind": "connected-two-level",
+      "n": 32,
+      "expected": 3239,
+      "forced": {
+        "cost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 1,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "408",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 3,
+          "tree": 0,
+          "enum": 16,
+          "dual": 0,
+          "maxR": 7,
+          "maxWidth": 1,
+          "depth": 2,
+          "cacheRows": 37
+        },
+        "stats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 116,
+          "eliminationAssignments": 106,
+          "slotPairs": 602,
+          "folds": 323,
+          "cacheMisses": 37,
+          "cacheHits": 80,
+          "transports": 117,
+          "oddTransports": 58
+        }
+      },
+      "auto": {
+        "cost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 15,
+          "width": 1,
+          "partition": "support-2",
+          "section": "neighbor-supported",
+          "estimate": "212",
+          "blocks": 16
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 16,
+          "dual": 0,
+          "maxR": 15,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 33
+        },
+        "stats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 60,
+          "eliminationAssignments": 58,
+          "slotPairs": 322,
+          "folds": 175,
+          "cacheMisses": 33,
+          "cacheHits": 28,
+          "transports": 61,
+          "oddTransports": 30
+        }
+      }
+    },
+    {
+      "kind": "connected-two-level",
+      "n": 96,
+      "expected": 28135,
+      "forced": {
+        "cost": 28135,
+        "rootStates": [
+          [
+            1,
+            28032
+          ],
+          [
+            5,
+            28032
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 1,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "1304",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 3,
+          "tree": 0,
+          "enum": 48,
+          "dual": 0,
+          "maxR": 23,
+          "maxWidth": 1,
+          "depth": 2,
+          "cacheRows": 101
+        },
+        "stats": {
+          "enumCandidates": 192,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 372,
+          "eliminationAssignments": 362,
+          "slotPairs": 1946,
+          "folds": 1091,
+          "cacheMisses": 101,
+          "cacheHits": 272,
+          "transports": 373,
+          "oddTransports": 186
+        }
+      },
+      "auto": {
+        "cost": 28135,
+        "rootStates": [
+          [
+            1,
+            28032
+          ],
+          [
+            5,
+            28032
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 47,
+          "width": 1,
+          "partition": "support-2",
+          "section": "sparse-supported",
+          "estimate": "660",
+          "blocks": 48
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 48,
+          "dual": 0,
+          "maxR": 47,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 97
+        },
+        "stats": {
+          "enumCandidates": 192,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 188,
+          "eliminationAssignments": 186,
+          "slotPairs": 994,
+          "folds": 559,
+          "cacheMisses": 97,
+          "cacheHits": 92,
+          "transports": 189,
+          "oddTransports": 94
+        }
+      }
+    },
+    {
+      "kind": "connected-two-level",
+      "n": 192,
+      "expected": 111559,
+      "forced": {
+        "cost": 111559,
+        "rootStates": [
+          [
+            1,
+            111360
+          ],
+          [
+            5,
+            111360
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 1,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "2648",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 3,
+          "tree": 0,
+          "enum": 96,
+          "dual": 0,
+          "maxR": 47,
+          "maxWidth": 1,
+          "depth": 2,
+          "cacheRows": 197
+        },
+        "stats": {
+          "enumCandidates": 384,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 756,
+          "eliminationAssignments": 746,
+          "slotPairs": 3994,
+          "folds": 2243,
+          "cacheMisses": 197,
+          "cacheHits": 560,
+          "transports": 757,
+          "oddTransports": 378
+        }
+      },
+      "auto": {
+        "cost": 111559,
+        "rootStates": [
+          [
+            1,
+            111360
+          ],
+          [
+            5,
+            111360
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 95,
+          "width": 1,
+          "partition": "support-2",
+          "section": "sparse-supported",
+          "estimate": "1332",
+          "blocks": 96
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 96,
+          "dual": 0,
+          "maxR": 95,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 193
+        },
+        "stats": {
+          "enumCandidates": 384,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 380,
+          "eliminationAssignments": 378,
+          "slotPairs": 2018,
+          "folds": 1135,
+          "cacheMisses": 193,
+          "cacheHits": 188,
+          "transports": 381,
+          "oddTransports": 190
+        }
+      }
+    },
+    {
+      "kind": "conditioned-tree-leaves",
+      "n": 32,
+      "expected": 439,
+      "forced": {
+        "cost": 439,
+        "rootStates": [
+          [
+            1,
+            400
+          ],
+          [
+            5,
+            668
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 1,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "672",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 2,
+          "enum": 0,
+          "dual": 0,
+          "maxR": 1,
+          "maxWidth": 0,
+          "depth": 1,
+          "cacheRows": 5
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 664,
+          "treeRows": 460,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 4,
+          "eliminationAssignments": 2,
+          "slotPairs": 18,
+          "folds": 7,
+          "cacheMisses": 5,
+          "cacheHits": 0,
+          "transports": 5,
+          "oddTransports": 2
+        }
+      }
+    },
+    {
+      "kind": "conditioned-tree-leaves",
+      "n": 64,
+      "expected": 855,
+      "forced": {
+        "cost": 855,
+        "rootStates": [
+          [
+            1,
+            784
+          ],
+          [
+            5,
+            1308
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 1,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "1440",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 2,
+          "enum": 0,
+          "dual": 0,
+          "maxR": 1,
+          "maxWidth": 0,
+          "depth": 1,
+          "cacheRows": 5
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 1432,
+          "treeRows": 972,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 4,
+          "eliminationAssignments": 2,
+          "slotPairs": 18,
+          "folds": 7,
+          "cacheMisses": 5,
+          "cacheHits": 0,
+          "transports": 5,
+          "oddTransports": 2
+        }
+      }
+    },
+    {
+      "kind": "conditioned-dual-leaves",
+      "n": 32,
+      "expected": 239,
+      "forced": {
+        "cost": 239,
+        "rootStates": [
+          [
+            1,
+            200
+          ],
+          [
+            5,
+            200
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 1,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "264",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 0,
+          "dual": 2,
+          "maxR": 1,
+          "maxWidth": 0,
+          "depth": 1,
+          "cacheRows": 5
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 944,
+          "dualPeakStates": 9,
+          "tableAssignments": 4,
+          "eliminationAssignments": 2,
+          "slotPairs": 20,
+          "folds": 7,
+          "cacheMisses": 5,
+          "cacheHits": 0,
+          "transports": 5,
+          "oddTransports": 0
+        }
+      }
+    },
+    {
+      "kind": "conditioned-dual-leaves",
+      "n": 64,
+      "expected": 463,
+      "forced": {
+        "cost": 463,
+        "rootStates": [
+          [
+            1,
+            392
+          ],
+          [
+            5,
+            392
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 1,
+          "width": 0,
+          "partition": "supplied",
+          "section": "input",
+          "estimate": "520",
+          "blocks": 2
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 0,
+          "dual": 2,
+          "maxR": 1,
+          "maxWidth": 0,
+          "depth": 1,
+          "cacheRows": 5
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 2108,
+          "dualPeakStates": 9,
+          "tableAssignments": 4,
+          "eliminationAssignments": 2,
+          "slotPairs": 20,
+          "folds": 7,
+          "cacheMisses": 5,
+          "cacheHits": 0,
+          "transports": 5,
+          "oddTransports": 0
+        }
+      }
+    }
+  ],
+  "dual": [
+    {
+      "n": 64,
+      "d": 3,
+      "k": 61,
+      "auto": {
+        "cost": 463,
+        "rootStates": [
+          [
+            1,
+            392
+          ],
+          [
+            5,
+            392
+          ]
+        ],
+        "plan": {
+          "kind": "dual",
+          "dualRank": 3,
+          "estimate": "512"
+        },
+        "summary": {
+          "factor": 0,
+          "tree": 0,
+          "enum": 0,
+          "dual": 1,
+          "maxR": 0,
+          "maxWidth": 0,
+          "depth": 0,
+          "cacheRows": 1
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 2038,
+          "dualPeakStates": 17,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        }
+      },
+      "forced": {
+        "cost": 463,
+        "rootStates": [
+          [
+            1,
+            392
+          ],
+          [
+            5,
+            392
+          ]
+        ],
+        "plan": {
+          "kind": "dual",
+          "dualRank": 3,
+          "estimate": "512"
+        },
+        "summary": {
+          "factor": 0,
+          "tree": 0,
+          "enum": 0,
+          "dual": 1,
+          "maxR": 0,
+          "maxWidth": 0,
+          "depth": 0,
+          "cacheRows": 1
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 2038,
+          "dualPeakStates": 17,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        }
+      }
+    },
+    {
+      "n": 128,
+      "d": 6,
+      "k": 122,
+      "auto": {
+        "cost": 911,
+        "rootStates": [
+          [
+            1,
+            776
+          ],
+          [
+            5,
+            1552
+          ]
+        ],
+        "plan": {
+          "kind": "dual",
+          "dualRank": 6,
+          "estimate": "8192"
+        },
+        "summary": {
+          "factor": 0,
+          "tree": 0,
+          "enum": 0,
+          "dual": 1,
+          "maxR": 0,
+          "maxWidth": 0,
+          "depth": 0,
+          "cacheRows": 1
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 31216,
+          "dualPeakStates": 129,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        }
+      },
+      "forced": {
+        "cost": 911,
+        "rootStates": [
+          [
+            1,
+            776
+          ],
+          [
+            5,
+            1552
+          ]
+        ],
+        "plan": {
+          "kind": "dual",
+          "dualRank": 6,
+          "estimate": "8192"
+        },
+        "summary": {
+          "factor": 0,
+          "tree": 0,
+          "enum": 0,
+          "dual": 1,
+          "maxR": 0,
+          "maxWidth": 0,
+          "depth": 0,
+          "cacheRows": 1
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 31216,
+          "dualPeakStates": 129,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        }
+      }
+    },
+    {
+      "n": 256,
+      "d": 8,
+      "k": 248,
+      "auto": {
+        "cost": 1807,
+        "rootStates": [
+          [
+            1,
+            1544
+          ],
+          [
+            5,
+            3088
+          ]
+        ],
+        "plan": {
+          "kind": "dual",
+          "dualRank": 8,
+          "estimate": "65536"
+        },
+        "summary": {
+          "factor": 0,
+          "tree": 0,
+          "enum": 0,
+          "dual": 1,
+          "maxR": 0,
+          "maxWidth": 0,
+          "depth": 0,
+          "cacheRows": 1
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 254442,
+          "dualPeakStates": 513,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        }
+      },
+      "forced": {
+        "cost": 1807,
+        "rootStates": [
+          [
+            1,
+            1544
+          ],
+          [
+            5,
+            3088
+          ]
+        ],
+        "plan": {
+          "kind": "dual",
+          "dualRank": 8,
+          "estimate": "65536"
+        },
+        "summary": {
+          "factor": 0,
+          "tree": 0,
+          "enum": 0,
+          "dual": 1,
+          "maxR": 0,
+          "maxWidth": 0,
+          "depth": 0,
+          "cacheRows": 1
+        },
+        "stats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 254442,
+          "dualPeakStates": 513,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        }
+      }
+    }
+  ],
+  "overlap": [
+    {
+      "n": 16,
+      "r": 4,
+      "forced": {
+        "cost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 4,
+          "width": 2,
+          "partition": "supplied",
+          "section": "sparse-supported",
+          "estimate": "98",
+          "blocks": 8
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 8,
+          "dual": 0,
+          "maxR": 4,
+          "maxWidth": 2,
+          "depth": 1,
+          "cacheRows": 17
+        },
+        "stats": {
+          "enumCandidates": 32,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 36,
+          "eliminationAssignments": 22,
+          "slotPairs": 178,
+          "folds": 91,
+          "cacheMisses": 17,
+          "cacheHits": 20,
+          "transports": 37,
+          "oddTransports": 18
+        }
+      },
+      "auto": {
+        "cost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 4,
+          "width": 2,
+          "partition": "support-2",
+          "section": "sparse-supported",
+          "estimate": "98",
+          "blocks": 8
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 8,
+          "dual": 0,
+          "maxR": 4,
+          "maxWidth": 2,
+          "depth": 1,
+          "cacheRows": 17
+        },
+        "stats": {
+          "enumCandidates": 32,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 36,
+          "eliminationAssignments": 22,
+          "slotPairs": 178,
+          "folds": 91,
+          "cacheMisses": 17,
+          "cacheHits": 20,
+          "transports": 37,
+          "oddTransports": 18
+        }
+      }
+    },
+    {
+      "n": 32,
+      "r": 8,
+      "forced": {
+        "cost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 8,
+          "width": 4,
+          "partition": "supplied",
+          "section": "sparse-supported",
+          "estimate": "280",
+          "blocks": 16
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 16,
+          "dual": 0,
+          "maxR": 8,
+          "maxWidth": 4,
+          "depth": 1,
+          "cacheRows": 33
+        },
+        "stats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 74,
+          "eliminationAssignments": 126,
+          "slotPairs": 1172,
+          "folds": 549,
+          "cacheMisses": 33,
+          "cacheHits": 42,
+          "transports": 75,
+          "oddTransports": 37
+        }
+      },
+      "auto": {
+        "cost": 3239,
+        "rootStates": [
+          [
+            1,
+            3200
+          ],
+          [
+            5,
+            3200
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 8,
+          "width": 4,
+          "partition": "support-2",
+          "section": "sparse-supported",
+          "estimate": "280",
+          "blocks": 16
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 16,
+          "dual": 0,
+          "maxR": 8,
+          "maxWidth": 4,
+          "depth": 1,
+          "cacheRows": 33
+        },
+        "stats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 74,
+          "eliminationAssignments": 126,
+          "slotPairs": 1172,
+          "folds": 549,
+          "cacheMisses": 33,
+          "cacheHits": 42,
+          "transports": 75,
+          "oddTransports": 37
+        }
+      }
+    },
+    {
+      "n": 64,
+      "r": 16,
+      "forced": {
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 16,
+          "width": 5,
+          "partition": "supplied",
+          "section": "sparse-supported",
+          "estimate": "776",
+          "blocks": 32
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 32,
+          "dual": 0,
+          "maxR": 16,
+          "maxWidth": 5,
+          "depth": 1,
+          "cacheRows": 65
+        },
+        "stats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 138,
+          "eliminationAssignments": 478,
+          "slotPairs": 4236,
+          "folds": 1941,
+          "cacheMisses": 65,
+          "cacheHits": 74,
+          "transports": 139,
+          "oddTransports": 69
+        }
+      },
+      "auto": {
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 16,
+          "width": 5,
+          "partition": "support-2",
+          "section": "sparse-supported",
+          "estimate": "776",
+          "blocks": 32
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 32,
+          "dual": 0,
+          "maxR": 16,
+          "maxWidth": 5,
+          "depth": 1,
+          "cacheRows": 65
+        },
+        "stats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 138,
+          "eliminationAssignments": 478,
+          "slotPairs": 4236,
+          "folds": 1941,
+          "cacheMisses": 65,
+          "cacheHits": 74,
+          "transports": 139,
+          "oddTransports": 69
+        }
+      }
+    },
+    {
+      "n": 128,
+      "r": 32,
+      "forced": {
+        "cost": 49799,
+        "rootStates": [
+          [
+            1,
+            49664
+          ],
+          [
+            5,
+            49664
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 32,
+          "width": 5,
+          "partition": "supplied",
+          "section": "sparse-supported",
+          "estimate": "1832",
+          "blocks": 64
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 64,
+          "dual": 0,
+          "maxR": 32,
+          "maxWidth": 5,
+          "depth": 1,
+          "cacheRows": 129
+        },
+        "stats": {
+          "enumCandidates": 256,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 266,
+          "eliminationAssignments": 1246,
+          "slotPairs": 9780,
+          "folds": 4757,
+          "cacheMisses": 129,
+          "cacheHits": 138,
+          "transports": 267,
+          "oddTransports": 133
+        }
+      },
+      "auto": {
+        "cost": 49799,
+        "rootStates": [
+          [
+            1,
+            49664
+          ],
+          [
+            5,
+            49664
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 32,
+          "width": 5,
+          "partition": "support-2",
+          "section": "sparse-supported",
+          "estimate": "1832",
+          "blocks": 64
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 64,
+          "dual": 0,
+          "maxR": 32,
+          "maxWidth": 5,
+          "depth": 1,
+          "cacheRows": 129
+        },
+        "stats": {
+          "enumCandidates": 256,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 266,
+          "eliminationAssignments": 1246,
+          "slotPairs": 9780,
+          "folds": 4757,
+          "cacheMisses": 129,
+          "cacheHits": 138,
+          "transports": 267,
+          "oddTransports": 133
+        }
+      }
+    }
+  ],
+  "gauge": {
+    "original": {
+      "cost": 3239,
+      "rootStates": [
+        [
+          1,
+          3200
+        ],
+        [
+          5,
+          3200
+        ]
+      ],
+      "plan": {
+        "kind": "factor",
+        "r": 15,
+        "width": 1,
+        "partition": "supplied",
+        "section": "input",
+        "estimate": "212",
+        "blocks": 16
+      },
+      "summary": {
+        "factor": 1,
+        "tree": 0,
+        "enum": 16,
+        "dual": 0,
+        "maxR": 15,
+        "maxWidth": 1,
+        "depth": 1,
+        "cacheRows": 33
+      },
+      "stats": {
+        "enumCandidates": 64,
+        "treeTuples": 0,
+        "treeRows": 0,
+        "dualTransitions": 0,
+        "dualPeakStates": 0,
+        "tableAssignments": 60,
+        "eliminationAssignments": 58,
+        "slotPairs": 314,
+        "folds": 175,
+        "cacheMisses": 33,
+        "cacheHits": 28,
+        "transports": 61,
+        "oddTransports": 30
+      }
+    },
+    "permuted": {
+      "cost": 3239,
+      "rootStates": [
+        [
+          1,
+          3200
+        ],
+        [
+          5,
+          3200
+        ]
+      ],
+      "plan": {
+        "kind": "factor",
+        "r": 15,
+        "width": 1,
+        "partition": "supplied",
+        "section": "neighbor-supported",
+        "estimate": "212",
+        "blocks": 16
+      },
+      "summary": {
+        "factor": 1,
+        "tree": 0,
+        "enum": 16,
+        "dual": 0,
+        "maxR": 15,
+        "maxWidth": 1,
+        "depth": 1,
+        "cacheRows": 33
+      },
+      "stats": {
+        "enumCandidates": 64,
+        "treeTuples": 0,
+        "treeRows": 0,
+        "dualTransitions": 0,
+        "dualPeakStates": 0,
+        "tableAssignments": 60,
+        "eliminationAssignments": 58,
+        "slotPairs": 314,
+        "folds": 175,
+        "cacheMisses": 33,
+        "cacheHits": 28,
+        "transports": 61,
+        "oddTransports": 30
+      }
+    }
+  },
+  "negative": [
+    {
+      "n": 64,
+      "kind": "dense-gauge-without-recovery",
+      "blocked": "HYBRID_CAP",
+      "recovered": {
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "plan": {
+          "kind": "factor",
+          "r": 31,
+          "width": 1,
+          "partition": "supplied",
+          "section": "sparse-supported",
+          "estimate": "436",
+          "blocks": 32
+        },
+        "summary": {
+          "factor": 1,
+          "tree": 0,
+          "enum": 32,
+          "dual": 0,
+          "maxR": 31,
+          "maxWidth": 1,
+          "depth": 1,
+          "cacheRows": 65
+        },
+        "stats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 124,
+          "eliminationAssignments": 122,
+          "slotPairs": 654,
+          "folds": 367,
+          "cacheMisses": 65,
+          "cacheHits": 60,
+          "transports": 125,
+          "oddTransports": 62
+        }
+      }
+    },
+    {
+      "n": 24,
+      "blocked": "HYBRID_CAP"
+    },
+    {
+      "n": 32,
+      "blocked": "HYBRID_CAP"
+    }
+  ],
+  "qpu_seconds": 0
+}
