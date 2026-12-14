@@ -117,11 +117,11 @@ theorem one_label_rank_cap (b : OrthonormalBasis ι ℂ E)
       exact Finset.sum_le_sum (fun a _ =>
         Finset.sum_le_sum (fun j _ => composed_trace_rank b c (A a) (B j)))
     _ = _ := by
-      simp only [MemoryFidelity.energy,LinearMap.comp_apply]
-      rw [Finset.mul_sum]
+      simp only [← Finset.mul_sum,MemoryFidelity.energy,LinearMap.comp_apply]
+      congr 1
       apply Finset.sum_congr rfl
       intro a _
-      rw [← Finset.mul_sum,Finset.sum_comm]
+      rw [Finset.sum_comm]
       simp_rw [hB]
 
 variable [Fintype Z]
@@ -133,6 +133,7 @@ def fidelity (b : OrthonormalBasis ι ℂ E)
     (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E) : ℝ :=
   numerator A B / (Fintype.card ι : ℝ)^2
 
+omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ M] in
 theorem input_energy_total (b : OrthonormalBasis ι ℂ E)
     (A : Z → I → E →ₗ[ℂ] M)
     (hA : ∀ x : E, ∑ z, ∑ a, ‖A z a x‖^2 = ‖x‖^2) :
@@ -168,10 +169,11 @@ theorem joint_numerator_ledger (b : OrthonormalBasis ι ℂ E)
   · exact one_label_rank_cap b c (A z) (B z) (hB z)
   · apply one_label_cap c (A z) (B z) _ (hB z)
     intro x
-    have h := Finset.single_le_sum
-      (fun k _ => show 0 ≤ ∑ a, ‖A k a x‖^2 from
-        Finset.sum_nonneg (fun a _ => sq_nonneg _))
-      (Finset.mem_univ z)
+    have h : (∑ a, ‖A z a x‖^2) ≤ ∑ k, ∑ a, ‖A k a x‖^2 :=
+      Finset.single_le_sum
+        (fun k _ => show 0 ≤ ∑ a, ‖A k a x‖^2 from
+          Finset.sum_nonneg (fun a _ => sq_nonneg _))
+        (Finset.mem_univ z)
     rw [hA x] at h
     exact h
 
