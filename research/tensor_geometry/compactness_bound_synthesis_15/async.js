@@ -36,6 +36,7 @@ function main(core,bell){
           for(const [n,z] of b.out)outcomes.push({cell:cell([...(pass?[q]:[]),...Array.from({length:n},fresh)]),w:w*z});
         out.push({label:"REPORT"+(k?"+GEN"+k:""),kind:"report",reserve:1+k,attempts:k,discard:0,rec:0,depth:0,d:r[1]*b.d,outcomes,passive:k===0});
       }
+      for(const a of out)ok(a.outcomes.reduce((s,x)=>s+x.w,0n)===a.d&&a.outcomes.every(x=>x.w>0n),"report local mass");
       return out;
     }
     for(const held of keep(c.ready))for(let k=0;k<=2-held.length;k++){
@@ -123,6 +124,7 @@ function main(core,bell){
      {...b,name:"cap4-local",capacity:4,mode:"local"},
      {...b,name:"cap4-full",capacity:4,mode:"full"},
      {...b,name:"cap4-strict-serial",capacity:4,mode:"serial",target:"3/4"},
+     {...b,name:"cap4-strict-local",capacity:4,mode:"local",target:"3/4"},
      {...b,name:"cap4-strict-full",capacity:4,mode:"full",target:"3/4"},
      {...b,name:"cap4-skew-full",capacity:4,mode:"full",delays:[0,1]}
    ];
