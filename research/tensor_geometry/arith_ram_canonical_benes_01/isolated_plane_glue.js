@@ -30,7 +30,10 @@ function makeGlue(cutAudit){
    must(degree.every(x=>x===2)&&wmap.every(x=>x>=0),"physical gluing degree");
    must(g.g.length===count(modules,m=>m.g.g.length)&&g.wmap.length===P-links.length,"physical counts");
    const oriented=cutAudit.orient(b,g);
-   return {b,g,oriented,owners,modules,links:links.length,n,W,cut,schedule};
+   const controlInterfaces=links.filter(([a])=>modules[a.id].meta.kind==="master").map(([a])=>pi[portWire(a)]);
+   const controlInterfaceSet=new Set(controlInterfaces);
+   must(controlInterfaces.length===controlInterfaceSet.size,"distinct control ports");
+   return {b,g,oriented,owners,modules,links:links.length,n,W,cut,schedule,controlInterfaces,controlInterfaceSet};
  }
  return glue;
 }

@@ -890,7 +890,7 @@
       "master": 10,
       "modules": 19,
       "max_single_cut_damage_bits": 4,
-      "uniform": 8
+      "uniform": 4
     },
     {
       "g": 2,
@@ -901,7 +901,7 @@
       "master": 10,
       "modules": 19,
       "max_single_cut_damage_bits": 2,
-      "uniform": 8
+      "uniform": 4
     },
     {
       "g": 3,
@@ -911,8 +911,8 @@
       "free": 44,
       "master": 44,
       "modules": 73,
-      "max_single_cut_damage_bits": 16,
-      "uniform": 16
+      "max_single_cut_damage_bits": 8,
+      "uniform": 8
     },
     {
       "g": 3,
@@ -922,8 +922,8 @@
       "free": 32,
       "master": 44,
       "modules": 73,
-      "max_single_cut_damage_bits": 8,
-      "uniform": 16
+      "max_single_cut_damage_bits": 4,
+      "uniform": 8
     },
     {
       "g": 3,
@@ -933,8 +933,8 @@
       "free": 36,
       "master": 44,
       "modules": 73,
-      "max_single_cut_damage_bits": 8,
-      "uniform": 16
+      "max_single_cut_damage_bits": 4,
+      "uniform": 8
     },
     {
       "g": 4,
@@ -944,8 +944,8 @@
       "free": 152,
       "master": 152,
       "modules": 233,
-      "max_single_cut_damage_bits": 24,
-      "uniform": 24
+      "max_single_cut_damage_bits": 12,
+      "uniform": 12
     },
     {
       "g": 4,
@@ -955,8 +955,8 @@
       "free": 104,
       "master": 152,
       "modules": 233,
-      "max_single_cut_damage_bits": 12,
-      "uniform": 24
+      "max_single_cut_damage_bits": 6,
+      "uniform": 12
     },
     {
       "g": 4,
@@ -966,8 +966,8 @@
       "free": 120,
       "master": 152,
       "modules": 233,
-      "max_single_cut_damage_bits": 16,
-      "uniform": 24
+      "max_single_cut_damage_bits": 8,
+      "uniform": 12
     },
     {
       "g": 5,
@@ -977,8 +977,8 @@
       "free": 464,
       "master": 464,
       "modules": 673,
-      "max_single_cut_damage_bits": 32,
-      "uniform": 32
+      "max_single_cut_damage_bits": 16,
+      "uniform": 16
     },
     {
       "g": 5,
@@ -988,8 +988,8 @@
       "free": 304,
       "master": 464,
       "modules": 673,
-      "max_single_cut_damage_bits": 16,
-      "uniform": 32
+      "max_single_cut_damage_bits": 8,
+      "uniform": 16
     },
     {
       "g": 5,
@@ -999,8 +999,8 @@
       "free": 368,
       "master": 464,
       "modules": 673,
-      "max_single_cut_damage_bits": 24,
-      "uniform": 32
+      "max_single_cut_damage_bits": 12,
+      "uniform": 16
     },
     {
       "g": 6,
@@ -1010,8 +1010,8 @@
       "free": 1312,
       "master": 1312,
       "modules": 1825,
-      "max_single_cut_damage_bits": 40,
-      "uniform": 40
+      "max_single_cut_damage_bits": 20,
+      "uniform": 20
     },
     {
       "g": 6,
@@ -1021,8 +1021,8 @@
       "free": 832,
       "master": 1312,
       "modules": 1825,
-      "max_single_cut_damage_bits": 20,
-      "uniform": 40
+      "max_single_cut_damage_bits": 10,
+      "uniform": 20
     },
     {
       "g": 6,
@@ -1032,8 +1032,8 @@
       "free": 1024,
       "master": 1312,
       "modules": 1825,
-      "max_single_cut_damage_bits": 32,
-      "uniform": 40
+      "max_single_cut_damage_bits": 16,
+      "uniform": 20
     }
   ],
   "cuts": [
@@ -1045,11 +1045,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1058,13 +1059,14 @@
       "c": 1,
       "owner": "lane",
       "absolute": 2,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1073,22 +1075,15 @@
       "c": 2,
       "owner": "label",
       "absolute": 2,
-      "dirty_modules": 1,
+      "dirty_modules": 0,
       "benign": 0,
-      "damage_bits": 4,
-      "rows": [
-        {
-          "plane": "",
-          "l": 2,
-          "arm": "P",
-          "removed": 2,
-          "bits": 4
-        }
-      ],
+      "coherent_control_port_cuts": 1,
+      "damage_bits": 0,
+      "rows": [],
       "raw": 11,
-      "structured": 11,
-      "uniform": 15,
-      "best": 11
+      "structured": 7,
+      "uniform": 11,
+      "best": 7
     },
     {
       "n": 4,
@@ -1098,11 +1093,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1111,13 +1107,14 @@
       "c": 4,
       "owner": "lane",
       "absolute": 2,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1126,22 +1123,15 @@
       "c": 5,
       "owner": "label",
       "absolute": 2,
-      "dirty_modules": 1,
+      "dirty_modules": 0,
       "benign": 0,
-      "damage_bits": 4,
-      "rows": [
-        {
-          "plane": "",
-          "l": 2,
-          "arm": "P",
-          "removed": 2,
-          "bits": 4
-        }
-      ],
+      "coherent_control_port_cuts": 1,
+      "damage_bits": 0,
+      "rows": [],
       "raw": 11,
-      "structured": 11,
-      "uniform": 15,
-      "best": 11
+      "structured": 7,
+      "uniform": 11,
+      "best": 7
     },
     {
       "n": 4,
@@ -1151,11 +1141,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1164,13 +1155,14 @@
       "c": 7,
       "owner": "lane",
       "absolute": 3,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1179,22 +1171,15 @@
       "c": 8,
       "owner": "lane",
       "absolute": 3,
-      "dirty_modules": 1,
+      "dirty_modules": 0,
       "benign": 0,
-      "damage_bits": 4,
-      "rows": [
-        {
-          "plane": "",
-          "l": 2,
-          "arm": "P",
-          "removed": 2,
-          "bits": 4
-        }
-      ],
+      "coherent_control_port_cuts": 1,
+      "damage_bits": 0,
+      "rows": [],
       "raw": 11,
-      "structured": 11,
-      "uniform": 15,
-      "best": 11
+      "structured": 7,
+      "uniform": 11,
+      "best": 7
     },
     {
       "n": 4,
@@ -1204,11 +1189,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1217,13 +1203,14 @@
       "c": 10,
       "owner": "lane",
       "absolute": 3,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1232,22 +1219,15 @@
       "c": 11,
       "owner": "lane",
       "absolute": 3,
-      "dirty_modules": 1,
+      "dirty_modules": 0,
       "benign": 0,
-      "damage_bits": 4,
-      "rows": [
-        {
-          "plane": "",
-          "l": 2,
-          "arm": "P",
-          "removed": 2,
-          "bits": 4
-        }
-      ],
+      "coherent_control_port_cuts": 1,
+      "damage_bits": 0,
+      "rows": [],
       "raw": 11,
-      "structured": 11,
-      "uniform": 15,
-      "best": 11
+      "structured": 7,
+      "uniform": 11,
+      "best": 7
     },
     {
       "n": 4,
@@ -1255,13 +1235,14 @@
       "c": 12,
       "owner": "lane",
       "absolute": 2,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1270,13 +1251,14 @@
       "c": 13,
       "owner": "lane",
       "absolute": 2,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1287,11 +1269,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1302,11 +1285,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1317,11 +1301,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1332,11 +1317,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1347,11 +1333,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1362,11 +1349,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1377,11 +1365,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1392,11 +1381,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1407,11 +1397,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1422,11 +1413,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1437,11 +1429,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1452,11 +1445,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1467,11 +1461,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1482,11 +1477,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1497,11 +1493,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1512,11 +1509,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1527,11 +1525,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1542,11 +1541,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1557,11 +1557,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1572,11 +1573,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1587,11 +1589,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1602,11 +1605,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1617,11 +1621,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1632,11 +1637,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1647,11 +1653,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1662,11 +1669,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1677,11 +1685,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1692,11 +1701,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1707,11 +1717,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1722,11 +1733,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1737,11 +1749,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1752,11 +1765,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1767,11 +1781,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1782,11 +1797,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1797,11 +1813,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1812,11 +1829,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1827,11 +1845,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1842,11 +1861,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1857,11 +1877,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1872,11 +1893,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1887,11 +1909,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1902,11 +1925,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1917,11 +1941,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1932,11 +1957,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1947,11 +1973,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1962,11 +1989,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1977,11 +2005,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -1992,11 +2021,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2007,11 +2037,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2022,11 +2053,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2037,11 +2069,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2052,11 +2085,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2067,11 +2101,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2082,11 +2117,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2097,11 +2133,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2112,11 +2149,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2127,11 +2165,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2142,11 +2181,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2157,11 +2197,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2172,11 +2213,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2187,11 +2229,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2202,11 +2245,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2217,11 +2261,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2232,11 +2277,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2247,11 +2293,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2262,11 +2309,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2277,11 +2325,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2292,11 +2341,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2307,11 +2357,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2322,11 +2373,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2337,11 +2389,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2352,11 +2405,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2367,11 +2421,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2382,11 +2437,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2397,11 +2453,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2412,11 +2469,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2427,11 +2485,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2442,11 +2501,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2457,11 +2517,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2472,11 +2533,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2487,11 +2549,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2502,11 +2565,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2517,11 +2581,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2532,11 +2597,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2547,11 +2613,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2562,11 +2629,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2577,11 +2645,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2592,11 +2661,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2607,11 +2677,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2622,11 +2693,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2637,11 +2709,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2652,11 +2725,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2667,11 +2741,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2682,11 +2757,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2697,11 +2773,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2712,11 +2789,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2727,11 +2805,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2742,11 +2821,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2757,11 +2837,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2772,11 +2853,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2787,11 +2869,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2802,11 +2885,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2817,11 +2901,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2832,11 +2917,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2847,11 +2933,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2862,11 +2949,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2877,11 +2965,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2892,11 +2981,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2907,11 +2997,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2922,11 +3013,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2937,11 +3029,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2952,11 +3045,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2967,11 +3061,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2982,11 +3077,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -2997,11 +3093,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3012,11 +3109,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3027,11 +3125,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3042,11 +3141,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3057,11 +3157,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3072,11 +3173,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3087,11 +3189,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3102,11 +3205,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3117,11 +3221,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3132,11 +3237,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3147,11 +3253,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3162,11 +3269,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3177,11 +3285,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3192,11 +3301,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3207,11 +3317,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3222,11 +3333,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3237,11 +3349,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3252,11 +3365,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3267,11 +3381,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3282,11 +3397,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3297,11 +3413,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3312,11 +3429,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3327,11 +3445,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3342,11 +3461,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3357,11 +3477,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3372,11 +3493,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3387,11 +3509,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3402,11 +3525,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3417,11 +3541,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3432,11 +3557,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3447,11 +3573,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3462,11 +3589,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3477,11 +3605,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3492,11 +3621,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3507,11 +3637,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3522,11 +3653,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3537,11 +3669,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3552,11 +3685,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3567,11 +3701,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3582,11 +3717,12 @@
       "absolute": 5,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3597,11 +3733,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3612,11 +3749,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3627,11 +3765,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3642,11 +3781,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3657,11 +3797,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3672,11 +3813,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3687,11 +3829,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3702,11 +3845,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3717,11 +3861,12 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3732,11 +3877,12 @@
       "absolute": 5,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3747,11 +3893,12 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3762,11 +3909,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3777,11 +3925,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 11,
       "structured": 7,
-      "uniform": 15,
+      "uniform": 11,
       "best": 7
     },
     {
@@ -3792,6 +3941,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -3804,7 +3954,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -3815,6 +3965,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -3827,7 +3978,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -3838,6 +3989,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -3850,7 +4002,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -3861,6 +4013,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -3873,7 +4026,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -3884,6 +4037,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -3896,7 +4050,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -3907,6 +4061,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -3919,7 +4074,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -3930,6 +4085,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -3942,7 +4098,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -3953,6 +4109,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -3965,7 +4122,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -3976,6 +4133,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -3988,7 +4146,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -3999,6 +4157,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4011,7 +4170,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4022,6 +4181,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4034,7 +4194,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4045,6 +4205,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4057,7 +4218,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4068,6 +4229,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4080,7 +4242,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4091,6 +4253,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4103,7 +4266,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4114,6 +4277,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4126,7 +4290,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4137,6 +4301,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4149,7 +4314,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4160,6 +4325,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4172,7 +4338,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4183,6 +4349,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4195,7 +4362,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4206,6 +4373,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4218,7 +4386,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4229,6 +4397,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4241,7 +4410,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4252,6 +4421,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4264,7 +4434,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4275,6 +4445,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4287,7 +4458,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4298,6 +4469,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4310,7 +4482,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4321,6 +4493,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4333,7 +4506,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4344,6 +4517,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4356,7 +4530,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4367,6 +4541,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4379,7 +4554,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4390,6 +4565,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4402,7 +4578,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4413,6 +4589,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4425,7 +4602,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4436,6 +4613,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4448,7 +4626,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4459,6 +4637,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4471,7 +4650,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4482,6 +4661,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4494,7 +4674,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4505,6 +4685,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4517,7 +4698,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4528,6 +4709,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4540,7 +4722,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4551,6 +4733,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4563,7 +4746,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4574,6 +4757,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4586,7 +4770,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4597,6 +4781,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4609,7 +4794,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4620,6 +4805,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4632,7 +4818,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4643,6 +4829,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4655,7 +4842,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4666,6 +4853,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4678,7 +4866,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4689,6 +4877,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4701,7 +4890,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4712,6 +4901,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4724,7 +4914,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4735,6 +4925,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4747,7 +4938,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4758,6 +4949,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4770,7 +4962,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4781,6 +4973,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4793,7 +4986,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4804,6 +4997,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4816,7 +5010,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4827,6 +5021,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4839,7 +5034,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4850,6 +5045,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4862,7 +5058,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4873,6 +5069,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4885,7 +5082,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4896,6 +5093,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4908,7 +5106,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4919,6 +5117,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -4931,7 +5130,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -4942,6 +5141,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -4954,7 +5154,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -4965,6 +5165,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -4977,7 +5178,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -4988,6 +5189,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5000,7 +5202,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5011,6 +5213,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5023,7 +5226,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5034,6 +5237,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5046,7 +5250,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5057,6 +5261,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5069,7 +5274,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5080,6 +5285,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5092,7 +5298,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5103,6 +5309,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5115,7 +5322,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5126,6 +5333,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5138,7 +5346,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5149,6 +5357,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5161,7 +5370,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5172,6 +5381,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5184,7 +5394,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5195,6 +5405,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5207,7 +5418,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5218,6 +5429,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5230,7 +5442,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5241,6 +5453,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5253,7 +5466,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5264,6 +5477,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5276,7 +5490,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5287,6 +5501,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5299,7 +5514,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5310,6 +5525,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5322,7 +5538,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5333,6 +5549,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5345,7 +5562,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5356,6 +5573,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5368,7 +5586,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5379,6 +5597,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5391,7 +5610,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5402,6 +5621,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5414,7 +5634,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5425,6 +5645,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5437,7 +5658,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5448,6 +5669,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5460,7 +5682,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5471,6 +5693,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5483,7 +5706,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5494,6 +5717,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5506,7 +5730,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5517,6 +5741,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5529,7 +5754,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5540,6 +5765,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 4,
       "rows": [
         {
@@ -5552,7 +5778,7 @@
       ],
       "raw": 11,
       "structured": 11,
-      "uniform": 15,
+      "uniform": 11,
       "best": 11
     },
     {
@@ -5563,6 +5789,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5575,7 +5802,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5586,6 +5813,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5598,7 +5826,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5609,6 +5837,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5621,7 +5850,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5632,6 +5861,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5644,7 +5874,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5655,6 +5885,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5667,7 +5898,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5678,6 +5909,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5690,7 +5922,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5701,6 +5933,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5713,7 +5946,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5724,6 +5957,7 @@
       "absolute": 2,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5736,7 +5970,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5747,6 +5981,7 @@
       "absolute": 1,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5759,7 +5994,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5770,6 +6005,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5782,7 +6018,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5793,6 +6029,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5805,7 +6042,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5816,6 +6053,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5828,7 +6066,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5839,6 +6077,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5851,7 +6090,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5862,6 +6101,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5874,7 +6114,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5885,6 +6125,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5897,7 +6138,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5908,6 +6149,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -5920,7 +6162,7 @@
       ],
       "raw": 11,
       "structured": 9,
-      "uniform": 15,
+      "uniform": 11,
       "best": 9
     },
     {
@@ -5931,11 +6173,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -5944,13 +6187,14 @@
       "c": 1,
       "owner": "lane",
       "absolute": 6,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -5959,21 +6203,14 @@
       "c": 2,
       "owner": "label",
       "absolute": 6,
-      "dirty_modules": 1,
+      "dirty_modules": 0,
       "benign": 0,
-      "damage_bits": 2,
-      "rows": [
-        {
-          "plane": "",
-          "l": 2,
-          "arm": "S",
-          "removed": 2,
-          "bits": 2
-        }
-      ],
+      "coherent_control_port_cuts": 1,
+      "damage_bits": 0,
+      "rows": [],
       "raw": 9,
-      "structured": 11,
-      "uniform": 17,
+      "structured": 9,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -5984,11 +6221,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -5997,13 +6235,14 @@
       "c": 4,
       "owner": "lane",
       "absolute": 6,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6012,21 +6251,14 @@
       "c": 5,
       "owner": "label",
       "absolute": 6,
-      "dirty_modules": 1,
+      "dirty_modules": 0,
       "benign": 0,
-      "damage_bits": 2,
-      "rows": [
-        {
-          "plane": "",
-          "l": 2,
-          "arm": "S",
-          "removed": 2,
-          "bits": 2
-        }
-      ],
+      "coherent_control_port_cuts": 1,
+      "damage_bits": 0,
+      "rows": [],
       "raw": 9,
-      "structured": 11,
-      "uniform": 17,
+      "structured": 9,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6037,11 +6269,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6050,13 +6283,14 @@
       "c": 7,
       "owner": "lane",
       "absolute": 5,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6065,21 +6299,14 @@
       "c": 8,
       "owner": "lane",
       "absolute": 5,
-      "dirty_modules": 1,
+      "dirty_modules": 0,
       "benign": 0,
-      "damage_bits": 2,
-      "rows": [
-        {
-          "plane": "",
-          "l": 2,
-          "arm": "S",
-          "removed": 2,
-          "bits": 2
-        }
-      ],
+      "coherent_control_port_cuts": 1,
+      "damage_bits": 0,
+      "rows": [],
       "raw": 9,
-      "structured": 11,
-      "uniform": 17,
+      "structured": 9,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6090,11 +6317,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6103,13 +6331,14 @@
       "c": 10,
       "owner": "lane",
       "absolute": 5,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6118,21 +6347,14 @@
       "c": 11,
       "owner": "lane",
       "absolute": 5,
-      "dirty_modules": 1,
+      "dirty_modules": 0,
       "benign": 0,
-      "damage_bits": 2,
-      "rows": [
-        {
-          "plane": "",
-          "l": 2,
-          "arm": "S",
-          "removed": 2,
-          "bits": 2
-        }
-      ],
+      "coherent_control_port_cuts": 1,
+      "damage_bits": 0,
+      "rows": [],
       "raw": 9,
-      "structured": 11,
-      "uniform": 17,
+      "structured": 9,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6141,13 +6363,14 @@
       "c": 12,
       "owner": "lane",
       "absolute": 6,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6156,13 +6379,14 @@
       "c": 13,
       "owner": "lane",
       "absolute": 6,
-      "dirty_modules": 1,
-      "benign": 1,
+      "dirty_modules": 0,
+      "benign": 0,
+      "coherent_control_port_cuts": 1,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6173,11 +6397,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6188,11 +6413,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6203,11 +6429,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6218,11 +6445,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6233,11 +6461,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6248,11 +6477,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6263,11 +6493,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6278,11 +6509,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6293,11 +6525,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6308,11 +6541,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6323,11 +6557,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6338,11 +6573,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6353,11 +6589,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6368,11 +6605,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6383,11 +6621,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6398,11 +6637,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6413,11 +6653,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6428,11 +6669,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6443,11 +6685,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6458,11 +6701,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6473,11 +6717,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6488,11 +6733,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6503,11 +6749,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6518,11 +6765,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6533,11 +6781,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6548,11 +6797,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6563,11 +6813,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6578,11 +6829,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6593,11 +6845,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6608,11 +6861,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6623,11 +6877,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6638,11 +6893,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6653,11 +6909,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6668,11 +6925,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6683,11 +6941,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6698,11 +6957,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6713,11 +6973,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6728,11 +6989,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6743,11 +7005,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6758,11 +7021,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6773,11 +7037,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6788,11 +7053,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6803,11 +7069,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6818,11 +7085,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6833,11 +7101,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6848,11 +7117,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6863,11 +7133,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6878,11 +7149,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6893,11 +7165,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6908,11 +7181,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6923,11 +7197,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6938,11 +7213,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6953,11 +7229,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6968,11 +7245,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6983,11 +7261,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -6998,11 +7277,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7013,11 +7293,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7028,11 +7309,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7043,11 +7325,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7058,11 +7341,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7073,11 +7357,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7088,11 +7373,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7103,11 +7389,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7118,11 +7405,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7133,11 +7421,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7148,11 +7437,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7163,11 +7453,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7178,11 +7469,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7193,11 +7485,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7208,11 +7501,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7223,11 +7517,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7238,11 +7533,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7253,11 +7549,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7268,11 +7565,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7283,11 +7581,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7298,11 +7597,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7313,11 +7613,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7328,11 +7629,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7343,11 +7645,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7358,11 +7661,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7373,11 +7677,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7388,11 +7693,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7403,11 +7709,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7418,11 +7725,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7433,11 +7741,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7448,11 +7757,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7463,11 +7773,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7478,11 +7789,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7493,11 +7805,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7508,11 +7821,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7523,11 +7837,12 @@
       "absolute": 9,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7538,11 +7853,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7553,11 +7869,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7568,11 +7885,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7583,11 +7901,12 @@
       "absolute": 9,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7598,11 +7917,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7613,11 +7933,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7628,11 +7949,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7643,11 +7965,12 @@
       "absolute": 9,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7658,11 +7981,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7673,11 +7997,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7688,11 +8013,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7703,11 +8029,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7718,11 +8045,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7733,11 +8061,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7748,11 +8077,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7763,11 +8093,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7778,11 +8109,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7793,11 +8125,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7808,11 +8141,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7823,11 +8157,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7838,11 +8173,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7853,11 +8189,12 @@
       "absolute": 5,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7868,11 +8205,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7883,11 +8221,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7898,11 +8237,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7913,11 +8253,12 @@
       "absolute": 5,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7928,11 +8269,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7943,11 +8285,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7958,11 +8301,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7973,11 +8317,12 @@
       "absolute": 5,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -7988,11 +8333,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8003,11 +8349,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8018,11 +8365,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8033,11 +8381,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8048,11 +8397,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8063,11 +8413,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8078,11 +8429,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8093,11 +8445,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8108,11 +8461,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8123,11 +8477,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8138,11 +8493,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8153,11 +8509,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8168,11 +8525,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8183,11 +8541,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8198,11 +8557,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8213,11 +8573,12 @@
       "absolute": 9,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8228,11 +8589,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8243,11 +8605,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8258,11 +8621,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8273,11 +8637,12 @@
       "absolute": 9,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8288,11 +8653,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8303,11 +8669,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8318,11 +8685,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8333,11 +8701,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8348,11 +8717,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8363,11 +8733,12 @@
       "absolute": 9,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8378,11 +8749,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8393,11 +8765,12 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8408,11 +8781,12 @@
       "absolute": 9,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8423,11 +8797,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8438,11 +8813,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8453,11 +8829,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8468,11 +8845,12 @@
       "absolute": 11,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8483,11 +8861,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8498,11 +8877,12 @@
       "absolute": 8,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8513,11 +8893,12 @@
       "absolute": 8,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8528,11 +8909,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8543,11 +8925,12 @@
       "absolute": 10,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8558,11 +8941,12 @@
       "absolute": 7,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8573,11 +8957,12 @@
       "absolute": 13,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8588,11 +8973,12 @@
       "absolute": 10,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8603,11 +8989,12 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8618,11 +9005,12 @@
       "absolute": 11,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8633,11 +9021,12 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8648,11 +9037,12 @@
       "absolute": 8,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8663,11 +9053,12 @@
       "absolute": 8,
       "dirty_modules": 1,
       "benign": 1,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 0,
       "rows": [],
       "raw": 9,
       "structured": 9,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8678,6 +9069,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8690,7 +9082,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8701,6 +9093,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8713,7 +9106,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8724,6 +9117,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8736,7 +9130,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8747,6 +9141,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8759,7 +9154,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8770,6 +9165,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8782,7 +9178,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8793,6 +9189,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8805,7 +9202,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8816,6 +9213,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8828,7 +9226,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8839,6 +9237,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8851,7 +9250,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8862,6 +9261,7 @@
       "absolute": 12,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8874,7 +9274,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8885,6 +9285,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8897,7 +9298,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8908,6 +9309,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8920,7 +9322,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8931,6 +9333,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8943,7 +9346,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8954,6 +9357,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8966,7 +9370,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -8977,6 +9381,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -8989,7 +9394,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9000,6 +9405,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9012,7 +9418,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9023,6 +9429,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9035,7 +9442,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9046,6 +9453,7 @@
       "absolute": 4,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9058,7 +9466,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9069,6 +9477,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9081,7 +9490,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9092,6 +9501,7 @@
       "absolute": 5,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9104,7 +9514,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9115,6 +9525,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9127,7 +9538,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9138,6 +9549,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9150,7 +9562,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9161,6 +9573,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9173,7 +9586,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9184,6 +9597,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9196,7 +9610,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9207,6 +9621,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9219,7 +9634,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9230,6 +9645,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9242,7 +9658,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9253,6 +9669,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9265,7 +9682,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9276,6 +9693,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9288,7 +9706,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9299,6 +9717,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9311,7 +9730,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9322,6 +9741,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9334,7 +9754,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9345,6 +9765,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9357,7 +9778,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9368,6 +9789,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9380,7 +9802,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9391,6 +9813,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 1,
       "rows": [
         {
@@ -9403,7 +9826,7 @@
       ],
       "raw": 9,
       "structured": 10,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9414,6 +9837,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 1,
       "rows": [
         {
@@ -9426,7 +9850,7 @@
       ],
       "raw": 9,
       "structured": 10,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9437,6 +9861,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9449,7 +9874,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9460,6 +9885,7 @@
       "absolute": 5,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9472,7 +9898,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9483,6 +9909,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9495,7 +9922,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9506,6 +9933,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9518,7 +9946,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9529,6 +9957,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9541,7 +9970,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9552,6 +9981,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9564,7 +9994,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9575,6 +10005,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9587,7 +10018,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9598,6 +10029,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9610,7 +10042,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9621,6 +10053,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9633,7 +10066,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9644,6 +10077,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9656,7 +10090,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9667,6 +10101,7 @@
       "absolute": 6,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9679,7 +10114,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9690,6 +10125,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9702,7 +10138,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9713,6 +10149,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9725,7 +10162,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9736,6 +10173,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 2,
       "rows": [
         {
@@ -9748,7 +10186,7 @@
       ],
       "raw": 9,
       "structured": 11,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9759,6 +10197,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 1,
       "rows": [
         {
@@ -9771,7 +10210,7 @@
       ],
       "raw": 9,
       "structured": 10,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     },
     {
@@ -9782,6 +10221,7 @@
       "absolute": 3,
       "dirty_modules": 1,
       "benign": 0,
+      "coherent_control_port_cuts": 0,
       "damage_bits": 1,
       "rows": [
         {
@@ -9794,7 +10234,7 @@
       ],
       "raw": 9,
       "structured": 10,
-      "uniform": 17,
+      "uniform": 13,
       "best": 9
     }
   ],
@@ -9816,7 +10256,7 @@
           "master": 12,
           "direct": 5,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 8
+          "uniform_damage_per_cut": 4
         },
         {
           "cut": 4,
@@ -9827,7 +10267,7 @@
           "master": 12,
           "direct": 5,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 8
+          "uniform_damage_per_cut": 4
         },
         {
           "cut": 4,
@@ -9838,7 +10278,7 @@
           "master": 12,
           "direct": 5,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 8
+          "uniform_damage_per_cut": 4
         },
         {
           "cut": 4,
@@ -9849,7 +10289,7 @@
           "master": 12,
           "direct": 5,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 8
+          "uniform_damage_per_cut": 4
         },
         {
           "cut": 4,
@@ -9860,7 +10300,7 @@
           "master": 12,
           "direct": 5,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 8
+          "uniform_damage_per_cut": 4
         },
         {
           "cut": 4,
@@ -9871,7 +10311,7 @@
           "master": 12,
           "direct": 5,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 8
+          "uniform_damage_per_cut": 4
         }
       ]
     },
@@ -9892,7 +10332,7 @@
           "master": 112,
           "direct": 1463,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 24
+          "uniform_damage_per_cut": 12
         },
         {
           "cut": 16,
@@ -9903,7 +10343,7 @@
           "master": 112,
           "direct": 1463,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 24
+          "uniform_damage_per_cut": 12
         },
         {
           "cut": 16,
@@ -9914,7 +10354,7 @@
           "master": 112,
           "direct": 1463,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 24
+          "uniform_damage_per_cut": 12
         },
         {
           "cut": 16,
@@ -9925,7 +10365,7 @@
           "master": 112,
           "direct": 1463,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 24
+          "uniform_damage_per_cut": 12
         },
         {
           "cut": 16,
@@ -9936,7 +10376,7 @@
           "master": 112,
           "direct": 1463,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 24
+          "uniform_damage_per_cut": 12
         },
         {
           "cut": 16,
@@ -9947,7 +10387,7 @@
           "master": 112,
           "direct": 1463,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 24
+          "uniform_damage_per_cut": 12
         }
       ]
     },
@@ -9968,7 +10408,7 @@
           "master": 704,
           "direct": 37255,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 40
+          "uniform_damage_per_cut": 20
         },
         {
           "cut": 16,
@@ -9979,7 +10419,7 @@
           "master": 1152,
           "direct": 5852,
           "raw_mass_upper_bits": 263,
-          "uniform_damage_per_cut": 40
+          "uniform_damage_per_cut": 20
         },
         {
           "cut": 64,
@@ -9990,7 +10430,7 @@
           "master": 704,
           "direct": 37255,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 40
+          "uniform_damage_per_cut": 20
         },
         {
           "cut": 16,
@@ -10001,7 +10441,7 @@
           "master": 1152,
           "direct": 5852,
           "raw_mass_upper_bits": 263,
-          "uniform_damage_per_cut": 40
+          "uniform_damage_per_cut": 20
         },
         {
           "cut": 16,
@@ -10012,7 +10452,7 @@
           "master": 1152,
           "direct": 5852,
           "raw_mass_upper_bits": 263,
-          "uniform_damage_per_cut": 40
+          "uniform_damage_per_cut": 20
         },
         {
           "cut": 16,
@@ -10023,7 +10463,7 @@
           "master": 1152,
           "direct": 5852,
           "raw_mass_upper_bits": 263,
-          "uniform_damage_per_cut": 40
+          "uniform_damage_per_cut": 20
         }
       ]
     },
@@ -10044,7 +10484,7 @@
           "master": 6656,
           "direct": 149020,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 56
+          "uniform_damage_per_cut": 28
         },
         {
           "cut": 16,
@@ -10055,7 +10495,7 @@
           "master": 8448,
           "direct": 23408,
           "raw_mass_upper_bits": 2606,
-          "uniform_damage_per_cut": 56
+          "uniform_damage_per_cut": 28
         },
         {
           "cut": 64,
@@ -10066,7 +10506,7 @@
           "master": 6656,
           "direct": 149020,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 56
+          "uniform_damage_per_cut": 28
         },
         {
           "cut": 32,
@@ -10077,7 +10517,7 @@
           "master": 7680,
           "direct": 63360,
           "raw_mass_upper_bits": 2142,
-          "uniform_damage_per_cut": 56
+          "uniform_damage_per_cut": 28
         },
         {
           "cut": 16,
@@ -10088,7 +10528,7 @@
           "master": 8448,
           "direct": 23408,
           "raw_mass_upper_bits": 2606,
-          "uniform_damage_per_cut": 56
+          "uniform_damage_per_cut": 28
         },
         {
           "cut": 16,
@@ -10099,7 +10539,7 @@
           "master": 8448,
           "direct": 23408,
           "raw_mass_upper_bits": 2606,
-          "uniform_damage_per_cut": 56
+          "uniform_damage_per_cut": 28
         }
       ]
     },
@@ -10120,7 +10560,7 @@
           "master": 46080,
           "direct": 596080,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 72
+          "uniform_damage_per_cut": 36
         },
         {
           "cut": 16,
@@ -10131,7 +10571,7 @@
           "master": 53248,
           "direct": 93632,
           "raw_mass_upper_bits": 18678,
-          "uniform_damage_per_cut": 72
+          "uniform_damage_per_cut": 36
         },
         {
           "cut": 64,
@@ -10142,7 +10582,7 @@
           "master": 46080,
           "direct": 596080,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 72
+          "uniform_damage_per_cut": 36
         },
         {
           "cut": 64,
@@ -10153,7 +10593,7 @@
           "master": 46080,
           "direct": 596080,
           "raw_mass_upper_bits": 11614,
-          "uniform_damage_per_cut": 72
+          "uniform_damage_per_cut": 36
         },
         {
           "cut": 16,
@@ -10164,7 +10604,7 @@
           "master": 53248,
           "direct": 93632,
           "raw_mass_upper_bits": 18678,
-          "uniform_damage_per_cut": 72
+          "uniform_damage_per_cut": 36
         },
         {
           "cut": 16,
@@ -10175,7 +10615,7 @@
           "master": 53248,
           "direct": 93632,
           "raw_mass_upper_bits": 18678,
-          "uniform_damage_per_cut": 72
+          "uniform_damage_per_cut": 36
         }
       ]
     },
@@ -10196,7 +10636,7 @@
           "master": 278528,
           "direct": 2384320,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 88
+          "uniform_damage_per_cut": 44
         },
         {
           "cut": 16,
@@ -10207,7 +10647,7 @@
           "master": 307200,
           "direct": 374528,
           "raw_mass_upper_bits": 115910,
-          "uniform_damage_per_cut": 88
+          "uniform_damage_per_cut": 44
         },
         {
           "cut": 64,
@@ -10218,7 +10658,7 @@
           "master": 278528,
           "direct": 2384320,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 88
+          "uniform_damage_per_cut": 44
         },
         {
           "cut": 64,
@@ -10229,7 +10669,7 @@
           "master": 278528,
           "direct": 2384320,
           "raw_mass_upper_bits": 56686,
-          "uniform_damage_per_cut": 88
+          "uniform_damage_per_cut": 44
         },
         {
           "cut": 32,
@@ -10240,7 +10680,7 @@
           "master": 294912,
           "direct": 1013760,
           "raw_mass_upper_bits": 108486,
-          "uniform_damage_per_cut": 88
+          "uniform_damage_per_cut": 44
         },
         {
           "cut": 16,
@@ -10251,7 +10691,7 @@
           "master": 307200,
           "direct": 374528,
           "raw_mass_upper_bits": 115910,
-          "uniform_damage_per_cut": 88
+          "uniform_damage_per_cut": 44
         }
       ]
     },
@@ -10272,7 +10712,7 @@
           "master": 1556480,
           "direct": 9537280,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 104
+          "uniform_damage_per_cut": 52
         },
         {
           "cut": 16,
@@ -10283,7 +10723,7 @@
           "master": 1671168,
           "direct": 1498112,
           "raw_mass_upper_bits": 661190,
-          "uniform_damage_per_cut": 104
+          "uniform_damage_per_cut": 52
         },
         {
           "cut": 64,
@@ -10294,7 +10734,7 @@
           "master": 1556480,
           "direct": 9537280,
           "raw_mass_upper_bits": 0,
-          "uniform_damage_per_cut": 104
+          "uniform_damage_per_cut": 52
         },
         {
           "cut": 64,
@@ -10305,7 +10745,7 @@
           "master": 1556480,
           "direct": 9537280,
           "raw_mass_upper_bits": 259502,
-          "uniform_damage_per_cut": 104
+          "uniform_damage_per_cut": 52
         },
         {
           "cut": 64,
@@ -10316,7 +10756,7 @@
           "master": 1556480,
           "direct": 9537280,
           "raw_mass_upper_bits": 523750,
-          "uniform_damage_per_cut": 104
+          "uniform_damage_per_cut": 52
         },
         {
           "cut": 16,
@@ -10327,7 +10767,7 @@
           "master": 1671168,
           "direct": 1498112,
           "raw_mass_upper_bits": 661190,
-          "uniform_damage_per_cut": 104
+          "uniform_damage_per_cut": 52
         }
       ]
     }

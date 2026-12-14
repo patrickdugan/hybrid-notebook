@@ -127,21 +127,24 @@ function makeStudy(B,TABLE,make,M,core,glue,A){
  // cuts may change control values at many ports, but all such values
  // depend only on original switches and downstream cut bits.
  function damage(z,cuts){
-   const ids=[...new Set(cuts.map(x=>z.owners[x]))],d=new Map(),g=Math.log2(z.n);
+   const ids=[...new Set(cuts.filter(x=>!z.controlInterfaceSet.has(x)).map(x=>z.owners[x]))],d=new Map(),g=Math.log2(z.n);
    let benign=0;
    for(const id of ids){
      const a=z.modules[id].meta;
      if(a.plane===null||a.plane===undefined){benign++;continue;}
-     const k=a.kind==="label"?4:a.kind==="lane"?2:a.kind==="check"?1:0;
+     // A label source owns the input predicate and both copies at
+     // that vertex. Deleting its two incident cycle edges covers
+     // BOTH potentially corrupted outgoing packets; do not double count.
+     const k=a.kind==="label"?2:a.kind==="lane"?2:a.kind==="check"?1:0;
      if(k)d.set(a.plane,(d.get(a.plane)||0)+k);
    }
    let extra=0;const rows=[];
    for(const [plane,v] of d){const l=g-plane.length,w=l-1,h=2**w,arm=z.schedule[plane.length],e=Math.min(h,v),b=(arm==="P"?2:1)*w*e;
      extra+=b;rows.push({plane,l,arm,removed:e,bits:b});}
-   const S=swCount(z.n),raw=z.b.frees.length+cuts.length,uniform=S+cuts.length+M.massBound(z.n,z.cut,z.schedule)+8*(g-1)*cuts.length,
+   const S=swCount(z.n),raw=z.b.frees.length+cuts.length,uniform=S+cuts.length+M.massBound(z.n,z.cut,z.schedule)+4*(g-1)*cuts.length,
      structured=S+cuts.length+M.massBound(z.n,z.cut,z.schedule)+extra;
    must(structured<=uniform,"uniform damage");
-   return {dirty_modules:ids.length,benign,damage_bits:extra,rows,raw,structured,uniform,best:Math.min(raw,structured)};
+   return {dirty_modules:ids.length,benign,coherent_control_port_cuts:cuts.filter(x=>z.controlInterfaceSet.has(x)).length,damage_bits:extra,rows,raw,structured,uniform,best:Math.min(raw,structured)};
  }
  // Convert prior interleaved witness to master-first/plane-preorder.
  function reencode(n,cut,s,v){
@@ -249,13 +252,13 @@ function makeStudy(B,TABLE,make,M,core,glue,A){
      must(evalClosed(z,input,v0)===1,"Tag accepted");positive++;
      y[0]^=1;must(evalClosed(z,M.tagInput(g,w,x,t,y),v0)===0,"Tag payload");negative++;
      const hits=Array(z.g.wmap.length).fill(0);for(let i=0;i<hits.length;i++){if(z.g.ports.includes(i))continue;hits[i]=damage(z,[i]).damage_bits;}
-     tagGraphs.push({g,w,s,gates:v.total,free:v.free,master:v.master,modules:z.modules.length,max_single_cut_damage_bits:hits.reduce((a,b)=>Math.max(a,b),0),uniform:8*(g-1)});
+     tagGraphs.push({g,w,s,gates:v.total,free:v.free,master:v.master,modules:z.modules.length,max_single_cut_damage_bits:hits.reduce((a,b)=>Math.max(a,b),0),uniform:4*(g-1)});
    }
    const rows=[];
    for(const r of old.tag_models){
      const {g,n,w,R}=r,W=g+w,candidates=[r.all_P,r.all_signed,...r.by_mass.map(x=>x.best)];
      const arms=candidates.map(x=>{const z=model(n,W,g,x.cut,x.schedule,"xor",w);
-       return {cut:x.cut,schedule:x.schedule,old:x.gates,isolated:z.total,free:z.free,master:z.master,direct:z.direct,raw_mass_upper_bits:x.raw_mass_upper_bits,uniform_damage_per_cut:8*(g-1)};});
+       return {cut:x.cut,schedule:x.schedule,old:x.gates,isolated:z.total,free:z.free,master:z.master,direct:z.direct,raw_mass_upper_bits:x.raw_mass_upper_bits,uniform_damage_per_cut:4*(g-1)};});
      rows.push({g,n,w,R,bitonic:r.bitonic,odd_even:r.odd_even,arms});
    }
    return {status:"ISOLATED_PLANE_PASS",graphChecks,positive,negative,exhaustive4,cutCases,classChecks,graphs,fibers,exactTerms,tagGraphs,cuts,rows,
