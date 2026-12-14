@@ -14,12 +14,12 @@ def slope (k : ℕ) : ℝ := ((2 : ℝ)^k - 1) / k
 
 theorem slope_nonneg (k : ℕ) : 0 ≤ slope k := by
   unfold slope
-  have h : (1 : ℝ) ≤ 2^k := one_le_pow₀ (by norm_num) 
+  have h : (1 : ℝ) ≤ 2^k := one_le_pow₀ (by norm_num)
   exact div_nonneg (sub_nonneg.mpr h) (by positivity)
 
 theorem slope_mul (k : ℕ) (hk : 0 < k) : slope k * k = (2 : ℝ)^k - 1 := by
   unfold slope
-  field_simp
+  exact div_mul_cancel₀ _ (by exact_mod_cast Nat.ne_of_gt hk)
 
 /-- Increasing secant slope of the exponential on nonnegative integers. -/
 theorem slope_mono : Monotone slope := by
@@ -167,8 +167,7 @@ theorem split_cost (D F : ℝ) (p : H → ℝ) (m : H → ℕ)
   apply max_le
   · apply (div_le_iff₀ hpos).2
     linarith [mul_comm (slope k) (cost p m)]
-  · rw [← sub_le_iff_le_add'] at hr
-    have hh : D*F-(2:ℝ)^k ≤ (cost p m-(k:ℝ))*(D-(2:ℝ)^k) := by
+  · have hh : D*F-(2:ℝ)^k ≤ (cost p m-(k:ℝ))*(D-(2:ℝ)^k) := by
       nlinarith
     have hz := (div_le_iff₀ ht).2 hh
     linarith
