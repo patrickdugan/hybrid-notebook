@@ -1,0 +1,311 @@
+{
+  "status": "CBS03_REFERENCE_PASS",
+  "stabilizer": {
+    "states": 1080,
+    "nontrivial_cuts": 3,
+    "rank_checks": 3240,
+    "amplitude_transitions": 22320,
+    "unitary": 16200,
+    "measurement_branches": 6120,
+    "half_probability": 5760,
+    "impossible_outcomes": 360,
+    "rank_loss_branches": 4320,
+    "fixed_cut_charge_checks": 66960
+  },
+  "concrete": {
+    "moving_vertices": 3240,
+    "moving_edges": 73440,
+    "fixed_vertices": 1080,
+    "fixed_edges": 22320
+  },
+  "cegar": {
+    "signed": {
+      "kind": "bound",
+      "B": 1,
+      "refined_classes": 2,
+      "compressed_classes": 2,
+      "trace": [
+        {
+          "classes": 1,
+          "kind": "escape",
+          "cycle": [
+            {
+              "u": 0,
+              "v": 0,
+              "label": "cut:0",
+              "w": 1
+            }
+          ],
+          "exact_lift": false,
+          "refine": "active_rank",
+          "class": 0
+        },
+        {
+          "classes": 2,
+          "kind": "bound",
+          "B": 1,
+          "path": [
+            {
+              "u": 0,
+              "v": 1,
+              "label": "CX0>1",
+              "w": 1
+            }
+          ],
+          "exact_lift": false,
+          "tight_witness": true
+        }
+      ],
+      "potential": [
+        0,
+        1
+      ],
+      "compressed_potential": [
+        0,
+        1
+      ],
+      "witness": [
+        {
+          "u": 0,
+          "v": 3,
+          "label": "H0",
+          "w": 0,
+          "den": 1
+        },
+        {
+          "u": 3,
+          "v": 36,
+          "label": "CX0>1",
+          "w": 1,
+          "den": 1
+        }
+      ],
+      "class_histogram": [
+        1080,
+        2160
+      ]
+    },
+    "local_moving": {
+      "kind": "bound",
+      "B": 1,
+      "refined_classes": 2,
+      "compressed_classes": 2,
+      "trace": [
+        {
+          "classes": 1,
+          "kind": "escape",
+          "cycle": [
+            {
+              "u": 0,
+              "v": 0,
+              "label": "cut:0",
+              "w": 1
+            }
+          ],
+          "exact_lift": false,
+          "refine": "active_rank",
+          "class": 0
+        },
+        {
+          "classes": 2,
+          "kind": "bound",
+          "B": 1,
+          "path": [
+            {
+              "u": 0,
+              "v": 1,
+              "label": "cut:0",
+              "w": 1
+            }
+          ],
+          "exact_lift": false,
+          "tight_witness": true
+        }
+      ],
+      "potential": [
+        0,
+        1
+      ],
+      "compressed_potential": [
+        0,
+        1
+      ],
+      "witness": [
+        {
+          "u": 0,
+          "v": 9,
+          "label": "H1",
+          "w": 0,
+          "den": 1
+        },
+        {
+          "u": 9,
+          "v": 66,
+          "label": "CX1>2",
+          "w": 0,
+          "den": 1
+        },
+        {
+          "u": 66,
+          "v": 67,
+          "label": "cut:1",
+          "w": 1,
+          "den": 1
+        }
+      ],
+      "class_histogram": [
+        1080,
+        2160
+      ]
+    },
+    "global_moving": {
+      "kind": "bound",
+      "B": 0,
+      "refined_classes": 3,
+      "compressed_classes": 2,
+      "trace": [
+        {
+          "classes": 1,
+          "kind": "escape",
+          "cycle": [
+            {
+              "u": 0,
+              "v": 0,
+              "label": "cut:0",
+              "w": 1
+            }
+          ],
+          "exact_lift": false,
+          "refine": "active_rank",
+          "class": 0
+        },
+        {
+          "classes": 2,
+          "kind": "bound",
+          "B": 1,
+          "path": [
+            {
+              "u": 0,
+              "v": 1,
+              "label": "cut:0",
+              "w": 1
+            }
+          ],
+          "exact_lift": false,
+          "tight_witness": false,
+          "refine": "max_rank",
+          "class": 0
+        },
+        {
+          "classes": 3,
+          "kind": "bound",
+          "B": 0,
+          "path": [],
+          "exact_lift": true,
+          "tight_witness": true
+        }
+      ],
+      "potential": [
+        0,
+        0,
+        -1
+      ],
+      "compressed_potential": [
+        0,
+        -1
+      ],
+      "witness": [],
+      "class_histogram": [
+        648,
+        2160,
+        432
+      ]
+    },
+    "local_fixed": {
+      "kind": "bound",
+      "B": 0,
+      "refined_classes": 1,
+      "compressed_classes": 1,
+      "trace": [
+        {
+          "classes": 1,
+          "kind": "bound",
+          "B": 0,
+          "path": [],
+          "exact_lift": true,
+          "tight_witness": true
+        }
+      ],
+      "potential": [
+        0
+      ],
+      "compressed_potential": [
+        0
+      ],
+      "witness": [],
+      "class_histogram": [
+        1080
+      ]
+    },
+    "positive_variation": {
+      "kind": "escape",
+      "classes": 2,
+      "cycle_weight": 1,
+      "prefix": [
+        {
+          "u": 0,
+          "v": 3,
+          "label": "H0",
+          "w": 0,
+          "den": 1
+        },
+        {
+          "u": 3,
+          "v": 36,
+          "label": "CX0>1",
+          "w": 1,
+          "den": 1
+        },
+        {
+          "u": 36,
+          "v": 37,
+          "label": "cut:1",
+          "w": 0,
+          "den": 1
+        }
+      ],
+      "cycle": [
+        {
+          "u": 37,
+          "v": 36,
+          "label": "cut:0",
+          "w": 1,
+          "den": 1
+        },
+        {
+          "u": 36,
+          "v": 37,
+          "label": "cut:1",
+          "w": 0,
+          "den": 1
+        }
+      ],
+      "phase_lift_periods": 1
+    }
+  },
+  "four_qubit": {
+    "tested_transitions": 517,
+    "rank_checks": 3619,
+    "charge_checks": 3619,
+    "half_probability": 50,
+    "impossible_outcomes": 42,
+    "rank_loss_branches": 26,
+    "max_rank": 2,
+    "coverage": "targeted and seeded trajectory, not exhaustive"
+  },
+  "physical_cut_cycle": {
+    "signed": 0,
+    "positive": 1
+  },
+  "compute": "CPU only"
+}
