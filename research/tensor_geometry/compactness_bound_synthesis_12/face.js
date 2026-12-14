@@ -198,7 +198,7 @@ function main(core,risk,threshold){
    const g={n:4,start:0,V:[{},{},{},{}],actions:[
      [{c:1,d:2,out:[[1,1],[2,1]]}],
      [{c:1,d:1,out:[[3,1]]}],
-     [{c:1,d:1,out:[[2,1]]},{c:2,d:1,out:[[3,1]]}],[]]};
+     [{c:1,d:1,out:[[1,1]]},{c:2,d:1,out:[[3,1]]}],[]]};
    const s=risk.ssp(g,{arms:false}),V=s.cert.lower.map(parse);
    const x=runSupport(g,V,2,Z,{mode:"coarse",reference:threshold.support(g,V,2,Z)});
    ok(fmt(x.lo.p)==="1/2"&&fmt(x.hi.p)==="1","tie extremes");
