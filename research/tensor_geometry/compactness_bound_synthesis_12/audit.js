@@ -15,7 +15,7 @@ function main(core,model,risk,th,quality,face,quot,purify,old10,old11){
      for(const d of x.deadlines)out.push({...s,name:x.name,cohort:"parent",H:d.H,targets:d.targets.map(t=>t.target),expected:d.targets,old:d.shared});
    }
    for(const x of old11.stress){
-     const s=setup(th.stress(x.actions));
+     const raw=th.stress(x.actions),s=setup({...raw,stats:{states:raw.n}});
      out.push({...s,name:"stress-"+x.actions+"-"+x.H,cohort:"stress",H:x.H,targets:x.targets.map(t=>t.target),expected:x.targets,old:x.shared});
    }
    for(const x of old11.quality.rows.filter(z=>z.status==="CERTIFIED")){
