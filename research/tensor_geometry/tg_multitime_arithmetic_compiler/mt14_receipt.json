@@ -1,0 +1,206 @@
+{
+  "status": "PASS",
+  "fidelity": "11/32",
+  "cut_widths": [
+    3,
+    2,
+    2,
+    3
+  ],
+  "exact_core_inner_products": 278,
+  "rg_pauli_coefficient_rank": 3,
+  "rg_min_paired_unitary_outcomes": 4,
+  "histories": 288,
+  "history_probability": "1/288",
+  "max_dense_probability_error": 2.211772431870429e-17,
+  "max_dense_acceptance_error": 4.996003610813204e-16,
+  "max_dense_orbit_error": 3.8129188977509927e-17,
+  "local_checks": {
+    "RA": {
+      "matrix_error": 5.739930396540413e-16,
+      "invalid_output_leakage": 1.3855479584977068e-16,
+      "completeness_error": 3.3306690738754696e-16
+    },
+    "RB": {
+      "matrix_error": 2.220446049250313e-16,
+      "invalid_output_leakage": 0.0,
+      "completeness_error": 4.440892098500626e-16
+    },
+    "RC": {
+      "matrix_error": 8.297033484150364e-16,
+      "invalid_output_leakage": 0.0,
+      "completeness_error": 1.7763568394002505e-15
+    },
+    "RG": {
+      "matrix_error": 2.0572104242715538e-16,
+      "invalid_output_leakage": 0.0,
+      "completeness_error": 1.0723611057501239e-32
+    },
+    "RI": {
+      "matrix_error": 2.5429488957519465e-16,
+      "invalid_output_leakage": 0.0,
+      "completeness_error": 3.3306690738754696e-16
+    },
+    "RJ": {
+      "matrix_error": 8.8863037267991e-16,
+      "invalid_output_leakage": 1.6090303824897746e-16,
+      "completeness_error": 1.9984014443252818e-15
+    },
+    "OG": {
+      "matrix_error": 7.444821402808436e-16
+    },
+    "OI": {
+      "matrix_error": 0.0
+    },
+    "OJ": {
+      "matrix_error": 0.0
+    }
+  },
+  "exact_specialization_checks": {
+    "boolean_subtraction_assignments": 12,
+    "rg_weyl_completeness_entries": 36,
+    "rj_preparation_radical_entries": 9,
+    "og_exact_coordinate_columns": 8,
+    "oi_exact_coordinate_columns": 6,
+    "oj_exact_coordinate_columns": 3,
+    "cyclic_completeness_entries": 306
+  },
+  "ra_subtraction_ticks": 56,
+  "rj_subtraction_ticks": 56,
+  "rj_prep_ticks": 8,
+  "rj_compression": {
+    "subset_size": 8,
+    "settled_states": 12841,
+    "discovered_states": 12870,
+    "weighted_macro_cost": 35,
+    "actual_ticks": 35,
+    "macro_count": 5,
+    "matrix_error": 9.39079645002139e-16
+  },
+  "rj_gauge": [
+    0,
+    4,
+    3,
+    1,
+    5,
+    6,
+    2,
+    7
+  ],
+  "mean_endpoint_ticks": "2903/6",
+  "mean_endpoint_volume": "7097/3",
+  "worst_endpoint_ticks": 491,
+  "worst_endpoint_volume": 2393,
+  "peak": 6,
+  "base_counts": {
+    "MEASURE": 9,
+    "RESET": 9,
+    "RY": 107,
+    "CX": 209,
+    "RZ": 140
+  },
+  "rows": [
+    {
+      "event": "RA",
+      "kind": "direct",
+      "live": 6,
+      "base_ticks": 68,
+      "mean_correction": "0",
+      "volume": "408"
+    },
+    {
+      "event": "RB",
+      "kind": "direct",
+      "live": 5,
+      "base_ticks": 30,
+      "mean_correction": "0",
+      "volume": "150"
+    },
+    {
+      "event": "RC",
+      "kind": "direct",
+      "live": 4,
+      "base_ticks": 96,
+      "mean_correction": "0",
+      "volume": "384"
+    },
+    {
+      "event": "OA",
+      "kind": "output",
+      "live": 5,
+      "base_ticks": 51,
+      "mean_correction": "8/3",
+      "volume": "805/3"
+    },
+    {
+      "event": "RG",
+      "kind": "fused_weyl",
+      "live": 4,
+      "base_ticks": 18,
+      "mean_correction": "0",
+      "volume": "72"
+    },
+    {
+      "event": "OB",
+      "kind": "output",
+      "live": 4,
+      "base_ticks": 25,
+      "mean_correction": "1",
+      "volume": "104"
+    },
+    {
+      "event": "RI",
+      "kind": "direct",
+      "live": 3,
+      "base_ticks": 18,
+      "mean_correction": "0",
+      "volume": "54"
+    },
+    {
+      "event": "OC",
+      "kind": "output",
+      "live": 5,
+      "base_ticks": 28,
+      "mean_correction": "1",
+      "volume": "145"
+    },
+    {
+      "event": "RJ",
+      "kind": "direct_wide",
+      "live": 6,
+      "base_ticks": 103,
+      "mean_correction": "0",
+      "volume": "618"
+    },
+    {
+      "event": "OG",
+      "kind": "structured_output",
+      "live": 4,
+      "base_ticks": 37,
+      "mean_correction": "3/2",
+      "volume": "154"
+    },
+    {
+      "event": "OI",
+      "kind": "structured_output",
+      "live": 3,
+      "base_ticks": 0,
+      "mean_correction": "1",
+      "volume": "3"
+    },
+    {
+      "event": "OJ",
+      "kind": "structured_output",
+      "live": 2,
+      "base_ticks": 0,
+      "mean_correction": "8/3",
+      "volume": "16/3"
+    }
+  ],
+  "mixture_endpoint_volume": "1334971/582",
+  "strict_threshold_rational": "1334971/180",
+  "first_integer_win_against_all_coordinate": 7417,
+  "first_integer_win_against_direct": 6721,
+  "qpu_seconds": 0,
+  "parent_gate_sha256": "bef2d8c0c629845ad8eee227d592db8c0a0f8826cf6d01c3f0fae4fb743fbb79"
+}
