@@ -222,7 +222,45 @@ function candidateSearch(parent,templates){
       }
       priceFrontier[mode]=best;
     }
-    rows.push({name:spec.name,states:all.reduce((s,x)=>s+x.states,0),actions:all.reduce((s,x)=>s+x.actions,0),frontier:priceFrontier,all});
+    rows.push({name:spec.name,states:all.reduce((s,x)=>s+x.states,0),actions:all.reduce((s,x)=>s+x.actions,0),frontier:priceFrontier,envelope:Object.fromEntries(Object.entries(priceFrontier).map(([k,v])=>[k,frontierLines(v)])),all});
+  }
+  return rows;
+}
+
+
+function frontierLines(best){
+  // Inputs are the best intercepts at the three slopes 3,4,5.
+  const a=best.find(x=>x.cx===3),b=best.find(x=>x.cx===4),c=best.find(x=>x.cx===5);
+  ok(a.base>=b.base&&b.base>=c.base,"observed intercept order");
+  const l=b.base-c.base,r=a.base-b.base;
+  if(l<r)return [{cx:5,base:c.base,from:0,to:l},{cx:4,base:b.base,from:l,to:r},{cx:3,base:a.base,from:r,to:null}];
+  const k=(a.base-c.base)/2;
+  return [{cx:5,base:c.base,from:0,to:k},{cx:3,base:a.base,from:k,to:null}];
+}
+function freshTasks(gen){
+  const out=[],links=["01","12","23"];let s=0x43534236;
+  function rnd(m){s^=s<<13;s^=s>>>17;s^=s<<5;return(s>>>0)%m;}
+  for(const k of [3,4,5]){
+    const pool=gen.templates.filter(t=>t.cx===k);
+    const chosen=new Set();
+    for(let i=0;i<4;i++){
+      let ix;do{ix=rnd(pool.length);}while(chosen.has(ix));chosen.add(ix);
+      const P=3+rnd(3),phases=Array.from({length:P},()=>[]);
+      for(const l of links){const j=rnd(P);phases[j].push(l);for(let t=0;t<P;t++)if(t!==j&&rnd(4)===0)phases[t].push(l);}
+      const measureAt=[rnd(P)];for(let j=0;j<P;j++)if(!measureAt.includes(j)&&rnd(4)===0)measureAt.push(j);
+      const D=3+rnd(6),tariff=[1+rnd(3),rnd(4),rnd(32),rnd(4),rnd(3)];
+      out.push({id:"fresh-"+k+"-"+i,T:pool[ix],S:{name:"fresh",links:phases,measureAt},D,parallel:!!rnd(2),tariff});
+    }
+  }
+  return out;
+}
+function testFresh(parent,gen){
+  const rows=[];
+  for(const item of freshTasks(gen)){
+    const g=parent.build(item.T,item.S,item.D,item.parallel),c=cegar(g,item.tariff);
+    ok(c.lower&&parent.verifyProposal(g,item.tariff,"expected",{lower:c.lower,policy:c.policy}),"fresh verified");
+    const exact=parent.solve(g,item.tariff,"expected");ok(c.root===exact.root,"fresh oracle");
+    rows.push({id:item.id,template:item.T.name,cx:item.T.cx,schedule:item.S,delay:item.D,parallel:item.parallel,tariff:item.tariff,states:g.V.length,actions:g.stats.actions,root:c.root,rounds:c.trace.length,classes:c.classes,checks:c.checks,initial:c.trace[0],final:c.trace[c.trace.length-1]});
   }
   return rows;
 }
@@ -246,7 +284,7 @@ function audit(parent){
   const search=candidateSearch(parent,ts);
   const winners=new Set(search.flatMap(x=>Object.values(x.frontier).flatMap(y=>y.map(z=>z.template))));
   const winnerOps=ts.filter(x=>winners.has(x.name)).map(x=>({name:x.name,CNOT:x.cx,ops:x.tasks.map(a=>a.label)}));
-  return {status:"CBS06_REFERENCE_PASS",controls:ctl,cegar:cegarRows,generator:{expansions:gen.expansions,raw:gen.raw,generated:gen.templates.length,legacy:legacy.length,quantum,winnerOps},search};
+  return {status:"CBS06_REFERENCE_PASS",controls:ctl,cegar:cegarRows,fresh:testFresh(parent,gen),generator:{expansions:gen.expansions,raw:gen.raw,generated:gen.templates.length,legacy:legacy.length,quantum,winnerOps},search};
 }
 
 if(typeof module!=="undefined"&&require.main===module){
