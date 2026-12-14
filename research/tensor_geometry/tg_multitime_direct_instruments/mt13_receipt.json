@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "fidelity": "11/32",
+  "direct_arrivals": [
+    "RA",
+    "RB",
+    "RC",
+    "RI",
+    "RJ"
+  ],
+  "fallback_arrivals": [
+    "RG"
+  ],
+  "cyclic_only_obstruction_entries": {
+    "RG": [
+      [
+        0,
+        1,
+        "1/3"
+      ],
+      [
+        1,
+        0,
+        "1/3"
+      ]
+    ]
+  },
+  "histories": 288,
+  "history_probability": "1/288",
+  "exact_core_inner_products": 278,
+  "exact_local_completeness_entries": 306,
+  "max_local_error": 2.220446049250313e-15,
+  "max_dense_probability_error": 2.168404344971009e-17,
+  "max_dense_acceptance_error": 3.885780586188048e-16,
+  "max_dense_orbit_error": 5.892626231559695e-17,
+  "cut_widths": [
+    3,
+    2,
+    2,
+    3
+  ],
+  "mean_endpoint_ticks": "4475/6",
+  "mean_endpoint_volume": "10454/3",
+  "worst_endpoint_ticks": 753,
+  "worst_endpoint_volume": 3512,
+  "peak": 6,
+  "base_counts": {
+    "MEASURE": 9,
+    "RESET": 9,
+    "RY": 158,
+    "CX": 343,
+    "RZ": 217
+  },
+  "rows": [
+    {
+      "event": "RA",
+      "kind": "direct",
+      "live": 6,
+      "base_ticks": 95,
+      "mean_correction": "0",
+      "volume": "570"
+    },
+    {
+      "event": "RB",
+      "kind": "direct",
+      "live": 5,
+      "base_ticks": 30,
+      "mean_correction": "0",
+      "volume": "150"
+    },
+    {
+      "event": "RC",
+      "kind": "direct",
+      "live": 4,
+      "base_ticks": 96,
+      "mean_correction": "0",
+      "volume": "384"
+    },
+    {
+      "event": "OA",
+      "kind": "output",
+      "live": 5,
+      "base_ticks": 51,
+      "mean_correction": "8/3",
+      "volume": "805/3"
+    },
+    {
+      "event": "RG",
+      "kind": "teleport",
+      "live": 4,
+      "base_ticks": 66,
+      "mean_correction": "0",
+      "volume": "264"
+    },
+    {
+      "event": "OB",
+      "kind": "output",
+      "live": 4,
+      "base_ticks": 25,
+      "mean_correction": "1",
+      "volume": "104"
+    },
+    {
+      "event": "RI",
+      "kind": "direct",
+      "live": 3,
+      "base_ticks": 18,
+      "mean_correction": "0",
+      "volume": "54"
+    },
+    {
+      "event": "OC",
+      "kind": "output",
+      "live": 5,
+      "base_ticks": 28,
+      "mean_correction": "1",
+      "volume": "145"
+    },
+    {
+      "event": "RJ",
+      "kind": "direct",
+      "live": 5,
+      "base_ticks": 256,
+      "mean_correction": "0",
+      "volume": "1280"
+    },
+    {
+      "event": "OG",
+      "kind": "output",
+      "live": 4,
+      "base_ticks": 38,
+      "mean_correction": "3/2",
+      "volume": "158"
+    },
+    {
+      "event": "OI",
+      "kind": "output",
+      "live": 3,
+      "base_ticks": 33,
+      "mean_correction": "1",
+      "volume": "102"
+    },
+    {
+      "event": "OJ",
+      "kind": "output",
+      "live": 2,
+      "base_ticks": 0,
+      "mean_correction": "8/3",
+      "volume": "16/3"
+    }
+  ],
+  "mixture_endpoint_volume": "1966087/582",
+  "strict_threshold_rational": "1966087/180",
+  "first_integer_win_against_all_coordinate": 10923,
+  "first_integer_win_against_direct": 10228,
+  "qpu_seconds": 0
+}
