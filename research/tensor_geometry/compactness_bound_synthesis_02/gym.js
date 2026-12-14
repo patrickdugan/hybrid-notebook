@@ -176,7 +176,7 @@ function exactRank(n,words,mask) {
 }
 
 function tensorAudit() {
-  const n=6,ps=matchings(n),cuts=Array.from({length:(1<<n)-1},(_,i)=>i+1).filter(m=>m&1);
+  const n=6,ps=matchings(n),cuts=Array.from({length:(1<<n)-2},(_,i)=>i+1).filter(m=>m&1);
   const index=new Map(ps.map((p,i)=>[canonical(p),i])),words=ps.map(p=>support(n,p));
   const h=ps.map(p=>cuts.map(m=>height(p,m)));
   function ok(x,m){if(!x)throw Error("tensor "+m);}
@@ -267,6 +267,8 @@ function audit() {
   const diagBlind={n:1,s:0,a:[0],e:[[0,0,[-1,2,-1]]]},l=check(diagBlind);
   ok(l.kind==="escape"&&quadratic([-1,2,-1],[1,0])<0n&&quadratic([-1,2,-1],[0,1])<0n,"finite probes");
   ok(!verify(diagBlind,{...l,direction:[1,0]}),"false direction");
+  const probeBlind={n:1,s:0,a:[0],e:[[0,0,[-15,8,-3]]]},l2=check(probeBlind);
+  ok(l2.kind==="escape"&&[[1,0],[0,1],[1,1],[1,-1]].every(d=>quadratic([-15,8,-3],d)<0n)&&quadratic([-15,8,-3],[1,2])>0n,"four price probes");
   const neg={n:2,s:0,a:[1],e:[[0,1,[-3,0,-2]],[0,0,[-1,0,-1]]]};
   ok(check(neg).B===-2,"signed negative optimum");
   const cancel={n:2,s:0,a:[1],e:[[0,1,[2,1,2]],[1,0,[-3,-1,-3]]]};
@@ -276,8 +278,8 @@ function audit() {
   const none={n:1,s:0,a:[],e:[[0,0,[1,0,1]]]};
   ok(check(none).sharp===null,"empty");
   return {status:"CBS02_REFERENCE_PASS",graph_audit:{graphs,bound,escape,empty,negative_cap:negativeCap,max_cover_family:maxFamily,
-    exhaustive_two_node:alphabet.length**4,exhaustive_three_node:3**9,random_larger:256,explicit_graph_controls:6},
-    adversarial_assertions:10,tensor:tensorAudit(),compute:"CPU only"};
+    exhaustive_two_node:alphabet.length**4,exhaustive_three_node:3**9,random_larger:256,explicit_graph_controls:7},
+    adversarial_assertions:12,tensor:tensorAudit(),compute:"CPU only"};
 }
 
 if(typeof module!=="undefined"&&require.main===module){
