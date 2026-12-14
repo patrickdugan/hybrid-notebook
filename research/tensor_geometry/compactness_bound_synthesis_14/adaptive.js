@@ -7,7 +7,7 @@ function main(core,risk,th,approx){
    ok(Number.isInteger(approxBudget)&&approxBudget>=0&&Number.isInteger(exactBudget)&&exactBudget>=0&&cmp(tolerance,Z)>=0,"budgets");
    const direct=g.actions.reduce((s,a)=>s+a.length,0)*H;
    const work={exactCalls:0,maxCalls:0,exactScores:0,maxScores:0,approxCalls:0,approxScores:0,repairScores:0,approxVerification:0,compileScans:0,compileTerms:0,verification:0,cacheHits:0,rejectedGrids:0};
-   const exact=new Map(),rounded=new Map(),grids=new Map(),pool=new Map(),duals=[],history=[];
+   const exact=new Map(),rounded=new Map(),grids=new Map(),pool=new Map(),duals=[];
    function point(x,policy){
      const k=fmt(x.p)+"|"+fmt(x.c);
      if(!pool.has(k))pool.set(k,{...x,policy});
@@ -95,7 +95,11 @@ function main(core,risk,th,approx){
          prefer=cmp(mul(R(2),w),z.gap)>0?16:4;
          trace.push({kind:"approx",grid,price:k,before:[fmt(z.lower),fmt(z.upper)],supportWidth:fmt(w),pool:pool.size});
        }else{
-         if(ex>=exactBudget)return finish({status:"BUDGET_EXHAUSTED",lower:fmt(z.lower),upper:fmt(z.upper),gap:fmt(z.gap)});
+         if(ex>=exactBudget){
+           const c={status:"BOUNDED",lambda:fmt(z.dual.lambda),beta:fmt(z.beta),p:fmt(z.p),lower:fmt(z.lower),upper:fmt(z.upper),a:z.a.policy,b:z.b.policy,labels:z.dual.labels};
+           ok(approx.verifyBound(g,V,H,alpha,c),"budget interval witness");work.verification+=direct;
+           return finish({status:"BUDGET_EXHAUSTED",lower:c.lower,upper:c.upper,gap:fmt(z.gap),p:c.p,certificate:c});
+         }
          ok(!exact.has(k),"exact secant cannot repeat with positive gap");
          f=exactAt(z.price);ex++;
          trace.push({kind:"exact",price:k,before:[fmt(z.lower),fmt(z.upper)],pool:pool.size});
@@ -104,7 +108,7 @@ function main(core,risk,th,approx){
        ok(cmp(next.lower,z.lower)>=0&&cmp(next.upper,z.upper)<=0,"monotone certificate interval");
      }
    }
-   return {query,work,grids,history};
+   return {query,work,grids};
  }
  function controls(){
    const g={n:2,start:0,V:[{},{}],actions:[[{label:"retry",c:1,d:2,out:[[0,1],[1,1]]},{label:"fast",c:3,d:1,out:[[1,1]]}],[]]};
