@@ -1,0 +1,106 @@
+{
+  "packet": "626a716ea3e32c1926d874eddc741a3e95f3df7b",
+  "upstream": "5289f893ab3417c5c2c13ac1fe4710528181b444",
+  "upstreamMasterObserved": "5289f893ab3417c5c2c13ac1fe4710528181b444",
+  "leaderboard": {
+    "url": "https://www.yukon.org/ecdsafail-lean",
+    "date": "2026-12-14",
+    "recordUtc": "2026-12-14T09:50:00Z",
+    "qubits": 1518,
+    "toffoli": 2023508,
+    "measurements": 1514570,
+    "score": "3071685144",
+    "slotsFromPinnedPacket": 72000000
+  },
+  "sourceIdentityMethod": "GitHub connector returned blob IDs at exact pinned refs, compared with packet; not local checkout hashing",
+  "matchedBlobs": {
+    "lean-toolchain": "ea6ca7fff3a830e0da25a6e2084636933696ab7d",
+    "lake-manifest.json": "f4e9ad3b10c5cd784676935c9d979893706a4fa4",
+    "ECDSAAdd/Challenge/Contract.lean": "2bea1956fff77d24434217c043edb10c2f8ea936",
+    "scripts/challenge/judge.lean": "943bc20eb0fae939f9ef50a7abda81eb7629a423",
+    "scripts/challenge/gate.py": "cb34e1f50c478e8114b7f18093fef37bcfa759c4",
+    "scripts/challenge/stage-entrant.py": "9ffafb62713e522a61b3fdf68322feac6469c779",
+    "ECDSAAdd/Framework/RecordedPaths.lean": "5e5ddf7837481c1ac09dc18dce0a18518e291a9b",
+    "ECDSAAdd/Framework/EncodedBudget.lean": "e2ea91f8501d88d5943d03be7bff1147ff06f59f",
+    "docs/CHALLENGE_RUNNER.md": "864068f8036e0828f9f2fd64422bf43c3e7d01a1",
+    "ECDSAAdd/Submission/Entrant/Main.lean": "2f7c9ff7f56b891d020df7bd35e911c49871578c"
+  },
+  "receiptRuns": [
+    {
+      "pin": "73f3de465e0d39c378d301ce2e3475a0347b030b",
+      "verifiedCommit": "f6f8dc73bb006de5cf871f814937d9a543d872cc",
+      "run": 49207664672,
+      "conclusion": "success",
+      "reports": 42
+    },
+    {
+      "pin": "634dcac1864500d92a2f7d0c04f9a1bd9b488bd3",
+      "verifiedCommit": "278a076d8afd35658c533d637ac4fe8f9119e0b0",
+      "run": 49304521280,
+      "conclusion": "success",
+      "reports": 36
+    },
+    {
+      "pin": "e363254c9e55c663b621ceea5f27c95d0540ed8c",
+      "verifiedCommit": "c8f138ebee654b36323b77ecbbd63af46f2e054f",
+      "run": 49304934923,
+      "conclusion": "success",
+      "reports": 12
+    },
+    {
+      "pin": "fefcfbd38cdd31b2121cbf654385f0ff9ad76ea5",
+      "verifiedCommit": "fefcfbd38cdd31b2121cbf654385f0ff9ad76ea5",
+      "run": 49308774740,
+      "conclusion": "failure",
+      "reportsAccepted": 0
+    }
+  ],
+  "transferReports": [
+    {
+      "id": "TGB-07",
+      "blob": "681d4215a94659c0d1845571f8e81db336f34187"
+    },
+    {
+      "id": "TGB-02",
+      "blob": "21236319204fe62d7eb12a5360863c1276492036"
+    },
+    {
+      "id": "CARRY",
+      "blob": "d698fff86166e1ca5622061aef8a3a94d269ff36"
+    },
+    {
+      "id": "ARITH-RAM-DIAGONAL-01",
+      "blob": "ba374edb6e970ef4a802d6cef9b35aa7f2ae97be"
+    },
+    {
+      "id": "ROUTED-FIBER",
+      "blob": "3b784b6f75c9f5a717817d2b1f4e224b8acc653a"
+    }
+  ],
+  "preflight": {
+    "sourceBlob": "fbe650133037901f4157cdbed9e54ac1f48b9080",
+    "pinsBlob": "b0c0af182d2f31120d1ba2171c360a6c263fb557",
+    "execution": "pure selfTest extracted from inspected pinned JS, executed in V8",
+    "status": "PASS",
+    "syntheticControls": 10,
+    "strictScoreControl": "PASS",
+    "localCheckoutInspection": "NOT_RUN",
+    "officialEvaluation": "NOT_RUN"
+  },
+  "environment": {
+    "node": "22.16.0",
+    "python": "3.13.5",
+    "git": "2.47.3",
+    "lean": "not on PATH",
+    "lake": "not on PATH",
+    "gitProbe": "fatal: unable to access 'https://github.com/Layr-Labs/ecdsafail-lean.git/': Could not resolve host: github.com",
+    "evaluatorManagedDependency": "not provisioned",
+    "deploymentAdapter": "not provisioned"
+  },
+  "agentFiles": "GitHub 404 at Hybrid Notebook root, research, packet; upstream root, ECDSAAdd, Submission, Entrant.",
+  "officialEvaluation": "NOT_RUN",
+  "wallTime": "NOT_MEASURED",
+  "peakRAM": "NOT_MEASURED",
+  "candidate": "NONE",
+  "submission": "NONE"
+}
