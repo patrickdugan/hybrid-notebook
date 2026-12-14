@@ -355,7 +355,7 @@ function curriculum(){
       measureAt.sort((a,b)=>a-b);
       const D=split==="train"?rnd(3):split==="dev"?3+rnd(2):5+rnd(4);
       const name=names[i%names.length],S={name:split+"-"+i,links:l,measureAt},parallel=!!rnd(2);
-      const tariff=[1+rnd(3),rnd(4),rnd(36),rnd(4),rnd(4)],mode=i%2===0?"expected":"robust";
+      const tariff=[1+rnd(3),rnd(4),rnd(36),rnd(4),rnd(4)],mode=Math.floor(i/4)%2===0?"expected":"robust";
       const item={id:split+"-"+String(i).padStart(2,"0"),split,name,S,D,parallel,tariff,mode};
       out.push(item);
     }
@@ -387,6 +387,23 @@ function curriculumAudit(){
   return {counts,states,actions,certificate_checks:checks,forged_rejections:rejections,holdout:"public deterministic generator; disjoint phase-count and report-delay ranges; no secret evaluation"};
 }
 
+
+function stochasticControls(){
+  const T={meas:[0]},V=[{terminal:false},{terminal:false},{terminal:true}],actions=[
+    [{tasks:["fair report"],wait:0,vs:[1,2],c:[1,0,0,0,0]}],
+    [{tasks:["costly continuation"],wait:0,vs:[2],c:[8,0,0,0,0]}],
+    []
+  ];
+  const g={T,V,actions,order:[2,1,0],start:0},t=[1,0,0,0,0],e=solve(g,t,"expected"),r=solve(g,t,"robust");
+  const a=clippingAudit(g,t,e,"expected"),b=clippingAudit(g,t,r,"robust");
+  ok(e.root===5&&r.root===9&&a.clipping_violations===1&&b.clipping_violations===0,"expected clipping counterexample");
+  // Four equally probable outcomes, three in one class and one in another.
+  // Dropping duplicate successor classes changes a conditional probability.
+  const four=[8,8,8,0],exact=1+four.reduce((s,x)=>s+x,0)/4,unique=[...new Set(four)],wrong=1+unique.reduce((s,x)=>s+x,0)/unique.length;
+  ok(exact===7&&wrong===5,"probability multiplicity control");
+  return {root_clipping:{expected:e.root,robust:r.root,violation:a.witness},multiplicity:{true_expected:exact,deduplicated_wrong:wrong,outcome_values:four}};
+}
+
 function audit(){
   const names=["unitary","hybrid_left","hybrid_right","swap"],templates=names.map(makeTemplate),quantum=templates.map(verifyTemplate);
   const staticS={name:"static",links:[["01","12","23"]],measureAt:[0]};
@@ -414,7 +431,7 @@ function audit(){
     }
     r.frontier=Object.fromEntries(["robust","expected","optimistic"].map(mode=>[mode,hull(r.templates,mode)]));rows.push(r);
   }
-  return {status:"CBS05_REFERENCE_PASS",scope:"four fixed four-qubit nearest-neighbor templates; complete schedule DAG, not full Clifford graph",tariff_order:["slots","live_slots","CNOT","local","measurement"],base_tariff:[1,1,0,1,0],quantum,rows,curriculum:curriculumAudit()};
+  return {status:"CBS05_REFERENCE_PASS",scope:"four fixed four-qubit nearest-neighbor templates; complete schedule DAG, not full Clifford graph",tariff_order:["slots","live_slots","CNOT","local","measurement"],base_tariff:[1,1,0,1,0],quantum,rows,stochastic_controls:stochasticControls(),curriculum:curriculumAudit()};
 }
 
 
