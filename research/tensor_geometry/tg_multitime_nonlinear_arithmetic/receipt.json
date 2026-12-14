@@ -1,0 +1,903 @@
+{
+  "status": "PASS",
+  "exhaustive": {
+    "maps": 21264,
+    "cuts": 21264,
+    "causal": 304,
+    "triangular": 1808,
+    "triBad": 1504,
+    "nonuniform": 288,
+    "distinct_histograms": 507,
+    "weightedCaps": 2547,
+    "weightedSubsets": 10517,
+    "weightedMass": 15661
+  },
+  "stream": {
+    "streams": 150,
+    "cuts": 596,
+    "transitions": 1859,
+    "nonuniform": 104,
+    "maxStates": 4
+  },
+  "adaptive": {
+    "histogram": [
+      8,
+      1,
+      1
+    ],
+    "hard_binary_cap": 1,
+    "zero_memory_fidelity": "33/50",
+    "fixed_one_qubit": {
+      "constant": "33/50",
+      "radical_coefficient": "4/25",
+      "radicand": "2"
+    },
+    "target": "37/50",
+    "rational_adaptive_cost": "3/10",
+    "exact_adaptive_cost": "sqrt(2)/5",
+    "fixed_policy_hull_cost": "sqrt(2)/4"
+  },
+  "field_square17": {
+    "histogram": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "cap1": {
+      "constant": "33/289",
+      "radical_coefficient": "0",
+      "radicand": "33"
+    },
+    "cap8": {
+      "constant": "264/289",
+      "radical_coefficient": "0",
+      "radicand": "264"
+    },
+    "cap9": {
+      "constant": "1",
+      "radical_coefficient": "0",
+      "radicand": "1"
+    }
+  },
+  "point": {
+    "bidegree": [
+      2,
+      2
+    ],
+    "canonicalPairs": 579,
+    "gaugePairs": 39340,
+    "full_paths": 1024,
+    "suffixChecks": 11264,
+    "rows": [
+      {
+        "cut": 0,
+        "prefixes": 1,
+        "canonical_states": 1,
+        "raw_materialized_states": 1,
+        "raw_final_residual_states": 1,
+        "canonical_bits": 0,
+        "raw_residual_bits": 0,
+        "raw_materialized_bits": 0,
+        "max_gauges_per_point": 1,
+        "gauge_histogram": [
+          [
+            1,
+            1
+          ]
+        ],
+        "gauge_measurement_acceptance": "1"
+      },
+      {
+        "cut": 1,
+        "prefixes": 2,
+        "canonical_states": 2,
+        "raw_materialized_states": 2,
+        "raw_final_residual_states": 2,
+        "canonical_bits": 1,
+        "raw_residual_bits": 1,
+        "raw_materialized_bits": 1,
+        "max_gauges_per_point": 1,
+        "gauge_histogram": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "gauge_measurement_acceptance": "1/2"
+      },
+      {
+        "cut": 2,
+        "prefixes": 4,
+        "canonical_states": 4,
+        "raw_materialized_states": 4,
+        "raw_final_residual_states": 4,
+        "canonical_bits": 2,
+        "raw_residual_bits": 2,
+        "raw_materialized_bits": 2,
+        "max_gauges_per_point": 1,
+        "gauge_histogram": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "gauge_measurement_acceptance": "1/4"
+      },
+      {
+        "cut": 3,
+        "prefixes": 8,
+        "canonical_states": 8,
+        "raw_materialized_states": 8,
+        "raw_final_residual_states": 8,
+        "canonical_bits": 3,
+        "raw_residual_bits": 3,
+        "raw_materialized_bits": 3,
+        "max_gauges_per_point": 1,
+        "gauge_histogram": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "gauge_measurement_acceptance": "7/32"
+      },
+      {
+        "cut": 4,
+        "prefixes": 16,
+        "canonical_states": 16,
+        "raw_materialized_states": 16,
+        "raw_final_residual_states": 16,
+        "canonical_bits": 4,
+        "raw_residual_bits": 4,
+        "raw_materialized_bits": 4,
+        "max_gauges_per_point": 1,
+        "gauge_histogram": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "gauge_measurement_acceptance": "17/128"
+      },
+      {
+        "cut": 5,
+        "prefixes": 32,
+        "canonical_states": 17,
+        "raw_materialized_states": 31,
+        "raw_final_residual_states": 29,
+        "canonical_bits": 5,
+        "raw_residual_bits": 5,
+        "raw_materialized_bits": 5,
+        "max_gauges_per_point": 2,
+        "gauge_histogram": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ]
+        ],
+        "gauge_measurement_acceptance": "63/512"
+      },
+      {
+        "cut": 6,
+        "prefixes": 64,
+        "canonical_states": 17,
+        "raw_materialized_states": 53,
+        "raw_final_residual_states": 48,
+        "canonical_bits": 5,
+        "raw_residual_bits": 6,
+        "raw_materialized_bits": 6,
+        "max_gauges_per_point": 4,
+        "gauge_histogram": [
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            4
+          ]
+        ],
+        "gauge_measurement_acceptance": "229/2048"
+      },
+      {
+        "cut": 7,
+        "prefixes": 128,
+        "canonical_states": 17,
+        "raw_materialized_states": 76,
+        "raw_final_residual_states": 68,
+        "canonical_bits": 5,
+        "raw_residual_bits": 7,
+        "raw_materialized_bits": 7,
+        "max_gauges_per_point": 7,
+        "gauge_histogram": [
+          [
+            1,
+            28
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            10,
+            5
+          ]
+        ],
+        "gauge_measurement_acceptance": "995/8192"
+      },
+      {
+        "cut": 8,
+        "prefixes": 256,
+        "canonical_states": 17,
+        "raw_materialized_states": 110,
+        "raw_final_residual_states": 84,
+        "canonical_bits": 5,
+        "raw_residual_bits": 7,
+        "raw_materialized_bits": 7,
+        "max_gauges_per_point": 10,
+        "gauge_histogram": [
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            40
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            6,
+            32
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            10,
+            16
+          ]
+        ],
+        "gauge_measurement_acceptance": "879/8192"
+      },
+      {
+        "cut": 9,
+        "prefixes": 512,
+        "canonical_states": 17,
+        "raw_materialized_states": 124,
+        "raw_final_residual_states": 85,
+        "canonical_bits": 5,
+        "raw_residual_bits": 7,
+        "raw_materialized_bits": 7,
+        "max_gauges_per_point": 10,
+        "gauge_histogram": [
+          [
+            1,
+            54
+          ],
+          [
+            2,
+            54
+          ],
+          [
+            3,
+            53
+          ],
+          [
+            4,
+            62
+          ],
+          [
+            5,
+            46
+          ],
+          [
+            6,
+            46
+          ],
+          [
+            7,
+            47
+          ],
+          [
+            8,
+            51
+          ],
+          [
+            9,
+            56
+          ],
+          [
+            10,
+            43
+          ]
+        ],
+        "gauge_measurement_acceptance": "1657/16384"
+      },
+      {
+        "cut": 10,
+        "prefixes": 1024,
+        "canonical_states": 17,
+        "raw_materialized_states": 125,
+        "raw_final_residual_states": 125,
+        "canonical_bits": 5,
+        "raw_residual_bits": 7,
+        "raw_materialized_bits": 7,
+        "max_gauges_per_point": 10,
+        "gauge_histogram": [
+          [
+            1,
+            92
+          ],
+          [
+            2,
+            110
+          ],
+          [
+            3,
+            94
+          ],
+          [
+            4,
+            100
+          ],
+          [
+            5,
+            100
+          ],
+          [
+            6,
+            106
+          ],
+          [
+            7,
+            101
+          ],
+          [
+            8,
+            118
+          ],
+          [
+            9,
+            94
+          ],
+          [
+            10,
+            109
+          ]
+        ],
+        "gauge_measurement_acceptance": "52739/524288"
+      }
+    ],
+    "collisions": [
+      {
+        "step": 1,
+        "input_raw_states": 1,
+        "max_fiber": 1,
+        "collided_pairs": 0
+      },
+      {
+        "step": 2,
+        "input_raw_states": 2,
+        "max_fiber": 1,
+        "collided_pairs": 0
+      },
+      {
+        "step": 3,
+        "input_raw_states": 4,
+        "max_fiber": 1,
+        "collided_pairs": 0
+      },
+      {
+        "step": 4,
+        "input_raw_states": 8,
+        "max_fiber": 1,
+        "collided_pairs": 0
+      },
+      {
+        "step": 5,
+        "input_raw_states": 16,
+        "max_fiber": 1,
+        "collided_pairs": 0
+      },
+      {
+        "step": 6,
+        "input_raw_states": 31,
+        "max_fiber": 2,
+        "collided_pairs": 4
+      },
+      {
+        "step": 7,
+        "input_raw_states": 53,
+        "max_fiber": 2,
+        "collided_pairs": 10
+      },
+      {
+        "step": 8,
+        "input_raw_states": 76,
+        "max_fiber": 2,
+        "collided_pairs": 16
+      },
+      {
+        "step": 9,
+        "input_raw_states": 110,
+        "max_fiber": 2,
+        "collided_pairs": 52
+      },
+      {
+        "step": 10,
+        "input_raw_states": 124,
+        "max_fiber": 2,
+        "collided_pairs": 78
+      }
+    ],
+    "canonical_idle_sum": 40,
+    "raw_residual_idle_sum": 49,
+    "raw_materialized_idle_sum": 49
+  },
+  "native": {
+    "rows": [
+      {
+        "step": 1,
+        "public_addend": [
+          0,
+          2
+        ],
+        "old_states": 1,
+        "new_states": 2,
+        "idle_width": 1,
+        "allocated_endpoint_wires": 2,
+        "ticks": 1,
+        "counts": {
+          "X": 0,
+          "CX": 1,
+          "CCX": 0
+        },
+        "endpoint_volume": 2
+      },
+      {
+        "step": 2,
+        "public_addend": [
+          3,
+          2
+        ],
+        "old_states": 2,
+        "new_states": 4,
+        "idle_width": 2,
+        "allocated_endpoint_wires": 3,
+        "ticks": 15,
+        "counts": {
+          "X": 8,
+          "CX": 0,
+          "CCX": 7
+        },
+        "endpoint_volume": 45
+      },
+      {
+        "step": 3,
+        "public_addend": [
+          6,
+          1
+        ],
+        "old_states": 4,
+        "new_states": 8,
+        "idle_width": 3,
+        "allocated_endpoint_wires": 5,
+        "ticks": 69,
+        "counts": {
+          "X": 24,
+          "CX": 0,
+          "CCX": 45
+        },
+        "endpoint_volume": 345
+      },
+      {
+        "step": 4,
+        "public_addend": [
+          10,
+          10
+        ],
+        "old_states": 8,
+        "new_states": 16,
+        "idle_width": 4,
+        "allocated_endpoint_wires": 7,
+        "ticks": 424,
+        "counts": {
+          "X": 114,
+          "CX": 0,
+          "CCX": 310
+        },
+        "endpoint_volume": 2968
+      },
+      {
+        "step": 5,
+        "public_addend": [
+          0,
+          9
+        ],
+        "old_states": 16,
+        "new_states": 17,
+        "idle_width": 5,
+        "allocated_endpoint_wires": 9,
+        "ticks": 1661,
+        "counts": {
+          "X": 450,
+          "CX": 0,
+          "CCX": 1211
+        },
+        "endpoint_volume": 14949
+      },
+      {
+        "step": 6,
+        "public_addend": [
+          8,
+          9
+        ],
+        "old_states": 17,
+        "new_states": 17,
+        "idle_width": 5,
+        "allocated_endpoint_wires": 9,
+        "ticks": 536,
+        "counts": {
+          "X": 186,
+          "CX": 0,
+          "CCX": 350
+        },
+        "endpoint_volume": 4824
+      },
+      {
+        "step": 7,
+        "public_addend": [
+          7,
+          3
+        ],
+        "old_states": 17,
+        "new_states": 17,
+        "idle_width": 5,
+        "allocated_endpoint_wires": 9,
+        "ticks": 536,
+        "counts": {
+          "X": 186,
+          "CX": 0,
+          "CCX": 350
+        },
+        "endpoint_volume": 4824
+      },
+      {
+        "step": 8,
+        "public_addend": [
+          9,
+          6
+        ],
+        "old_states": 17,
+        "new_states": 17,
+        "idle_width": 5,
+        "allocated_endpoint_wires": 9,
+        "ticks": 536,
+        "counts": {
+          "X": 186,
+          "CX": 0,
+          "CCX": 350
+        },
+        "endpoint_volume": 4824
+      },
+      {
+        "step": 9,
+        "public_addend": [
+          2,
+          4
+        ],
+        "old_states": 17,
+        "new_states": 17,
+        "idle_width": 5,
+        "allocated_endpoint_wires": 9,
+        "ticks": 536,
+        "counts": {
+          "X": 186,
+          "CX": 0,
+          "CCX": 350
+        },
+        "endpoint_volume": 4824
+      },
+      {
+        "step": 10,
+        "public_addend": [
+          8,
+          2
+        ],
+        "old_states": 17,
+        "new_states": 17,
+        "idle_width": 5,
+        "allocated_endpoint_wires": 9,
+        "ticks": 536,
+        "counts": {
+          "X": 186,
+          "CX": 0,
+          "CCX": 350
+        },
+        "endpoint_volume": 4824
+      }
+    ],
+    "padded_transition_checks": 444,
+    "valid_transition_checks": 232,
+    "full_paths": 1024,
+    "full_path_steps": 10240,
+    "peak": 9,
+    "endpoint_ticks": 4850,
+    "endpoint_volume": 42429,
+    "idle_sum": 40,
+    "final_encoding": "x+16*[chi(y)=-1], infinity=11"
+  },
+  "phase_early_delivery": {
+    "character": [
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "autocorrelation": [
+      17,
+      5,
+      1,
+      -3,
+      -3,
+      -3,
+      1,
+      -3,
+      -3,
+      -3,
+      -3,
+      1,
+      -3,
+      -3,
+      -3,
+      1,
+      5
+    ],
+    "best_frequency": 1,
+    "conjugate_frequency": 16,
+    "spectral_intervals_scaled_1e9": [
+      [
+        3460207,
+        3460208
+      ],
+      [
+        124603978,
+        124603979
+      ],
+      [
+        105096836,
+        105096837
+      ],
+      [
+        103012160,
+        103012161
+      ],
+      [
+        23566684,
+        23566685
+      ],
+      [
+        33071979,
+        33071980
+      ],
+      [
+        48721845,
+        48721846
+      ],
+      [
+        7261757,
+        7261758
+      ],
+      [
+        52934654,
+        52934655
+      ]
+    ],
+    "maximum_interval_scaled_1e9": [
+      124603978,
+      124603979
+    ],
+    "perfect_early_delivery": false,
+    "quantum_memory_independent_ceiling": true
+  },
+  "qpu_seconds": 0
+}

@@ -1,0 +1,109 @@
+{
+  "study": "TGB-MT17",
+  "parent": "c9c7305b3fd3642ee13a4add3bfa7f49cdeadff8",
+  "verdict": "EXACT_NONLINEAR_STATE_QUOTIENT_AND_WEIGHTED_MEMORY_FRONTIER",
+  "theorems": {
+    "causal": "early independent; late label injective in residual class and future input",
+    "perfect_memory": "number of residual classes at each cut",
+    "fixed_cap": "weighted subset formula (heavy sum + sqrt((c-k)*tail squared mass))^2",
+    "variable_width": "exact subset-mass concave fidelity/linear cost program"
+  },
+  "adaptive": {
+    "histogram": [
+      8,
+      1,
+      1
+    ],
+    "hard_binary_cap": 1,
+    "target": "37/50",
+    "adaptive_optimum": "sqrt(2)/5",
+    "independent_fixed_policy_hull": "sqrt(2)/4",
+    "rational_witness": "3/10"
+  },
+  "nonlinear_square17": {
+    "cap1": "33/289",
+    "cap8": "264/289",
+    "cap9": "1"
+  },
+  "point": {
+    "curve": "y^2=x^3+2x+4 over F_11",
+    "public_points": [
+      [
+        0,
+        2
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "canonical_states": [
+      2,
+      4,
+      8,
+      16,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17
+    ],
+    "raw_residual_states": [
+      2,
+      4,
+      8,
+      16,
+      29,
+      48,
+      68,
+      84,
+      85,
+      125
+    ],
+    "canonical_idle_width_sum": 40,
+    "raw_final_idle_width_sum": 49,
+    "first_raw_update_collision_step": 6,
+    "final_raw_gauges_per_point_max": 10,
+    "forced_gauge_leak_fidelity_upper": "52739/524288",
+    "native": {
+      "peak": 9,
+      "ticks": 4850,
+      "endpoint_volume": 42429,
+      "full_paths": 1024
+    }
+  },
+  "phase_early_delivery": {
+    "max_frequency": [
+      1,
+      16
+    ],
+    "certified_interval_scaled_1e9": [
+      124603978,
+      124603979
+    ],
+    "memory_independent": true
+  },
+  "checks": {
+    "nonlinear_maps": 21264,
+    "causal_maps": 304,
+    "triangular_noncausal": 1504,
+    "weighted_histograms": 507,
+    "cap_certificates": 2547,
+    "subset_cases": 10517,
+    "filter_mass_checks": 15661,
+    "stream_cases": 150,
+    "cuts": 596,
+    "transitions": 1859,
+    "rcb_canonical_pairs": 579,
+    "rcb_scaled_pairs": 39340,
+    "prefix_suffix_evaluations": 11264,
+    "padded_transition_checks": 444,
+    "valid_transition_columns": 232,
+    "full_path_steps": 10240
+  },
+  "source_blob": "0f223d7be6628a16763d37f9fed250e0892f9fe2",
+  "receipt_blob": "90e5af259ea991f30f0ad766c63125b7da079f5c",
+  "gates_blob": "f7c998d60d6cb945349537de35fb83f4b2d3094b",
+  "qpu_seconds": 0
+}
