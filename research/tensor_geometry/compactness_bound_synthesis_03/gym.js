@@ -271,6 +271,20 @@ function split(P,c,feature,g){
   return P.map((p,i)=>p===c?m.get(feature(g.V[i],i)):p);
 }
 
+function tightWitness(g,P,potential,B,mode){
+  const prev=Array(g.V.length).fill(null),q=[g.start];prev[g.start]=-1;
+  let target=-1;
+  for(let i=0;i<q.length;i++){
+    const u=q[i];if(potential[P[u]]===B){target=u;break;}
+    for(const e of g.out[u])if(prev[e.v]===null&&potential[P[e.v]]-potential[P[u]]===weight(e,mode)){
+      prev[e.v]=e.id;q.push(e.v);
+    }
+  }
+  if(target<0)return null;
+  const ids=[];while(target!==g.start){const e=g.E[prev[target]];ids.push(e.id);target=e.u;}
+  return ids.reverse();
+}
+
 function abstractTrace(g,mode){
   // Only signed rank minus nonnegative charges. Positive-part objectives require
   // a different refinement policy; audit an explicit lift for that control.
@@ -287,9 +301,11 @@ function abstractTrace(g,mode){
     }
     const lift=pathLift(g,a.path),record={classes:q.n,kind:"bound",B:a.B,path:a.path.map(e=>({u:e.u,v:e.v,label:e.label,w:e.w})),exact_lift:lift.pass};
     trace.push(record);
-    if(lift.pass){
-      ok(checkWalk(g,g.start,lift.ids,mode).w===a.B,"concrete sharpness");
-      return {B:a.B,classes:q.n,trace,witness:lift.ids,partition:P,potential:a.potential};
+    const witness=lift.pass?lift.ids:tightWitness(g,P,a.potential,a.B,mode);
+    record.tight_witness=witness!==null;
+    if(witness!==null){
+      ok(checkWalk(g,g.start,witness,mode).w===a.B,"concrete sharpness");
+      return {B:a.B,classes:q.n,trace,witness,partition:P,potential:a.potential};
     }
     let next=null;
     for(const [name,f] of [["max_rank",v=>v.H],["active_rank",v=>v.h],["cut",v=>v.cut],["identity",(_,i)=>i]]){
@@ -377,4 +393,4 @@ if(typeof module!=="undefined"&&require.main===module){
   if((process.argv[2]||"audit")!=="audit")throw Error("unknown command");
   console.log(JSON.stringify(audit(),null,2));
 }
-if(typeof module!=="undefined")module.exports={enumerate,verifyStates,concrete,quotient,solve,exactLift,pathLift,abstractTrace,proofAudit,audit};
+if(typeof module!=="undefined")module.exports={enumerate,verifyStates,concrete,quotient,solve,exactLift,pathLift,abstractTrace,tightWitness,proofAudit,audit};
