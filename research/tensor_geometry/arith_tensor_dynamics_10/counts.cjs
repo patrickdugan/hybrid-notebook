@@ -110,7 +110,7 @@ function countMain(sample,prior){
  for(const q of [2,3,4,5,6])for(const t of [4,6,8,10])ladder.push(kernel(Math.floor((128*t-1)/q)+1,q));
  const newBands=proposals.map(([l,r])=>count(R(l,4)[0],R(r,4)[1],ladder));
  const gaps=[];let prev=175;
- for(const [l,r] of proposals.concat([[250,250]])){
+ for(const [l,r] of proposals.concat([[258,258]])){
   for(let j=prev;j<l;j+=2)gaps.push(count(R(j,4)[0],R(Math.min(j+2,l),4)[1],ladder,false));
   prev=r;
  }
