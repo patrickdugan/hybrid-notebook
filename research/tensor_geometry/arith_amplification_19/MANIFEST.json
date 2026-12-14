@@ -1,0 +1,34 @@
+{
+  "schema": "arith-amplification-19/git-blob-manifest-v1",
+  "content_commit": "88a8beb49edc8670bed1f429842c568b89a01fdb",
+  "files": {
+    "README.md": "8ec254836fb5a718f2dc504a26950c58a37aad48",
+    "check.mjs": "dc0a59e6c9c9c7ed726a4c35b356a966805f505f",
+    "receipt.json": "82c48ec0525eb5ea38ae82d2a9f7318d6b78d16a"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "dependencies": {
+    "AA18": "ced6806b57d7a05fdb8d758134c166f5cf1730ae",
+    "AA06": "56824f0cc018872f4476b90fd519d466b1ffd375"
+  },
+  "gate": {
+    "full_p_coordinate_algebra": "digit-sum separated monomial supports, atomic hereditary property and reduced product slot allocation; canonical exponent box only",
+    "gap_scale": "210 -> 270; audited source low-digit proof, O(B^-124) summed gap error and unchanged O(B^-120) total requirement",
+    "raw_decoder": "cellwise exact seed/controller/down-child/all-but-one-fan-leaf decoder, including all variable original labels, arbitrary n",
+    "decoder_bound": "epsilon_m=O(m^-10 + A B^-3608 + A B^-18)=o(1)",
+    "varying_circuit_witness_exclusion": "fixed L>10 excludes all specified independent Boolean and full F_p coordinate coefficient-spectrum models, signed rays and arbitrary maps; uses only holding premises",
+    "threshold": "L<=10 frozen three-bit countermodels still exist; sharp asymptotic class threshold",
+    "positive_spectral_candidate": "L=16, e_v=A v Delta log(q)+O_K(1)+o(1), original angular budget O(A m^(1+xi)) per lane and bounded carry; conditional on published spectral lemmas and low proof audit",
+    "class_incompleteness": "over Q, conditional on AA06 held-only rigidity: at positive instances non-coordinate held-only witnesses must exist at arbitrarily large primes; omitted low premises NOT verified",
+    "actual_universal_tag": "OPEN including low premises and arbitrary virtual spectral algebras",
+    "unmodified_gap_variant": "OPEN for varying circuit; current decoder bound requires stronger walls",
+    "original_excess_sign": "OPEN",
+    "Lean": "not run; source lemmas not independently certified"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs and compare receipt.json."
+}
