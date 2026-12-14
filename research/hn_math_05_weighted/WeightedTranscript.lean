@@ -34,7 +34,7 @@ theorem spectral_budget (lam f : ι → ℝ) (d : ℕ) (t : ℝ) (ht : 0 ≤ t)
       have hh := mul_nonneg hz (sub_nonneg.mpr (hf1 i))
       nlinarith
   calc
-    (∑ i, lam i*f i) ≤ ∑ i, t*f i+max (lam i-t) 0 :=
+    (∑ i, lam i*f i) ≤ (∑ i, t*f i+max (lam i-t) 0) :=
       Finset.sum_le_sum (fun i _ => hp i)
     _ = t*(∑ i, f i)+∑ i, max (lam i-t) 0 := by
       rw [Finset.sum_add_distrib,Finset.mul_sum]
@@ -172,10 +172,10 @@ theorem diagonal_basis (b : OrthonormalBasis ι ℂ E) (μ : ι → ℝ) (i : ι
   change b.repr (b.repr.symm (coordinateScale μ (b.repr (b i)))) = _
   rw [b.repr.apply_symm_apply,map_smul,b.repr_self]
   ext j
-  by_cases h : j=i <;> simp [EuclideanSpace.single_apply,h,mul_comm]
+  by_cases h : j=i <;> simp [EuclideanSpace.single_apply,h]
 
 theorem diagonal_norm_sq_le (b : OrthonormalBasis ι ℂ E) (μ : ι → ℝ)
-    (t : ℝ) (ht : 0≤t) (hμ0 : ∀ i, 0≤μ i) (hμ1 : ∀ i, μ i≤t) (x : E) :
+    (t : ℝ) (_ht : 0≤t) (hμ0 : ∀ i, 0≤μ i) (hμ1 : ∀ i, μ i≤t) (x : E) :
     ‖diagonal b μ x‖^2 ≤ t^2*‖x‖^2 := by
   change ‖b.repr.symm (coordinateScale μ (b.repr x))‖^2 ≤ _
   rw [b.repr.symm.norm_map,EuclideanSpace.norm_sq_eq,← b.repr.norm_map x,
@@ -238,7 +238,7 @@ theorem basis_vector_norm_le (b : OrthonormalBasis ι ℂ E)
         apply Finset.sum_le_sum
         intro j _
         apply pow_le_pow_left₀ (norm_nonneg _)
-        simpa only [basisVector,WithLp.toLp_apply,b.norm_eq_one,one_mul] using
+        simpa only [basisVector,b.norm_eq_one,one_mul] using
           norm_inner_le_norm (b i) (B j (A a (b i)))
       _ = ∑ a, ‖A a (b i)‖^2 := by simp_rw [hB]
       _ ≤ 1 := by simpa only [b.norm_eq_one,one_pow] using hA (b i)
@@ -283,7 +283,8 @@ theorem scaled_trace_cap [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
       simp only [← Finset.mul_sum]
       rw [Finset.sum_comm (f := fun j i => ‖B j (c i)‖^2)]
       simp_rw [hB,c.norm_eq_one,one_pow]
-      simp <;> ring
+      simp
+      ; ring
 
 theorem clipped_norm_bound [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
     (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
