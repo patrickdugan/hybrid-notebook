@@ -1,0 +1,45 @@
+name: CBS-02 ordered tensor certificates
+on:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_02/**'
+      - '.github/workflows/cbs02.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_02/**'
+      - '.github/workflows/cbs02.yml'
+permissions:
+  contents: read
+jobs:
+  cpu-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_02
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node gym.js audit > /tmp/cbs02-receipt.json
+          diff -u receipt.json /tmp/cbs02-receipt.json
+          echo '{"n":1,"s":0,"a":[0],"e":[[0,0,[-1,2,-1]]]}' | node gym.js solve > /tmp/cbs02-cert.json
+          node -e 'const fs=require("node:fs");console.log(JSON.stringify({graph:{n:1,s:0,a:[0],e:[[0,0,[-1,2,-1]]]},certificate:JSON.parse(fs.readFileSync("/tmp/cbs02-cert.json","utf8"))}))' | node gym.js verify
+  lean-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile core-only proof and inspect axiom reports
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_02
+        run: |
+          lean --version
+          lean PathCover.lean 2>&1 | tee /tmp/cbs02-lean.log
+          test "$(grep -c 'depends on axioms:\|does not depend on any axioms' /tmp/cbs02-lean.log)" -eq 4
+          ! grep -E 'sorryAx|declaration uses .sorry.' /tmp/cbs02-lean.log
