@@ -54,7 +54,7 @@ for(const [q,nmax] of [[2,4],[3,3]])for(let n=1;n<=nmax;n++){
   // penalty = product of raw-alphabet powers / complete type size.
   const A0=B(q*q)**B(n),A1=2n**B(n);
   assert(NS<=A0&&NR/NS<=A1,"individual conditional code capacity");
-  assert(A0*A1*NS===A0*A1*NS && NS*(NR/NS)===NR,"chain capacity telescopes");
+  assert(NS*(NR/NS)===NR && A0*A1>=NR,"chain capacity telescopes and total alphabet bounds type");
   chain+=seed.size;
   const counts=[...side.values()].map(s=>s.size);
   assert(counts.every(c=>c===counts[0]),"constant side-information fiber within type");
