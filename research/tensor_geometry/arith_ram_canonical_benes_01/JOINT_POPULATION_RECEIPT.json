@@ -1,0 +1,123 @@
+{
+  "status": "JOINT_POPULATION_OBSTRUCTION_PASS",
+  "finite": [
+    {
+      "n": 4,
+      "permutations": 24,
+      "distinct_rows": 2,
+      "columns": 3,
+      "rank": 2,
+      "augmented_rank": 2
+    },
+    {
+      "n": 8,
+      "permutations": 40320,
+      "distinct_rows": 13,
+      "columns": 45,
+      "rank": 11,
+      "augmented_rank": 12
+    }
+  ],
+  "certificate": {
+    "rows": [
+      {
+        "permutation": [
+          0,
+          1,
+          4,
+          5,
+          2,
+          3,
+          6,
+          7
+        ],
+        "orientations": 16,
+        "root_type": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "child_types": [
+          "2"
+        ]
+      },
+      {
+        "permutation": [
+          0,
+          1,
+          4,
+          6,
+          2,
+          5,
+          3,
+          7
+        ],
+        "orientations": 4,
+        "root_type": [
+          1,
+          3
+        ],
+        "child_types": [
+          "2"
+        ]
+      },
+      {
+        "permutation": [
+          0,
+          2,
+          4,
+          6,
+          1,
+          3,
+          5,
+          7
+        ],
+        "orientations": 4,
+        "root_type": [
+          2,
+          2
+        ],
+        "child_types": [
+          "2"
+        ]
+      }
+    ],
+    "weights": [
+      "1",
+      "-16",
+      "12"
+    ],
+    "required_rhs": "-3",
+    "joint_zero_coefficients": 45,
+    "root_polynomials": [
+      [
+        "16",
+        "-64",
+        "96",
+        "-64",
+        "16"
+      ],
+      [
+        "4",
+        "-4",
+        "0",
+        "-4",
+        "4"
+      ],
+      [
+        "4",
+        "0",
+        "-8",
+        "0",
+        "4"
+      ]
+    ]
+  },
+  "lift16": {
+    "n": 16,
+    "zero_coefficients": 18225,
+    "required_rhs": "-3"
+  },
+  "scope": "Independent component colors at each node, with one shared positive/negative state at the root and arbitrary joint linear population weights. The finite rank audit uses 1|1 at every node. The lifted relation allows arbitrary descendant alphabets. No claim for position-specific cross-level weights or general coupled tensors."
+}

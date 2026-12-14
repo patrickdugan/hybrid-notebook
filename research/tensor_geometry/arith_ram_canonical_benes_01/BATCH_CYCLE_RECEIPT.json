@@ -1,0 +1,2900 @@
+{
+  "status": "BATCH_CYCLE_CHECK_PASS",
+  "local_count_checks": 32,
+  "whole_count_checks": 80,
+  "examples": [
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "xor",
+      "method": "list:bitonic",
+      "gates": 12,
+      "free_bits": 1,
+      "wires": 18
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "xor",
+      "method": "list:bitonic",
+      "gates": 139,
+      "free_bits": 6,
+      "wires": 206
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "xor",
+      "method": "list:bitonic",
+      "gates": 1443,
+      "free_bits": 28,
+      "wires": 2118
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "xor",
+      "method": "list:bitonic",
+      "gates": 7407,
+      "free_bits": 96,
+      "wires": 10935
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "mode": "xor",
+      "method": "list:bitonic",
+      "gates": 30999,
+      "free_bits": 288,
+      "wires": 45952
+    },
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "xor",
+      "method": "list:odd_even",
+      "gates": 12,
+      "free_bits": 1,
+      "wires": 18
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "xor",
+      "method": "list:odd_even",
+      "gates": 139,
+      "free_bits": 6,
+      "wires": 206
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "xor",
+      "method": "list:odd_even",
+      "gates": 1377,
+      "free_bits": 28,
+      "wires": 2019
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "xor",
+      "method": "list:odd_even",
+      "gates": 6785,
+      "free_bits": 96,
+      "wires": 10002
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "mode": "xor",
+      "method": "list:odd_even",
+      "gates": 27545,
+      "free_bits": 288,
+      "wires": 40771
+    },
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "xor",
+      "method": "jump:bitonic",
+      "gates": 12,
+      "free_bits": 1,
+      "wires": 18
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "xor",
+      "method": "jump:bitonic",
+      "gates": 139,
+      "free_bits": 6,
+      "wires": 206
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "xor",
+      "method": "jump:bitonic",
+      "gates": 2194,
+      "free_bits": 20,
+      "wires": 3235
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "xor",
+      "method": "jump:bitonic",
+      "gates": 16436,
+      "free_bits": 56,
+      "wires": 24395
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "mode": "xor",
+      "method": "jump:bitonic",
+      "gates": 95388,
+      "free_bits": 144,
+      "wires": 142115
+    },
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "xor",
+      "method": "jump:odd_even",
+      "gates": 12,
+      "free_bits": 1,
+      "wires": 18
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "xor",
+      "method": "jump:odd_even",
+      "gates": 139,
+      "free_bits": 6,
+      "wires": 206
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "xor",
+      "method": "jump:odd_even",
+      "gates": 2012,
+      "free_bits": 20,
+      "wires": 2962
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "xor",
+      "method": "jump:odd_even",
+      "gates": 14112,
+      "free_bits": 56,
+      "wires": 20909
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "mode": "xor",
+      "method": "jump:odd_even",
+      "gates": 79146,
+      "free_bits": 144,
+      "wires": 117752
+    },
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "mux",
+      "method": "list:bitonic",
+      "gates": 18,
+      "free_bits": 1,
+      "wires": 26
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "mux",
+      "method": "list:bitonic",
+      "gates": 199,
+      "free_bits": 6,
+      "wires": 290
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "mux",
+      "method": "list:bitonic",
+      "gates": 1999,
+      "free_bits": 28,
+      "wires": 2926
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "mux",
+      "method": "list:bitonic",
+      "gates": 10231,
+      "free_bits": 96,
+      "wires": 15079
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "mode": "mux",
+      "method": "list:bitonic",
+      "gates": 42823,
+      "free_bits": 288,
+      "wires": 63392
+    },
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "mux",
+      "method": "list:odd_even",
+      "gates": 18,
+      "free_bits": 1,
+      "wires": 26
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "mux",
+      "method": "list:odd_even",
+      "gates": 199,
+      "free_bits": 6,
+      "wires": 290
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "mux",
+      "method": "list:odd_even",
+      "gates": 1903,
+      "free_bits": 28,
+      "wires": 2783
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "mux",
+      "method": "list:odd_even",
+      "gates": 9339,
+      "free_bits": 96,
+      "wires": 13748
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "mode": "mux",
+      "method": "list:odd_even",
+      "gates": 37911,
+      "free_bits": 288,
+      "wires": 56055
+    },
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "mux",
+      "method": "jump:bitonic",
+      "gates": 18,
+      "free_bits": 1,
+      "wires": 26
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "mux",
+      "method": "jump:bitonic",
+      "gates": 199,
+      "free_bits": 6,
+      "wires": 290
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "mux",
+      "method": "jump:bitonic",
+      "gates": 3086,
+      "free_bits": 20,
+      "wires": 4523
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "mux",
+      "method": "jump:bitonic",
+      "gates": 23100,
+      "free_bits": 56,
+      "wires": 34107
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "mode": "mux",
+      "method": "jump:bitonic",
+      "gates": 134092,
+      "free_bits": 144,
+      "wires": 198851
+    },
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "mux",
+      "method": "jump:odd_even",
+      "gates": 18,
+      "free_bits": 1,
+      "wires": 26
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "mux",
+      "method": "jump:odd_even",
+      "gates": 199,
+      "free_bits": 6,
+      "wires": 290
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "mux",
+      "method": "jump:odd_even",
+      "gates": 2818,
+      "free_bits": 20,
+      "wires": 4126
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "mux",
+      "method": "jump:odd_even",
+      "gates": 19734,
+      "free_bits": 56,
+      "wires": 29103
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "mode": "mux",
+      "method": "jump:odd_even",
+      "gates": 110768,
+      "free_bits": 144,
+      "wires": 164108
+    }
+  ],
+  "local_exact": {
+    "list:bitonic": {
+      "rank_permutation_candidates": 13824,
+      "controls": 13824,
+      "accepted": 2520,
+      "negative": 11304
+    },
+    "list:odd_even": {
+      "rank_permutation_candidates": 13824,
+      "controls": 13824,
+      "accepted": 2520,
+      "negative": 11304
+    },
+    "jump:bitonic": {
+      "rank_permutation_candidates": 0,
+      "controls": 9216,
+      "accepted": 2520,
+      "negative": 6696
+    },
+    "jump:odd_even": {
+      "rank_permutation_candidates": 0,
+      "controls": 9216,
+      "accepted": 2520,
+      "negative": 6696
+    }
+  },
+  "physical8": {
+    "xor:list:bitonic": {
+      "honest": 256,
+      "badColor": 256,
+      "badRank": 256
+    },
+    "xor:list:odd_even": {
+      "honest": 256,
+      "badColor": 256,
+      "badRank": 256
+    },
+    "xor:jump:bitonic": {
+      "honest": 256,
+      "badColor": 256,
+      "badRank": 0
+    },
+    "xor:jump:odd_even": {
+      "honest": 256,
+      "badColor": 256,
+      "badRank": 0
+    },
+    "mux:list:bitonic": {
+      "honest": 256,
+      "badColor": 256,
+      "badRank": 256
+    },
+    "mux:list:odd_even": {
+      "honest": 256,
+      "badColor": 256,
+      "badRank": 256
+    },
+    "mux:jump:bitonic": {
+      "honest": 256,
+      "badColor": 256,
+      "badRank": 0
+    },
+    "mux:jump:odd_even": {
+      "honest": 256,
+      "badColor": 256,
+      "badRank": 0
+    }
+  },
+  "local_scaling": [
+    {
+      "h": 4,
+      "w": 2,
+      "list:bitonic": 577,
+      "list:odd_even": 511,
+      "jump:bitonic": 1328,
+      "jump:odd_even": 1146
+    },
+    {
+      "h": 8,
+      "w": 3,
+      "list:bitonic": 2973,
+      "list:odd_even": 2483,
+      "jump:bitonic": 10500,
+      "jump:odd_even": 8540
+    },
+    {
+      "h": 16,
+      "w": 4,
+      "list:bitonic": 12165,
+      "list:odd_even": 9955,
+      "jump:bitonic": 58496,
+      "jump:odd_even": 46902
+    },
+    {
+      "h": 32,
+      "w": 5,
+      "list:bitonic": 43437,
+      "list:odd_even": 35499,
+      "jump:bitonic": 264880,
+      "jump:odd_even": 213332
+    },
+    {
+      "h": 64,
+      "w": 6,
+      "list:bitonic": 141493,
+      "list:odd_even": 116467,
+      "jump:bitonic": 1045248,
+      "jump:odd_even": 851490
+    },
+    {
+      "h": 128,
+      "w": 7,
+      "list:bitonic": 431197,
+      "list:odd_even": 358651,
+      "jump:bitonic": 3739456,
+      "jump:odd_even": 3087184
+    },
+    {
+      "h": 256,
+      "w": 8,
+      "list:bitonic": 1249093,
+      "list:odd_even": 1050691,
+      "jump:bitonic": 12431360,
+      "jump:odd_even": 10399662
+    },
+    {
+      "h": 512,
+      "w": 9,
+      "list:bitonic": 3476781,
+      "list:odd_even": 2956811,
+      "jump:bitonic": 39036672,
+      "jump:odd_even": 33062396
+    },
+    {
+      "h": 1024,
+      "w": 10,
+      "list:bitonic": 9370389,
+      "list:odd_even": 8051155,
+      "jump:bitonic": 117125120,
+      "jump:odd_even": 100319226
+    },
+    {
+      "h": 2048,
+      "w": 11,
+      "list:bitonic": 24592125,
+      "list:odd_even": 21329307,
+      "jump:bitonic": 338584576,
+      "jump:odd_even": 292941992
+    },
+    {
+      "h": 4096,
+      "w": 12,
+      "list:bitonic": 63119077,
+      "list:odd_even": 55213411,
+      "jump:bitonic": 948928512,
+      "jump:odd_even": 828459270
+    },
+    {
+      "h": 8192,
+      "w": 13,
+      "list:bitonic": 158965453,
+      "list:odd_even": 140131627,
+      "jump:bitonic": 2590781440,
+      "jump:odd_even": 2280248596
+    }
+  ],
+  "matched_g7": [
+    {
+      "n": 16,
+      "W": 86,
+      "K": 21,
+      "previous_dyadic": 59957,
+      "previous_canonical": 60538,
+      "bitonic": 87020,
+      "full": {
+        "list:bitonic": {
+          "total": 43723,
+          "routing": 39584,
+          "checks": 4139,
+          "metadata": 112,
+          "levels": [
+            {
+              "m": 16,
+              "first": 5528,
+              "output": 5512,
+              "checks": 2973
+            },
+            {
+              "m": 8,
+              "first": 5592,
+              "output": 5800,
+              "checks": 1154
+            },
+            {
+              "m": 4,
+              "first": 5664,
+              "output": 5760,
+              "checks": 12
+            },
+            {
+              "m": 2,
+              "first": 5728
+            }
+          ],
+          "composite": 62743
+        },
+        "list:odd_even": {
+          "total": 43101,
+          "routing": 39584,
+          "checks": 3517,
+          "metadata": 112,
+          "levels": [
+            {
+              "m": 16,
+              "first": 5528,
+              "output": 5512,
+              "checks": 2483
+            },
+            {
+              "m": 8,
+              "first": 5592,
+              "output": 5800,
+              "checks": 1022
+            },
+            {
+              "m": 4,
+              "first": 5664,
+              "output": 5760,
+              "checks": 12
+            },
+            {
+              "m": 2,
+              "first": 5728
+            }
+          ],
+          "composite": 62121
+        },
+        "jump:bitonic": {
+          "total": 52752,
+          "routing": 39584,
+          "checks": 13168,
+          "metadata": 112,
+          "levels": [
+            {
+              "m": 16,
+              "first": 5528,
+              "output": 5512,
+              "checks": 10500
+            },
+            {
+              "m": 8,
+              "first": 5592,
+              "output": 5800,
+              "checks": 2656
+            },
+            {
+              "m": 4,
+              "first": 5664,
+              "output": 5760,
+              "checks": 12
+            },
+            {
+              "m": 2,
+              "first": 5728
+            }
+          ],
+          "composite": 71772
+        },
+        "jump:odd_even": {
+          "total": 50428,
+          "routing": 39584,
+          "checks": 10844,
+          "metadata": 112,
+          "levels": [
+            {
+              "m": 16,
+              "first": 5528,
+              "output": 5512,
+              "checks": 8540
+            },
+            {
+              "m": 8,
+              "first": 5592,
+              "output": 5800,
+              "checks": 2292
+            },
+            {
+              "m": 4,
+              "first": 5664,
+              "output": 5760,
+              "checks": 12
+            },
+            {
+              "m": 2,
+              "first": 5728
+            }
+          ],
+          "composite": 69448
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 8,
+          "method": "list:bitonic",
+          "composite": 61033,
+          "normalization_exponent": 15
+        },
+        {
+          "cut": 16,
+          "method": "list:bitonic",
+          "composite": 62743,
+          "normalization_exponent": 0
+        },
+        {
+          "cut": 8,
+          "method": "list:odd_even",
+          "composite": 60901,
+          "normalization_exponent": 15
+        },
+        {
+          "cut": 16,
+          "method": "list:odd_even",
+          "composite": 62121,
+          "normalization_exponent": 0
+        },
+        {
+          "cut": 8,
+          "method": "jump:bitonic",
+          "composite": 62535,
+          "normalization_exponent": 15
+        },
+        {
+          "cut": 16,
+          "method": "jump:bitonic",
+          "composite": 71772,
+          "normalization_exponent": 0
+        },
+        {
+          "cut": 8,
+          "method": "jump:odd_even",
+          "composite": 62171,
+          "normalization_exponent": 15
+        },
+        {
+          "cut": 16,
+          "method": "jump:odd_even",
+          "composite": 69448,
+          "normalization_exponent": 0
+        }
+      ],
+      "best_new_hybrid": {
+        "cut": 8,
+        "method": "list:odd_even",
+        "composite": 60901,
+        "normalization_exponent": 15
+      }
+    },
+    {
+      "n": 64,
+      "W": 88,
+      "K": 23,
+      "previous_dyadic": 364397,
+      "previous_canonical": 382516,
+      "bitonic": 670412,
+      "full": {
+        "list:bitonic": {
+          "total": 343459,
+          "routing": 259136,
+          "checks": 84323,
+          "metadata": 1248,
+          "levels": [
+            {
+              "m": 64,
+              "first": 22624,
+              "output": 22560,
+              "checks": 43437
+            },
+            {
+              "m": 32,
+              "first": 22880,
+              "output": 24352,
+              "checks": 24330
+            },
+            {
+              "m": 16,
+              "first": 23136,
+              "output": 24288,
+              "checks": 11892
+            },
+            {
+              "m": 8,
+              "first": 23392,
+              "output": 24224,
+              "checks": 4616
+            },
+            {
+              "m": 4,
+              "first": 23680,
+              "output": 24064,
+              "checks": 48
+            },
+            {
+              "m": 2,
+              "first": 23936
+            }
+          ],
+          "composite": 421167
+        },
+        "list:odd_even": {
+          "total": 328613,
+          "routing": 259136,
+          "checks": 69477,
+          "metadata": 1248,
+          "levels": [
+            {
+              "m": 64,
+              "first": 22624,
+              "output": 22560,
+              "checks": 35499
+            },
+            {
+              "m": 32,
+              "first": 22880,
+              "output": 24352,
+              "checks": 19910
+            },
+            {
+              "m": 16,
+              "first": 23136,
+              "output": 24288,
+              "checks": 9932
+            },
+            {
+              "m": 8,
+              "first": 23392,
+              "output": 24224,
+              "checks": 4088
+            },
+            {
+              "m": 4,
+              "first": 23680,
+              "output": 24064,
+              "checks": 48
+            },
+            {
+              "m": 2,
+              "first": 23936
+            }
+          ],
+          "composite": 406321
+        },
+        "jump:bitonic": {
+          "total": 693680,
+          "routing": 259136,
+          "checks": 434544,
+          "metadata": 1248,
+          "levels": [
+            {
+              "m": 64,
+              "first": 22624,
+              "output": 22560,
+              "checks": 264880
+            },
+            {
+              "m": 32,
+              "first": 22880,
+              "output": 24352,
+              "checks": 116992
+            },
+            {
+              "m": 16,
+              "first": 23136,
+              "output": 24288,
+              "checks": 42000
+            },
+            {
+              "m": 8,
+              "first": 23392,
+              "output": 24224,
+              "checks": 10624
+            },
+            {
+              "m": 4,
+              "first": 23680,
+              "output": 24064,
+              "checks": 48
+            },
+            {
+              "m": 2,
+              "first": 23936
+            }
+          ],
+          "composite": 771388
+        },
+        "jump:odd_even": {
+          "total": 609648,
+          "routing": 259136,
+          "checks": 350512,
+          "metadata": 1248,
+          "levels": [
+            {
+              "m": 64,
+              "first": 22624,
+              "output": 22560,
+              "checks": 213332
+            },
+            {
+              "m": 32,
+              "first": 22880,
+              "output": 24352,
+              "checks": 93804
+            },
+            {
+              "m": 16,
+              "first": 23136,
+              "output": 24288,
+              "checks": 34160
+            },
+            {
+              "m": 8,
+              "first": 23392,
+              "output": 24224,
+              "checks": 9168
+            },
+            {
+              "m": 4,
+              "first": 23680,
+              "output": 24064,
+              "checks": 48
+            },
+            {
+              "m": 2,
+              "first": 23936
+            }
+          ],
+          "composite": 687356
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 8,
+          "method": "list:bitonic",
+          "composite": 368701,
+          "normalization_exponent": 185
+        },
+        {
+          "cut": 16,
+          "method": "list:bitonic",
+          "composite": 375541,
+          "normalization_exponent": 125
+        },
+        {
+          "cut": 32,
+          "method": "list:bitonic",
+          "composite": 391141,
+          "normalization_exponent": 63
+        },
+        {
+          "cut": 64,
+          "method": "list:bitonic",
+          "composite": 421167,
+          "normalization_exponent": 0
+        },
+        {
+          "cut": 8,
+          "method": "list:odd_even",
+          "composite": 368173,
+          "normalization_exponent": 185
+        },
+        {
+          "cut": 16,
+          "method": "list:odd_even",
+          "composite": 373053,
+          "normalization_exponent": 125
+        },
+        {
+          "cut": 32,
+          "method": "list:odd_even",
+          "composite": 384233,
+          "normalization_exponent": 63
+        },
+        {
+          "cut": 64,
+          "method": "list:odd_even",
+          "composite": 406321,
+          "normalization_exponent": 0
+        },
+        {
+          "cut": 8,
+          "method": "jump:bitonic",
+          "composite": 374709,
+          "normalization_exponent": 185
+        },
+        {
+          "cut": 16,
+          "method": "jump:bitonic",
+          "composite": 411657,
+          "normalization_exponent": 125
+        },
+        {
+          "cut": 32,
+          "method": "jump:bitonic",
+          "composite": 519919,
+          "normalization_exponent": 63
+        },
+        {
+          "cut": 64,
+          "method": "jump:bitonic",
+          "composite": 771388,
+          "normalization_exponent": 0
+        },
+        {
+          "cut": 8,
+          "method": "jump:odd_even",
+          "composite": 373253,
+          "normalization_exponent": 185
+        },
+        {
+          "cut": 16,
+          "method": "jump:odd_even",
+          "composite": 402361,
+          "normalization_exponent": 125
+        },
+        {
+          "cut": 32,
+          "method": "jump:odd_even",
+          "composite": 487435,
+          "normalization_exponent": 63
+        },
+        {
+          "cut": 64,
+          "method": "jump:odd_even",
+          "composite": 687356,
+          "normalization_exponent": 0
+        }
+      ],
+      "best_new_hybrid": {
+        "cut": 8,
+        "method": "list:odd_even",
+        "composite": 368173,
+        "normalization_exponent": 185
+      }
+    },
+    {
+      "n": 256,
+      "W": 90,
+      "K": 25,
+      "previous_dyadic": 2075233,
+      "previous_canonical": 2292636,
+      "bitonic": 4527676,
+      "full": {
+        "list:bitonic": {
+          "total": 2520915,
+          "routing": 1469440,
+          "checks": 1051475,
+          "metadata": 9728,
+          "levels": [
+            {
+              "m": 256,
+              "first": 92544,
+              "output": 92288,
+              "checks": 431197
+            },
+            {
+              "m": 128,
+              "first": 93568,
+              "output": 102016,
+              "checks": 282986
+            },
+            {
+              "m": 64,
+              "first": 94592,
+              "output": 101760,
+              "checks": 173748
+            },
+            {
+              "m": 32,
+              "first": 95616,
+              "output": 101504,
+              "checks": 97320
+            },
+            {
+              "m": 16,
+              "first": 96640,
+              "output": 101248,
+              "checks": 47568
+            },
+            {
+              "m": 8,
+              "first": 97664,
+              "output": 100992,
+              "checks": 18464
+            },
+            {
+              "m": 4,
+              "first": 98816,
+              "output": 100352,
+              "checks": 192
+            },
+            {
+              "m": 2,
+              "first": 99840
+            }
+          ],
+          "composite": 2836879
+        },
+        "list:odd_even": {
+          "total": 2338933,
+          "routing": 1469440,
+          "checks": 869493,
+          "metadata": 9728,
+          "levels": [
+            {
+              "m": 256,
+              "first": 92544,
+              "output": 92288,
+              "checks": 358651
+            },
+            {
+              "m": 128,
+              "first": 93568,
+              "output": 102016,
+              "checks": 232934
+            },
+            {
+              "m": 64,
+              "first": 94592,
+              "output": 101760,
+              "checks": 141996
+            },
+            {
+              "m": 32,
+              "first": 95616,
+              "output": 101504,
+              "checks": 79640
+            },
+            {
+              "m": 16,
+              "first": 96640,
+              "output": 101248,
+              "checks": 39728
+            },
+            {
+              "m": 8,
+              "first": 97664,
+              "output": 100992,
+              "checks": 16352
+            },
+            {
+              "m": 4,
+              "first": 98816,
+              "output": 100352,
+              "checks": 192
+            },
+            {
+              "m": 2,
+              "first": 99840
+            }
+          ],
+          "composite": 2654897
+        },
+        "jump:bitonic": {
+          "total": 9037568,
+          "routing": 1469440,
+          "checks": 7568128,
+          "metadata": 9728,
+          "levels": [
+            {
+              "m": 256,
+              "first": 92544,
+              "output": 92288,
+              "checks": 3739456
+            },
+            {
+              "m": 128,
+              "first": 93568,
+              "output": 102016,
+              "checks": 2090496
+            },
+            {
+              "m": 64,
+              "first": 94592,
+              "output": 101760,
+              "checks": 1059520
+            },
+            {
+              "m": 32,
+              "first": 95616,
+              "output": 101504,
+              "checks": 467968
+            },
+            {
+              "m": 16,
+              "first": 96640,
+              "output": 101248,
+              "checks": 168000
+            },
+            {
+              "m": 8,
+              "first": 97664,
+              "output": 100992,
+              "checks": 42496
+            },
+            {
+              "m": 4,
+              "first": 98816,
+              "output": 100352,
+              "checks": 192
+            },
+            {
+              "m": 2,
+              "first": 99840
+            }
+          ],
+          "composite": 9353532
+        },
+        "jump:odd_even": {
+          "total": 7661652,
+          "routing": 1469440,
+          "checks": 6192212,
+          "metadata": 9728,
+          "levels": [
+            {
+              "m": 256,
+              "first": 92544,
+              "output": 92288,
+              "checks": 3087184
+            },
+            {
+              "m": 128,
+              "first": 93568,
+              "output": 102016,
+              "checks": 1702980
+            },
+            {
+              "m": 64,
+              "first": 94592,
+              "output": 101760,
+              "checks": 853328
+            },
+            {
+              "m": 32,
+              "first": 95616,
+              "output": 101504,
+              "checks": 375216
+            },
+            {
+              "m": 16,
+              "first": 96640,
+              "output": 101248,
+              "checks": 136640
+            },
+            {
+              "m": 8,
+              "first": 97664,
+              "output": 100992,
+              "checks": 36672
+            },
+            {
+              "m": 4,
+              "first": 98816,
+              "output": 100352,
+              "checks": 192
+            },
+            {
+              "m": 2,
+              "first": 99840
+            }
+          ],
+          "composite": 7977616
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 8,
+          "method": "list:bitonic",
+          "composite": 2092449,
+          "normalization_exponent": 1249
+        },
+        {
+          "cut": 16,
+          "method": "list:bitonic",
+          "composite": 2119809,
+          "normalization_exponent": 1009
+        },
+        {
+          "cut": 32,
+          "method": "list:bitonic",
+          "composite": 2182209,
+          "normalization_exponent": 761
+        },
+        {
+          "cut": 64,
+          "method": "list:bitonic",
+          "composite": 2302313,
+          "normalization_exponent": 509
+        },
+        {
+          "cut": 128,
+          "method": "list:bitonic",
+          "composite": 2508897,
+          "normalization_exponent": 255
+        },
+        {
+          "cut": 256,
+          "method": "list:bitonic",
+          "composite": 2836879,
+          "normalization_exponent": 0
+        },
+        {
+          "cut": 8,
+          "method": "list:odd_even",
+          "composite": 2090337,
+          "normalization_exponent": 1249
+        },
+        {
+          "cut": 16,
+          "method": "list:odd_even",
+          "composite": 2109857,
+          "normalization_exponent": 1009
+        },
+        {
+          "cut": 32,
+          "method": "list:odd_even",
+          "composite": 2154577,
+          "normalization_exponent": 761
+        },
+        {
+          "cut": 64,
+          "method": "list:odd_even",
+          "composite": 2242929,
+          "normalization_exponent": 509
+        },
+        {
+          "cut": 128,
+          "method": "list:odd_even",
+          "composite": 2399461,
+          "normalization_exponent": 255
+        },
+        {
+          "cut": 256,
+          "method": "list:odd_even",
+          "composite": 2654897,
+          "normalization_exponent": 0
+        },
+        {
+          "cut": 8,
+          "method": "jump:bitonic",
+          "composite": 2116481,
+          "normalization_exponent": 1249
+        },
+        {
+          "cut": 16,
+          "method": "jump:bitonic",
+          "composite": 2264273,
+          "normalization_exponent": 1009
+        },
+        {
+          "cut": 32,
+          "method": "jump:bitonic",
+          "composite": 2697321,
+          "normalization_exponent": 761
+        },
+        {
+          "cut": 64,
+          "method": "jump:bitonic",
+          "composite": 3703197,
+          "normalization_exponent": 509
+        },
+        {
+          "cut": 128,
+          "method": "jump:bitonic",
+          "composite": 5717291,
+          "normalization_exponent": 255
+        },
+        {
+          "cut": 256,
+          "method": "jump:bitonic",
+          "composite": 9353532,
+          "normalization_exponent": 0
+        },
+        {
+          "cut": 8,
+          "method": "jump:odd_even",
+          "composite": 2110657,
+          "normalization_exponent": 1249
+        },
+        {
+          "cut": 16,
+          "method": "jump:odd_even",
+          "composite": 2227089,
+          "normalization_exponent": 1009
+        },
+        {
+          "cut": 32,
+          "method": "jump:odd_even",
+          "composite": 2567385,
+          "normalization_exponent": 761
+        },
+        {
+          "cut": 64,
+          "method": "jump:odd_even",
+          "composite": 3367069,
+          "normalization_exponent": 509
+        },
+        {
+          "cut": 128,
+          "method": "jump:odd_even",
+          "composite": 4993647,
+          "normalization_exponent": 255
+        },
+        {
+          "cut": 256,
+          "method": "jump:odd_even",
+          "composite": 7977616,
+          "normalization_exponent": 0
+        }
+      ],
+      "best_new_hybrid": {
+        "cut": 8,
+        "method": "list:odd_even",
+        "composite": 2090337,
+        "normalization_exponent": 1249
+      }
+    },
+    {
+      "n": 1024,
+      "W": 92,
+      "K": 27,
+      "previous_dyadic": 11382949,
+      "previous_canonical": 13291436,
+      "bitonic": 27922220,
+      "full": {
+        "list:bitonic": {
+          "total": 17908995,
+          "routing": 7728128,
+          "checks": 10180867,
+          "metadata": 64000,
+          "levels": [
+            {
+              "m": 1024,
+              "first": 378368,
+              "output": 377344,
+              "checks": 3476781
+            },
+            {
+              "m": 512,
+              "first": 382464,
+              "output": 426496,
+              "checks": 2498186
+            },
+            {
+              "m": 256,
+              "first": 386560,
+              "output": 425472,
+              "checks": 1724788
+            },
+            {
+              "m": 128,
+              "first": 390656,
+              "output": 424448,
+              "checks": 1131944
+            },
+            {
+              "m": 64,
+              "first": 394752,
+              "output": 423424,
+              "checks": 694992
+            },
+            {
+              "m": 32,
+              "first": 398848,
+              "output": 422400,
+              "checks": 389280
+            },
+            {
+              "m": 16,
+              "first": 402944,
+              "output": 421376,
+              "checks": 190272
+            },
+            {
+              "m": 8,
+              "first": 407040,
+              "output": 420352,
+              "checks": 73856
+            },
+            {
+              "m": 4,
+              "first": 411648,
+              "output": 417792,
+              "checks": 768
+            },
+            {
+              "m": 2,
+              "first": 415744
+            }
+          ],
+          "composite": 19191855
+        },
+        "list:odd_even": {
+          "total": 16264293,
+          "routing": 7728128,
+          "checks": 8536165,
+          "metadata": 64000,
+          "levels": [
+            {
+              "m": 1024,
+              "first": 378368,
+              "output": 377344,
+              "checks": 2956811
+            },
+            {
+              "m": 512,
+              "first": 382464,
+              "output": 426496,
+              "checks": 2101382
+            },
+            {
+              "m": 256,
+              "first": 386560,
+              "output": 425472,
+              "checks": 1434604
+            },
+            {
+              "m": 128,
+              "first": 390656,
+              "output": 424448,
+              "checks": 931736
+            },
+            {
+              "m": 64,
+              "first": 394752,
+              "output": 423424,
+              "checks": 567984
+            },
+            {
+              "m": 32,
+              "first": 398848,
+              "output": 422400,
+              "checks": 318560
+            },
+            {
+              "m": 16,
+              "first": 402944,
+              "output": 421376,
+              "checks": 158912
+            },
+            {
+              "m": 8,
+              "first": 407040,
+              "output": 420352,
+              "checks": 65408
+            },
+            {
+              "m": 4,
+              "first": 411648,
+              "output": 417792,
+              "checks": 768
+            },
+            {
+              "m": 2,
+              "first": 415744
+            }
+          ],
+          "composite": 17547153
+        },
+        "jump:bitonic": {
+          "total": 101900032,
+          "routing": 7728128,
+          "checks": 94171904,
+          "metadata": 64000,
+          "levels": [
+            {
+              "m": 1024,
+              "first": 378368,
+              "output": 377344,
+              "checks": 39036672
+            },
+            {
+              "m": 512,
+              "first": 382464,
+              "output": 426496,
+              "checks": 24862720
+            },
+            {
+              "m": 256,
+              "first": 386560,
+              "output": 425472,
+              "checks": 14957824
+            },
+            {
+              "m": 128,
+              "first": 390656,
+              "output": 424448,
+              "checks": 8361984
+            },
+            {
+              "m": 64,
+              "first": 394752,
+              "output": 423424,
+              "checks": 4238080
+            },
+            {
+              "m": 32,
+              "first": 398848,
+              "output": 422400,
+              "checks": 1871872
+            },
+            {
+              "m": 16,
+              "first": 402944,
+              "output": 421376,
+              "checks": 672000
+            },
+            {
+              "m": 8,
+              "first": 407040,
+              "output": 420352,
+              "checks": 169984
+            },
+            {
+              "m": 4,
+              "first": 411648,
+              "output": 417792,
+              "checks": 768
+            },
+            {
+              "m": 2,
+              "first": 415744
+            }
+          ],
+          "composite": 103182892
+        },
+        "jump:odd_even": {
+          "total": 86358696,
+          "routing": 7728128,
+          "checks": 78630568,
+          "metadata": 64000,
+          "levels": [
+            {
+              "m": 1024,
+              "first": 378368,
+              "output": 377344,
+              "checks": 33062396
+            },
+            {
+              "m": 512,
+              "first": 382464,
+              "output": 426496,
+              "checks": 20799324
+            },
+            {
+              "m": 256,
+              "first": 386560,
+              "output": 425472,
+              "checks": 12348736
+            },
+            {
+              "m": 128,
+              "first": 390656,
+              "output": 424448,
+              "checks": 6811920
+            },
+            {
+              "m": 64,
+              "first": 394752,
+              "output": 423424,
+              "checks": 3413312
+            },
+            {
+              "m": 32,
+              "first": 398848,
+              "output": 422400,
+              "checks": 1500864
+            },
+            {
+              "m": 16,
+              "first": 402944,
+              "output": 421376,
+              "checks": 546560
+            },
+            {
+              "m": 8,
+              "first": 407040,
+              "output": 420352,
+              "checks": 146688
+            },
+            {
+              "m": 4,
+              "first": 411648,
+              "output": 417792,
+              "checks": 768
+            },
+            {
+              "m": 2,
+              "first": 415744
+            }
+          ],
+          "composite": 87641556
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 8,
+          "method": "list:bitonic",
+          "composite": 11451813,
+          "normalization_exponent": 7041
+        },
+        {
+          "cut": 16,
+          "method": "list:bitonic",
+          "composite": 11561253,
+          "normalization_exponent": 6081
+        },
+        {
+          "cut": 32,
+          "method": "list:bitonic",
+          "composite": 11810853,
+          "normalization_exponent": 5089
+        },
+        {
+          "cut": 64,
+          "method": "list:bitonic",
+          "composite": 12291269,
+          "normalization_exponent": 4081
+        },
+        {
+          "cut": 128,
+          "method": "list:bitonic",
+          "composite": 13117605,
+          "normalization_exponent": 3065
+        },
+        {
+          "cut": 256,
+          "method": "list:bitonic",
+          "composite": 14429533,
+          "normalization_exponent": 2045
+        },
+        {
+          "cut": 512,
+          "method": "list:bitonic",
+          "composite": 16391325,
+          "normalization_exponent": 1023
+        },
+        {
+          "cut": 8,
+          "method": "list:odd_even",
+          "composite": 11443365,
+          "normalization_exponent": 7041
+        },
+        {
+          "cut": 16,
+          "method": "list:odd_even",
+          "composite": 11521445,
+          "normalization_exponent": 6081
+        },
+        {
+          "cut": 32,
+          "method": "list:odd_even",
+          "composite": 11700325,
+          "normalization_exponent": 5089
+        },
+        {
+          "cut": 64,
+          "method": "list:odd_even",
+          "composite": 12053733,
+          "normalization_exponent": 4081
+        },
+        {
+          "cut": 128,
+          "method": "list:odd_even",
+          "composite": 12679861,
+          "normalization_exponent": 3065
+        },
+        {
+          "cut": 256,
+          "method": "list:odd_even",
+          "composite": 13701605,
+          "normalization_exponent": 2045
+        },
+        {
+          "cut": 512,
+          "method": "list:odd_even",
+          "composite": 15266593,
+          "normalization_exponent": 1023
+        },
+        {
+          "cut": 8,
+          "method": "jump:bitonic",
+          "composite": 11547941,
+          "normalization_exponent": 7041
+        },
+        {
+          "cut": 16,
+          "method": "jump:bitonic",
+          "composite": 12139109,
+          "normalization_exponent": 6081
+        },
+        {
+          "cut": 32,
+          "method": "jump:bitonic",
+          "composite": 13871301,
+          "normalization_exponent": 5089
+        },
+        {
+          "cut": 64,
+          "method": "jump:bitonic",
+          "composite": 17894805,
+          "normalization_exponent": 4081
+        },
+        {
+          "cut": 128,
+          "method": "jump:bitonic",
+          "composite": 25951181,
+          "normalization_exponent": 3065
+        },
+        {
+          "cut": 256,
+          "method": "jump:bitonic",
+          "composite": 40496145,
+          "normalization_exponent": 2045
+        },
+        {
+          "cut": 512,
+          "method": "jump:bitonic",
+          "composite": 64822471,
+          "normalization_exponent": 1023
+        },
+        {
+          "cut": 8,
+          "method": "jump:odd_even",
+          "composite": 11524645,
+          "normalization_exponent": 7041
+        },
+        {
+          "cut": 16,
+          "method": "jump:odd_even",
+          "composite": 11990373,
+          "normalization_exponent": 6081
+        },
+        {
+          "cut": 32,
+          "method": "jump:odd_even",
+          "composite": 13351557,
+          "normalization_exponent": 5089
+        },
+        {
+          "cut": 64,
+          "method": "jump:odd_even",
+          "composite": 16550293,
+          "normalization_exponent": 4081
+        },
+        {
+          "cut": 128,
+          "method": "jump:odd_even",
+          "composite": 23056605,
+          "normalization_exponent": 3065
+        },
+        {
+          "cut": 256,
+          "method": "jump:odd_even",
+          "composite": 34992481,
+          "normalization_exponent": 2045
+        },
+        {
+          "cut": 512,
+          "method": "jump:odd_even",
+          "composite": 55255411,
+          "normalization_exponent": 1023
+        }
+      ],
+      "best_new_hybrid": {
+        "cut": 8,
+        "method": "list:odd_even",
+        "composite": 11443365,
+        "normalization_exponent": 7041
+      }
+    },
+    {
+      "n": 4096,
+      "W": 94,
+      "K": 29,
+      "previous_dyadic": 60828182,
+      "previous_canonical": 74984732,
+      "bitonic": 161435420,
+      "full": {
+        "list:bitonic": {
+          "total": 122845491,
+          "routing": 38789120,
+          "checks": 84056371,
+          "metadata": 380928,
+          "levels": [
+            {
+              "m": 4096,
+              "first": 1546240,
+              "output": 1542144,
+              "checks": 24592125
+            },
+            {
+              "m": 2048,
+              "first": 1562624,
+              "output": 1779712,
+              "checks": 18740778
+            },
+            {
+              "m": 1024,
+              "first": 1579008,
+              "output": 1775616,
+              "checks": 13907124
+            },
+            {
+              "m": 512,
+              "first": 1595392,
+              "output": 1771520,
+              "checks": 9992744
+            },
+            {
+              "m": 256,
+              "first": 1611776,
+              "output": 1767424,
+              "checks": 6899152
+            },
+            {
+              "m": 128,
+              "first": 1628160,
+              "output": 1763328,
+              "checks": 4527776
+            },
+            {
+              "m": 64,
+              "first": 1644544,
+              "output": 1759232,
+              "checks": 2779968
+            },
+            {
+              "m": 32,
+              "first": 1660928,
+              "output": 1755136,
+              "checks": 1557120
+            },
+            {
+              "m": 16,
+              "first": 1677312,
+              "output": 1751040,
+              "checks": 761088
+            },
+            {
+              "m": 8,
+              "first": 1693696,
+              "output": 1746944,
+              "checks": 295424
+            },
+            {
+              "m": 4,
+              "first": 1712128,
+              "output": 1736704,
+              "checks": 3072
+            },
+            {
+              "m": 2,
+              "first": 1728512
+            }
+          ],
+          "composite": 128051279
+        },
+        "list:odd_even": {
+          "total": 110365397,
+          "routing": 38789120,
+          "checks": 71576277,
+          "metadata": 380928,
+          "levels": [
+            {
+              "m": 4096,
+              "first": 1546240,
+              "output": 1542144,
+              "checks": 21329307
+            },
+            {
+              "m": 2048,
+              "first": 1562624,
+              "output": 1779712,
+              "checks": 16102310
+            },
+            {
+              "m": 1024,
+              "first": 1579008,
+              "output": 1775616,
+              "checks": 11827244
+            },
+            {
+              "m": 512,
+              "first": 1595392,
+              "output": 1771520,
+              "checks": 8405528
+            },
+            {
+              "m": 256,
+              "first": 1611776,
+              "output": 1767424,
+              "checks": 5738416
+            },
+            {
+              "m": 128,
+              "first": 1628160,
+              "output": 1763328,
+              "checks": 3726944
+            },
+            {
+              "m": 64,
+              "first": 1644544,
+              "output": 1759232,
+              "checks": 2271936
+            },
+            {
+              "m": 32,
+              "first": 1660928,
+              "output": 1755136,
+              "checks": 1274240
+            },
+            {
+              "m": 16,
+              "first": 1677312,
+              "output": 1751040,
+              "checks": 635648
+            },
+            {
+              "m": 8,
+              "first": 1693696,
+              "output": 1746944,
+              "checks": 261632
+            },
+            {
+              "m": 4,
+              "first": 1712128,
+              "output": 1736704,
+              "checks": 3072
+            },
+            {
+              "m": 2,
+              "first": 1728512
+            }
+          ],
+          "composite": 115571185
+        },
+        "jump:bitonic": {
+          "total": 988311552,
+          "routing": 38789120,
+          "checks": 949522432,
+          "metadata": 380928,
+          "levels": [
+            {
+              "m": 4096,
+              "first": 1546240,
+              "output": 1542144,
+              "checks": 338584576
+            },
+            {
+              "m": 2048,
+              "first": 1562624,
+              "output": 1779712,
+              "checks": 234250240
+            },
+            {
+              "m": 1024,
+              "first": 1579008,
+              "output": 1775616,
+              "checks": 156146688
+            },
+            {
+              "m": 512,
+              "first": 1595392,
+              "output": 1771520,
+              "checks": 99450880
+            },
+            {
+              "m": 256,
+              "first": 1611776,
+              "output": 1767424,
+              "checks": 59831296
+            },
+            {
+              "m": 128,
+              "first": 1628160,
+              "output": 1763328,
+              "checks": 33447936
+            },
+            {
+              "m": 64,
+              "first": 1644544,
+              "output": 1759232,
+              "checks": 16952320
+            },
+            {
+              "m": 32,
+              "first": 1660928,
+              "output": 1755136,
+              "checks": 7487488
+            },
+            {
+              "m": 16,
+              "first": 1677312,
+              "output": 1751040,
+              "checks": 2688000
+            },
+            {
+              "m": 8,
+              "first": 1693696,
+              "output": 1746944,
+              "checks": 679936
+            },
+            {
+              "m": 4,
+              "first": 1712128,
+              "output": 1736704,
+              "checks": 3072
+            },
+            {
+              "m": 2,
+              "first": 1728512
+            }
+          ],
+          "composite": 993517340
+        },
+        "jump:odd_even": {
+          "total": 846891836,
+          "routing": 38789120,
+          "checks": 808102716,
+          "metadata": 380928,
+          "levels": [
+            {
+              "m": 4096,
+              "first": 1546240,
+              "output": 1542144,
+              "checks": 292941992
+            },
+            {
+              "m": 2048,
+              "first": 1562624,
+              "output": 1779712,
+              "checks": 200638452
+            },
+            {
+              "m": 1024,
+              "first": 1579008,
+              "output": 1775616,
+              "checks": 132249584
+            },
+            {
+              "m": 512,
+              "first": 1595392,
+              "output": 1771520,
+              "checks": 83197296
+            },
+            {
+              "m": 256,
+              "first": 1611776,
+              "output": 1767424,
+              "checks": 49394944
+            },
+            {
+              "m": 128,
+              "first": 1628160,
+              "output": 1763328,
+              "checks": 27247680
+            },
+            {
+              "m": 64,
+              "first": 1644544,
+              "output": 1759232,
+              "checks": 13653248
+            },
+            {
+              "m": 32,
+              "first": 1660928,
+              "output": 1755136,
+              "checks": 6003456
+            },
+            {
+              "m": 16,
+              "first": 1677312,
+              "output": 1751040,
+              "checks": 2186240
+            },
+            {
+              "m": 8,
+              "first": 1693696,
+              "output": 1746944,
+              "checks": 586752
+            },
+            {
+              "m": 4,
+              "first": 1712128,
+              "output": 1736704,
+              "checks": 3072
+            },
+            {
+              "m": 2,
+              "first": 1728512
+            }
+          ],
+          "composite": 852097624
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 8,
+          "method": "list:bitonic",
+          "composite": 61103638,
+          "normalization_exponent": 36353
+        },
+        {
+          "cut": 16,
+          "method": "list:bitonic",
+          "composite": 61541398,
+          "normalization_exponent": 32513
+        },
+        {
+          "cut": 32,
+          "method": "list:bitonic",
+          "composite": 62539798,
+          "normalization_exponent": 28545
+        },
+        {
+          "cut": 64,
+          "method": "list:bitonic",
+          "composite": 64461462,
+          "normalization_exponent": 24513
+        },
+        {
+          "cut": 128,
+          "method": "list:bitonic",
+          "composite": 67766806,
+          "normalization_exponent": 20449
+        },
+        {
+          "cut": 256,
+          "method": "list:bitonic",
+          "composite": 73014518,
+          "normalization_exponent": 16369
+        },
+        {
+          "cut": 512,
+          "method": "list:bitonic",
+          "composite": 80861686,
+          "normalization_exponent": 12281
+        },
+        {
+          "cut": 8,
+          "method": "list:odd_even",
+          "composite": 61069846,
+          "normalization_exponent": 36353
+        },
+        {
+          "cut": 16,
+          "method": "list:odd_even",
+          "composite": 61382166,
+          "normalization_exponent": 32513
+        },
+        {
+          "cut": 32,
+          "method": "list:odd_even",
+          "composite": 62097686,
+          "normalization_exponent": 28545
+        },
+        {
+          "cut": 64,
+          "method": "list:odd_even",
+          "composite": 63511318,
+          "normalization_exponent": 24513
+        },
+        {
+          "cut": 128,
+          "method": "list:odd_even",
+          "composite": 66015830,
+          "normalization_exponent": 20449
+        },
+        {
+          "cut": 256,
+          "method": "list:odd_even",
+          "composite": 70102806,
+          "normalization_exponent": 16369
+        },
+        {
+          "cut": 512,
+          "method": "list:odd_even",
+          "composite": 76362758,
+          "normalization_exponent": 12281
+        },
+        {
+          "cut": 8,
+          "method": "jump:bitonic",
+          "composite": 61488150,
+          "normalization_exponent": 36353
+        },
+        {
+          "cut": 16,
+          "method": "jump:bitonic",
+          "composite": 63852822,
+          "normalization_exponent": 32513
+        },
+        {
+          "cut": 32,
+          "method": "jump:bitonic",
+          "composite": 70781590,
+          "normalization_exponent": 28545
+        },
+        {
+          "cut": 64,
+          "method": "jump:bitonic",
+          "composite": 86875606,
+          "normalization_exponent": 24513
+        },
+        {
+          "cut": 128,
+          "method": "jump:bitonic",
+          "composite": 119101110,
+          "normalization_exponent": 20449
+        },
+        {
+          "cut": 256,
+          "method": "jump:bitonic",
+          "composite": 177280966,
+          "normalization_exponent": 16369
+        },
+        {
+          "cut": 512,
+          "method": "jump:bitonic",
+          "composite": 274586270,
+          "normalization_exponent": 12281
+        },
+        {
+          "cut": 8,
+          "method": "jump:odd_even",
+          "composite": 61394966,
+          "normalization_exponent": 36353
+        },
+        {
+          "cut": 16,
+          "method": "jump:odd_even",
+          "composite": 63257878,
+          "normalization_exponent": 32513
+        },
+        {
+          "cut": 32,
+          "method": "jump:odd_even",
+          "composite": 68702614,
+          "normalization_exponent": 28545
+        },
+        {
+          "cut": 64,
+          "method": "jump:odd_even",
+          "composite": 81497558,
+          "normalization_exponent": 24513
+        },
+        {
+          "cut": 128,
+          "method": "jump:odd_even",
+          "composite": 107522806,
+          "normalization_exponent": 20449
+        },
+        {
+          "cut": 256,
+          "method": "jump:odd_even",
+          "composite": 155266310,
+          "normalization_exponent": 16369
+        },
+        {
+          "cut": 512,
+          "method": "jump:odd_even",
+          "composite": 236318030,
+          "normalization_exponent": 12281
+        }
+      ],
+      "best_new_hybrid": {
+        "cut": 8,
+        "method": "list:odd_even",
+        "composite": 61069846,
+        "normalization_exponent": 36353
+      }
+    },
+    {
+      "n": 16384,
+      "W": 96,
+      "K": 31,
+      "previous_dyadic": 317883472,
+      "previous_canonical": 412755724,
+      "bitonic": 889880332,
+      "full": {
+        "list:bitonic": {
+          "total": 809992547,
+          "routing": 188563456,
+          "checks": 621429091,
+          "metadata": 2121728,
+          "levels": [
+            {
+              "m": 16384,
+              "first": 6316032,
+              "output": 6299648,
+              "checks": 158965453
+            },
+            {
+              "m": 8192,
+              "first": 6381568,
+              "output": 7413760,
+              "checks": 126238154
+            },
+            {
+              "m": 4096,
+              "first": 6447104,
+              "output": 7397376,
+              "checks": 98368500
+            },
+            {
+              "m": 2048,
+              "first": 6512640,
+              "output": 7380992,
+              "checks": 74963112
+            },
+            {
+              "m": 1024,
+              "first": 6578176,
+              "output": 7364608,
+              "checks": 55628496
+            },
+            {
+              "m": 512,
+              "first": 6643712,
+              "output": 7348224,
+              "checks": 39970976
+            },
+            {
+              "m": 256,
+              "first": 6709248,
+              "output": 7331840,
+              "checks": 27596608
+            },
+            {
+              "m": 128,
+              "first": 6774784,
+              "output": 7315456,
+              "checks": 18111104
+            },
+            {
+              "m": 64,
+              "first": 6840320,
+              "output": 7299072,
+              "checks": 11119872
+            },
+            {
+              "m": 32,
+              "first": 6905856,
+              "output": 7282688,
+              "checks": 6228480
+            },
+            {
+              "m": 16,
+              "first": 6971392,
+              "output": 7266304,
+              "checks": 3044352
+            },
+            {
+              "m": 8,
+              "first": 7036928,
+              "output": 7249920,
+              "checks": 1181696
+            },
+            {
+              "m": 4,
+              "first": 7110656,
+              "output": 7208960,
+              "checks": 12288
+            },
+            {
+              "m": 2,
+              "first": 7176192
+            }
+          ],
+          "composite": 831111279
+        },
+        "list:odd_even": {
+          "total": 725427013,
+          "routing": 188563456,
+          "checks": 536863557,
+          "metadata": 2121728,
+          "levels": [
+            {
+              "m": 16384,
+              "first": 6316032,
+              "output": 6299648,
+              "checks": 140131627
+            },
+            {
+              "m": 8192,
+              "first": 6381568,
+              "output": 7413760,
+              "checks": 110426822
+            },
+            {
+              "m": 4096,
+              "first": 6447104,
+              "output": 7397376,
+              "checks": 85317228
+            },
+            {
+              "m": 2048,
+              "first": 6512640,
+              "output": 7380992,
+              "checks": 64409240
+            },
+            {
+              "m": 1024,
+              "first": 6578176,
+              "output": 7364608,
+              "checks": 47308976
+            },
+            {
+              "m": 512,
+              "first": 6643712,
+              "output": 7348224,
+              "checks": 33622112
+            },
+            {
+              "m": 256,
+              "first": 6709248,
+              "output": 7331840,
+              "checks": 22953664
+            },
+            {
+              "m": 128,
+              "first": 6774784,
+              "output": 7315456,
+              "checks": 14907776
+            },
+            {
+              "m": 64,
+              "first": 6840320,
+              "output": 7299072,
+              "checks": 9087744
+            },
+            {
+              "m": 32,
+              "first": 6905856,
+              "output": 7282688,
+              "checks": 5096960
+            },
+            {
+              "m": 16,
+              "first": 6971392,
+              "output": 7266304,
+              "checks": 2542592
+            },
+            {
+              "m": 8,
+              "first": 7036928,
+              "output": 7249920,
+              "checks": 1046528
+            },
+            {
+              "m": 4,
+              "first": 7110656,
+              "output": 7208960,
+              "checks": 12288
+            },
+            {
+              "m": 2,
+              "first": 7176192
+            }
+          ],
+          "composite": 746545745
+        },
+        "jump:bitonic": {
+          "total": 8475291648,
+          "routing": 188563456,
+          "checks": 8286728192,
+          "metadata": 2121728,
+          "levels": [
+            {
+              "m": 16384,
+              "first": 6316032,
+              "output": 6299648,
+              "checks": 2590781440
+            },
+            {
+              "m": 8192,
+              "first": 6381568,
+              "output": 7413760,
+              "checks": 1897857024
+            },
+            {
+              "m": 4096,
+              "first": 6447104,
+              "output": 7397376,
+              "checks": 1354338304
+            },
+            {
+              "m": 2048,
+              "first": 6512640,
+              "output": 7380992,
+              "checks": 937000960
+            },
+            {
+              "m": 1024,
+              "first": 6578176,
+              "output": 7364608,
+              "checks": 624586752
+            },
+            {
+              "m": 512,
+              "first": 6643712,
+              "output": 7348224,
+              "checks": 397803520
+            },
+            {
+              "m": 256,
+              "first": 6709248,
+              "output": 7331840,
+              "checks": 239325184
+            },
+            {
+              "m": 128,
+              "first": 6774784,
+              "output": 7315456,
+              "checks": 133791744
+            },
+            {
+              "m": 64,
+              "first": 6840320,
+              "output": 7299072,
+              "checks": 67809280
+            },
+            {
+              "m": 32,
+              "first": 6905856,
+              "output": 7282688,
+              "checks": 29949952
+            },
+            {
+              "m": 16,
+              "first": 6971392,
+              "output": 7266304,
+              "checks": 10752000
+            },
+            {
+              "m": 8,
+              "first": 7036928,
+              "output": 7249920,
+              "checks": 2719744
+            },
+            {
+              "m": 4,
+              "first": 7110656,
+              "output": 7208960,
+              "checks": 12288
+            },
+            {
+              "m": 2,
+              "first": 7176192
+            }
+          ],
+          "composite": 8496410380
+        },
+        "jump:odd_even": {
+          "total": 7358141456,
+          "routing": 188563456,
+          "checks": 7169578000,
+          "metadata": 2121728,
+          "levels": [
+            {
+              "m": 16384,
+              "first": 6316032,
+              "output": 6299648,
+              "checks": 2280248596
+            },
+            {
+              "m": 8192,
+              "first": 6381568,
+              "output": 7413760,
+              "checks": 1656918540
+            },
+            {
+              "m": 4096,
+              "first": 6447104,
+              "output": 7397376,
+              "checks": 1171767968
+            },
+            {
+              "m": 2048,
+              "first": 6512640,
+              "output": 7380992,
+              "checks": 802553808
+            },
+            {
+              "m": 1024,
+              "first": 6578176,
+              "output": 7364608,
+              "checks": 528998336
+            },
+            {
+              "m": 512,
+              "first": 6643712,
+              "output": 7348224,
+              "checks": 332789184
+            },
+            {
+              "m": 256,
+              "first": 6709248,
+              "output": 7331840,
+              "checks": 197579776
+            },
+            {
+              "m": 128,
+              "first": 6774784,
+              "output": 7315456,
+              "checks": 108990720
+            },
+            {
+              "m": 64,
+              "first": 6840320,
+              "output": 7299072,
+              "checks": 54612992
+            },
+            {
+              "m": 32,
+              "first": 6905856,
+              "output": 7282688,
+              "checks": 24013824
+            },
+            {
+              "m": 16,
+              "first": 6971392,
+              "output": 7266304,
+              "checks": 8744960
+            },
+            {
+              "m": 8,
+              "first": 7036928,
+              "output": 7249920,
+              "checks": 2347008
+            },
+            {
+              "m": 4,
+              "first": 7110656,
+              "output": 7208960,
+              "checks": 12288
+            },
+            {
+              "m": 2,
+              "first": 7176192
+            }
+          ],
+          "composite": 7379260188
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 8,
+          "method": "list:bitonic",
+          "composite": 318985296,
+          "normalization_exponent": 178177
+        },
+        {
+          "cut": 16,
+          "method": "list:bitonic",
+          "composite": 320736336,
+          "normalization_exponent": 162817
+        },
+        {
+          "cut": 32,
+          "method": "list:bitonic",
+          "composite": 324729936,
+          "normalization_exponent": 146945
+        },
+        {
+          "cut": 64,
+          "method": "list:bitonic",
+          "composite": 332416592,
+          "normalization_exponent": 130817
+        },
+        {
+          "cut": 128,
+          "method": "list:bitonic",
+          "composite": 345637968,
+          "normalization_exponent": 114561
+        },
+        {
+          "cut": 256,
+          "method": "list:bitonic",
+          "composite": 366628816,
+          "normalization_exponent": 98241
+        },
+        {
+          "cut": 512,
+          "method": "list:bitonic",
+          "composite": 398017488,
+          "normalization_exponent": 81889
+        },
+        {
+          "cut": 8,
+          "method": "list:odd_even",
+          "composite": 318850128,
+          "normalization_exponent": 178177
+        },
+        {
+          "cut": 16,
+          "method": "list:odd_even",
+          "composite": 320099408,
+          "normalization_exponent": 162817
+        },
+        {
+          "cut": 32,
+          "method": "list:odd_even",
+          "composite": 322961488,
+          "normalization_exponent": 146945
+        },
+        {
+          "cut": 64,
+          "method": "list:odd_even",
+          "composite": 328616016,
+          "normalization_exponent": 130817
+        },
+        {
+          "cut": 128,
+          "method": "list:odd_even",
+          "composite": 338634064,
+          "normalization_exponent": 114561
+        },
+        {
+          "cut": 256,
+          "method": "list:odd_even",
+          "composite": 354981968,
+          "normalization_exponent": 98241
+        },
+        {
+          "cut": 512,
+          "method": "list:odd_even",
+          "composite": 380021776,
+          "normalization_exponent": 81889
+        },
+        {
+          "cut": 8,
+          "method": "jump:bitonic",
+          "composite": 320523344,
+          "normalization_exponent": 178177
+        },
+        {
+          "cut": 16,
+          "method": "jump:bitonic",
+          "composite": 329982032,
+          "normalization_exponent": 162817
+        },
+        {
+          "cut": 32,
+          "method": "jump:bitonic",
+          "composite": 357697104,
+          "normalization_exponent": 146945
+        },
+        {
+          "cut": 64,
+          "method": "jump:bitonic",
+          "composite": 422073168,
+          "normalization_exponent": 130817
+        },
+        {
+          "cut": 128,
+          "method": "jump:bitonic",
+          "composite": 550975184,
+          "normalization_exponent": 114561
+        },
+        {
+          "cut": 256,
+          "method": "jump:bitonic",
+          "composite": 783694608,
+          "normalization_exponent": 98241
+        },
+        {
+          "cut": 512,
+          "method": "jump:bitonic",
+          "composite": 1172915824,
+          "normalization_exponent": 81889
+        },
+        {
+          "cut": 8,
+          "method": "jump:odd_even",
+          "composite": 320150608,
+          "normalization_exponent": 178177
+        },
+        {
+          "cut": 16,
+          "method": "jump:odd_even",
+          "composite": 327602256,
+          "normalization_exponent": 162817
+        },
+        {
+          "cut": 32,
+          "method": "jump:odd_even",
+          "composite": 349381200,
+          "normalization_exponent": 146945
+        },
+        {
+          "cut": 64,
+          "method": "jump:odd_even",
+          "composite": 400560976,
+          "normalization_exponent": 130817
+        },
+        {
+          "cut": 128,
+          "method": "jump:odd_even",
+          "composite": 504661968,
+          "normalization_exponent": 114561
+        },
+        {
+          "cut": 256,
+          "method": "jump:odd_even",
+          "composite": 695635984,
+          "normalization_exponent": 98241
+        },
+        {
+          "cut": 512,
+          "method": "jump:odd_even",
+          "composite": 1019842864,
+          "normalization_exponent": 81889
+        }
+      ],
+      "best_new_hybrid": {
+        "cut": 8,
+        "method": "list:odd_even",
+        "composite": 318850128,
+        "normalization_exponent": 178177
+      }
+    }
+  ],
+  "scope": "List checker uses uniquely determined rank witnesses, deterministic sort, and scan. Jump checker uses no added free witnesses. Local size counts from exact gadget composition validated on literal graphs; larger whole-RAM counts are modeled. No claim of quadratic-log total gates."
+}

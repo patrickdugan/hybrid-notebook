@@ -1,0 +1,6179 @@
+{
+  "status": "TELESCOPING_SIGNED_PASS",
+  "telescoping_cases": 16384,
+  "class_checks": 36,
+  "literal_count_checks": 132,
+  "examples": [
+    {
+      "n": 2,
+      "W": 1,
+      "cut": 2,
+      "mode": "mux",
+      "gates": 18,
+      "free": 1
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "cut": 2,
+      "mode": "mux",
+      "gates": 243,
+      "free": 8
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "cut": 4,
+      "mode": "mux",
+      "gates": 199,
+      "free": 6
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "cut": 2,
+      "mode": "mux",
+      "gates": 1408,
+      "free": 32
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "cut": 4,
+      "mode": "mux",
+      "gates": 1320,
+      "free": 28
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "cut": 8,
+      "mode": "mux",
+      "gates": 1178,
+      "free": 20
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "cut": 2,
+      "mode": "mux",
+      "gates": 6068,
+      "free": 104
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "cut": 4,
+      "mode": "mux",
+      "gates": 5892,
+      "free": 96
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "cut": 8,
+      "mode": "mux",
+      "gates": 5608,
+      "free": 80
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "cut": 16,
+      "mode": "mux",
+      "gates": 5260,
+      "free": 56
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 2,
+      "mode": "mux",
+      "gates": 22240,
+      "free": 304
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 4,
+      "mode": "mux",
+      "gates": 21888,
+      "free": 288
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 8,
+      "mode": "mux",
+      "gates": 21320,
+      "free": 256
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 16,
+      "mode": "mux",
+      "gates": 20624,
+      "free": 208
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 32,
+      "mode": "mux",
+      "gates": 20549,
+      "free": 144
+    },
+    {
+      "n": 2,
+      "W": 1,
+      "cut": 2,
+      "mode": "xor",
+      "gates": 12,
+      "free": 1
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "cut": 2,
+      "mode": "xor",
+      "gates": 175,
+      "free": 8
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "cut": 4,
+      "mode": "xor",
+      "gates": 139,
+      "free": 6
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "cut": 2,
+      "mode": "xor",
+      "gates": 1016,
+      "free": 32
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "cut": 4,
+      "mode": "xor",
+      "gates": 944,
+      "free": 28
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "cut": 8,
+      "mode": "xor",
+      "gates": 823,
+      "free": 20
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "cut": 2,
+      "mode": "xor",
+      "gates": 4356,
+      "free": 104
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "cut": 4,
+      "mode": "xor",
+      "gates": 4212,
+      "free": 96
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "cut": 8,
+      "mode": "xor",
+      "gates": 3970,
+      "free": 80
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "cut": 16,
+      "mode": "xor",
+      "gates": 3715,
+      "free": 56
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 2,
+      "mode": "xor",
+      "gates": 15872,
+      "free": 304
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 4,
+      "mode": "xor",
+      "gates": 15584,
+      "free": 288
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 8,
+      "mode": "xor",
+      "gates": 15100,
+      "free": 256
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 16,
+      "mode": "xor",
+      "gates": 14590,
+      "free": 208
+    },
+    {
+      "n": 32,
+      "W": 5,
+      "cut": 32,
+      "mode": "xor",
+      "gates": 14908,
+      "free": 144
+    }
+  ],
+  "exact4": {
+    "mux:old": {
+      "assignments": 24576,
+      "net": 24,
+      "positive": 40,
+      "negative": 16,
+      "tied": 0
+    },
+    "mux:generic": {
+      "assignments": 6144,
+      "net": 24,
+      "positive": 32,
+      "negative": 8,
+      "tied": 0
+    },
+    "mux:tel": {
+      "assignments": 6144,
+      "net": 24,
+      "positive": 32,
+      "negative": 8,
+      "tied": 0
+    },
+    "xor:old": {
+      "assignments": 24576,
+      "net": 24,
+      "positive": 40,
+      "negative": 16,
+      "tied": 0
+    },
+    "xor:generic": {
+      "assignments": 6144,
+      "net": 24,
+      "positive": 32,
+      "negative": 8,
+      "tied": 0
+    },
+    "xor:tel": {
+      "assignments": 6144,
+      "net": 24,
+      "positive": 32,
+      "negative": 8,
+      "tied": 0
+    }
+  },
+  "physical8": {
+    "mux:2": {
+      "honest": 256,
+      "alt": 256,
+      "componentCases": 512,
+      "terms": 1024
+    },
+    "mux:4": {
+      "honest": 256,
+      "alt": 256,
+      "componentCases": 512,
+      "terms": 1024
+    },
+    "xor:2": {
+      "honest": 256,
+      "alt": 256,
+      "componentCases": 512,
+      "terms": 1024
+    },
+    "xor:4": {
+      "honest": 256,
+      "alt": 256,
+      "componentCases": 512,
+      "terms": 1024
+    }
+  },
+  "word_audits": [
+    {
+      "n": 4,
+      "permutations": 24,
+      "settings": 64,
+      "max_absolute_mass": 3,
+      "identity_absolute_mass": 3
+    },
+    {
+      "n": 8,
+      "permutations": 40320,
+      "settings": 1048576,
+      "max_absolute_mass": 945,
+      "identity_absolute_mass": 945
+    }
+  ],
+  "matched_g7": [
+    {
+      "n": 16,
+      "W": 86,
+      "K": 21,
+      "prior_signed": 61114,
+      "prior_dyadic": 60689,
+      "prior_inverse_dyadic": 59051,
+      "prior_inverse_canonical": 59051,
+      "bitonic": 87020,
+      "pure": {
+        "mux:old": {
+          "total": 64496,
+          "routing": 62036,
+          "order": 2460,
+          "metadata_bit_switches_upper": 248,
+          "free_label_bits": 72,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "label_bits": 4,
+              "gates": 16908
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "packet_bits": 90,
+              "ancestor_masks": 1,
+              "label_bits": 3,
+              "gates": 17684
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "packet_bits": 93,
+              "ancestor_masks": 2,
+              "label_bits": 2,
+              "gates": 18212
+            },
+            {
+              "m": 2,
+              "nodes": 8,
+              "packet_bits": 95,
+              "ancestor_masks": 3,
+              "direct": 9232
+            }
+          ],
+          "composite": 81056
+        },
+        "mux:generic": {
+          "total": 63536,
+          "routing": 61076,
+          "order": 2460,
+          "metadata_bit_switches_upper": 176,
+          "free_label_bits": 48,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "label_bits": 3,
+              "gates": 16876
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "packet_bits": 89,
+              "ancestor_masks": 1,
+              "label_bits": 2,
+              "gates": 17460
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "packet_bits": 91,
+              "ancestor_masks": 2,
+              "label_bits": 1,
+              "gates": 17796
+            },
+            {
+              "m": 2,
+              "nodes": 8,
+              "packet_bits": 92,
+              "ancestor_masks": 3,
+              "direct": 8944
+            }
+          ],
+          "composite": 80096
+        },
+        "mux:tel": {
+          "total": 63212,
+          "routing": 60752,
+          "order": 2460,
+          "metadata_bit_switches_upper": 176,
+          "free_label_bits": 48,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "label_bits": 3,
+              "gates": 16700
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "packet_bits": 89,
+              "ancestor_masks": 1,
+              "label_bits": 2,
+              "gates": 17352
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "packet_bits": 91,
+              "ancestor_masks": 2,
+              "label_bits": 1,
+              "gates": 17756
+            },
+            {
+              "m": 2,
+              "nodes": 8,
+              "packet_bits": 92,
+              "ancestor_masks": 3,
+              "direct": 8944
+            }
+          ],
+          "composite": 79772
+        },
+        "xor:old": {
+          "total": 44128,
+          "routing": 41668,
+          "order": 2460,
+          "metadata_bit_switches_upper": 248,
+          "free_label_bits": 72,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "label_bits": 4,
+              "gates": 11372
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "packet_bits": 90,
+              "ancestor_masks": 1,
+              "label_bits": 3,
+              "gates": 11892
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "packet_bits": 93,
+              "ancestor_masks": 2,
+              "label_bits": 2,
+              "gates": 12228
+            },
+            {
+              "m": 2,
+              "nodes": 8,
+              "packet_bits": 95,
+              "ancestor_masks": 3,
+              "direct": 6176
+            }
+          ],
+          "composite": 60688
+        },
+        "xor:generic": {
+          "total": 43456,
+          "routing": 40996,
+          "order": 2460,
+          "metadata_bit_switches_upper": 176,
+          "free_label_bits": 48,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "label_bits": 3,
+              "gates": 11340
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "packet_bits": 89,
+              "ancestor_masks": 1,
+              "label_bits": 2,
+              "gates": 11732
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "packet_bits": 91,
+              "ancestor_masks": 2,
+              "label_bits": 1,
+              "gates": 11940
+            },
+            {
+              "m": 2,
+              "nodes": 8,
+              "packet_bits": 92,
+              "ancestor_masks": 3,
+              "direct": 5984
+            }
+          ],
+          "composite": 60016
+        },
+        "xor:tel": {
+          "total": 43132,
+          "routing": 40672,
+          "order": 2460,
+          "metadata_bit_switches_upper": 176,
+          "free_label_bits": 48,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "label_bits": 3,
+              "gates": 11164
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "packet_bits": 89,
+              "ancestor_masks": 1,
+              "label_bits": 2,
+              "gates": 11624
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "packet_bits": 91,
+              "ancestor_masks": 2,
+              "label_bits": 1,
+              "gates": 11900
+            },
+            {
+              "m": 2,
+              "nodes": 8,
+              "packet_bits": 92,
+              "ancestor_masks": 3,
+              "direct": 5984
+            }
+          ],
+          "composite": 59692
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 2,
+          "total": 43132,
+          "routing": 40672,
+          "order": 2460,
+          "metadata_bit_switches_upper": 176,
+          "free_label_bits": 48,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "label_bits": 3,
+              "gates": 11164
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "packet_bits": 89,
+              "ancestor_masks": 1,
+              "label_bits": 2,
+              "gates": 11624
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "packet_bits": 91,
+              "ancestor_masks": 2,
+              "label_bits": 1,
+              "gates": 11900
+            },
+            {
+              "m": 2,
+              "nodes": 8,
+              "packet_bits": 92,
+              "ancestor_masks": 3,
+              "direct": 5984
+            }
+          ],
+          "composite": 59692,
+          "absolute_mass_log2": 40.719273489712215
+        },
+        {
+          "cut": 4,
+          "total": 42988,
+          "routing": 40528,
+          "order": 2460,
+          "metadata_bit_switches_upper": 168,
+          "free_label_bits": 40,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "label_bits": 3,
+              "gates": 11164
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "packet_bits": 89,
+              "ancestor_masks": 1,
+              "label_bits": 2,
+              "gates": 11624
+            },
+            {
+              "m": 4,
+              "nodes": 4,
+              "packet_bits": 91,
+              "ancestor_masks": 2,
+              "direct": 17740
+            }
+          ],
+          "composite": 59548,
+          "absolute_mass_log2": 34.37942348682759
+        },
+        {
+          "cut": 8,
+          "total": 42746,
+          "routing": 40286,
+          "order": 2460,
+          "metadata_bit_switches_upper": 120,
+          "free_label_bits": 24,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "label_bits": 3,
+              "gates": 11164
+            },
+            {
+              "m": 8,
+              "nodes": 2,
+              "packet_bits": 89,
+              "ancestor_masks": 1,
+              "direct": 29122
+            }
+          ],
+          "composite": 59306,
+          "absolute_mass_log2": 20.950932451495344
+        },
+        {
+          "cut": 16,
+          "total": 42491,
+          "routing": 40031,
+          "order": 2460,
+          "metadata_bit_switches_upper": 0,
+          "free_label_bits": 0,
+          "levels": [
+            {
+              "m": 16,
+              "nodes": 1,
+              "packet_bits": 86,
+              "ancestor_masks": 0,
+              "direct": 40031
+            }
+          ],
+          "composite": 59051,
+          "absolute_mass_log2": 0
+        }
+      ],
+      "best": {
+        "cut": 16,
+        "total": 42491,
+        "routing": 40031,
+        "order": 2460,
+        "metadata_bit_switches_upper": 0,
+        "free_label_bits": 0,
+        "levels": [
+          {
+            "m": 16,
+            "nodes": 1,
+            "packet_bits": 86,
+            "ancestor_masks": 0,
+            "direct": 40031
+          }
+        ],
+        "composite": 59051,
+        "absolute_mass_log2": 0
+      },
+      "exact_worst_mass_log2": {
+        "old": 54.84620827189315,
+        "telescope": 40.719273489712215,
+        "hybrid": 0
+      }
+    },
+    {
+      "n": 64,
+      "W": 88,
+      "K": 23,
+      "prior_signed": 373002,
+      "prior_dyadic": 367325,
+      "prior_inverse_dyadic": 358959,
+      "prior_inverse_canonical": 363059,
+      "bitonic": 670412,
+      "pure": {
+        "mux:old": {
+          "total": 442144,
+          "routing": 430804,
+          "order": 11340,
+          "metadata_bit_switches_upper": 3840,
+          "free_label_bits": 640,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 6,
+              "gates": 70032
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 94,
+              "ancestor_masks": 1,
+              "label_bits": 5,
+              "gates": 74756
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 99,
+              "ancestor_masks": 2,
+              "label_bits": 4,
+              "gates": 78656
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "packet_bits": 103,
+              "ancestor_masks": 3,
+              "label_bits": 3,
+              "gates": 81648
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "packet_bits": 106,
+              "ancestor_masks": 4,
+              "label_bits": 2,
+              "gates": 83536
+            },
+            {
+              "m": 2,
+              "nodes": 32,
+              "packet_bits": 108,
+              "ancestor_masks": 5,
+              "direct": 42176
+            }
+          ],
+          "composite": 508512
+        },
+        "mux:generic": {
+          "total": 431904,
+          "routing": 420564,
+          "order": 11340,
+          "metadata_bit_switches_upper": 3040,
+          "free_label_bits": 480,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 5,
+              "gates": 69904
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 93,
+              "ancestor_masks": 1,
+              "label_bits": 4,
+              "gates": 73860
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 97,
+              "ancestor_masks": 2,
+              "label_bits": 3,
+              "gates": 76992
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "packet_bits": 100,
+              "ancestor_masks": 3,
+              "label_bits": 2,
+              "gates": 79216
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "packet_bits": 102,
+              "ancestor_masks": 4,
+              "label_bits": 1,
+              "gates": 80336
+            },
+            {
+              "m": 2,
+              "nodes": 32,
+              "packet_bits": 103,
+              "ancestor_masks": 5,
+              "direct": 40256
+            }
+          ],
+          "composite": 498272
+        },
+        "mux:tel": {
+          "total": 428384,
+          "routing": 417044,
+          "order": 11340,
+          "metadata_bit_switches_upper": 3040,
+          "free_label_bits": 480,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 5,
+              "gates": 68656
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 93,
+              "ancestor_masks": 1,
+              "label_bits": 4,
+              "gates": 72884
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 97,
+              "ancestor_masks": 2,
+              "label_bits": 3,
+              "gates": 76288
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "packet_bits": 100,
+              "ancestor_masks": 3,
+              "label_bits": 2,
+              "gates": 78784
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "packet_bits": 102,
+              "ancestor_masks": 4,
+              "label_bits": 1,
+              "gates": 80176
+            },
+            {
+              "m": 2,
+              "nodes": 32,
+              "packet_bits": 103,
+              "ancestor_masks": 5,
+              "direct": 40256
+            }
+          ],
+          "composite": 494752
+        },
+        "xor:old": {
+          "total": 302176,
+          "routing": 290836,
+          "order": 11340,
+          "metadata_bit_switches_upper": 3840,
+          "free_label_bits": 640,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 6,
+              "gates": 47376
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 94,
+              "ancestor_masks": 1,
+              "label_bits": 5,
+              "gates": 50564
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 99,
+              "ancestor_masks": 2,
+              "label_bits": 4,
+              "gates": 53184
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "packet_bits": 103,
+              "ancestor_masks": 3,
+              "label_bits": 3,
+              "gates": 55152
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "packet_bits": 106,
+              "ancestor_masks": 4,
+              "label_bits": 2,
+              "gates": 56272
+            },
+            {
+              "m": 2,
+              "nodes": 32,
+              "packet_bits": 108,
+              "ancestor_masks": 5,
+              "direct": 28288
+            }
+          ],
+          "composite": 368544
+        },
+        "xor:generic": {
+          "total": 295136,
+          "routing": 283796,
+          "order": 11340,
+          "metadata_bit_switches_upper": 3040,
+          "free_label_bits": 480,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 5,
+              "gates": 47248
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 93,
+              "ancestor_masks": 1,
+              "label_bits": 4,
+              "gates": 49924
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 97,
+              "ancestor_masks": 2,
+              "label_bits": 3,
+              "gates": 52032
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "packet_bits": 100,
+              "ancestor_masks": 3,
+              "label_bits": 2,
+              "gates": 53488
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "packet_bits": 102,
+              "ancestor_masks": 4,
+              "label_bits": 1,
+              "gates": 54096
+            },
+            {
+              "m": 2,
+              "nodes": 32,
+              "packet_bits": 103,
+              "ancestor_masks": 5,
+              "direct": 27008
+            }
+          ],
+          "composite": 361504
+        },
+        "xor:tel": {
+          "total": 291616,
+          "routing": 280276,
+          "order": 11340,
+          "metadata_bit_switches_upper": 3040,
+          "free_label_bits": 480,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 5,
+              "gates": 46000
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 93,
+              "ancestor_masks": 1,
+              "label_bits": 4,
+              "gates": 48948
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 97,
+              "ancestor_masks": 2,
+              "label_bits": 3,
+              "gates": 51328
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "packet_bits": 100,
+              "ancestor_masks": 3,
+              "label_bits": 2,
+              "gates": 53056
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "packet_bits": 102,
+              "ancestor_masks": 4,
+              "label_bits": 1,
+              "gates": 53936
+            },
+            {
+              "m": 2,
+              "nodes": 32,
+              "packet_bits": 103,
+              "ancestor_masks": 5,
+              "direct": 27008
+            }
+          ],
+          "composite": 357984
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 2,
+          "total": 291616,
+          "routing": 280276,
+          "order": 11340,
+          "metadata_bit_switches_upper": 3040,
+          "free_label_bits": 480,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 5,
+              "gates": 46000
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 93,
+              "ancestor_masks": 1,
+              "label_bits": 4,
+              "gates": 48948
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 97,
+              "ancestor_masks": 2,
+              "label_bits": 3,
+              "gates": 51328
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "packet_bits": 100,
+              "ancestor_masks": 3,
+              "label_bits": 2,
+              "gates": 53056
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "packet_bits": 102,
+              "ancestor_masks": 4,
+              "label_bits": 1,
+              "gates": 53936
+            },
+            {
+              "m": 2,
+              "nodes": 32,
+              "packet_bits": 103,
+              "ancestor_masks": 5,
+              "direct": 27008
+            }
+          ],
+          "composite": 357984,
+          "absolute_mass_log2": 424.03522061316795
+        },
+        {
+          "cut": 4,
+          "total": 291040,
+          "routing": 279700,
+          "order": 11340,
+          "metadata_bit_switches_upper": 3008,
+          "free_label_bits": 448,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 5,
+              "gates": 46000
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 93,
+              "ancestor_masks": 1,
+              "label_bits": 4,
+              "gates": 48948
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 97,
+              "ancestor_masks": 2,
+              "label_bits": 3,
+              "gates": 51328
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "packet_bits": 100,
+              "ancestor_masks": 3,
+              "label_bits": 2,
+              "gates": 53056
+            },
+            {
+              "m": 4,
+              "nodes": 16,
+              "packet_bits": 102,
+              "ancestor_masks": 4,
+              "direct": 80368
+            }
+          ],
+          "composite": 357408,
+          "absolute_mass_log2": 398.6758206016295
+        },
+        {
+          "cut": 8,
+          "total": 290072,
+          "routing": 278732,
+          "order": 11340,
+          "metadata_bit_switches_upper": 2816,
+          "free_label_bits": 384,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 5,
+              "gates": 46000
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 93,
+              "ancestor_masks": 1,
+              "label_bits": 4,
+              "gates": 48948
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 97,
+              "ancestor_masks": 2,
+              "label_bits": 3,
+              "gates": 51328
+            },
+            {
+              "m": 8,
+              "nodes": 8,
+              "packet_bits": 100,
+              "ancestor_masks": 3,
+              "direct": 132456
+            }
+          ],
+          "composite": 356440,
+          "absolute_mass_log2": 344.96185646030045
+        },
+        {
+          "cut": 16,
+          "total": 289052,
+          "routing": 277712,
+          "order": 11340,
+          "metadata_bit_switches_upper": 2336,
+          "free_label_bits": 288,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 5,
+              "gates": 46000
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 93,
+              "ancestor_masks": 1,
+              "label_bits": 4,
+              "gates": 48948
+            },
+            {
+              "m": 16,
+              "nodes": 4,
+              "packet_bits": 97,
+              "ancestor_masks": 2,
+              "direct": 182764
+            }
+          ],
+          "composite": 355420,
+          "absolute_mass_log2": 261.1581266543191
+        },
+        {
+          "cut": 32,
+          "total": 289688,
+          "routing": 278348,
+          "order": 11340,
+          "metadata_bit_switches_upper": 1440,
+          "free_label_bits": 160,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "label_bits": 5,
+              "gates": 46000
+            },
+            {
+              "m": 32,
+              "nodes": 2,
+              "packet_bits": 93,
+              "ancestor_masks": 1,
+              "direct": 232348
+            }
+          ],
+          "composite": 356056,
+          "absolute_mass_log2": 146.33188028936374
+        },
+        {
+          "cut": 64,
+          "total": 296691,
+          "routing": 285351,
+          "order": 11340,
+          "metadata_bit_switches_upper": 0,
+          "free_label_bits": 0,
+          "levels": [
+            {
+              "m": 64,
+              "nodes": 1,
+              "packet_bits": 88,
+              "ancestor_masks": 0,
+              "direct": 285351
+            }
+          ],
+          "composite": 363059,
+          "absolute_mass_log2": 0
+        }
+      ],
+      "best": {
+        "cut": 16,
+        "total": 289052,
+        "routing": 277712,
+        "order": 11340,
+        "metadata_bit_switches_upper": 2336,
+        "free_label_bits": 288,
+        "levels": [
+          {
+            "m": 64,
+            "nodes": 1,
+            "packet_bits": 88,
+            "ancestor_masks": 0,
+            "label_bits": 5,
+            "gates": 46000
+          },
+          {
+            "m": 32,
+            "nodes": 2,
+            "packet_bits": 93,
+            "ancestor_masks": 1,
+            "label_bits": 4,
+            "gates": 48948
+          },
+          {
+            "m": 16,
+            "nodes": 4,
+            "packet_bits": 97,
+            "ancestor_masks": 2,
+            "direct": 182764
+          }
+        ],
+        "composite": 355420,
+        "absolute_mass_log2": 261.1581266543191
+      },
+      "exact_worst_mass_log2": {
+        "old": 538.2024765085982,
+        "telescope": 424.03522061316795,
+        "hybrid": 261.1581266543191
+      }
+    },
+    {
+      "n": 256,
+      "W": 90,
+      "K": 25,
+      "prior_signed": 2134730,
+      "prior_dyadic": 2086945,
+      "prior_inverse_dyadic": 2053481,
+      "prior_inverse_canonical": 2214808,
+      "bitonic": 4527676,
+      "pure": {
+        "mux:old": {
+          "total": 2685600,
+          "routing": 2635620,
+          "order": 49980,
+          "metadata_bit_switches_upper": 38528,
+          "free_label_bits": 4480,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 8,
+              "gates": 289728
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 98,
+              "ancestor_masks": 1,
+              "label_bits": 7,
+              "gates": 314852
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 105,
+              "ancestor_masks": 2,
+              "label_bits": 6,
+              "gates": 336848
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 111,
+              "ancestor_masks": 3,
+              "label_bits": 5,
+              "gates": 355632
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 116,
+              "ancestor_masks": 4,
+              "label_bits": 4,
+              "gates": 371008
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "packet_bits": 120,
+              "ancestor_masks": 5,
+              "label_bits": 3,
+              "gates": 382528
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "packet_bits": 123,
+              "ancestor_masks": 6,
+              "label_bits": 2,
+              "gates": 389184
+            },
+            {
+              "m": 2,
+              "nodes": 128,
+              "packet_bits": 125,
+              "ancestor_masks": 7,
+              "direct": 195840
+            }
+          ],
+          "composite": 2951584
+        },
+        "mux:generic": {
+          "total": 2606752,
+          "routing": 2556772,
+          "order": 49980,
+          "metadata_bit_switches_upper": 32256,
+          "free_label_bits": 3584,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 289216
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 311268
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "label_bits": 5,
+              "gates": 330192
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 108,
+              "ancestor_masks": 3,
+              "label_bits": 4,
+              "gates": 345904
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 112,
+              "ancestor_masks": 4,
+              "label_bits": 3,
+              "gates": 358208
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "packet_bits": 115,
+              "ancestor_masks": 5,
+              "label_bits": 2,
+              "gates": 366656
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "packet_bits": 117,
+              "ancestor_masks": 6,
+              "label_bits": 1,
+              "gates": 370240
+            },
+            {
+              "m": 2,
+              "nodes": 128,
+              "packet_bits": 118,
+              "ancestor_masks": 7,
+              "direct": 185088
+            }
+          ],
+          "composite": 2872736
+        },
+        "mux:tel": {
+          "total": 2579424,
+          "routing": 2529444,
+          "order": 49980,
+          "metadata_bit_switches_upper": 32256,
+          "free_label_bits": 3584,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 282048
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 305188
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "label_bits": 5,
+              "gates": 325200
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 108,
+              "ancestor_masks": 3,
+              "label_bits": 4,
+              "gates": 342000
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 112,
+              "ancestor_masks": 4,
+              "label_bits": 3,
+              "gates": 355392
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "packet_bits": 115,
+              "ancestor_masks": 5,
+              "label_bits": 2,
+              "gates": 364928
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "packet_bits": 117,
+              "ancestor_masks": 6,
+              "label_bits": 1,
+              "gates": 369600
+            },
+            {
+              "m": 2,
+              "nodes": 128,
+              "packet_bits": 118,
+              "ancestor_masks": 7,
+              "direct": 185088
+            }
+          ],
+          "composite": 2845408
+        },
+        "xor:old": {
+          "total": 1836448,
+          "routing": 1786468,
+          "order": 49980,
+          "metadata_bit_switches_upper": 38528,
+          "free_label_bits": 4480,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 8,
+              "gates": 197056
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 98,
+              "ancestor_masks": 1,
+              "label_bits": 7,
+              "gates": 213988
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 105,
+              "ancestor_masks": 2,
+              "label_bits": 6,
+              "gates": 228816
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 111,
+              "ancestor_masks": 3,
+              "label_bits": 5,
+              "gates": 241456
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 116,
+              "ancestor_masks": 4,
+              "label_bits": 4,
+              "gates": 251712
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "packet_bits": 120,
+              "ancestor_masks": 5,
+              "label_bits": 3,
+              "gates": 259136
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "packet_bits": 123,
+              "ancestor_masks": 6,
+              "label_bits": 2,
+              "gates": 262720
+            },
+            {
+              "m": 2,
+              "nodes": 128,
+              "packet_bits": 125,
+              "ancestor_masks": 7,
+              "direct": 131584
+            }
+          ],
+          "composite": 2102432
+        },
+        "xor:generic": {
+          "total": 1782688,
+          "routing": 1732708,
+          "order": 49980,
+          "metadata_bit_switches_upper": 32256,
+          "free_label_bits": 3584,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 196544
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 211428
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "label_bits": 5,
+              "gates": 224208
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 108,
+              "ancestor_masks": 3,
+              "label_bits": 4,
+              "gates": 234800
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 112,
+              "ancestor_masks": 4,
+              "label_bits": 3,
+              "gates": 243008
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "packet_bits": 115,
+              "ancestor_masks": 5,
+              "label_bits": 2,
+              "gates": 248384
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "packet_bits": 117,
+              "ancestor_masks": 6,
+              "label_bits": 1,
+              "gates": 249920
+            },
+            {
+              "m": 2,
+              "nodes": 128,
+              "packet_bits": 118,
+              "ancestor_masks": 7,
+              "direct": 124416
+            }
+          ],
+          "composite": 2048672
+        },
+        "xor:tel": {
+          "total": 1755360,
+          "routing": 1705380,
+          "order": 49980,
+          "metadata_bit_switches_upper": 32256,
+          "free_label_bits": 3584,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 189376
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 205348
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "label_bits": 5,
+              "gates": 219216
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 108,
+              "ancestor_masks": 3,
+              "label_bits": 4,
+              "gates": 230896
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 112,
+              "ancestor_masks": 4,
+              "label_bits": 3,
+              "gates": 240192
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "packet_bits": 115,
+              "ancestor_masks": 5,
+              "label_bits": 2,
+              "gates": 246656
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "packet_bits": 117,
+              "ancestor_masks": 6,
+              "label_bits": 1,
+              "gates": 249280
+            },
+            {
+              "m": 2,
+              "nodes": 128,
+              "packet_bits": 118,
+              "ancestor_masks": 7,
+              "direct": 124416
+            }
+          ],
+          "composite": 2021344
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 2,
+          "total": 1755360,
+          "routing": 1705380,
+          "order": 49980,
+          "metadata_bit_switches_upper": 32256,
+          "free_label_bits": 3584,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 189376
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 205348
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "label_bits": 5,
+              "gates": 219216
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 108,
+              "ancestor_masks": 3,
+              "label_bits": 4,
+              "gates": 230896
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 112,
+              "ancestor_masks": 4,
+              "label_bits": 3,
+              "gates": 240192
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "packet_bits": 115,
+              "ancestor_masks": 5,
+              "label_bits": 2,
+              "gates": 246656
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "packet_bits": 117,
+              "ancestor_masks": 6,
+              "label_bits": 1,
+              "gates": 249280
+            },
+            {
+              "m": 2,
+              "nodes": 128,
+              "packet_bits": 118,
+              "ancestor_masks": 7,
+              "direct": 124416
+            }
+          ],
+          "composite": 2021344,
+          "absolute_mass_log2": 3248.3086038770602
+        },
+        {
+          "cut": 4,
+          "total": 1753056,
+          "routing": 1703076,
+          "order": 49980,
+          "metadata_bit_switches_upper": 32128,
+          "free_label_bits": 3456,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 189376
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 205348
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "label_bits": 5,
+              "gates": 219216
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 108,
+              "ancestor_masks": 3,
+              "label_bits": 4,
+              "gates": 230896
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 112,
+              "ancestor_masks": 4,
+              "label_bits": 3,
+              "gates": 240192
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "packet_bits": 115,
+              "ancestor_masks": 5,
+              "label_bits": 2,
+              "gates": 246656
+            },
+            {
+              "m": 4,
+              "nodes": 64,
+              "packet_bits": 117,
+              "ancestor_masks": 6,
+              "direct": 371392
+            }
+          ],
+          "composite": 2019040,
+          "absolute_mass_log2": 3146.8710038309064
+        },
+        {
+          "cut": 8,
+          "total": 1749184,
+          "routing": 1699204,
+          "order": 49980,
+          "metadata_bit_switches_upper": 31360,
+          "free_label_bits": 3200,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 189376
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 205348
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "label_bits": 5,
+              "gates": 219216
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 108,
+              "ancestor_masks": 3,
+              "label_bits": 4,
+              "gates": 230896
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 112,
+              "ancestor_masks": 4,
+              "label_bits": 3,
+              "gates": 240192
+            },
+            {
+              "m": 8,
+              "nodes": 32,
+              "packet_bits": 115,
+              "ancestor_masks": 5,
+              "direct": 614176
+            }
+          ],
+          "composite": 2015168,
+          "absolute_mass_log2": 2932.0151472655903
+        },
+        {
+          "cut": 16,
+          "total": 1745104,
+          "routing": 1695124,
+          "order": 49980,
+          "metadata_bit_switches_upper": 29440,
+          "free_label_bits": 2816,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 189376
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 205348
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "label_bits": 5,
+              "gates": 219216
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 108,
+              "ancestor_masks": 3,
+              "label_bits": 4,
+              "gates": 230896
+            },
+            {
+              "m": 16,
+              "nodes": 16,
+              "packet_bits": 112,
+              "ancestor_masks": 4,
+              "direct": 850288
+            }
+          ],
+          "composite": 2011088,
+          "absolute_mass_log2": 2596.800228041665
+        },
+        {
+          "cut": 32,
+          "total": 1747648,
+          "routing": 1697668,
+          "order": 49980,
+          "metadata_bit_switches_upper": 25856,
+          "free_label_bits": 2304,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 189376
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 205348
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "label_bits": 5,
+              "gates": 219216
+            },
+            {
+              "m": 32,
+              "nodes": 8,
+              "packet_bits": 108,
+              "ancestor_masks": 3,
+              "direct": 1083728
+            }
+          ],
+          "composite": 2013632,
+          "absolute_mass_log2": 2137.4952425818433
+        },
+        {
+          "cut": 64,
+          "total": 1775660,
+          "routing": 1725680,
+          "order": 49980,
+          "metadata_bit_switches_upper": 20096,
+          "free_label_bits": 1664,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 189376
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "label_bits": 6,
+              "gates": 205348
+            },
+            {
+              "m": 64,
+              "nodes": 4,
+              "packet_bits": 103,
+              "ancestor_masks": 2,
+              "direct": 1330956
+            }
+          ],
+          "composite": 2041644,
+          "absolute_mass_log2": 1552.1677214243884
+        },
+        {
+          "cut": 128,
+          "total": 1875428,
+          "routing": 1825448,
+          "order": 49980,
+          "metadata_bit_switches_upper": 11648,
+          "free_label_bits": 896,
+          "levels": [
+            {
+              "m": 256,
+              "nodes": 1,
+              "packet_bits": 90,
+              "ancestor_masks": 0,
+              "label_bits": 7,
+              "gates": 189376
+            },
+            {
+              "m": 128,
+              "nodes": 2,
+              "packet_bits": 97,
+              "ancestor_masks": 1,
+              "direct": 1636072
+            }
+          ],
+          "composite": 2141412,
+          "absolute_mass_log2": 839.8345651405928
+        }
+      ],
+      "best": {
+        "cut": 16,
+        "total": 1745104,
+        "routing": 1695124,
+        "order": 49980,
+        "metadata_bit_switches_upper": 29440,
+        "free_label_bits": 2816,
+        "levels": [
+          {
+            "m": 256,
+            "nodes": 1,
+            "packet_bits": 90,
+            "ancestor_masks": 0,
+            "label_bits": 7,
+            "gates": 189376
+          },
+          {
+            "m": 128,
+            "nodes": 2,
+            "packet_bits": 97,
+            "ancestor_masks": 1,
+            "label_bits": 6,
+            "gates": 205348
+          },
+          {
+            "m": 64,
+            "nodes": 4,
+            "packet_bits": 103,
+            "ancestor_masks": 2,
+            "label_bits": 5,
+            "gates": 219216
+          },
+          {
+            "m": 32,
+            "nodes": 8,
+            "packet_bits": 108,
+            "ancestor_masks": 3,
+            "label_bits": 4,
+            "gates": 230896
+          },
+          {
+            "m": 16,
+            "nodes": 16,
+            "packet_bits": 112,
+            "ancestor_masks": 4,
+            "direct": 850288
+          }
+        ],
+        "composite": 2011088,
+        "absolute_mass_log2": 2596.800228041665
+      },
+      "exact_worst_mass_log2": {
+        "old": 3953.1319554107235,
+        "telescope": 3248.3086038770602,
+        "hybrid": 2596.800228041665
+      }
+    },
+    {
+      "n": 1024,
+      "W": 92,
+      "K": 27,
+      "prior_signed": 11758650,
+      "prior_dyadic": 11429797,
+      "prior_inverse_dyadic": 11295941,
+      "prior_inverse_canonical": 12980124,
+      "bitonic": 27922220,
+      "pure": {
+        "mux:old": {
+          "total": 15333392,
+          "routing": 15116516,
+          "order": 216876,
+          "metadata_bit_switches_upper": 310272,
+          "free_label_bits": 27648,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 10,
+              "gates": 1197312
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 102,
+              "ancestor_masks": 1,
+              "label_bits": 9,
+              "gates": 1322468
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 111,
+              "ancestor_masks": 2,
+              "label_bits": 8,
+              "gates": 1435280
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 119,
+              "ancestor_masks": 3,
+              "label_bits": 7,
+              "gates": 1535664
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 126,
+              "ancestor_masks": 4,
+              "label_bits": 6,
+              "gates": 1623424
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 132,
+              "ancestor_masks": 5,
+              "label_bits": 5,
+              "gates": 1698112
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 137,
+              "ancestor_masks": 6,
+              "label_bits": 4,
+              "gates": 1758720
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "packet_bits": 141,
+              "ancestor_masks": 7,
+              "label_bits": 3,
+              "gates": 1803008
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "packet_bits": 144,
+              "ancestor_masks": 8,
+              "label_bits": 2,
+              "gates": 1826048
+            },
+            {
+              "m": 2,
+              "nodes": 512,
+              "packet_bits": 146,
+              "ancestor_masks": 9,
+              "direct": 916480
+            }
+          ],
+          "composite": 16399376
+        },
+        "mux:generic": {
+          "total": 14817296,
+          "routing": 14600420,
+          "order": 216876,
+          "metadata_bit_switches_upper": 268800,
+          "free_label_bits": 23040,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 1195264
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 1308132
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 1408656
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 1496752
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "label_bits": 5,
+              "gates": 1572224
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 127,
+              "ancestor_masks": 5,
+              "label_bits": 4,
+              "gates": 1634624
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 131,
+              "ancestor_masks": 6,
+              "label_bits": 3,
+              "gates": 1682944
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "packet_bits": 134,
+              "ancestor_masks": 7,
+              "label_bits": 2,
+              "gates": 1714944
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "packet_bits": 136,
+              "ancestor_masks": 8,
+              "label_bits": 1,
+              "gates": 1725696
+            },
+            {
+              "m": 2,
+              "nodes": 512,
+              "packet_bits": 137,
+              "ancestor_masks": 9,
+              "direct": 861184
+            }
+          ],
+          "composite": 15883280
+        },
+        "mux:tel": {
+          "total": 14637584,
+          "routing": 14420708,
+          "order": 216876,
+          "metadata_bit_switches_upper": 268800,
+          "free_label_bits": 23040,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 1157888
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 1275108
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 1379984
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 1472432
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "label_bits": 5,
+              "gates": 1552256
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 127,
+              "ancestor_masks": 5,
+              "label_bits": 4,
+              "gates": 1619008
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 131,
+              "ancestor_masks": 6,
+              "label_bits": 3,
+              "gates": 1671680
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "packet_bits": 134,
+              "ancestor_masks": 7,
+              "label_bits": 2,
+              "gates": 1708032
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "packet_bits": 136,
+              "ancestor_masks": 8,
+              "label_bits": 1,
+              "gates": 1723136
+            },
+            {
+              "m": 2,
+              "nodes": 512,
+              "packet_bits": 137,
+              "ancestor_masks": 9,
+              "direct": 861184
+            }
+          ],
+          "composite": 15703568
+        },
+        "xor:old": {
+          "total": 10492944,
+          "routing": 10276068,
+          "order": 216876,
+          "metadata_bit_switches_upper": 310272,
+          "free_label_bits": 27648,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 10,
+              "gates": 818432
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 102,
+              "ancestor_masks": 1,
+              "label_bits": 9,
+              "gates": 902628
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 111,
+              "ancestor_masks": 2,
+              "label_bits": 8,
+              "gates": 978576
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 119,
+              "ancestor_masks": 3,
+              "label_bits": 7,
+              "gates": 1046192
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 126,
+              "ancestor_masks": 4,
+              "label_bits": 6,
+              "gates": 1105280
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 132,
+              "ancestor_masks": 5,
+              "label_bits": 5,
+              "gates": 1155392
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 137,
+              "ancestor_masks": 6,
+              "label_bits": 4,
+              "gates": 1195520
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "packet_bits": 141,
+              "ancestor_masks": 7,
+              "label_bits": 3,
+              "gates": 1223424
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "packet_bits": 144,
+              "ancestor_masks": 8,
+              "label_bits": 2,
+              "gates": 1234176
+            },
+            {
+              "m": 2,
+              "nodes": 512,
+              "packet_bits": 146,
+              "ancestor_masks": 9,
+              "direct": 616448
+            }
+          ],
+          "composite": 11558928
+        },
+        "xor:generic": {
+          "total": 10142736,
+          "routing": 9925860,
+          "order": 216876,
+          "metadata_bit_switches_upper": 268800,
+          "free_label_bits": 23040,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 816384
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 892388
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 960144
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 1019568
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "label_bits": 5,
+              "gates": 1070464
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 127,
+              "ancestor_masks": 5,
+              "label_bits": 4,
+              "gates": 1112384
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 131,
+              "ancestor_masks": 6,
+              "label_bits": 3,
+              "gates": 1144320
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "packet_bits": 134,
+              "ancestor_masks": 7,
+              "label_bits": 2,
+              "gates": 1164032
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "packet_bits": 136,
+              "ancestor_masks": 8,
+              "label_bits": 1,
+              "gates": 1166592
+            },
+            {
+              "m": 2,
+              "nodes": 512,
+              "packet_bits": 137,
+              "ancestor_masks": 9,
+              "direct": 579584
+            }
+          ],
+          "composite": 11208720
+        },
+        "xor:tel": {
+          "total": 9963024,
+          "routing": 9746148,
+          "order": 216876,
+          "metadata_bit_switches_upper": 268800,
+          "free_label_bits": 23040,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 779008
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 859364
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 931472
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 995248
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "label_bits": 5,
+              "gates": 1050496
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 127,
+              "ancestor_masks": 5,
+              "label_bits": 4,
+              "gates": 1096768
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 131,
+              "ancestor_masks": 6,
+              "label_bits": 3,
+              "gates": 1133056
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "packet_bits": 134,
+              "ancestor_masks": 7,
+              "label_bits": 2,
+              "gates": 1157120
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "packet_bits": 136,
+              "ancestor_masks": 8,
+              "label_bits": 1,
+              "gates": 1164032
+            },
+            {
+              "m": 2,
+              "nodes": 512,
+              "packet_bits": 137,
+              "ancestor_masks": 9,
+              "direct": 579584
+            }
+          ],
+          "composite": 11029008
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 2,
+          "total": 9963024,
+          "routing": 9746148,
+          "order": 216876,
+          "metadata_bit_switches_upper": 268800,
+          "free_label_bits": 23040,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 779008
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 859364
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 931472
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 995248
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "label_bits": 5,
+              "gates": 1050496
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 127,
+              "ancestor_masks": 5,
+              "label_bits": 4,
+              "gates": 1096768
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 131,
+              "ancestor_masks": 6,
+              "label_bits": 3,
+              "gates": 1133056
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "packet_bits": 134,
+              "ancestor_masks": 7,
+              "label_bits": 2,
+              "gates": 1157120
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "packet_bits": 136,
+              "ancestor_masks": 8,
+              "label_bits": 1,
+              "gates": 1164032
+            },
+            {
+              "m": 2,
+              "nodes": 512,
+              "packet_bits": 137,
+              "ancestor_masks": 9,
+              "direct": 579584
+            }
+          ],
+          "composite": 11029008,
+          "absolute_mass_log2": 21245.414106604272
+        },
+        {
+          "cut": 4,
+          "total": 9953808,
+          "routing": 9736932,
+          "order": 216876,
+          "metadata_bit_switches_upper": 268288,
+          "free_label_bits": 22528,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 779008
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 859364
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 931472
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 995248
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "label_bits": 5,
+              "gates": 1050496
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 127,
+              "ancestor_masks": 5,
+              "label_bits": 4,
+              "gates": 1096768
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 131,
+              "ancestor_masks": 6,
+              "label_bits": 3,
+              "gates": 1133056
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "packet_bits": 134,
+              "ancestor_masks": 7,
+              "label_bits": 2,
+              "gates": 1157120
+            },
+            {
+              "m": 4,
+              "nodes": 256,
+              "packet_bits": 136,
+              "ancestor_masks": 8,
+              "direct": 1734400
+            }
+          ],
+          "composite": 11019792,
+          "absolute_mass_log2": 20839.663706419655
+        },
+        {
+          "cut": 8,
+          "total": 9938320,
+          "routing": 9721444,
+          "order": 216876,
+          "metadata_bit_switches_upper": 265216,
+          "free_label_bits": 21504,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 779008
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 859364
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 931472
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 995248
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "label_bits": 5,
+              "gates": 1050496
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 127,
+              "ancestor_masks": 5,
+              "label_bits": 4,
+              "gates": 1096768
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 131,
+              "ancestor_masks": 6,
+              "label_bits": 3,
+              "gates": 1133056
+            },
+            {
+              "m": 8,
+              "nodes": 128,
+              "packet_bits": 134,
+              "ancestor_masks": 7,
+              "direct": 2876032
+            }
+          ],
+          "composite": 11004304,
+          "absolute_mass_log2": 19980.240280158392
+        },
+        {
+          "cut": 16,
+          "total": 9922000,
+          "routing": 9705124,
+          "order": 216876,
+          "metadata_bit_switches_upper": 257536,
+          "free_label_bits": 19968,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 779008
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 859364
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 931472
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 995248
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "label_bits": 5,
+              "gates": 1050496
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 127,
+              "ancestor_masks": 5,
+              "label_bits": 4,
+              "gates": 1096768
+            },
+            {
+              "m": 16,
+              "nodes": 64,
+              "packet_bits": 131,
+              "ancestor_masks": 6,
+              "direct": 3992768
+            }
+          ],
+          "composite": 10987984,
+          "absolute_mass_log2": 18639.38060326269
+        },
+        {
+          "cut": 32,
+          "total": 9932176,
+          "routing": 9715300,
+          "order": 216876,
+          "metadata_bit_switches_upper": 243200,
+          "free_label_bits": 17920,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 779008
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 859364
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 931472
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 995248
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "label_bits": 5,
+              "gates": 1050496
+            },
+            {
+              "m": 32,
+              "nodes": 32,
+              "packet_bits": 127,
+              "ancestor_masks": 5,
+              "direct": 5099712
+            }
+          ],
+          "composite": 10998160,
+          "absolute_mass_log2": 16802.160661423404
+        },
+        {
+          "cut": 64,
+          "total": 10044224,
+          "routing": 9827348,
+          "order": 216876,
+          "metadata_bit_switches_upper": 220160,
+          "free_label_bits": 15360,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 779008
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 859364
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 931472
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "label_bits": 6,
+              "gates": 995248
+            },
+            {
+              "m": 64,
+              "nodes": 16,
+              "packet_bits": 122,
+              "ancestor_masks": 4,
+              "direct": 6262256
+            }
+          ],
+          "composite": 11110208,
+          "absolute_mass_log2": 14460.850576793584
+        },
+        {
+          "cut": 128,
+          "total": 10443296,
+          "routing": 10226420,
+          "order": 216876,
+          "metadata_bit_switches_upper": 186368,
+          "free_label_bits": 12288,
+          "levels": [
+            {
+              "m": 1024,
+              "nodes": 1,
+              "packet_bits": 92,
+              "ancestor_masks": 0,
+              "label_bits": 9,
+              "gates": 779008
+            },
+            {
+              "m": 512,
+              "nodes": 2,
+              "packet_bits": 101,
+              "ancestor_masks": 1,
+              "label_bits": 8,
+              "gates": 859364
+            },
+            {
+              "m": 256,
+              "nodes": 4,
+              "packet_bits": 109,
+              "ancestor_masks": 2,
+              "label_bits": 7,
+              "gates": 931472
+            },
+            {
+              "m": 128,
+              "nodes": 8,
+              "packet_bits": 116,
+              "ancestor_masks": 3,
+              "direct": 7656576
+            }
+          ],
+          "composite": 11509280,
+          "absolute_mass_log2": 11611.517951658401
+        }
+      ],
+      "best": {
+        "cut": 16,
+        "total": 9922000,
+        "routing": 9705124,
+        "order": 216876,
+        "metadata_bit_switches_upper": 257536,
+        "free_label_bits": 19968,
+        "levels": [
+          {
+            "m": 1024,
+            "nodes": 1,
+            "packet_bits": 92,
+            "ancestor_masks": 0,
+            "label_bits": 9,
+            "gates": 779008
+          },
+          {
+            "m": 512,
+            "nodes": 2,
+            "packet_bits": 101,
+            "ancestor_masks": 1,
+            "label_bits": 8,
+            "gates": 859364
+          },
+          {
+            "m": 256,
+            "nodes": 4,
+            "packet_bits": 109,
+            "ancestor_masks": 2,
+            "label_bits": 7,
+            "gates": 931472
+          },
+          {
+            "m": 128,
+            "nodes": 8,
+            "packet_bits": 116,
+            "ancestor_masks": 3,
+            "label_bits": 6,
+            "gates": 995248
+          },
+          {
+            "m": 64,
+            "nodes": 16,
+            "packet_bits": 122,
+            "ancestor_masks": 4,
+            "label_bits": 5,
+            "gates": 1050496
+          },
+          {
+            "m": 32,
+            "nodes": 32,
+            "packet_bits": 127,
+            "ancestor_masks": 5,
+            "label_bits": 4,
+            "gates": 1096768
+          },
+          {
+            "m": 16,
+            "nodes": 64,
+            "packet_bits": 131,
+            "ancestor_masks": 6,
+            "direct": 3992768
+          }
+        ],
+        "composite": 10987984,
+        "absolute_mass_log2": 18639.38060326269
+      },
+      "exact_worst_mass_log2": {
+        "old": 25079.360525694538,
+        "telescope": 21245.414106604272,
+        "hybrid": 18639.38060326269
+      }
+    },
+    {
+      "n": 4096,
+      "W": 94,
+      "K": 29,
+      "prior_signed": 63037226,
+      "prior_dyadic": 61015574,
+      "prior_inverse_dyadic": 60480150,
+      "prior_inverse_canonical": 73739484,
+      "bitonic": 161435420,
+      "pure": {
+        "mux:old": {
+          "total": 84180736,
+          "routing": 83247076,
+          "order": 933660,
+          "metadata_bit_switches_upper": 2185216,
+          "free_label_bits": 157696,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 12,
+              "gates": 4942848
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 106,
+              "ancestor_masks": 1,
+              "label_bits": 11,
+              "gates": 5541860
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 117,
+              "ancestor_masks": 2,
+              "label_bits": 10,
+              "gates": 6091664
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 127,
+              "ancestor_masks": 3,
+              "label_bits": 9,
+              "gates": 6592176
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 136,
+              "ancestor_masks": 4,
+              "label_bits": 8,
+              "gates": 7043200
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 144,
+              "ancestor_masks": 5,
+              "label_bits": 7,
+              "gates": 7444288
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 151,
+              "ancestor_masks": 6,
+              "label_bits": 6,
+              "gates": 7794432
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 157,
+              "ancestor_masks": 7,
+              "label_bits": 5,
+              "gates": 8091392
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 162,
+              "ancestor_masks": 8,
+              "label_bits": 4,
+              "gates": 8330240
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "packet_bits": 166,
+              "ancestor_masks": 9,
+              "label_bits": 3,
+              "gates": 8500224
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "packet_bits": 169,
+              "ancestor_masks": 10,
+              "label_bits": 2,
+              "gates": 8578048
+            },
+            {
+              "m": 2,
+              "nodes": 2048,
+              "packet_bits": 171,
+              "ancestor_masks": 11,
+              "direct": 4296704
+            }
+          ],
+          "composite": 88452864
+        },
+        "mux:generic": {
+          "total": 81116928,
+          "routing": 80183268,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1937408,
+          "free_label_bits": 135168,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 4934656
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 5484516
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 5985168
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 6436528
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 6838400
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 7190336
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "label_bits": 5,
+              "gates": 7491328
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 150,
+              "ancestor_masks": 7,
+              "label_bits": 4,
+              "gates": 7739136
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 154,
+              "ancestor_masks": 8,
+              "label_bits": 3,
+              "gates": 7928832
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "packet_bits": 157,
+              "ancestor_masks": 9,
+              "label_bits": 2,
+              "gates": 8049664
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "packet_bits": 159,
+              "ancestor_masks": 10,
+              "label_bits": 1,
+              "gates": 8078336
+            },
+            {
+              "m": 2,
+              "nodes": 2048,
+              "packet_bits": 160,
+              "ancestor_masks": 11,
+              "direct": 4026368
+            }
+          ],
+          "composite": 85389056
+        },
+        "mux:tel": {
+          "total": 80046848,
+          "routing": 79113188,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1937408,
+          "free_label_bits": 135168,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 4750336
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 5317604
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 5835664
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 6304432
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 6723712
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 7093056
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "label_bits": 5,
+              "gates": 7411456
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 150,
+              "ancestor_masks": 7,
+              "label_bits": 4,
+              "gates": 7676672
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 154,
+              "ancestor_masks": 8,
+              "label_bits": 3,
+              "gates": 7883776
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "packet_bits": 157,
+              "ancestor_masks": 9,
+              "label_bits": 2,
+              "gates": 8022016
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "packet_bits": 159,
+              "ancestor_masks": 10,
+              "label_bits": 1,
+              "gates": 8068096
+            },
+            {
+              "m": 2,
+              "nodes": 2048,
+              "packet_bits": 160,
+              "ancestor_masks": 11,
+              "direct": 4026368
+            }
+          ],
+          "composite": 84318976
+        },
+        "xor:old": {
+          "total": 57634560,
+          "routing": 56700900,
+          "order": 933660,
+          "metadata_bit_switches_upper": 2185216,
+          "free_label_bits": 157696,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 12,
+              "gates": 3394560
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 106,
+              "ancestor_masks": 1,
+              "label_bits": 11,
+              "gates": 3796964
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 117,
+              "ancestor_masks": 2,
+              "label_bits": 10,
+              "gates": 4166544
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 127,
+              "ancestor_masks": 3,
+              "label_bits": 9,
+              "gates": 4503216
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 136,
+              "ancestor_masks": 4,
+              "label_bits": 8,
+              "gates": 4806784
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 144,
+              "ancestor_masks": 5,
+              "label_bits": 7,
+              "gates": 5076800
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 151,
+              "ancestor_masks": 6,
+              "label_bits": 6,
+              "gates": 5312256
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 157,
+              "ancestor_masks": 7,
+              "label_bits": 5,
+              "gates": 5510912
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 162,
+              "ancestor_masks": 8,
+              "label_bits": 4,
+              "gates": 5667840
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "packet_bits": 166,
+              "ancestor_masks": 9,
+              "label_bits": 3,
+              "gates": 5772288
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "packet_bits": 169,
+              "ancestor_masks": 10,
+              "label_bits": 2,
+              "gates": 5800960
+            },
+            {
+              "m": 2,
+              "nodes": 2048,
+              "packet_bits": 171,
+              "ancestor_masks": 11,
+              "direct": 2891776
+            }
+          ],
+          "composite": 61906688
+        },
+        "xor:generic": {
+          "total": 55561984,
+          "routing": 54628324,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1937408,
+          "free_label_bits": 135168,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 3386368
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 3756004
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 4092816
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 4396720
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 4667520
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 4904768
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "label_bits": 5,
+              "gates": 5107456
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 150,
+              "ancestor_masks": 7,
+              "label_bits": 4,
+              "gates": 5273344
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 154,
+              "ancestor_masks": 8,
+              "label_bits": 3,
+              "gates": 5397504
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "packet_bits": 157,
+              "ancestor_masks": 9,
+              "label_bits": 2,
+              "gates": 5469184
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "packet_bits": 159,
+              "ancestor_masks": 10,
+              "label_bits": 1,
+              "gates": 5465088
+            },
+            {
+              "m": 2,
+              "nodes": 2048,
+              "packet_bits": 160,
+              "ancestor_masks": 11,
+              "direct": 2711552
+            }
+          ],
+          "composite": 59834112
+        },
+        "xor:tel": {
+          "total": 54491904,
+          "routing": 53558244,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1937408,
+          "free_label_bits": 135168,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 3202048
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 3589092
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 3943312
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 4264624
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 4552832
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 4807488
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "label_bits": 5,
+              "gates": 5027584
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 150,
+              "ancestor_masks": 7,
+              "label_bits": 4,
+              "gates": 5210880
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 154,
+              "ancestor_masks": 8,
+              "label_bits": 3,
+              "gates": 5352448
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "packet_bits": 157,
+              "ancestor_masks": 9,
+              "label_bits": 2,
+              "gates": 5441536
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "packet_bits": 159,
+              "ancestor_masks": 10,
+              "label_bits": 1,
+              "gates": 5454848
+            },
+            {
+              "m": 2,
+              "nodes": 2048,
+              "packet_bits": 160,
+              "ancestor_masks": 11,
+              "direct": 2711552
+            }
+          ],
+          "composite": 58764032
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 2,
+          "total": 54491904,
+          "routing": 53558244,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1937408,
+          "free_label_bits": 135168,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 3202048
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 3589092
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 3943312
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 4264624
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 4552832
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 4807488
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "label_bits": 5,
+              "gates": 5027584
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 150,
+              "ancestor_masks": 7,
+              "label_bits": 4,
+              "gates": 5210880
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 154,
+              "ancestor_masks": 8,
+              "label_bits": 3,
+              "gates": 5352448
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "packet_bits": 157,
+              "ancestor_masks": 9,
+              "label_bits": 2,
+              "gates": 5441536
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "packet_bits": 159,
+              "ancestor_masks": 10,
+              "label_bits": 1,
+              "gates": 5454848
+            },
+            {
+              "m": 2,
+              "nodes": 2048,
+              "packet_bits": 160,
+              "ancestor_masks": 11,
+              "direct": 2711552
+            }
+          ],
+          "composite": 58764032,
+          "absolute_mass_log2": 126177.87739217737
+        },
+        {
+          "cut": 4,
+          "total": 54455040,
+          "routing": 53521380,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1935360,
+          "free_label_bits": 133120,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 3202048
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 3589092
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 3943312
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 4264624
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 4552832
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 4807488
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "label_bits": 5,
+              "gates": 5027584
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 150,
+              "ancestor_masks": 7,
+              "label_bits": 4,
+              "gates": 5210880
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 154,
+              "ancestor_masks": 8,
+              "label_bits": 3,
+              "gates": 5352448
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "packet_bits": 157,
+              "ancestor_masks": 9,
+              "label_bits": 2,
+              "gates": 5441536
+            },
+            {
+              "m": 4,
+              "nodes": 1024,
+              "packet_bits": 159,
+              "ancestor_masks": 10,
+              "direct": 8129536
+            }
+          ],
+          "composite": 58727168,
+          "absolute_mass_log2": 124554.87579143891
+        },
+        {
+          "cut": 8,
+          "total": 54393088,
+          "routing": 53459428,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1923072,
+          "free_label_bits": 129024,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 3202048
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 3589092
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 3943312
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 4264624
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 4552832
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 4807488
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "label_bits": 5,
+              "gates": 5027584
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 150,
+              "ancestor_masks": 7,
+              "label_bits": 4,
+              "gates": 5210880
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 154,
+              "ancestor_masks": 8,
+              "label_bits": 3,
+              "gates": 5352448
+            },
+            {
+              "m": 8,
+              "nodes": 512,
+              "packet_bits": 157,
+              "ancestor_masks": 9,
+              "direct": 13509120
+            }
+          ],
+          "composite": 58665216,
+          "absolute_mass_log2": 121117.18208639385
+        },
+        {
+          "cut": 16,
+          "total": 54327808,
+          "routing": 53394148,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1892352,
+          "free_label_bits": 122880,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 3202048
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 3589092
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 3943312
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 4264624
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 4552832
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 4807488
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "label_bits": 5,
+              "gates": 5027584
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 150,
+              "ancestor_masks": 7,
+              "label_bits": 4,
+              "gates": 5210880
+            },
+            {
+              "m": 16,
+              "nodes": 256,
+              "packet_bits": 154,
+              "ancestor_masks": 8,
+              "direct": 18796288
+            }
+          ],
+          "composite": 58599936,
+          "absolute_mass_log2": 115753.74337881105
+        },
+        {
+          "cut": 32,
+          "total": 54368512,
+          "routing": 53434852,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1835008,
+          "free_label_bits": 114688,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 3202048
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 3589092
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 3943312
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 4264624
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 4552832
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 4807488
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "label_bits": 5,
+              "gates": 5027584
+            },
+            {
+              "m": 32,
+              "nodes": 128,
+              "packet_bits": 150,
+              "ancestor_masks": 7,
+              "direct": 24047872
+            }
+          ],
+          "composite": 58640640,
+          "absolute_mass_log2": 108404.8636114539
+        },
+        {
+          "cut": 64,
+          "total": 54816704,
+          "routing": 53883044,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1742848,
+          "free_label_bits": 104448,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 3202048
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 3589092
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 3943312
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 4264624
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 4552832
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "label_bits": 6,
+              "gates": 4807488
+            },
+            {
+              "m": 64,
+              "nodes": 64,
+              "packet_bits": 145,
+              "ancestor_masks": 6,
+              "direct": 29523648
+            }
+          ],
+          "composite": 59088832,
+          "absolute_mass_log2": 99039.62327293462
+        },
+        {
+          "cut": 128,
+          "total": 56412992,
+          "routing": 55479332,
+          "order": 933660,
+          "metadata_bit_switches_upper": 1607680,
+          "free_label_bits": 92160,
+          "levels": [
+            {
+              "m": 4096,
+              "nodes": 1,
+              "packet_bits": 94,
+              "ancestor_masks": 0,
+              "label_bits": 11,
+              "gates": 3202048
+            },
+            {
+              "m": 2048,
+              "nodes": 2,
+              "packet_bits": 105,
+              "ancestor_masks": 1,
+              "label_bits": 10,
+              "gates": 3589092
+            },
+            {
+              "m": 1024,
+              "nodes": 4,
+              "packet_bits": 115,
+              "ancestor_masks": 2,
+              "label_bits": 9,
+              "gates": 3943312
+            },
+            {
+              "m": 512,
+              "nodes": 8,
+              "packet_bits": 124,
+              "ancestor_masks": 3,
+              "label_bits": 8,
+              "gates": 4264624
+            },
+            {
+              "m": 256,
+              "nodes": 16,
+              "packet_bits": 132,
+              "ancestor_masks": 4,
+              "label_bits": 7,
+              "gates": 4552832
+            },
+            {
+              "m": 128,
+              "nodes": 32,
+              "packet_bits": 139,
+              "ancestor_masks": 5,
+              "direct": 35927424
+            }
+          ],
+          "composite": 60685120,
+          "absolute_mass_log2": 87642.29277239389
+        }
+      ],
+      "best": {
+        "cut": 16,
+        "total": 54327808,
+        "routing": 53394148,
+        "order": 933660,
+        "metadata_bit_switches_upper": 1892352,
+        "free_label_bits": 122880,
+        "levels": [
+          {
+            "m": 4096,
+            "nodes": 1,
+            "packet_bits": 94,
+            "ancestor_masks": 0,
+            "label_bits": 11,
+            "gates": 3202048
+          },
+          {
+            "m": 2048,
+            "nodes": 2,
+            "packet_bits": 105,
+            "ancestor_masks": 1,
+            "label_bits": 10,
+            "gates": 3589092
+          },
+          {
+            "m": 1024,
+            "nodes": 4,
+            "packet_bits": 115,
+            "ancestor_masks": 2,
+            "label_bits": 9,
+            "gates": 3943312
+          },
+          {
+            "m": 512,
+            "nodes": 8,
+            "packet_bits": 124,
+            "ancestor_masks": 3,
+            "label_bits": 8,
+            "gates": 4264624
+          },
+          {
+            "m": 256,
+            "nodes": 16,
+            "packet_bits": 132,
+            "ancestor_masks": 4,
+            "label_bits": 7,
+            "gates": 4552832
+          },
+          {
+            "m": 128,
+            "nodes": 32,
+            "packet_bits": 139,
+            "ancestor_masks": 5,
+            "label_bits": 6,
+            "gates": 4807488
+          },
+          {
+            "m": 64,
+            "nodes": 64,
+            "packet_bits": 145,
+            "ancestor_masks": 6,
+            "label_bits": 5,
+            "gates": 5027584
+          },
+          {
+            "m": 32,
+            "nodes": 128,
+            "packet_bits": 150,
+            "ancestor_masks": 7,
+            "label_bits": 4,
+            "gates": 5210880
+          },
+          {
+            "m": 16,
+            "nodes": 256,
+            "packet_bits": 154,
+            "ancestor_masks": 8,
+            "direct": 18796288
+          }
+        ],
+        "composite": 58599936,
+        "absolute_mass_log2": 115753.74337881105
+      },
+      "exact_worst_mass_log2": {
+        "old": 145598.81575165055,
+        "telescope": 126177.87739217737,
+        "hybrid": 115753.74337881105
+      }
+    },
+    {
+      "n": 16384,
+      "W": 96,
+      "K": 31,
+      "prior_signed": 330755866,
+      "prior_dyadic": 318633040,
+      "prior_inverse_dyadic": 316491344,
+      "prior_inverse_canonical": 407774732,
+      "bitonic": 889880332,
+      "pure": {
+        "mux:old": {
+          "total": 449195760,
+          "routing": 445198308,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 14057472,
+          "free_label_bits": 851968,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 14,
+              "gates": 20385792
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 110,
+              "ancestor_masks": 1,
+              "label_bits": 13,
+              "gates": 23175140
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 123,
+              "ancestor_masks": 2,
+              "label_bits": 12,
+              "gates": 25767824
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 135,
+              "ancestor_masks": 3,
+              "label_bits": 11,
+              "gates": 28163760
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 146,
+              "ancestor_masks": 4,
+              "label_bits": 10,
+              "gates": 30362752
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 156,
+              "ancestor_masks": 5,
+              "label_bits": 9,
+              "gates": 32364352
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 165,
+              "ancestor_masks": 6,
+              "label_bits": 8,
+              "gates": 34167552
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 173,
+              "ancestor_masks": 7,
+              "label_bits": 7,
+              "gates": 35770112
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 180,
+              "ancestor_masks": 8,
+              "label_bits": 6,
+              "gates": 37167104
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 186,
+              "ancestor_masks": 9,
+              "label_bits": 5,
+              "gates": 38347776
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 191,
+              "ancestor_masks": 10,
+              "label_bits": 4,
+              "gates": 39288832
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "packet_bits": 195,
+              "ancestor_masks": 11,
+              "label_bits": 3,
+              "gates": 39940096
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "packet_bits": 198,
+              "ancestor_masks": 12,
+              "label_bits": 2,
+              "gates": 40194048
+            },
+            {
+              "m": 2,
+              "nodes": 8192,
+              "packet_bits": 200,
+              "ancestor_masks": 13,
+              "direct": 20103168
+            }
+          ],
+          "composite": 466317040
+        },
+        "mux:generic": {
+          "total": 432156400,
+          "routing": 428158948,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 12673024,
+          "free_label_bits": 745472,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 20353024
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 22945764
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 25341840
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 27541168
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 29543552
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 31348544
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 32955136
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 34361088
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "label_bits": 5,
+              "gates": 35561472
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 177,
+              "ancestor_masks": 9,
+              "label_bits": 4,
+              "gates": 36545536
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 181,
+              "ancestor_masks": 10,
+              "label_bits": 3,
+              "gates": 37289984
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "packet_bits": 184,
+              "ancestor_masks": 11,
+              "label_bits": 2,
+              "gates": 37744640
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "packet_bits": 186,
+              "ancestor_masks": 12,
+              "label_bits": 1,
+              "gates": 37801984
+            },
+            {
+              "m": 2,
+              "nodes": 8192,
+              "packet_bits": 187,
+              "ancestor_masks": 13,
+              "direct": 18825216
+            }
+          ],
+          "composite": 449277680
+        },
+        "mux:tel": {
+          "total": 426192624,
+          "routing": 422195172,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 12673024,
+          "free_label_bits": 745472,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 19476480
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 22138852
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 24604560
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 26873520
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 28945536
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 30820160
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 32496384
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 33971968
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "label_bits": 5,
+              "gates": 35241984
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 177,
+              "ancestor_masks": 9,
+              "label_bits": 4,
+              "gates": 36295680
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 181,
+              "ancestor_masks": 10,
+              "label_bits": 3,
+              "gates": 37109760
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "packet_bits": 184,
+              "ancestor_masks": 11,
+              "label_bits": 2,
+              "gates": 37634048
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "packet_bits": 186,
+              "ancestor_masks": 12,
+              "label_bits": 1,
+              "gates": 37761024
+            },
+            {
+              "m": 2,
+              "nodes": 8192,
+              "packet_bits": 187,
+              "ancestor_masks": 13,
+              "direct": 18825216
+            }
+          ],
+          "composite": 443313904
+        },
+        "xor:old": {
+          "total": 307588848,
+          "routing": 303591396,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 14057472,
+          "free_label_bits": 851968,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 14,
+              "gates": 14061568
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 110,
+              "ancestor_masks": 1,
+              "label_bits": 13,
+              "gates": 15933412
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 123,
+              "ancestor_masks": 2,
+              "label_bits": 12,
+              "gates": 17674128
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 135,
+              "ancestor_masks": 3,
+              "label_bits": 11,
+              "gates": 19283632
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 146,
+              "ancestor_masks": 4,
+              "label_bits": 10,
+              "gates": 20761728
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 156,
+              "ancestor_masks": 5,
+              "label_bits": 9,
+              "gates": 22107968
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 165,
+              "ancestor_masks": 6,
+              "label_bits": 8,
+              "gates": 23321344
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 173,
+              "ancestor_masks": 7,
+              "label_bits": 7,
+              "gates": 24399616
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 180,
+              "ancestor_masks": 8,
+              "label_bits": 6,
+              "gates": 25337856
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 186,
+              "ancestor_masks": 9,
+              "label_bits": 5,
+              "gates": 26125312
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 191,
+              "ancestor_masks": 10,
+              "label_bits": 4,
+              "gates": 26738688
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "packet_bits": 195,
+              "ancestor_masks": 11,
+              "label_bits": 3,
+              "gates": 27127808
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "packet_bits": 198,
+              "ancestor_masks": 12,
+              "label_bits": 2,
+              "gates": 27185152
+            },
+            {
+              "m": 2,
+              "nodes": 8192,
+              "packet_bits": 200,
+              "ancestor_masks": 13,
+              "direct": 13533184
+            }
+          ],
+          "composite": 324710128
+        },
+        "xor:generic": {
+          "total": 296087280,
+          "routing": 292089828,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 12673024,
+          "free_label_bits": 745472,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 14028800
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 15769572
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 17379216
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 18857648
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 20204672
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 21419840
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 22502144
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 23449344
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "label_bits": 5,
+              "gates": 24256512
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 177,
+              "ancestor_masks": 9,
+              "label_bits": 4,
+              "gates": 24912896
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 181,
+              "ancestor_masks": 10,
+              "label_bits": 3,
+              "gates": 25395200
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "packet_bits": 184,
+              "ancestor_masks": 11,
+              "label_bits": 2,
+              "gates": 25653248
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "packet_bits": 186,
+              "ancestor_masks": 12,
+              "label_bits": 1,
+              "gates": 25579520
+            },
+            {
+              "m": 2,
+              "nodes": 8192,
+              "packet_bits": 187,
+              "ancestor_masks": 13,
+              "direct": 12681216
+            }
+          ],
+          "composite": 313208560
+        },
+        "xor:tel": {
+          "total": 290123504,
+          "routing": 286126052,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 12673024,
+          "free_label_bits": 745472,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 13152256
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 14962660
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 16641936
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 18190000
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 19606656
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 20891456
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 22043392
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 23060224
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "label_bits": 5,
+              "gates": 23937024
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 177,
+              "ancestor_masks": 9,
+              "label_bits": 4,
+              "gates": 24663040
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 181,
+              "ancestor_masks": 10,
+              "label_bits": 3,
+              "gates": 25214976
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "packet_bits": 184,
+              "ancestor_masks": 11,
+              "label_bits": 2,
+              "gates": 25542656
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "packet_bits": 186,
+              "ancestor_masks": 12,
+              "label_bits": 1,
+              "gates": 25538560
+            },
+            {
+              "m": 2,
+              "nodes": 8192,
+              "packet_bits": 187,
+              "ancestor_masks": 13,
+              "direct": 12681216
+            }
+          ],
+          "composite": 307244784
+        }
+      },
+      "hybrids": [
+        {
+          "cut": 2,
+          "total": 290123504,
+          "routing": 286126052,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 12673024,
+          "free_label_bits": 745472,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 13152256
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 14962660
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 16641936
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 18190000
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 19606656
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 20891456
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 22043392
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 23060224
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "label_bits": 5,
+              "gates": 23937024
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 177,
+              "ancestor_masks": 9,
+              "label_bits": 4,
+              "gates": 24663040
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 181,
+              "ancestor_masks": 10,
+              "label_bits": 3,
+              "gates": 25214976
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "packet_bits": 184,
+              "ancestor_masks": 11,
+              "label_bits": 2,
+              "gates": 25542656
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "packet_bits": 186,
+              "ancestor_masks": 12,
+              "label_bits": 1,
+              "gates": 25538560
+            },
+            {
+              "m": 2,
+              "nodes": 8192,
+              "packet_bits": 187,
+              "ancestor_masks": 13,
+              "direct": 12681216
+            }
+          ],
+          "composite": 307244784,
+          "absolute_mass_log2": 702259.8939820951
+        },
+        {
+          "cut": 4,
+          "total": 289976048,
+          "routing": 285978596,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 12664832,
+          "free_label_bits": 737280,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 13152256
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 14962660
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 16641936
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 18190000
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 19606656
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 20891456
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 22043392
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 23060224
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "label_bits": 5,
+              "gates": 23937024
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 177,
+              "ancestor_masks": 9,
+              "label_bits": 4,
+              "gates": 24663040
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 181,
+              "ancestor_masks": 10,
+              "label_bits": 3,
+              "gates": 25214976
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "packet_bits": 184,
+              "ancestor_masks": 11,
+              "label_bits": 2,
+              "gates": 25542656
+            },
+            {
+              "m": 4,
+              "nodes": 4096,
+              "packet_bits": 186,
+              "ancestor_masks": 12,
+              "direct": 38072320
+            }
+          ],
+          "composite": 307097328,
+          "absolute_mass_log2": 695767.8875791412
+        },
+        {
+          "cut": 8,
+          "total": 289728240,
+          "routing": 285730788,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 12615680,
+          "free_label_bits": 720896,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 13152256
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 14962660
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 16641936
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 18190000
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 19606656
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 20891456
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 22043392
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 23060224
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "label_bits": 5,
+              "gates": 23937024
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 177,
+              "ancestor_masks": 9,
+              "label_bits": 4,
+              "gates": 24663040
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 181,
+              "ancestor_masks": 10,
+              "label_bits": 3,
+              "gates": 25214976
+            },
+            {
+              "m": 8,
+              "nodes": 2048,
+              "packet_bits": 184,
+              "ancestor_masks": 11,
+              "direct": 63367168
+            }
+          ],
+          "composite": 306849520,
+          "absolute_mass_log2": 682017.112758961
+        },
+        {
+          "cut": 16,
+          "total": 289467120,
+          "routing": 285469668,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 12492800,
+          "free_label_bits": 696320,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 13152256
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 14962660
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 16641936
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 18190000
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 19606656
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 20891456
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 22043392
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 23060224
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "label_bits": 5,
+              "gates": 23937024
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 177,
+              "ancestor_masks": 9,
+              "label_bits": 4,
+              "gates": 24663040
+            },
+            {
+              "m": 16,
+              "nodes": 1024,
+              "packet_bits": 181,
+              "ancestor_masks": 10,
+              "direct": 88321024
+            }
+          ],
+          "composite": 306588400,
+          "absolute_mass_log2": 660563.3579286297
+        },
+        {
+          "cut": 32,
+          "total": 289629936,
+          "routing": 285632484,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 12263424,
+          "free_label_bits": 663552,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 13152256
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 14962660
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 16641936
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 18190000
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 19606656
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 20891456
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 22043392
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 23060224
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "label_bits": 5,
+              "gates": 23937024
+            },
+            {
+              "m": 32,
+              "nodes": 512,
+              "packet_bits": 177,
+              "ancestor_masks": 9,
+              "direct": 113146880
+            }
+          ],
+          "composite": 306751216,
+          "absolute_mass_log2": 631167.8388592012
+        },
+        {
+          "cut": 64,
+          "total": 291422704,
+          "routing": 287425252,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 11894784,
+          "free_label_bits": 622592,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 13152256
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 14962660
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 16641936
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 18190000
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 19606656
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 20891456
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 22043392
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "label_bits": 6,
+              "gates": 23060224
+            },
+            {
+              "m": 64,
+              "nodes": 256,
+              "packet_bits": 172,
+              "ancestor_masks": 8,
+              "direct": 138876672
+            }
+          ],
+          "composite": 308543984,
+          "absolute_mass_log2": 593706.8775051241
+        },
+        {
+          "cut": 128,
+          "total": 297807856,
+          "routing": 293810404,
+          "order": 3997452,
+          "metadata_bit_switches_upper": 11354112,
+          "free_label_bits": 573440,
+          "levels": [
+            {
+              "m": 16384,
+              "nodes": 1,
+              "packet_bits": 96,
+              "ancestor_masks": 0,
+              "label_bits": 13,
+              "gates": 13152256
+            },
+            {
+              "m": 8192,
+              "nodes": 2,
+              "packet_bits": 109,
+              "ancestor_masks": 1,
+              "label_bits": 12,
+              "gates": 14962660
+            },
+            {
+              "m": 4096,
+              "nodes": 4,
+              "packet_bits": 121,
+              "ancestor_masks": 2,
+              "label_bits": 11,
+              "gates": 16641936
+            },
+            {
+              "m": 2048,
+              "nodes": 8,
+              "packet_bits": 132,
+              "ancestor_masks": 3,
+              "label_bits": 10,
+              "gates": 18190000
+            },
+            {
+              "m": 1024,
+              "nodes": 16,
+              "packet_bits": 142,
+              "ancestor_masks": 4,
+              "label_bits": 9,
+              "gates": 19606656
+            },
+            {
+              "m": 512,
+              "nodes": 32,
+              "packet_bits": 151,
+              "ancestor_masks": 5,
+              "label_bits": 8,
+              "gates": 20891456
+            },
+            {
+              "m": 256,
+              "nodes": 64,
+              "packet_bits": 159,
+              "ancestor_masks": 6,
+              "label_bits": 7,
+              "gates": 22043392
+            },
+            {
+              "m": 128,
+              "nodes": 128,
+              "packet_bits": 166,
+              "ancestor_masks": 7,
+              "direct": 168322048
+            }
+          ],
+          "composite": 314929136,
+          "absolute_mass_log2": 548117.5555029612
+        }
+      ],
+      "best": {
+        "cut": 16,
+        "total": 289467120,
+        "routing": 285469668,
+        "order": 3997452,
+        "metadata_bit_switches_upper": 12492800,
+        "free_label_bits": 696320,
+        "levels": [
+          {
+            "m": 16384,
+            "nodes": 1,
+            "packet_bits": 96,
+            "ancestor_masks": 0,
+            "label_bits": 13,
+            "gates": 13152256
+          },
+          {
+            "m": 8192,
+            "nodes": 2,
+            "packet_bits": 109,
+            "ancestor_masks": 1,
+            "label_bits": 12,
+            "gates": 14962660
+          },
+          {
+            "m": 4096,
+            "nodes": 4,
+            "packet_bits": 121,
+            "ancestor_masks": 2,
+            "label_bits": 11,
+            "gates": 16641936
+          },
+          {
+            "m": 2048,
+            "nodes": 8,
+            "packet_bits": 132,
+            "ancestor_masks": 3,
+            "label_bits": 10,
+            "gates": 18190000
+          },
+          {
+            "m": 1024,
+            "nodes": 16,
+            "packet_bits": 142,
+            "ancestor_masks": 4,
+            "label_bits": 9,
+            "gates": 19606656
+          },
+          {
+            "m": 512,
+            "nodes": 32,
+            "packet_bits": 151,
+            "ancestor_masks": 5,
+            "label_bits": 8,
+            "gates": 20891456
+          },
+          {
+            "m": 256,
+            "nodes": 64,
+            "packet_bits": 159,
+            "ancestor_masks": 6,
+            "label_bits": 7,
+            "gates": 22043392
+          },
+          {
+            "m": 128,
+            "nodes": 128,
+            "packet_bits": 166,
+            "ancestor_masks": 7,
+            "label_bits": 6,
+            "gates": 23060224
+          },
+          {
+            "m": 64,
+            "nodes": 256,
+            "packet_bits": 172,
+            "ancestor_masks": 8,
+            "label_bits": 5,
+            "gates": 23937024
+          },
+          {
+            "m": 32,
+            "nodes": 512,
+            "packet_bits": 177,
+            "ancestor_masks": 9,
+            "label_bits": 4,
+            "gates": 24663040
+          },
+          {
+            "m": 16,
+            "nodes": 1024,
+            "packet_bits": 181,
+            "ancestor_masks": 10,
+            "direct": 88321024
+          }
+        ],
+        "composite": 306588400,
+        "absolute_mass_log2": 660563.3579286297
+      },
+      "exact_worst_mass_log2": {
+        "old": 796315.3000205709,
+        "telescope": 702259.8939820951,
+        "hybrid": 660563.3579286297
+      }
+    }
+  ],
+  "scope": "Exact unscaled signed sum, not unique physical witnesses above direct subtrees. All phase factors arity<=3, integer entries. Literal graphs through n=32; larger RAM figures modeled, no quadratic-log total bound."
+}

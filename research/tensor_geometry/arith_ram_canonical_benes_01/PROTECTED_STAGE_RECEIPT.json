@@ -1,0 +1,198 @@
+{
+  "status": "PROTECTED_STAGE_AUDIT_PASS",
+  "twoWire": {
+    "boundaryFibers": 128,
+    "sourceAssignments": 256,
+    "guard": 18,
+    "cutCases": 128,
+    "pairs": 279936,
+    "maxRaw": 864,
+    "nonzeroCases": 128
+  },
+  "fourWire": {
+    "guard": 47,
+    "canonicalCases": 768,
+    "rejectionCases": 384,
+    "fullCases": 24,
+    "fullAssignments": 24576,
+    "stableCases": 16,
+    "stableRejected": 368
+  },
+  "signedNegativeControl": {
+    "net": 1,
+    "raw": 3
+  },
+  "graphRows": [
+    {
+      "g": 2,
+      "n": 4,
+      "w": 2,
+      "factors": 287,
+      "internal": 383,
+      "privateWires": 93,
+      "controlWires": 10,
+      "interlayerLower": 0,
+      "weightedPrivateIfAllCut": 93,
+      "privateWeightPerFactor": 0.3240418118466899,
+      "freeBits": 10
+    },
+    {
+      "g": 3,
+      "n": 8,
+      "w": 3,
+      "factors": 1730,
+      "internal": 2418,
+      "privateWires": 950,
+      "controlWires": 44,
+      "interlayerLower": 64,
+      "weightedPrivateIfAllCut": 1900,
+      "privateWeightPerFactor": 1.0982658959537572,
+      "freeBits": 44
+    },
+    {
+      "g": 4,
+      "n": 16,
+      "w": 4,
+      "factors": 7608,
+      "internal": 10864,
+      "privateWires": 5352,
+      "controlWires": 152,
+      "interlayerLower": 512,
+      "weightedPrivateIfAllCut": 16056,
+      "privateWeightPerFactor": 2.110410094637224,
+      "freeBits": 152
+    },
+    {
+      "g": 5,
+      "n": 32,
+      "w": 5,
+      "factors": 28208,
+      "internal": 40768,
+      "privateWires": 22992,
+      "controlWires": 464,
+      "interlayerLower": 2560,
+      "weightedPrivateIfAllCut": 91968,
+      "privateWeightPerFactor": 3.2603516732841746,
+      "freeBits": 464
+    },
+    {
+      "g": 6,
+      "n": 64,
+      "w": 6,
+      "factors": 93840,
+      "internal": 136656,
+      "privateWires": 84400,
+      "controlWires": 1312,
+      "interlayerLower": 10240,
+      "weightedPrivateIfAllCut": 422000,
+      "privateWeightPerFactor": 4.497016197783461,
+      "freeBits": 1312
+    },
+    {
+      "g": 7,
+      "n": 128,
+      "w": 7,
+      "factors": 289504,
+      "internal": 423776,
+      "privateWires": 279456,
+      "controlWires": 3520,
+      "interlayerLower": 35840,
+      "weightedPrivateIfAllCut": 1676736,
+      "privateWeightPerFactor": 5.791754172653919,
+      "freeBits": 3520
+    }
+  ],
+  "slotCounts": [
+    {
+      "d": 2,
+      "K": 64,
+      "n": 64,
+      "newPositions": 1,
+      "occ": 96,
+      "ab": 32,
+      "cd": 96,
+      "total": 128
+    },
+    {
+      "d": 2,
+      "K": 64,
+      "n": 128,
+      "newPositions": 2,
+      "occ": 192,
+      "ab": 64,
+      "cd": 192,
+      "total": 256
+    },
+    {
+      "d": 2,
+      "K": 64,
+      "n": 448,
+      "newPositions": 7,
+      "occ": 672,
+      "ab": 224,
+      "cd": 672,
+      "total": 896
+    },
+    {
+      "d": 4,
+      "K": 2048,
+      "n": 2048,
+      "newPositions": 1,
+      "occ": 6144,
+      "ab": 2048,
+      "cd": 6144,
+      "total": 8192
+    },
+    {
+      "d": 4,
+      "K": 2048,
+      "n": 4096,
+      "newPositions": 2,
+      "occ": 12288,
+      "ab": 4096,
+      "cd": 12288,
+      "total": 16384
+    },
+    {
+      "d": 4,
+      "K": 2048,
+      "n": 14336,
+      "newPositions": 7,
+      "occ": 43008,
+      "ab": 14336,
+      "cd": 43008,
+      "total": 57344
+    },
+    {
+      "d": 8,
+      "K": 1048576,
+      "n": 1048576,
+      "newPositions": 1,
+      "occ": 6291456,
+      "ab": 2097152,
+      "cd": 6291456,
+      "total": 8388608
+    },
+    {
+      "d": 8,
+      "K": 1048576,
+      "n": 2097152,
+      "newPositions": 2,
+      "occ": 12582912,
+      "ab": 4194304,
+      "cd": 12582912,
+      "total": 16777216
+    },
+    {
+      "d": 8,
+      "K": 1048576,
+      "n": 7340032,
+      "newPositions": 7,
+      "occ": 44040192,
+      "ab": 14680064,
+      "cd": 44040192,
+      "total": 58720256
+    }
+  ],
+  "scope": "Physical exact switchable wrapper, boundary-cut composition, literal private wires and source slot cardinalities. No geometric placement implementation or Lean proof."
+}

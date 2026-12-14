@@ -1,0 +1,485 @@
+{
+  "status": "TRIVALENT_PREFLIGHT_PASS",
+  "literal_composition_checks": 96,
+  "literal_canonical_graphs": [
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "mux",
+      "gates": 18,
+      "physical_wires": 26,
+      "free_bits": 1
+    },
+    {
+      "n": 2,
+      "W": 6,
+      "mode": "mux",
+      "gates": 78,
+      "physical_wires": 126,
+      "free_bits": 1
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "mux",
+      "gates": 287,
+      "physical_wires": 408,
+      "free_bits": 10
+    },
+    {
+      "n": 4,
+      "W": 7,
+      "mode": "mux",
+      "gates": 647,
+      "physical_wires": 968,
+      "free_bits": 10
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "mux",
+      "gates": 1870,
+      "physical_wires": 2711,
+      "free_bits": 44
+    },
+    {
+      "n": 8,
+      "W": 8,
+      "mode": "mux",
+      "gates": 3070,
+      "physical_wires": 4551,
+      "free_bits": 44
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "mux",
+      "gates": 8668,
+      "physical_wires": 12685,
+      "free_bits": 152
+    },
+    {
+      "n": 16,
+      "W": 9,
+      "mode": "mux",
+      "gates": 12028,
+      "physical_wires": 17805,
+      "free_bits": 152
+    },
+    {
+      "n": 2,
+      "W": 1,
+      "mode": "xor",
+      "gates": 12,
+      "physical_wires": 18,
+      "free_bits": 1
+    },
+    {
+      "n": 2,
+      "W": 6,
+      "mode": "xor",
+      "gates": 52,
+      "physical_wires": 88,
+      "free_bits": 1
+    },
+    {
+      "n": 4,
+      "W": 2,
+      "mode": "xor",
+      "gates": 211,
+      "physical_wires": 300,
+      "free_bits": 10
+    },
+    {
+      "n": 4,
+      "W": 7,
+      "mode": "xor",
+      "gates": 451,
+      "physical_wires": 680,
+      "free_bits": 10
+    },
+    {
+      "n": 8,
+      "W": 3,
+      "mode": "xor",
+      "gates": 1366,
+      "physical_wires": 1975,
+      "free_bits": 44
+    },
+    {
+      "n": 8,
+      "W": 8,
+      "mode": "xor",
+      "gates": 2166,
+      "physical_wires": 3215,
+      "free_bits": 44
+    },
+    {
+      "n": 16,
+      "W": 4,
+      "mode": "xor",
+      "gates": 6252,
+      "physical_wires": 9117,
+      "free_bits": 152
+    },
+    {
+      "n": 16,
+      "W": 9,
+      "mode": "xor",
+      "gates": 8492,
+      "physical_wires": 12557,
+      "free_bits": 152
+    }
+  ],
+  "exact_n4": {
+    "mux": {
+      "canonical_total": 24,
+      "raw_total": 64,
+      "raw_histogram": {
+        "2": 16,
+        "4": 8
+      },
+      "canonical_free_assignments": 24576,
+      "tied_acceptances": 0,
+      "signed_cancellation": {
+        "positive_perm": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "negative_perm": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "canonical": 0,
+        "raw": 2
+      }
+    },
+    "xor": {
+      "canonical_total": 24,
+      "raw_total": 64,
+      "raw_histogram": {
+        "2": 16,
+        "4": 8
+      },
+      "canonical_free_assignments": 24576,
+      "tied_acceptances": 0,
+      "signed_cancellation": {
+        "positive_perm": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "negative_perm": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "canonical": 0,
+        "raw": 2
+      }
+    }
+  },
+  "matched_g7_model": [
+    {
+      "n": 16,
+      "W": 86,
+      "K": 21,
+      "parent_common_model": 16560,
+      "parent_calibration": "exact",
+      "parent_bitonic": 112240,
+      "parent_existential_benes": 76238,
+      "mux": {
+        "canonical": {
+          "switch_gates": 62072,
+          "free_switch_sources": 56,
+          "certificate_checks_and_control_copies": 1224,
+          "total": 63352
+        },
+        "existential": {
+          "switch_gates": 57848,
+          "free_switch_sources": 56,
+          "certificate_checks_and_control_copies": 0,
+          "total": 57904
+        },
+        "strict_order_gates": 2460,
+        "canonical_composite": 82372,
+        "existential_composite": 76924,
+        "bitonic_composite": 114700,
+        "canonical_over_existential": 1.0708231501221985,
+        "bitonic_over_canonical": 1.3924634584567572
+      },
+      "xor": {
+        "canonical": {
+          "switch_gates": 41288,
+          "free_switch_sources": 56,
+          "certificate_checks_and_control_copies": 1224,
+          "total": 42568
+        },
+        "existential": {
+          "switch_gates": 38472,
+          "free_switch_sources": 56,
+          "certificate_checks_and_control_copies": 0,
+          "total": 38528
+        },
+        "strict_order_gates": 2460,
+        "canonical_composite": 61588,
+        "existential_composite": 57548,
+        "bitonic_composite": 87020,
+        "canonical_over_existential": 1.0702022659345243,
+        "bitonic_over_canonical": 1.4129375852438786
+      }
+    },
+    {
+      "n": 64,
+      "W": 88,
+      "K": 23,
+      "parent_common_model": 66368,
+      "parent_calibration": "exact",
+      "parent_bitonic": 896960,
+      "parent_existential_benes": 446874,
+      "mux": {
+        "canonical": {
+          "switch_gates": 445024,
+          "free_switch_sources": 352,
+          "certificate_checks_and_control_copies": 12560,
+          "total": 457936
+        },
+        "existential": {
+          "switch_gates": 372064,
+          "free_switch_sources": 352,
+          "certificate_checks_and_control_copies": 0,
+          "total": 372416
+        },
+        "strict_order_gates": 11340,
+        "canonical_composite": 535644,
+        "existential_composite": 450124,
+        "bitonic_composite": 908300,
+        "canonical_over_existential": 1.1899920910682389,
+        "bitonic_over_canonical": 1.695715811247769
+      },
+      "xor": {
+        "canonical": {
+          "switch_gates": 296096,
+          "free_switch_sources": 352,
+          "certificate_checks_and_control_copies": 12560,
+          "total": 309008
+        },
+        "existential": {
+          "switch_gates": 247456,
+          "free_switch_sources": 352,
+          "certificate_checks_and_control_copies": 0,
+          "total": 247808
+        },
+        "strict_order_gates": 11340,
+        "canonical_composite": 386716,
+        "existential_composite": 325516,
+        "bitonic_composite": 670412,
+        "canonical_over_existential": 1.1880091915604762,
+        "bitonic_over_canonical": 1.7336029541058555
+      }
+    },
+    {
+      "n": 256,
+      "W": 90,
+      "K": 25,
+      "parent_common_model": 265984,
+      "parent_calibration": "exact",
+      "parent_bitonic": 6145792,
+      "parent_existential_benes": 2378734,
+      "mux": {
+        "canonical": {
+          "switch_gates": 2849664,
+          "free_switch_sources": 1920,
+          "certificate_checks_and_control_copies": 94976,
+          "total": 2946560
+        },
+        "existential": {
+          "switch_gates": 2075520,
+          "free_switch_sources": 1920,
+          "certificate_checks_and_control_copies": 0,
+          "total": 2077440
+        },
+        "strict_order_gates": 49980,
+        "canonical_composite": 3262524,
+        "existential_composite": 2393404,
+        "bitonic_composite": 6195772,
+        "canonical_over_existential": 1.3631313392975026,
+        "bitonic_over_canonical": 1.8990732328712372
+      },
+      "xor": {
+        "canonical": {
+          "switch_gates": 1896576,
+          "free_switch_sources": 1920,
+          "certificate_checks_and_control_copies": 94976,
+          "total": 1993472
+        },
+        "existential": {
+          "switch_gates": 1380480,
+          "free_switch_sources": 1920,
+          "certificate_checks_and_control_copies": 0,
+          "total": 1382400
+        },
+        "strict_order_gates": 49980,
+        "canonical_composite": 2309436,
+        "existential_composite": 1698364,
+        "bitonic_composite": 4527676,
+        "canonical_over_existential": 1.359800372593861,
+        "bitonic_over_canonical": 1.9605115707904441
+      }
+    },
+    {
+      "n": 1024,
+      "W": 92,
+      "K": 27,
+      "parent_common_model": 1065984,
+      "parent_calibration": "exact",
+      "parent_bitonic": 38124544,
+      "parent_existential_benes": 11977058,
+      "mux": {
+        "canonical": {
+          "switch_gates": 17200640,
+          "free_switch_sources": 9728,
+          "certificate_checks_and_control_copies": 615168,
+          "total": 17825536
+        },
+        "existential": {
+          "switch_gates": 10749440,
+          "free_switch_sources": 9728,
+          "certificate_checks_and_control_copies": 0,
+          "total": 10759168
+        },
+        "strict_order_gates": 216876,
+        "canonical_composite": 19108396,
+        "existential_composite": 12042028,
+        "bitonic_composite": 38341420,
+        "canonical_over_existential": 1.5868087999795384,
+        "bitonic_over_canonical": 2.0065221591597746
+      },
+      "xor": {
+        "canonical": {
+          "switch_gates": 11450880,
+          "free_switch_sources": 9728,
+          "certificate_checks_and_control_copies": 615168,
+          "total": 12075776
+        },
+        "existential": {
+          "switch_gates": 7150080,
+          "free_switch_sources": 9728,
+          "certificate_checks_and_control_copies": 0,
+          "total": 7159808
+        },
+        "strict_order_gates": 216876,
+        "canonical_composite": 13358636,
+        "existential_composite": 8442668,
+        "bitonic_composite": 27922220,
+        "canonical_over_existential": 1.582276597871668,
+        "bitonic_over_canonical": 2.0901999275973986
+      }
+    },
+    {
+      "n": 4096,
+      "W": 94,
+      "K": 29,
+      "parent_common_model": 4272128,
+      "parent_calibration": "exact",
+      "parent_bitonic": 220884992,
+      "parent_existential_benes": 58148694,
+      "mux": {
+        "canonical": {
+          "switch_gates": 99678208,
+          "free_switch_sources": 47104,
+          "certificate_checks_and_control_copies": 3627008,
+          "total": 103352320
+        },
+        "existential": {
+          "switch_gates": 53180416,
+          "free_switch_sources": 47104,
+          "certificate_checks_and_control_copies": 0,
+          "total": 53227520
+        },
+        "strict_order_gates": 933660,
+        "canonical_composite": 108558108,
+        "existential_composite": 58433308,
+        "bitonic_composite": 221818652,
+        "canonical_over_existential": 1.8578121231815252,
+        "bitonic_over_canonical": 2.043317225093864
+      },
+      "xor": {
+        "canonical": {
+          "switch_gates": 66373632,
+          "free_switch_sources": 47104,
+          "certificate_checks_and_control_copies": 3627008,
+          "total": 70047744
+        },
+        "existential": {
+          "switch_gates": 35375104,
+          "free_switch_sources": 47104,
+          "certificate_checks_and_control_copies": 0,
+          "total": 35422208
+        },
+        "strict_order_gates": 933660,
+        "canonical_composite": 75253532,
+        "existential_composite": 40627996,
+        "bitonic_composite": 161435420,
+        "canonical_over_existential": 1.8522580340905812,
+        "bitonic_over_canonical": 2.145220506062094
+      }
+    },
+    {
+      "n": 16384,
+      "W": 96,
+      "K": 31,
+      "parent_common_model": 17121280,
+      "parent_calibration": "exact",
+      "parent_bitonic": 1217904640,
+      "parent_existential_benes": 275128138,
+      "mux": {
+        "canonical": {
+          "switch_gates": 559177728,
+          "free_switch_sources": 221184,
+          "certificate_checks_and_control_copies": 20074496,
+          "total": 579473408
+        },
+        "existential": {
+          "switch_gates": 255025152,
+          "free_switch_sources": 221184,
+          "certificate_checks_and_control_copies": 0,
+          "total": 255246336
+        },
+        "strict_order_gates": 3997452,
+        "canonical_composite": 600592140,
+        "existential_composite": 276365068,
+        "bitonic_composite": 1221902092,
+        "canonical_over_existential": 2.1731839857561157,
+        "bitonic_over_canonical": 2.034495642916672
+      },
+      "xor": {
+        "canonical": {
+          "switch_gates": 372416512,
+          "free_switch_sources": 221184,
+          "certificate_checks_and_control_copies": 20074496,
+          "total": 392712192
+        },
+        "existential": {
+          "switch_gates": 169648128,
+          "free_switch_sources": 221184,
+          "certificate_checks_and_control_copies": 0,
+          "total": 169869312
+        },
+        "strict_order_gates": 3997452,
+        "canonical_composite": 413830924,
+        "existential_composite": 190988044,
+        "bitonic_composite": 889880332,
+        "canonical_over_existential": 2.1667896865837317,
+        "bitonic_over_canonical": 2.1503475946133017
+      }
+    }
+  ],
+  "limitations": "Literal graph builds n<=16; exact counts composed for larger sizes. Conditional factor contraction enumerates source bits, not all physical wire assignments. Parent common RAM costs inherited, no end-to-end proof generation or Lean."
+}

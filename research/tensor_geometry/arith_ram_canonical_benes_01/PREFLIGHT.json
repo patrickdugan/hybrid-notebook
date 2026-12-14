@@ -1,0 +1,123 @@
+{
+  "status": "FINITE_PREFLIGHT_PASS",
+  "exhaustive_n4": {
+    "switch_assignments": 64,
+    "label_assignments_per_switch": 16,
+    "accepted": 24,
+    "distinct_permutations": 24,
+    "identity_raw": 4,
+    "identity_certified": 1
+  },
+  "n8": {
+    "permutations_verified": 40320,
+    "top_level_single_bit_label_mutations_rejected": 645120
+  },
+  "costs": [
+    {
+      "n": 4,
+      "k": 2,
+      "switches": 6,
+      "metadata_bit_switches": 4,
+      "free_label_bits": 4
+    },
+    {
+      "n": 8,
+      "k": 3,
+      "switches": 20,
+      "metadata_bit_switches": 56,
+      "free_label_bits": 24
+    },
+    {
+      "n": 16,
+      "k": 4,
+      "switches": 56,
+      "metadata_bit_switches": 352,
+      "free_label_bits": 96
+    },
+    {
+      "n": 32,
+      "k": 5,
+      "switches": 144,
+      "metadata_bit_switches": 1600,
+      "free_label_bits": 320
+    },
+    {
+      "n": 64,
+      "k": 6,
+      "switches": 352,
+      "metadata_bit_switches": 6080,
+      "free_label_bits": 960
+    },
+    {
+      "n": 128,
+      "k": 7,
+      "switches": 832,
+      "metadata_bit_switches": 20608,
+      "free_label_bits": 2688
+    },
+    {
+      "n": 256,
+      "k": 8,
+      "switches": 1920,
+      "metadata_bit_switches": 64512,
+      "free_label_bits": 7168
+    },
+    {
+      "n": 512,
+      "k": 9,
+      "switches": 4352,
+      "metadata_bit_switches": 190464,
+      "free_label_bits": 18432
+    },
+    {
+      "n": 1024,
+      "k": 10,
+      "switches": 9728,
+      "metadata_bit_switches": 537600,
+      "free_label_bits": 46080
+    },
+    {
+      "n": 2048,
+      "k": 11,
+      "switches": 21504,
+      "metadata_bit_switches": 1464320,
+      "free_label_bits": 112640
+    },
+    {
+      "n": 4096,
+      "k": 12,
+      "switches": 47104,
+      "metadata_bit_switches": 3874816,
+      "free_label_bits": 270336
+    },
+    {
+      "n": 8192,
+      "k": 13,
+      "switches": 102400,
+      "metadata_bit_switches": 10010624,
+      "free_label_bits": 638976
+    },
+    {
+      "n": 16384,
+      "k": 14,
+      "switches": 221184,
+      "metadata_bit_switches": 25346048,
+      "free_label_bits": 1490944
+    },
+    {
+      "n": 32768,
+      "k": 15,
+      "switches": 475136,
+      "metadata_bit_switches": 63078400,
+      "free_label_bits": 3440640
+    },
+    {
+      "n": 65536,
+      "k": 16,
+      "switches": 1015808,
+      "metadata_bit_switches": 154664960,
+      "free_label_bits": 7864320
+    }
+  ],
+  "limits": "Word-level verifier; fixed-width canonical schema assumed; n=8 exhaustive permutations, not exhaustive switch/label assignments. No trivalent gate compilation or Lean yet."
+}

@@ -1,0 +1,467 @@
+{
+  "status": "TELESCOPING_SHARP_STATE_PASS",
+  "ranks": [
+    {
+      "h": 2,
+      "empty_value": -3,
+      "rank": 2
+    },
+    {
+      "h": 2,
+      "empty_value": 0,
+      "rank": 2
+    },
+    {
+      "h": 2,
+      "empty_value": 1,
+      "rank": 2
+    },
+    {
+      "h": 2,
+      "empty_value": 7,
+      "rank": 2
+    },
+    {
+      "h": 4,
+      "empty_value": -3,
+      "rank": 4
+    },
+    {
+      "h": 4,
+      "empty_value": 0,
+      "rank": 4
+    },
+    {
+      "h": 4,
+      "empty_value": 1,
+      "rank": 4
+    },
+    {
+      "h": 4,
+      "empty_value": 7,
+      "rank": 4
+    },
+    {
+      "h": 8,
+      "empty_value": -3,
+      "rank": 8
+    },
+    {
+      "h": 8,
+      "empty_value": 0,
+      "rank": 8
+    },
+    {
+      "h": 8,
+      "empty_value": 1,
+      "rank": 8
+    },
+    {
+      "h": 8,
+      "empty_value": 7,
+      "rank": 8
+    },
+    {
+      "h": 16,
+      "empty_value": -3,
+      "rank": 16
+    },
+    {
+      "h": 16,
+      "empty_value": 0,
+      "rank": 16
+    },
+    {
+      "h": 16,
+      "empty_value": 1,
+      "rank": 16
+    },
+    {
+      "h": 16,
+      "empty_value": 7,
+      "rank": 16
+    },
+    {
+      "h": 32,
+      "empty_value": -3,
+      "rank": 32
+    },
+    {
+      "h": 32,
+      "empty_value": 0,
+      "rank": 32
+    },
+    {
+      "h": 32,
+      "empty_value": 1,
+      "rank": 32
+    },
+    {
+      "h": 32,
+      "empty_value": 7,
+      "rank": 32
+    },
+    {
+      "h": 64,
+      "empty_value": -3,
+      "rank": 64
+    },
+    {
+      "h": 64,
+      "empty_value": 0,
+      "rank": 64
+    },
+    {
+      "h": 64,
+      "empty_value": 1,
+      "rank": 64
+    },
+    {
+      "h": 64,
+      "empty_value": 7,
+      "rank": 64
+    },
+    {
+      "h": 128,
+      "empty_value": -3,
+      "rank": 128
+    },
+    {
+      "h": 128,
+      "empty_value": 0,
+      "rank": 128
+    },
+    {
+      "h": 128,
+      "empty_value": 1,
+      "rank": 128
+    },
+    {
+      "h": 128,
+      "empty_value": 7,
+      "rank": 128
+    }
+  ],
+  "ternary_inputs": 65696,
+  "subset": [
+    {
+      "h": 2,
+      "nonempty_ternary_inputs": 8,
+      "max_component_absolute_terms": 2
+    },
+    {
+      "h": 4,
+      "nonempty_ternary_inputs": 80,
+      "max_component_absolute_terms": 4
+    },
+    {
+      "h": 8,
+      "nonempty_ternary_inputs": 6560,
+      "max_component_absolute_terms": 8
+    },
+    {
+      "h": 10,
+      "nonempty_ternary_inputs": 59048,
+      "max_component_absolute_terms": 10
+    }
+  ],
+  "primitive_truth": [
+    {
+      "name": "PHASE2",
+      "cases": 4
+    },
+    {
+      "name": "PHASE3",
+      "cases": 8
+    },
+    {
+      "name": "OR_NOT_B",
+      "cases": 8
+    }
+  ],
+  "physical": [
+    {
+      "n": 16,
+      "W": 7,
+      "cut": 2,
+      "mode": "mux",
+      "cases": 48,
+      "positive": 24,
+      "negative": 8,
+      "zero": 16,
+      "gates": 8084,
+      "free_bits": 104
+    },
+    {
+      "n": 16,
+      "W": 7,
+      "cut": 8,
+      "mode": "mux",
+      "cases": 48,
+      "positive": 29,
+      "negative": 4,
+      "zero": 15,
+      "gates": 7624,
+      "free_bits": 80
+    },
+    {
+      "n": 16,
+      "W": 7,
+      "cut": 16,
+      "mode": "mux",
+      "cases": 48,
+      "positive": 48,
+      "negative": 0,
+      "zero": 0,
+      "gates": 7276,
+      "free_bits": 56
+    },
+    {
+      "n": 32,
+      "W": 8,
+      "cut": 2,
+      "mode": "mux",
+      "cases": 48,
+      "positive": 24,
+      "negative": 8,
+      "zero": 16,
+      "gates": 27424,
+      "free_bits": 304
+    },
+    {
+      "n": 32,
+      "W": 8,
+      "cut": 8,
+      "mode": "mux",
+      "cases": 48,
+      "positive": 27,
+      "negative": 5,
+      "zero": 16,
+      "gates": 26504,
+      "free_bits": 256
+    },
+    {
+      "n": 32,
+      "W": 8,
+      "cut": 16,
+      "mode": "mux",
+      "cases": 48,
+      "positive": 31,
+      "negative": 1,
+      "zero": 16,
+      "gates": 25808,
+      "free_bits": 208
+    },
+    {
+      "n": 64,
+      "W": 9,
+      "cut": 2,
+      "mode": "mux",
+      "cases": 48,
+      "positive": 24,
+      "negative": 8,
+      "zero": 16,
+      "gates": 86120,
+      "free_bits": 832
+    },
+    {
+      "n": 64,
+      "W": 9,
+      "cut": 8,
+      "mode": "mux",
+      "cases": 48,
+      "positive": 25,
+      "negative": 7,
+      "zero": 16,
+      "gates": 84280,
+      "free_bits": 736
+    },
+    {
+      "n": 64,
+      "W": 9,
+      "cut": 16,
+      "mode": "mux",
+      "cases": 48,
+      "positive": 27,
+      "negative": 5,
+      "zero": 16,
+      "gates": 82888,
+      "free_bits": 640
+    },
+    {
+      "n": 16,
+      "W": 7,
+      "cut": 2,
+      "mode": "xor",
+      "cases": 48,
+      "positive": 25,
+      "negative": 7,
+      "zero": 16,
+      "gates": 5700,
+      "free_bits": 104
+    },
+    {
+      "n": 16,
+      "W": 7,
+      "cut": 8,
+      "mode": "xor",
+      "cases": 48,
+      "positive": 28,
+      "negative": 5,
+      "zero": 15,
+      "gates": 5314,
+      "free_bits": 80
+    },
+    {
+      "n": 16,
+      "W": 7,
+      "cut": 16,
+      "mode": "xor",
+      "cases": 48,
+      "positive": 48,
+      "negative": 0,
+      "zero": 0,
+      "gates": 5059,
+      "free_bits": 56
+    },
+    {
+      "n": 32,
+      "W": 8,
+      "cut": 2,
+      "mode": "xor",
+      "cases": 48,
+      "positive": 20,
+      "negative": 12,
+      "zero": 16,
+      "gates": 19328,
+      "free_bits": 304
+    },
+    {
+      "n": 32,
+      "W": 8,
+      "cut": 8,
+      "mode": "xor",
+      "cases": 48,
+      "positive": 21,
+      "negative": 11,
+      "zero": 16,
+      "gates": 18556,
+      "free_bits": 256
+    },
+    {
+      "n": 32,
+      "W": 8,
+      "cut": 16,
+      "mode": "xor",
+      "cases": 48,
+      "positive": 28,
+      "negative": 5,
+      "zero": 15,
+      "gates": 18046,
+      "free_bits": 208
+    },
+    {
+      "n": 64,
+      "W": 9,
+      "cut": 2,
+      "mode": "xor",
+      "cases": 48,
+      "positive": 26,
+      "negative": 6,
+      "zero": 16,
+      "gates": 60584,
+      "free_bits": 832
+    },
+    {
+      "n": 64,
+      "W": 9,
+      "cut": 8,
+      "mode": "xor",
+      "cases": 48,
+      "positive": 23,
+      "negative": 9,
+      "zero": 16,
+      "gates": 59040,
+      "free_bits": 736
+    },
+    {
+      "n": 64,
+      "W": 9,
+      "cut": 16,
+      "mode": "xor",
+      "cases": 48,
+      "positive": 20,
+      "negative": 12,
+      "zero": 16,
+      "gates": 58020,
+      "free_bits": 640
+    }
+  ],
+  "mass": {
+    "n": 16384,
+    "previous_inverse_dyadic_cutoff": 32,
+    "previous_dyadic_scaled_mass_log2_upper": 811008,
+    "previous_dyadic_exact_max_log2": 761480.5394552657,
+    "previous_dyadic_normalization_exponent": 146945,
+    "dyadicNodes": [
+      {
+        "pairs": 32,
+        "nodes": 256,
+        "numerator_bit_length": 227,
+        "normalized_max_log2": 195.7335824494673
+      },
+      {
+        "pairs": 64,
+        "nodes": 128,
+        "numerator_bit_length": 527,
+        "normalized_max_log2": 463.0758479223489
+      },
+      {
+        "pairs": 128,
+        "nodes": 64,
+        "numerator_bit_length": 1191,
+        "normalized_max_log2": 1063.2805970477918
+      },
+      {
+        "pairs": 256,
+        "nodes": 32,
+        "numerator_bit_length": 2649,
+        "normalized_max_log2": 2393.199985408609
+      },
+      {
+        "pairs": 512,
+        "nodes": 16,
+        "numerator_bit_length": 5822,
+        "normalized_max_log2": 5310.543654606134
+      },
+      {
+        "pairs": 1024,
+        "nodes": 8,
+        "numerator_bit_length": 12682,
+        "normalized_max_log2": 11658.733426350578
+      },
+      {
+        "pairs": 2048,
+        "nodes": 4,
+        "numerator_bit_length": 27428,
+        "normalized_max_log2": 25380.614183323207
+      },
+      {
+        "pairs": 4096,
+        "nodes": 2,
+        "numerator_bit_length": 58969,
+        "normalized_max_log2": 54873.876303216435
+      },
+      {
+        "pairs": 8192,
+        "nodes": 1,
+        "numerator_bit_length": 126149,
+        "normalized_max_log2": 117957.90084577889
+      }
+    ],
+    "new_cutoff": 16,
+    "exact_max_log2": 660563.3579286297,
+    "unscaled": true
+  },
+  "scope": "Rank obstruction is for an independent constant-label product factor that projects each individual orientation to the minimum-straight coloring. It does not lower-bound arbitrary cycle normalization or general circuits. Larger physical tests use fixed source assignments, not exhaustive contractions."
+}
