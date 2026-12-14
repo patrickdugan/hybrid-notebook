@@ -240,10 +240,13 @@ function main(core,risk,stat,cp){
    }
    return {stream,rows,producer:{...P.work},verification:C.stats(),setup:C.setup()};
  }
- function replay(raw,data,bundle,{materialize=false}={}){
+ function replay(raw,data,bundle,deadlines,{materialize=false}={}){
    const C=verifier(raw,data),rows=[];
+   ok(Array.isArray(deadlines)&&bundle.rows.length===deadlines.length,"query schedule");
    for(const msg of bundle.stream)C.append(msg);
-   for(const row of bundle.rows){
+   for(let i=0;i<deadlines.length;i++){
+     const row=bundle.rows[i],d=deadlines[i];
+     ok(row.H===d.H&&row.targets.length===d.targets.length&&row.targets.every((t,j)=>t.H===d.H&&t.target===d.targets[j]),"externally bound horizon and target");
      const max=C.root("max",null,row.H);
      ok(max.p===row.max.p&&max.cost===row.max.cost,"maximum claim");
      const faces=row.faces.map(f=>{
