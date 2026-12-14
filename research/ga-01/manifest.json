@@ -1,0 +1,160 @@
+{
+  "upstream": "SauersML/group-approximation",
+  "ref": "b4cbab68177c23556f0db49f8a45a431729f6e23",
+  "files": [
+    {
+      "path": "Palomar/Challenge.lean",
+      "blob": "37530c42fb0f2d887de559129ce2a2de3a72ef50"
+    },
+    {
+      "path": "Palomar/Solution.lean",
+      "blob": "68b512e85a021e186538df6c677b0b34769435f7"
+    },
+    {
+      "path": "Palomar/comparator.json",
+      "blob": "3f81d06473f44ae9bbd14be33f6dd96aea17d1d8"
+    },
+    {
+      "path": "GroupApproximation/Monsters/ExplicitLinearModel.lean",
+      "blob": "9d99622679a5f32fda490e43cfab2ce2d31f8980"
+    },
+    {
+      "path": "GroupApproximation/Sofic/LiteralNonMFCoreEndpoint.lean",
+      "blob": "3d215a0dd0ce7030596d3b575b004fd2f42143da"
+    },
+    {
+      "path": "GroupApproximation/Sofic/LiteralNonMFLinearWitness.lean",
+      "blob": "51437f85763e17d3c65508873b8fc5cc9afe605e"
+    },
+    {
+      "path": "GroupApproximation/Sofic/LiteralSoficAssembly.lean",
+      "blob": "0edda48cfb9bc98027724846c2d18fc1571acdfa"
+    },
+    {
+      "path": "GroupApproximation/Sofic/LiteralBaseP13PropertyTBridge.lean",
+      "blob": "1f3f17558cc353882fc89fc1424b0d06afb5b0c1"
+    },
+    {
+      "path": "GroupApproximation/Sofic/MarkedCompressionSequentialKill.lean",
+      "blob": "d58c8713f6c101aa7751dc249028de55cf05da46"
+    },
+    {
+      "path": "GroupApproximation/Sofic/KazhdanCompressorCorner.lean",
+      "blob": "5a276f256c25353867f22c11df98054c0cb06bc0"
+    },
+    {
+      "path": "GroupApproximation/Sofic/NegativeCornerModel.lean",
+      "blob": "8e19e7ecfe28568ec9590782c3cd3832b6243d72"
+    },
+    {
+      "path": "GroupApproximation/Sofic/NormMFConsequences.lean",
+      "blob": "1e691fe053a88caf219ec09222ed10254c2abc55"
+    },
+    {
+      "path": "GroupApproximation/Meta/AxiomGuard.lean",
+      "blob": "4a75ec47d0266e5247c80337ab3d72b2e2101869"
+    }
+  ],
+  "shared_challenge_solution_equal": true,
+  "shared_block_chars": 8711,
+  "results": {
+    "passed": 48,
+    "checks": [
+      "base x^3",
+      "base y^3",
+      "base z^2",
+      "base (xz)^3",
+      "base (yz)^3",
+      "base (x^-1 z x y)^2",
+      "base (y^-1 z y x)^2",
+      "base (xy)^6",
+      "base commute 01",
+      "base commute 02",
+      "base commute 12",
+      "base conjugation 00",
+      "base conjugation 01",
+      "base conjugation 02",
+      "base conjugation 10",
+      "base conjugation 11",
+      "base conjugation 12",
+      "base conjugation 20",
+      "base conjugation 21",
+      "base conjugation 22",
+      "doubling translation 0",
+      "doubling translation 1",
+      "doubling translation 2",
+      "doubling rotation 0",
+      "doubling rotation 1",
+      "doubling rotation 2",
+      "translation inverse 0",
+      "translation inverse 1",
+      "translation inverse 2",
+      "scaled doubling inverse",
+      "v1 outside doubling range via entry 1/2",
+      "mod-two nonzero orbit size seven",
+      "mutated rotation rejected",
+      "exact Pauli mark -I",
+      "dilution decreases HS 8",
+      "dilution decreases HS 32",
+      "dilution decreases HS 128",
+      "dilution decreases HS 512",
+      "dilution decreases HS 2048",
+      "rotation scaled unitary 5",
+      "equal-rank leakage flip 5",
+      "rotation scaled unitary 13",
+      "equal-rank leakage flip 13",
+      "rotation scaled unitary 17",
+      "equal-rank leakage flip 17",
+      "rotation scaled unitary 25",
+      "equal-rank leakage flip 25",
+      "unequal-rank negative control"
+    ],
+    "binary_orbit": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "density": [
+      {
+        "n": 2,
+        "op": 2,
+        "hs_squared": 4
+      },
+      {
+        "n": 8,
+        "op": 2,
+        "hs_squared": 1
+      },
+      {
+        "n": 32,
+        "op": 2,
+        "hs_squared": 0.25
+      },
+      {
+        "n": 128,
+        "op": 2,
+        "hs_squared": 0.0625
+      },
+      {
+        "n": 512,
+        "op": 2,
+        "hs_squared": 0.015625
+      },
+      {
+        "n": 2048,
+        "op": 2,
+        "hs_squared": 0.00390625
+      }
+    ]
+  },
+  "lean_replay": "BLOCKED: no lean/lake in local runtime; direct git DNS failed; upstream full build failed and independent kernel pre-scan failed",
+  "upstream_runs": {
+    "prover": 49146477261,
+    "kernel": 49154897675
+  },
+  "status": "PARTIAL_EXACT_ARITHMETIC_PASS"
+}
