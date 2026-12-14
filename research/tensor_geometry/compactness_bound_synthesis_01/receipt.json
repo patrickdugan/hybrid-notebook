@@ -1,0 +1,30 @@
+{
+  "status": "CBS01_REFERENCE_PASS",
+  "exhaustive": {
+    "graphs": 19683,
+    "finite": 4625,
+    "escape": 15058,
+    "disconnected": 3645
+  },
+  "enumerator_checks": 203,
+  "rank_cut_checks": 26,
+  "adversarial_checks": 8,
+  "corpus": {
+    "total": 256,
+    "counts": {
+      "train": {
+        "bound": 82,
+        "escape": 46
+      },
+      "dev": {
+        "bound": 21,
+        "escape": 43
+      },
+      "test": {
+        "bound": 7,
+        "escape": 57
+      }
+    }
+  },
+  "compute": "CPU, no external solver or hardware"
+}
