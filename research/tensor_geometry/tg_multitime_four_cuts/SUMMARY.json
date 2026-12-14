@@ -1,0 +1,126 @@
+{
+  "status": "CERTIFIED_STRICT_NONDIAGONAL_SEPARATION",
+  "parent": "fcc6a58ddf4f6db467dd811e3a2e21d7e9543c9b",
+  "dimensions": [
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    3
+  ],
+  "caps": [
+    8,
+    4,
+    4,
+    8
+  ],
+  "binary_widths": [
+    3,
+    2,
+    2,
+    3
+  ],
+  "joint_dimension": 144,
+  "exact_coordinate_numerator": 48,
+  "exact_coordinate_acceptance": "1/3",
+  "certified_quantum_lower_numerator": "99/2",
+  "certified_quantum_lower_acceptance": "11/32",
+  "certified_quantum_upper_numerator": 56,
+  "certified_quantum_upper_acceptance": "7/18",
+  "absolute_gap": "1/96",
+  "relative_advantage": "33/32",
+  "coordinate_checks": {
+    "outer_count_arrays": 31,
+    "middle_relations_per_side": 70,
+    "distinct_marginals_per_side": 355,
+    "dot_products": 126025
+  },
+  "exact_radical_trace_scaled16": [
+    792,
+    0
+  ],
+  "four_cut": {
+    "profiles": 2373,
+    "old_certified": 2337,
+    "new_certified": 2365,
+    "newly_certified": 28,
+    "residual_intervals": 8,
+    "strict_raw_bridge": 0,
+    "strict_triple": 34,
+    "strict_layered": 2,
+    "brute_cases": 80,
+    "binary_packing_cases": 80,
+    "time_reversal_cases": 40
+  },
+  "numerical": {
+    "numpy": "2.3.5",
+    "starts": 160,
+    "profiles": 8,
+    "rounds": 40,
+    "inner_updates": 2,
+    "matched": 7,
+    "strict_candidates": 1,
+    "best": 49.50000000000018
+  },
+  "family": {
+    "scalar_checks": 22,
+    "coordinate_spectrum_checks": 116820,
+    "example": {
+      "s": 3,
+      "k": 2,
+      "a": 25,
+      "r": 3,
+      "c": 3,
+      "d": 1,
+      "U": 128,
+      "T": 16,
+      "W": 128,
+      "coordinate": 8350,
+      "layer": 8416
+    }
+  },
+  "local_clean_replay": {
+    "exact": "byte-identical",
+    "standalone": "byte-identical",
+    "numerical": "byte-identical in tested environment",
+    "node": "22.16.0"
+  },
+  "archive": {
+    "sha256": "d4ccb40b9a4ddaa0d3d7b03181642f77fd97a74036230c21c2efe3b60a646b98",
+    "git_blob": "61f08b24f784a7bd6bbb52e3b85d68180430d71c",
+    "bytes": 9303
+  },
+  "files": {
+    "witness_js": {
+      "sha256": "62cc9c7b156feb90223c7175258ee4d503e709aca66734ccab5a95344476f55d",
+      "git_blob": "0889613e3130275f7e2cba551581a11ae3c3be14"
+    },
+    "witness_receipt": {
+      "sha256": "bd8de275dcae68bdd7ddf1f110d265691a1385d26ded7ffdf0ef8d6a9717223e",
+      "git_blob": "7a8d7649a9b31d9aa1a2a15edf08447fe2d68de5"
+    },
+    "verify_js": {
+      "sha256": "b24d59dfc35e70a432b00b6885b3fb7ba3cceb47a3d121de499ff902d7e23317",
+      "git_blob": "cadb05c49cb16c3501f1b035416b7ae3dd91439e"
+    },
+    "search_py": {
+      "sha256": "2bccbd41ab956f812f101a51d043787a7fc8f8c6a71ec053ab8b067acd647acf",
+      "git_blob": "376ee2384654fd2216dc31a43cefaf8c2a2e917a"
+    },
+    "receipt": {
+      "sha256": "38273b9e16a151d53b79f9d2557cf3ba630f36648ac1733ad3c165dc67faef90",
+      "git_blob": "2bcdef306bec687574058b984b675e7d80c31014"
+    },
+    "numerical": {
+      "sha256": "1bd8a4785ae6144f485b841e46c904af19fda239321ec4ae4b543e98f9da0374",
+      "git_blob": "f62f91aa2e9919f7d5a08e55af347d7218969d8d"
+    }
+  },
+  "gpu_qpu_usage": 0,
+  "scope": "Strict non-diagonal advantage; unrestricted exact optimum, global three-cut conjecture, physical gate synthesis and Lean open"
+}
