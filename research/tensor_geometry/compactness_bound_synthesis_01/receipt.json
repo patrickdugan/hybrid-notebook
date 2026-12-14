@@ -13,16 +13,22 @@
     "total": 256,
     "counts": {
       "train": {
-        "bound": 82,
-        "escape": 46
+        "bound": 64,
+        "escape": 64,
+        "empty": 32,
+        "reachable": 32
       },
       "dev": {
-        "bound": 21,
-        "escape": 43
+        "bound": 32,
+        "escape": 32,
+        "reachable": 16,
+        "empty": 16
       },
       "test": {
-        "bound": 7,
-        "escape": 57
+        "bound": 32,
+        "escape": 32,
+        "empty": 16,
+        "reachable": 16
       }
     }
   },
