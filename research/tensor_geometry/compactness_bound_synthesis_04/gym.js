@@ -6,21 +6,20 @@ function ok(x,m){if(!x)throw Error("FAIL "+m);}
 function pop(x){let n=0;while(x){x&=x-1;n++;}return n;}
 
 function makeStates(model) {
-  const d=model.enumerate(3), S=[1,3],index=new Map(d.G.map((g,i)=>[model.key(g),i]));
-  const id=(g)=>index.get(model.key(g));
-  let bell=model.initial(3);
-  for(const g of [{type:"H",q:0},{type:"CX",q:0,t:1},{type:"CX",q:1,t:2},{type:"CX",q:0,t:1}])bell=model.gate(bell,g);
-  const target=id(bell);
-  ok(target!==undefined&&model.rankHeight(bell,1,3)===1&&model.rankHeight(bell,3,3)===1,"Bell target");
-  const amp=model.projector(bell,3);
-  ok(JSON.stringify(amp)===JSON.stringify(Array.from({length:8},(_,i)=>i===0||i===5?[1,0]:[0,0])),"explicit Bell amplitudes");
+  const d=model.enumerate(3),S=[1,3],parentAudit=model.verifyStates(d);
+  const amp=Array.from({length:8},(_,i)=>i===0||i===5?[1,0]:[0,0]);
+  const target=d.amps.findIndex(a=>JSON.stringify(a)===JSON.stringify(amp));
+  function step(i,label){const a=d.edges[i].find(e=>e.g.label===label);ok(a&&a.den===1,"parent deterministic gate");return a.to;}
+  let witness=0;for(const label of ["H0","CX0>1","CX1>2","CX0>1"])witness=step(witness,label);
+  ok(target>=0&&witness===target,"explicit Bell amplitudes and preparation");
   const zero=d.G.map(G=>[0,1,2].reduce((m,q)=>m|(G.some(g=>g[0]===0&&g[1]===(1<<q)&&g[2]===0)?1<<q:0),0));
-  const targetTerms=new Set(bell.map(a=>a.join(",")));
+  const targetTerms=new Set(d.G[target].map(a=>a.join(",")));
   const overlap=d.G.map(g=>Math.log2(g.filter(a=>targetTerms.has(a.join(","))).length));
-  const h=d.G.map(g=>S.map(s=>model.rankHeight(g,s,3)));
-  // Z = S^2. Its action is explicit, verified against the two primitive S transitions.
-  const z=d.G.map(g=>[0,1,2].map(q=>id(model.gate(model.gate(g,{type:"S",q}),{type:"S",q}))));
-  return {d,S,zero,overlap,h,z,target};
+  const h=d.h.map(row=>S.map(s=>row[d.cuts.indexOf(s)]));
+  ok(h[target].every(x=>x===1),"Bell target ranks");
+  // A single physical Z slot implements S squared, using two parent transitions.
+  const z=d.G.map((_,i)=>[0,1,2].map(q=>step(step(i,"S"+q),"S"+q)));
+  return {d,S,zero,overlap,h,z,target,parentAudit};
 }
 
 function build(base,schedule){
@@ -271,13 +270,11 @@ function audit(model){
     }
     row.frontier=frontier(g);results.push(row);
   }
-  return {status:"CBS04_REFERENCE_PASS",model:"3-qubit chain with explicit allocation, cut and phase",tariff_order:["slots","live_slots","crossing_CX","same_side_CX","switch","local","measurement"],results};
+  return {status:"CBS04_REFERENCE_PASS",model:"3-qubit chain with explicit allocation, cut and phase",parent_audit:b.parentAudit,tariff_order:["slots","live_slots","crossing_CX","same_side_CX","switch","local","measurement"],results};
 }
 
 if(typeof module!=="undefined"&&require.main===module){
- const fs=require("node:fs"),path=require("node:path");
- const source=fs.readFileSync(path.join(__dirname,"../compactness_bound_synthesis_03/gym.js"),"utf8");
- const parent=new Function(source+"\nreturn {enumerate,gate,initial,key,rankHeight,cuts,pop,measure,projector};")();
+ const parent=require("../compactness_bound_synthesis_03/gym.js");
  console.log(JSON.stringify(audit(parent),null,2));
 }
 if(typeof module!=="undefined")module.exports={audit,makeStates,build,solve,auditValue,witness,abstract,lowerAudit,ladder};
