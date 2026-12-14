@@ -1,7 +1,7 @@
 "use strict";
 // Sharp state bound for exact per-cycle canonical projection, plus
 // independent arithmetic and physical tests of the telescoping compiler.
-function preflight(Builder,make,study,receipt){
+function preflight(Builder,make,study,receipt,previous){
  const must=(x,m)=>{if(!x)throw Error(m);};
  const bits=(x,w)=>Array.from({length:w},(_,i)=>Math.floor(x/2**i)%2);
  const gcd=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b)[a,b]=[b,a%b];return a;};
@@ -72,12 +72,37 @@ function preflight(Builder,make,study,receipt){
    physical.push({n,W,cut,mode,cases:count,positive,negative,zero,gates:a.graph.g.length,free_bits:a.b.frees.length});
  }
  must(physical.reduce((s,x)=>s+x.negative,0)>0,"negative terms exercised");
- const row=receipt.matched_g7.at(-1),h=Math.log2(row.n),cut=Math.log2(row.prior_inverse_dyadic===316491344?32:16);
+ const row=receipt.matched_g7.at(-1),prev=previous.matched_g7.find(x=>x.n===row.n);
+ must(prev&&prev.dyadic_best.composite===row.prior_inverse_dyadic,"pinned prior baseline");
+ const h=Math.log2(row.n),cut=Math.log2(prev.dyadic_best.cut);
  // The previous dyadic compiler's report bounds the scaled absolute
  // sum at each node by 2^(2h + h log2 h), where h is local pair count.
  // Add exponents only over dyadic upper nodes.
  let bound=0;for(let l=cut+1;l<=h;l++)bound+=row.n+row.n/2*(l-1);
+ // Exact maximum for prior dyadic upper nodes: the identity realizes
+ // h singleton cycles, every outer mask leaves child identities, and
+ // all absolute interpolation terms are nonnegative.
+ function log2(x){const s=x.toString(2),k=Math.min(53,s.length);return s.length-k+Math.log2(parseInt(s.slice(0,k),2));}
+ const dyadicNodes=[];let exactDyadic=0,dyadicB=0;
+ for(let l=cut+1;l<=h;l++){
+   const pairs=2**(l-1),nodes=row.n/2**l;
+   let central=1n;for(let q=1;q<=pairs;q++)central=central*BigInt(pairs+q)/BigInt(q);
+   const common=central/2n;let bin=1n,sum=0n,signed=0n;
+   for(let q=1;q<=pairs;q++){
+     bin=bin*BigInt(pairs-q+1)/BigInt(q);
+     const den=BigInt(2*q-1),num=common*bin;
+     must(num%den===0n,"dyadic numerator");
+     const term=num/den*BigInt(q)**BigInt(pairs);
+     sum+=term;signed+=q%2?term:-term;
+   }
+   must(signed===1n<<BigInt(pairs-1),"exact dyadic singleton moment");
+   const nodeLog=log2(sum)-pairs+1;
+   exactDyadic+=nodes*nodeLog;dyadicB+=nodes*(2*pairs-1);
+   dyadicNodes.push({pairs,nodes,numerator_bit_length:sum.toString(2).length,normalized_max_log2:nodeLog});
+ }
+ must(dyadicB===prev.dyadic_best.normalization_exponent&&exactDyadic<=bound,"dyadic mass ledger");
  const mass={n:row.n,previous_inverse_dyadic_cutoff:2**cut,previous_dyadic_scaled_mass_log2_upper:bound,
+  previous_dyadic_exact_max_log2:exactDyadic,previous_dyadic_normalization_exponent:dyadicB,dyadicNodes,
   new_cutoff:row.best.cut,exact_max_log2:row.best.absolute_mass_log2,unscaled:true};
  return {status:"TELESCOPING_SHARP_STATE_PASS",ranks,ternary_inputs:ternary,subset,primitive_truth:phaseTruth,physical,mass,
   scope:"Rank obstruction is for an independent constant-label product factor that projects each individual orientation to the minimum-straight coloring. It does not lower-bound arbitrary cycle normalization or general circuits. Larger physical tests use fixed source assignments, not exhaustive contractions."};
@@ -85,5 +110,5 @@ function preflight(Builder,make,study,receipt){
 if(typeof module!=="undefined"&&module.exports)module.exports={preflight};
 if(typeof require!=="undefined"&&typeof module!=="undefined"&&require.main===module){
  const fs=require("fs"),{Builder}=require("./phase_builder.js"),{make}=require("./preflight.js"),study=require("./telescoping_normalizer.js").makeStudy(Builder,make),read=n=>JSON.parse(fs.readFileSync(__dirname+"/"+n,"utf8"));
- console.log(JSON.stringify(preflight(Builder,make,study,read("TELESCOPING_RECEIPT.json")),null,2));
+ console.log(JSON.stringify(preflight(Builder,make,study,read("TELESCOPING_RECEIPT.json"),read("MASKED_INVERSE_RECEIPT.json")),null,2));
 }
