@@ -10,48 +10,49 @@ noncomputable section
 
 variable {ι : Type*} [Fintype ι]
 
-def spectralCap (λ : ι → ℝ) (d : ℕ) (t : ℝ) : ℝ :=
-  t*d + ∑ i, max (λ i-t) 0
+def spectralCap (lam : ι → ℝ) (d : ℕ) (t : ℝ) : ℝ :=
+  t*d + ∑ i, max (lam i-t) 0
 
-theorem cap_nonneg (λ : ι → ℝ) (d : ℕ) (t : ℝ) (ht : 0 ≤ t) :
-    0 ≤ spectralCap λ d t := by
+theorem cap_nonneg (lam : ι → ℝ) (d : ℕ) (t : ℝ) (ht : 0 ≤ t) :
+    0 ≤ spectralCap lam d t := by
   unfold spectralCap
   exact add_nonneg (mul_nonneg ht (by positivity))
     (Finset.sum_nonneg (fun i _ => le_max_right _ _))
 
 /-- Elementary fractional spectral budget: each coordinate has capacity
 one and the total allocation is at most d. -/
-theorem spectral_budget (λ f : ι → ℝ) (d : ℕ) (t : ℝ) (ht : 0 ≤ t)
+theorem spectral_budget (lam f : ι → ℝ) (d : ℕ) (t : ℝ) (ht : 0 ≤ t)
     (hf0 : ∀ i, 0 ≤ f i) (hf1 : ∀ i, f i ≤ 1)
     (hs : ∑ i, f i ≤ d) :
-    ∑ i, λ i*f i ≤ spectralCap λ d t := by
-  have hp (i : ι) : λ i*f i ≤ t*f i+max (λ i-t) 0 := by
-    by_cases h : λ i≤t
+    ∑ i, lam i*f i ≤ spectralCap lam d t := by
+  have hp (i : ι) : lam i*f i ≤ t*f i+max (lam i-t) 0 := by
+    by_cases h : lam i≤t
     · rw [max_eq_right (sub_nonpos.mpr h),add_zero]
       exact mul_le_mul_of_nonneg_right h (hf0 i)
-    · have hz : 0 ≤ λ i-t := sub_nonneg.mpr (le_of_not_ge h)
+    · have hz : 0 ≤ lam i-t := sub_nonneg.mpr (le_of_not_ge h)
       rw [max_eq_left hz]
       have hh := mul_nonneg hz (sub_nonneg.mpr (hf1 i))
       nlinarith
   calc
-    (∑ i, λ i*f i) ≤ ∑ i, t*f i+max (λ i-t) 0 :=
+    (∑ i, lam i*f i) ≤ ∑ i, t*f i+max (lam i-t) 0 :=
       Finset.sum_le_sum (fun i _ => hp i)
-    _ = t*(∑ i, f i)+∑ i, max (λ i-t) 0 := by
+    _ = t*(∑ i, f i)+∑ i, max (lam i-t) 0 := by
       rw [Finset.sum_add_distrib,Finset.mul_sum]
-    _ ≤ spectralCap λ d t := by
+    _ ≤ spectralCap lam d t := by
       unfold spectralCap
-      exact add_le_add_right (mul_le_mul_of_nonneg_left hs ht) _
+      have h := mul_le_mul_of_nonneg_left hs ht
+      linarith
 
 /-- A top-set threshold certificate identifies the exact leading mass.
 When d exceeds the number of labels, take the whole set and t=0. -/
-theorem top_set_certificate [DecidableEq ι] (λ : ι → ℝ) (S : Finset ι)
+theorem top_set_certificate [DecidableEq ι] (lam : ι → ℝ) (S : Finset ι)
     (d : ℕ) (t : ℝ)
-    (hhi : ∀ i ∈ S, t ≤ λ i) (hlo : ∀ i ∉ S, λ i ≤ t)
+    (hhi : ∀ i ∈ S, t ≤ lam i) (hlo : ∀ i ∉ S, lam i ≤ t)
     (hc : t*(d:ℝ)=t*(S.card:ℝ)) :
-    spectralCap λ d t = ∑ i ∈ S, λ i := by
-  have he : (∑ i, max (λ i-t) 0) = ∑ i ∈ S, (λ i-t) := by
+    spectralCap lam d t = ∑ i ∈ S, lam i := by
+  have he : (∑ i, max (lam i-t) 0) = ∑ i ∈ S, (lam i-t) := by
     calc
-      (∑ i, max (λ i-t) 0) = ∑ i, if i∈S then λ i-t else 0 := by
+      (∑ i, max (lam i-t) 0) = ∑ i, if i∈S then lam i-t else 0 := by
         apply Finset.sum_congr rfl
         intro i _
         by_cases h : i∈S
@@ -62,39 +63,39 @@ theorem top_set_certificate [DecidableEq ι] (λ : ι → ℝ) (S : Finset ι)
   rw [he,Finset.sum_sub_distrib,Finset.sum_const,nsmul_eq_mul,hc]
   ring
 
-theorem weighted_cs (λ f g : ι → ℝ) (hλ : ∀ i, 0 ≤ λ i) :
-    (∑ i, λ i*f i*g i)^2 ≤
-      (∑ i, λ i*(f i)^2)*(∑ i, λ i*(g i)^2) := by
+theorem weighted_cs (lam f g : ι → ℝ) (hlam : ∀ i, 0 ≤ lam i) :
+    (∑ i, lam i*f i*g i)^2 ≤
+      (∑ i, lam i*(f i)^2)*(∑ i, lam i*(g i)^2) := by
   have h := Finset.sum_mul_sq_le_sq_mul_sq Finset.univ
-    (fun i => Real.sqrt (λ i)*f i) (fun i => Real.sqrt (λ i)*g i)
-  have he (i : ι) : (Real.sqrt (λ i)*f i)*(Real.sqrt (λ i)*g i)=λ i*f i*g i := by
+    (fun i => Real.sqrt (lam i)*f i) (fun i => Real.sqrt (lam i)*g i)
+  have he (i : ι) : (Real.sqrt (lam i)*f i)*(Real.sqrt (lam i)*g i)=lam i*f i*g i := by
     calc
-      _ = (Real.sqrt (λ i))^2*f i*g i := by ring
-      _ = _ := by rw [Real.sq_sqrt (hλ i)]
-  simp_rw [he,mul_pow,Real.sq_sqrt (hλ _)] at h
+      _ = (Real.sqrt (lam i))^2*f i*g i := by ring
+      _ = _ := by rw [Real.sq_sqrt (hlam i)]
+  simp_rw [he,mul_pow,Real.sq_sqrt (hlam _)] at h
   exact h
 
 variable {E M : Type*}
   [NormedAddCommGroup E] [InnerProductSpace ℂ E]
   [NormedAddCommGroup M] [InnerProductSpace ℂ M]
 
-def weightedEnergy (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
-    (K : E →ₗ[ℂ] M) : ℝ := ∑ i, λ i*‖K (b i)‖^2
+def weightedEnergy (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
+    (K : E →ₗ[ℂ] M) : ℝ := ∑ i, lam i*‖K (b i)‖^2
 
-def weightedAmplitude (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
-    (K : E →ₗ[ℂ] E) : ℂ := ∑ i, (λ i:ℂ)*⟪b i,K (b i)⟫_ℂ
+def weightedAmplitude (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
+    (K : E →ₗ[ℂ] E) : ℂ := ∑ i, (lam i:ℂ)*⟪b i,K (b i)⟫_ℂ
 
-theorem weighted_energy_nonneg (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
-    (K : E →ₗ[ℂ] M) (hλ : ∀ i, 0 ≤ λ i) :
-    0 ≤ weightedEnergy b λ K :=
-  Finset.sum_nonneg (fun i _ => mul_nonneg (hλ i) (sq_nonneg _))
+theorem weighted_energy_nonneg (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
+    (K : E →ₗ[ℂ] M) (hlam : ∀ i, 0 ≤ lam i) :
+    0 ≤ weightedEnergy b lam K :=
+  Finset.sum_nonneg (fun i _ => mul_nonneg (hlam i) (sq_nonneg _))
 
 /-- Projection proof of the weighted per-branch rank bound. -/
 theorem weighted_rank [FiniteDimensional ℂ E]
-    (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ) (hλ : ∀ i, 0 ≤ λ i)
+    (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ) (hlam : ∀ i, 0 ≤ lam i)
     (K : E →ₗ[ℂ] E) (d : ℕ) (t : ℝ) (ht : 0≤t)
     (hr : Module.finrank ℂ (LinearMap.range K)≤d) :
-    ‖weightedAmplitude b λ K‖^2 ≤ spectralCap λ d t * weightedEnergy b λ K := by
+    ‖weightedAmplitude b lam K‖^2 ≤ spectralCap lam d t * weightedEnergy b lam K := by
   classical
   let W := LinearMap.range K
   let w := stdOrthonormalBasis ℂ W
@@ -125,11 +126,11 @@ theorem weighted_rank [FiniteDimensional ℂ E]
   have hunit (i : ι) : f i ≤ 1 := by
     dsimp [f]
     exact (W.norm_orthogonalProjection_apply_le (b i)).trans_eq (b.norm_eq_one i)
-  have hcap := spectral_budget λ (fun i => (f i)^2) d t ht
+  have hcap := spectral_budget lam (fun i => (f i)^2) d t ht
     (fun i => sq_nonneg _) (fun i => by
       have hn : 0 ≤ f i := norm_nonneg _
       nlinarith [hunit i, mul_nonneg hn (sub_nonneg.mpr (hunit i))]) hsum
-  have htri : ‖weightedAmplitude b λ K‖ ≤ ∑ i, λ i*f i*g i := by
+  have htri : ‖weightedAmplitude b lam K‖ ≤ ∑ i, lam i*f i*g i := by
     unfold weightedAmplitude
     apply (norm_sum_le _ _).trans
     apply Finset.sum_le_sum
@@ -137,14 +138,14 @@ theorem weighted_rank [FiniteDimensional ℂ E]
     let z : W := ⟨K (b i),⟨b i,rfl⟩⟩
     have he : ⟪W.orthogonalProjection (b i), z⟫_ℂ = ⟪b i,K (b i)⟫_ℂ :=
       Submodule.inner_orthogonalProjection_eq_of_mem_right z (b i)
-    rw [norm_mul,Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg (hλ i),← he]
+    rw [norm_mul,Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg (hlam i),← he]
     rw [mul_assoc]
-    exact mul_le_mul_of_nonneg_left (norm_inner_le_norm _ _) (hλ i)
+    exact mul_le_mul_of_nonneg_left (norm_inner_le_norm _ _) (hlam i)
   calc
-    ‖weightedAmplitude b λ K‖^2 ≤ (∑ i, λ i*f i*g i)^2 :=
+    ‖weightedAmplitude b lam K‖^2 ≤ (∑ i, lam i*f i*g i)^2 :=
       pow_le_pow_left₀ (norm_nonneg _) htri 2
-    _ ≤ (∑ i, λ i*(f i)^2)*(∑ i, λ i*(g i)^2) := weighted_cs λ f g hλ
-    _ ≤ _ := mul_le_mul_of_nonneg_right hcap (weighted_energy_nonneg b λ K hλ)
+    _ ≤ (∑ i, lam i*(f i)^2)*(∑ i, lam i*(g i)^2) := weighted_cs lam f g hlam
+    _ ≤ _ := mul_le_mul_of_nonneg_right hcap (weighted_energy_nonneg b lam K hlam)
 
 def coordinateScale (μ : ι → ℝ) : EuclideanSpace ℂ ι →ₗ[ℂ] EuclideanSpace ℂ ι where
   toFun x := WithLp.toLp 2 (fun i => (μ i:ℂ)*x i)
@@ -196,18 +197,18 @@ theorem weighted_trace (b : OrthonormalBasis ι ℂ E) (μ : ι → ℝ)
 
 variable {I J : Type*} [Fintype I] [Fintype J]
 
-def overlapVector (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+def overlapVector (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
     (A : I → E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E) : EuclideanSpace ℂ (I×J) :=
-  WithLp.toLp 2 (fun h => weightedAmplitude b λ ((B h.2).comp (A h.1)))
+  WithLp.toLp 2 (fun h => weightedAmplitude b lam ((B h.2).comp (A h.1)))
 
-def weightedOverlap (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+def weightedOverlap (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
     (A : I → E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E) : ℝ :=
-  ‖overlapVector b λ A B‖^2
+  ‖overlapVector b lam A B‖^2
 
-theorem overlap_sq_sum (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+theorem overlap_sq_sum (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
     (A : I → E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E) :
-    weightedOverlap b λ A B =
-      ∑ a, ∑ j, ‖weightedAmplitude b λ ((B j).comp (A a))‖^2 := by
+    weightedOverlap b lam A B =
+      ∑ a, ∑ j, ‖weightedAmplitude b lam ((B j).comp (A a))‖^2 := by
   rw [weightedOverlap,EuclideanSpace.norm_sq_eq,Fintype.sum_prod_type]
   rfl
 
@@ -215,11 +216,11 @@ def basisVector (b : OrthonormalBasis ι ℂ E) (A : I → E →ₗ[ℂ] M)
     (B : J → M →ₗ[ℂ] E) (i : ι) : EuclideanSpace ℂ (I×J) :=
   WithLp.toLp 2 (fun h => ⟪b i,B h.2 (A h.1 (b i))⟫_ℂ)
 
-theorem overlap_vector_sum (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+theorem overlap_vector_sum (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
     (A : I → E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E) :
-    overlapVector b λ A B = ∑ i, (λ i:ℂ) • basisVector b A B i := by
+    overlapVector b lam A B = ∑ i, (lam i:ℂ) • basisVector b A B i := by
   ext h
-  change (∑ i, (λ i:ℂ)*⟪b i,B h.2 (A h.1 (b i))⟫_ℂ) = _
+  change (∑ i, (lam i:ℂ)*⟪b i,B h.2 (A h.1 (b i))⟫_ℂ) = _
   simp [basisVector]
 
 theorem basis_vector_norm_le (b : OrthonormalBasis ι ℂ E)
@@ -243,11 +244,11 @@ theorem basis_vector_norm_le (b : OrthonormalBasis ι ℂ E)
       _ ≤ 1 := by simpa only [b.norm_eq_one,one_pow] using hA (b i)
   nlinarith [norm_nonneg (basisVector b A B i)]
 
-theorem overlap_add (b : OrthonormalBasis ι ℂ E) (λ μ : ι → ℝ)
+theorem overlap_add (b : OrthonormalBasis ι ℂ E) (lam μ : ι → ℝ)
     (A : I → E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E) :
-    overlapVector b (fun i => λ i+μ i) A B =
-      overlapVector b λ A B + overlapVector b μ A B := by
-  simp only [overlap_vector_sum,Nat.cast_add,Complex.ofReal_add,add_smul,Finset.sum_add_distrib]
+    overlapVector b (fun i => lam i+μ i) A B =
+      overlapVector b lam A B + overlapVector b μ A B := by
+  simp only [overlap_vector_sum,Complex.ofReal_add,add_smul,Finset.sum_add_distrib]
 
 variable {κ : Type*} [Fintype κ]
 
@@ -282,8 +283,7 @@ theorem scaled_trace_cap [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
       simp only [← Finset.mul_sum]
       rw [Finset.sum_comm (f := fun j i => ‖B j (c i)‖^2)]
       simp_rw [hB,c.norm_eq_one,one_pow]
-      simp
-      ring
+      simp <;> ring
 
 theorem clipped_norm_bound [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
     (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
@@ -297,7 +297,8 @@ theorem clipped_norm_bound [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
   have hA' (x : E) : ∑ a, ‖A' a x‖^2≤t^2*‖x‖^2 :=
     (hA (diagonal b μ x)).trans (diagonal_norm_sq_le b μ t ht hμ0 hμ1 x)
   have he : ‖overlapVector b μ A B‖^2=TranscriptBound.overlap A' B := by
-    rw [← weightedOverlap,overlap_sq_sum]
+    change weightedOverlap b μ A B = TranscriptBound.overlap A' B
+    rw [overlap_sq_sum]
     unfold TranscriptBound.overlap
     simp only [weighted_trace,LinearMap.comp_assoc,A']
   have h := (scaled_trace_cap c A' B t hA' hB)
@@ -309,22 +310,22 @@ theorem clipped_norm_bound [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
 without an additional Schatten-norm axiom or decomposition theorem. -/
 theorem weighted_label_cap [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
     (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
-    (λ : ι → ℝ) (hλ : ∀ i, 0≤λ i) (t : ℝ) (ht : 0≤t)
+    (lam : ι → ℝ) (hlam : ∀ i, 0≤lam i) (t : ℝ) (ht : 0≤t)
     (A : I → E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E)
     (hA : ∀ x : E, ∑ a, ‖A a x‖^2≤‖x‖^2)
     (hB : ∀ y : M, ∑ j, ‖B j y‖^2=‖y‖^2) :
-    weightedOverlap b λ A B ≤ (spectralCap λ (Fintype.card κ) t)^2 := by
-  let μ (i : ι) := min (λ i) t
-  let ν (i : ι) := max (λ i-t) 0
-  have hsplit : λ=(fun i => μ i+ν i) := by
+    weightedOverlap b lam A B ≤ (spectralCap lam (Fintype.card κ) t)^2 := by
+  let μ (i : ι) := min (lam i) t
+  let ν (i : ι) := max (lam i-t) 0
+  have hsplit : lam=(fun i => μ i+ν i) := by
     funext i
     dsimp [μ,ν]
-    by_cases h : λ i≤t
+    by_cases h : lam i≤t
     · rw [min_eq_left h,max_eq_right (sub_nonpos.mpr h),add_zero]
     · rw [min_eq_right (le_of_not_ge h),max_eq_left (sub_nonneg.mpr (le_of_not_ge h))]
       ring
   have hm := clipped_norm_bound b c A B t ht μ
-    (fun i => le_min (hλ i) ht) (fun i => min_le_right _ _) hA hB
+    (fun i => le_min (hlam i) ht) (fun i => min_le_right _ _) hA hB
   have hn : ‖overlapVector b ν A B‖ ≤ ∑ i, ν i := by
     rw [overlap_vector_sum]
     apply (norm_sum_le _ _).trans
@@ -333,7 +334,7 @@ theorem weighted_label_cap [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
     rw [norm_smul,Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg (le_max_right _ _)]
     simpa only [mul_one] using mul_le_mul_of_nonneg_left
       (basis_vector_norm_le b A B hA hB i) (show 0≤ν i from le_max_right _ _)
-  have hh : ‖overlapVector b λ A B‖ ≤ spectralCap λ (Fintype.card κ) t := by
+  have hh : ‖overlapVector b lam A B‖ ≤ spectralCap lam (Fintype.card κ) t := by
     calc
       _ = ‖overlapVector b μ A B + overlapVector b ν A B‖ := by
         conv_lhs => rw [hsplit,overlap_add]
@@ -341,14 +342,14 @@ theorem weighted_label_cap [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
       _ ≤ _ := add_le_add hm hn
   exact pow_le_pow_left₀ (norm_nonneg _) hh 2
 
-def weightedInput (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+def weightedInput (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
     (A : I → E →ₗ[ℂ] M) : ℝ :=
-  ∑ a, weightedEnergy b λ (A a)
+  ∑ a, weightedEnergy b lam (A a)
 
-theorem weighted_decoder_energy (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+theorem weighted_decoder_energy (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
     (A : E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E)
     (hB : ∀ y : M, ∑ j, ‖B j y‖^2=‖y‖^2) :
-    ∑ j, weightedEnergy b λ ((B j).comp A) = weightedEnergy b λ A := by
+    ∑ j, weightedEnergy b lam ((B j).comp A) = weightedEnergy b lam A := by
   unfold weightedEnergy
   simp only [LinearMap.comp_apply]
   rw [Finset.sum_comm]
@@ -358,20 +359,20 @@ theorem weighted_decoder_energy (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ
 
 theorem weighted_label_rank [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
     (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
-    (λ : ι → ℝ) (hλ : ∀ i, 0≤λ i) (t : ℝ) (ht : 0≤t)
+    (lam : ι → ℝ) (hlam : ∀ i, 0≤lam i) (t : ℝ) (ht : 0≤t)
     (A : I → E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E)
     (hB : ∀ y : M, ∑ j, ‖B j y‖^2=‖y‖^2) :
-    weightedOverlap b λ A B ≤ spectralCap λ (Fintype.card κ) t * weightedInput b λ A := by
+    weightedOverlap b lam A B ≤ spectralCap lam (Fintype.card κ) t * weightedInput b lam A := by
   rw [overlap_sq_sum]
   unfold weightedInput
   calc
-    (∑ a, ∑ j, ‖weightedAmplitude b λ ((B j).comp (A a))‖^2) ≤
-      ∑ a, ∑ j, spectralCap λ (Fintype.card κ) t * weightedEnergy b λ ((B j).comp (A a)) := by
+    (∑ a, ∑ j, ‖weightedAmplitude b lam ((B j).comp (A a))‖^2) ≤
+      ∑ a, ∑ j, spectralCap lam (Fintype.card κ) t * weightedEnergy b lam ((B j).comp (A a)) := by
         apply Finset.sum_le_sum
         intro a _
         apply Finset.sum_le_sum
         intro j _
-        apply weighted_rank b λ hλ _ _ t ht
+        apply weighted_rank b lam hlam _ _ t ht
         have hs : LinearMap.range ((B j).comp (A a)) ≤ LinearMap.range (B j) := by
           rintro y ⟨x,rfl⟩
           exact ⟨A a x,rfl⟩
@@ -382,24 +383,24 @@ theorem weighted_label_rank [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
       congr 1
       apply Finset.sum_congr rfl
       intro a _
-      exact weighted_decoder_energy b λ (A a) B hB
+      exact weighted_decoder_energy b lam (A a) B hB
 
 variable {Z : Type*} [Fintype Z]
 
-def totalOverlap (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+def totalOverlap (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
     (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E) : ℝ :=
-  ∑ z, weightedOverlap b λ (A z) (B z)
+  ∑ z, weightedOverlap b lam (A z) (B z)
 
-theorem weighted_input_total (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+theorem weighted_input_total (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
     (A : Z → I → E →ₗ[ℂ] M)
     (hA : ∀ x : E, ∑ z, ∑ a, ‖A z a x‖^2=‖x‖^2) :
-    ∑ z, weightedInput b λ (A z) = ∑ i, λ i := by
+    ∑ z, weightedInput b lam (A z) = ∑ i, lam i := by
   unfold weightedInput weightedEnergy
-  have he : (∑ z, ∑ a, ∑ i, λ i*‖A z a (b i)‖^2) =
-      ∑ i, ∑ z, ∑ a, λ i*‖A z a (b i)‖^2 := by
+  have he : (∑ z, ∑ a, ∑ i, lam i*‖A z a (b i)‖^2) =
+      ∑ i, ∑ z, ∑ a, lam i*‖A z a (b i)‖^2 := by
     calc
-      (∑ z, ∑ a, ∑ i, λ i*‖A z a (b i)‖^2) =
-          ∑ z, ∑ i, ∑ a, λ i*‖A z a (b i)‖^2 := by
+      (∑ z, ∑ a, ∑ i, lam i*‖A z a (b i)‖^2) =
+          ∑ z, ∑ i, ∑ a, lam i*‖A z a (b i)‖^2 := by
         apply Finset.sum_congr rfl
         intro z _
         rw [Finset.sum_comm]
@@ -410,19 +411,19 @@ theorem weighted_input_total (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
 
 theorem weighted_ledger [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
     (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
-    (λ : ι → ℝ) (hλ : ∀ i, 0≤λ i) (t : ℝ) (ht : 0≤t)
+    (lam : ι → ℝ) (hlam : ∀ i, 0≤lam i) (t : ℝ) (ht : 0≤t)
     (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E)
     (hA : ∀ x : E, ∑ z, ∑ a, ‖A z a x‖^2=‖x‖^2)
     (hB : ∀ z y, ∑ j, ‖B z j y‖^2=‖y‖^2) :
-    totalOverlap b λ A B ≤ ∑ z, min
-      (spectralCap λ (Fintype.card κ) t * weightedInput b λ (A z))
-      ((spectralCap λ (Fintype.card κ) t)^2) := by
+    totalOverlap b lam A B ≤ ∑ z, min
+      (spectralCap lam (Fintype.card κ) t * weightedInput b lam (A z))
+      ((spectralCap lam (Fintype.card κ) t)^2) := by
   classical
   apply Finset.sum_le_sum
   intro z _
   apply le_min
-  · exact weighted_label_rank b c λ hλ t ht (A z) (B z) (hB z)
-  · apply weighted_label_cap b c λ hλ t ht (A z) (B z) _ (hB z)
+  · exact weighted_label_rank b c lam hlam t ht (A z) (B z) (hB z)
+  · apply weighted_label_cap b c lam hlam t ht (A z) (B z) _ (hB z)
     intro x
     have h : (∑ a, ‖A z a x‖^2) ≤ ∑ k, ∑ a, ‖A k a x‖^2 :=
       Finset.single_le_sum
@@ -436,22 +437,22 @@ theorem weighted_ledger [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
 for any nonnegative threshold. A top-set certificate makes L exact. -/
 theorem weighted_bound [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
     (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
-    (λ : ι → ℝ) (hλ : ∀ i, 0≤λ i) (hn : ∑ i, λ i=1) (t : ℝ) (ht : 0≤t)
+    (lam : ι → ℝ) (hlam : ∀ i, 0≤lam i) (hn : ∑ i, lam i=1) (t : ℝ) (ht : 0≤t)
     (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E)
     (hA : ∀ x : E, ∑ z, ∑ a, ‖A z a x‖^2=‖x‖^2)
     (hB : ∀ z y, ∑ j, ‖B z j y‖^2=‖y‖^2) :
-    totalOverlap b λ A B ≤ min (spectralCap λ (Fintype.card κ) t)
-      ((Fintype.card Z:ℝ)*(spectralCap λ (Fintype.card κ) t)^2) := by
-  have h := weighted_ledger b c λ hλ t ht A B hA hB
+    totalOverlap b lam A B ≤ min (spectralCap lam (Fintype.card κ) t)
+      ((Fintype.card Z:ℝ)*(spectralCap lam (Fintype.card κ) t)^2) := by
+  have h := weighted_ledger b c lam hlam t ht A B hA hB
   apply le_min
   · apply h.trans
     calc
-      _ ≤ ∑ z, spectralCap λ (Fintype.card κ) t * weightedInput b λ (A z) :=
+      _ ≤ ∑ z, spectralCap lam (Fintype.card κ) t * weightedInput b lam (A z) :=
         Finset.sum_le_sum (fun z _ => min_le_left _ _)
-      _ = _ := by rw [← Finset.mul_sum,weighted_input_total b λ A hA,hn,mul_one]
+      _ = _ := by rw [← Finset.mul_sum,weighted_input_total b lam A hA,hn,mul_one]
   · apply h.trans
     calc
-      _ ≤ ∑ _z : Z, (spectralCap λ (Fintype.card κ) t)^2 :=
+      _ ≤ ∑ _z : Z, (spectralCap lam (Fintype.card κ) t)^2 :=
         Finset.sum_le_sum (fun z _ => min_le_right _ _)
       _ = _ := by simp
 
@@ -459,17 +460,17 @@ theorem weighted_bound [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
 threshold satisfy the explicit finite certificate. -/
 theorem top_set_bound [DecidableEq ι] [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
     (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
-    (λ : ι → ℝ) (hλ : ∀ i, 0≤λ i) (hn : ∑ i, λ i=1)
+    (lam : ι → ℝ) (hlam : ∀ i, 0≤lam i) (hn : ∑ i, lam i=1)
     (S : Finset ι) (t : ℝ) (ht : 0≤t)
-    (hhi : ∀ i ∈ S, t≤λ i) (hlo : ∀ i ∉ S, λ i≤t)
+    (hhi : ∀ i ∈ S, t≤lam i) (hlo : ∀ i ∉ S, lam i≤t)
     (hc : t*(Fintype.card κ:ℝ)=t*(S.card:ℝ))
     (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E)
     (hA : ∀ x : E, ∑ z, ∑ a, ‖A z a x‖^2=‖x‖^2)
     (hB : ∀ z y, ∑ j, ‖B z j y‖^2=‖y‖^2) :
-    totalOverlap b λ A B ≤ min (∑ i ∈ S, λ i)
-      ((Fintype.card Z:ℝ)*(∑ i ∈ S, λ i)^2) := by
-  have h := weighted_bound b c λ hλ hn t ht A B hA hB
-  rw [top_set_certificate λ S (Fintype.card κ) t hhi hlo hc] at h
+    totalOverlap b lam A B ≤ min (∑ i ∈ S, lam i)
+      ((Fintype.card Z:ℝ)*(∑ i ∈ S, lam i)^2) := by
+  have h := weighted_bound b c lam hlam hn t ht A B hA hB
+  rw [top_set_certificate lam S (Fintype.card κ) t hhi hlo hc] at h
   exact h
 
 end
