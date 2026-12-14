@@ -1,0 +1,93 @@
+{
+  "study": "TGB-MT15",
+  "parent": "37fc9f79b0ce9baaf78221d33edb326b5abc1f80",
+  "verdict": "PHASE_CANCELLED_ARITHMETIC_FIXED_DEADLINE_SEPARATION",
+  "fidelity": "11/32",
+  "unrestricted_upper": "7/18",
+  "cut_widths": [
+    3,
+    2,
+    2,
+    3
+  ],
+  "histories": 288,
+  "signed_subtraction": {
+    "ticks": 25,
+    "previous_ticks": 56,
+    "candidates": 128,
+    "positive_candidates": 4,
+    "selected_variants": [
+      0,
+      1,
+      1
+    ],
+    "exact_padded_columns": 12
+  },
+  "rc_oa": {
+    "gauges": 576,
+    "rc_ticks": 44,
+    "oa_ticks": 53,
+    "subset_states": 12870
+  },
+  "mean_endpoint_ticks": "2231/6",
+  "mean_endpoint_volume": "5387/3",
+  "worst_endpoint_ticks": 379,
+  "worst_endpoint_volume": 1823,
+  "peak": 6,
+  "base_counts": {
+    "MEASURE": 9,
+    "RESET": 9,
+    "RY": 92,
+    "CX": 163,
+    "RZ": 89
+  },
+  "event_window": {
+    "mixture_endpoint_volume": "1013491/582",
+    "residence_slope": "940/97",
+    "first_integer_win_against_all_coordinate": 5631,
+    "first_integer_win_against_direct": 4935
+  },
+  "absolute_deadline": {
+    "windows": [
+      111,
+      75,
+      45,
+      102,
+      46
+    ],
+    "endpoint_ticks": 379,
+    "quantum_endpoint_volume": "5867/3",
+    "dephase_endpoint_volume": "1544/3",
+    "peak": 7,
+    "mixed_endpoint_volume": "556130/291",
+    "threshold": "55613/9",
+    "first_integer_win": 6180
+  },
+  "exact_core_inner_products": 278,
+  "exact_cyclic_completeness_entries": 306,
+  "exact_rg_completeness_entries": 36,
+  "all_history_replays": 288,
+  "max_dense_acceptance_error": 3.885780586188048e-16,
+  "delta_archive": {
+    "git_blob": "49900923faf8d079c1b4a2df58b025d6f649486f",
+    "sha256": "8152f3a2282b86e42c8c27e7778beb39f4f9e39e0fd1abad15d6da133e8f8f54",
+    "bytes": 9924
+  },
+  "full_local_bundle": {
+    "git_blob": "3f67dc6d84149f236185d3963d34d34acb96aa03",
+    "sha256": "05072cbaab8e99fba7a1e56b8fa4dcb451999ec42438960be3a8651a1a4d0e03",
+    "bytes": 36375
+  },
+  "source_sha256": {
+    "mt15_py": "15345f3f0c28347f37157fbc162686227dea48cbcb4765dd0c4bcb5a4f73c372",
+    "rc_explore_py": "bfe8b713f039158d7493f0e2e6a14408a053d446931563dc30193e9e6bd6ac16"
+  },
+  "parent_gate_sha256": "3c211fdb8dd22b110254fa5b0f93d7809bbd81c795ab587c32119a9c0994c4e8",
+  "generated_sha256": "96ea86967f2611d534a1c1ed678b65d4a5b156b49bb2f80351d0b69b05424493",
+  "receipt_sha256": "1a045b16f23080c1aaa15a4b7000d71d91d018bfb711095609646e4f9c6ee976",
+  "receipt_git_blob": "73f89fda4f4ef7a34d2458d6890edf21d50959f7",
+  "ledger_check_git_blob": "d292b3ae6245106c497e7ca02438df5455516933",
+  "ledger_receipt_git_blob": "2fdce0d8c4500760c57f35e04025b373e979766b",
+  "clean_replay": "receipt, generated gates, JS receipt byte-identical",
+  "qpu_seconds": 0
+}
