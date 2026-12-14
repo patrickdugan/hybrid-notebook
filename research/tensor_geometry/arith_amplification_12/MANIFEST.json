@@ -1,0 +1,26 @@
+{
+  "schema": "arith-amplification-12/git-blob-manifest-v1",
+  "content_commit": "643cfa178939ab8f6c074df377640dc9a85da0c6",
+  "files": {
+    "README.md": "717bd990c6a67a08e22bf5b3e6cd03c060763dad",
+    "check.mjs": "b8b40a18ae1b215d6559143bdf9ee449b85494a4",
+    "receipt.json": "d4f94e33fa6de3551bc31a3c3148a0a969dcf2e4"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "gate": {
+    "conditional_CRT_split": "proved with explicit error, arbitrary periodic correlated context",
+    "whole_modular_circuit": "proved for fixed-modulus exact split circuits and compatible deterministic gates",
+    "homomorphic_transfer": "exact input-read transfer up to unconditional overlap error",
+    "high_quotient": "exact on divisible inputs; bounded carry error otherwise",
+    "small_overlap_leakage_bound": "disproved by symmetric-wall exact split with genuine high-digit mask",
+    "parameter_integration": "OPEN; CRT padding at fixed modulus does not imply original exact carry is bounded",
+    "actual_excess_sign": "OPEN",
+    "Lean": "not run; published source lemmas not independently certified"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs, compare receipt.json."
+}
