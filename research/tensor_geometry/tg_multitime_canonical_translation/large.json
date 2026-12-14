@@ -1,0 +1,61 @@
+{
+  "curve": "secp256k1",
+  "field_bits": 256,
+  "scalar_bits": 256,
+  "public_points_checked": 3,
+  "fixture_relation": "Q=3G for resource test only",
+  "scope": "exact one-translation resource count; no full large oracle or native gate execution",
+  "rows": [
+    {
+      "kind": "affine",
+      "scalar_wires": 512,
+      "point_wires": 512,
+      "public_addend_index": 1,
+      "peak": 6151,
+      "ticks": 605510522470,
+      "volume": 3638727569435204,
+      "counts": {
+        "X": 9827324908,
+        "CX": 149156870598,
+        "CCX": 446526326964,
+        "Z": 0
+      },
+      "field_calls": {
+        "offset": 20,
+        "square": 35728,
+        "mul": 35084,
+        "sub": 16
+      },
+      "allocations": 109092014,
+      "releases": 109090990,
+      "live": 1024
+    },
+    {
+      "kind": "compressed",
+      "scalar_wires": 512,
+      "point_wires": 257,
+      "public_addend_index": 1,
+      "peak": 7177,
+      "ticks": 2386807740189,
+      "volume": "15554385660256676",
+      "counts": {
+        "X": 38737424784,
+        "CX": 587946060893,
+        "CCX": 1760124254512,
+        "Z": 0
+      },
+      "field_calls": {
+        "square": 136392,
+        "mul": 142736,
+        "scale": 16,
+        "add": 8,
+        "offset": 36,
+        "neg": 8,
+        "sub": 20
+      },
+      "allocations": 428822712,
+      "releases": 428821943,
+      "live": 769
+    }
+  ]
+}
