@@ -114,6 +114,51 @@ function main(core,bell){
   stats.states=V.length;stats.maxFidelity=fmt(maxF);stats.posteriorTypes=posteriors.size;
   return {n:V.length,start,V,actions,S,tariff:t,stats};
  }
+ function reportAudit(g){
+   const S=g.S,noise=dist(S.noise),raw=dist(S.raw),ids=new Map(g.V.map((s,i)=>[JSON.stringify(s),i]));
+   let simultaneousReportActions=0,coinWords=0,parallelLaunchActions=0,posteriorChecks=0;
+   const decode=p=>p.rho.map(parse),mk=(age,depth,rho)=>({age,depth,rho:rho.map(fmt)}),fresh=()=>mk(0,0,raw);
+   const sort=xs=>xs.slice().sort((a,b)=>a.age-b.age||a.depth-b.depth||(a.rho.join(",")<b.rho.join(",")?-1:a.rho.join(",")>b.rho.join(",")?1:0));
+   function massMap(a){const m=new Map();for(const [v,w] of a.out)m.set(v,add(m.get(v)||Z,R(w,a.d)));return m;}
+   function check(a,m){const x=massMap(a);ok(x.size===m.size&&[...m].every(([v,p])=>x.has(v)&&cmp(x.get(v),p)===0),"independent joint law");}
+   for(let u=0;u<g.n-1;u++){
+     const s=g.V[u];if(!s.cells)continue;
+     const [a,b]=s.cells;
+     if(a.pending&&b.pending)for(const x of g.actions[u]){
+       const ks=x.label.split("|").map(l=>{ok(l==="REPORT"||l==="REPORT+GEN1","pre-report action");return Number(l.endsWith("GEN1"));});
+       ok(ks.length===2&&x.resources[1]===2*(2+ks[0]+ks[1])&&x.resources[2]===ks[0]+ks[1]&&2+ks[0]+ks[1]<=S.capacity,"reserved even on failure");
+       const m=new Map(),P=s.cells.map(c=>parse(c.pending.success)),Q=s.cells.map(c=>{const p=c.pending.source;return mk(p.age+1,p.depth,channel(decode(p),noise,1));});
+       for(let z=0;z<4;z++){
+         const bits=[z&1,z>>1],w=mul(bits[0]?P[0]:core.sub(O,P[0]),bits[1]?P[1]:core.sub(O,P[1]));
+         if(w[0]===0n)continue;
+         const d0=ks[0]?S.p[0][1]:1,d1=ks[1]?S.p[1][1]:1;
+         for(let i=0;i<d0;i++)for(let j=0;j<d1;j++){
+           const freshBits=[!!ks[0]&&i<S.p[0][0],!!ks[1]&&j<S.p[1][0]],cells=bits.map((v,k)=>({ready:sort([...(v?[Q[k]]:[]),...(freshBits[k]?[fresh()]:[])]),pending:null}));
+           const id=ids.get(JSON.stringify({cells}));ok(id!==undefined,"report state");
+           m.set(id,add(m.get(id)||Z,mul(w,R(1,d0*d1))));coinWords++;
+         }
+       }
+       check(x,m);simultaneousReportActions++;
+     }
+     if(S.delays.every(d=>d===1))for(const x of g.actions[u])if(x.resources[5]===2){
+       ok(x.out.length===1&&x.out[0][1]===x.d&&x.resources[1]===8,"two deterministic launches");
+       const next=g.V[x.out[0][0]],ls=x.label.split("|");ok(next.cells.every(c=>!!c.pending&&!c.ready.length),"two hidden reports");
+       for(let j=0;j<2;j++){
+         const [,basis,k]=ls[j].split(":"),src=s.cells[j].ready[Number(k)],dst=s.cells[j].ready[1-Number(k)],w=Array(4).fill(Z);
+         for(let i=0;i<4;i++)for(let k=0;k<4;k++){
+           let l=null;
+           if(basis==="bit"&&(i&1)===(k&1))l=(i&1)+2*((i^k)>>1);
+           if(basis==="phase"&&(i>>1)===(k>>1))l=((i^k)&1)+2*(i>>1);
+           if(l!==null)w[l]=add(w[l],mul(decode(src)[i],decode(dst)[k]));
+         }
+         const p=sum(w),rho=channel(w.map(z=>core.div(z,p)),noise,1),q=next.cells[j].pending;
+         ok(q.success===fmt(p)&&q.source.age===src.age+1&&q.source.depth===1+Math.max(src.depth,dst.depth)&&JSON.stringify(q.source.rho)===JSON.stringify(rho.map(fmt)),"independent launch posterior");posteriorChecks++;
+       }
+       parallelLaunchActions++;
+     }
+   }
+   return {simultaneousReportActions,coinWords,parallelLaunchActions,posteriorChecks};
+ }
  function specs(){
    const b={life:3,capacity:3,raw:[13,1,1,1],noise:[1,0,0,0],p:[[1,2],[3,4]],report:0,target:"18/25",delays:[1,1],depth:2};
    return [
@@ -129,6 +174,6 @@ function main(core,bell){
      {...b,name:"cap4-skew-full",capacity:4,mode:"full",delays:[0,1]}
    ];
  }
- return {build,specs};
+ return {build,specs,reportAudit};
 }
 if(typeof module!=="undefined")module.exports={main};
