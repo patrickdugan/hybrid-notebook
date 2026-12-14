@@ -1,6 +1,6 @@
 # HN-MATH-05: simultaneous memory and classical-transcript obstruction
 
-Status: ANALYTIC_PROOF_AND_EXACT_REGRESSION_PASS / LEAN_CANDIDATE.
+Status: HN_MATH_05_LEAN_VERIFIED / EXACT_REGRESSION_PASS.
 
 ## 1. Model and scope
 
@@ -122,7 +122,7 @@ already verified MemoryFidelity module at commit
 linear maps and norm identities. The strict gate recompiles the 12
 dependency declarations and checks all new declarations under the
 standard axiom allowlist (propext, Classical.choice, Quot.sound).
-Until this gate succeeds, the Lean companion is a candidate.
+The strict gate passed all 12 new declarations and all 12 imported declarations.
 
     node research/hn_math_05/exact_regression.mjs > /tmp/transcript.json
     cmp /tmp/transcript.json research/hn_math_05/receipt.json
@@ -134,6 +134,19 @@ The three prior documentation-head CI runs (PRs 187, 196, 197)
 were confirmed green before this branch. Prior cumulative strict
 declaration count: 219.
 
-Next: finish strict replay, then investigate weighted-source
-necessary conditions and characterize assumptions for compositional
-transcript accounting. No benchmark entrant or device is instantiated.
+Next: formalize weighted-source necessary conditions and characterize assumptions for compositional transcript accounting. No benchmark entrant or device is instantiated.
+
+## Verified checkpoint
+
+[Workflow 49390299912](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49390299912)
+passed at 6ac5f1c3b583353cd8018c4e09e799a20468acf5. The
+[Lean receipt](lean_receipt.json) records all twelve audited
+declarations, source identities and permitted axioms. The initial
+strict replay had two lint diagnostics (unused finite-dimensional
+instance and unused basis argument), both repaired. The exact
+regression passed in the successful run.
+
+A separate analytic weighted-source extension is available at
+[HN-MATH-05B](https://github.com/patrickdugan/hybrid-notebook/blob/5459491b4803f6580112fe57aab10e11f2c2889b/research/hn_math_05_weighted/REPORT.md).
+Its spectral and Schatten-norm proof remains outside the accepted
+Lean declaration count.
