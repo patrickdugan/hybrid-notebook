@@ -14,6 +14,16 @@ function main(core,model,asyncModel,timers,cp,fixed,pipeline,receipt16){
    const {g,spec,frozen}=graph(name);ok(frozen,"frozen CBS16 row");
    return {status:"CBS17_CASE_PASS",name,spec,deadlines,result:pipeline.compare(g,deadlines,frozen)};
  }
+ function arm(name,mode,baseline=null){
+   const {g,spec,frozen}=graph(name),a=pipeline.prepare(g,mode);
+   ok(a.certificate.lower.length===frozen.certificate.lower.length&&a.certificate.lower.every((x,i)=>x===frozen.certificate.lower[i]),"frozen all-state continuation");
+   const r=pipeline.run(a,deadlines,baseline?.result.rows||null);
+   for(const row of r.rows){
+     const d=frozen.deadlines.find(x=>x.H===row.H);
+     if(d)ok(row.max.p===d.p&&row.max.cost===(d.c??d.cost),"frozen deadline");
+   }
+   return {status:"CBS17_ARM_PASS",name,spec,deadlines,mode,result:r,certificate:a.certificate,stationaryCompiler:a.Q?{work:a.Q.work,checks:a.Q.checks,trace:a.Q.trace}:null};
+ }
  function controls(){return {status:"CBS17_CONTROLS_PASS",fixedBasis:fixed.audit(),coupling:cp.controls(),random:pipeline.randomAudit()};}
  function proof(name){
    const {g}=graph(name),a=pipeline.prepare(g,"coupled");
@@ -37,7 +47,7 @@ function main(core,model,asyncModel,timers,cp,fixed,pipeline,receipt16){
    const med=(a,k)=>a.map(x=>x[k]).sort((a,b)=>a-b)[1];
    return {name,scope:"prebuilt graph and checked winning set; includes continuation solving, compiler, coupling discovery/verification, prefix DP, all concrete witnesses and label checks; three rotating samples; diagnostic only",node:process.version,arms:Object.fromEntries(arms.map(m=>[m,{cpu_ms:med(samples[m],"cpu_ms"),wall_ms:med(samples[m],"wall_ms"),samples:samples[m]}]))};
  }
- return {run,controls,proof,bench,cases};
+ return {run,arm,controls,proof,bench,cases};
 }
 if(typeof module!=="undefined"&&require.main===module){
  const core=require("../compactness_bound_synthesis_08/rational.js");
@@ -47,6 +57,10 @@ if(typeof module!=="undefined"&&require.main===module){
  const app=main(core,model,asyncModel,timers,cp,fixed,pipeline,old),cmd=process.argv[2],name=process.argv[3];
  if(cmd==="controls")console.log(JSON.stringify(app.controls()));
  else if(cmd==="case")console.log(JSON.stringify(app.run(name)));
+ else if(cmd==="arm"){
+   const mode=process.argv[4],baseline=mode==="direct"?null:require("./"+name+"-direct.json");
+   console.log(JSON.stringify(app.arm(name,mode,baseline)));
+ }
  else if(cmd==="proof")console.log(JSON.stringify(app.proof(name)));
  else if(cmd==="bench")console.log("CBS17_TIMING "+JSON.stringify(app.bench(name)));
  else throw Error("usage: controls | case NAME | proof NAME | bench NAME");
