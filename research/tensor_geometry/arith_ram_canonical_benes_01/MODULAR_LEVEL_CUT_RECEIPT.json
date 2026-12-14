@@ -12484,6 +12484,1181 @@
       "structured_bound": 8
     }
   ],
+  "tagGraphs": [
+    {
+      "g": 2,
+      "w": 3,
+      "schedule": "P",
+      "gates": 339,
+      "wires": 487,
+      "free": 10,
+      "modules": 7
+    },
+    {
+      "g": 2,
+      "w": 3,
+      "schedule": "S",
+      "gates": 303,
+      "wires": 443,
+      "free": 8,
+      "modules": 7
+    },
+    {
+      "g": 3,
+      "w": 4,
+      "schedule": "PP",
+      "gates": 1898,
+      "wires": 2746,
+      "free": 44,
+      "modules": 21
+    },
+    {
+      "g": 3,
+      "w": 4,
+      "schedule": "SS",
+      "gates": 1572,
+      "wires": 2304,
+      "free": 32,
+      "modules": 21
+    },
+    {
+      "g": 3,
+      "w": 4,
+      "schedule": "PS",
+      "gates": 1826,
+      "wires": 2658,
+      "free": 40,
+      "modules": 21
+    },
+    {
+      "g": 4,
+      "w": 5,
+      "schedule": "PPP",
+      "gates": 8072,
+      "wires": 11760,
+      "free": 152,
+      "modules": 57
+    },
+    {
+      "g": 4,
+      "w": 5,
+      "schedule": "SSS",
+      "gates": 6320,
+      "wires": 9292,
+      "free": 104,
+      "modules": 57
+    },
+    {
+      "g": 4,
+      "w": 5,
+      "schedule": "PSP",
+      "gates": 7564,
+      "wires": 11052,
+      "free": 136,
+      "modules": 57
+    },
+    {
+      "g": 5,
+      "w": 6,
+      "schedule": "PPPP",
+      "gates": 29392,
+      "wires": 43040,
+      "free": 464,
+      "modules": 145
+    },
+    {
+      "g": 5,
+      "w": 6,
+      "schedule": "SSSS",
+      "gates": 22020,
+      "wires": 32456,
+      "free": 304,
+      "modules": 145
+    },
+    {
+      "g": 5,
+      "w": 6,
+      "schedule": "PSPS",
+      "gates": 26904,
+      "wires": 39520,
+      "free": 400,
+      "modules": 145
+    }
+  ],
+  "tagPhysical": [
+    {
+      "schedule": "P",
+      "cuts": [],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 0,
+      "damage_bits": 0,
+      "rows": [],
+      "raw_source_bound": 10,
+      "structured_bound": 6,
+      "best_bound": 6
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        0
+      ],
+      "absolute": 2,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        27
+      ],
+      "absolute": 2,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        47
+      ],
+      "absolute": 2,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        66
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        85
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        111
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        133
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        152
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        171
+      ],
+      "absolute": 4,
+      "signed": 4,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        190
+      ],
+      "absolute": 2,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        209
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        228
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 9,
+      "best_bound": 9
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        247
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 9,
+      "best_bound": 9
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        266
+      ],
+      "absolute": 2,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        285
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        304
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 4,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 4
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 11,
+      "best_bound": 11
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        323
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 9,
+      "best_bound": 9
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        342
+      ],
+      "absolute": 4,
+      "signed": 4,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 9,
+      "best_bound": 9
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        361
+      ],
+      "absolute": 2,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 9,
+      "best_bound": 9
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        380
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 9,
+      "best_bound": 9
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        399
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 9,
+      "best_bound": 9
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        418
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 9,
+      "best_bound": 9
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        437
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "P",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 11,
+      "structured_bound": 9,
+      "best_bound": 9
+    },
+    {
+      "schedule": "P",
+      "cuts": [
+        456
+      ],
+      "absolute": 1,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 0,
+      "rows": [],
+      "raw_source_bound": 11,
+      "structured_bound": 7,
+      "best_bound": 7
+    },
+    {
+      "schedule": "S",
+      "cuts": [],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 0,
+      "damage_bits": 0,
+      "rows": [],
+      "raw_source_bound": 8,
+      "structured_bound": 8,
+      "best_bound": 8
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        0
+      ],
+      "absolute": 6,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        25
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        44
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        61
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        78
+      ],
+      "absolute": 6,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        102
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        122
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        139
+      ],
+      "absolute": 4,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        157
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        174
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        191
+      ],
+      "absolute": 5,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        208
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        225
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        242
+      ],
+      "absolute": 6,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        259
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        276
+      ],
+      "absolute": 4,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 2,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 2,
+          "bits": 2
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 11,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        294
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 1,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 1
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 10,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        311
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 1,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 1
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 10,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        328
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 1,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 1
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 10,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        345
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 1,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 1
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 10,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        362
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 1,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 1
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 10,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        379
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 1,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 1
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 10,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        396
+      ],
+      "absolute": 3,
+      "signed": 1,
+      "dirty_gadgets": 1,
+      "damage_bits": 1,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 1
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 10,
+      "best_bound": 9
+    },
+    {
+      "schedule": "S",
+      "cuts": [
+        413
+      ],
+      "absolute": 4,
+      "signed": 2,
+      "dirty_gadgets": 1,
+      "damage_bits": 1,
+      "rows": [
+        {
+          "path": "",
+          "arm": "S",
+          "h": 2,
+          "removed_edge_bound": 1,
+          "bits": 1
+        }
+      ],
+      "raw_source_bound": 9,
+      "structured_bound": 10,
+      "best_bound": 9
+    }
+  ],
   "local": {
     "cases": 392,
     "nontrivial": 333,

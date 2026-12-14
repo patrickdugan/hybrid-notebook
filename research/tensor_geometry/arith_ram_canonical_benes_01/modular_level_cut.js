@@ -7,7 +7,7 @@ function makeAudit(B,TABLE,make,M,core,cutAudit){
  const bits=(x,w)=>Array.from({length:w},(_,i)=>Math.floor(x/2**i)%2);
  const ports=(b,a)=>a.forEach(x=>b.port(x));
  const count=(a,f)=>a.reduce((s,x)=>s+f(x),0);
- function build(n,W,K,cut,schedule,mode){
+ function build(n,W,K,cut,schedule,mode,tagWidth=null,flagged=false){
    const modules=[],links=[],external=[],used=new Set();
    function externalToken(){const z={external:external.length};external.push(null);return z;}
    function block(inputs,fn,meta){
@@ -42,9 +42,18 @@ function makeAudit(B,TABLE,make,M,core,cutAudit){
      }
      return out;
    }
+   const flag=flagged?externalToken():null;
+   const target=tagWidth===null?[]:Array.from({length:n*tagWidth},()=>externalToken());
    const x=Array.from({length:n},()=>Array.from({length:W},()=>externalToken())),y=walk(x,[],"",schedule);
-   block(y.flat(),(b,a)=>{
-     const q=Array.from({length:n},(_,i)=>a.slice(i*W,(i+1)*W));for(let i=1;i<n;i++)b.pin(b.gt(q[i].slice(0,K),q[i-1].slice(0,K)),1);return [];
+   // An inactive condition must inspect original external records as well
+   // as sorted ones. For this explicit topology put an independent
+   // two-leg copy at the external record boundary when flagged.
+   must(!flagged,"modular flagged variant not implemented");
+   block([...y.flat(),...target],(b,a)=>{
+     const q=Array.from({length:n},(_,i)=>a.slice(i*W,(i+1)*W));
+     if(tagWidth===null){for(let i=1;i<n;i++)b.pin(b.gt(q[i].slice(0,K),q[i-1].slice(0,K)),1);}
+     else for(let i=0;i<n;i++){q[i].slice(0,K).forEach((v,j)=>b.pin(v,bits(i,K)[j]));q[i].slice(K).forEach((v,j)=>b.eq(v,a[n*W+i*tagWidth+j]));}
+     return [];
    },{path:"",kind:"terminal",size:n});
    must(external.every(x=>x!==null)&&links.length===count(modules,x=>x.no),"all interfaces consumed");
    return glue(modules,links,external,n,W,cut,schedule);
@@ -59,9 +68,7 @@ function makeAudit(B,TABLE,make,M,core,cutAudit){
    // logical outputs. Logical signals can already be joined by an earlier
    // interface, so allow idempotent logical unions.
    for(const [a,b] of links){p.join(portWire(a),portWire(b));const x=portSignal(a),y=portSignal(b);if(l.root(x)!==l.root(y))l.join(x,y);}
-   const li=l.ids(),pi=p.ids(),wmap=Array(Math.max(...pi)+1).fill(-1),owners=Array(wmap.length).fill(null);
-   // For small literal audits the arrays are bounded; avoid spread on
-   // larger arrays by using the maximum computed above only for n<=16.
+   const li=l.ids(),pi=p.ids(),wmap=Array(pi.reduce((a,b)=>Math.max(a,b),-1)+1).fill(-1),owners=Array(wmap.length).fill(null);
    const raw=[],physicalRaw=[],extra=[],frees=[],ins=external.map(x=>li[portSignal(x)]),ext=external.map(x=>pi[portWire(x)]);
    for(const m of modules){
      m.b.frees.forEach(x=>frees.push(li[m.lo+x]));
@@ -155,8 +162,23 @@ function makeAudit(B,TABLE,make,M,core,cutAudit){
        }
      }
    }
+   const tagGraphs=[],tagPhysical=[];
+   for(const g of [2,3,4,5])for(const schedule of [...new Set(["P".repeat(g-1),"S".repeat(g-1),Array.from({length:g-1},(_,i)=>i%2?"S":"P").join("")])]){
+     const n=2**g,w=g+1,z=build(n,g+w,g,2,schedule,"xor",w),m=M.model(n,g+w,g,2,schedule);
+     must(z.b.frees.length===m.free_bits&&z.g.g.length===m.total,"modular Tag cost");
+     tagGraphs.push({g,w,schedule,gates:z.g.g.length,wires:z.g.wmap.length,free:z.b.frees.length,modules:z.modules.length});
+     if(g===2){
+       const x=[1,2,3,0],t=[0,1,2,3],y=t.map(i=>x[i]),input=M.tagInput(g,w,x,t,y);
+       const ext=new Set(z.g.ports),internal=Array.from({length:z.g.wmap.length},(_,i)=>i).filter(i=>!ext.has(i));
+       for(const c of [[],...Array.from({length:24},(_,i)=>[internal[Math.floor(i*internal.length/24)]])]){
+         const a=cutAudit.orientedSum(z.b,z.g,z.oriented,input,c),v=budget(z,c);
+         must(a.absolute<=2**v.best_bound&&(!c.length?a.signed===1:true),"modular Tag cut");
+         tagPhysical.push({schedule,cuts:c,absolute:a.absolute,signed:a.signed,...v});
+       }
+     }
+   }
    const local=localFaults();
-   return {status:"MODULAR_FAULT_BOUND_PASS",graphs,physical,local,scope:"Literal independently lowered gadget graphs; per-gadget fault ledger is a worst-case bound for this topology, including arbitrary internal cuts. Physical enumeration n=4; larger graphs structurally audited."};
+   return {status:"MODULAR_FAULT_BOUND_PASS",graphs,physical,tagGraphs,tagPhysical,local,scope:"Literal independently lowered gadget graphs; per-gadget fault ledger is a worst-case bound for this topology, including arbitrary internal cuts. Physical enumeration n=4; larger graphs structurally audited."};
  }
  return {preflight,build,budget};
 }
