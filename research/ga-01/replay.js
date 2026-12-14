@@ -317,7 +317,7 @@ function replay(raw) {
   check("mutated rotation rejected",!eq(pow(mul(x,v[0]),3),one)||!eq(mul(mul(x,v[0]),v[1]),mul(v[0],mul(x,v[0]))));
   // A two-dimensional Pauli negative corner, padded with identity.
   const X=[[0n,1n],[1n,0n]], Z=[[1n,0n],[0n,-1n]];
-  const W=prod(Z,X,Z,X);check("exact Pauli mark -I",eq(W,scale(I(2),-2n/2n)));
+  const W=prod(Z,X,Z,X);check("exact Pauli mark -I",eq(W,scale(I(2),-1n)));
   const density=[2,8,32,128,512,2048].map(n=>({n,op:2,hs_squared:8/n}));
   for(let i=1;i<density.length;i++)check("dilution decreases HS "+density[i].n,density[i].hs_squared<density[i-1].hs_squared);
   // Equal-rank flip identity for exact rational planar rotations: numerator of leakage squared.
@@ -328,7 +328,8 @@ function replay(raw) {
     check("equal-rank leakage flip "+c,frob2(prod(Q,T,P))===frob2(prod(Q,Tt,P)));
   }
   // Strict one-sided inclusion with mismatched ranks.
-  check("unequal-rank negative control",eq(mul([[0n,0n],[0n,0n]],I(2)),[[0n,0n],[0n,0n]])&& !eq(I(2),[[1n,0n],[0n,0n]]));
+  const P0=[[1n,0n],[0n,0n]],Q0=I(2),Pc=[[0n,0n],[0n,1n]],Qc=[[0n,0n],[0n,0n]],zero=[[0n,0n],[0n,0n]];
+  check("unequal-rank negative control",eq(mul(Qc,P0),zero)&&!eq(mul(Pc,Q0),zero));
   return {passed:pass.length,checks:pass,binary_orbit:[...orbit].sort((a,b)=>a-b),density};
 }
 console.log(JSON.stringify(replay(raw),null,2));
