@@ -1,0 +1,25 @@
+{
+  "schema": "arith-amplification-05/git-blob-manifest-v1",
+  "content_commit": "609d690b49b5a371db88a50c89fc354106f636a8",
+  "files": {
+    "README.md": "9a49564eda05467a46f00feec48f402bca500519",
+    "check.mjs": "075f3ce7d1fc2965859e023f88d5fd1e11f79104",
+    "receipt.json": "1de39fbecf60b6e950b1dc50e8de167a3d472155"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "gate": {
+    "graded_virtual_algebra": "proved",
+    "directional_decoding": "proved",
+    "angular_conditional_alphabet_bound": "proved",
+    "weighted_budget_bound": "proved",
+    "direct_tagged_controller": "quadratic lower bound under controller-only and mirror-capacity assumptions",
+    "full_joint_excess_subquadratic_gate": "OPEN",
+    "Lean": "not run; unavailable locally"
+  },
+  "verification": "Fetch files at final commit, compare blob IDs, run node check.mjs and compare receipt.json."
+}
