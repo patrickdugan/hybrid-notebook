@@ -126,7 +126,7 @@ function main(){
  const kernels={};for(const [m,q] of [[16,2],[20,2],[24,2],[32,2],[40,2],[48,2],[64,2],[96,2],[32,3],[48,3],[64,3]])kernels[m+','+q]=kernel(m,q);
  // Bands selected around earlier arithmetic spectral estimates, no reference zeros in filters.
  // d=3/4 or 1, choose all these windows before evaluating.
- const bands=[[14,1],[21,1],[25,1],[30.5,.75],[33,.75],[37.5,.75],[41,.75],[43.5,.75]];
+ const bands=[[14,1],[21,1],[25,1],[30.5,.75],[33,.75],[37.5,.75],[41,.75],[43.25,.5]];
  const countResults=[];
  for(const [center,radius] of bands){
   const c=R(Math.round(4*center),4),d=R(Math.round(4*radius),4),left=sub(c,d),right=add(c,d);
@@ -168,7 +168,33 @@ function main(){
   ck(bestLow.integer_lower<=bestHigh.integer_upper,'nonempty count interval');
   countResults.push({center,radius,left,right,weight_min:wmin,weight_max:wmax,alias_upper:alias,lower:bestLow,upper:bestHigh,all_lower:low,all_upper:upper});
  }
- return {schema:'ATD-09/v1',checks,scale:S,quantization_scale:Q,width_denominator:16,constants:{pi,gamma,ln2,lnpi,h_i_half:hp,pole_multiplier:CE},sieve_limit:limit,prime_powers:pr.length,step_denominator:32,max_interval_width_units:maxWidth,cauchy_error_units:cauchyError,C,B,certs,indefinite_control:toy,verified_height:'3000000000000',moment_tail_bound:tailMoment,countResults,scope:'Exact interval arithmetic; band counts use published partial RH verification to 3e12 and analytic tail and alias bounds. No global RH assumption or proof.'};
+
+ // Gap coverage: tile the complement of the eight bands in [0,44]
+ // into closed subintervals of width <=1/2, and use a nonnegative kernel
+ // majorant. Each is checked independently, without assuming any counts.
+ const gapResults=[];
+ const cover=[0,...bands.flatMap(([c,d])=>[c-d,c+d]),44];
+ for(let j=0;j<cover.length-1;j+=2){
+  const start=Math.round(cover[j]*4),end=Math.round(cover[j+1]*4);
+  for(let l=start;l<end;l+=2){
+   const r=Math.min(l+2,end),c=R(l+r,8),d=R(r-l,8),right=R(r,4);
+   const wmin=power(sincI(by(right,16)),4);
+   ck(wmin[0]>0n,'gap positive weight');
+   const cosines=Array.from({length:193},(_,k)=>cosI(by(times(c,k),32)));
+   let best=null;
+   for(const [name,k] of Object.entries(kernels)){
+    const [m,q]=name.split(',').map(Number);
+    if(k.D>192)continue;
+    let z=zero;
+    for(let j=-k.D;j<=k.D;j++){let u=Math.abs(j);z=add(z,times(mul(Ctrue[u],cosines[u]),k.v[j+k.D]));}
+    const E=div(z,R(k.den)),kernelMin=power(sincI(by(times(d,m),64)),2*q),bound=div(E,mul(wmin,kernelMin));
+    if(best===null||bound[1]<best.count_bound[1])best={kernel:name,count_bound:bound,integer_upper:fl(bound[1],S)};
+   }
+   gapResults.push({left:l/4,right:r/4,...best});
+  }
+ }
+ ck(gapResults.every(r=>r.integer_upper>=0n),'nonnegative gap count upper');
+ return {schema:'ATD-09/v1',checks,scale:S,quantization_scale:Q,width_denominator:16,constants:{pi,gamma,ln2,lnpi,h_i_half:hp,pole_multiplier:CE},sieve_limit:limit,prime_powers:pr.length,step_denominator:32,max_interval_width_units:maxWidth,cauchy_error_units:cauchyError,C,B,certs,indefinite_control:toy,verified_height:'3000000000000',moment_tail_bound:tailMoment,countResults,gapResults,scope:'Exact interval arithmetic; band counts use published partial RH verification to 3e12 and analytic tail and alias bounds. No global RH assumption or proof.'};
 }
 
 function serialize(v){return JSON.stringify(v,(_,x)=>typeof x==='bigint'?String(x):x,2)+'\n';}
