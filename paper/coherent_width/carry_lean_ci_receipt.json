@@ -1,0 +1,43 @@
+{
+  "status": "PASS_HOSTED_LEAN_KERNEL_CERTIFICATE",
+  "run_id": 49223857414,
+  "run_url": "https://github.com/patrickdugan/hybrid-notebook/actions/runs/49223857414",
+  "tested_commit": "c418334ca66da1d53d41b021bc0cd87169a18eec",
+  "lean_source": "paper/coherent_width/CarryPrimitiveCertificate.lean",
+  "lean_blob": "39eee843d3d7ab497837e9046a87bfa7d49e2a66",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "scope": "28 explicit integer lift and product containment identities, nine paths, three arbitrary-repeat paths, block pairings, nonzero sign recurrence. Does not formalize the semantic row-space lift lemma or tensor ideal theorem.",
+  "jobs": [
+    {
+      "id": 151431453286,
+      "name": "kernel-check",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install pinned Lean toolchain",
+          "conclusion": "success"
+        },
+        {
+          "name": "Kernel-check the integer pumping certificate",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}
