@@ -48,7 +48,8 @@ function makeStudy(Builder,TABLE,wordMake,routeInto,normalizer){
    const init=mem.map(v=>C(v));for(const a of open)init[a]=b.openWord(W);
    let n=1;while(n<7*cap)n*=2;const tb=Math.log2(n),K=tb+W+1,R=K+1+2*W;
    let pc=C(0),halted=b.con(0),pos=b.con(0),neg=b.con(0);
-   const records=[];let slot=0;
+   const records=[],checkTags={read_only:[],opcode:[],shift:[],guess_width:[],pc:[]};let slot=0;
+   const tagged=(name,a,c)=>{checkTags[name].push(b.g.length);imply(b,a,c);};
    function push(pad,addr,write,bef,aft){
      const key=[...b.conWord(slot++,tb),...b.mux(pad,addr,zero),pad];
      const pay=[b.anb(write,pad),...b.mux(pad,bef,zero),...b.mux(pad,aft,zero)];
@@ -56,21 +57,21 @@ function makeStudy(Builder,TABLE,wordMake,routeInto,normalizer){
    }
    for(let step=0;step<cap;step++){
      const active=b.not(halted),g=b.freeWord(W);
-     imply(b,active,b.gt(C(p.length/4),pc));
+     tagged("pc",active,b.gt(C(p.length/4),pc));
      const base=[b.con(0),b.con(0),...pc.slice(0,W-2)],faddrs=[base,add(b,base,one),add(b,base,two),add(b,base,three)],fetch=[];
      for(const a of faddrs){
        const f=b.freeWord(W);weq(b,f,b.mux(halted,lookup(b,a,init),zero));push(halted,a,b.con(0),f,f);fetch.push(f);
      }
      const [op,a,d,c]=fetch,fl=Array.from({length:15},(_,i)=>b.and(active,b.eqConst(op,i)));
      const [H,SET,G,LOAD,STORE,ADD,JZ,JUMP,SIGN,SUB,XOR,AND,SHL,SHR,LT]=fl;
-     imply(b,active,wor(b,fl));
+     tagged("opcode",active,wor(b,fl));
      const d0=b.eqConst(d,0),c0=b.eqConst(c,0);
      imply(b,H,b.and(b.gt(three,a),b.and(d0,c0)));
      for(const f of [SET,LOAD,STORE,JZ])imply(b,f,c0);
      for(const f of [JUMP,SIGN])imply(b,f,b.and(d0,c0));
-     imply(b,G,b.and(b.gt(C(W+1),d),c0));
+     tagged("guess_width",G,b.and(b.gt(C(W+1),d),c0));
      for(let k=0;k<W;k++){const allowed=b.and(G,b.gt(d,C(k)));imply(b,b.not(allowed),b.not(g[k]));}
-     const cLtW=b.gt(C(W),c);imply(b,SHL,cLtW);imply(b,SHR,cLtW);
+     const cLtW=b.gt(C(W),c);tagged("shift",SHL,cLtW);tagged("shift",SHR,cLtW);
      const r1a=b.or(STORE,b.or(JZ,SIGN)),r1b=wor(b,[LOAD,ADD,SUB,XOR,AND,SHL,SHR,LT]),use1=b.or(r1a,r1b);
      const a1=b.mux(r1a,d,a),v1=b.freeWord(W),pad1=b.not(use1);
      v1.forEach(x=>imply(b,pad1,b.not(x)));push(pad1,a1,b.con(0),v1,v1);
@@ -101,7 +102,7 @@ function makeStudy(Builder,TABLE,wordMake,routeInto,normalizer){
      // Parent W-bit ro_end is exact for all pinned fixtures. Handle an
      // all-read-only address space explicitly rather than wrapping M to 0.
      const addrLt=roEnd===M?b.con(1):b.gt(roWord,ai);
-     imply(b,b.and(real,wi),b.not(addrLt));imply(b,b.and(real,b.not(wi)),b.wordEq(bef,aft));
+     tagged("read_only",b.and(real,wi),b.not(addrLt));imply(b,b.and(real,b.not(wi)),b.wordEq(bef,aft));
      const initial=lookup(b,ai,init);
      if(i===0)imply(b,real,b.wordEq(bef,initial));
      else{
@@ -116,7 +117,7 @@ function makeStudy(Builder,TABLE,wordMake,routeInto,normalizer){
    }
    const graph=b.graph();
    must(traceBits===8*W*cap&&b.inputs.length===open.length*W,"source layout");
-   return {b,graph,records,sorted,traceBits,routingBits,prefix,firstSortSignal,afterSort,n,W,K,R,tb,arm,cut,aux,
+   return {b,graph,records,sorted,traceBits,routingBits,prefix,firstSortSignal,afterSort,n,W,K,R,tb,arm,cut,aux,checkTags,
      stats:{gates:graph.g.length,wires:graph.wmap.length,open_pins:graph.ports.length,trace_free_bits:traceBits,routing_free_bits:routingBits,total_free_bits:b.frees.length,padded_slots:n,record_bits:R,key_bits:K}};
  }
  // Independent operational semantics; trace-source words are emitted in
@@ -124,9 +125,9 @@ function makeStudy(Builder,TABLE,wordMake,routeInto,normalizer){
  // DFS enumerates every legal program guess path, not tensor auxiliaries.
  function enumerate(s,input,{allowIllegalWrite=false}={}){
    const {W,M,p,cap,roEnd,mem}=layout(s,input),out=[];
-   function dfs(step,pc,halt,sign,m,words){
-     if(step===cap){out.push({legal:true,sign:halt?sign:0,words});return;}
-     if(halt){dfs(step+1,pc,true,sign,m,[...words,...Array(8).fill(0)]);return;}
+   function dfs(step,pc,halt,sign,m,words,legal=true){
+     if(step===cap){out.push({legal,sign:halt?sign:0,words});return;}
+     if(halt){dfs(step+1,pc,true,sign,m,[...words,...Array(8).fill(0)],legal);return;}
      if(pc<0||pc>=p.length/4)return;
      const f=m.slice(4*pc,4*pc+4),[op,a,b,c]=f;
      if(op>14||op===0&&(a>2||b||c)||[1,2,3,4,6].includes(op)&&c||[7,8].includes(op)&&(b||c)||op===2&&b>W||[12,13].includes(op)&&c>=W)return;
@@ -149,13 +150,12 @@ function makeStudy(Builder,TABLE,wordMake,routeInto,normalizer){
          case 13:x=t[b];dst=a;val=Math.floor(x/2**c);break;
          case 14:x=t[b];y=t[c];dst=a;val=x<y?1:0;break;
        }
+       let ok=legal;
        if(dst!==null){
-         wb=t[dst];if(dst<roEnd){
-           if(allowIllegalWrite){out.push({legal:false,sign:0,words:[...words,g,...f,x,y,wb,...Array(8*(cap-step-1)).fill(0)]});}
-           continue;
-         }t[dst]=val;
+         wb=t[dst];if(dst<roEnd){if(!allowIllegalWrite)continue;ok=false;}
+         t[dst]=val;
        }
-       dfs(step+1,pc1,h,sg,t,[...words,g,...f,x,y,wb]);
+       dfs(step+1,pc1,h,sg,t,[...words,g,...f,x,y,wb],ok);
      }
    }dfs(0,0,false,0,mem,[]);return out;
  }
@@ -232,7 +232,10 @@ function makeStudy(Builder,TABLE,wordMake,routeInto,normalizer){
    const rows=[],mutations=[];let sourceChecks=0,counts=0,gateMatch=0,wordMatches=0,cancelCases=0;
    for(const s of fixture.specs){
      const arms={parent_mux:compile(s,"parent_mux"),bitonic_xor:compile(s,"bitonic_xor"),signed:compile(s,"telescope",2),hybrid:compile(s,"telescope",Math.min(16,2**Math.ceil(Math.log2(7*s.cap))))};
+     const hist={};for(const g of arms.parent_mux.graph.g)hist[g.kind]=(hist[g.kind]||0)+1;
+     const kinds=Object.keys(s.parent.gate_counts),histMatch=kinds.length===Object.keys(hist).length&&kinds.every(k=>hist[k]===s.parent.gate_counts[k]);
      const matched=arms.parent_mux.stats.gates===s.parent.num_gates&&arms.parent_mux.stats.wires===s.parent.num_wires;
+     must(matched&&histMatch,"exact pinned parent structural calibration "+s.name);
      // Do not quietly treat a gate-count difference as a semantic mismatch.
      if(matched)gateMatch++;
      const evals=[];
@@ -263,7 +266,7 @@ function makeStudy(Builder,TABLE,wordMake,routeInto,normalizer){
        }
        evals.push({input,expected,legal_paths:paths.length,signs:paths.map(x=>x.sign),canonical_section_totals:totals});
      }
-     rows.push({name:s.name,cap:s.cap,gate_count_matches_parent:matched,pinned_parent:{gates:s.parent.num_gates,wires:s.parent.num_wires},arms:Object.fromEntries(Object.entries(arms).map(([k,z])=>[k,z.stats])),evals});
+     rows.push({name:s.name,cap:s.cap,gate_count_matches_parent:matched,gate_histogram_matches_parent:histMatch,pinned_parent:{gates:s.parent.num_gates,wires:s.parent.num_wires},arms:Object.fromEntries(Object.entries(arms).map(([k,z])=>[k,z.stats])),evals});
    }
    // Add explicit stale-read, stale-before and post-halt padding
    // mutations using a path with a real write and a later dependent read.
@@ -298,7 +301,7 @@ function makeStudy(Builder,TABLE,wordMake,routeInto,normalizer){
    return {status:"FULL_SIGNED_RAM_PORT_PASS",programs:rows.length,pinned_program_input_matches:wordMatches,parent_gate_and_wire_exact_matches:gateMatch,canonical_section_program_input_checks:counts,physical_canonical_path_controls:sourceChecks,zero_cancellation_cases:cancelCases,rows,mutations,complete_cap_one_contractions:exact,aux,
     scope:"Full finite JS port of pinned Python G2 compiler; parent Python not modified or executed here. Exact support-pruned full physical contractions for two cap-one programs. Larger corpus counts use exhaustive legal guess paths and canonical physical representatives plus the pointwise sorter theorem; no generic full tensor contraction claimed."};
  }
- return {compile,enumerate,desired,evalCanonical,preflight,support};
+ return {compile,enumerate,desired,evalCanonical,preflight,support,inbits,traceBits};
 }
 if(typeof module!=="undefined"&&module.exports)module.exports={makeStudy};
 if(typeof require!=="undefined"&&typeof module!=="undefined"&&require.main===module){
