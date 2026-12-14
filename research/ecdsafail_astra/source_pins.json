@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "snapshot_date": "2026-12-14",
+  "track": "lean",
+  "upstream": {
+    "repository": "Layr-Labs/ecdsafail-lean",
+    "ref": "master",
+    "commit": "5289f893ab3417c5c2c13ac1fe4710528181b444",
+    "leaderboard": "https://www.yukon.org/ecdsafail-lean",
+    "source": "ECDSAAdd/Submission/Entrant/Main.lean",
+    "entry_lines": [
+      112572,
+      112574
+    ],
+    "entrant_blob": "2f7c9ff7f56b891d020df7bd35e911c49871578c",
+    "bounds": {
+      "qubits": 1518,
+      "toffoli": 2023508,
+      "measurements": 1514570,
+      "gateSlots": 72000000,
+      "score": 3071685144
+    },
+    "evidence": "Promoted public entrant bounds and dated leaderboard snapshot agree; independent complete entrant replay not run.",
+    "editable_prefix": "ECDSAAdd/Submission/Entrant/",
+    "lean": "4.28.0",
+    "mathlib": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+    "external_source_commit": "64b5a13aa249f1360846657392e6c66817b26d0f",
+    "frozen_blobs": {
+      "lean-toolchain": "ea6ca7fff3a830e0da25a6e2084636933696ab7d",
+      "lake-manifest.json": "f4e9ad3b10c5cd784676935c9d979893706a4fa4",
+      "ECDSAAdd/Challenge/Contract.lean": "2bea1956fff77d24434217c043edb10c2f8ea936",
+      "scripts/challenge/judge.lean": "943bc20eb0fae939f9ef50a7bda81eb7629a423",
+      "scripts/challenge/gate.py": "cb34e1f50c478e8114b7f18093fef37bcfa759c4",
+      "scripts/challenge/stage-entrant.py": "9ffafb62713e522a61b3fdf68322feac6469c779",
+      "ECDSAAdd/Framework/RecordedPaths.lean": "5e5ddf7837481c1ac09dc18dce0a18518e291a9b",
+      "ECDSAAdd/Framework/EncodedBudget.lean": "e2ea91f8501d88d5943d03be7bff1147ff06f59f",
+      "docs/CHALLENGE_RUNNER.md": "864068f8036e0828f9f2fd64422bf43c3e7d01a1"
+    },
+    "standard_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hosted_evaluation_limit_minutes": 120
+  },
+  "hybrid_notebook": {
+    "repository": "patrickdugan/hybrid-notebook",
+    "verified": [
+      {
+        "pr": 134,
+        "commit": "73f3de465e0d39c378d301ce2e3475a0347b030b",
+        "report": "research/ecdsafail02/README.md",
+        "receipt": "research/ecdsafail02/lean_receipt.json",
+        "declarations": 42,
+        "scope": "canonical encoding, coherent certificate lifting, prefix Gram, arbitrary linear no-bypass memory"
+      },
+      {
+        "pr": 136,
+        "commit": "634dcac1864500d92a2f7d0c04f9a1bd9b488bd3",
+        "report": "research/ecdsafail04/README.md",
+        "receipt": "research/ecdsafail04/lean_receipt.json",
+        "declarations": 36,
+        "scope": "rank/fidelity and integer-qubit support lower bounds; achievability analytic"
+      },
+      {
+        "pr": 185,
+        "commit": "e363254c9e55c663b621ceea5f27c95d0540ed8c",
+        "report": "research/ecdsafail06/README.md",
+        "receipt": "research/ecdsafail06/lean_receipt.json",
+        "declarations": 12,
+        "scope": "affine stopped-time and continuous integral lower bounds"
+      }
+    ],
+    "candidate": {
+      "pr": 187,
+      "commit": "fefcfbd38cdd31b2121cbf654385f0ff9ad76ea5",
+      "report": "research/ecdsafail07/README.md",
+      "run": 49308774740,
+      "status": "FAIL",
+      "note": "CyclicInstrument 27 clean reports; StoppedChannel elaboration/lint failure. Complete 55-target gate not accepted."
+    },
+    "transfer_leads": [
+      {
+        "id": "TGB-07",
+        "pr": 82,
+        "commit": "6ea3513a5fdd1b2c265629a047194abdcc982535",
+        "path": "research/tensor_geometry/tg07_budgeted_cfs/README.md",
+        "scope": "CPU fixture; public allocation-state scheduling under a hard cap; no transfer theorem"
+      },
+      {
+        "id": "TGB-02",
+        "pr": 76,
+        "commit": "f47641c28bd9d7b591f8bb12f8bd7cc34c48f904",
+        "path": "research/tensor_geometry/tg02_finite_transcript/README.md",
+        "scope": "finite-transcript mixed-branch resource contract; exact vs approximate distinction"
+      },
+      {
+        "id": "CARRY",
+        "pr": 105,
+        "commit": "e9e9d75315d93c66fc7f4dfd0a35933e53f66a09",
+        "path": "paper/coherent_width/CARRY_OBSTRUCTION.md",
+        "scope": "specific fixed-H tensor common-kernel obstruction; no general physical compression result"
+      },
+      {
+        "id": "ARITH-RAM-DIAGONAL-01",
+        "pr": 97,
+        "commit": "27e3ac6ee3b37507c572bd306ea588130e063bc5",
+        "path": "research/tensor_geometry/arith_ram_diagonal_01/REPORT.md",
+        "scope": "signed finite tensor witness auditing and formal companion; separate Lean version"
+      },
+      {
+        "id": "ROUTED-FIBER",
+        "pr": 110,
+        "commit": "9ca023d10e0578c59c0bf7d081c617a123c2b091",
+        "path": "research/tensor_geometry/arith_ram_canonical_benes_01/ROUTED_FIBER_REPORT.md",
+        "scope": "conditional routing/cut analysis; use only if matching premises established"
+      }
+    ]
+  },
+  "status": "PREPARATION_ONLY",
+  "full_entrant_replay": "NOT_RUN",
+  "physical_timing": "NOT_RUN",
+  "submission": "NOT_AUTHORIZED_OR_PERFORMED"
+}
