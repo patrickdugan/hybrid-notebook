@@ -101,7 +101,9 @@ function main(prev){
   {name:'one_1e-6',a:100,b:0},
   {name:'one_1e-4',a:10000,b:0},
   {name:'one_1e-2',a:1000000,b:0},
-  {name:'two_1e-4',a:10000,b:10000}
+  {name:'two_1e-4',a:10000,b:10000},
+  {name:'two_1e-2',a:1000000,b:1000000},
+  {name:'two_1e-1',a:10000000,b:10000000}
  ];
  const configs=[[17,2],[33,2],[65,2],[97,2],[65,1],[129,1]];
  function certify(v,n,stride){
