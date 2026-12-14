@@ -1,0 +1,91 @@
+{
+  "tests": [
+    "noncontractive anisotropic rotation",
+    "too-small upper",
+    "invalid transition",
+    "initial outside",
+    "indefinite metric",
+    "zero pivot PSD control"
+  ],
+  "fixture": {
+    "problem": {
+      "dimension": 2,
+      "vertices": [
+        {
+          "terminal": {
+            "offset": "1/2",
+            "linear": [
+              0,
+              "1/2"
+            ]
+          }
+        }
+      ],
+      "initial": {
+        "vertex": 0,
+        "state": [
+          1,
+          0
+        ]
+      },
+      "edges": [
+        {
+          "source": 0,
+          "target": 0,
+          "A": [
+            [
+              0,
+              -2
+            ],
+            [
+              "1/2",
+              0
+            ]
+          ],
+          "b": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "witness": {
+      "ellipsoids": [
+        {
+          "center": [
+            0,
+            0
+          ],
+          "metric": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      ],
+      "edgeMultipliers": [
+        1
+      ],
+      "terminalMultipliers": [
+        "1/8"
+      ],
+      "upper": "3/4",
+      "lowerPath": [
+        0
+      ]
+    },
+    "result": {
+      "lower": "3/4",
+      "upper": "3/4",
+      "gap": "0/1",
+      "edgeChecks": 1,
+      "terminalChecks": 1
+    }
+  },
+  "scope": "sufficient rational LMI containment; affine state model, not a quantum channel realization"
+}
