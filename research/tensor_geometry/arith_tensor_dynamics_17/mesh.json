@@ -1,0 +1,249 @@
+{
+  "schema": "ATD-17-mesh/v1",
+  "checks": 160,
+  "rows": [
+    {
+      "p": 0,
+      "q": 4,
+      "lower": {
+        "positive": true,
+        "divisions": 0
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 0
+      }
+    },
+    {
+      "p": 1,
+      "q": 16,
+      "lower": {
+        "positive": true,
+        "divisions": 1
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 1
+      }
+    },
+    {
+      "p": 2,
+      "q": 36,
+      "lower": {
+        "positive": true,
+        "divisions": 4
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 4
+      }
+    },
+    {
+      "p": 3,
+      "q": 64,
+      "lower": {
+        "positive": true,
+        "divisions": 10
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 10
+      }
+    },
+    {
+      "p": 4,
+      "q": 100,
+      "lower": {
+        "positive": true,
+        "divisions": 20
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 20
+      }
+    },
+    {
+      "p": 5,
+      "q": 144,
+      "lower": {
+        "positive": true,
+        "divisions": 35
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 35
+      }
+    },
+    {
+      "p": 6,
+      "q": 196,
+      "lower": {
+        "positive": true,
+        "divisions": 56
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 56
+      }
+    },
+    {
+      "p": 7,
+      "q": 256,
+      "lower": {
+        "positive": true,
+        "divisions": 84
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 84
+      }
+    },
+    {
+      "p": 8,
+      "q": 324,
+      "lower": {
+        "positive": true,
+        "divisions": 120
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 120
+      }
+    },
+    {
+      "p": 9,
+      "q": 400,
+      "lower": {
+        "positive": true,
+        "divisions": 165
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 165
+      }
+    },
+    {
+      "p": 10,
+      "q": 484,
+      "lower": {
+        "positive": true,
+        "divisions": 220
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 220
+      }
+    },
+    {
+      "p": 11,
+      "q": 576,
+      "lower": {
+        "positive": true,
+        "divisions": 286
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 286
+      }
+    },
+    {
+      "p": 12,
+      "q": 676,
+      "lower": {
+        "positive": true,
+        "divisions": 364
+      },
+      "upper": {
+        "positive": true,
+        "divisions": 364
+      }
+    }
+  ],
+  "negative": [
+    {
+      "p": 1,
+      "q": 1,
+      "positive": false,
+      "pivot": 2,
+      "divisions": 1
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "positive": false,
+      "pivot": 2,
+      "divisions": 3
+    },
+    {
+      "p": 3,
+      "q": 3,
+      "positive": false,
+      "pivot": 3,
+      "divisions": 9
+    },
+    {
+      "p": 4,
+      "q": 4,
+      "positive": false,
+      "pivot": 3,
+      "divisions": 16
+    },
+    {
+      "p": 5,
+      "q": 5,
+      "positive": false,
+      "pivot": 3,
+      "divisions": 25
+    },
+    {
+      "p": 6,
+      "q": 6,
+      "positive": false,
+      "pivot": 3,
+      "divisions": 36
+    }
+  ],
+  "schedule": [
+    {
+      "T": "1",
+      "p": "1",
+      "cutoff": "512",
+      "panelsPerUnit": "3072",
+      "cellsPerPanel": "16",
+      "N": "49152"
+    },
+    {
+      "T": "4",
+      "p": "4",
+      "cutoff": "3200",
+      "panelsPerUnit": "7680",
+      "cellsPerPanel": "100",
+      "N": "3072000"
+    },
+    {
+      "T": "12",
+      "p": "12",
+      "cutoff": "21632",
+      "panelsPerUnit": "19968",
+      "cellsPerPanel": "676",
+      "N": "161980416"
+    },
+    {
+      "T": "32",
+      "p": "32",
+      "cutoff": "139392",
+      "panelsPerUnit": "50688",
+      "cellsPerPanel": "4356",
+      "N": "7065501696"
+    },
+    {
+      "T": "64",
+      "p": "64",
+      "cutoff": "540800",
+      "panelsPerUnit": "99840",
+      "cellsPerPanel": "16900",
+      "N": "107986944000"
+    }
+  ],
+  "scope": "Finite exact controls for the polynomial-mesh theorem; no zeta-zero data or evaluation of the new smoothed arithmetic kernel."
+}
