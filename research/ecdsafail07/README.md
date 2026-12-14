@@ -1,6 +1,6 @@
 # ECDSAFAIL-07: cyclic-instrument achievability and composed stopped frontier
 
-Status: CANDIDATE_SUBMITTED_FOR_STRICT_LEAN_REPLAY. The previous ECDSAFAIL-03,
+Status: ECDSAFAIL07_GENERIC_LEAN_VERIFIED. The previous ECDSAFAIL-03,
 -05, and -06 checkpoints passed their strict gates (42, 36, and 12
 declarations respectively). This new checkpoint targets 55 additional
 declarations. The analytic sharpness proof from ECDSAFAIL-04 and -06 and
@@ -97,11 +97,7 @@ New declaration targets:
 
 The first CI compilation exposed unused simp arguments, one unused
 typeclass and two ambiguous Fin coercions in CyclicInstrument.
-The corresponding proof terms have been repaired. The complete
-four-module strict gate has not yet been confirmed successful at
-the time of writing; no new Lean acceptance is claimed. In particular,
-an absent explicit admission in the source is insufficient evidence
-when elaboration itself fails.
+The corresponding proof terms have been repaired. The original compile diagnostics were repaired. The complete four-module strict gate subsequently passed, as recorded below.
 
 The prior exact stopped frontier regression reproduced its pinned
 receipt remotely: 7,191 exact LP comparisons, 539,380 candidate
@@ -121,3 +117,25 @@ must pass before the formal achievability checkpoint can close.
 
 Full independent challenge-entrant replay and actual physical
 timing validation remain outside this generic research branch.
+
+## Verified checkpoint
+
+The [strict Lean CI job](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49329198528/job/151793344678)
+passed all 55 new declarations at
+de15ae1ee78dc0e4bb3ac20628fab9da70eb7c7b, along with 45 recompiled
+dependency declarations and the prior exact stopped-frontier regression.
+See [lean_receipt.json](lean_receipt.json) for source blobs, toolchain,
+and the complete axiom reports. The gate admits only propext,
+Classical.choice and Quot.sound. Previous failures were elaboration
+and strict lint diagnostics; the final repair distinguished the two
+parenthesizations of the minimum and power expression.
+
+The verified statements include the cyclic-window Kraus factorization,
+full-vector trace preservation, finite weighted mixtures, the composed
+stopped-time lower bound, and actual abstract upper witnesses with
+the specified mean duration, fidelity lower bound and memory-area
+upper bound. The storage-only model and the explicitly counted
+no-bypass cut assumptions remain essential. No challenge entrant or
+physical device is instantiated. The two bounds use different
+presentations of time (finite-measure integration and arm-constant
+duration costs); the arm witness uses the intended constant profile.
