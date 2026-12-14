@@ -1,0 +1,4385 @@
+{
+  "schema": "tgb32-v1",
+  "tests": {
+    "rootOracles": 75,
+    "parentChecks": 40,
+    "signedSlots": 200,
+    "projectionChecks": 3238,
+    "dualIdentityChecks": 9312,
+    "joinChecks": 3104,
+    "leafCalls": 12269,
+    "leafCacheChecks": 3132,
+    "treeRuns": 68,
+    "syndromeRuns": 58,
+    "nonisotropicRejects": 1,
+    "exactTreeCases": 93,
+    "treeOracleCases": 33,
+    "treeOracleTrees": 6417,
+    "gaugeChecks": 2,
+    "scaleCases": 18,
+    "capStops": 2,
+    "oldGaugeCapStops": 2,
+    "radicalChecks": 134,
+    "originalCutChecks": 3622,
+    "nonisotropicSyndromeRuns": 29,
+    "conditionalCosetChecks": 345,
+    "portfolioChecks": 5,
+    "radicalGapCases": 3,
+    "mixedDualCases": 2
+  },
+  "small": [
+    {
+      "n": 2,
+      "j": 0,
+      "r": 2,
+      "dual": 2,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "4",
+        "depth": 1
+      },
+      "cost": 60,
+      "syndrome": true
+    },
+    {
+      "n": 2,
+      "j": 1,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "1",
+        "depth": 1
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 2,
+      "j": 2,
+      "r": 2,
+      "dual": 2,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "4",
+        "depth": 1
+      },
+      "cost": 222,
+      "syndrome": true
+    },
+    {
+      "n": 2,
+      "j": 3,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "1",
+        "depth": 1
+      },
+      "cost": 39,
+      "syndrome": true
+    },
+    {
+      "n": 2,
+      "j": 4,
+      "r": 1,
+      "dual": 1,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 1,
+        "j": 1,
+        "peak": 1,
+        "work": "2",
+        "depth": 1
+      },
+      "cost": 161,
+      "syndrome": true
+    },
+    {
+      "n": 2,
+      "j": 5,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "1",
+        "depth": 1
+      },
+      "cost": 34,
+      "syndrome": true
+    },
+    {
+      "n": 3,
+      "j": 0,
+      "r": 3,
+      "dual": 3,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 3,
+        "peak": 3,
+        "work": "12",
+        "depth": 2
+      },
+      "cost": 334,
+      "syndrome": true
+    },
+    {
+      "n": 3,
+      "j": 1,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "1",
+        "depth": 1
+      },
+      "cost": 53,
+      "syndrome": true
+    },
+    {
+      "n": 3,
+      "j": 2,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "2",
+        "depth": 2
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 3,
+      "j": 3,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "1",
+        "depth": 1
+      },
+      "cost": 97,
+      "syndrome": true
+    },
+    {
+      "n": 3,
+      "j": 4,
+      "r": 3,
+      "dual": 3,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 3,
+        "peak": 3,
+        "work": "12",
+        "depth": 2
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 3,
+      "j": 5,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "1",
+        "depth": 1
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 4,
+      "j": 0,
+      "r": 3,
+      "dual": 3,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "10",
+        "depth": 3
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 4,
+      "j": 1,
+      "r": 1,
+      "dual": 2,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 1,
+        "j": 1,
+        "peak": 1,
+        "work": "4",
+        "depth": 2
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 4,
+      "j": 2,
+      "r": 2,
+      "dual": 4,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "8",
+        "depth": 3
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 4,
+      "j": 3,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "2",
+        "depth": 2
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 4,
+      "j": 4,
+      "r": 3,
+      "dual": 3,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "10",
+        "depth": 3
+      },
+      "cost": 105,
+      "syndrome": true
+    },
+    {
+      "n": 4,
+      "j": 5,
+      "r": 1,
+      "dual": 1,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 1,
+        "j": 1,
+        "peak": 1,
+        "work": "3",
+        "depth": 2
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 5,
+      "j": 0,
+      "r": 3,
+      "dual": 4,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "9",
+        "depth": 3
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 5,
+      "j": 1,
+      "r": 2,
+      "dual": 3,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "8",
+        "depth": 3
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 5,
+      "j": 2,
+      "r": 2,
+      "dual": 5,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "10",
+        "depth": 4
+      },
+      "cost": 259,
+      "syndrome": true
+    },
+    {
+      "n": 5,
+      "j": 3,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "3",
+        "depth": 3
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 5,
+      "j": 4,
+      "r": 5,
+      "dual": 5,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 3,
+        "peak": 3,
+        "work": "28",
+        "depth": 4
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 5,
+      "j": 5,
+      "r": 4,
+      "dual": 5,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 3,
+        "j": 4,
+        "peak": 4,
+        "work": "28",
+        "depth": 3
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 6,
+      "j": 0,
+      "r": 4,
+      "dual": 6,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "13",
+        "depth": 3
+      },
+      "cost": 527,
+      "syndrome": true
+    },
+    {
+      "n": 6,
+      "j": 1,
+      "r": 3,
+      "dual": 3,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "11",
+        "depth": 4
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 6,
+      "j": 2,
+      "r": 2,
+      "dual": 6,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 2,
+        "peak": 2,
+        "work": "12",
+        "depth": 5
+      },
+      "cost": 727,
+      "syndrome": true
+    },
+    {
+      "n": 6,
+      "j": 3,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "4",
+        "depth": 4
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 6,
+      "j": 4,
+      "r": 4,
+      "dual": 5,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 3,
+        "peak": 3,
+        "work": "20",
+        "depth": 5
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 6,
+      "j": 5,
+      "r": 3,
+      "dual": 4,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 3,
+        "j": 3,
+        "peak": 3,
+        "work": "15",
+        "depth": 4
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 7,
+      "j": 0,
+      "r": 4,
+      "dual": 5,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 3,
+        "peak": 3,
+        "work": "18",
+        "depth": 5
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 7,
+      "j": 1,
+      "r": 2,
+      "dual": 4,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 1,
+        "j": 1,
+        "peak": 1,
+        "work": "9",
+        "depth": 4
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 7,
+      "j": 2,
+      "r": 4,
+      "dual": 7,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 3,
+        "peak": 3,
+        "work": "26",
+        "depth": 5
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 7,
+      "j": 3,
+      "r": 0,
+      "dual": 0,
+      "isIso": true,
+      "tree": {
+        "method": "exact",
+        "w": 0,
+        "j": 0,
+        "peak": 0,
+        "work": "5",
+        "depth": 5
+      },
+      "cost": null,
+      "syndrome": true
+    },
+    {
+      "n": 7,
+      "j": 4,
+      "r": 6,
+      "dual": 7,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 2,
+        "j": 3,
+        "peak": 3,
+        "work": "30",
+        "depth": 5
+      },
+      "cost": 189,
+      "syndrome": true
+    },
+    {
+      "n": 7,
+      "j": 5,
+      "r": 6,
+      "dual": 7,
+      "isIso": false,
+      "tree": {
+        "method": "exact",
+        "w": 4,
+        "j": 5,
+        "peak": 5,
+        "work": "74",
+        "depth": 5
+      },
+      "cost": null,
+      "syndrome": true
+    }
+  ],
+  "scale": [
+    {
+      "kind": "pair-syndrome",
+      "n": 16,
+      "b": 8,
+      "q": 1,
+      "expected": 855,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 7,
+        "ambient": 8,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 7,
+        "conditionalCalls": "16",
+        "tree": {
+          "method": "exact",
+          "w": 1,
+          "j": 2,
+          "peak": 2,
+          "work": "26",
+          "depth": 7
+        },
+        "syndromeEstimate": "32",
+        "cost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "stats": {
+          "localCalls": 16,
+          "joinTuples": 0,
+          "slotPairs": 76,
+          "syndromeAssignments": 30,
+          "syndromePeak": 2,
+          "oddLeafTargets": 8,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "enum": 8
+        },
+        "leafStats": {
+          "enumCandidates": 32,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 16,
+          "cacheHits": 0,
+          "transports": 16,
+          "oddTransports": 8
+        },
+        "rankCalls": 254
+      },
+      "auto": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 7,
+        "ambient": 8,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 7,
+        "conditionalCalls": "16",
+        "tree": {
+          "method": "exact",
+          "w": 1,
+          "j": 2,
+          "peak": 2,
+          "work": "26",
+          "depth": 7
+        },
+        "syndromeEstimate": "32",
+        "cost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "stats": {
+          "localCalls": 16,
+          "joinTuples": 0,
+          "slotPairs": 76,
+          "syndromeAssignments": 30,
+          "syndromePeak": 2,
+          "oddLeafTargets": 8,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "enum": 8
+        },
+        "leafStats": {
+          "enumCandidates": 32,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 16,
+          "cacheHits": 0,
+          "transports": 16,
+          "oddTransports": 8
+        },
+        "rankCalls": 254
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 7,
+        "ambient": 8,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 7,
+        "conditionalCalls": "16",
+        "tree": {
+          "method": "exact",
+          "w": 1,
+          "j": 2,
+          "peak": 2,
+          "work": "26",
+          "depth": 7
+        },
+        "syndromeEstimate": "32",
+        "cost": 855,
+        "rootStates": [
+          [
+            1,
+            832
+          ],
+          [
+            5,
+            832
+          ]
+        ],
+        "stats": {
+          "localCalls": 16,
+          "joinTuples": 26,
+          "slotPairs": 68,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 8
+        },
+        "leafStats": {
+          "enumCandidates": 32,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 16,
+          "cacheHits": 0,
+          "transports": 16,
+          "oddTransports": 0
+        },
+        "rankCalls": 254
+      },
+      "oldWidth3": null
+    },
+    {
+      "kind": "pair-syndrome",
+      "n": 64,
+      "b": 32,
+      "q": 1,
+      "expected": 12615,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 31,
+        "ambient": 32,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 31,
+        "conditionalCalls": "64",
+        "tree": {
+          "method": "index-balanced",
+          "w": 1,
+          "j": 2,
+          "peak": 2,
+          "work": "122",
+          "depth": 5
+        },
+        "syndromeEstimate": "128",
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "stats": {
+          "localCalls": 64,
+          "joinTuples": 0,
+          "slotPairs": 332,
+          "syndromeAssignments": 126,
+          "syndromePeak": 2,
+          "oddLeafTargets": 32,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "enum": 32
+        },
+        "leafStats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 64,
+          "cacheHits": 0,
+          "transports": 64,
+          "oddTransports": 32
+        },
+        "rankCalls": 268
+      },
+      "auto": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 31,
+        "ambient": 32,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 31,
+        "conditionalCalls": "64",
+        "tree": {
+          "method": "index-balanced",
+          "w": 1,
+          "j": 2,
+          "peak": 2,
+          "work": "122",
+          "depth": 5
+        },
+        "syndromeEstimate": "128",
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "stats": {
+          "localCalls": 64,
+          "joinTuples": 0,
+          "slotPairs": 332,
+          "syndromeAssignments": 126,
+          "syndromePeak": 2,
+          "oddLeafTargets": 32,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "enum": 32
+        },
+        "leafStats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 64,
+          "cacheHits": 0,
+          "transports": 64,
+          "oddTransports": 32
+        },
+        "rankCalls": 268
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 31,
+        "ambient": 32,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 31,
+        "conditionalCalls": "64",
+        "tree": {
+          "method": "index-balanced",
+          "w": 1,
+          "j": 2,
+          "peak": 2,
+          "work": "122",
+          "depth": 5
+        },
+        "syndromeEstimate": "128",
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            5,
+            12544
+          ]
+        ],
+        "stats": {
+          "localCalls": 64,
+          "joinTuples": 122,
+          "slotPairs": 320,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 32
+        },
+        "leafStats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 64,
+          "cacheHits": 0,
+          "transports": 64,
+          "oddTransports": 0
+        },
+        "rankCalls": 268
+      },
+      "oldWidth3": null
+    },
+    {
+      "kind": "pair-syndrome",
+      "n": 256,
+      "b": 128,
+      "q": 1,
+      "expected": 197895,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 127,
+        "ambient": 128,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 127,
+        "conditionalCalls": "256",
+        "tree": {
+          "method": "index-balanced",
+          "w": 1,
+          "j": 2,
+          "peak": 2,
+          "work": "506",
+          "depth": 7
+        },
+        "syndromeEstimate": "512",
+        "cost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            5,
+            197632
+          ]
+        ],
+        "stats": {
+          "localCalls": 256,
+          "joinTuples": 0,
+          "slotPairs": 1356,
+          "syndromeAssignments": 510,
+          "syndromePeak": 2,
+          "oddLeafTargets": 128,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "enum": 128
+        },
+        "leafStats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 256,
+          "cacheHits": 0,
+          "transports": 256,
+          "oddTransports": 128
+        },
+        "rankCalls": 1212
+      },
+      "auto": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 127,
+        "ambient": 128,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 127,
+        "conditionalCalls": "256",
+        "tree": {
+          "method": "index-balanced",
+          "w": 1,
+          "j": 2,
+          "peak": 2,
+          "work": "506",
+          "depth": 7
+        },
+        "syndromeEstimate": "512",
+        "cost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            5,
+            197632
+          ]
+        ],
+        "stats": {
+          "localCalls": 256,
+          "joinTuples": 0,
+          "slotPairs": 1356,
+          "syndromeAssignments": 510,
+          "syndromePeak": 2,
+          "oddLeafTargets": 128,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "enum": 128
+        },
+        "leafStats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 256,
+          "cacheHits": 0,
+          "transports": 256,
+          "oddTransports": 128
+        },
+        "rankCalls": 1212
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 127,
+        "ambient": 128,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 127,
+        "conditionalCalls": "256",
+        "tree": {
+          "method": "index-balanced",
+          "w": 1,
+          "j": 2,
+          "peak": 2,
+          "work": "506",
+          "depth": 7
+        },
+        "syndromeEstimate": "512",
+        "cost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            5,
+            197632
+          ]
+        ],
+        "stats": {
+          "localCalls": 256,
+          "joinTuples": 506,
+          "slotPairs": 1344,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 128
+        },
+        "leafStats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 256,
+          "cacheHits": 0,
+          "transports": 256,
+          "oddTransports": 0
+        },
+        "rankCalls": 1212
+      },
+      "oldWidth3": null
+    },
+    {
+      "kind": "pair-syndrome",
+      "n": 64,
+      "b": 32,
+      "q": 3,
+      "expected": 12615,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 29,
+        "ambient": 32,
+        "dual": 3,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 3,
+        "radicalRank": 29,
+        "conditionalCalls": "64",
+        "tree": {
+          "method": "support-comb",
+          "w": 3,
+          "j": 4,
+          "peak": 4,
+          "work": "242",
+          "depth": 31
+        },
+        "syndromeEstimate": "512",
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            3,
+            14908
+          ],
+          [
+            5,
+            12544
+          ],
+          [
+            7,
+            14908
+          ]
+        ],
+        "stats": {
+          "localCalls": 64,
+          "joinTuples": 0,
+          "slotPairs": 2332,
+          "syndromeAssignments": 478,
+          "syndromePeak": 8,
+          "oddLeafTargets": 32,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "enum": 32
+        },
+        "leafStats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 64,
+          "cacheHits": 0,
+          "transports": 64,
+          "oddTransports": 32
+        },
+        "rankCalls": 266
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 29,
+        "ambient": 32,
+        "dual": 3,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 3,
+        "radicalRank": 29,
+        "conditionalCalls": "64",
+        "tree": {
+          "method": "support-comb",
+          "w": 3,
+          "j": 4,
+          "peak": 4,
+          "work": "242",
+          "depth": 31
+        },
+        "syndromeEstimate": "512",
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            3,
+            14908
+          ],
+          [
+            5,
+            12544
+          ],
+          [
+            7,
+            14908
+          ]
+        ],
+        "stats": {
+          "localCalls": 64,
+          "joinTuples": 242,
+          "slotPairs": 978,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 32
+        },
+        "leafStats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 64,
+          "cacheHits": 0,
+          "transports": 64,
+          "oddTransports": 0
+        },
+        "rankCalls": 266
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 29,
+        "ambient": 32,
+        "dual": 3,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 3,
+        "radicalRank": 29,
+        "conditionalCalls": "64",
+        "tree": {
+          "method": "support-comb",
+          "w": 3,
+          "j": 4,
+          "peak": 4,
+          "work": "242",
+          "depth": 31
+        },
+        "syndromeEstimate": "512",
+        "cost": 12615,
+        "rootStates": [
+          [
+            1,
+            12544
+          ],
+          [
+            3,
+            14908
+          ],
+          [
+            5,
+            12544
+          ],
+          [
+            7,
+            14908
+          ]
+        ],
+        "stats": {
+          "localCalls": 64,
+          "joinTuples": 242,
+          "slotPairs": 978,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 32
+        },
+        "leafStats": {
+          "enumCandidates": 128,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 64,
+          "cacheHits": 0,
+          "transports": 64,
+          "oddTransports": 0
+        },
+        "rankCalls": 266
+      },
+      "oldWidth3": "HYBRID_CAP"
+    },
+    {
+      "kind": "pair-syndrome",
+      "n": 128,
+      "b": 64,
+      "q": 6,
+      "expected": 49799,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 58,
+        "ambient": 64,
+        "dual": 6,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 6,
+        "radicalRank": 58,
+        "conditionalCalls": "128",
+        "tree": {
+          "method": "support-comb",
+          "w": 6,
+          "j": 7,
+          "peak": 7,
+          "work": "4562",
+          "depth": 63
+        },
+        "syndromeEstimate": "8192",
+        "cost": 49799,
+        "rootStates": [
+          [
+            1,
+            49664
+          ],
+          [
+            3,
+            54332
+          ],
+          [
+            5,
+            49664
+          ],
+          [
+            7,
+            54332
+          ]
+        ],
+        "stats": {
+          "localCalls": 128,
+          "joinTuples": 0,
+          "slotPairs": 36124,
+          "syndromeAssignments": 7550,
+          "syndromePeak": 64,
+          "oddLeafTargets": 64,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "enum": 64
+        },
+        "leafStats": {
+          "enumCandidates": 256,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 128,
+          "cacheHits": 0,
+          "transports": 128,
+          "oddTransports": 64
+        },
+        "rankCalls": 576
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 58,
+        "ambient": 64,
+        "dual": 6,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 6,
+        "radicalRank": 58,
+        "conditionalCalls": "128",
+        "tree": {
+          "method": "support-comb",
+          "w": 6,
+          "j": 7,
+          "peak": 7,
+          "work": "4562",
+          "depth": 63
+        },
+        "syndromeEstimate": "8192",
+        "cost": 49799,
+        "rootStates": [
+          [
+            1,
+            49664
+          ],
+          [
+            3,
+            54332
+          ],
+          [
+            5,
+            49664
+          ],
+          [
+            7,
+            54332
+          ]
+        ],
+        "stats": {
+          "localCalls": 128,
+          "joinTuples": 4562,
+          "slotPairs": 16384,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 64
+        },
+        "leafStats": {
+          "enumCandidates": 256,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 128,
+          "cacheHits": 0,
+          "transports": 128,
+          "oddTransports": 0
+        },
+        "rankCalls": 576
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 58,
+        "ambient": 64,
+        "dual": 6,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 6,
+        "radicalRank": 58,
+        "conditionalCalls": "128",
+        "tree": {
+          "method": "support-comb",
+          "w": 6,
+          "j": 7,
+          "peak": 7,
+          "work": "4562",
+          "depth": 63
+        },
+        "syndromeEstimate": "8192",
+        "cost": 49799,
+        "rootStates": [
+          [
+            1,
+            49664
+          ],
+          [
+            3,
+            54332
+          ],
+          [
+            5,
+            49664
+          ],
+          [
+            7,
+            54332
+          ]
+        ],
+        "stats": {
+          "localCalls": 128,
+          "joinTuples": 4562,
+          "slotPairs": 16384,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 64
+        },
+        "leafStats": {
+          "enumCandidates": 256,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 128,
+          "cacheHits": 0,
+          "transports": 128,
+          "oddTransports": 0
+        },
+        "rankCalls": 576
+      },
+      "oldWidth3": "HYBRID_CAP"
+    },
+    {
+      "kind": "pair-syndrome",
+      "n": 256,
+      "b": 128,
+      "q": 8,
+      "expected": 197895,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 120,
+        "ambient": 128,
+        "dual": 8,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 8,
+        "radicalRank": 120,
+        "conditionalCalls": "256",
+        "tree": {
+          "method": "support-comb",
+          "w": 8,
+          "j": 9,
+          "peak": 9,
+          "work": "36782",
+          "depth": 127
+        },
+        "syndromeEstimate": "65536",
+        "cost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            3,
+            206908
+          ],
+          [
+            5,
+            197632
+          ],
+          [
+            7,
+            206908
+          ]
+        ],
+        "stats": {
+          "localCalls": 256,
+          "joinTuples": 0,
+          "slotPairs": 316700,
+          "syndromeAssignments": 61950,
+          "syndromePeak": 256,
+          "oddLeafTargets": 128,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "enum": 128
+        },
+        "leafStats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 256,
+          "cacheHits": 0,
+          "transports": 256,
+          "oddTransports": 128
+        },
+        "rankCalls": 1210
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 120,
+        "ambient": 128,
+        "dual": 8,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 8,
+        "radicalRank": 120,
+        "conditionalCalls": "256",
+        "tree": {
+          "method": "support-comb",
+          "w": 8,
+          "j": 9,
+          "peak": 9,
+          "work": "36782",
+          "depth": 127
+        },
+        "syndromeEstimate": "65536",
+        "cost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            3,
+            206908
+          ],
+          [
+            5,
+            197632
+          ],
+          [
+            7,
+            206908
+          ]
+        ],
+        "stats": {
+          "localCalls": 256,
+          "joinTuples": 36782,
+          "slotPairs": 130040,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 128
+        },
+        "leafStats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 256,
+          "cacheHits": 0,
+          "transports": 256,
+          "oddTransports": 0
+        },
+        "rankCalls": 1210
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 120,
+        "ambient": 128,
+        "dual": 8,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 8,
+        "radicalRank": 120,
+        "conditionalCalls": "256",
+        "tree": {
+          "method": "support-comb",
+          "w": 8,
+          "j": 9,
+          "peak": 9,
+          "work": "36782",
+          "depth": 127
+        },
+        "syndromeEstimate": "65536",
+        "cost": 197895,
+        "rootStates": [
+          [
+            1,
+            197632
+          ],
+          [
+            3,
+            206908
+          ],
+          [
+            5,
+            197632
+          ],
+          [
+            7,
+            206908
+          ]
+        ],
+        "stats": {
+          "localCalls": 256,
+          "joinTuples": 36782,
+          "slotPairs": 130040,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 128
+        },
+        "leafStats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 256,
+          "cacheHits": 0,
+          "transports": 256,
+          "oddTransports": 0
+        },
+        "rankCalls": 1210
+      },
+      "oldWidth3": null
+    },
+    {
+      "kind": "path-blocks",
+      "n": 32,
+      "b": 4,
+      "expected": 239,
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 5,
+        "ambient": 10,
+        "dual": 5,
+        "isIso": false,
+        "sRank": 4,
+        "jRank": 4,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "96",
+        "tree": {
+          "method": "exact",
+          "w": 3,
+          "j": 3,
+          "peak": 3,
+          "work": "18",
+          "depth": 2
+        },
+        "syndromeEstimate": "192",
+        "cost": 239,
+        "rootStates": [
+          [
+            1,
+            200
+          ],
+          [
+            5,
+            468
+          ]
+        ],
+        "stats": {
+          "localCalls": 24,
+          "joinTuples": 18,
+          "slotPairs": 90,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "tree": 2,
+          "enum": 2
+        },
+        "leafStats": {
+          "enumCandidates": 1024,
+          "treeTuples": 616,
+          "treeRows": 432,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 24,
+          "cacheHits": 0,
+          "transports": 24,
+          "oddTransports": 0
+        },
+        "rankCalls": 14
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 5,
+        "ambient": 10,
+        "dual": 5,
+        "isIso": false,
+        "sRank": 4,
+        "jRank": 4,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "96",
+        "tree": {
+          "method": "exact",
+          "w": 3,
+          "j": 3,
+          "peak": 3,
+          "work": "18",
+          "depth": 2
+        },
+        "syndromeEstimate": "192",
+        "cost": 239,
+        "rootStates": [
+          [
+            1,
+            200
+          ],
+          [
+            5,
+            468
+          ]
+        ],
+        "stats": {
+          "localCalls": 24,
+          "joinTuples": 18,
+          "slotPairs": 90,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "tree": 2,
+          "enum": 2
+        },
+        "leafStats": {
+          "enumCandidates": 1024,
+          "treeTuples": 616,
+          "treeRows": 432,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 24,
+          "cacheHits": 0,
+          "transports": 24,
+          "oddTransports": 0
+        },
+        "rankCalls": 14
+      },
+      "portfolio": {
+        "selected": "hybrid",
+        "portfolio": [
+          {
+            "method": "hybrid",
+            "proxy": "358"
+          },
+          {
+            "method": "tree",
+            "proxy": "1682"
+          },
+          {
+            "method": "syndrome",
+            "proxy": "1928"
+          }
+        ],
+        "wholePlan": {
+          "kind": "tree",
+          "estimate": "358",
+          "width": 2,
+          "join": 3
+        },
+        "r": 5,
+        "ambient": 10,
+        "dual": 5,
+        "isIso": false,
+        "sRank": 4,
+        "jRank": 4,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "96",
+        "tree": {
+          "method": "exact",
+          "w": 3,
+          "j": 3,
+          "peak": 3,
+          "work": "18",
+          "depth": 2
+        },
+        "syndromeEstimate": "192",
+        "cost": 239,
+        "rootStates": [
+          [
+            1,
+            200
+          ],
+          [
+            5,
+            468
+          ]
+        ],
+        "stats": {
+          "localCalls": 0,
+          "joinTuples": 0,
+          "slotPairs": 0,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {},
+        "leafStats": {
+          "enumCandidates": 0,
+          "treeTuples": 358,
+          "treeRows": 243,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        },
+        "rankCalls": 14
+      },
+      "parentTuples": 816
+    },
+    {
+      "kind": "path-blocks",
+      "n": 64,
+      "b": 8,
+      "expected": 463,
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 13,
+        "ambient": 26,
+        "dual": 13,
+        "isIso": false,
+        "sRank": 12,
+        "jRank": 12,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "40960",
+        "tree": {
+          "method": "exact",
+          "w": 4,
+          "j": 4,
+          "peak": 4,
+          "work": "82",
+          "depth": 4
+        },
+        "syndromeEstimate": "81920",
+        "cost": 463,
+        "rootStates": [
+          [
+            1,
+            392
+          ],
+          [
+            5,
+            916
+          ]
+        ],
+        "stats": {
+          "localCalls": 88,
+          "joinTuples": 82,
+          "slotPairs": 390,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "tree": 2,
+          "enum": 6
+        },
+        "leafStats": {
+          "enumCandidates": 5120,
+          "treeTuples": 616,
+          "treeRows": 432,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 88,
+          "cacheHits": 0,
+          "transports": 88,
+          "oddTransports": 0
+        },
+        "rankCalls": 254
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 13,
+        "ambient": 26,
+        "dual": 13,
+        "isIso": false,
+        "sRank": 12,
+        "jRank": 12,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "40960",
+        "tree": {
+          "method": "exact",
+          "w": 4,
+          "j": 4,
+          "peak": 4,
+          "work": "82",
+          "depth": 4
+        },
+        "syndromeEstimate": "81920",
+        "cost": 463,
+        "rootStates": [
+          [
+            1,
+            392
+          ],
+          [
+            5,
+            916
+          ]
+        ],
+        "stats": {
+          "localCalls": 88,
+          "joinTuples": 82,
+          "slotPairs": 390,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "tree": 2,
+          "enum": 6
+        },
+        "leafStats": {
+          "enumCandidates": 5120,
+          "treeTuples": 616,
+          "treeRows": 432,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 88,
+          "cacheHits": 0,
+          "transports": 88,
+          "oddTransports": 0
+        },
+        "rankCalls": 254
+      },
+      "portfolio": {
+        "selected": "hybrid",
+        "portfolio": [
+          {
+            "method": "hybrid",
+            "proxy": "742"
+          },
+          {
+            "method": "tree",
+            "proxy": "5906"
+          }
+        ],
+        "wholePlan": {
+          "kind": "tree",
+          "estimate": "742",
+          "width": 2,
+          "join": 3
+        },
+        "r": 13,
+        "ambient": 26,
+        "dual": 13,
+        "isIso": false,
+        "sRank": 12,
+        "jRank": 12,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "40960",
+        "tree": {
+          "method": "exact",
+          "w": 4,
+          "j": 4,
+          "peak": 4,
+          "work": "82",
+          "depth": 4
+        },
+        "syndromeEstimate": "81920",
+        "cost": 463,
+        "rootStates": [
+          [
+            1,
+            392
+          ],
+          [
+            5,
+            916
+          ]
+        ],
+        "stats": {
+          "localCalls": 0,
+          "joinTuples": 0,
+          "slotPairs": 0,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {},
+        "leafStats": {
+          "enumCandidates": 0,
+          "treeTuples": 742,
+          "treeRows": 499,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        },
+        "rankCalls": 254
+      },
+      "parentTuples": 2064
+    },
+    {
+      "kind": "path-blocks",
+      "n": 128,
+      "b": 16,
+      "expected": 911,
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 29,
+        "ambient": 58,
+        "dual": 29,
+        "isIso": false,
+        "sRank": 28,
+        "jRank": 28,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "4831838208",
+        "tree": {
+          "method": "index-comb",
+          "w": 4,
+          "j": 4,
+          "peak": 4,
+          "work": "212",
+          "depth": 15
+        },
+        "syndromeEstimate": "9663676416",
+        "cost": 911,
+        "rootStates": [
+          [
+            1,
+            776
+          ],
+          [
+            5,
+            1812
+          ]
+        ],
+        "stats": {
+          "localCalls": 216,
+          "joinTuples": 212,
+          "slotPairs": 945,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "tree": 2,
+          "enum": 14
+        },
+        "leafStats": {
+          "enumCandidates": 13312,
+          "treeTuples": 616,
+          "treeRows": 432,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 216,
+          "cacheHits": 0,
+          "transports": 216,
+          "oddTransports": 0
+        },
+        "rankCalls": 74
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 29,
+        "ambient": 58,
+        "dual": 29,
+        "isIso": false,
+        "sRank": 28,
+        "jRank": 28,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "4831838208",
+        "tree": {
+          "method": "index-comb",
+          "w": 4,
+          "j": 4,
+          "peak": 4,
+          "work": "212",
+          "depth": 15
+        },
+        "syndromeEstimate": "9663676416",
+        "cost": 911,
+        "rootStates": [
+          [
+            1,
+            776
+          ],
+          [
+            5,
+            1812
+          ]
+        ],
+        "stats": {
+          "localCalls": 216,
+          "joinTuples": 212,
+          "slotPairs": 945,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "tree": 2,
+          "enum": 14
+        },
+        "leafStats": {
+          "enumCandidates": 13312,
+          "treeTuples": 616,
+          "treeRows": 432,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 216,
+          "cacheHits": 0,
+          "transports": 216,
+          "oddTransports": 0
+        },
+        "rankCalls": 74
+      },
+      "portfolio": null,
+      "parentTuples": 4720
+    },
+    {
+      "kind": "path-blocks",
+      "n": 256,
+      "b": 32,
+      "expected": 1807,
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 61,
+        "ambient": 122,
+        "dual": 61,
+        "isIso": false,
+        "sRank": 60,
+        "jRank": 60,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "39199331156632797184",
+        "tree": {
+          "method": "index-comb",
+          "w": 4,
+          "j": 4,
+          "peak": 4,
+          "work": "468",
+          "depth": 31
+        },
+        "syndromeEstimate": "78398662313265594368",
+        "cost": 1807,
+        "rootStates": [
+          [
+            1,
+            1544
+          ],
+          [
+            5,
+            3604
+          ]
+        ],
+        "stats": {
+          "localCalls": 472,
+          "joinTuples": 468,
+          "slotPairs": 2073,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "tree": 2,
+          "enum": 30
+        },
+        "leafStats": {
+          "enumCandidates": 29696,
+          "treeTuples": 616,
+          "treeRows": 432,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 472,
+          "cacheHits": 0,
+          "transports": 472,
+          "oddTransports": 0
+        },
+        "rankCalls": 216
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 61,
+        "ambient": 122,
+        "dual": 61,
+        "isIso": false,
+        "sRank": 60,
+        "jRank": 60,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "39199331156632797184",
+        "tree": {
+          "method": "index-comb",
+          "w": 4,
+          "j": 4,
+          "peak": 4,
+          "work": "468",
+          "depth": 31
+        },
+        "syndromeEstimate": "78398662313265594368",
+        "cost": 1807,
+        "rootStates": [
+          [
+            1,
+            1544
+          ],
+          [
+            5,
+            3604
+          ]
+        ],
+        "stats": {
+          "localCalls": 472,
+          "joinTuples": 468,
+          "slotPairs": 2073,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "tree": 2,
+          "enum": 30
+        },
+        "leafStats": {
+          "enumCandidates": 29696,
+          "treeTuples": 616,
+          "treeRows": 432,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 472,
+          "cacheHits": 0,
+          "transports": 472,
+          "oddTransports": 0
+        },
+        "rankCalls": 216
+      },
+      "portfolio": {
+        "selected": "hybrid",
+        "portfolio": [
+          {
+            "method": "hybrid",
+            "proxy": "3046"
+          },
+          {
+            "method": "tree",
+            "proxy": "31252"
+          }
+        ],
+        "wholePlan": {
+          "kind": "tree",
+          "estimate": "3046",
+          "width": 2,
+          "join": 3
+        },
+        "r": 61,
+        "ambient": 122,
+        "dual": 61,
+        "isIso": false,
+        "sRank": 60,
+        "jRank": 60,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "39199331156632797184",
+        "tree": {
+          "method": "index-comb",
+          "w": 4,
+          "j": 4,
+          "peak": 4,
+          "work": "468",
+          "depth": 31
+        },
+        "syndromeEstimate": "78398662313265594368",
+        "cost": 1807,
+        "rootStates": [
+          [
+            1,
+            1544
+          ],
+          [
+            5,
+            3604
+          ]
+        ],
+        "stats": {
+          "localCalls": 0,
+          "joinTuples": 0,
+          "slotPairs": 0,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {},
+        "leafStats": {
+          "enumCandidates": 0,
+          "treeTuples": 3046,
+          "treeRows": 2035,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 1,
+          "cacheHits": 0,
+          "transports": 1,
+          "oddTransports": 0
+        },
+        "rankCalls": 216
+      },
+      "parentTuples": 10192
+    },
+    {
+      "kind": "connected-Bell-radical",
+      "n": 18,
+      "b": 8,
+      "q": 3,
+      "expected": 1069,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 9,
+        "ambient": 12,
+        "dual": 3,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 7,
+        "conditionalCalls": "72",
+        "tree": {
+          "method": "exact",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "34",
+          "depth": 9
+        },
+        "syndromeEstimate": "144",
+        "cost": 1069,
+        "rootStates": [
+          [
+            1,
+            1044
+          ],
+          [
+            5,
+            1044
+          ]
+        ],
+        "stats": {
+          "localCalls": 72,
+          "joinTuples": 0,
+          "slotPairs": 336,
+          "syndromeAssignments": 136,
+          "syndromePeak": 2,
+          "oddLeafTargets": 32,
+          "conditions": 4
+        },
+        "leafKinds": {
+          "enum": 10
+        },
+        "leafStats": {
+          "enumCandidates": 40,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 24,
+          "cacheHits": 48,
+          "transports": 72,
+          "oddTransports": 32
+        },
+        "rankCalls": 1022
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 9,
+        "ambient": 12,
+        "dual": 3,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 7,
+        "conditionalCalls": "72",
+        "tree": {
+          "method": "exact",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "34",
+          "depth": 9
+        },
+        "syndromeEstimate": "144",
+        "cost": 1069,
+        "rootStates": [
+          [
+            1,
+            1044
+          ],
+          [
+            5,
+            1044
+          ]
+        ],
+        "stats": {
+          "localCalls": 24,
+          "joinTuples": 34,
+          "slotPairs": 80,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 10
+        },
+        "leafStats": {
+          "enumCandidates": 40,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 24,
+          "cacheHits": 0,
+          "transports": 24,
+          "oddTransports": 0
+        },
+        "rankCalls": 1022
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 9,
+        "ambient": 12,
+        "dual": 3,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 7,
+        "conditionalCalls": "72",
+        "tree": {
+          "method": "exact",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "34",
+          "depth": 9
+        },
+        "syndromeEstimate": "144",
+        "cost": 1069,
+        "rootStates": [
+          [
+            1,
+            1044
+          ],
+          [
+            5,
+            1044
+          ]
+        ],
+        "stats": {
+          "localCalls": 24,
+          "joinTuples": 34,
+          "slotPairs": 80,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 10
+        },
+        "leafStats": {
+          "enumCandidates": 40,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 24,
+          "cacheHits": 0,
+          "transports": 24,
+          "oddTransports": 0
+        },
+        "rankCalls": 1022
+      }
+    },
+    {
+      "kind": "connected-Bell-radical",
+      "n": 66,
+      "b": 32,
+      "q": 3,
+      "expected": 13405,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 33,
+        "ambient": 36,
+        "dual": 3,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 31,
+        "conditionalCalls": "264",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "130",
+          "depth": 6
+        },
+        "syndromeEstimate": "528",
+        "cost": 13405,
+        "rootStates": [
+          [
+            1,
+            13332
+          ],
+          [
+            5,
+            13332
+          ]
+        ],
+        "stats": {
+          "localCalls": 264,
+          "joinTuples": 0,
+          "slotPairs": 1360,
+          "syndromeAssignments": 520,
+          "syndromePeak": 2,
+          "oddLeafTargets": 128,
+          "conditions": 4
+        },
+        "leafKinds": {
+          "enum": 34
+        },
+        "leafStats": {
+          "enumCandidates": 136,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 72,
+          "cacheHits": 192,
+          "transports": 264,
+          "oddTransports": 128
+        },
+        "rankCalls": 260
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 33,
+        "ambient": 36,
+        "dual": 3,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 31,
+        "conditionalCalls": "264",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "130",
+          "depth": 6
+        },
+        "syndromeEstimate": "528",
+        "cost": 13405,
+        "rootStates": [
+          [
+            1,
+            13332
+          ],
+          [
+            5,
+            13332
+          ]
+        ],
+        "stats": {
+          "localCalls": 72,
+          "joinTuples": 130,
+          "slotPairs": 332,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 34
+        },
+        "leafStats": {
+          "enumCandidates": 136,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 72,
+          "cacheHits": 0,
+          "transports": 72,
+          "oddTransports": 0
+        },
+        "rankCalls": 260
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 33,
+        "ambient": 36,
+        "dual": 3,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 31,
+        "conditionalCalls": "264",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "130",
+          "depth": 6
+        },
+        "syndromeEstimate": "528",
+        "cost": 13405,
+        "rootStates": [
+          [
+            1,
+            13332
+          ],
+          [
+            5,
+            13332
+          ]
+        ],
+        "stats": {
+          "localCalls": 72,
+          "joinTuples": 130,
+          "slotPairs": 332,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 34
+        },
+        "leafStats": {
+          "enumCandidates": 136,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 72,
+          "cacheHits": 0,
+          "transports": 72,
+          "oddTransports": 0
+        },
+        "rankCalls": 260
+      }
+    },
+    {
+      "kind": "connected-Bell-radical",
+      "n": 258,
+      "b": 128,
+      "q": 3,
+      "expected": 200989,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 129,
+        "ambient": 132,
+        "dual": 3,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 127,
+        "conditionalCalls": "1032",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "514",
+          "depth": 8
+        },
+        "syndromeEstimate": "2064",
+        "cost": 200989,
+        "rootStates": [
+          [
+            1,
+            200724
+          ],
+          [
+            5,
+            200724
+          ]
+        ],
+        "stats": {
+          "localCalls": 1032,
+          "joinTuples": 0,
+          "slotPairs": 5456,
+          "syndromeAssignments": 2056,
+          "syndromePeak": 2,
+          "oddLeafTargets": 512,
+          "conditions": 4
+        },
+        "leafKinds": {
+          "enum": 130
+        },
+        "leafStats": {
+          "enumCandidates": 520,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 264,
+          "cacheHits": 768,
+          "transports": 1032,
+          "oddTransports": 512
+        },
+        "rankCalls": 1108
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 129,
+        "ambient": 132,
+        "dual": 3,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 127,
+        "conditionalCalls": "1032",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "514",
+          "depth": 8
+        },
+        "syndromeEstimate": "2064",
+        "cost": 200989,
+        "rootStates": [
+          [
+            1,
+            200724
+          ],
+          [
+            5,
+            200724
+          ]
+        ],
+        "stats": {
+          "localCalls": 264,
+          "joinTuples": 514,
+          "slotPairs": 1356,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 130
+        },
+        "leafStats": {
+          "enumCandidates": 520,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 264,
+          "cacheHits": 0,
+          "transports": 264,
+          "oddTransports": 0
+        },
+        "rankCalls": 1108
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 129,
+        "ambient": 132,
+        "dual": 3,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 127,
+        "conditionalCalls": "1032",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "514",
+          "depth": 8
+        },
+        "syndromeEstimate": "2064",
+        "cost": 200989,
+        "rootStates": [
+          [
+            1,
+            200724
+          ],
+          [
+            5,
+            200724
+          ]
+        ],
+        "stats": {
+          "localCalls": 264,
+          "joinTuples": 514,
+          "slotPairs": 1356,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 130
+        },
+        "leafStats": {
+          "enumCandidates": 520,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 264,
+          "cacheHits": 0,
+          "transports": 264,
+          "oddTransports": 0
+        },
+        "rankCalls": 1108
+      }
+    },
+    {
+      "kind": "connected-wide-radical",
+      "n": 24,
+      "b": 8,
+      "m": 8,
+      "q": 15,
+      "expected": 1399,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 9,
+        "ambient": 24,
+        "dual": 15,
+        "isIso": false,
+        "sRank": 8,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 7,
+        "conditionalCalls": "96",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "58",
+          "depth": 4
+        },
+        "syndromeEstimate": "192",
+        "cost": 1399,
+        "rootStates": [
+          [
+            1,
+            1368
+          ],
+          [
+            5,
+            1368
+          ]
+        ],
+        "stats": {
+          "localCalls": 96,
+          "joinTuples": 0,
+          "slotPairs": 432,
+          "syndromeAssignments": 184,
+          "syndromePeak": 2,
+          "oddLeafTargets": 32,
+          "conditions": 4
+        },
+        "leafKinds": {
+          "enum": 16
+        },
+        "leafStats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 48,
+          "cacheHits": 48,
+          "transports": 96,
+          "oddTransports": 32
+        },
+        "rankCalls": 100
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 9,
+        "ambient": 24,
+        "dual": 15,
+        "isIso": false,
+        "sRank": 8,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 7,
+        "conditionalCalls": "96",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "58",
+          "depth": 4
+        },
+        "syndromeEstimate": "192",
+        "cost": 1399,
+        "rootStates": [
+          [
+            1,
+            1368
+          ],
+          [
+            5,
+            1368
+          ]
+        ],
+        "stats": {
+          "localCalls": 48,
+          "joinTuples": 58,
+          "slotPairs": 106,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 16
+        },
+        "leafStats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 48,
+          "cacheHits": 0,
+          "transports": 48,
+          "oddTransports": 0
+        },
+        "rankCalls": 100
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 9,
+        "ambient": 24,
+        "dual": 15,
+        "isIso": false,
+        "sRank": 8,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 7,
+        "conditionalCalls": "96",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "58",
+          "depth": 4
+        },
+        "syndromeEstimate": "192",
+        "cost": 1399,
+        "rootStates": [
+          [
+            1,
+            1368
+          ],
+          [
+            5,
+            1368
+          ]
+        ],
+        "stats": {
+          "localCalls": 48,
+          "joinTuples": 58,
+          "slotPairs": 106,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 16
+        },
+        "leafStats": {
+          "enumCandidates": 64,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 48,
+          "cacheHits": 0,
+          "transports": 48,
+          "oddTransports": 0
+        },
+        "rankCalls": 100
+      }
+    },
+    {
+      "kind": "connected-wide-radical",
+      "n": 192,
+      "b": 64,
+      "m": 64,
+      "q": 127,
+      "expected": 75599,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 65,
+        "ambient": 192,
+        "dual": 127,
+        "isIso": false,
+        "sRank": 64,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 63,
+        "conditionalCalls": "768",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "506",
+          "depth": 7
+        },
+        "syndromeEstimate": "1536",
+        "cost": 75599,
+        "rootStates": [
+          [
+            1,
+            75400
+          ],
+          [
+            5,
+            75400
+          ]
+        ],
+        "stats": {
+          "localCalls": 768,
+          "joinTuples": 0,
+          "slotPairs": 3728,
+          "syndromeAssignments": 1528,
+          "syndromePeak": 2,
+          "oddLeafTargets": 256,
+          "conditions": 4
+        },
+        "leafKinds": {
+          "enum": 128
+        },
+        "leafStats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 384,
+          "cacheHits": 384,
+          "transports": 768,
+          "oddTransports": 256
+        },
+        "rankCalls": 984
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 65,
+        "ambient": 192,
+        "dual": 127,
+        "isIso": false,
+        "sRank": 64,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 63,
+        "conditionalCalls": "768",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "506",
+          "depth": 7
+        },
+        "syndromeEstimate": "1536",
+        "cost": 75599,
+        "rootStates": [
+          [
+            1,
+            75400
+          ],
+          [
+            5,
+            75400
+          ]
+        ],
+        "stats": {
+          "localCalls": 384,
+          "joinTuples": 506,
+          "slotPairs": 930,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 128
+        },
+        "leafStats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 384,
+          "cacheHits": 0,
+          "transports": 384,
+          "oddTransports": 0
+        },
+        "rankCalls": 984
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 65,
+        "ambient": 192,
+        "dual": 127,
+        "isIso": false,
+        "sRank": 64,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 63,
+        "conditionalCalls": "768",
+        "tree": {
+          "method": "index-balanced",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "506",
+          "depth": 7
+        },
+        "syndromeEstimate": "1536",
+        "cost": 75599,
+        "rootStates": [
+          [
+            1,
+            75400
+          ],
+          [
+            5,
+            75400
+          ]
+        ],
+        "stats": {
+          "localCalls": 384,
+          "joinTuples": 506,
+          "slotPairs": 930,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 128
+        },
+        "leafStats": {
+          "enumCandidates": 512,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 384,
+          "cacheHits": 0,
+          "transports": 384,
+          "oddTransports": 0
+        },
+        "rankCalls": 984
+      }
+    },
+    {
+      "kind": "connected-wide-radical",
+      "n": 256,
+      "b": 96,
+      "m": 64,
+      "q": 127,
+      "expected": 150031,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 97,
+        "ambient": 224,
+        "dual": 127,
+        "isIso": false,
+        "sRank": 64,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 95,
+        "conditionalCalls": "1024",
+        "tree": {
+          "method": "index-comb",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "636",
+          "depth": 159
+        },
+        "syndromeEstimate": "2048",
+        "cost": 150031,
+        "rootStates": [
+          [
+            1,
+            149768
+          ],
+          [
+            5,
+            149768
+          ]
+        ],
+        "stats": {
+          "localCalls": 1024,
+          "joinTuples": 0,
+          "slotPairs": 5072,
+          "syndromeAssignments": 2040,
+          "syndromePeak": 2,
+          "oddLeafTargets": 384,
+          "conditions": 4
+        },
+        "leafKinds": {
+          "enum": 160
+        },
+        "leafStats": {
+          "enumCandidates": 640,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 448,
+          "cacheHits": 576,
+          "transports": 1024,
+          "oddTransports": 384
+        },
+        "rankCalls": 1528
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 97,
+        "ambient": 224,
+        "dual": 127,
+        "isIso": false,
+        "sRank": 64,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 95,
+        "conditionalCalls": "1024",
+        "tree": {
+          "method": "index-comb",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "636",
+          "depth": 159
+        },
+        "syndromeEstimate": "2048",
+        "cost": 150031,
+        "rootStates": [
+          [
+            1,
+            149768
+          ],
+          [
+            5,
+            149768
+          ]
+        ],
+        "stats": {
+          "localCalls": 448,
+          "joinTuples": 636,
+          "slotPairs": 1520,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 160
+        },
+        "leafStats": {
+          "enumCandidates": 640,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 448,
+          "cacheHits": 0,
+          "transports": 448,
+          "oddTransports": 0
+        },
+        "rankCalls": 1528
+      },
+      "auto": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 97,
+        "ambient": 224,
+        "dual": 127,
+        "isIso": false,
+        "sRank": 64,
+        "jRank": 2,
+        "dual0": 1,
+        "radicalRank": 95,
+        "conditionalCalls": "1024",
+        "tree": {
+          "method": "index-comb",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "636",
+          "depth": 159
+        },
+        "syndromeEstimate": "2048",
+        "cost": 150031,
+        "rootStates": [
+          [
+            1,
+            149768
+          ],
+          [
+            5,
+            149768
+          ]
+        ],
+        "stats": {
+          "localCalls": 448,
+          "joinTuples": 636,
+          "slotPairs": 1520,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 160
+        },
+        "leafStats": {
+          "enumCandidates": 640,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 448,
+          "cacheHits": 0,
+          "transports": 448,
+          "oddTransports": 0
+        },
+        "rankCalls": 1528
+      }
+    },
+    {
+      "kind": "conditioned-dual-leaves",
+      "n": 64,
+      "b": 2,
+      "q": 1,
+      "expected": 463,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 1,
+        "ambient": 2,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "4",
+        "tree": {
+          "method": "exact",
+          "w": 1,
+          "j": 1,
+          "peak": 1,
+          "work": "2",
+          "depth": 1
+        },
+        "syndromeEstimate": "8",
+        "cost": 463,
+        "rootStates": [
+          [
+            1,
+            392
+          ],
+          [
+            5,
+            784
+          ]
+        ],
+        "stats": {
+          "localCalls": 4,
+          "joinTuples": 0,
+          "slotPairs": 24,
+          "syndromeAssignments": 6,
+          "syndromePeak": 2,
+          "oddLeafTargets": 0,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "dual": 2
+        },
+        "leafStats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 2092,
+          "dualPeakStates": 9,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 4,
+          "cacheHits": 0,
+          "transports": 4,
+          "oddTransports": 0
+        },
+        "rankCalls": 2
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 1,
+        "ambient": 2,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "4",
+        "tree": {
+          "method": "exact",
+          "w": 1,
+          "j": 1,
+          "peak": 1,
+          "work": "2",
+          "depth": 1
+        },
+        "syndromeEstimate": "8",
+        "cost": 463,
+        "rootStates": [
+          [
+            1,
+            392
+          ],
+          [
+            5,
+            784
+          ]
+        ],
+        "stats": {
+          "localCalls": 4,
+          "joinTuples": 2,
+          "slotPairs": 10,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "dual": 2
+        },
+        "leafStats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 2092,
+          "dualPeakStates": 9,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 4,
+          "cacheHits": 0,
+          "transports": 4,
+          "oddTransports": 0
+        },
+        "rankCalls": 2
+      },
+      "auto": {
+        "selected": "hybrid",
+        "portfolio": [
+          {
+            "method": "hybrid",
+            "proxy": "426"
+          },
+          {
+            "method": "tree",
+            "proxy": "518"
+          },
+          {
+            "method": "syndrome",
+            "proxy": "524"
+          }
+        ],
+        "wholePlan": {
+          "kind": "factor",
+          "estimate": "426",
+          "width": 1
+        },
+        "r": 1,
+        "ambient": 2,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "4",
+        "tree": {
+          "method": "exact",
+          "w": 1,
+          "j": 1,
+          "peak": 1,
+          "work": "2",
+          "depth": 1
+        },
+        "syndromeEstimate": "8",
+        "cost": 463,
+        "rootStates": [
+          [
+            1,
+            392
+          ],
+          [
+            5,
+            784
+          ]
+        ],
+        "stats": {
+          "localCalls": 0,
+          "joinTuples": 0,
+          "slotPairs": 0,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {},
+        "leafStats": {
+          "enumCandidates": 42,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 568,
+          "dualPeakStates": 5,
+          "tableAssignments": 88,
+          "eliminationAssignments": 82,
+          "slotPairs": 324,
+          "folds": 253,
+          "cacheMisses": 49,
+          "cacheHits": 40,
+          "transports": 89,
+          "oddTransports": 0
+        },
+        "rankCalls": 2
+      }
+    },
+    {
+      "kind": "conditioned-dual-leaves",
+      "n": 128,
+      "b": 2,
+      "q": 1,
+      "expected": 911,
+      "syndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 1,
+        "ambient": 2,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "4",
+        "tree": {
+          "method": "exact",
+          "w": 1,
+          "j": 1,
+          "peak": 1,
+          "work": "2",
+          "depth": 1
+        },
+        "syndromeEstimate": "8",
+        "cost": 911,
+        "rootStates": [
+          [
+            1,
+            776
+          ],
+          [
+            5,
+            1552
+          ]
+        ],
+        "stats": {
+          "localCalls": 4,
+          "joinTuples": 0,
+          "slotPairs": 24,
+          "syndromeAssignments": 6,
+          "syndromePeak": 2,
+          "oddLeafTargets": 0,
+          "conditions": 1
+        },
+        "leafKinds": {
+          "dual": 2
+        },
+        "leafStats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 4368,
+          "dualPeakStates": 9,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 4,
+          "cacheHits": 0,
+          "transports": 4,
+          "oddTransports": 0
+        },
+        "rankCalls": 2
+      },
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 1,
+        "ambient": 2,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "4",
+        "tree": {
+          "method": "exact",
+          "w": 1,
+          "j": 1,
+          "peak": 1,
+          "work": "2",
+          "depth": 1
+        },
+        "syndromeEstimate": "8",
+        "cost": 911,
+        "rootStates": [
+          [
+            1,
+            776
+          ],
+          [
+            5,
+            1552
+          ]
+        ],
+        "stats": {
+          "localCalls": 4,
+          "joinTuples": 2,
+          "slotPairs": 10,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "dual": 2
+        },
+        "leafStats": {
+          "enumCandidates": 0,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 4368,
+          "dualPeakStates": 9,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 4,
+          "cacheHits": 0,
+          "transports": 4,
+          "oddTransports": 0
+        },
+        "rankCalls": 2
+      },
+      "auto": {
+        "selected": "hybrid",
+        "portfolio": [
+          {
+            "method": "hybrid",
+            "proxy": "786"
+          },
+          {
+            "method": "tree",
+            "proxy": "1030"
+          },
+          {
+            "method": "syndrome",
+            "proxy": "1036"
+          }
+        ],
+        "wholePlan": {
+          "kind": "factor",
+          "estimate": "786",
+          "width": 1
+        },
+        "r": 1,
+        "ambient": 2,
+        "dual": 1,
+        "isIso": true,
+        "sRank": 0,
+        "jRank": 0,
+        "dual0": 1,
+        "radicalRank": 1,
+        "conditionalCalls": "4",
+        "tree": {
+          "method": "exact",
+          "w": 1,
+          "j": 1,
+          "peak": 1,
+          "work": "2",
+          "depth": 1
+        },
+        "syndromeEstimate": "8",
+        "cost": 911,
+        "rootStates": [
+          [
+            1,
+            776
+          ],
+          [
+            5,
+            1552
+          ]
+        ],
+        "stats": {
+          "localCalls": 0,
+          "joinTuples": 0,
+          "slotPairs": 0,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {},
+        "leafStats": {
+          "enumCandidates": 68,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 1260,
+          "dualPeakStates": 5,
+          "tableAssignments": 140,
+          "eliminationAssignments": 134,
+          "slotPairs": 506,
+          "folds": 409,
+          "cacheMisses": 75,
+          "cacheHits": 66,
+          "transports": 141,
+          "oddTransports": 0
+        },
+        "rankCalls": 2
+      }
+    }
+  ],
+  "negative": [
+    {
+      "kind": "Bell-local-noncommutativity",
+      "tree": {
+        "selected": "tree",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 2,
+        "ambient": 4,
+        "dual": 2,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 0,
+        "radicalRank": 0,
+        "conditionalCalls": "8",
+        "tree": {
+          "method": "exact",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "4",
+          "depth": 1
+        },
+        "syndromeEstimate": "8",
+        "cost": 29,
+        "rootStates": [
+          [
+            1,
+            20
+          ],
+          [
+            3,
+            64
+          ],
+          [
+            7,
+            56
+          ]
+        ],
+        "stats": {
+          "localCalls": 8,
+          "joinTuples": 4,
+          "slotPairs": 4,
+          "syndromeAssignments": 0,
+          "syndromePeak": 0,
+          "oddLeafTargets": 0,
+          "conditions": 0
+        },
+        "leafKinds": {
+          "enum": 2
+        },
+        "leafStats": {
+          "enumCandidates": 8,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 8,
+          "cacheHits": 0,
+          "transports": 8,
+          "oddTransports": 0
+        },
+        "rankCalls": 2
+      },
+      "commuting": {
+        "blocked": "NONISOTROPIC_LOCAL_IMAGE"
+      },
+      "generalSyndrome": {
+        "selected": "syndrome",
+        "portfolio": null,
+        "wholePlan": null,
+        "r": 2,
+        "ambient": 4,
+        "dual": 2,
+        "isIso": false,
+        "sRank": 2,
+        "jRank": 2,
+        "dual0": 0,
+        "radicalRank": 0,
+        "conditionalCalls": "8",
+        "tree": {
+          "method": "exact",
+          "w": 2,
+          "j": 2,
+          "peak": 2,
+          "work": "4",
+          "depth": 1
+        },
+        "syndromeEstimate": "8",
+        "cost": 29,
+        "rootStates": [
+          [
+            1,
+            20
+          ],
+          [
+            3,
+            64
+          ],
+          [
+            7,
+            56
+          ]
+        ],
+        "stats": {
+          "localCalls": 8,
+          "joinTuples": 0,
+          "slotPairs": 8,
+          "syndromeAssignments": 8,
+          "syndromePeak": 1,
+          "oddLeafTargets": 0,
+          "conditions": 4
+        },
+        "leafKinds": {
+          "enum": 2
+        },
+        "leafStats": {
+          "enumCandidates": 8,
+          "treeTuples": 0,
+          "treeRows": 0,
+          "dualTransitions": 0,
+          "dualPeakStates": 0,
+          "tableAssignments": 0,
+          "eliminationAssignments": 0,
+          "slotPairs": 0,
+          "folds": 0,
+          "cacheMisses": 8,
+          "cacheHits": 0,
+          "transports": 8,
+          "oddTransports": 0
+        },
+        "rankCalls": 2
+      }
+    },
+    {
+      "kind": "dense-random",
+      "n": 24,
+      "blocked": "INTRINSIC_CAP",
+      "r": 23,
+      "dual": 24,
+      "tree": {
+        "w": 20,
+        "j": 22,
+        "work": "7354976"
+      },
+      "isIso": false
+    },
+    {
+      "kind": "dense-random",
+      "n": 32,
+      "blocked": "INTRINSIC_CAP",
+      "r": 31,
+      "dual": 32,
+      "tree": {
+        "w": 28,
+        "j": 29,
+        "work": "1789919236"
+      },
+      "isIso": false
+    }
+  ],
+  "qpu_seconds": 0
+}
