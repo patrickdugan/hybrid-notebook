@@ -1,0 +1,1732 @@
+{
+  "status": "FULL_SIGNED_RAM_PORT_PASS",
+  "programs": 11,
+  "pinned_program_input_matches": 31,
+  "parent_gate_and_wire_exact_matches": 11,
+  "canonical_section_program_input_checks": 31,
+  "physical_canonical_path_controls": 288,
+  "zero_cancellation_cases": 2,
+  "rows": [
+    {
+      "name": "guess2_add_open_sign",
+      "cap": 3,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 102443,
+        "wires": 152411
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 102443,
+          "wires": 152411,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "bitonic_xor": {
+          "gates": 83723,
+          "wires": 124571,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "signed": {
+          "gates": 62403,
+          "wires": 92130,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 304,
+          "total_free_bits": 400,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "hybrid": {
+          "gates": 61121,
+          "wires": 90402,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 208,
+          "total_free_bits": 304,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        }
+      },
+      "evals": [
+        {
+          "input": {
+            "12": 0
+          },
+          "expected": -2,
+          "legal_paths": 4,
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -2,
+            "bitonic_xor": -2,
+            "signed": -2,
+            "hybrid": -2
+          }
+        },
+        {
+          "input": {
+            "12": 1
+          },
+          "expected": -4,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -4,
+            "bitonic_xor": -4,
+            "signed": -4,
+            "hybrid": -4
+          }
+        },
+        {
+          "input": {
+            "12": 13
+          },
+          "expected": -2,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -2,
+            "bitonic_xor": -2,
+            "signed": -2,
+            "hybrid": -2
+          }
+        },
+        {
+          "input": {
+            "12": 14
+          },
+          "expected": -2,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -2,
+            "bitonic_xor": -2,
+            "signed": -2,
+            "hybrid": -2
+          }
+        },
+        {
+          "input": {
+            "12": 15
+          },
+          "expected": -2,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -2,
+            "bitonic_xor": -2,
+            "signed": -2,
+            "hybrid": -2
+          }
+        }
+      ]
+    },
+    {
+      "name": "guess2_xor_open_sign",
+      "cap": 3,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 102443,
+        "wires": 152411
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 102443,
+          "wires": 152411,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "bitonic_xor": {
+          "gates": 83723,
+          "wires": 124571,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "signed": {
+          "gates": 62403,
+          "wires": 92130,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 304,
+          "total_free_bits": 400,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "hybrid": {
+          "gates": 61121,
+          "wires": 90402,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 208,
+          "total_free_bits": 304,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        }
+      },
+      "evals": [
+        {
+          "input": {
+            "12": 0
+          },
+          "expected": -2,
+          "legal_paths": 4,
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -2,
+            "bitonic_xor": -2,
+            "signed": -2,
+            "hybrid": -2
+          }
+        },
+        {
+          "input": {
+            "12": 2
+          },
+          "expected": -2,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -2,
+            "bitonic_xor": -2,
+            "signed": -2,
+            "hybrid": -2
+          }
+        },
+        {
+          "input": {
+            "12": 4
+          },
+          "expected": -4,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -4,
+            "bitonic_xor": -4,
+            "signed": -4,
+            "hybrid": -4
+          }
+        }
+      ]
+    },
+    {
+      "name": "guess2_sub_cmplt_cancel",
+      "cap": 3,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 102443,
+        "wires": 152411
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 102443,
+          "wires": 152411,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "bitonic_xor": {
+          "gates": 83723,
+          "wires": 124571,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "signed": {
+          "gates": 62403,
+          "wires": 92130,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 304,
+          "total_free_bits": 400,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "hybrid": {
+          "gates": 61121,
+          "wires": 90402,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 208,
+          "total_free_bits": 304,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        }
+      },
+      "evals": [
+        {
+          "input": {
+            "12": 0
+          },
+          "expected": 4,
+          "legal_paths": 4,
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 4,
+            "bitonic_xor": 4,
+            "signed": 4,
+            "hybrid": 4
+          }
+        },
+        {
+          "input": {
+            "12": 1
+          },
+          "expected": 2,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 2,
+            "bitonic_xor": 2,
+            "signed": 2,
+            "hybrid": 2
+          }
+        },
+        {
+          "input": {
+            "12": 2
+          },
+          "expected": 0,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 0,
+            "bitonic_xor": 0,
+            "signed": 0,
+            "hybrid": 0
+          }
+        },
+        {
+          "input": {
+            "12": 3
+          },
+          "expected": -2,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -2,
+            "bitonic_xor": -2,
+            "signed": -2,
+            "hybrid": -2
+          }
+        },
+        {
+          "input": {
+            "12": 4
+          },
+          "expected": -4,
+          "legal_paths": 4,
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -4,
+            "bitonic_xor": -4,
+            "signed": -4,
+            "hybrid": -4
+          }
+        }
+      ]
+    },
+    {
+      "name": "guess1_and_open_sign",
+      "cap": 3,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 102443,
+        "wires": 152411
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 102443,
+          "wires": 152411,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "bitonic_xor": {
+          "gates": 83723,
+          "wires": 124571,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "signed": {
+          "gates": 62403,
+          "wires": 92130,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 304,
+          "total_free_bits": 400,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "hybrid": {
+          "gates": 61121,
+          "wires": 90402,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 208,
+          "total_free_bits": 304,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        }
+      },
+      "evals": [
+        {
+          "input": {
+            "12": 0
+          },
+          "expected": 2,
+          "legal_paths": 2,
+          "signs": [
+            1,
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 2,
+            "bitonic_xor": 2,
+            "signed": 2,
+            "hybrid": 2
+          }
+        },
+        {
+          "input": {
+            "12": 1
+          },
+          "expected": 0,
+          "legal_paths": 2,
+          "signs": [
+            1,
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 0,
+            "bitonic_xor": 0,
+            "signed": 0,
+            "hybrid": 0
+          }
+        },
+        {
+          "input": {
+            "12": 2
+          },
+          "expected": 2,
+          "legal_paths": 2,
+          "signs": [
+            1,
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 2,
+            "bitonic_xor": 2,
+            "signed": 2,
+            "hybrid": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "indirect_load_sign",
+      "cap": 2,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 39288,
+        "wires": 58284
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 39288,
+          "wires": 58284,
+          "open_pins": 4,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "bitonic_xor": {
+          "gates": 33368,
+          "wires": 49484,
+          "open_pins": 4,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "signed": {
+          "gates": 27668,
+          "wires": 40787,
+          "open_pins": 4,
+          "trace_free_bits": 64,
+          "routing_free_bits": 104,
+          "total_free_bits": 168,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "hybrid": {
+          "gates": 27027,
+          "wires": 39923,
+          "open_pins": 4,
+          "trace_free_bits": 64,
+          "routing_free_bits": 56,
+          "total_free_bits": 120,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        }
+      },
+      "evals": [
+        {
+          "input": {
+            "12": 8
+          },
+          "expected": 1,
+          "legal_paths": 1,
+          "signs": [
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 1,
+            "bitonic_xor": 1,
+            "signed": 1,
+            "hybrid": 1
+          }
+        },
+        {
+          "input": {
+            "12": 9
+          },
+          "expected": -1,
+          "legal_paths": 1,
+          "signs": [
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -1,
+            "bitonic_xor": -1,
+            "signed": -1,
+            "hybrid": -1
+          }
+        },
+        {
+          "input": {
+            "12": 0
+          },
+          "expected": -1,
+          "legal_paths": 1,
+          "signs": [
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -1,
+            "bitonic_xor": -1,
+            "signed": -1,
+            "hybrid": -1
+          }
+        }
+      ]
+    },
+    {
+      "name": "indirect_store_then_sign",
+      "cap": 2,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 39284,
+        "wires": 58280
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 39284,
+          "wires": 58280,
+          "open_pins": 8,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "bitonic_xor": {
+          "gates": 33364,
+          "wires": 49480,
+          "open_pins": 8,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "signed": {
+          "gates": 27664,
+          "wires": 40783,
+          "open_pins": 8,
+          "trace_free_bits": 64,
+          "routing_free_bits": 104,
+          "total_free_bits": 168,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "hybrid": {
+          "gates": 27023,
+          "wires": 39919,
+          "open_pins": 8,
+          "trace_free_bits": 64,
+          "routing_free_bits": 56,
+          "total_free_bits": 120,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        }
+      },
+      "evals": [
+        {
+          "input": {
+            "12": 15,
+            "13": 0
+          },
+          "expected": 1,
+          "legal_paths": 1,
+          "signs": [
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 1,
+            "bitonic_xor": 1,
+            "signed": 1,
+            "hybrid": 1
+          }
+        },
+        {
+          "input": {
+            "12": 15,
+            "13": 3
+          },
+          "expected": -1,
+          "legal_paths": 1,
+          "signs": [
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -1,
+            "bitonic_xor": -1,
+            "signed": -1,
+            "hybrid": -1
+          }
+        },
+        {
+          "input": {
+            "12": 14,
+            "13": 9
+          },
+          "expected": 1,
+          "legal_paths": 1,
+          "signs": [
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 1,
+            "bitonic_xor": 1,
+            "signed": 1,
+            "hybrid": 1
+          }
+        },
+        {
+          "input": {
+            "12": 0,
+            "13": 1
+          },
+          "expected": 0,
+          "legal_paths": 0,
+          "signs": [],
+          "canonical_section_totals": {
+            "parent_mux": 0,
+            "bitonic_xor": 0,
+            "signed": 0,
+            "hybrid": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "branch_jz_halt",
+      "cap": 2,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 39288,
+        "wires": 58284
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 39288,
+          "wires": 58284,
+          "open_pins": 4,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "bitonic_xor": {
+          "gates": 33368,
+          "wires": 49484,
+          "open_pins": 4,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "signed": {
+          "gates": 27668,
+          "wires": 40787,
+          "open_pins": 4,
+          "trace_free_bits": 64,
+          "routing_free_bits": 104,
+          "total_free_bits": 168,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "hybrid": {
+          "gates": 27027,
+          "wires": 39923,
+          "open_pins": 4,
+          "trace_free_bits": 64,
+          "routing_free_bits": 56,
+          "total_free_bits": 120,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        }
+      },
+      "evals": [
+        {
+          "input": {
+            "12": 0
+          },
+          "expected": 1,
+          "legal_paths": 1,
+          "signs": [
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 1,
+            "bitonic_xor": 1,
+            "signed": 1,
+            "hybrid": 1
+          }
+        },
+        {
+          "input": {
+            "12": 5
+          },
+          "expected": -1,
+          "legal_paths": 1,
+          "signs": [
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -1,
+            "bitonic_xor": -1,
+            "signed": -1,
+            "hybrid": -1
+          }
+        }
+      ]
+    },
+    {
+      "name": "shift_left_right_sign",
+      "cap": 3,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 102443,
+        "wires": 152411
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 102443,
+          "wires": 152411,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "bitonic_xor": {
+          "gates": 83723,
+          "wires": 124571,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 0,
+          "total_free_bits": 96,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "signed": {
+          "gates": 62403,
+          "wires": 92130,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 304,
+          "total_free_bits": 400,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        },
+        "hybrid": {
+          "gates": 61121,
+          "wires": 90402,
+          "open_pins": 4,
+          "trace_free_bits": 96,
+          "routing_free_bits": 208,
+          "total_free_bits": 304,
+          "padded_slots": 32,
+          "record_bits": 19,
+          "key_bits": 10
+        }
+      },
+      "evals": [
+        {
+          "input": {
+            "12": 4
+          },
+          "expected": 1,
+          "legal_paths": 1,
+          "signs": [
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 1,
+            "bitonic_xor": 1,
+            "signed": 1,
+            "hybrid": 1
+          }
+        },
+        {
+          "input": {
+            "12": 5
+          },
+          "expected": -1,
+          "legal_paths": 1,
+          "signs": [
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -1,
+            "bitonic_xor": -1,
+            "signed": -1,
+            "hybrid": -1
+          }
+        }
+      ]
+    },
+    {
+      "name": "explicit_reject_halt0",
+      "cap": 2,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 39292,
+        "wires": 58288
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 39292,
+          "wires": 58288,
+          "open_pins": 0,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "bitonic_xor": {
+          "gates": 33372,
+          "wires": 49488,
+          "open_pins": 0,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "signed": {
+          "gates": 27672,
+          "wires": 40791,
+          "open_pins": 0,
+          "trace_free_bits": 64,
+          "routing_free_bits": 104,
+          "total_free_bits": 168,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "hybrid": {
+          "gates": 27031,
+          "wires": 39927,
+          "open_pins": 0,
+          "trace_free_bits": 64,
+          "routing_free_bits": 56,
+          "total_free_bits": 120,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        }
+      },
+      "evals": [
+        {
+          "input": {},
+          "expected": 0,
+          "legal_paths": 1,
+          "signs": [
+            0
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 0,
+            "bitonic_xor": 0,
+            "signed": 0,
+            "hybrid": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "cap_exhaustion_loop",
+      "cap": 2,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 39292,
+        "wires": 58288
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 39292,
+          "wires": 58288,
+          "open_pins": 0,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "bitonic_xor": {
+          "gates": 33372,
+          "wires": 49488,
+          "open_pins": 0,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "signed": {
+          "gates": 27672,
+          "wires": 40791,
+          "open_pins": 0,
+          "trace_free_bits": 64,
+          "routing_free_bits": 104,
+          "total_free_bits": 168,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "hybrid": {
+          "gates": 27031,
+          "wires": 39927,
+          "open_pins": 0,
+          "trace_free_bits": 64,
+          "routing_free_bits": 56,
+          "total_free_bits": 120,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        }
+      },
+      "evals": [
+        {
+          "input": {},
+          "expected": 0,
+          "legal_paths": 1,
+          "signs": [
+            0
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 0,
+            "bitonic_xor": 0,
+            "signed": 0,
+            "hybrid": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "sub_wraparound_sign",
+      "cap": 2,
+      "gate_count_matches_parent": true,
+      "pinned_parent": {
+        "gates": 39284,
+        "wires": 58280
+      },
+      "arms": {
+        "parent_mux": {
+          "gates": 39284,
+          "wires": 58280,
+          "open_pins": 8,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "bitonic_xor": {
+          "gates": 33364,
+          "wires": 49480,
+          "open_pins": 8,
+          "trace_free_bits": 64,
+          "routing_free_bits": 0,
+          "total_free_bits": 64,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "signed": {
+          "gates": 27664,
+          "wires": 40783,
+          "open_pins": 8,
+          "trace_free_bits": 64,
+          "routing_free_bits": 104,
+          "total_free_bits": 168,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        },
+        "hybrid": {
+          "gates": 27023,
+          "wires": 39919,
+          "open_pins": 8,
+          "trace_free_bits": 64,
+          "routing_free_bits": 56,
+          "total_free_bits": 120,
+          "padded_slots": 16,
+          "record_bits": 18,
+          "key_bits": 9
+        }
+      },
+      "evals": [
+        {
+          "input": {
+            "12": 7,
+            "13": 7
+          },
+          "expected": 1,
+          "legal_paths": 1,
+          "signs": [
+            1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": 1,
+            "bitonic_xor": 1,
+            "signed": 1,
+            "hybrid": 1
+          }
+        },
+        {
+          "input": {
+            "12": 2,
+            "13": 5
+          },
+          "expected": -1,
+          "legal_paths": 1,
+          "signs": [
+            -1
+          ],
+          "canonical_section_totals": {
+            "parent_mux": -1,
+            "bitonic_xor": -1,
+            "signed": -1,
+            "hybrid": -1
+          }
+        }
+      ]
+    }
+  ],
+  "mutations": [
+    {
+      "program": "guess2_add_open_sign",
+      "arm": "parent_mux",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_add_open_sign",
+      "arm": "bitonic_xor",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_add_open_sign",
+      "arm": "signed",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_add_open_sign",
+      "arm": "hybrid",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_add_open_sign",
+      "arm": "parent_mux",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_add_open_sign",
+      "arm": "bitonic_xor",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_add_open_sign",
+      "arm": "signed",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_add_open_sign",
+      "arm": "hybrid",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_xor_open_sign",
+      "arm": "parent_mux",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_xor_open_sign",
+      "arm": "bitonic_xor",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_xor_open_sign",
+      "arm": "signed",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_xor_open_sign",
+      "arm": "hybrid",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_xor_open_sign",
+      "arm": "parent_mux",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_xor_open_sign",
+      "arm": "bitonic_xor",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_xor_open_sign",
+      "arm": "signed",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_xor_open_sign",
+      "arm": "hybrid",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_sub_cmplt_cancel",
+      "arm": "parent_mux",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_sub_cmplt_cancel",
+      "arm": "bitonic_xor",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_sub_cmplt_cancel",
+      "arm": "signed",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_sub_cmplt_cancel",
+      "arm": "hybrid",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess2_sub_cmplt_cancel",
+      "arm": "parent_mux",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_sub_cmplt_cancel",
+      "arm": "bitonic_xor",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_sub_cmplt_cancel",
+      "arm": "signed",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess2_sub_cmplt_cancel",
+      "arm": "hybrid",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess1_and_open_sign",
+      "arm": "parent_mux",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess1_and_open_sign",
+      "arm": "bitonic_xor",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess1_and_open_sign",
+      "arm": "signed",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess1_and_open_sign",
+      "arm": "hybrid",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "guess1_and_open_sign",
+      "arm": "parent_mux",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess1_and_open_sign",
+      "arm": "bitonic_xor",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess1_and_open_sign",
+      "arm": "signed",
+      "kind": "fetch"
+    },
+    {
+      "program": "guess1_and_open_sign",
+      "arm": "hybrid",
+      "kind": "fetch"
+    },
+    {
+      "program": "indirect_load_sign",
+      "arm": "parent_mux",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "indirect_load_sign",
+      "arm": "bitonic_xor",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "indirect_load_sign",
+      "arm": "signed",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "indirect_load_sign",
+      "arm": "hybrid",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "indirect_load_sign",
+      "arm": "parent_mux",
+      "kind": "fetch"
+    },
+    {
+      "program": "indirect_load_sign",
+      "arm": "bitonic_xor",
+      "kind": "fetch"
+    },
+    {
+      "program": "indirect_load_sign",
+      "arm": "signed",
+      "kind": "fetch"
+    },
+    {
+      "program": "indirect_load_sign",
+      "arm": "hybrid",
+      "kind": "fetch"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "parent_mux",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "bitonic_xor",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "signed",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "hybrid",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "parent_mux",
+      "kind": "fetch"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "bitonic_xor",
+      "kind": "fetch"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "signed",
+      "kind": "fetch"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "hybrid",
+      "kind": "fetch"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "parent_mux",
+      "kind": "read_only_write"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "bitonic_xor",
+      "kind": "read_only_write"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "signed",
+      "kind": "read_only_write"
+    },
+    {
+      "program": "indirect_store_then_sign",
+      "arm": "hybrid",
+      "kind": "read_only_write"
+    },
+    {
+      "program": "branch_jz_halt",
+      "arm": "parent_mux",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "branch_jz_halt",
+      "arm": "bitonic_xor",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "branch_jz_halt",
+      "arm": "signed",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "branch_jz_halt",
+      "arm": "hybrid",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "branch_jz_halt",
+      "arm": "parent_mux",
+      "kind": "fetch"
+    },
+    {
+      "program": "branch_jz_halt",
+      "arm": "bitonic_xor",
+      "kind": "fetch"
+    },
+    {
+      "program": "branch_jz_halt",
+      "arm": "signed",
+      "kind": "fetch"
+    },
+    {
+      "program": "branch_jz_halt",
+      "arm": "hybrid",
+      "kind": "fetch"
+    },
+    {
+      "program": "shift_left_right_sign",
+      "arm": "parent_mux",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "shift_left_right_sign",
+      "arm": "bitonic_xor",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "shift_left_right_sign",
+      "arm": "signed",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "shift_left_right_sign",
+      "arm": "hybrid",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "shift_left_right_sign",
+      "arm": "parent_mux",
+      "kind": "fetch"
+    },
+    {
+      "program": "shift_left_right_sign",
+      "arm": "bitonic_xor",
+      "kind": "fetch"
+    },
+    {
+      "program": "shift_left_right_sign",
+      "arm": "signed",
+      "kind": "fetch"
+    },
+    {
+      "program": "shift_left_right_sign",
+      "arm": "hybrid",
+      "kind": "fetch"
+    },
+    {
+      "program": "sub_wraparound_sign",
+      "arm": "parent_mux",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "sub_wraparound_sign",
+      "arm": "bitonic_xor",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "sub_wraparound_sign",
+      "arm": "signed",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "sub_wraparound_sign",
+      "arm": "hybrid",
+      "kind": "unused_guess"
+    },
+    {
+      "program": "sub_wraparound_sign",
+      "arm": "parent_mux",
+      "kind": "fetch"
+    },
+    {
+      "program": "sub_wraparound_sign",
+      "arm": "bitonic_xor",
+      "kind": "fetch"
+    },
+    {
+      "program": "sub_wraparound_sign",
+      "arm": "signed",
+      "kind": "fetch"
+    },
+    {
+      "program": "sub_wraparound_sign",
+      "arm": "hybrid",
+      "kind": "fetch"
+    },
+    {
+      "program": "set_sign_padding",
+      "arm": "signed",
+      "kind": "wrong_write_before"
+    },
+    {
+      "program": "set_sign_padding",
+      "arm": "signed",
+      "kind": "stale_read"
+    },
+    {
+      "program": "set_sign_padding",
+      "arm": "signed",
+      "kind": "post_halt_fetch"
+    },
+    {
+      "program": "set_sign_padding",
+      "arm": "signed",
+      "kind": "post_halt_read"
+    },
+    {
+      "program": "set_sign_padding",
+      "arm": "signed",
+      "kind": "post_halt_guess"
+    },
+    {
+      "program": "illegal_opcode",
+      "arm": "signed",
+      "kind": "invalid_program"
+    },
+    {
+      "program": "invalid_halt",
+      "arm": "signed",
+      "kind": "invalid_program"
+    },
+    {
+      "program": "invalid_shift",
+      "arm": "signed",
+      "kind": "invalid_program"
+    },
+    {
+      "program": "illegal_guess_width",
+      "arm": "signed",
+      "kind": "invalid_program"
+    },
+    {
+      "program": "all_rom_write",
+      "arm": "signed",
+      "kind": "invalid_program"
+    }
+  ],
+  "complete_cap_one_contractions": [
+    {
+      "name": "halt_positive",
+      "input": {},
+      "exact_contraction": 1,
+      "expected": 1,
+      "original_source_candidates": 1,
+      "support_assignments": 945,
+      "positive": 473,
+      "negative": 472,
+      "zero": 0,
+      "routeCases": [
+        {
+          "r1": 0,
+          "support_assignments": 945,
+          "nonzero_mass": 945
+        }
+      ],
+      "gates": 11745,
+      "exhaustive_scope": "All nonzero-capable free-source assignments after proven ROM/pad/routing support restrictions; exact physical tensor evaluation."
+    },
+    {
+      "name": "sign_reads_code",
+      "input": {},
+      "exact_contraction": -1,
+      "expected": -1,
+      "original_source_candidates": 16,
+      "support_assignments": 336,
+      "positive": 10,
+      "negative": 11,
+      "zero": 315,
+      "routeCases": [
+        {
+          "r1": 0,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 1,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 2,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 3,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 4,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 5,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 6,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 7,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 8,
+          "support_assignments": 21,
+          "nonzero_mass": 21
+        },
+        {
+          "r1": 9,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 10,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 11,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 12,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 13,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 14,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        },
+        {
+          "r1": 15,
+          "support_assignments": 21,
+          "nonzero_mass": 0
+        }
+      ],
+      "gates": 11745,
+      "exhaustive_scope": "All nonzero-capable free-source assignments after proven ROM/pad/routing support restrictions; exact physical tensor evaluation."
+    }
+  ],
+  "aux": {
+    "none": 0,
+    "free": 0,
+    "pinned": 0,
+    "asymmetric": 2
+  },
+  "scope": "Full finite JS port of pinned Python G2 compiler; parent Python not modified or executed here. Exact support-pruned full physical contractions for two cap-one programs. Larger corpus counts use exhaustive legal guess paths and canonical physical representatives plus the pointwise sorter theorem; no generic full tensor contraction claimed."
+}
