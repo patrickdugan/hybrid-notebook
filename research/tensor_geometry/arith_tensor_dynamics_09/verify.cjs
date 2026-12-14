@@ -123,7 +123,7 @@ function main(){
   ck(v.reduce((a,b)=>a+b,0n)===den,'kernel coefficient normalization');
   return {v,D,den};
  }
- const kernels={};for(const [m,q] of [[16,2],[20,2],[24,2],[32,2],[40,2],[48,2],[64,2],[96,2],[32,3],[48,3],[64,3]])kernels[m+','+q]=kernel(m,q);
+ const kernels={};for(const [m,q] of [[16,2],[20,2],[24,2],[32,2],[40,2],[48,2],[64,2],[96,2],[32,3],[48,3],[64,3],[97,2],[65,3],[193,1]])kernels[m+','+q]=kernel(m,q);
  // Bands selected around earlier arithmetic spectral estimates, no reference zeros in filters.
  // d=3/4 or 1, choose all these windows before evaluating.
  const bands=[[14,1],[21,1],[25,1],[30.5,.75],[33,.75],[37.5,.75],[41,.75],[43.25,.5]];
@@ -194,7 +194,49 @@ function main(){
   }
  }
  ck(gapResults.every(r=>r.integer_upper>=0n),'nonnegative gap count upper');
- return {schema:'ATD-09/v1',checks,scale:S,quantization_scale:Q,width_denominator:16,constants:{pi,gamma,ln2,lnpi,h_i_half:hp,pole_multiplier:CE},sieve_limit:limit,prime_powers:pr.length,step_denominator:32,max_interval_width_units:maxWidth,cauchy_error_units:cauchyError,C,B,certs,indefinite_control:toy,verified_height:'3000000000000',moment_tail_bound:tailMoment,countResults,gapResults,scope:'Exact interval arithmetic; band counts use published partial RH verification to 3e12 and analytic tail and alias bounds. No global RH assumption or proof.'};
+
+ // Complete cutoff ladder and xi log-product enclosure. Derive D(2)
+ // independently via zeta(2)=pi^2/6 and monotone integral tails of -zeta'(2).
+ const completeThrough=43.75;
+ ck(countResults.every(r=>r.lower.integer_lower===1n&&r.upper.integer_upper===1n),'eight singleton bands');
+ ck(gapResults.filter(r=>r.right<=completeThrough).every(r=>r.integer_upper===0n),'complete gap coverage to cutoff');
+ const dN=666;
+ let ds=zero;
+ for(let n=2;n<=dN;n++)ds=add(ds,div(log(R(n)),R(n*n)));
+ const intTail=n=>div(add(log(R(n)),one),R(n));
+ const zetaPrimeOverZeta=neg(div(times(add(ds,[intTail(dN+1)[0],intTail(dN)[1]]),6),power(pi,2)));
+ const D2=add(sub(R(3,2),by(add(lnpi,gamma),2)),zetaPrimeOverZeta);
+ ck(D2[0]>0n&&D2[1]<2n*S,'positive bounded xi log derivative');
+ const productLadder=[];
+ let usedD=zero;
+ for(let j=0;j<countResults.length;j++){
+  const b=countResults[j], rr=I(b.right[1]),rr2=power(rr,2),freq=[b.left[0],b.right[1]];
+  usedD=add(usedD,div(R(3),add(R(9,4),power(freq,2))));
+  let rem=sub(D2,usedD);
+  ck(rem[1]>0n,'positive residual D2');
+  rem=[max(0n,rem[0]),rem[1]];
+  let values=[];
+  for(const y of [1,5,10,20]){
+   if(BigInt(2*y)*S>=rr[0])continue;
+   const y2=R(y*y),q=div(y2,rr2);
+   const fac=sub(sub(one,div(R(3,4),rr2)),div(q,times(sub(one,q),2)));
+   ck(fac[0]>0n,'log-tail lower factor');
+   const tailLo=mul(mul(fac,by(rem,3)),y2),tailHi=mul(mul(add(one,div(R(4),rr2)),by(rem,3)),y2);
+   const tail=[tailLo[0],tailHi[1]];
+   const partial=sum(countResults.slice(0,j+1).map(z=>log(add(one,div(y2,power([z.left[0],z.right[1]],2))))));
+   const full=add(partial,tail);
+   values.push({y,partial_log:partial,tail_log:tail,full_log:full,full_ratio:exp(full)});
+  }
+  productLadder.push({cutoff:rr[0],count:j+1,residual_D2:rem,values});
+ }
+ const commonProduct=[];
+ for(const y of [1,5,10,20]){
+  const vals=productLadder.flatMap(r=>r.values.filter(v=>v.y===y).map(v=>v.full_log));
+  const common=[max(...vals.map(v=>v[0])),min(...vals.map(v=>v[1]))];
+  ck(common[0]<=common[1],'product ladder intersection');
+  commonProduct.push({y,log_ratio:common,ratio:exp(common)});
+ }
+ return {schema:'ATD-09/v1',checks,scale:S,quantization_scale:Q,width_denominator:16,constants:{pi,gamma,ln2,lnpi,h_i_half:hp,pole_multiplier:CE},sieve_limit:limit,prime_powers:pr.length,step_denominator:32,max_interval_width_units:maxWidth,cauchy_error_units:cauchyError,C,B,certs,indefinite_control:toy,verified_height:'3000000000000',moment_tail_bound:tailMoment,countResults,gapResults,completeThrough,D2,dN,productLadder,commonProduct,scope:'Exact interval arithmetic; band counts use published partial RH verification to 3e12 and analytic tail and alias bounds. No global RH assumption or proof.'};
 }
 
 function serialize(v){return JSON.stringify(v,(_,x)=>typeof x==='bigint'?String(x):x,2)+'\n';}
