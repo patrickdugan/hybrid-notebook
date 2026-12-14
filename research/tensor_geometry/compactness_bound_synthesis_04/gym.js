@@ -187,6 +187,64 @@ function ladder(g,t,res,robust){
   return records;
 }
 
+
+function budgetGraph(g,k,measure=true){
+  ok(Number.isInteger(k)&&k>=0&&k<=8,"budget range");
+  const n=g.V.length,V=[],actions=[];
+  for(let b=0;b<=k;b++)for(let u=0;u<n;u++){
+    V.push(g.V[u]);const row=[];
+    for(const a of g.actions[u]){
+      const c=a.cost[2]+a.cost[3];
+      if(c>b||(!measure&&a.cost[6]>0))continue;
+      row.push({...a,vs:a.vs.map(x=>({...x,v:x.v+(b-c)*n}))});
+    }
+    actions.push(row);
+  }
+  return {V,actions,start:g.start+k*n,n};
+}
+function frontier(g){
+  const t=[1,1,0,0,1,1,0],k=3,records=[];
+  const plain=solve(g,t,false);
+  const plainAudit=auditValue(g,t,plain,false);
+  let checks=plainAudit.checked;
+  for(const measurement of [true,false]){
+    const bg=budgetGraph(g,k,measurement),R=solve(bg,t,true),O=solve(bg,t,false);
+    const r=auditValue(bg,t,R,true),o=auditValue(bg,t,O,false);checks+=r.checked+o.checked;
+    for(let b=0;b<=k;b++){
+      const start=g.start+b*bg.n,rv=R.values[start],ov=O.values[start],gg={...bg,start};
+      function brief(x,policy,robust,root){
+        if(root===INF)return null;
+        const w=witness(gg,t,{...x,root},policy,robust);
+        return {base:root,resources:w.resources,uses_measurement:w.policy_uses_measurement};
+      }
+      records.push({measurement,b,robust:brief(R,r.policy,true,rv),optimistic:brief(O,o.policy,false,ov)});
+    }
+  }
+  const get=(m,b)=>records.find(x=>x.measurement===m&&x.b===b);
+  const r2=get(true,2).robust,o2=get(true,2).optimistic,r3=get(false,3).robust;
+  ok(!get(true,0).optimistic&&!get(true,1).optimistic&&r2&&o2&&!get(false,2).optimistic&&r3,"CX feasibility frontier");
+  const exact=plain.root===r3.base;
+  let formula=null;
+  if(exact){
+    // A path with >=3 CNOTs has base cost >= plain.root. A robust policy
+    // using at most 2 CNOTs pays at least r2.base on some branch, all
+    // successful branches using exactly 2. Unit-only 3-CX witness attains
+    // the universal base minimum; hence both affine branches are sharp.
+    const rThreshold=r2.base-r3.base,oThreshold=o2.base-r3.base;
+    ok(r3.resources[2]+r3.resources[3]===3,"three CX witness");
+    const trials=[0,1,Math.max(0,oThreshold-1),Math.max(0,oThreshold),oThreshold+1,Math.max(0,rThreshold-1),Math.max(0,rThreshold),rThreshold+1,40,100];
+    const sweeps=[];
+    for(const lam of [...new Set(trials)].sort((a,b)=>a-b)){
+      const t2=[1,1,lam,lam,1,1,0],R=solve(g,t2,true),O=solve(g,t2,false);
+      ok(R.root===Math.min(r2.base+2*lam,r3.base+3*lam)&&O.root===Math.min(o2.base+2*lam,r3.base+3*lam),"all-lambda formula regression");
+      checks+=auditValue(g,t2,R,true).checked+auditValue(g,t2,O,false).checked;
+      sweeps.push({lambda:lam,robust:R.root,optimistic:O.root});
+    }
+    formula={three_CX_base:r3.base,two_CX_robust_base:r2.base,two_CX_optimistic_base:o2.base,robust_break_even:rThreshold,optimistic_break_even:oThreshold,sweeps};
+  }
+  return {universal_optimistic_base:plain.root,records,exact_all_lambda_formula:formula,certificate_checks:checks};
+}
+
 function audit(model){
   const b=makeStates(model),schedules=[
     {name:"static_same",period:1,links:[["01","12"]],switchAt:[0],measureAt:[0],endCut:0},
@@ -211,7 +269,7 @@ function audit(model){
       const a=ladder(g,t,R,true);
       row.tariffs.push({name,t,robust:R.root,optimistic:O.root,gap:R.root-O.root,iterations:[R.iters,O.iters],first:[R.first,O.first],certificate_checks:r.checked+o.checked+checks,abstraction:a,robust_witness:rw,optimistic_witness:ow});
     }
-    results.push(row);
+    row.frontier=frontier(g);results.push(row);
   }
   return {status:"CBS04_REFERENCE_PASS",model:"3-qubit chain with explicit allocation, cut and phase",tariff_order:["slots","live_slots","crossing_CX","same_side_CX","switch","local","measurement"],results};
 }
