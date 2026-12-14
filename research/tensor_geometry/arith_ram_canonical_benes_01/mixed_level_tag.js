@@ -281,7 +281,7 @@ function makeStudy(B,TABLE,make,core,G,N){
    return {status:"MIXED_LEVEL_TAG_PASS",literal_checks:literalChecks,tag_count_checks:tagChecks,class_checks:classChecks,positive_controls:physical,tie_controls:negatives,small,exact4,fibers,tags,matched_g7:rows,tag_models:tagRows,
      scope:"Fixed P/S level schedules and direct subtrees. Exact integer fibers, raw mass at fixed accepted boundary, all boundaries free charged separately. Large counts are composed models. No guarantee for arbitrary internal cuts or manuscript geometric placement."};
  }
- return {preflight,model,mass,massBound,literal,tag,support,witness,tagInput,optimize};
+ return {preflight,model,mass,massBound,literal,tag,support,witness,tagInput,optimize,canonicalIn,canonicalOut,route};
 }
 if(typeof module!=="undefined"&&module.exports)module.exports={makeStudy};
 if(typeof require!=="undefined"&&require.main===module){
