@@ -1,0 +1,35 @@
+name: Carry reset and non-product primitive certificates
+on:
+  push:
+    branches: ['research/coherent-width-fiber-separators']
+    paths:
+      - 'paper/coherent_width/carry_reset_checks.py'
+      - 'paper/coherent_width/carry_reset_receipt.json'
+      - 'paper/coherent_width/carry_memory_single_checks.py'
+      - 'paper/coherent_width/carry_memory_witnesses.json'
+      - 'paper/coherent_width/carry_memory_single_receipt.json'
+      - '.github/workflows/coherent-width-reset.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'numpy==2.3.5'
+      - name: Replay rank-one reset and single-block dual checks
+        working-directory: paper/coherent_width
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          python carry_reset_checks.py > "$RUNNER_TEMP/reset.json"
+          cmp carry_reset_receipt.json "$RUNNER_TEMP/reset.json"
+          python carry_memory_single_checks.py > "$RUNNER_TEMP/memory.json"
+          cmp carry_memory_single_receipt.json "$RUNNER_TEMP/memory.json"

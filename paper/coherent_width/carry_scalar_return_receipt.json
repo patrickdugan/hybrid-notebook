@@ -1,0 +1,119 @@
+{
+  "status": "PASS_EXACT_SIGNED_SCALAR_RENEWAL",
+  "baseline": "87a3bdc129a5b5defe208ac508054d78e5c5b6ef",
+  "initial": {
+    "rows": [
+      {
+        "n": 1,
+        "lower_millionths": 500000,
+        "upper_millionths": 500000
+      },
+      {
+        "n": 2,
+        "lower_millionths": 18888,
+        "upper_millionths": 18889
+      },
+      {
+        "n": 3,
+        "lower_millionths": 7308,
+        "upper_millionths": 7309
+      },
+      {
+        "n": 4,
+        "lower_millionths": 2005,
+        "upper_millionths": 2006
+      },
+      {
+        "n": 5,
+        "lower_millionths": 653,
+        "upper_millionths": 654
+      },
+      {
+        "n": 6,
+        "lower_millionths": 324,
+        "upper_millionths": 327
+      },
+      {
+        "n": 7,
+        "lower_millionths": 331,
+        "upper_millionths": 348
+      },
+      {
+        "n": 8,
+        "lower_millionths": 177,
+        "upper_millionths": 196
+      },
+      {
+        "n": 9,
+        "lower_millionths": 56,
+        "upper_millionths": 73
+      },
+      {
+        "n": 10,
+        "lower_millionths": 32,
+        "upper_millionths": 60
+      }
+    ],
+    "exact_phi_first_three": [
+      "1/2",
+      "17/900",
+      "2349661/321489000"
+    ],
+    "signed_E1": "2349661/40186125",
+    "unsigned_E1": "13470851/200930625",
+    "weighted_prefix_upper_millionths": 544739,
+    "finite_width_error_upper_millionths": 40347,
+    "conditional_envelope": {
+      "start": 11,
+      "width": "4n",
+      "coefficient": "3/125",
+      "ratio": "9/10",
+      "total_upper_millionths": 998197
+    },
+    "first_ten_detection_mass_lower_millionths": 250414,
+    "infinite_tail_checked": false
+  },
+  "clusters": {
+    "wordsChecked": 5460,
+    "pairs": 41604,
+    "irreducible": 23644,
+    "cross": 4818,
+    "rows": [
+      {
+        "n": 1,
+        "moment": "1/2",
+        "irreducible": "1/2"
+      },
+      {
+        "n": 2,
+        "moment": "5/18",
+        "irreducible": "1/36"
+      },
+      {
+        "n": 3,
+        "moment": "19/128",
+        "irreducible": "-5/1152"
+      },
+      {
+        "n": 4,
+        "moment": "1837/20736",
+        "irreducible": "61/6912"
+      },
+      {
+        "n": 5,
+        "moment": "8563/165888",
+        "irreducible": "-1/165888"
+      },
+      {
+        "n": 6,
+        "moment": "350089/11943936",
+        "irreducible": "-95/124416"
+      }
+    ]
+  },
+  "unitary": {
+    "steps": 20
+  },
+  "qpu_seconds": 0,
+  "native_compilations": 0
+}

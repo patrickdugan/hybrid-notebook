@@ -1,0 +1,108 @@
+{
+  "automaton": {
+    "allowed_upper_by_depth": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2045,
+      4090,
+      8168,
+      16336,
+      32624,
+      65248,
+      130304,
+      260608,
+      520451,
+      1040902,
+      2078748,
+      4157496
+    ],
+    "forbidden_words": [
+      "001000",
+      "111000",
+      "111011"
+    ],
+    "kernel_products": 6144,
+    "min_margin": 173885,
+    "states": [
+      15,
+      13,
+      7,
+      9,
+      3,
+      6,
+      2,
+      12,
+      4,
+      8,
+      1
+    ],
+    "weights": [
+      1000000,
+      998042,
+      996086,
+      990222,
+      980454,
+      964852,
+      918015,
+      873287,
+      748654,
+      491935,
+      498287
+    ]
+  },
+  "block_basis_cases": 149760,
+  "choi_entries": 67648,
+  "choi_fixtures": 28,
+  "sign_patterns": 31,
+  "stationary_rows": [
+    {
+      "G_denominator_bits": 2,
+      "H_denominator_bits": 1,
+      "depth": 1,
+      "distinct_purities_tested": 1,
+      "purity": "1/2",
+      "purity_upper_millionths": 500000
+    },
+    {
+      "G_denominator_bits": 3,
+      "H_denominator_bits": 4,
+      "depth": 2,
+      "distinct_purities_tested": 1,
+      "purity": "121/450",
+      "purity_upper_millionths": 268889
+    },
+    {
+      "G_denominator_bits": 8,
+      "H_denominator_bits": 10,
+      "depth": 3,
+      "distinct_purities_tested": 2,
+      "purity": "12152089/80372250",
+      "purity_upper_millionths": 151198
+    },
+    {
+      "G_denominator_bits": 27,
+      "H_denominator_bits": 30,
+      "depth": 4,
+      "distinct_purities_tested": 3,
+      "purity": "981933827139674665437065177821/11373191280506686890248738437500",
+      "purity_upper_millionths": 86338
+    },
+    {
+      "G_denominator_bits": 54,
+      "H_denominator_bits": 194,
+      "depth": 5,
+      "distinct_purities_tested": 1,
+      "purity": "4681323888663866739333956753754931186362972345269316596874990365383880331620758261051967789779783655643344844897380293465115726815662142372051/94294117125424549919221822925570061752043502943263186668785288171899125038206109666084336058969726642507057814635318391911552000000000000000000",
+      "purity_upper_millionths": 49646
+    }
+  ],
+  "status": "PASS_EXACT_STATIONARY_CERTIFICATES"
+}

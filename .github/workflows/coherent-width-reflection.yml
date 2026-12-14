@@ -1,0 +1,27 @@
+name: Carry reflection exact replay
+on:
+  push:
+    branches: ['research/coherent-width-fiber-separators']
+    paths:
+      - 'paper/coherent_width/carry_reflection_checks.js'
+      - 'paper/coherent_width/carry_reflection_receipt.json'
+      - '.github/workflows/coherent-width-reflection.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay exact reflection and history certificates
+        working-directory: paper/coherent_width
+        run: |
+          node carry_reflection_checks.js > "$RUNNER_TEMP/reflection.json"
+          cmp carry_reflection_receipt.json "$RUNNER_TEMP/reflection.json"

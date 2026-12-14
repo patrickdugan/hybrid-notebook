@@ -1,0 +1,158 @@
+{
+  "status": "PASS_EXACT_JONES_DENSITY_FIXTURES",
+  "models": [
+    {
+      "name": "full",
+      "dimension": 8,
+      "index": 1,
+      "subalgebra_dimension": 64,
+      "rows": [
+        {
+          "local_qubits": 0,
+          "density": "1"
+        },
+        {
+          "local_qubits": 1,
+          "density": "1"
+        },
+        {
+          "local_qubits": 2,
+          "density": "1"
+        },
+        {
+          "local_qubits": 3,
+          "density": "1"
+        }
+      ],
+      "frame": {
+        "unitaries": 64,
+        "orthonormal_N_module": false,
+        "certified_index_lower": "1"
+      }
+    },
+    {
+      "name": "scalar",
+      "dimension": 8,
+      "index": 64,
+      "subalgebra_dimension": 1,
+      "rows": [
+        {
+          "local_qubits": 0,
+          "density": "1"
+        },
+        {
+          "local_qubits": 1,
+          "density": "1/4"
+        },
+        {
+          "local_qubits": 2,
+          "density": "1/16"
+        },
+        {
+          "local_qubits": 3,
+          "density": "1/64"
+        }
+      ],
+      "frame": {
+        "unitaries": 64,
+        "orthonormal_N_module": true,
+        "certified_index_lower": "64"
+      }
+    },
+    {
+      "name": "one_kept_qubit_per_pair",
+      "dimension": 16,
+      "index": 16,
+      "subalgebra_dimension": 16,
+      "rows": [
+        {
+          "local_qubits": 0,
+          "density": "1"
+        },
+        {
+          "local_qubits": 1,
+          "density": "1"
+        },
+        {
+          "local_qubits": 2,
+          "density": "1/4"
+        },
+        {
+          "local_qubits": 3,
+          "density": "1/4"
+        },
+        {
+          "local_qubits": 4,
+          "density": "1/16"
+        }
+      ],
+      "frame": {
+        "unitaries": 16,
+        "orthonormal_N_module": true,
+        "certified_index_lower": "16"
+      }
+    },
+    {
+      "name": "global_parity_fixed",
+      "dimension": 16,
+      "index": 2,
+      "subalgebra_dimension": 128,
+      "rows": [
+        {
+          "local_qubits": 0,
+          "density": "1"
+        },
+        {
+          "local_qubits": 1,
+          "density": "1/2"
+        },
+        {
+          "local_qubits": 2,
+          "density": "1/2"
+        },
+        {
+          "local_qubits": 3,
+          "density": "1/2"
+        },
+        {
+          "local_qubits": 4,
+          "density": "1/2"
+        }
+      ],
+      "frame": {
+        "unitaries": 2,
+        "orthonormal_N_module": true,
+        "certified_index_lower": "2"
+      }
+    },
+    {
+      "name": "unequal_nonfactor_blocks",
+      "dimension": 8,
+      "index": 6,
+      "subalgebra_dimension": 12,
+      "rows": [
+        {
+          "local_qubits": 0,
+          "density": "1"
+        },
+        {
+          "local_qubits": 1,
+          "density": "5/8"
+        },
+        {
+          "local_qubits": 2,
+          "density": "5/16"
+        },
+        {
+          "local_qubits": 3,
+          "density": "3/16"
+        }
+      ],
+      "frame": {
+        "unitaries": 64,
+        "orthonormal_N_module": false,
+        "certified_index_lower": "16/3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+name: Carry first return exact replay
+on:
+  push:
+    branches: ['research/coherent-width-fiber-separators']
+    paths:
+      - 'paper/coherent_width/CARRY_FIRST_RETURN.md'
+      - 'paper/coherent_width/carry_first_return_checks.py'
+      - 'paper/coherent_width/carry_first_return_receipt.json'
+      - 'paper/coherent_width/carry_first_return_bundle.json'
+      - '.github/workflows/coherent-width-first-return.yml'
+  pull_request:
+    paths:
+      - 'paper/coherent_width/CARRY_FIRST_RETURN.md'
+      - 'paper/coherent_width/carry_first_return_checks.py'
+      - 'paper/coherent_width/carry_first_return_receipt.json'
+      - 'paper/coherent_width/carry_first_return_bundle.json'
+      - '.github/workflows/coherent-width-first-return.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the first-return and spatial coupling certificate
+        working-directory: paper/coherent_width
+        run: python carry_first_return_checks.py --verify

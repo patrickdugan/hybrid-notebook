@@ -1,0 +1,27 @@
+name: Carry three-time exact replay
+on:
+  push:
+    branches: ['research/coherent-width-fiber-separators']
+    paths:
+      - 'paper/coherent_width/carry_three_time_checks.js'
+      - 'paper/coherent_width/carry_three_time_receipt.json'
+      - '.github/workflows/coherent-width-three-time.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay exact three-time carry certificates
+        working-directory: paper/coherent_width
+        run: |
+          node carry_three_time_checks.js > "$RUNNER_TEMP/three_time.json"
+          cmp carry_three_time_receipt.json "$RUNNER_TEMP/three_time.json"

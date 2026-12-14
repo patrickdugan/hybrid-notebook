@@ -1,0 +1,27 @@
+name: Carry direct moment exact replay
+on:
+  push:
+    branches: ['research/coherent-width-fiber-separators']
+    paths:
+      - 'paper/coherent_width/carry_direct_moment_checks.js'
+      - 'paper/coherent_width/carry_direct_moment_receipt.json'
+      - '.github/workflows/coherent-width-direct-moments.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay exact Gram and record projector certificates
+        working-directory: paper/coherent_width
+        run: |
+          node carry_direct_moment_checks.js > "$RUNNER_TEMP/direct.json"
+          cmp carry_direct_moment_receipt.json "$RUNNER_TEMP/direct.json"

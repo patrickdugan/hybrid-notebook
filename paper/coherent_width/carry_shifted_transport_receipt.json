@@ -1,0 +1,59 @@
+{
+  "status": "PASS_EXACT_SHIFTED_CUT_TRANSPORT",
+  "baseline": "83d570939ddc82b1d27e5bf06ff4c323ebc80785",
+  "leakage": {
+    "fixtures": 60,
+    "geometric_equalities": 100,
+    "terminal": 60
+  },
+  "choi": {
+    "checks": 42,
+    "monotone": 30,
+    "reverse": 42,
+    "rows": [
+      {
+        "m": 3,
+        "depth": 0,
+        "input_sites": 1,
+        "cumulative": [
+          "1/16",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "m": 3,
+        "depth": 1,
+        "input_sites": 1,
+        "cumulative": [
+          "1/16",
+          "5/8",
+          "13/16",
+          "1"
+        ]
+      },
+      {
+        "m": 3,
+        "depth": 2,
+        "input_sites": 1,
+        "cumulative": [
+          "1/16",
+          "409/1024",
+          "323/512",
+          "1"
+        ]
+      }
+    ]
+  },
+  "constants": {
+    "w": "5/4",
+    "tilted_norm_upper": "23/2",
+    "cone_rate": "37225065669984256/59604644775390625",
+    "cone_rate_upper": "2/3",
+    "zero_momentum_first_moment": "43/70",
+    "geometric_split_checks": 576
+  },
+  "qpu_seconds": 0,
+  "native_compilations": 0
+}

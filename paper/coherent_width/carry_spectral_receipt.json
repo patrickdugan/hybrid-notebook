@@ -1,0 +1,182 @@
+{
+  "status": "PASS_EXACT_TEMPORAL_SPECTRAL_CHECKS",
+  "spectral": {
+    "bounds_millionths": [
+      [
+        1000000,
+        1000000
+      ],
+      [
+        500000,
+        500000
+      ],
+      [
+        268888,
+        268889
+      ],
+      [
+        151197,
+        151198
+      ],
+      [
+        86337,
+        86338
+      ],
+      [
+        49645,
+        49646
+      ],
+      [
+        28749,
+        28751
+      ],
+      [
+        16918,
+        16932
+      ],
+      [
+        10083,
+        10085
+      ],
+      [
+        6025,
+        6027
+      ],
+      [
+        3620,
+        3630
+      ]
+    ],
+    "atom_trial_weights_denominator": 10000,
+    "atom_trial_weights": [
+      1556,
+      798,
+      767,
+      754,
+      750,
+      750,
+      750,
+      754,
+      767,
+      798,
+      1556
+    ],
+    "atom_upper_exact": "2429743884599/10000000000000",
+    "atom_upper_billionths": "242974389",
+    "poisson_prefix_perturbation_upper": "1959561/16000000",
+    "toeplitz_eigenvalue_lower": "2121317/24000000",
+    "extensions": {
+      "exponential": {
+        "tail": "p10*(3/5)^n",
+        "density_lower": "119177/1500000"
+      },
+      "polynomial": {
+        "tail": "p10/(1+n/3)^2",
+        "density_lower": "51421/750000"
+      },
+      "constant": {
+        "tail": "p10",
+        "atom_interval_millionths": [
+          3620,
+          3630
+        ],
+        "continuous_density_lower": "820793/6000000"
+      }
+    },
+    "tail_ratio_lower": "9/16",
+    "coarse_rank_bound_base": "24833/12500"
+  },
+  "dense": {
+    "swap_identity_checks": 22,
+    "toeplitz_psd_checks": 6,
+    "rows": [
+      {
+        "m": 2,
+        "sign": -1,
+        "cut": 1,
+        "max_depth": 4,
+        "purities": [
+          "1",
+          "5/8",
+          "25/64",
+          "61/256",
+          "149/1024"
+        ],
+        "toeplitz_rank": 5
+      },
+      {
+        "m": 2,
+        "sign": 1,
+        "cut": 1,
+        "max_depth": 4,
+        "purities": [
+          "1",
+          "5/8",
+          "25/64",
+          "61/256",
+          "149/1024"
+        ],
+        "toeplitz_rank": 5
+      },
+      {
+        "m": 3,
+        "sign": -1,
+        "cut": 1,
+        "max_depth": 2,
+        "purities": [
+          "1",
+          "5/8",
+          "409/1024"
+        ],
+        "toeplitz_rank": 3
+      },
+      {
+        "m": 3,
+        "sign": -1,
+        "cut": 2,
+        "max_depth": 2,
+        "purities": [
+          "1",
+          "17/32",
+          "289/1024"
+        ],
+        "toeplitz_rank": 3
+      },
+      {
+        "m": 3,
+        "sign": 1,
+        "cut": 1,
+        "max_depth": 2,
+        "purities": [
+          "1",
+          "5/8",
+          "409/1024"
+        ],
+        "toeplitz_rank": 3
+      },
+      {
+        "m": 3,
+        "sign": 1,
+        "cut": 2,
+        "max_depth": 2,
+        "purities": [
+          "1",
+          "17/32",
+          "289/1024"
+        ],
+        "toeplitz_rank": 3
+      }
+    ]
+  },
+  "locality": {
+    "configs": 18,
+    "basis_cases": 1394688,
+    "exception_columns": 519680,
+    "mismatch_columns": 220832
+  },
+  "defect": {
+    "configs": 22,
+    "basis_pair_cases": 8929792,
+    "mismatch_columns": 2847744
+  }
+}

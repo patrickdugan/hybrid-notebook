@@ -1,0 +1,57 @@
+{
+  "status": "PASS_EXACT_SIGN_GAUGE_AND_REAL_RELAXATION_OBSTRUCTION",
+  "baseline": "abd07f81017ed2760aed494b9d6b280221980a94",
+  "basic": 27,
+  "gauges": {
+    "temporalEntries": 299520,
+    "adjointEntries": 74880,
+    "physicalProducts": 18720,
+    "mapChecks": 140,
+    "mixedChecks": 60,
+    "homogeneousChecks": 12,
+    "rows": [
+      {
+        "k": 1,
+        "sign_words": 2,
+        "temporal_product_checks": 32
+      },
+      {
+        "k": 2,
+        "sign_words": 4,
+        "temporal_product_checks": 256
+      },
+      {
+        "k": 3,
+        "sign_words": 8,
+        "temporal_product_checks": 2048
+      },
+      {
+        "k": 4,
+        "sign_words": 16,
+        "temporal_product_checks": 16384
+      }
+    ]
+  },
+  "finite": {
+    "matrixChecks": 120,
+    "purityChecks": 324,
+    "adjointChecks": 108
+  },
+  "hankel": {
+    "witness": [
+      10,
+      -54,
+      63
+    ],
+    "quadratic_form": "-9153613257976960089477657179/2865505487656005767258437500",
+    "det2": "17/900",
+    "det3": "-2273153841094760700720099577747/146312760767459554288082299781250000",
+    "uniform_error_lower_exact": "9153613257976960089477657179/46217738010403717020111338437500",
+    "uniform_error_strict_lower": "19/100000"
+  },
+  "fluctuation": {
+    "fixtures": 60
+  },
+  "qpu_seconds": 0,
+  "native_compilations": 0
+}

@@ -1,0 +1,114 @@
+{
+  "examples": [
+    {
+      "L": 16,
+      "arbitrary_sign_hard_crossings_at_delta_0_1": 13,
+      "homogeneous_hard_crossings_at_delta_0_1": 14,
+      "homogeneous_rank_lower": 12254
+    },
+    {
+      "L": 32,
+      "arbitrary_sign_hard_crossings_at_delta_0_1": 26,
+      "homogeneous_hard_crossings_at_delta_0_1": 27,
+      "homogeneous_rank_lower": 151637786
+    },
+    {
+      "L": 64,
+      "arbitrary_sign_hard_crossings_at_delta_0_1": 52,
+      "homogeneous_hard_crossings_at_delta_0_1": 55,
+      "homogeneous_rank_lower": 23223958037331612
+    },
+    {
+      "L": 128,
+      "arbitrary_sign_hard_crossings_at_delta_0_1": 104,
+      "homogeneous_hard_crossings_at_delta_0_1": 109,
+      "homogeneous_rank_lower": 544745749188936964905723091075576
+    },
+    {
+      "L": 256,
+      "arbitrary_sign_hard_crossings_at_delta_0_1": 208,
+      "homogeneous_hard_crossings_at_delta_0_1": 218,
+      "homogeneous_rank_lower": 299715410572010380137990924536675137330743067003576884594702775129
+    }
+  ],
+  "homogeneous": {
+    "one_eigenvalue_isolation": {
+      "frob_squared_ratio_upper_ppm": 1318873,
+      "power": 128,
+      "threshold": "5548/10000"
+    },
+    "power_contraction": {
+      "contraction": "5549/10000",
+      "frob_squared_ratio_upper_ppm": 931902,
+      "power": 1024
+    },
+    "residue_count": 1024,
+    "residue_norm_constant": "101/100",
+    "worst_residue": 1,
+    "worst_residue_squared_ratio_upper_ppm": 1014894
+  },
+  "independent_small": {
+    "homogeneous_rows": [
+      {
+        "L": 1,
+        "purity": "1/2"
+      },
+      {
+        "L": 2,
+        "purity": "1/4"
+      },
+      {
+        "L": 3,
+        "purity": "33/256"
+      },
+      {
+        "L": 4,
+        "purity": "277/4096"
+      }
+    ],
+    "sign_words": 30,
+    "tensor_entries": 74880
+  },
+  "mixed": {
+    "block_length": 8,
+    "block_words": 256,
+    "contraction": "57/100",
+    "frob_squared_ratio_upper_ppm": 975033,
+    "max_int64_accumulator_bound": 3204045602816,
+    "residue_words": 255,
+    "worst_word": "11110000"
+  },
+  "native_compilations": 0,
+  "orbit_dimension": 76,
+  "orbit_sizes": {
+    "1": 4,
+    "2": 18,
+    "4": 54
+  },
+  "parent": "4f380f8df6ee96b10e6ae300965ceae45cedcb56",
+  "qpu_seconds": 0,
+  "scalar_pole": {
+    "coprimality_prime": 1009,
+    "denominator_degree": 51,
+    "denominator_sha256": "f8c4f723c42e90259362d4e4686389bef01f5d1b649b88fd313572bf590c7375",
+    "first_moment_sha256": "40f2f10fb91afcd04715e1b55e6783d586ce196cc06c3bc76b534542d0ed9554",
+    "gcd_degree_mod": 0,
+    "numerator_degree": 51,
+    "numerator_sha256": "d268ddee3e2371d5603e3f17bdc87b95606b383584b2cc1f7d9a0a4849d82e3b",
+    "reciprocal_denominator_signs": [
+      -1,
+      1
+    ],
+    "root_bracket": [
+      "0.5548",
+      "0.5549"
+    ],
+    "vector_annihilator_degree": 52
+  },
+  "status": "PASS_EXACT_LOCAL_CARRY_ENTROPY",
+  "transfer_denominator": 64,
+  "transfer_hashes": [
+    "26978e6290785f525802639aefedaa72a160dd8f2cdfb65d5ab276778f39ec07",
+    "2240a55c0b0b85bb2d1a9624e0b99984bdab95f28e7966ca784e0c941f64e1d1"
+  ]
+}

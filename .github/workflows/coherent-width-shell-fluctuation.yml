@@ -1,0 +1,27 @@
+name: Carry shell fluctuation exact replay
+on:
+  push:
+    branches: ['research/coherent-width-fiber-separators']
+    paths:
+      - 'paper/coherent_width/carry_shell_fluctuation_checks.js'
+      - 'paper/coherent_width/carry_shell_fluctuation_receipt.json'
+      - '.github/workflows/coherent-width-shell-fluctuation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay shell fluctuation certificates
+        working-directory: paper/coherent_width
+        run: |
+          node carry_shell_fluctuation_checks.js > "$RUNNER_TEMP/shell.json"
+          cmp carry_shell_fluctuation_receipt.json "$RUNNER_TEMP/shell.json"
