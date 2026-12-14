@@ -1,0 +1,51 @@
+{
+  "study": "TGB-MT16",
+  "parent": "ceed57fa5921aa7e9aec38db535163cad8b9d6f0",
+  "verdict": "EXACT_LINEAR_CAUSALITY_AND_STREAMING_CHECKSUM_FRONTIER",
+  "theorems": {
+    "cut_rank": "q^(rank B+rank C)",
+    "causal": "B=0; D injective; im C intersect im D=0",
+    "perfect_memory": "q^rank C_j",
+    "two_window_B_zero": "min(c,q^(r-t))/q^r",
+    "checksum": "min(1,min_i c_i/q^r_i)"
+  },
+  "order17": {
+    "early_SUM_max": "1/17",
+    "stream_checksum_exact_idle_width": 5,
+    "mean_cost_at_999_1000_equal_idle": "4983/500 L",
+    "native_stream": {
+      "peak": 13,
+      "ticks": 2875,
+      "endpoint_volume": 37360
+    },
+    "known_relation_phase_control": {
+      "peak": 19,
+      "ticks": 11648,
+      "arithmetic_volume_upper": 221312,
+      "padded_basis_checks": 1024,
+      "uses_given_relation": true
+    }
+  },
+  "exhaustive": {
+    "matrices": 840,
+    "cuts": 2010,
+    "triangular_noncausal": 143,
+    "two_window_cap_tests": 758,
+    "two_window_branch_tests": 2105
+  },
+  "stream": {
+    "cases": 100,
+    "transitions": 1771,
+    "covariance": 48800
+  },
+  "checksum": {
+    "cases": 100,
+    "prefix_checks": 432,
+    "leaf_checks": 182,
+    "distinct_profile_values": 174
+  },
+  "source_blob": "ada69c8d799dbdf052d2dedc458fd83c904d182c",
+  "receipt_blob": "238eeae57ff8196d4d0345d44ed468d000dfacae",
+  "gates_blob": "d7a0972eaf9d4b24a44468ba7cd8d5c025354631",
+  "qpu_seconds": 0
+}

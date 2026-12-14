@@ -1,0 +1,220 @@
+{
+  "status": "PASS",
+  "exhaustive": {
+    "full_rank_matrices": 840,
+    "cuts": 2010,
+    "flatRanks": 2010,
+    "causal": 243,
+    "noncausal": 1767,
+    "triangular": 386,
+    "noncausal_triangular": 143,
+    "capTests": 758,
+    "branchTests": 2105
+  },
+  "stream": {
+    "cases": 100,
+    "transitionChecks": 1771,
+    "covarianceChecks": 48800
+  },
+  "checksum": {
+    "cases": 100,
+    "prefixChecks": 432,
+    "leafChecks": 182,
+    "distinct_profile_values": 174
+  },
+  "two_window_examples17": [
+    {
+      "M": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "rank": 17,
+      "causal": false,
+      "overlap_dimension": 1,
+      "causality_ceiling": "1/17",
+      "tests": {
+        "caps": 1,
+        "branches": 17,
+        "ceilingDen": 17
+      }
+    },
+    {
+      "M": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "rank": 17,
+      "causal": true,
+      "overlap_dimension": 0,
+      "causality_ceiling": "1",
+      "tests": {
+        "caps": 17,
+        "branches": 289,
+        "ceilingDen": 1
+      }
+    }
+  ],
+  "scalar17": {
+    "D": 17,
+    "Mmax": 17,
+    "pts": [
+      {
+        "M": 1,
+        "c": 0
+      },
+      {
+        "M": 2,
+        "c": 2
+      },
+      {
+        "M": 4,
+        "c": 4
+      },
+      {
+        "M": 8,
+        "c": 6
+      },
+      {
+        "M": 16,
+        "c": 8
+      },
+      {
+        "M": 17,
+        "c": 10
+      }
+    ],
+    "h": [
+      {
+        "M": 1,
+        "c": 0
+      },
+      {
+        "M": 16,
+        "c": 8
+      },
+      {
+        "M": 17,
+        "c": 10
+      }
+    ],
+    "mean_at_999_1000": "4983/500"
+  },
+  "vector17": {
+    "ranks": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "fixed_caps": [
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ],
+    "fixed_cap_acceptance": "4096/4913",
+    "full_hull": [
+      {
+        "M": 1,
+        "c": 0
+      },
+      {
+        "M": 4913,
+        "c": 54
+      }
+    ],
+    "mean_at_999_1000": "132491349/2456000"
+  },
+  "arithmetic": {
+    "g": [
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "autocorrelation_numerators": [
+      17,
+      5,
+      1,
+      -3,
+      -3,
+      -3,
+      1,
+      -3,
+      -3,
+      -3,
+      -3,
+      1,
+      -3,
+      -3,
+      -3,
+      1,
+      5
+    ],
+    "stream": {
+      "first_event_CX": 5,
+      "first_event_padded_checks": 32,
+      "full_valid_stream_checks": 289,
+      "second_event_ticks": 2870,
+      "counts": {
+        "X": 910,
+        "CX": 0,
+        "CCX": 1960,
+        "Z": 0
+      },
+      "all_padded_pair_checks": 1024,
+      "valid_pairs": 289,
+      "peak_wires": 13,
+      "idle_width": 5,
+      "endpoint_volume": 37360
+    },
+    "known_relation_phase": {
+      "peak_wires": 19,
+      "compute_ticks": 5740,
+      "phase_ticks": 168,
+      "total_ticks": 11648,
+      "counts": {
+        "X": 3688,
+        "CX": 0,
+        "CCX": 7952,
+        "Z": 8
+      },
+      "padded_checks": 1024,
+      "valid_checks": 289
+    }
+  },
+  "qpu_seconds": 0
+}
