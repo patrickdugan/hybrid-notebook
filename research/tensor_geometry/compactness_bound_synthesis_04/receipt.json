@@ -1,6 +1,18 @@
 {
   "status": "CBS04_REFERENCE_PASS",
   "model": "3-qubit chain with explicit allocation, cut and phase",
+  "parent_audit": {
+    "states": 1080,
+    "nontrivial_cuts": 3,
+    "rank_checks": 3240,
+    "amplitude_transitions": 22320,
+    "unitary": 16200,
+    "measurement_branches": 6120,
+    "half_probability": 5760,
+    "impossible_outcomes": 360,
+    "rank_loss_branches": 4320,
+    "fixed_cut_charge_checks": 66960
+  },
   "tariff_order": [
     "slots",
     "live_slots",
@@ -1097,7 +1109,192 @@
             "branch_probability_denominator": 1
           }
         }
-      ]
+      ],
+      "frontier": {
+        "universal_optimistic_base": 27,
+        "records": [
+          {
+            "measurement": true,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 2,
+            "robust": {
+              "base": 40,
+              "resources": [
+                11,
+                25,
+                1,
+                1,
+                0,
+                4,
+                1
+              ],
+              "uses_measurement": true
+            },
+            "optimistic": {
+              "base": 32,
+              "resources": [
+                9,
+                21,
+                1,
+                1,
+                0,
+                2,
+                1
+              ],
+              "uses_measurement": true
+            }
+          },
+          {
+            "measurement": true,
+            "b": 3,
+            "robust": {
+              "base": 27,
+              "resources": [
+                8,
+                18,
+                2,
+                1,
+                0,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 27,
+              "resources": [
+                8,
+                18,
+                2,
+                1,
+                0,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          },
+          {
+            "measurement": false,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 2,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 3,
+            "robust": {
+              "base": 27,
+              "resources": [
+                8,
+                18,
+                2,
+                1,
+                0,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 27,
+              "resources": [
+                8,
+                18,
+                2,
+                1,
+                0,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          }
+        ],
+        "exact_all_lambda_formula": {
+          "three_CX_base": 27,
+          "two_CX_robust_base": 40,
+          "two_CX_optimistic_base": 32,
+          "robust_break_even": 13,
+          "optimistic_break_even": 5,
+          "sweeps": [
+            {
+              "lambda": 0,
+              "robust": 27,
+              "optimistic": 27
+            },
+            {
+              "lambda": 1,
+              "robust": 30,
+              "optimistic": 30
+            },
+            {
+              "lambda": 4,
+              "robust": 39,
+              "optimistic": 39
+            },
+            {
+              "lambda": 5,
+              "robust": 42,
+              "optimistic": 42
+            },
+            {
+              "lambda": 6,
+              "robust": 45,
+              "optimistic": 44
+            },
+            {
+              "lambda": 12,
+              "robust": 63,
+              "optimistic": 56
+            },
+            {
+              "lambda": 13,
+              "robust": 66,
+              "optimistic": 58
+            },
+            {
+              "lambda": 14,
+              "robust": 68,
+              "optimistic": 60
+            },
+            {
+              "lambda": 40,
+              "robust": 120,
+              "optimistic": 112
+            },
+            {
+              "lambda": 100,
+              "robust": 240,
+              "optimistic": 232
+            }
+          ]
+        },
+        "certificate_checks": 1802971
+      }
     },
     {
       "schedule": "static_other",
@@ -2225,7 +2422,192 @@
             "branch_probability_denominator": 1
           }
         }
-      ]
+      ],
+      "frontier": {
+        "universal_optimistic_base": 29,
+        "records": [
+          {
+            "measurement": true,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 2,
+            "robust": {
+              "base": 42,
+              "resources": [
+                12,
+                25,
+                1,
+                1,
+                1,
+                4,
+                1
+              ],
+              "uses_measurement": true
+            },
+            "optimistic": {
+              "base": 34,
+              "resources": [
+                10,
+                21,
+                1,
+                1,
+                1,
+                2,
+                1
+              ],
+              "uses_measurement": true
+            }
+          },
+          {
+            "measurement": true,
+            "b": 3,
+            "robust": {
+              "base": 29,
+              "resources": [
+                9,
+                18,
+                1,
+                2,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 29,
+              "resources": [
+                9,
+                18,
+                1,
+                2,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          },
+          {
+            "measurement": false,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 2,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 3,
+            "robust": {
+              "base": 29,
+              "resources": [
+                9,
+                18,
+                1,
+                2,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 29,
+              "resources": [
+                9,
+                18,
+                1,
+                2,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          }
+        ],
+        "exact_all_lambda_formula": {
+          "three_CX_base": 29,
+          "two_CX_robust_base": 42,
+          "two_CX_optimistic_base": 34,
+          "robust_break_even": 13,
+          "optimistic_break_even": 5,
+          "sweeps": [
+            {
+              "lambda": 0,
+              "robust": 29,
+              "optimistic": 29
+            },
+            {
+              "lambda": 1,
+              "robust": 32,
+              "optimistic": 32
+            },
+            {
+              "lambda": 4,
+              "robust": 41,
+              "optimistic": 41
+            },
+            {
+              "lambda": 5,
+              "robust": 44,
+              "optimistic": 44
+            },
+            {
+              "lambda": 6,
+              "robust": 47,
+              "optimistic": 46
+            },
+            {
+              "lambda": 12,
+              "robust": 65,
+              "optimistic": 58
+            },
+            {
+              "lambda": 13,
+              "robust": 68,
+              "optimistic": 60
+            },
+            {
+              "lambda": 14,
+              "robust": 70,
+              "optimistic": 62
+            },
+            {
+              "lambda": 40,
+              "robust": 122,
+              "optimistic": 114
+            },
+            {
+              "lambda": 100,
+              "robust": 242,
+              "optimistic": 234
+            }
+          ]
+        },
+        "certificate_checks": 1802971
+      }
     },
     {
       "schedule": "windowed",
@@ -3433,7 +3815,192 @@
             "branch_probability_denominator": 2
           }
         }
-      ]
+      ],
+      "frontier": {
+        "universal_optimistic_base": 30,
+        "records": [
+          {
+            "measurement": true,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": true,
+            "b": 2,
+            "robust": {
+              "base": 44,
+              "resources": [
+                14,
+                25,
+                1,
+                1,
+                1,
+                4,
+                1
+              ],
+              "uses_measurement": true
+            },
+            "optimistic": {
+              "base": 35,
+              "resources": [
+                10,
+                22,
+                1,
+                1,
+                1,
+                2,
+                1
+              ],
+              "uses_measurement": true
+            }
+          },
+          {
+            "measurement": true,
+            "b": 3,
+            "robust": {
+              "base": 30,
+              "resources": [
+                9,
+                19,
+                2,
+                1,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 30,
+              "resources": [
+                9,
+                19,
+                2,
+                1,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          },
+          {
+            "measurement": false,
+            "b": 0,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 1,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 2,
+            "robust": null,
+            "optimistic": null
+          },
+          {
+            "measurement": false,
+            "b": 3,
+            "robust": {
+              "base": 30,
+              "resources": [
+                9,
+                19,
+                2,
+                1,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            },
+            "optimistic": {
+              "base": 30,
+              "resources": [
+                9,
+                19,
+                2,
+                1,
+                1,
+                1,
+                0
+              ],
+              "uses_measurement": false
+            }
+          }
+        ],
+        "exact_all_lambda_formula": {
+          "three_CX_base": 30,
+          "two_CX_robust_base": 44,
+          "two_CX_optimistic_base": 35,
+          "robust_break_even": 14,
+          "optimistic_break_even": 5,
+          "sweeps": [
+            {
+              "lambda": 0,
+              "robust": 30,
+              "optimistic": 30
+            },
+            {
+              "lambda": 1,
+              "robust": 33,
+              "optimistic": 33
+            },
+            {
+              "lambda": 4,
+              "robust": 42,
+              "optimistic": 42
+            },
+            {
+              "lambda": 5,
+              "robust": 45,
+              "optimistic": 45
+            },
+            {
+              "lambda": 6,
+              "robust": 48,
+              "optimistic": 47
+            },
+            {
+              "lambda": 13,
+              "robust": 69,
+              "optimistic": 61
+            },
+            {
+              "lambda": 14,
+              "robust": 72,
+              "optimistic": 63
+            },
+            {
+              "lambda": 15,
+              "robust": 74,
+              "optimistic": 65
+            },
+            {
+              "lambda": 40,
+              "robust": 124,
+              "optimistic": 115
+            },
+            {
+              "lambda": 100,
+              "robust": 244,
+              "optimistic": 235
+            }
+          ]
+        },
+        "certificate_checks": 4198203
+      }
     }
   ]
 }
