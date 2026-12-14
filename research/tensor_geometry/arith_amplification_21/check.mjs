@@ -190,10 +190,19 @@ for(const p of [2n,3n,5n,7n,11n,17n,31n,97n])for(let den=1n;den<=48n;den++){
  }
  // At target (1,1) of scale den, the summed b is 2den:
  // epsilon must be >=(p-1)/(p+1) in unscaled coordinates.
- for(let ep=0n;ep<=den;ep++){
-  const necessary=(p-1n)*den<=(p+1n)*ep;
-  assert(2n*den*(p-1n)<=2n*(p+1n)*ep?necessary:!necessary,"quantitative target tube condition");support++;
+ for(let u=0n;u<=den;u++){
+  // All exact pairs in the two wedges whose sum is (1,1).
+  // First factor (u,w), second (den-u,den-w).
+  for(let w=0n;w<=den;w++){
+   if(p*w>u||p*(den-u)>den-w)continue;
+   const eps=u-w;
+   assert(eps>=0n&&(p-1n)*den<=(p+1n)*eps,"actual wedge pair at target requires tube width");support++;
+  }
  }
+ // The bound is geometrically attained at denominator p+1,
+ // regardless of whether those supports are realizable by characters.
+ const d0=p+1n,u0=p,w0=1n;
+ assert(p*w0===u0&&p*(d0-u0)===d0-w0&&(p+1n)*(u0-w0)===(p-1n)*d0,"sharp geometric pair");support++;
 }
 console.log(JSON.stringify({status:"PASS",arithmetic:"exact finite fields, protected truncated-polynomial coefficients, cyclic maps and rational support bounds",
  fieldOps,orthogonality,fourier,characters,detCount,binomial,directPolynomial,directCases,noCarry,indicator,cyclicMaps,cyclicDifferences,wedge,tube,support,
