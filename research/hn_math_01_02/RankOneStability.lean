@@ -100,9 +100,9 @@ theorem radial_attain {W : Type*} [NormedAddCommGroup W] [NormedSpace ℝ W]
     · rw [norm_smul,Real.norm_eq_abs,abs_of_nonneg hr,hrc]
     · have he : c-r•c=(1-r)•c := by rw [sub_smul,one_smul]
       rw [he,norm_smul,Real.norm_eq_abs]
-      have hh : |1-r|*‖c‖=|‖c‖-1| := by
+      have hh : |1-r| * ‖c‖ = |‖c‖-1| := by
         calc
-          |1-r|*‖c‖ = |(1-r)*‖c‖| := by rw [abs_mul,abs_of_nonneg hp.le]
+          |1-r| * ‖c‖ = |(1-r)*‖c‖| := by rw [abs_mul,abs_of_nonneg hp.le]
           _ = _ := by rw [sub_mul,one_mul,hrc]
       rw [hh,sq_abs]
 
