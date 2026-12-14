@@ -124,6 +124,7 @@ theorem channel_factor (u x t d : Int)
 a zero-cost terminal action can tie while having different reliability. -/
 theorem zero_cost_tie_control :
     (0 : Int)-0*0 = 0-0*1 ∧ (0 : Int) < 1 ∧ ¬ Better 0 1 0 0 := by
+  unfold Better
   decide
 
 #print axioms better_add
