@@ -23,7 +23,7 @@ theorem walk_cover {V W : Type} (add : W → W → W) (zero : W)
       (∃ p, C s p ∧ le zero p) → ∃ q, C t q ∧ le x q := by
   intro s t x h
   induction h with
-  | nil v =>
+  | nil =>
     intro hbase
     exact hbase
   | snoc hw he ih =>
@@ -60,12 +60,12 @@ theorem repeat_ge_count (c : Int) (hc : 0 < c) (n : Nat) :
     omega
 
 /-- Projected integer height of a positive cycle escapes any standard cap. -/
-theorem positive_cycle_escape (prefix cycle suffix B : Int) (hc : 0 < cycle) :
-    ∃ n : Nat, B < prefix + repeatWeight cycle n + suffix := by
-  let n : Nat := (B - prefix - suffix + 1).toNat
+theorem positive_cycle_escape (pre cycle suffix B : Int) (hc : 0 < cycle) :
+    ∃ n : Nat, B < pre + repeatWeight cycle n + suffix := by
+  let n : Nat := (B - pre - suffix + 1).toNat
   have h := repeat_ge_count cycle hc n
   refine ⟨n, ?_⟩
-  have ht : B - prefix - suffix + 1 ≤ (n : Int) := by
+  have ht : B - pre - suffix + 1 ≤ (n : Int) := by
     dsimp [n]
     omega
   omega
