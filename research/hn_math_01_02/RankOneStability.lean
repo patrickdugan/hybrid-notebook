@@ -51,8 +51,7 @@ def leakage (u : E) (v : H → E) : ℝ := ∑ h, ‖defect u (v h)‖^2
 
 theorem coefficient_energy (u : E) (v : H → E) :
     fidelity u v = ∑ h, ‖coeff u (v h)‖^2 := by
-  rw [fidelity,EuclideanSpace.norm_sq_eq]
-  rfl
+  exact EuclideanSpace.norm_sq_eq (coefficients u v)
 
 theorem mass_split (u : E) (v : H → E) (hu : ‖u‖=1) :
     mass v = leakage u v+fidelity u v := by
