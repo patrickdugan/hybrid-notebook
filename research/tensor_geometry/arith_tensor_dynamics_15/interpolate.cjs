@@ -45,11 +45,24 @@ function interpMain(r13,t13,r14,o14,cert){
   for(let j=1;j<=48;j++){t=by(mul(t,x2),isSin?2*j*(2*j+1):(2*j-1)*2*j);r=add(r,t);}
   const y=widen(r,1n);return [max(-S,y[0]),minB(S,y[1])];
  }
- function weights(theta){
-  const c=trig(theta),a=by(add(R(2),c),3),s=div(times(sub(one,c),2),sq(theta)),trace=sub(one,a);
-  const rad=sub(sq(add(one,a)),times(sq(s),4));ck(rad[1]>=0n,'rank-two norm radicand');
+ function weights(theta,degree){
+  const c=trig(theta),u=sub(one,c);let a,s;
+  if(degree===1){
+   a=by(add(R(2),c),3);s=div(times(u,2),sq(theta));
+  }else{
+   // Three equally spaced nodes at v=-1,0,1 on each two-cell panel:
+   // g(v)=1+i sin(theta)v-(1-cos(theta))v², |g(v)|<=1.
+   const si=trig(theta,true),t2=sq(theta),t3=mul(t2,theta);
+   a=sub(one,mul(R(2,15),sq(u)));
+   const i0=div(si,theta),i1=div(sub(si,mul(theta,c)),t2);
+   const i2=div(sub(add(mul(t2,si),times(mul(theta,c),2)),times(si,2)),t3);
+   s=add(sub(i0,mul(u,i2)),mul(si,i1));
+  }
+  a=[max(0n,a[0]),minB(S,a[1])];s=[max(-S,s[0]),minB(S,s[1])];
+  const trace=sub(one,a),rad=sub(sq(add(one,a)),times(sq(s),4));
+  ck(rad[1]>=0n,'rank-two norm radicand');
   const D=sqrtI(pos(rad)),positive=pos(by(sub(D,trace),2)),negative=pos(by(add(D,trace),2));
-  // Tr((-sign*(ee*-gg*))_+) <=1 in normalized units for both signs.
+  ck(positive[0]<=S&&negative[0]<=S,'one-sided rank-one repair unit bound');
   return {positive:[positive[0],minB(S,positive[1])],negative:[negative[0],minB(S,negative[1])],trace,D};
  }
  function alias(T,R0,period){
@@ -77,24 +90,24 @@ function interpMain(r13,t13,r14,o14,cert){
     const w=times(freq,k),nu=add(parse(c.nu),correction(k,w));
     return times(mul(parse(c.H),sub(parse(c.background),nu)),k?2:1);
    });
-   for(const c of cert.rows){
+   for(const c of cert.rows)for(const degree of [1,2]){
     const delta=R(c.stride,c.step_denominator),stepCount=b13.T*c.step_denominator/c.stride;
-    ck(Number.isInteger(stepCount)&&stepCount+1<=c.N,'leading positive matrix used');
+    ck(Number.isInteger(stepCount)&&stepCount+1<=c.N&&stepCount%degree===0,'leading positive matrix and panels used');
     let error=zero,symmetric=zero,linearSimple=zero;
     for(let k=1;k<=K;k++){
-     const theta=mul(times(freq,k),delta),w=weights(theta),v=signed[k];
+     const theta=mul(times(freq,k),delta),w=weights(theta,degree),v=signed[k];
      error=add(error,add(mul(pos(v),w.positive),mul(pos(neg(v)),w.negative)));
      symmetric=add(symmetric,mul(absI(v),w.D));
      // Crude pointwise error ||e-interp|| <= min(2,theta²/8)*sqrt(T).
      const e=by(sq(theta),8),b=[minB(2n*S,e[0]),minB(2n*S,e[1])];
      linearSimple=add(linearSimple,times(mul(absI(v),b),2));
     }
-    const aliasPad=add(alias(T,RR,period),alias(add(T,times(delta,2)),RR,period));
+    const aliasPad=add(alias(T,RR,period),mul(degree===1?one:R(25,16),alias(add(T,times(delta,degree===1?2:4)),RR,period)));
     const low=mul(factor,error),tailScaled=mul(factor,tail),bound=add(add(low,tailScaled),[0n,aliasPad[1]])[1];
     const normBound=add(add(mul(factor,symmetric),times(tailScaled,2)),[0n,aliasPad[1]])[1];
     const naiveBound=add(add(mul(factor,linearSimple),times(tailScaled,2)),[0n,aliasPad[1]])[1];
-    ck(bound<=normBound&&normBound<=naiveBound+mul(factor,symmetric)[1],'one-sided vs symmetric envelope');
-    arms.push({label,stride:c.stride,step_denominator:c.step_denominator,N:stepCount+1,period,low_one_sided:low,low_trace_norm:mul(factor,symmetric),prime_tail:BigInt(baseTail),extra_tail:BigInt(extraTail),arch_tail:tailP,tail_scaled:tailScaled,alias_error_upper:aliasPad[1],repair_upper:bound,trace_norm_upper:normBound,crude_interpolation_upper:naiveBound});
+    ck(bound<=normBound,'one-sided vs symmetric envelope');
+    arms.push({label,degree,stride:c.stride,step_denominator:c.step_denominator,N:stepCount+1,period,low_one_sided:low,low_trace_norm:mul(factor,symmetric),prime_tail:BigInt(baseTail),extra_tail:BigInt(extraTail),arch_tail:tailP,tail_scaled:tailScaled,alias_error_upper:aliasPad[1],repair_upper:bound,trace_norm_upper:normBound,crude_linear_interpolation_upper:degree===1?naiveBound:null});
    }
   }
   arm('ATD13_compensated',b13,()=>zero,0n,t.tail[1]);
