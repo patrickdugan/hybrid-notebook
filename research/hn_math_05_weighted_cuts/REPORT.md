@@ -1,10 +1,9 @@
 # HN-MATH-05D: weighted serial-cut certificate audit
 
-Status: ANALYTIC_PROOF_AND_EXACT_REGRESSION_PASS / LEAN_CANDIDATE.
+Status: HN_MATH_05D_LEAN_VERIFIED / EXACT_REGRESSION_PASS.
 Generic abstract linear maps only. The flat two-cut dependency passed all
 nine new declarations in run 49395856351. The weighted dependency is
-pinned at 1654d7cf99e10a001fb050c5f3e16a712c8c7e58 and its strict
-recheck is required by this branch.
+pinned at 1654d7cf99e10a001fb050c5f3e16a712c8c7e58 and passed its strict replay in this branch.
 
 ## Statement
 
@@ -78,5 +77,12 @@ retain the same assumptions as the parent study.
 The strict verification rechecks 66 dependency targets and five new
 declarations using Lean 4.28.0 and Mathlib
 fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42, with only propext,
-Classical.choice and Quot.sound allowed. Kernel acceptance remains
-pending until the new gate succeeds.
+Classical.choice and Quot.sound allowed. All five new declarations and 66 dependency targets passed strict verification.
+
+## Verified checkpoint
+
+[Workflow 49397700500](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49397700500)
+passed all five new targets at c6c5d1d5c686e8b943be094c3cbfd543335b543b.
+All 66 dependency targets and the exact weighted-prefix regression
+passed in the same run. [lean_receipt.json](lean_receipt.json) records
+the source identities and individual axiom reports.
