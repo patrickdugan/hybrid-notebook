@@ -28,6 +28,7 @@ def amplitude (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
     (K : E →ₗ[ℂ] Y) : ℂ :=
   ∑ i, ⟪U (b i), K (b i)⟫_ℂ
 
+omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ Y] in
 theorem energy_nonneg (b : OrthonormalBasis ι ℂ E) (K : E →ₗ[ℂ] Y) :
     0 ≤ energy b K := Finset.sum_nonneg (fun _ _ => sq_nonneg _)
 
@@ -137,11 +138,13 @@ def fidelity (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
     (K : H → E →ₗ[ℂ] Y) : ℝ :=
   (∑ h, ‖amplitude b U (K h)‖^2) / (Fintype.card ι : ℝ)^2
 
+omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ Y] [Fintype H] in
 theorem mass_nonneg (b : OrthonormalBasis ι ℂ E) (K : H → E →ₗ[ℂ] Y) (h : H) :
     0 ≤ mass b K h := div_nonneg (energy_nonneg b _) (by positivity)
 
 /-- Trace-preservation on basis inputs is sufficient for this normalization.
 Full channel trace-preservation implies the stated hypothesis. -/
+omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ Y] in
 theorem mass_total (b : OrthonormalBasis ι ℂ E) (K : H → E →ₗ[ℂ] Y)
     (hD : 0 < Fintype.card ι) (htp : ∀ i, ∑ h, ‖K h (b i)‖^2 = 1) :
     ∑ h, mass b K h = 1 := by
