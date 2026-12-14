@@ -67,15 +67,15 @@ function rowProper(rows){
   return seen.size===n;
 }
 
-function meter(){return {add_sub:0,multiply:0,divide:0,inversions:0,row_updates:0,clones:0,rhs_only:0,unchanged:0};}
+function meter(sparse=false){return {add_sub:0,multiply:0,divide:0,inversions:0,row_updates:0,clones:0,rhs_only:0,unchanged:0,...(sparse?{sparse:true}:{})};}
 
-function ma(a,b,m){m.add_sub++;return add(a,b);}
+function ma(a,b,m){if(m.sparse){if(a[0]===0n)return b;if(b[0]===0n)return a;}m.add_sub++;return add(a,b);}
 
-function ms(a,b,m){m.add_sub++;return sub(a,b);}
+function ms(a,b,m){if(m.sparse){if(b[0]===0n)return a;if(a[0]===0n)return [-b[0],b[1]];}m.add_sub++;return sub(a,b);}
 
-function mm(a,b,m){m.multiply++;return mul(a,b);}
+function mm(a,b,m){if(m.sparse){if(a[0]===0n||b[0]===0n)return R(0);if(a[0]===a[1])return b;if(b[0]===b[1])return a;}m.multiply++;return mul(a,b);}
 
-function md(a,b,m){m.divide++;return div(a,b);}
+function md(a,b,m){ok(b[0]!==0n,"division");if(m.sparse){if(a[0]===0n)return R(0);if(b[0]===b[1])return a;}m.divide++;return div(a,b);}
 
 function mt(a,b,m){let x=R(0);for(let i=0;i<a.length;i++)x=ma(x,mm(a[i],b[i],m),m);return x;}
 
