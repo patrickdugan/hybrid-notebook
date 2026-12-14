@@ -18,7 +18,6 @@ noncomputable section
 
 variable {E Y : Type*} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
   [FiniteDimensional ℂ E] [NormedAddCommGroup Y] [InnerProductSpace ℂ Y]
-  [FiniteDimensional ℂ Y]
 variable {ι : Type*} [Fintype ι]
 
 def energy (b : OrthonormalBasis ι ℂ E) (K : E →ₗ[ℂ] Y) : ℝ :=
@@ -28,12 +27,12 @@ def amplitude (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
     (K : E →ₗ[ℂ] Y) : ℂ :=
   ∑ i, ⟪U (b i), K (b i)⟫_ℂ
 
-omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ Y] in
+omit [FiniteDimensional ℂ E] in
 theorem energy_nonneg (b : OrthonormalBasis ι ℂ E) (K : E →ₗ[ℂ] Y) :
     0 ≤ energy b K := Finset.sum_nonneg (fun _ _ => sq_nonneg _)
 
 /-- The overlap really is the trace against the ideal isometry. -/
-theorem amplitude_eq_trace (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
+theorem amplitude_eq_trace [FiniteDimensional ℂ Y] (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
     (K : E →ₗ[ℂ] Y) :
     amplitude b U K = LinearMap.trace ℂ E ((LinearMap.adjoint U.toLinearMap).comp K) := by
   rw [LinearMap.trace_eq_sum_inner _ b]
@@ -138,13 +137,13 @@ def fidelity (b : OrthonormalBasis ι ℂ E) (U : E →ₗᵢ[ℂ] Y)
     (K : H → E →ₗ[ℂ] Y) : ℝ :=
   (∑ h, ‖amplitude b U (K h)‖^2) / (Fintype.card ι : ℝ)^2
 
-omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ Y] [Fintype H] in
+omit [FiniteDimensional ℂ E] [Fintype H] in
 theorem mass_nonneg (b : OrthonormalBasis ι ℂ E) (K : H → E →ₗ[ℂ] Y) (h : H) :
     0 ≤ mass b K h := div_nonneg (energy_nonneg b _) (by positivity)
 
+omit [FiniteDimensional ℂ E] in
 /-- Trace-preservation on basis inputs is sufficient for this normalization.
 Full channel trace-preservation implies the stated hypothesis. -/
-omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ Y] in
 theorem mass_total (b : OrthonormalBasis ι ℂ E) (K : H → E →ₗ[ℂ] Y)
     (hD : 0 < Fintype.card ι) (htp : ∀ i, ∑ h, ‖K h (b i)‖^2 = 1) :
     ∑ h, mass b K h = 1 := by
