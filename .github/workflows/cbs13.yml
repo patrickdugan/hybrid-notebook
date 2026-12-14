@@ -1,0 +1,46 @@
+name: CBS-13 horizon reuse and recursive purification
+on:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_13/**'
+      - '.github/workflows/cbs13.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_13/**'
+      - '.github/workflows/cbs13.yml'
+permissions:
+  contents: read
+jobs:
+  cpu-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_13
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node audit.js > /tmp/cbs13-receipt.json
+          diff -u receipt.json /tmp/cbs13-receipt.json
+      - name: Matched cross-horizon timing diagnostic
+        run: node audit.js bench
+  lean-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile and audit axioms
+        shell: bash
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_13
+        run: |
+          set -o pipefail
+          lean --version
+          lean ReuseRepair.lean 2>&1 | tee /tmp/cbs13-lean.log
+          test "$(grep -c 'depends on axioms:\|does not depend on any axioms' /tmp/cbs13-lean.log)" -eq 8
+          ! grep -E 'sorryAx|declaration uses .sorry.' /tmp/cbs13-lean.log
