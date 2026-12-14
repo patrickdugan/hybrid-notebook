@@ -1,0 +1,29 @@
+{
+  "schema": "arith-amplification-14/git-blob-manifest-v1",
+  "content_commit": "99c963b97c87543f8e37ac4c93e9a5f1a61bcb9a",
+  "files": {
+    "README.md": "f3c905ac0b0c087510eeacf8366956637aee696a",
+    "check.mjs": "57f82ab0bd1a0d2302ee6c5209cc8103645c215a",
+    "receipt.json": "e184d78ee68fc4bd1d5d83dc36ffd871f6b293cd"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "gate": {
+    "shared_controller_joint_saturation": "proved from published mirror and finite-read completion lemmas",
+    "mixed_precision": "conditional prefix saturation for independent uniform components",
+    "H_J_seed_comparison": "common baseline, residue reduction and upper bound",
+    "seed_read_birth_stability": "proved for masks depending only on initial labels",
+    "weighted_rank": "proved for constant rows in independent input space under variable shared controller",
+    "linear_surrogate": "nonzero high row eliminates positive leading coefficient with one data direction",
+    "coupled_identity": "counterexample retaining primary gap split and free unpermuted/correction reads",
+    "actual_nonlinear_high_mask": "OPEN; no joint-price equivalence to linear surrogate established",
+    "positive_excess": "OPEN",
+    "exact_CRT_width_integration": "OPEN",
+    "Lean": "not run; published primary lemmas not independently certified"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs, compare receipt.json."
+}
