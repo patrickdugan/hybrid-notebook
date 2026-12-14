@@ -198,5 +198,33 @@ function increments(){
  check(eq(J,Q(242,225)),"published depth two mixed moment");
  return {generic_block_identities:rows.length,positive_mixed_increment_checks:rows.length,known_depth_two:{g:show(g),h:show(h),J:show(J),u:"0",v:"17/225",mixed_increment:"17/225",purity:show(P)}};
 }
-function run(){return {status:"PASS_EXACT_DIRECT_MOMENT_AND_JOINT_TAIL",parent:"1a046aea7e656a446c789f9ad6992d5748be732d",random:randomChecks(),flat_basis:flatBasis(),families:sharpFamilies(),increments:increments(),qpu_seconds:0,native_compilations:0}}
+// Actual binary adder: two consecutive record projections have no
+// dimension-independent worst-direction Hadamard contraction.
+function carryProjectors(){
+ const W=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>BigInt([1,-1,-1,1][i&j])));
+ const cases=[[1,1,[1,-2,0,1]],[0,1,[1,0,-2,1]],[1,0,[1,2,0,1]],[0,0,[1,0,2,1]]];
+ const norm=v=>v.reduce((s,x)=>s+x*x,0n),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0n);
+ function product(v,n){let x=[1n];for(let k=0;k<n;k++)x=v.flatMap(a=>x.map(b=>a*b));return x}
+ function walsh(v){v=v.slice();for(let k=1;k<v.length;k*=2)for(let i=0;i<v.length;i+=2*k)for(let j=0;j<k;j++){let a=v[i+j],b=v[i+j+k];v[i+j]=a+b;v[i+j+k]=a-b}return v}
+ let fixtures=0,entries=0,last=[];
+ for(let n=1;n<=6;n++)for(let [c,d,v0] of cases){
+   const v=v0.map(BigInt),w=W.map(r=>dot(r,v)/2n),D=4**n,R=1<<n,N=6n**BigInt(n),tie=2n**BigInt(n),scale=BigInt(R);
+   check(W.every((r,i)=>dot(r,v)===2n*w[i]),"one-site Walsh integer");
+   const a=product(v,n),b=product(w,n),aa=[],bb=[];
+   for(let j=0;j<D;j++){
+      let x=0,y=0;for(let k=0;k<n;k++){x|=((j>>(2*k))&1)<<k;y|=((j>>(2*k+1))&1)<<k}
+      aa.push(Number(y<x)===c?a[j]:0n);bb.push(Number(x+y>=R)===d?b[j]:0n);
+   }
+   check(norm(a)===N&&norm(b)===N&&walsh(a).every((z,i)=>z===scale*b[i]),"paired Walsh product");
+   const na=N-BigInt(c)*tie,nb=N-BigInt(d)*tie;
+   check(norm(aa)===na&&norm(bb)===nb,"record projector masses");
+   const q=N-BigInt(c+d)*tie;
+   check(dot(bb,walsh(aa))===scale*q,"exact projected overlap");
+   const squared=Q(q*q,na*nb);
+   if(n===6)last.push({previous:c,next:d,squared_overlap_lower:show(squared)});
+   fixtures++;entries+=D;
+ }
+ return {fixtures,physical_entries:entries,n6:last};
+}
+function run(){return {status:"PASS_EXACT_DIRECT_MOMENT_AND_JOINT_TAIL",parent:"1a046aea7e656a446c789f9ad6992d5748be732d",random:randomChecks(),flat_basis:flatBasis(),families:sharpFamilies(),increments:increments(),carry_projectors:carryProjectors(),qpu_seconds:0,native_compilations:0}}
 if(typeof module!=="undefined"&&require.main===module)console.log(JSON.stringify(run(),null,2));
