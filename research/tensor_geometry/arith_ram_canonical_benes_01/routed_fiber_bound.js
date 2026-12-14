@@ -124,8 +124,8 @@ function makeAudit(B,T,make,M,I,A,IA){
  function preflight(){
   let routePerms=0,routeVectors=0,routeMax=0;
   // Exhaust all 64 four-wire switch settings vs the independently
-  // generated routes. Also check all permutations and 20-bit master
-  // vectors for selected eight-wire routes, without label enumeration.
+  // generated routes. Also compare selected eight-wire routing fibers with the complete
+  // 20-bit master domain, without label enumeration.
   const truth=new Map();
   for(let m=0;m<64;m++){const b=bits(m,6),out=ideal(4,b),p=Array(4);out.forEach((v,i)=>p[v]=i);const k=p.join(",");if(!truth.has(k))truth.set(k,new Set());truth.get(k).add(b.join("")); }
   for(const p of perms(4)){
@@ -137,6 +137,21 @@ function makeAudit(B,T,make,M,I,A,IA){
    const r=[...routes(p)],seen=new Set();for(const m of r){const out=ideal(8,m);must(out.every((v,i)=>p[v]===i)&&m.length===20,"eight wire ideal");seen.add(m.join(""));}
    must(seen.size===r.length&&r.length<=256,"eight wire route ceiling");n8Routes+=r.length;
   }
+  // Independently enumerate all eight-wire master vectors. The two
+  // child routes are 6-bit permutations, precomputed by ideal().
+  const targetPerms=[[0,1,2,3,4,5,6,7],[2,5,4,7,6,1,0,3],[7,6,5,4,3,2,1,0]];
+  const targetKeys=targetPerms.map(p=>p.reduce((s,v,i)=>s+(i<<(3*v)),0));
+  const expectedCounts=targetPerms.map(p=>[...routes(p)].length),counts=[0,0,0];
+  const child=Array.from({length:64},(_,i)=>ideal(4,bits(i,6)));
+  for(let m=0;m<2**20;m++){
+   const a=m&15,P=child[(m>>4)&63],Q=child[(m>>10)&63],b=m>>16;
+   let key=0;for(let q=0;q<4;q++){
+    const u=P[q],v=Q[q],x=2*u+((a>>u)&1),y=2*v+1-((a>>v)&1),s=(b>>q)&1;
+    key|=x<<(3*(2*q+s));key|=y<<(3*(2*q+1-s));
+   }
+   for(let j=0;j<3;j++)if(key===targetKeys[j])counts[j]++;
+  }
+  must(counts.every((x,i)=>x===expectedCounts[i]),"complete eight-wire master coverage");
   // Validate malformed-tag candidate bound for all 4^4 vectors,
   // every b=0..4 and all 24 ideal permutations.
   let malformedChecks=0;
@@ -214,7 +229,7 @@ function makeAudit(B,T,make,M,I,A,IA){
   const general=capacity(BigInt(h)*BigInt(h)*BigInt(h+1),2,R);
   const assertionOnly=capacity(2n*pow(h,4),1,R);
   must(general>old&&assertionOnly>general,"capacity improvement");
-  return {status:"ROUTED_FIBER_BOUND_PASS",routePerms,routeVectors,routeMax,n8Routes,malformedChecks,physicalCases,assignments,zero,tighter,categories,rows,eight,
+  return {status:"ROUTED_FIBER_BOUND_PASS",routePerms,routeVectors,routeMax,n8Routes,eightMasterDomain:2**20,eightMasterCounts:counts,malformedChecks,physicalCases,assignments,zero,tighter,categories,rows,eight,
    budget:{n,g,w,R,S,old,general,assertionOnly,scope:"All-P fixed boundary, private certificate cuts only, cap C+R; old arbitrary-cut sufficient capacity. New general uses h^(4C)(h+1)^(2C); assertion-only uses (2h^4)^C."}};
  }
  return {plane,permBound,classify,bound,routes,preflight};
