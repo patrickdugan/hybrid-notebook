@@ -4,6 +4,7 @@
   "random": {
     "fixtures": 54,
     "noncommuting": 53,
+    "mixed_moment_commutator_checks": 54,
     "exact_two_dimensional_renyi_checks": 18,
     "soft_clip_psd_checks": 270,
     "positive_kernel_checks": 162,
@@ -71,6 +72,7 @@
         "D": "4",
         "rank": "2",
         "weighted_product": "2/3",
+        "normalized_mixed_moment": "2",
         "joint_tail_at_threshold": "0",
         "theta": "1/2"
       },
@@ -78,6 +80,7 @@
         "D": "16",
         "rank": "4",
         "weighted_product": "10/13",
+        "normalized_mixed_moment": "4",
         "joint_tail_at_threshold": "0",
         "theta": "1/4"
       },
@@ -85,6 +88,7 @@
         "D": "256",
         "rank": "16",
         "weighted_product": "226/241",
+        "normalized_mixed_moment": "16",
         "joint_tail_at_threshold": "0",
         "theta": "1/16"
       },
@@ -92,6 +96,7 @@
         "D": "4096",
         "rank": "64",
         "weighted_product": "3970/4033",
+        "normalized_mixed_moment": "64",
         "joint_tail_at_threshold": "0",
         "theta": "1/64"
       },
@@ -99,6 +104,7 @@
         "D": "65536",
         "rank": "256",
         "weighted_product": "65026/65281",
+        "normalized_mixed_moment": "256",
         "joint_tail_at_threshold": "0",
         "theta": "1/256"
       },
@@ -106,6 +112,7 @@
         "D": "1048576",
         "rank": "1024",
         "weighted_product": "1046530/1047553",
+        "normalized_mixed_moment": "1024",
         "joint_tail_at_threshold": "0",
         "theta": "1/1024"
       }
@@ -113,11 +120,14 @@
   },
   "increments": {
     "generic_block_identities": 24,
+    "positive_mixed_increment_checks": 24,
     "known_depth_two": {
       "g": "1",
       "h": "242/225",
+      "J": "242/225",
       "u": "0",
       "v": "17/225",
+      "mixed_increment": "17/225",
       "purity": "121/450"
     }
   },

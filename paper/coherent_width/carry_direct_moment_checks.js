@@ -48,6 +48,10 @@ function pairFixture(a,b,U,thresholds){
  let mH=sum(A.flatMap(r=>r.map((x,j)=>mul(sq(x),sq(b[j])))));
  let m=div(mul(mG,mH),pow(N,3));
  check(cmp(pow(P,3),sq(m))<=0n,"purity moment bridge");
+ const G=diag(a.map(sq)),H=mm(mm(U,diag(b.map(sq))),tr(U));
+ const mixed=div(trace(mm(mm(G,G),mm(H,H))),sq(N));
+ const comm=ms(mm(G,H),mm(H,G));
+ check(cmp(mixed,P)>=0n&&eq(sub(mixed,P),div(frob(comm),mul(Q(2),sq(N)))),"exact mixed moment commutator identity");
  let two=false;
  if(n===2){
    const d=div(sub(mul(C[0][0],C[1][1]),sq(C[0][1])),sq(N));
@@ -99,7 +103,7 @@ function randomChecks(){
    fixtures++;renyi+=Number(r.two);clips+=r.clips;gramChecks+=r.grams;kernelEntries+=r.errors;
  }
  check(noncommuting>=45,"noncommuting coverage");
- return {fixtures,noncommuting,exact_two_dimensional_renyi_checks:renyi,soft_clip_psd_checks:clips,positive_kernel_checks:gramChecks,kernel_entry_checks:kernelEntries};
+ return {fixtures,noncommuting,mixed_moment_commutator_checks:fixtures,exact_two_dimensional_renyi_checks:renyi,soft_clip_psd_checks:clips,positive_kernel_checks:gramChecks,kernel_entry_checks:kernelEntries};
 }
 function normalizedCommuting(weights,D){
  const n=weights.length,N=weights.reduce((s,w)=>s+w*w,0n),S=weights.reduce((s,w)=>s+w,0n);
@@ -160,7 +164,7 @@ function sharpFamilies(){
    check(cmp(hSupport,Q(D))<0n&&eq(mul(g0,h0),Q(1,r)),"joint-tail example normalization");
    check(eq(mul(Q(1,D),Q(r)),Q(1,r)),"flat products");
    check(cmp(m,Q(r-1n,r))>0n&&cmp(m,one())<0n,"moment obstruction scale");
-   joint.push({D:String(D),rank:String(r),weighted_product:show(m),joint_tail_at_threshold:"0",theta:show(Q(1,r))});
+   joint.push({D:String(D),rank:String(r),weighted_product:show(m),normalized_mixed_moment:String(r),joint_tail_at_threshold:"0",theta:show(Q(1,r))});
  }
  return {sharp_purity_exponent:purity,joint_tail_examples:joint};
 }
@@ -179,6 +183,10 @@ function increments(){
    const dg=mul(Q(n),trace(mm(mm(ms(A,B),ms(A,B)),H)));
    const dh=add(trace(mm(A,mm(C,tr(C)))),trace(mm(B,mm(tr(C),C))));
    check(eq(gNew,add(g,dg))&&eq(hNew,add(h,dh))&&cmp(dg,zero())>=0n&&cmp(dh,zero())>=0n,"positive moment increments");
+   const J=mul(Q(n),trace(mm(mm(G,G),mm(H,H)))),Jnew=mul(Q(2*n),trace(mm(mm(GL,GL),mm(HL,HL))));
+   const dJ1=mul(Q(n),trace(mm(mm(ms(A,B),ms(A,B)),mm(H,H))));
+   const dJ2=mul(Q(2*n),add(trace(mm(mm(A,A),mm(C,tr(C)))),trace(mm(mm(B,B),mm(tr(C),C)))));
+   check(eq(Jnew,add(J,add(dJ1,dJ2)))&&cmp(dJ1,zero())>=0n&&cmp(dJ2,zero())>=0n,"positive mixed-moment increments");
    rows.push([n,j]);
  }
  // Previously certified stationary depth 1 and 2; no new fixed-point solve.
@@ -186,7 +194,9 @@ function increments(){
  const g=mul(Q(4),trace(mm(mm(G,G),H))),h=trace(mm(G,mm(H,H)));
  check(eq(g,one())&&eq(h,Q(242,225)),"published depth two weighted moments");
  const P=trace(mm(mm(G,H),mm(G,H)));check(eq(P,Q(121,450)),"published depth two purity");
- return {generic_block_identities:rows.length,known_depth_two:{g:show(g),h:show(h),u:"0",v:"17/225",purity:show(P)}};
+ const J=mul(Q(4),trace(mm(mm(G,G),mm(H,H))));
+ check(eq(J,Q(242,225)),"published depth two mixed moment");
+ return {generic_block_identities:rows.length,positive_mixed_increment_checks:rows.length,known_depth_two:{g:show(g),h:show(h),J:show(J),u:"0",v:"17/225",mixed_increment:"17/225",purity:show(P)}};
 }
 function run(){return {status:"PASS_EXACT_DIRECT_MOMENT_AND_JOINT_TAIL",parent:"1a046aea7e656a446c789f9ad6992d5748be732d",random:randomChecks(),flat_basis:flatBasis(),families:sharpFamilies(),increments:increments(),qpu_seconds:0,native_compilations:0}}
 if(typeof module!=="undefined"&&require.main===module)console.log(JSON.stringify(run(),null,2));
