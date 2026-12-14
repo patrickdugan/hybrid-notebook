@@ -24,6 +24,7 @@ def reflectShift (x : G) : G ≃ G where
   left_inv h := sub_sub_cancel x h
   right_inv h := sub_sub_cancel x h
 
+omit [AddCommGroup G] in
 theorem sum_window {R : Type*} [Semiring R] (S : Finset G) (a : R) :
     (∑ x : G, if x ∈ S then a else 0) = (S.card : R)*a := by
   rw [Finset.sum_ite_mem_eq, Finset.sum_const, nsmul_eq_mul]
@@ -139,7 +140,7 @@ theorem target_amplitude (S : Finset G) (U : V G →ₗᵢ[ℂ] Y) (h : G) :
         ∑ i : G, if i-h ∈ S then scale S.card else 0 := by
       apply Finset.sum_congr rfl
       intro i _
-      split_ifs <;> simp [inner_smul_right, OrthonormalBasis.norm_eq_one]
+      split_ifs <;> simp [inner_smul_right, OrthonormalBasis.inner_eq_one]
     _ = _ := sum_shift_window S h _
 
 theorem target_amplitude_sq (S : Finset G) (hd : 0 < S.card)
@@ -221,7 +222,8 @@ theorem pack_unpack {N : ℕ} {S : Finset G} (j : S ↪ Fin N) (h : G) :
   change (if hx : x-h ∈ S then scale S.card*pack j h v (j ⟨x-h,hx⟩) else 0) =
     (if x-h ∈ S then scale S.card*v x else 0)
   by_cases hx : x-h ∈ S
-  · simp only [hx, dite_true, if_true, pack_at, add_sub_cancel_comm]
+  · have he : h+(x-h) = x := by abel
+    simp [hx, he]
   · simp [hx]
 
 def padEmbedding (S : Finset G) (N : ℕ) (hN : S.card ≤ N) : S ↪ Fin N where
@@ -238,7 +240,8 @@ theorem target_factor (S : Finset G) (U : V G →ₗᵢ[ℂ] Y)
       targetK S U h = B.comp A := by
   let j := padEmbedding S (2^m) hN
   refine ⟨pack j h,U.toLinearMap.comp (unpack j h),?_⟩
-  rw [LinearMap.comp_assoc, pack_unpack, targetK]
+  change U.toLinearMap.comp (kraus S h) = (U.toLinearMap.comp (unpack j h)).comp (pack j h)
+  rw [LinearMap.comp_assoc, pack_unpack]
 
 /-- The consecutive size-d window in the cyclic additive group. -/
 def cyclicWindow (D d : ℕ) [NeZero D] (hd : d ≤ D) : Finset (ZMod D) :=
@@ -262,7 +265,7 @@ theorem cap_attain (D m : ℕ) [NeZero D]
       (∀ h, ∃ (A : V (ZMod D) →ₗ[ℂ] V (Fin (2^m)))
         (B : V (Fin (2^m)) →ₗ[ℂ] Y), K h = B.comp A) ∧
       MemoryFidelity.fidelity (EuclideanSpace.basisFun (ZMod D) ℂ) U K =
-        (min D (2^m) : ℝ)/D := by
+        ((min D (2^m) : ℕ) : ℝ)/D := by
   let d := min D (2^m)
   have hd : d ≤ D := min_le_left _ _
   have hm : d ≤ 2^m := min_le_right _ _
@@ -272,7 +275,7 @@ theorem cap_attain (D m : ℕ) [NeZero D]
   have hs0 : 0 < S.card := by rw [hc]; exact hd0
   refine ⟨targetK S U, target_trace_preserving S hs0 U, ?_, ?_⟩
   · intro h
-    apply target_factor S U m (hc ▸ hm) h
+    exact target_factor S U m (by simpa only [hc] using hm) h
   · rw [target_fidelity S hs0 (by simp [Nat.pos_of_ne_zero (NeZero.ne D)]), hc, ZMod.card]
 
 end
