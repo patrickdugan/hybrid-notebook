@@ -180,22 +180,29 @@ function oracle(g) {
 
 function tasks() {
   let state=0x43534231;
-  function rnd(m) { state=(Math.imul(state,1664525)+1013904223)>>>0;return state%m; }
+  function rnd(m) {
+    state^=state<<13;state^=state>>>17;state^=state<<5;
+    return (state>>>0)%m;
+  }
   const out=[],seen=new Set();
   for(const [split,count] of [["train",128],["dev",64],["test",64]]) {
     let made=0;
-    while(made<count) {
+    const quotas={empty:count/4,reachable:count/4,escape:count/2};
+    for(let attempts=0;made<count;attempts++) {
+      if(attempts>=200000) throw Error("corpus generation exhausted");
       const n=split==="train"?2+rnd(3):split==="dev"?5:6;
       const s=0,a=[n-1],e=[];
-      // Vary density and allow positive cycles, disconnected and zero-weight cases.
-      const density=15+rnd(61);
+      const density=8+rnd(81);
       for(let u=0;u<n;u++) for(let v=0;v<n;v++)
         if(rnd(100)<density) e.push([u,v,rnd(3)]);
       const g={n,s,a,e},key=JSON.stringify(g);
       if(seen.has(key)) continue;
-      seen.add(key);
+      const c=solve(g);
+      const category=c.kind==="escape"?"escape":c.witness===null?"empty":"reachable";
+      if(quotas[category]===0) continue;
+      quotas[category]--; seen.add(key);
       const t={id:split+"-"+String(made).padStart(3,"0"),split,graph:g};
-      if(split==="train") t.certificate=solve(g);
+      if(split==="train") t.certificate=c;
       out.push(t); made++;
     }
   }
@@ -246,7 +253,7 @@ function audit() {
   for(const t of corpus) {
     const x=solve(t.graph),o=oracle(t.graph);
     ok(verify(t.graph,x)&&x.kind===o.kind&&(x.kind!=="bound"||x.B===o.B),"corpus "+t.id);
-    counts[t.split][x.kind]++;
+    counts[t.split][x.kind]++; if(x.kind==="bound") counts[t.split][x.witness===null?"empty":"reachable"]=(counts[t.split][x.witness===null?"empty":"reachable"]||0)+1;
   }
   return {status:"CBS01_REFERENCE_PASS",exhaustive:{graphs:3**9,finite,escape,disconnected},
     enumerator_checks:enumChecks,rank_cut_checks:tensorChecks,adversarial_checks:8,
