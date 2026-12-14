@@ -1,0 +1,141 @@
+{
+  "tests": [
+    "alternating identity/mixing",
+    "deterministic eventual reset",
+    "pairwise overlap differs from common minorization",
+    "cycle countercertificate",
+    "cycle with transient prefix",
+    "acyclic and one-state edge cases",
+    "resource limit is unknown",
+    "invalid matrix rejected",
+    "seeded support/word cross-checks",
+    "exact suffix error on actual words",
+    "hidden observation negative control",
+    "actual path shortening",
+    "exact reachable suffix bracket",
+    "joint paid/free cutoff"
+  ],
+  "checks": {
+    "random_models": 160,
+    "random_mode_checks": 320,
+    "exact_window_crosschecks": 316,
+    "cycle_certificates": 4,
+    "certified_windows": 316,
+    "suffix_checks": 160
+  },
+  "fixtures": {
+    "alternating_pair": {
+      "status": "CERTIFIED",
+      "mode": "pair",
+      "states": 2,
+      "longest_bad": 1,
+      "block": 2,
+      "min_entry": "1/4",
+      "kappa_bound": "15/16"
+    },
+    "alternating_reset": {
+      "status": "CERTIFIED",
+      "mode": "reset",
+      "states": 2,
+      "longest_bad": 1,
+      "block": 2,
+      "min_entry": "1/4",
+      "kappa_bound": "15/16"
+    },
+    "alternating_exact": {
+      "status": "EXACT",
+      "paths": 2,
+      "kappa": "1/2"
+    },
+    "deterministic_reset": {
+      "status": "CERTIFIED",
+      "mode": "reset",
+      "states": 2,
+      "longest_bad": 1,
+      "block": 2,
+      "min_entry": "1/1",
+      "kappa_bound": "0/1"
+    },
+    "pairwise_triangle": {
+      "status": "CERTIFIED",
+      "mode": "pair",
+      "states": 3,
+      "longest_bad": 0,
+      "block": 1,
+      "min_entry": "1/2",
+      "kappa_bound": "1/2"
+    },
+    "triangle_reset": {
+      "status": "CERTIFIED",
+      "mode": "reset",
+      "states": 2,
+      "longest_bad": 1,
+      "block": 2,
+      "min_entry": "1/2",
+      "kappa_bound": "3/4"
+    },
+    "triangle_exact_reset": {
+      "status": "EXACT",
+      "paths": 1,
+      "kappa": "1/4"
+    },
+    "permutation": {
+      "status": "NO_UNIFORM_BLOCK",
+      "mode": "pair",
+      "states": 1,
+      "root": {
+        "v": 0,
+        "supports": [
+          "1",
+          "2"
+        ]
+      },
+      "prefix": [],
+      "cycle": [
+        0
+      ]
+    },
+    "hidden_blind": "1/2",
+    "hidden_observed": "1/1",
+    "alternating_suffix_horizon": 21,
+    "alternating_bracket": {
+      "status": "BRACKET",
+      "lower": "1023/2048",
+      "upper": "1025/2048",
+      "gap": "1/1024",
+      "witness": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "visits": 62
+    },
+    "joint_cutoff": {
+      "status": "CERTIFIED",
+      "paid": 27,
+      "blocks": 19,
+      "free_per_segment": 39,
+      "total": 1119,
+      "paid_gap": "7625597484987/18014398509481984",
+      "free_gap": "217/524288",
+      "total_gap": "15081660710843/18014398509481984"
+    }
+  }
+}
