@@ -91,19 +91,51 @@ function main(core,prior){
    stats.states=V.length;stats.posteriorTypes=posterior.size;stats.maxFidelity=fmt(maxF);
    return {n:V.length,start,V,actions,S,tariff:t,stats};
  }
+ function posteriorAudit(){
+   let cases=0,accepted=0,maxBits=0,examples=[];
+   // Three independent raw pairs have different ages. Independently enumerate
+   // their hidden Bell labels and two intermediate memory-error labels.
+   const raw=dist([13,1,1,1]),noise=dist([253,1,1,1]);
+   const label=(i,j,basis)=>{
+     const x=i&1,y=j&1,z=i>>1,w=j>>1;
+     if(basis==="bit")return x===y?x+2*(z^w):null;
+     return z===w?(x^y)+2*z:null;
+   };
+   for(const ages of [[0,1,0],[1,2,0],[0,0,1]])for(const first of ["bit","phase"])for(const second of ["bit","phase"])for(const delay of [0,1]){
+     const [a,b,c]=ages.map(k=>channel(raw,noise,k)),r1=recurrence(a,b,first),r2=recurrence(channel(r1.posterior,noise,1),c,second),post=channel(r2.posterior,noise,1+delay);
+     let mass=Z,firstMass=Z,out=Array(4).fill(Z);
+     const nextNoise=channel(dist([1,0,0,0]),noise,1+delay);
+     for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+       const v=label(i,j,first);if(v===null)continue;
+       const p=mul(a[i],b[j]);firstMass=add(firstMass,p);
+       for(let e=0;e<4;e++)for(let k=0;k<4;k++){
+         const x=label(v^e,k,second);if(x===null)continue;
+         const w=mul(p,mul(noise[e],c[k]));mass=add(mass,w);accepted++;
+         for(let f=0;f<4;f++)out[x^f]=add(out[x^f],mul(w,nextNoise[f]));
+       }
+     }
+     ok(cmp(firstMass,r1.success)===0&&cmp(mass,mul(r1.success,r2.success))===0&&out.every((w,i)=>cmp(w,mul(mass,post[i]))===0),"recursive conditional posterior");
+     for(const [n,d] of post)maxBits=Math.max(maxBits,n.toString(2).length,d.toString(2).length);
+     if(examples.length===0)examples.push({ages,first,second,delay,successBoth:fmt(mass),posterior:post.map(fmt)});
+     cases++;
+   }
+   return {cases,acceptedLabelTerms:accepted,maxPosteriorBits:maxBits,examples};
+ }
  function specs(){
    const b={life:2,capacity:3,raw:[13,1,1,1],noise:[253,1,1,1],p:[[1,2],[3,4]],report:0,target:"17/25",delay:0,unequal:false,depth:1};
    // The extended life-three study uses ideal storage for a small, exact
    // recursive/no-delay and report-delay feasibility comparison.
-   const r={...b,life:3,noise:[1,0,0,0],target:"7/10",unequal:true};
+   const r={...b,life:3,noise:[1,0,0,0],target:"18/25",unequal:true};
    return [
      {...b,name:"parent-parity"},
      {...r,name:"equal-age-once",unequal:false,depth:1},
      {...r,name:"unequal-age-once",depth:1},
      {...r,name:"recursive",depth:2},
-     {...r,name:"recursive-delay",depth:2,delay:1}
+     {...r,name:"recursive-delay",depth:2,delay:1},
+     {...r,name:"long-delay",life:4,depth:2,delay:1},
+     {...r,name:"noisy-recursive-structure",noise:[253,1,1,1],target:"7/10",depth:2,structureOnly:true}
    ];
  }
- return {build,specs};
+ return {build,specs,posteriorAudit};
 }
 if(typeof module!=="undefined")module.exports={main};
