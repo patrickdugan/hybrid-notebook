@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "profiles": 400,
+  "support_certificates": 400,
+  "maximum_by_residence_budget": [
+    1,
+    2,
+    4,
+    6,
+    9,
+    12,
+    18,
+    24,
+    36,
+    36,
+    48,
+    72,
+    72,
+    96,
+    144
+  ],
+  "chords": [
+    {
+      "caps": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "profiles": 144,
+      "max_M": 48,
+      "cost_at_max": 10
+    },
+    {
+      "caps": [
+        3,
+        2,
+        2,
+        4
+      ],
+      "profiles": 180,
+      "max_M": 72,
+      "cost_at_max": 11
+    },
+    {
+      "caps": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "profiles": 400,
+      "max_M": 144,
+      "cost_at_max": 14
+    }
+  ],
+  "quantum_mix_endpoint_volume": "9198823/582",
+  "quantum_mix_residence_slope": "940/97",
+  "first_integer_strict_win_against_direct": 50409,
+  "first_integer_strict_win_against_all_coordinate": 51105,
+  "all_coordinate_crossing_idle_ticks": "9198823/180",
+  "relaxed_coordinate_mix_endpoint_volume": "1428/71",
+  "relaxed_coordinate_residence_slope": "1067/142",
+  "unrestricted_coordinate_mix_endpoint_volume": "15435/572",
+  "unrestricted_coordinate_residence_slope": "679/143",
+  "note": "Serial endpoint costs imported from the separately replayed MT12 Python compiler receipt; finite profile certificates and comparison arithmetic are independently recomputed."
+}
