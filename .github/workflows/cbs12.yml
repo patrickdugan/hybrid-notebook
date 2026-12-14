@@ -1,0 +1,49 @@
+name: CBS-12 distribution quotients and Bell-diagonal purification
+on:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_12/**'
+      - '.github/workflows/cbs12.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_12/**'
+      - '.github/workflows/cbs12.yml'
+permissions:
+  contents: read
+jobs:
+  cpu-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node audit.js > /tmp/cbs12-receipt.json
+          diff -u receipt.json /tmp/cbs12-receipt.json
+          node audit.js query strict-purify 8 3/4 > /tmp/cbs12-query.json
+          node audit.js query strict-purify 12 9/10 > /tmp/cbs12-no.json
+          node -e 'const a=require("/tmp/cbs12-query.json"),b=require("/tmp/cbs12-no.json");if(a.certificate.cost!=="2038/15"||b.certificate.status!=="INFEASIBLE")process.exit(1)'
+      - name: Matched timing diagnostic
+        run: node audit.js bench
+  lean-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile and audit axioms
+        shell: bash
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_12
+        run: |
+          set -o pipefail
+          lean --version
+          lean FaceQuotient.lean 2>&1 | tee /tmp/cbs12-lean.log
+          test "$(grep -c 'depends on axioms:\|does not depend on any axioms' /tmp/cbs12-lean.log)" -eq 7
+          ! grep -E 'sorryAx|declaration uses .sorry.' /tmp/cbs12-lean.log
