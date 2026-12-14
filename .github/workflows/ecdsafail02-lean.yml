@@ -21,6 +21,10 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Exact layout and memory regressions
+        run: |
+          node research/ecdsafail02/encoding_memory_regression.mjs > /tmp/encoding-memory.json
+          diff -u research/ecdsafail02/encoding_memory_receipt.json /tmp/encoding-memory.json
       - name: Fetch pinned upstream
         run: |
           git init "$RUNNER_TEMP/ecdsafail"
