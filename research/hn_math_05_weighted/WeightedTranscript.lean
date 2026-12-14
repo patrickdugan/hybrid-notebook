@@ -341,6 +341,137 @@ theorem weighted_label_cap [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
       _ ≤ _ := add_le_add hm hn
   exact pow_le_pow_left₀ (norm_nonneg _) hh 2
 
+def weightedInput (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+    (A : I → E →ₗ[ℂ] M) : ℝ :=
+  ∑ a, weightedEnergy b λ (A a)
+
+theorem weighted_decoder_energy (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+    (A : E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E)
+    (hB : ∀ y : M, ∑ j, ‖B j y‖^2=‖y‖^2) :
+    ∑ j, weightedEnergy b λ ((B j).comp A) = weightedEnergy b λ A := by
+  unfold weightedEnergy
+  simp only [LinearMap.comp_apply]
+  rw [Finset.sum_comm]
+  apply Finset.sum_congr rfl
+  intro i _
+  rw [← Finset.mul_sum,hB]
+
+theorem weighted_label_rank [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
+    (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
+    (λ : ι → ℝ) (hλ : ∀ i, 0≤λ i) (t : ℝ) (ht : 0≤t)
+    (A : I → E →ₗ[ℂ] M) (B : J → M →ₗ[ℂ] E)
+    (hB : ∀ y : M, ∑ j, ‖B j y‖^2=‖y‖^2) :
+    weightedOverlap b λ A B ≤ spectralCap λ (Fintype.card κ) t * weightedInput b λ A := by
+  rw [overlap_sq_sum]
+  unfold weightedInput
+  calc
+    (∑ a, ∑ j, ‖weightedAmplitude b λ ((B j).comp (A a))‖^2) ≤
+      ∑ a, ∑ j, spectralCap λ (Fintype.card κ) t * weightedEnergy b λ ((B j).comp (A a)) := by
+        apply Finset.sum_le_sum
+        intro a _
+        apply Finset.sum_le_sum
+        intro j _
+        apply weighted_rank b λ hλ _ _ t ht
+        have hs : LinearMap.range ((B j).comp (A a)) ≤ LinearMap.range (B j) := by
+          rintro y ⟨x,rfl⟩
+          exact ⟨A a x,rfl⟩
+        exact ((Submodule.finrank_mono hs).trans (B j).finrank_range_le).trans_eq
+          (Module.finrank_eq_card_basis c.toBasis)
+    _ = _ := by
+      simp only [← Finset.mul_sum]
+      congr 1
+      apply Finset.sum_congr rfl
+      intro a _
+      exact weighted_decoder_energy b λ (A a) B hB
+
+variable {Z : Type*} [Fintype Z]
+
+def totalOverlap (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+    (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E) : ℝ :=
+  ∑ z, weightedOverlap b λ (A z) (B z)
+
+theorem weighted_input_total (b : OrthonormalBasis ι ℂ E) (λ : ι → ℝ)
+    (A : Z → I → E →ₗ[ℂ] M)
+    (hA : ∀ x : E, ∑ z, ∑ a, ‖A z a x‖^2=‖x‖^2) :
+    ∑ z, weightedInput b λ (A z) = ∑ i, λ i := by
+  unfold weightedInput weightedEnergy
+  have he : (∑ z, ∑ a, ∑ i, λ i*‖A z a (b i)‖^2) =
+      ∑ i, ∑ z, ∑ a, λ i*‖A z a (b i)‖^2 := by
+    calc
+      (∑ z, ∑ a, ∑ i, λ i*‖A z a (b i)‖^2) =
+          ∑ z, ∑ i, ∑ a, λ i*‖A z a (b i)‖^2 := by
+        apply Finset.sum_congr rfl
+        intro z _
+        rw [Finset.sum_comm]
+      _ = _ := by rw [Finset.sum_comm]
+  rw [he]
+  simp only [← Finset.mul_sum]
+  simp_rw [hA,b.norm_eq_one,one_pow,mul_one]
+
+theorem weighted_ledger [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
+    (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
+    (λ : ι → ℝ) (hλ : ∀ i, 0≤λ i) (t : ℝ) (ht : 0≤t)
+    (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E)
+    (hA : ∀ x : E, ∑ z, ∑ a, ‖A z a x‖^2=‖x‖^2)
+    (hB : ∀ z y, ∑ j, ‖B z j y‖^2=‖y‖^2) :
+    totalOverlap b λ A B ≤ ∑ z, min
+      (spectralCap λ (Fintype.card κ) t * weightedInput b λ (A z))
+      ((spectralCap λ (Fintype.card κ) t)^2) := by
+  classical
+  apply Finset.sum_le_sum
+  intro z _
+  apply le_min
+  · exact weighted_label_rank b c λ hλ t ht (A z) (B z) (hB z)
+  · apply weighted_label_cap b c λ hλ t ht (A z) (B z) _ (hB z)
+    intro x
+    have h : (∑ a, ‖A z a x‖^2) ≤ ∑ k, ∑ a, ‖A k a x‖^2 :=
+      Finset.single_le_sum
+        (fun k _ => show 0 ≤ ∑ a, ‖A k a x‖^2 from
+          Finset.sum_nonneg (fun a _ => sq_nonneg _))
+        (Finset.mem_univ z)
+    rw [hA x] at h
+    exact h
+
+/-- A normalized spectrum gives the two aggregate necessary bounds
+for any nonnegative threshold. A top-set certificate makes L exact. -/
+theorem weighted_bound [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
+    (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
+    (λ : ι → ℝ) (hλ : ∀ i, 0≤λ i) (hn : ∑ i, λ i=1) (t : ℝ) (ht : 0≤t)
+    (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E)
+    (hA : ∀ x : E, ∑ z, ∑ a, ‖A z a x‖^2=‖x‖^2)
+    (hB : ∀ z y, ∑ j, ‖B z j y‖^2=‖y‖^2) :
+    totalOverlap b λ A B ≤ min (spectralCap λ (Fintype.card κ) t)
+      ((Fintype.card Z:ℝ)*(spectralCap λ (Fintype.card κ) t)^2) := by
+  have h := weighted_ledger b c λ hλ t ht A B hA hB
+  apply le_min
+  · apply h.trans
+    calc
+      _ ≤ ∑ z, spectralCap λ (Fintype.card κ) t * weightedInput b λ (A z) :=
+        Finset.sum_le_sum (fun z _ => min_le_left _ _)
+      _ = _ := by rw [← Finset.mul_sum,weighted_input_total b λ A hA,hn,mul_one]
+  · apply h.trans
+    calc
+      _ ≤ ∑ _z : Z, (spectralCap λ (Fintype.card κ) t)^2 :=
+        Finset.sum_le_sum (fun z _ => min_le_right _ _)
+      _ = _ := by simp
+
+/-- The leading spectral mass is the bound when the supplied top set and
+threshold satisfy the explicit finite certificate. -/
+theorem top_set_bound [DecidableEq ι] [FiniteDimensional ℂ E] [FiniteDimensional ℂ M]
+    (b : OrthonormalBasis ι ℂ E) (c : OrthonormalBasis κ ℂ M)
+    (λ : ι → ℝ) (hλ : ∀ i, 0≤λ i) (hn : ∑ i, λ i=1)
+    (S : Finset ι) (t : ℝ) (ht : 0≤t)
+    (hhi : ∀ i ∈ S, t≤λ i) (hlo : ∀ i ∉ S, λ i≤t)
+    (hc : t*(Fintype.card κ:ℝ)=t*(S.card:ℝ))
+    (A : Z → I → E →ₗ[ℂ] M) (B : Z → J → M →ₗ[ℂ] E)
+    (hA : ∀ x : E, ∑ z, ∑ a, ‖A z a x‖^2=‖x‖^2)
+    (hB : ∀ z y, ∑ j, ‖B z j y‖^2=‖y‖^2) :
+    totalOverlap b λ A B ≤ min (∑ i ∈ S, λ i)
+      ((Fintype.card Z:ℝ)*(∑ i ∈ S, λ i)^2) := by
+  have h := weighted_bound b c λ hλ hn t ht A B hA hB
+  rw [top_set_certificate λ S (Fintype.card κ) t hhi hlo hc] at h
+  exact h
+
 end
 end WeightedTranscript
 
@@ -369,3 +500,12 @@ end WeightedTranscript
 #print axioms WeightedTranscript.scaled_trace_cap
 #print axioms WeightedTranscript.clipped_norm_bound
 #print axioms WeightedTranscript.weighted_label_cap
+
+#print axioms WeightedTranscript.weightedInput
+#print axioms WeightedTranscript.weighted_decoder_energy
+#print axioms WeightedTranscript.weighted_label_rank
+#print axioms WeightedTranscript.totalOverlap
+#print axioms WeightedTranscript.weighted_input_total
+#print axioms WeightedTranscript.weighted_ledger
+#print axioms WeightedTranscript.weighted_bound
+#print axioms WeightedTranscript.top_set_bound
