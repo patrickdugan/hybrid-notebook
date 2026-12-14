@@ -207,6 +207,20 @@ function main(){
  const zetaPrimeOverZeta=neg(div(times(add(ds,[intTail(dN+1)[0],intTail(dN)[1]]),6),power(pi,2)));
  const D2=add(sub(R(3,2),by(add(lnpi,gamma),2)),zetaPrimeOverZeta);
  ck(D2[0]>0n&&D2[1]<2n*S,'positive bounded xi log derivative');
+
+ // Correlated enclosure for partial log minus a multiple of its D(2)
+ // contribution. A derivative numerator with the cancellation performed
+ // symbolically avoids interval dependency between the two summands.
+ function combinedTerm(b,y2,c){
+  const uL=power(b.left,2)[0],uR=power(b.right,2)[1],A=R(9,4),u=[uL,uR];
+  const f=x=>sub(log(add(one,div(y2,x))),div(mul(c,y2),add(x,A)));
+  const num=sub(add(mul(sub(c,one),power(u,2)),mul(sub(mul(c,y2),times(A,2)),u)),power(A,2));
+  const deriv=div(mul(y2,num),mul(mul(u,add(u,y2)),power(add(u,A),2)));
+  if(deriv[0]>=0n)return [f(I(uL))[0],f(I(uR))[1]];
+  if(deriv[1]<=0n)return [f(I(uR))[0],f(I(uL))[1]];
+  const mid=fl(uL+uR,2n),radius=max(mid-uL,uR-mid),err=mul(absI(deriv),I(radius))[1];
+  return widen(f(I(mid)),err);
+ }
  const productLadder=[];
  let usedD=zero;
  for(let j=0;j<countResults.length;j++){
@@ -224,8 +238,13 @@ function main(){
    const tailLo=mul(mul(fac,by(rem,3)),y2),tailHi=mul(mul(add(one,div(R(4),rr2)),by(rem,3)),y2);
    const tail=[tailLo[0],tailHi[1]];
    const partial=sum(countResults.slice(0,j+1).map(z=>log(add(one,div(y2,power([z.left[0],z.right[1]],2))))));
-   const full=add(partial,tail);
-   values.push({y,partial_log:partial,tail_log:tail,full_log:full,full_ratio:exp(full)});
+   const naive=add(partial,tail);
+   const cLo=I(fac[0]),cHi=I(add(one,div(R(4),rr2))[1]);
+   const corrLo=add(mul(mul(cLo,y2),by(D2,3)),sum(countResults.slice(0,j+1).map(z=>combinedTerm(z,y2,cLo))));
+   const corrHi=add(mul(mul(cHi,y2),by(D2,3)),sum(countResults.slice(0,j+1).map(z=>combinedTerm(z,y2,cHi))));
+   const full=[max(naive[0],corrLo[0]),min(naive[1],corrHi[1])];
+   ck(full[0]<=full[1],'correlated log enclosure');
+   values.push({y,partial_log:partial,tail_log:tail,naive_full_log:naive,correlated_log:[corrLo[0],corrHi[1]],full_log:full,full_ratio:exp(full)});
   }
   productLadder.push({cutoff:rr[0],count:j+1,residual_D2:rem,values});
  }
