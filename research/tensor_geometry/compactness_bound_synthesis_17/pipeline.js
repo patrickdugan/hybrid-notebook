@@ -58,7 +58,7 @@ function main(core,model,risk,th,sparse,stat,coupling,reuse,prefix){
    const direct=prepare(g,"direct"),base=run(direct,deadlines);
    if(frozen){
      ok(direct.certificate.lower.length===frozen.certificate.lower.length&&direct.certificate.lower.every((x,i)=>x===frozen.certificate.lower[i]),"frozen continuation");
-     for(const d of base.rows){const z=frozen.deadlines.find(x=>x.H===d.H);if(z)ok(d.max.p===z.p&&d.max.cost===z.cost,"frozen deadline");}
+     for(const d of base.rows){const z=frozen.deadlines.find(x=>x.H===d.H);if(z)ok(d.max.p===z.p&&d.max.cost===(z.c??z.cost),"frozen deadline");}
    }
    const a=prepare(g,"stationary"),b=prepare(g,"coupled");
    ok(a.certificate.lower.every((x,i)=>x===direct.certificate.lower[i])&&b.certificate.lower.every((x,i)=>x===direct.certificate.lower[i]),"all-state parity");
