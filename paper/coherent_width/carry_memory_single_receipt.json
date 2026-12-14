@@ -1,0 +1,141 @@
+{
+  "degree": 16,
+  "determinant": -2,
+  "endpoints": [
+    {
+      "coefficients": 2,
+      "forward": true,
+      "mask": "11100",
+      "scale": 32,
+      "target": [
+        1,
+        -1
+      ]
+    },
+    {
+      "coefficients": 6,
+      "forward": false,
+      "mask": "11000",
+      "scale": 32,
+      "target": [
+        1,
+        0
+      ]
+    },
+    {
+      "coefficients": 13,
+      "forward": true,
+      "mask": "1100",
+      "scale": 16,
+      "target": "S"
+    },
+    {
+      "coefficients": 17,
+      "forward": false,
+      "mask": "1100",
+      "scale": 16,
+      "target": "S"
+    }
+  ],
+  "integer_scalar_equations": 2432,
+  "loops": [
+    {
+      "coefficients": [
+        6,
+        25,
+        92
+      ],
+      "nonproduct_minor": [
+        0,
+        2,
+        1,
+        6,
+        -1
+      ],
+      "scalar_support": [
+        [
+          6,
+          1
+        ],
+        [
+          22,
+          -1
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          26,
+          -1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          38,
+          -1
+        ]
+      ],
+      "scale": 128
+    },
+    {
+      "coefficients": [
+        6,
+        24,
+        96
+      ],
+      "nonproduct_minor": [
+        0,
+        2,
+        3,
+        12,
+        -1
+      ],
+      "scalar_support": [
+        [
+          12,
+          -1
+        ],
+        [
+          44,
+          1
+        ],
+        [
+          48,
+          -1
+        ],
+        [
+          50,
+          1
+        ],
+        [
+          52,
+          1
+        ],
+        [
+          60,
+          -1
+        ]
+      ],
+      "scale": 384
+    }
+  ],
+  "native_compilations": 0,
+  "null_product_containment_checks": 192,
+  "pairing": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      -3
+    ]
+  ],
+  "parent": "949a21dea3d5297b11bafe33854cd830221b6192",
+  "primitive_dimension_lower": 2,
+  "qpu_seconds": 0,
+  "status": "PASS_EXACT_NONPRODUCT_PRIMITIVE_PAIR"
+}
