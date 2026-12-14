@@ -20,9 +20,10 @@ function makeAudit(B,TABLE,make,M,I,A){
    must(q===z.b.g.length&&f===z.b.frees.length,"group indexing");
    must(G.get(outside).sources.length===swCount(z.n)&&G.get(outside).sources.every((x,i)=>x.index===i),"master source order");
    const owners=[];for(const a of G.values())for(const i of a.factors)owners[i]=a.name;
+   const masterSignals=new Set(G.get(outside).sources.map(x=>x.signal));
    for(let i=0;i<z.b.g.length;i++){
      const g=z.b.g[i],a=owners[i],inputs=g.gen?g.a.slice(0,-1):g.a;
-     must(inputs.every(x=>dep[x]===outside||dep[x]===a),"cross-plane dependency");
+     must(inputs.every(x=>dep[x]===a||(a!==outside&&masterSignals.has(x))),"cross-plane or generated exterior dependency");
      if(g.gen){const x=g.a.at(-1);must(dep[x]===null,"generator driver");dep[x]=a;}
    }
    must(dep.every(x=>x!==null),"dependency coverage");
