@@ -1,0 +1,43 @@
+name: ECDSAFAIL-06 stopped memory Lean
+on:
+  pull_request:
+    paths:
+      - 'research/ecdsafail06/**'
+      - '.github/workflows/ecdsafail06-lean.yml'
+  push:
+    branches:
+      - research/ecdsafail-06-stopping-time
+    paths:
+      - 'research/ecdsafail06/**'
+      - '.github/workflows/ecdsafail06-lean.yml'
+permissions:
+  contents: read
+concurrency:
+  group: ecdsafail06-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  stopping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact stopping frontier
+        run: |
+          node research/ecdsafail06/stopping_frontier.mjs > /tmp/stopping-frontier.json
+          diff -u research/ecdsafail06/receipt.json /tmp/stopping-frontier.json
+      - name: Fetch locked upstream toolchain and dependencies
+        run: |
+          git init "$RUNNER_TEMP/ecdsafail"
+          git -C "$RUNNER_TEMP/ecdsafail" remote add origin https://github.com/Layr-Labs/ecdsafail-lean.git
+          git -C "$RUNNER_TEMP/ecdsafail" fetch --depth=1 origin 7040f80fddec92401c34587050963fea21e8788f
+          git -C "$RUNNER_TEMP/ecdsafail" checkout --detach FETCH_HEAD
+      - name: Install pinned Lean
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Mathlib cache
+        working-directory: ${{ runner.temp }}/ecdsafail
+        run: lake exe cache get
+      - name: Strict Lean and axiom gate
+        run: bash research/ecdsafail06/verify.sh "$RUNNER_TEMP/ecdsafail"
