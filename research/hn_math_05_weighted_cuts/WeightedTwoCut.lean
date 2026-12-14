@@ -28,6 +28,7 @@ theorem overlap_same (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
   intro z _
   rw [Finset.sum_comm]
 
+omit [Fintype Z] in
 /-- Marginalizing the later public label recovers the earlier label
 probability. This is true for any diagonal input weights. -/
 theorem prefix_mass (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
@@ -39,13 +40,18 @@ theorem prefix_mass (b : OrthonormalBasis ι ℂ E) (lam : ι → ℝ)
     Fintype.sum_prod_type]
   rw [Finset.sum_comm]
   apply Finset.sum_congr rfl
-  intro i _
-  rw [Finset.sum_comm]
-  apply Finset.sum_congr rfl
-  intro l _
-  rw [Finset.sum_comm]
-  simp only [← Finset.mul_sum]
-  rw [Finset.sum_comm,hC]
+  intro a _
+  calc
+    (∑ y, ∑ j, ∑ i, lam i*‖C z y j (A z a (b i))‖^2) =
+        ∑ y, ∑ i, ∑ j, lam i*‖C z y j (A z a (b i))‖^2 := by
+      apply Finset.sum_congr rfl
+      intro y _
+      rw [Finset.sum_comm]
+    _ = ∑ i, ∑ y, ∑ j, lam i*‖C z y j (A z a (b i))‖^2 := by
+      rw [Finset.sum_comm]
+    _ = _ := by
+      simp only [← Finset.mul_sum]
+      simp_rw [hC]
 
 variable [FiniteDimensional ℂ E] [FiniteDimensional ℂ M] [FiniteDimensional ℂ N]
 variable {κ ν : Type*} [Fintype κ] [Fintype ν]
