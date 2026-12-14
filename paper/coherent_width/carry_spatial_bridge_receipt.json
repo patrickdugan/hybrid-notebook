@@ -1,0 +1,70 @@
+{
+  "status": "PASS_EXACT_SPATIAL_BRIDGE_AND_CLOCK_COUNTEREXAMPLE",
+  "parent": "5dce4c096ccc4957e0b05d1fd5ef4f1b0dab64bb",
+  "local": {
+    "paths": 30600,
+    "countsChecked": 15300,
+    "merges": 1976,
+    "constantPairs": 3632,
+    "rows": [
+      {
+        "N": 2,
+        "physical_dimension": 4,
+        "purity_L16": "193/131072",
+        "purity_L64": "3221225473/36893488147419103232"
+      },
+      {
+        "N": 4,
+        "physical_dimension": 8,
+        "purity_L16": "17/262144",
+        "purity_L64": "57347/73786976294838206464"
+      },
+      {
+        "N": 8,
+        "physical_dimension": 16,
+        "purity_L16": "43/2097152",
+        "purity_L64": "247/147573952589676412928"
+      },
+      {
+        "N": 16,
+        "physical_dimension": 32,
+        "purity_L16": "271/16777216",
+        "purity_L64": "61/590295810358705651712"
+      }
+    ]
+  },
+  "spatial": {
+    "fixtures": 42,
+    "columns": 48256,
+    "upperColumns": 3872
+  },
+  "bridge": {
+    "actual_rows": [
+      {
+        "L": 1,
+        "p_local": "1/2",
+        "p_spatial": "1/2",
+        "moment_G": "1",
+        "moment_H": "1",
+        "trimmed": null
+      },
+      {
+        "L": 2,
+        "p_local": "1/4",
+        "p_spatial": "121/450",
+        "moment_G": "1",
+        "moment_H": "242/225",
+        "trimmed": {
+          "mass": "11/30",
+          "purity": "61/900"
+        }
+      }
+    ],
+    "noncommuting_fixture": {
+      "retained": "1/25",
+      "trimmed_purity": "1/625"
+    }
+  },
+  "qpu_seconds": 0,
+  "native_compilations": 0
+}
