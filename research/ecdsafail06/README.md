@@ -1,6 +1,6 @@
 # ECDSAFAIL-06: exact bounded-stopping-time memory frontier
 
-Status: analytic theorem with exact rational regression. Lean formalization of this stopping-time extension is outstanding. This branch builds on ECDSAFAIL-04 at 4e0ba51981cd6f0a71887382c41b7ea782388ea2; the separate ECDSAFAIL-05 formalization is tracked in PR #136.
+Status: sharp analytic frontier with exact rational regression and independently Lean-verified affine stopping-time and continuous integral lower bounds. This branch builds on ECDSAFAIL-04 at 4e0ba51981cd6f0a71887382c41b7ea782388ea2; the separate ECDSAFAIL-05 formalization is tracked in PR #136.
 
 ## Model and result
 
@@ -57,4 +57,33 @@ Results: 47 dimensions (D=2..48), 7,191 LP comparisons, 539,380 feasible or cand
 
 ## Remaining work
 
-Formalize the live-time inequality in Lean, including finite time partitions first and integration later. Independently verify the full entrant and the actual physical cut/timing contract before specializing to a real circuit.
+The affine live-time transfer is now formally checked for finite partitions and finite-measure continuous integration. Remaining work is formal composition of the complete sharp hull and cyclic-instrument achievability with the stopped model, and independent verification of any entrant-specific physical cut/timing contract.
+
+## Independent Lean checkpoint
+
+The [strict CI job](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49304934923/job/151706958558)
+passed all 12 declarations at c8f138ebee654b36323b77ecbbd63af46f2e054f
+using Lean 4.28.0 and the pinned upstream Mathlib. The push job also
+passed. The first run's only diagnostic was an unused history Fintype;
+it was removed without weakening the inequalities. The
+[axiom receipt](lean_receipt.json) records all verified source blobs
+and declaration-level axiom sets.
+
+StoppingMemory.lean proves the weighted deficit estimate, affine
+stopped lower bound, positive-slope cost bound, per-history finite
+partition and Bochner integral transfer, continuous stopped cost
+for finite refined histories with explicit finite live measures and
+integrability, and the exact-history time floor. The per-history
+pointwise fidelity/cap support is an explicit premise, supplied
+mathematically by the independent ECDSAFAIL-05 rank/fidelity and hull
+theorems in PR #136. This module does not instantiate a quantum
+instrument or prove that a particular circuit satisfies the cut
+contract. Sharpness of the combined stopped frontier still uses the
+analytic instrument and time-mixture construction in this report.
+
+Reproduce the Lean gate with a clean upstream checkout at the pinned
+commit named in verify.sh and its locked Mathlib cache:
+
+    bash research/ecdsafail06/verify.sh /path/to/pinned/upstream
+
+The exact stopping frontier regression passed in the same CI run.
