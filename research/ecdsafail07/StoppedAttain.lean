@@ -234,7 +234,7 @@ theorem quantum_stopped_attain (D : ℕ) [NeZero D] {Y : Type*}
   · rw [hF]
     simp only [Nat.cast_min,Nat.cast_pow,Nat.cast_ofNat] 
     have hD0 : (0:ℝ)<D := by linarith
-    have hh : (∑ j : Fin 3, (D:ℝ)*(w j*(min (D:ℝ) (2:ℝ)^(m j)/(D:ℝ)))) =
+    have hh : (∑ j : Fin 3, (D:ℝ)*(w j*(min (D:ℝ) ((2:ℝ)^(m j))/(D:ℝ)))) =
         ∑ j : Fin 3, w j*cap D (m j) := by
       apply Finset.sum_congr rfl
       intro j _
