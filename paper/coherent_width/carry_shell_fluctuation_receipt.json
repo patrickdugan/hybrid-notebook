@@ -1,0 +1,130 @@
+{
+  "status": "PASS_EXACT_SHELL_FLUCTUATION_AND_CP_PROFILE",
+  "baseline": "f971b29127efa2bac757d6f47b8d4f2fecf24f25",
+  "profiles": {
+    "vectorEntries": 544,
+    "noiseEntries": 544,
+    "profileChecks": 22,
+    "ordinaryChecks": 4,
+    "rows": [
+      {
+        "k": 1,
+        "orientation": "positive",
+        "integer_denominator": "64",
+        "annihilator_roots": [
+          "64",
+          "32"
+        ],
+        "initial_profile": [
+          "1/2",
+          "3/4"
+        ]
+      },
+      {
+        "k": 1,
+        "orientation": "negative",
+        "integer_denominator": "64",
+        "annihilator_roots": [
+          "64",
+          "32"
+        ],
+        "initial_profile": [
+          "1/2",
+          "3/4"
+        ]
+      },
+      {
+        "k": 2,
+        "orientation": "positive",
+        "integer_denominator": "1024",
+        "annihilator_roots": [
+          "0",
+          "0",
+          "1024",
+          "512",
+          "512",
+          "256",
+          "-256",
+          "128",
+          "-128"
+        ],
+        "initial_profile": [
+          "121/450",
+          "323/600",
+          "10453/14400",
+          "96989/115200",
+          "93237/102400",
+          "7004509/7372800",
+          "57355613/58982400",
+          "154912543/157286400",
+          "3743929693/3774873600"
+        ]
+      },
+      {
+        "k": 2,
+        "orientation": "negative",
+        "integer_denominator": "1024",
+        "annihilator_roots": [
+          "0",
+          "0",
+          "1024",
+          "512",
+          "512",
+          "256",
+          "-256",
+          "128",
+          "-128"
+        ],
+        "initial_profile": [
+          "121/450",
+          "323/600",
+          "10453/14400",
+          "96989/115200",
+          "93237/102400",
+          "7004509/7372800",
+          "57355613/58982400",
+          "154912543/157286400",
+          "3743929693/3774873600"
+        ]
+      }
+    ]
+  },
+  "finite": {
+    "cpChecks": 16,
+    "shellChecks": 72,
+    "reciprocity": 52,
+    "probabilityChecks": 20
+  },
+  "laws": {
+    "entries": 162,
+    "rows": [
+      {
+        "k": 1,
+        "q0": "7/15",
+        "positive_coefficients": [
+          "31/60",
+          "0",
+          "0"
+        ],
+        "purity": "1/2",
+        "zero_momentum": "43/70",
+        "mean_displacement": "63/62"
+      },
+      {
+        "k": 2,
+        "q0": "629/2700",
+        "positive_coefficients": [
+          "4462/10125",
+          "31/180",
+          "-20447/81000"
+        ],
+        "purity": "121/450",
+        "zero_momentum": "454361/1139250",
+        "mean_displacement": "713046091/384448050"
+      }
+    ],
+    "nonconvolution_gap": "6991/325500"
+  },
+  "qpu_seconds": 0,
+  "native_compilations": 0
+}
