@@ -78,6 +78,7 @@ theorem stopped_cost_bound (p f tau area : H → ℝ)
     have h := stopped_affine_bound p f tau area D T eps a s hD hT hp hn hf ht hF hcut
     linarith [mul_comm s (mean p area)]
 
+omit [Fintype H] in
 /-- Arbitrary finite time partitions with a separate partition per history. -/
 theorem finite_live_cut {I : Type*} [Fintype I]
     (dt m : H → I → ℝ) (f : H → ℝ) (D a s : ℝ)
