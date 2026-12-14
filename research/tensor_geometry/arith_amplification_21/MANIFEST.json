@@ -1,0 +1,31 @@
+{
+  "schema": "arith-amplification-21/git-blob-manifest-v1",
+  "content_commit": "1acf30a5e532a68bfbaa0cd61377fb0fdff72eaf",
+  "files": {
+    "README.md": "79f1b99a465afec9194e4fac8f291e1bf3bd1831",
+    "check.mjs": "15f5c7439468b0c68bed0effb567821d1222baa9",
+    "receipt.json": "2d54ac2eb15f04e7f9718b45f0a3cc75d4766495"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "dependencies": {
+    "AA20": "9416790a41dd45f2dfd1c713fc298b42386e2fee",
+    "AA19": "7c9e5c622b3e24b3955de0ca6ff0532117cc6010"
+  },
+  "gate": {
+    "scalar_extension": "proved for all original virtual axioms and actual held/low premises, with original spectra unchanged",
+    "characters": "exact Fourier span and forward/inverse multiplicative support constraints for actual coprime group congruence",
+    "cone_separation": "proved for two opposing support cones with complete output function algebra in diagonal subspace",
+    "tube_bound": "epsilon >= (p-1)/(p+1) at original ordered-orbit target; geometric sharpness checked, character realizability not inferred",
+    "faithfulness": "full k^(F_p^4) injects into exact ordered orbit algebra for p>3; protected no-carry coefficient nonzero by bilinear count",
+    "cyclic_upgrade": "original two-register diagonal decoder has only constant encodings into coprime finite abelian groups; actual third-share and noise/carry constraints not integrated",
+    "actual_universal_tag": "OPEN; prior positive spectral candidate unchanged and conditional on primary spectral lemmas",
+    "common_halfspace_existence": "OPEN",
+    "Lean": "not run; published primary lemmas not independently certified"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs and compare receipt.json."
+}
