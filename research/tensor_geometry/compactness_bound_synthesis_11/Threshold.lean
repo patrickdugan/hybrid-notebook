@@ -44,7 +44,7 @@ when an independent Bernoulli phase flip is applied. -/
 theorem phase_parity (even odd d p : Int) :
     ((d-p)*even+p*odd) - ((d-p)*odd+p*even) =
       (d-2*p)*(even-odd) := by
-  simp only [Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.two_mul]
+  simp only [Int.sub_mul, Int.mul_sub, Int.two_mul, Int.add_mul]
   omega
 
 /-- With a phase error rate of 1/8 per exposure, two unavoidable
