@@ -1,0 +1,87 @@
+{
+  "status": "RAM_FIBER_AUDIT_PASS",
+  "factorized": {
+    "name": "guess_one_then_sign",
+    "sourceCandidates": 512,
+    "positive": 1,
+    "negative": 1,
+    "zero": 510,
+    "accepted": 2,
+    "byGuess": [
+      {
+        "g": 0,
+        "bitonic": 1,
+        "signed_canonical_section": 1
+      },
+      {
+        "g": 1,
+        "bitonic": -1,
+        "signed_canonical_section": -1
+      }
+    ],
+    "router_permutation": [
+      0,
+      1,
+      2,
+      3,
+      10,
+      11,
+      8,
+      4,
+      5,
+      6,
+      7,
+      9,
+      12,
+      13,
+      14,
+      15
+    ],
+    "support_assignments": 20475,
+    "router_positive": 10238,
+    "router_negative": 10237,
+    "router_signed_sum": 1,
+    "integrated_physical_support_samples": 512,
+    "exact_factorized_signed_contraction": 0,
+    "expected": 0,
+    "scope": "All original trace-source candidates after ROM/pad/guess pins, and all potentially nonzero routing assignments for fixed sorting permutation counted separately. Physical complete graph evaluated on canonical sections and sampled signed routing terms; not literal Cartesian-product enumeration."
+  },
+  "ablations": [
+    {
+      "program": "all_rom_write_then_halt",
+      "predicate": "read_only",
+      "gates_ablated": 16,
+      "original": 0,
+      "ablated": 1
+    },
+    {
+      "program": "illegal_opcode_then_halt",
+      "predicate": "opcode",
+      "gates_ablated": 2,
+      "original": 0,
+      "ablated": 1
+    },
+    {
+      "program": "illegal_shift_then_halt",
+      "predicate": "shift",
+      "gates_ablated": 4,
+      "original": 0,
+      "ablated": 1
+    },
+    {
+      "program": "illegal_guess_width_then_halt",
+      "predicate": "guess_width",
+      "gates_ablated": 2,
+      "original": 0,
+      "ablated": 1
+    },
+    {
+      "program": "pc_outside_program",
+      "predicate": "pc",
+      "gates_ablated": 2,
+      "original": 0,
+      "ablated": 1
+    }
+  ],
+  "scope": "Two-step exact factorized contraction, exhaustive original free words with fixed ROM/unused constraints; independent support enumeration of signed routing. Five isolated rejection predicates checked on complete graph with nonzero counterfactual."
+}
