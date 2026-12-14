@@ -1,0 +1,27 @@
+{
+  "schema": "arith-amplification-10/git-blob-manifest-v1",
+  "content_commit": "3f9de00c55c2cc8c207e994ff58a845ac5d1547d",
+  "files": {
+    "README.md": "87ee3ba34502847b77f1ce7db33ef49df33633ba",
+    "check.mjs": "aee1f146300566085b6c49653a3474b51dbd0099",
+    "receipt.json": "64ef4b9d10c4fca3d958f1ebbab7b0a7cd18881b"
+  },
+  "primary_source": {
+    "repository": "openai/math",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+    "blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce"
+  },
+  "gate": {
+    "exact_split_repair": "proved from published split-error/reveal lemmas for both fields",
+    "unconditional_repair": "a_H=2 L_in+o(n), a_J=L_in+o(n)",
+    "mask_factorization": "exact, including carry",
+    "H_tail": "0<=U_H<=2 L_in+O_K(n)+o(n)=O(n A)",
+    "J_tail": "0<=U_J^v<=L_in-n A v Delta log q+O_K(n)+o(n)",
+    "remaining_gap": "marginal exact-copy comparison after full mask and carry; open",
+    "countermodels": "opposite excess signs with same prefix/repair ledger; outside arithmetic admissibility",
+    "joint_positive_excess_subquadratic_gate": "OPEN",
+    "Lean": "not run; primary lemmas not independently certified"
+  },
+  "verification": "Fetch at final commit, compare blob IDs, execute node check.mjs, compare receipt.json."
+}
