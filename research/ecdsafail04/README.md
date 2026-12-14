@@ -1,12 +1,11 @@
 # ECDSAFAIL-04: exact generic memory/fidelity frontier
 
-Status: ANALYTIC_PROOF_AND_EXACT_FINITE_REGRESSION. This is a generic
+Status: ECDSAFAIL-05 Lean lower-bound verification complete; the ECDSAFAIL-04 achievability construction is analytic. This is a generic
 finite-dimensional quantum information result; it does not optimize or
 execute a cryptographic circuit. It complements the ideal-instrument
 audit in Hybrid Notebook PR #134. We use the same unknown-input,
 no-bypass interface, and extend the exact-rank argument to imperfect
-channels and time-integrated memory. No Lean verification of this new
-theorem is claimed.
+channels and time-integrated memory. The original analytic development is retained below; the verified Lean checkpoint is in Section 8.
 
 ## 1. Interface and metric
 
@@ -218,3 +217,46 @@ from Lean formalization. The new branch is based on main to
 keep it independent of the ongoing protected-certificate Lean
 repair in PR #134. No upstream modifications, live data, full
 entrant replay or hardware experiments are included.
+
+## 8. ECDSAFAIL-05: independently verified lower-bound formalization
+
+The independent pinned [CI job](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49304521280/job/151705311153)
+passed the strict Lean 4.28.0 compilation and exact axiom gate at
+278a076d8afd35658c533d637ac4fe8f9119e0b0. The
+[complete receipt](lean_receipt.json) identifies all source blobs,
+36 declaration-level axiom sets, and the toolchain/dependency pins.
+Only propext, Classical.choice and Quot.sound occur. The earlier runs
+exposed proof elaboration and unused-section-variable diagnostics;
+these were corrected without weakening the lower-bound statements.
+
+- MemoryFidelity.lean (12 declarations): actual finite-dimensional
+  complex linear maps and ideal isometries, projection onto the range,
+  Bessel and Cauchy-Schwarz inequalities, the trace identity, a
+  per-Kraus memory factorization cap, mass normalization and the
+  summed fidelity inequality. No SVD or rank/trace inequality is
+  postulated.
+- MemoryFrontier.lean (21 declarations): discrete exponential secant
+  monotonicity, straight and split supporting lines, weighted cost
+  bounds, positive-mass exact-history dimension requirement,
+  finite-time accounting and scalar interpolation.
+- MemoryChannel.lean (3 declarations): the straight and split channel
+  cost inequalities and the exact-history dimension bound, combining
+  the actual map theorem with the scalar frontier.
+
+The formal channel theorems use a finite Kraus index type, basiswise
+trace-preservation (a necessary consequence of full trace-preservation),
+and the explicit no-bypass factorization. The upper bounds on
+achievable fidelity hold under these hypotheses. The cyclic-projector
+quantum instrument realizing the optimal hull remains an analytic
+construction with exact finite regression. Continuous stopped-time
+accounting is treated separately in ECDSAFAIL-06 (PR #185).
+No full entrant replay or hardware timing validation is included.
+
+Reproduce with a clean checkout of the upstream pin named in
+verify.sh, Lean matching its lean-toolchain, and the locked mathlib cache:
+
+    bash research/ecdsafail04/verify.sh /path/to/pinned/upstream
+
+The independent exact frontier regression is unchanged and passed the
+same CI job. This checkpoint discharges the lower-bound formalization
+obligation, not the remaining formal achievability obligation.
