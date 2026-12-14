@@ -127,7 +127,7 @@ function progress(s,D){
   return pop(s.d)*(2*(D+2)+1)+s.k.reduce((v,x,i)=>v+(x>=0?D+2:s.p[i]>=0?D+1-s.p[i]:0),0);
 }
 
-function build(T,S,D,parallel){
+function build(T,S,D,parallel,micro=false){
   ok(Number.isInteger(D)&&D>=0&&D<=8,"delay range");
   const V=[],actions=[],ids=new Map(),P=S.links.length;
   function insert(s){
@@ -161,7 +161,7 @@ function build(T,S,D,parallel){
         const np=p.slice(),nk=k.slice();
         due.forEach((i,j)=>{np[i]=-1;nk[i]=(b>>j)&1;});
         const v=insert({d,phase:(phase+1)%P,k:nk,p:np});
-        ok(progress(V[v],D)>progress(s,D),"strict DAG progress");
+        ok(micro&&!batch.length&&!pending||progress(V[v],D)>progress(s,D),"strict DAG progress");
         vs.push(v);
       }
       const a={tasks:batch.map(a=>a.label),wait,vs,c:charge};
@@ -172,17 +172,17 @@ function build(T,S,D,parallel){
     }
     // No report pending: fold at most P-1 idle slots into the next nonempty batch.
     // With a pending report, keep individual slots to preserve information timing.
-    const waits=pending?1:P;
+    const waits=pending||micro?1:P;
     for(let w=0;w<waits;w++){
       const phase=(s.phase+w)%P;
       const ready=T.tasks.filter(a=>!(s.d&a.bit)&&(s.d&a.deps)===a.deps&&(a.cond<0||s.k[a.cond]===1)&&allowed(a,phase,S));
       for(const b of batches(ready,parallel))add(b,w,phase);
-      if(pending)add([],0,phase);
+      if(pending||micro)add([],0,phase);
     }
     ok(row.length>0,"deadlock");
   }
   const order=Array.from({length:V.length},(_,i)=>i).sort((a,b)=>progress(V[b],D)-progress(V[a],D)||a-b);
-  return {T,S,D,parallel,V,actions,order,start,stats:{states:V.length,actions:actionCount,outcome_edges:outcomes,parallel_actions:parallelActions,report_wait_actions:delayedWait,max_batch:maxBatch}};
+  return {T,S,D,parallel,micro,V,actions,order,start,stats:{states:V.length,actions:actionCount,outcome_edges:outcomes,parallel_actions:parallelActions,report_wait_actions:delayedWait,max_batch:maxBatch}};
 }
 
 function charge(a,t){return a.c.reduce((s,x,i)=>s+x*t[i],0);}
@@ -253,6 +253,140 @@ function deadline(g,H){
   return {curve:dp.map(x=>x[g.start]/4),checks};
 }
 
+
+function microCosts(g,t,H,mode){
+  const scale=mode==="expected"?4:1;
+  let v=g.V.map(s=>s.terminal?0:Infinity),checks=0;
+  for(let h=1;h<=H;h++){
+    const p=v;v=g.V.map((s,u)=>{
+      if(s.terminal)return 0;
+      let b=Infinity;
+      for(const a of g.actions[u]){
+        ok(a.c[0]===1,"micro slot");
+        const x=a.vs.map(i=>p[i]);
+        const y=mode==="robust"?Math.max(...x):mode==="optimistic"?Math.min(...x):x.reduce((a,b)=>a+b,0)/x.length;
+        b=Math.min(b,scale*charge(a,t)+y);checks++;
+      }
+      return b;
+    });
+  }
+  return {root:v[g.start]/scale,checks};
+}
+function clippingAudit(g,t,res,mode){
+  const B=res.values[g.start],L=res.values.map(x=>Math.min(x,B)),scale=res.scale;
+  let violations=0,witness=null,checks=0;
+  for(let u=0;u<g.V.length;u++)for(const a of g.actions[u]){
+    const vs=a.vs.map(v=>L[v]),n=vs.length,c=scale*charge(a,t);
+    const left=mode==="expected"?n*(L[u]-c):L[u]-c;
+    const right=mode==="expected"?vs.reduce((s,x)=>s+x,0):mode==="robust"?Math.max(...vs):Math.min(...vs);
+    if(left>right){
+      violations++;
+      if(!witness)witness={state:u,action:a.tasks,wait:a.wait,scaled_source:res.values[u],scaled_children:a.vs.map(v=>res.values[v]),scaled_price:c,clip:B,clipped_source:L[u],clipped_children:vs};
+    }
+    checks++;
+  }
+  if(mode!=="expected")ok(violations===0,"min/max clipping");
+  // Full expected values, grouped by equality, preserve every local inequality
+  // only when the successor multiplicities/probabilities are retained.
+  const vals=[...new Set(res.values)],P=res.values.map(x=>vals.indexOf(x)),seen=new Map();
+  for(let u=0;u<g.V.length;u++)for(const a of g.actions[u]){
+    const v=a.vs.map(x=>P[x]).sort((a,b)=>a-b),k=P[u]+"|"+v.join(","),c=charge(a,t)*scale;
+    if(!seen.has(k)||c<seen.get(k).c)seen.set(k,{u:P[u],v,c});
+  }
+  for(const a of seen.values()){
+    const vs=a.v.map(i=>vals[i]),n=vs.length;
+    const left=mode==="expected"?n*(vals[a.u]-a.c):vals[a.u]-a.c;
+    const right=mode==="expected"?vs.reduce((s,x)=>s+x,0):mode==="robust"?Math.max(...vs):Math.min(...vs);
+    ok(left<=right,"grouped probabilistic lower certificate");
+  }
+  return {clipping_violations:violations,witness,checks,full_value_classes:vals.length,clipped_classes:new Set(L).size,grouped_actions:seen.size};
+}
+function gcd(a,b){while(b){const t=a%b;a=b;b=t;}return Math.abs(a)||1;}
+function rational(n,d){const g=gcd(n,d);return {num:n/g,den:d/g};}
+function hull(ts,mode){
+  // Multiply intercepts by 4. Compare intersections exactly.
+  const lines=ts.map(t=>({name:t.name,k:t.CNOT,b:4*t.base[mode].base}));
+  const atZero=lines.slice().sort((a,b)=>a.b-b.b||a.k-b.k||a.name.localeCompare(b.name))[0];
+  let x=atZero,start={num:0,den:1};const segments=[];
+  for(;;){
+    let best=null,next=null;
+    for(const y of lines)if(y.k<x.k){
+      const z=rational(y.b-x.b,4*(x.k-y.k));
+      if(z.num*start.den<start.num*z.den)throw Error("hull below");
+      if(!best||z.num*best.den<best.num*z.den||z.num*best.den===best.num*z.den&&y.k<next.k){best=z;next=y;}
+    }
+    const value=(line,r)=>line.b*r.den+4*line.k*r.num;
+    ok(lines.every(l=>value(x,start)<=value(l,start)),"left endpoint lower");
+    if(best)ok(lines.every(l=>value(x,best)<=value(l,best)),"right endpoint lower");
+    else ok(lines.every(l=>l.k>=x.k),"last slope lower");
+    segments.push({template:x.name,CNOT:x.k,base:x.b/4,from:start,to:best});
+    if(!best)break;
+    start=best;x=next;
+  }
+  return segments.filter(s=>!s.to||s.from.num*s.to.den!==s.to.num*s.from.den);
+}
+function verifyProposal(g,t,mode,cert){
+  if(!cert||!Array.isArray(cert.lower)||!Array.isArray(cert.policy)||cert.lower.length!==g.V.length||cert.policy.length!==g.V.length)return false;
+  const L=cert.lower,scale=mode==="expected"?4:1;
+  if(!L.every(x=>Number.isSafeInteger(x)&&x>=0&&x<=1000000))return false;
+  const U=Array(g.V.length).fill(0);
+  for(const u of g.order){
+    if(g.V[u].terminal){if(L[u]!==0||cert.policy[u]!==-1)return false;continue;}
+    for(const a of g.actions[u]){
+      const vs=a.vs.map(v=>L[v]),c=scale*charge(a,t);
+      if(mode==="expected"?vs.length*(L[u]-c)>vs.reduce((s,x)=>s+x,0):L[u]>c+(mode==="robust"?Math.max(...vs):Math.min(...vs)))return false;
+    }
+    const a=g.actions[u][cert.policy[u]];
+    if(!Number.isInteger(cert.policy[u])||!a)return false;
+    U[u]=scale*charge(a,t)+agg(U,a.vs,mode);
+  }
+  return L[g.start]===U[g.start];
+}
+function curriculum(){
+  const out=[],names=["unitary","hybrid_left","hybrid_right","swap"],links=["01","12","23"];
+  for(const [split,count,seed] of [["train",16,0x43533511],["dev",8,0x43533522],["test",8,0x43533533]]){
+    let st=seed;function rnd(m){st^=st<<13;st^=st>>>17;st^=st<<5;return(st>>>0)%m;}
+    for(let i=0;i<count;i++){
+      const P=split==="train"?1+rnd(2):split==="dev"?3:4;
+      const l=Array.from({length:P},()=>[]);
+      for(const link of links){const p=rnd(P);l[p].push(link);for(let j=0;j<P;j++)if(j!==p&&rnd(3)===0)l[j].push(link);}
+      l.forEach(x=>x.sort());
+      const measureAt=[rnd(P)];for(let j=0;j<P;j++)if(!measureAt.includes(j)&&rnd(3)===0)measureAt.push(j);
+      measureAt.sort((a,b)=>a-b);
+      const D=split==="train"?rnd(3):split==="dev"?3+rnd(2):5+rnd(4);
+      const name=names[i%names.length],S={name:split+"-"+i,links:l,measureAt},parallel=!!rnd(2);
+      const tariff=[1+rnd(3),rnd(4),rnd(36),rnd(4),rnd(4)],mode=i%2===0?"expected":"robust";
+      const item={id:split+"-"+String(i).padStart(2,"0"),split,name,S,D,parallel,tariff,mode};
+      out.push(item);
+    }
+  }
+  return out;
+}
+function taskGraph(item){return build(makeTemplate(item.name),item.S,item.D,item.parallel);}
+function dataset(){
+  return curriculum().map(item=>{
+    const g=taskGraph(item),x=solve(g,item.tariff,item.mode);
+    const z={...item,states:g.V.length,actions:g.stats.actions};
+    if(item.split==="train")z.certificate={lower:x.values,policy:x.policy,scale:x.scale};
+    return z;
+  });
+}
+function curriculumAudit(){
+  const counts={train:0,dev:0,test:0},keys=new Set();let states=0,actions=0,checks=0,rejections=0;
+  for(const x of curriculum()){
+    const key=JSON.stringify([x.name,x.S.links,x.S.measureAt,x.D,x.parallel,x.tariff,x.mode]);
+    ok(!keys.has(key),"duplicate curriculum task");keys.add(key);counts[x.split]++;
+    const g=taskGraph(x),r=solve(g,x.tariff,x.mode),c={lower:r.values,policy:r.policy};
+    ok(verifyProposal(g,x.tariff,x.mode,c),"reference proposal");
+    const wrong={lower:r.values.slice(),policy:r.policy};wrong.lower[g.start]++;
+    ok(!verifyProposal(g,x.tariff,x.mode,wrong),"forged lower");
+    const bad={lower:r.values,policy:r.policy.slice()};bad.policy[g.start]=-1;
+    ok(!verifyProposal(g,x.tariff,x.mode,bad),"forged action");
+    rejections+=2;states+=g.V.length;actions+=g.stats.actions;checks+=r.checks;
+  }
+  return {counts,states,actions,certificate_checks:checks,forged_rejections:rejections,holdout:"public deterministic generator; disjoint phase-count and report-delay ranges; no secret evaluation"};
+}
+
 function audit(){
   const names=["unitary","hybrid_left","hybrid_right","swap"],templates=names.map(makeTemplate),quantum=templates.map(verifyTemplate);
   const staticS={name:"static",links:[["01","12","23"]],measureAt:[0]};
@@ -266,23 +400,34 @@ function audit(){
   for(const {S,D,parallel} of configs){
     const r={schedule:S.name,delay:D,parallel,templates:[]};
     for(const T of templates){
-      const g=build(T,S,D,parallel),t=[1,1,0,1,0],sol={};
+      const g=build(T,S,D,parallel),micro=build(T,S,D,parallel,true),t=[1,1,0,1,0],sol={};
       for(const mode of ["robust","expected","optimistic"]){
         const x=solve(g,t,mode),w=evaluate(g,t,x,mode);
-        sol[mode]={base:x.root,checks:x.checks,policy:w};
+        const m=microCosts(micro,t,w.maxSlots,mode);ok(m.root===x.root,"micro cost cross-check");
+        sol[mode]={base:x.root,checks:x.checks,policy:w,micro:m,compression:clippingAudit(g,t,x,mode)};
       }
       ok(sol.optimistic.base<=sol.expected.base&&sol.expected.base<=sol.robust.base,"risk ordering");
       const time=solve(g,[1,0,0,0,0],"robust"),d=deadline(g,time.root);
       ok(d.curve[time.root]===1&&(time.root===0||d.curve[time.root-1]<1),"deadline vs robust minimum");
-      r.templates.push({name:T.name,CNOT:T.cx,graph:g.stats,base:sol,min_robust_slots:time.root,deadline:d});
+      const dm=deadline(micro,time.root);ok(JSON.stringify(dm.curve)===JSON.stringify(d.curve),"micro deadline cross-check");
+      r.templates.push({name:T.name,CNOT:T.cx,graph:g.stats,micro_graph:micro.stats,base:sol,min_robust_slots:time.root,deadline:d,micro_deadline_checks:dm.checks});
     }
-    rows.push(r);
+    r.frontier=Object.fromEntries(["robust","expected","optimistic"].map(mode=>[mode,hull(r.templates,mode)]));rows.push(r);
   }
-  return {status:"CBS05_REFERENCE_PASS",scope:"four fixed four-qubit nearest-neighbor templates; complete schedule DAG, not full Clifford graph",tariff_order:["slots","live_slots","CNOT","local","measurement"],base_tariff:[1,1,0,1,0],quantum,rows};
+  return {status:"CBS05_REFERENCE_PASS",scope:"four fixed four-qubit nearest-neighbor templates; complete schedule DAG, not full Clifford graph",tariff_order:["slots","live_slots","CNOT","local","measurement"],base_tariff:[1,1,0,1,0],quantum,rows,curriculum:curriculumAudit()};
 }
 
+
 if(typeof module!=="undefined"&&require.main===module){
- if((process.argv[2]||"audit")!=="audit")throw Error("unknown command");
- console.log(JSON.stringify(audit(),null,2));
+ const cmd=process.argv[2]||"audit";
+ if(cmd==="audit")console.log(JSON.stringify(audit()));
+ else if(cmd==="dataset")console.log(JSON.stringify(dataset()));
+ else if(cmd==="graph"||cmd==="verify"){
+  const fs=require("node:fs"),x=cmd==="graph"?{id:process.argv[3]}:JSON.parse(fs.readFileSync(0,"utf8"));
+  const item=curriculum().find(t=>t.id===x.id);ok(item,"unknown task");
+  const g=taskGraph(item);
+  if(cmd==="graph")console.log(JSON.stringify({item,start:g.start,states:g.V,actions:g.actions}));
+  else {const pass=verifyProposal(g,item.tariff,item.mode,x.certificate);console.log(JSON.stringify({pass}));if(!pass)process.exitCode=1;}
+ }else throw Error("unknown command");
 }
-if(typeof module!=="undefined")module.exports={makeTemplate,verifyTemplate,build,solve,evaluate,deadline,audit};
+if(typeof module!=="undefined")module.exports={makeTemplate,verifyTemplate,build,solve,evaluate,deadline,verifyProposal,curriculum,dataset,audit};
