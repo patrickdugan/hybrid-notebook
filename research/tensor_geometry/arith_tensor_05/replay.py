@@ -1,4 +1,4 @@
-"""Deterministic AT-05 preparation checks. No writes by default."""
+"""Deterministic AT-05 campaign checks. No writes by default."""
 from pathlib import Path
 import os
 for key in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS", "BLIS_NUM_THREADS",
@@ -10,12 +10,16 @@ from fractions import Fraction as Q
 import hashlib
 from io import BytesIO
 import json
-import re
 import subprocess
 import sys
 import unittest
 from zipfile import ZipFile, ZipInfo
 
+import delivery
+import graph
+import kernel
+import switches
+import test_campaign
 import calendar05
 import repeated
 import test_preparation
@@ -24,8 +28,12 @@ from traffic import ROOT, PARENT
 FILES = sorted("""
 README.md REPORT.md THEOREM.md CONTINUATION.md PINS.json AXIOMS.txt Operators.lean
 calendar.json distance.json traffic.py search.py calendar05.py repeated.py
-test_preparation.py PREFLIGHT.json replay.py
-""".split())
+test_preparation.py PREFLIGHT.json replay.py START.json
+Constrained.lean Cover.lean History.lean Layers.lean Overlap.lean Pinching.lean Release.lean
+Separation.lean Terminal.lean kernel.py BINARY.json POLICIES.json
+binary_search.py delivery.py delivery_search.py graph.py price_search.py switches.py
+xor_policy.py test_campaign.py tgb_check.py RESULTS.json DELIVERY.md MIXED.md PROOFS.md RUN.md
+""".split()+[m+"_"+k+".json" for m in ("calendar","distance") for k in delivery.TIERS])
 
 
 def sha(body):
@@ -39,27 +47,27 @@ def pins(git):
         if git:
             rev = pin["parent"]+":research/tensor_geometry/arith_tensor_04/"+name
             assert sha(subprocess.check_output(["git", "show", rev], cwd=ROOT)) == digest
+    start = json.loads((ROOT/"START.json").read_bytes())
+    assert start["commit"] == "17ba5befd3c75c0f692cd6677f586dc9e24156a7"
+    assert len(start["files"]) == 17
     if git:
+        for name, digest in start["files"].items():
+            rev = start["commit"]+":research/tensor_geometry/arith_tensor_05/"+name
+            assert sha(subprocess.check_output(["git", "show", rev], cwd=ROOT)) == digest
+        subprocess.run(["git", "merge-base", "--is-ancestor", start["commit"], "HEAD"],
+                       cwd=ROOT, check=True)
         subprocess.run(["git", "merge-base", "--is-ancestor", pin["parent"], "HEAD"],
                        cwd=ROOT, check=True)
     print("PASS pinned AT-04 inputs", len(pin["inputs"]), "Git" if git else "offline")
 
 
-def lean(full):
-    source = (ROOT/"Operators.lean").read_text(encoding="utf8")
-    assert not re.search(r"\b(sorry|admit|axiom|unsafe|native_decide)\b", source)
-    names = re.findall(r"^theorem (\w+)", source, re.M)
-    assert len(names) == len(set(names)) == 7
-    lines = (ROOT/"AXIOMS.txt").read_text().splitlines()
-    assert lines == [f"'AT05.{n}' depends on axioms: [propext, Classical.choice, Quot.sound]"
-                     for n in names]
-    if full:
-        exe = os.environ.get("LEAN", "lean")
-        assert "4.35.0" in subprocess.check_output([exe, "--version"], text=True)
-        log = subprocess.check_output([exe, "-j1", "-M", "2400", "Operators.lean"],
-                                      cwd=ROOT, encoding="utf8", stderr=subprocess.STDOUT)
-        assert log.splitlines() == lines, log
-    print("PASS 7 matrix theorems", "compiled" if full else "stored dependencies only")
+def campaign():
+    data = dict(study="ARITH-TENSOR-05", start=json.loads((ROOT/"START.json").read_bytes())["commit"],
+                calendars={m: delivery.compile_mode(m) for m in ("calendar","distance")},
+                repeated=switches.binary(), alternating=graph.alternating(),
+                late=switches.improved_cover(), early=switches.early_offer(),
+                stopping=switches.caps())
+    return (json.dumps(data, sort_keys=True, indent=2, default=str, allow_nan=False)+"\n").encode()
 
 
 def payload():
@@ -118,21 +126,28 @@ def main():
     if not args.build:
         assert (ROOT/"SHA256SUMS").read_bytes() == manifest()
     pins(args.parent)
-    lean(args.full)
+    kernel.check(args.full)
     suite = unittest.defaultTestLoader.loadTestsFromModule(test_preparation)
+    suite.addTests(unittest.defaultTestLoader.loadTestsFromModule(test_campaign))
     r = unittest.TextTestRunner().run(suite)
-    assert r.wasSuccessful() and r.testsRun == 10
+    assert r.wasSuccessful() and r.testsRun == 26
     if args.full:
-        subprocess.run([sys.executable, "-B", "search.py"], cwd=ROOT, check=True)
+        for script in ("search", "price_search", "binary_search", "delivery_search"):
+            subprocess.run([sys.executable, "-B", script+".py"], cwd=ROOT, check=True)
+        import tgb_check
+        tgb_check.check()
+        assert switches.simulate() == 16
+        print("PASS binary and early protocols, complex Gram rows", switches.gram_checks())
         calendar05.results(matrices=True)
         tests = repeated.matrix_checks()
         assert tests == dict(reverse_rows=180, noncommuting=60, tail_projections=240)
         print("PASS both 16-map channels and matrix diagnostics", tests)
-    rec = payload()
+    assert payload() == (ROOT/"PREFLIGHT.json").read_bytes()
+    rec = campaign()
     if args.build:
-        (ROOT/"PREFLIGHT.json").write_bytes(rec)
+        (ROOT/"RESULTS.json").write_bytes(rec)
         (ROOT/"SHA256SUMS").write_bytes(manifest())
-    assert rec == (ROOT/"PREFLIGHT.json").read_bytes()
+    assert rec == (ROOT/"RESULTS.json").read_bytes()
     assert (ROOT/"SHA256SUMS").read_bytes() == manifest()
     print("PASS replay", sha(rec))
     if args.pack:

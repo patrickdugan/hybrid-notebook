@@ -74,10 +74,10 @@ def reverse(data, a, y, routes):
                 minimum=min(margins), second_send_peak=max(checks))
 
 
-def verify(mode, data):
+def verify(mode, data, *, tariffs=None):
     if not __debug__:
         raise SystemExit("enable assertions")
-    routes = charges(mode)
+    routes = charges(mode) if tariffs is None else tariffs
     a, y = Q(data["alpha"]), list(map(Q, data["root"]))
     assert len(y) == 3 and a > 0 and all(yi >= a*l for yi, l in zip(y, L))
     e, f, r = map(min, zip(*routes))

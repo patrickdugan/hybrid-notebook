@@ -45,11 +45,12 @@ def policy(routes):
     return plan, a, y
 
 
-def solve(mode):
-    routes = t.charges(mode)
+def solve(mode, *, tariffs=None, reserve=Q(0)):
+    routes = t.charges(mode) if tariffs is None else tariffs
     plan, alpha, y = policy(routes)
     a = float(alpha)
-    tang, base = t.continuation(alpha, min(f for _, f, _ in routes))
+    extra = max(new[2]-old[2] for new, old in zip(routes, t.charges(mode)))
+    tang, base = t.continuation(alpha, min(f for _, f, _ in routes)-extra-reserve)
     g = np.asarray(tang, float)
     @lru_cache(None)
     def vertex(point):
@@ -98,7 +99,7 @@ def solve(mode):
     visit(qt.TRI)
     result = dict(plan=plan, alpha=alpha, root=y,
                   cover=dict(scale=D, vertices=sorted(table.items()), leaves=leaves))
-    t.verify(mode, result)
+    t.verify(mode, result, tariffs=tariffs)
     return result
 
 
