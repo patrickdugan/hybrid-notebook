@@ -128,6 +128,7 @@ if(typeof module!=="undefined"&&require.main===module){
  const model=require("../compactness_bound_synthesis_10/model.js").main(core),risk=require("../compactness_bound_synthesis_10/risk.js").main(core,model),th=require("../compactness_bound_synthesis_11/threshold.js").main(core,risk),bell=require("../compactness_bound_synthesis_12/purify.js").main(core),sparse=require("../compactness_bound_synthesis_14/sparse.js").main(core,model,risk),asyncModel=require("../compactness_bound_synthesis_15/async.js").main(core,bell),timers=require("./timers.js").main(core,bell),order=require("./bell_order.js").main(core,bell),stat=require("./stationary.js").main(core,model,risk,sparse,th);
  const app=main(core,model,risk,th,bell,sparse,asyncModel,timers,order,stat,require("../compactness_bound_synthesis_15/receipt.json"));
  if(process.argv[2]==="bench")console.log("CBS16_TIMING "+JSON.stringify(app.benchmark()));
+ else if(process.argv[2]==="algebra")console.log(JSON.stringify({bellOrder:order.audit(),controls:stat.controls()}));
  else if(process.argv[2]==="parent")console.log(JSON.stringify(app.parentAudit(process.argv.slice(3))));
  else if(process.argv[2]==="timer")console.log(JSON.stringify(app.timerCases(process.argv.slice(3))));
  else console.log(JSON.stringify(app.audit()));
