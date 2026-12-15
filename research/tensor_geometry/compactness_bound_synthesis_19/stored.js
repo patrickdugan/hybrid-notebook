@@ -8,9 +8,9 @@ function graph(core,model,asyncModel){
   const spec=asyncModel.specs().find(s=>s.name==="cap3-serial"),raw=asyncModel.build(spec),w=model.winning(raw);
   core.ok(model.verifyWinning(raw,w)&&w.W.includes(raw.start),"winning graph");return model.restrict(raw,w);
 }
-function replay(core,model,asyncModel,fast,a,deadlines){
+function replay(core,model,asyncModel,fast,a,deadlines,originalGraph=null){
   core.ok(a.version===1,"packed artifact version");
-  const g=graph(core,model,asyncModel),data={...a.context,coupling:unpackCoupling(a.context.coupling)},arm=b=>({stream:unpack(b.stream),rows:b.rows});
+  const g=originalGraph||graph(core,model,asyncModel),data={...a.context,coupling:unpackCoupling(a.context.coupling)},arm=b=>({stream:unpack(b.stream),rows:b.rows});
   return {status:"CBS19_PACKED_REPLAY_PASS",coupled:fast.replay(g,data,arm(a.coupled),deadlines,{materialize:true}),direct:fast.replay(g,{continuation:data.continuation},arm(a.direct),deadlines,{materialize:true})};
 }
 function verifyLegacy(core,receipt,legacy){
@@ -35,12 +35,12 @@ if(require.main===module){
     const a=require("./packed-serial.json"),serial=require("../compactness_bound_synthesis_17/cap3-serial-proof.json"),stored=require("../compactness_bound_synthesis_18/serial-bundle.json"),g=graph(core,model,asyncModel);
     const data={continuation:serial.stationaryCertificate,stationary:serial.stationary,coupling:serial.coupling},legacy=require("../compactness_bound_synthesis_18/serial-replay.json");
     const plain=pc.main(core,risk,stat,cp),fast=pc.main(core,risk,stat,cp,makeExpectation);
-    const arms={plain:()=>({coupled:plain.replay(g,data,stored.bundle,deadlines,{materialize:true}),direct:plain.replay(g,{continuation:data.continuation},stored.directBundle,deadlines,{materialize:true})}),packed:()=>replay(core,model,asyncModel,fast,a,deadlines)};
+    const arms={plain:()=>({coupled:plain.replay(g,data,stored.bundle,deadlines,{materialize:true}),direct:plain.replay(g,{continuation:data.continuation},stored.directBundle,deadlines,{materialize:true})}),packed:()=>replay(core,model,asyncModel,fast,a,deadlines,g)};
     const samples={plain:[],packed:[]};
     for(const f of Object.values(arms))verifyLegacy(core,f(),legacy);
     for(let i=0;i<5;i++)for(const k of i%2?["packed","plain"]:["plain","packed"]){
       const t=process.hrtime.bigint(),out=arms[k]();samples[k].push(Number(process.hrtime.bigint()-t)/1e6);verifyLegacy(core,out,legacy);
     }
-    const med=a=>a.slice().sort((a,b)=>a-b)[2];console.log(JSON.stringify({scope:"both stored arms, fresh verification sessions; packed decoding included; packed arm additionally rebuilds the original graph; file parsing, artifact discovery, production, and post-measurement equality comparison excluded",node:process.version,samples,medianMs:{plain:med(samples.plain),packed:med(samples.packed)}}));
+    const med=a=>a.slice().sort((a,b)=>a-b)[2];console.log(JSON.stringify({scope:"both stored arms, fresh verification sessions; packed decoding included; original graph construction, file parsing, artifact discovery, production, and post-measurement equality comparison excluded",node:process.version,samples,medianMs:{plain:med(samples.plain),packed:med(samples.packed)}}));
   }else throw Error("use build, replay, or bench");
 }
