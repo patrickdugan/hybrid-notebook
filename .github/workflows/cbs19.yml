@@ -1,0 +1,43 @@
+name: CBS-19 packed exact proofs and mutual quotient
+on:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_19/**'
+      - '.github/workflows/cbs19.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_19/**'
+      - '.github/workflows/cbs19.yml'
+permissions:
+  contents: read
+jobs:
+  serial-pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_19
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node audit.js > /tmp/cbs19-serial.json
+          diff -u serial-receipt.json /tmp/cbs19-serial.json
+          node stored.js build > /tmp/cbs19-packed.json
+          diff -u packed-serial.json /tmp/cbs19-packed.json
+          node stored.js replay > /tmp/cbs19-replay.json
+          diff -u packed-replay.json /tmp/cbs19-replay.json
+  timing-diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_19
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node stored.js bench
