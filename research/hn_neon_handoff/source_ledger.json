@@ -9,7 +9,7 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "accepted_targets": 301,
+  "accepted_targets": 323,
   "verified": [
     {
       "pr": 134,
@@ -118,6 +118,15 @@
       "run": 49400137764,
       "scope": "classical finite certificate horizons",
       "kind": "declaration_receipt"
+    },
+    {
+      "pr": 208,
+      "commit": "4dbc98a7fb7bb50e75c8f45c803b39fa518302b2",
+      "path": "research/hn_math_06_constructive/lean_receipt.json",
+      "declarations": 22,
+      "run": 49466858124,
+      "scope": "executable bounded certificates conditional on supplied coverage theorem",
+      "kind": "declaration_receipt"
     }
   ],
   "constructive": {
@@ -125,12 +134,21 @@
     "commit": "8217fea206982c7edd30ac854a0909f894b119a4",
     "path": "research/hn_math_06_constructive",
     "targets": 22,
-    "status": "STRICT_RERUN_PENDING",
+    "status": "LEAN_VERIFIED",
     "run": 49466858124,
     "exact_regression": "PASS",
     "initial_run": 49466616979,
-    "initial_failure": "reserved keyword prefix in Lean; executable fixture did run",
-    "scope": "bounded Boolean verification under supplied coverage proof"
+    "initial_failure": "reserved keyword prefix caused parser errors; renamed to prefixGood; strict rerun succeeded",
+    "scope": "bounded Boolean verification under supplied coverage proof",
+    "receipt_commit": "4dbc98a7fb7bb50e75c8f45c803b39fa518302b2",
+    "receipt": "research/hn_math_06_constructive/lean_receipt.json",
+    "verified_declarations": 22,
+    "job": 152277299611,
+    "fixture": {
+      "horizon": 6,
+      "accepted": 1,
+      "sparse": 2
+    }
   },
   "public_baseline": {
     "upstream": "Layr-Labs/ecdsafail-lean",
