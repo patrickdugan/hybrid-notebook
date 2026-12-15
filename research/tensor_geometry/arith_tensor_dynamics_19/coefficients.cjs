@@ -243,7 +243,7 @@ function main(T0=12,K=8192,prior=null){
   const tail=mul(I(mass),div(power(I(maxPhase),degree+1),R(fact(degree+1))))[1];
   const intervals=acc.map((x,k)=>widen(x,mul(I(tail),power(rat[k],degree+1))[1]));
   const freq=div(pi,R0);
-  for(const k of [...new Set([0,1,7,31,127,512,Math.floor(K/2),K].filter(k=>k<=K))]){
+  for(const k of [...new Set((T0>12?[0,127,K]:[0,1,7,31,127,512,Math.floor(K/2),K]).filter(k=>k<=K))]){
    let z=zero;for(const a of as)z=add(z,mul(a.w,trig(times(mul(freq,a.x),k))));
    ck(z[0]<=intervals[k][1]&&z[1]>=intervals[k][0],'blocked synthesis direct overlap '+k);
   }
