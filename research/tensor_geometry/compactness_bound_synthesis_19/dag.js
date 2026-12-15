@@ -100,4 +100,30 @@ function checkedMerge(core,cp,g,V,cert,partition=mutualPartition(g,cert)){
   }))};
   return {g:q,V:rep.map(u=>V[u]),map:map.slice(),rep:rep.slice(),lift};
 }
-module.exports={pack,unpack,makeExpectation,mutualPartition,checkedMerge};
+// Lossless dictionary of exact transport blocks. All reconstructed witnesses
+// still undergo the original independent marginal and relation checks.
+function packCoupling(c){
+  const flows=[],ids=new Map();
+  function intern(f){const k=key(f);if(!ids.has(k)){ids.set(k,flows.length);flows.push(f);}return ids.get(k);}
+  return {version:1,flows,pairs:c.relation.pairs.map(p=>[p.better,p.worse,p.matches.map(m=>[m.action,intern(m.flow)])]),kept:c.kept,deletions:c.deletions.map(row=>row.map(m=>[m.deleted,m.retained,intern(m.flow)]))};
+}
+function unpackCoupling(c){
+  check(c&&c.version===1&&Array.isArray(c.flows)&&Array.isArray(c.pairs)&&Array.isArray(c.kept)&&Array.isArray(c.deletions),"coupling format");
+  check(new Set(c.flows.map(key)).size===c.flows.length,"unique transport blocks");
+  let next=0;
+  function flow(i){
+    check(Number.isSafeInteger(i)&&i>=0&&i<c.flows.length&&i<=next,"transport reference/first-use order");
+    if(i===next)next++;
+    const f=c.flows[i];check(f&&typeof f.den==="string"&&Array.isArray(f.out),"transport shape");
+    return {den:f.den,out:f.out.map(e=>{check(Array.isArray(e)&&e.length===3,"transport edge");return e.slice();})};
+  }
+  const relation={pairs:c.pairs.map(p=>{
+    check(Array.isArray(p)&&p.length===3&&Array.isArray(p[2]),"pair shape");
+    return {better:p[0],worse:p[1],matches:p[2].map(m=>{check(Array.isArray(m)&&m.length===2,"match shape");return {action:m[0],flow:flow(m[1])};})};
+  })};
+  const kept=c.kept.map(row=>{check(Array.isArray(row),"kept shape");return row.slice();});
+  const deletions=c.deletions.map(row=>{check(Array.isArray(row),"deletion row");return row.map(m=>{check(Array.isArray(m)&&m.length===3,"deletion shape");return {deleted:m[0],retained:m[1],flow:flow(m[2])};});});
+  check(next===c.flows.length,"unused transport blocks");
+  return {relation,kept,deletions};
+}
+module.exports={pack,unpack,packCoupling,unpackCoupling,makeExpectation,mutualPartition,checkedMerge};

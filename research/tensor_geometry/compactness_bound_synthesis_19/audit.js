@@ -1,5 +1,5 @@
 "use strict";
-const {pack,unpack,makeExpectation,mutualPartition,checkedMerge}=require("./dag.js");
+const {pack,unpack,packCoupling,unpackCoupling,makeExpectation,mutualPartition,checkedMerge}=require("./dag.js");
 function main(core,model,risk,asyncModel,stat,cp,plain,fast,serialProof,stored,deadlines){
   const {ok,R,parse,fmt,cmp,add,mul}=core;
   const eq=(a,b)=>cmp(a,b)===0, same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
@@ -10,11 +10,14 @@ function main(core,model,risk,asyncModel,stat,cp,plain,fast,serialProof,stored,d
   function replayArm(bundle,d){
     const p=pack(bundle.stream),decoded=unpack(p);
     ok(same(decoded,bundle.stream),"lossless stream");
-    const a=plain.replay(g,d,bundle,deadlines,{materialize:true}),b=fast.replay(g,d,{...bundle,stream:decoded},deadlines,{materialize:true});
+    const a=plain.replay(g,d,bundle,deadlines,{materialize:true});
+    const packedCoupling=d.coupling?packCoupling(d.coupling):null,decodedData=packedCoupling?{...d,coupling:unpackCoupling(packedCoupling)}:d;
+    ok(same(d,decodedData),"lossless graph proof");
+    const b=fast.replay(g,decodedData,{...bundle,stream:decoded},deadlines,{materialize:true});
     ok(same(a.rows,b.rows)&&same(a.verification,b.verification)&&same(a.setup,b.setup),"proof-only parity");
     const m=b.expectations;
     ok(m.calls===m.hits+m.trivial+m.misses&&m.evaluatedTerms<=m.naiveTerms,"expectation accounting");
-    return {tableBytes:JSON.stringify(bundle.stream).length,dagBytes:JSON.stringify(p).length,uniqueValues:p.values.length,uniqueEntries:p.entries.length,tableEntries:bundle.stream.reduce((s,m)=>s+m.rows.reduce((q,r)=>q+r.length,0),0),verification:b.verification,expectations:m};
+    return {tableBytes:JSON.stringify(bundle.stream).length,dagBytes:JSON.stringify(p).length,contextBytes:JSON.stringify(d).length,packedContextBytes:JSON.stringify(packedCoupling?{...d,coupling:packedCoupling}:d).length,transportBlocks:packedCoupling?.flows.length??0,uniqueValues:p.values.length,uniqueEntries:p.entries.length,tableEntries:bundle.stream.reduce((s,m)=>s+m.rows.reduce((q,r)=>q+r.length,0),0),verification:b.verification,expectations:m};
   }
   const coupled=replayArm(stored.bundle,data),direct=replayArm(stored.directBundle,{continuation:data.continuation});
   const original=plain.open(g,{continuation:data.continuation,stationary:data.stationary}),Q=original.g,V=original.V,cert=data.coupling.relation;
@@ -63,6 +66,9 @@ function main(core,model,risk,asyncModel,stat,cp,plain,fast,serialProof,stored,d
   const duplicate=copy(packed);duplicate.values.push(duplicate.values[0]);reject(()=>unpack(duplicate));
   const unused=copy(packed);unused.values.push("987654321123456789");reject(()=>unpack(unused));
   const changed=copy(packed);changed.values[0]="987654321123456789";reject(()=>fast.replay(g,data,{...stored.bundle,stream:unpack(changed)},deadlines));
+  const badTransport=packCoupling(data.coupling);badTransport.flows=copy(badTransport.flows);badTransport.flows[0].out[0][2]=(BigInt(badTransport.flows[0].out[0][2])+1n).toString();
+  reject(()=>fast.replay(g,{...data,coupling:unpackCoupling(badTransport)},stored.bundle,deadlines));
+  const badRef=copy(packCoupling(data.coupling));badRef.pairs[0][2][0][1]=badRef.flows.length;reject(()=>unpackCoupling(badRef));
   const altered=copy(tc);altered.pairs.pop();reject(()=>checkedMerge(core,cp,toy,TV,altered,mutualPartition(toy,tc)));
   const invalid=copy(tc);invalid.pairs[1].matches[1].flow.out[0][2]="2";reject(()=>checkedMerge(core,cp,toy,TV,invalid));
   const mixed=mutualPartition(toy,tc);mixed.map[2]=mixed.map[0];reject(()=>checkedMerge(core,cp,toy,TV,tc,mixed));
