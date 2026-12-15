@@ -1,6 +1,6 @@
 # HN-MATH-06: finite certificate horizons and sparse witness sets
 
-Status: ANALYTIC_PROOFS_AND_EXACT_REGRESSION_PASS / LEAN_CANDIDATE.
+Status: HN_MATH_06_LEAN_VERIFIED / EXACT_REGRESSION_PASS.
 Parent: 4b2537c8b762396378e3cac602b95baf0ed5666a.
 This is generic mathematical logic concerning abstract predicates.
 The work formalizes the distinction between existence of a finite
@@ -123,13 +123,15 @@ claims follow from the stated arguments.
 gate is standalone Lean 4.28.0, Mathlib
 fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42 and the standard
 propext, Classical.choice, Quot.sound axiom allowlist.
-Kernel acceptance is pending.
+All 23 declaration targets passed strict verification.
 
     node research/hn_math_06/exact_regression.mjs > /tmp/finite-certificates.json
     cmp /tmp/finite-certificates.json research/hn_math_06/receipt.json
     bash research/hn_math_06/verify.sh /path/to/pinned/mathlib
 
 The parent weighted serial-cut gate passed five new declarations
-and 66 dependency targets (run 49397700500). The preceding accepted
-cumulative count is 278. No new declaration is added to that
-count until the strict gate passes.
+and 66 dependency targets (run 49397700500). The preceding accepted cumulative count was 278. With the new gate, the count is 301.
+
+## Verified checkpoint
+
+[Workflow 49400137764](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49400137764) passed all 23 targets and the exact regression at 3534e2ea0b61289e8c066c4967382d0b5695866c. [lean_receipt.json](lean_receipt.json) records the source and axiom reports. The computability limitation involving the halting problem remains analytic.
