@@ -1,0 +1,65 @@
+{
+  "schema": "ATD-19-remote-replay/v1",
+  "source_commit": "aa921030467f51f605bc2d9e48dcfe0f95bdc359",
+  "execution": "V8 direct entry functions with fetched pinned inputs",
+  "receipts": [
+    {
+      "name": "coefficients12",
+      "source": "coefficients.cjs",
+      "source_blob": "cadc2976bc0e70f84ef75348a7fadbf1702b1e1d",
+      "receipt_blob": "868fd0ba6ec271db0c360c7025390b1bbe01c637",
+      "checks": 192415,
+      "byte_identical": true
+    },
+    {
+      "name": "coefficients12_K16384",
+      "source": "coefficients.cjs",
+      "source_blob": "cadc2976bc0e70f84ef75348a7fadbf1702b1e1d",
+      "receipt_blob": "7a236aac5ba55f408a8d5c60ad3ccb8c61cf0353",
+      "checks": 225120,
+      "byte_identical": true
+    },
+    {
+      "name": "coefficients13_K8192",
+      "source": "coefficients.cjs",
+      "source_blob": "cadc2976bc0e70f84ef75348a7fadbf1702b1e1d",
+      "receipt_blob": "35e2b4ee94c6952e8e64676c5e99bbb12414cfe2",
+      "checks": 408545,
+      "byte_identical": true
+    },
+    {
+      "name": "smoother12_K16384",
+      "source": "smoother.cjs",
+      "source_blob": "7644fdf7070da9373255af7b229b91651dbe50e2",
+      "receipt_blob": "ef886fe6222ee76de72d4b759313c63698a1da08",
+      "checks": 34356,
+      "byte_identical": true
+    },
+    {
+      "name": "finite12_K16384",
+      "source": "finite.cjs",
+      "source_blob": "6296a6e2b037d206e53c3f45b649d453f21a9178",
+      "receipt_blob": "a77bd325aa0bbce13e54bda40c883170c6f29e7e",
+      "checks": 10,
+      "byte_identical": true
+    },
+    {
+      "name": "smoother13_K8192",
+      "source": "smoother.cjs",
+      "source_blob": "7644fdf7070da9373255af7b229b91651dbe50e2",
+      "receipt_blob": "fb270dcc9dc556a1162865a14106c1ecee30d604",
+      "checks": 16435,
+      "byte_identical": true
+    },
+    {
+      "name": "finite13_K8192",
+      "source": "finite.cjs",
+      "source_blob": "6296a6e2b037d206e53c3f45b649d453f21a9178",
+      "receipt_blob": "318be74b0538c4854f904bc2e26d77592b920841",
+      "checks": 8,
+      "byte_identical": true
+    }
+  ],
+  "new_checks": 876889,
+  "cumulative_checks": 2772539
+}
