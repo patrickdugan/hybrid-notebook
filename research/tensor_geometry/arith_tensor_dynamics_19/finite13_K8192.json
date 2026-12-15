@@ -1,0 +1,119 @@
+{
+  "schema": "ATD-19-finite/v1",
+  "checks": 8,
+  "scale": "100000000000000000000000000000000",
+  "correctionScale": "10000000000000000000000",
+  "T": 13,
+  "K": 8192,
+  "rows": [
+    {
+      "mesh": 16,
+      "n": 209,
+      "bits": 1536,
+      "rowError": "628",
+      "chosen": "0",
+      "attempts": [
+        {
+          "correction": "0",
+          "passed": true,
+          "steps": 208,
+          "reason": null,
+          "strictOutside": null
+        }
+      ],
+      "certificate": {
+        "passed": true,
+        "steps": 208,
+        "updates": 43056,
+        "bits": 1536,
+        "minReflectionGapLower": "121413571629",
+        "minDenominatorLower": "40569161194979413",
+        "maxErrorBits": 429,
+        "pivots": []
+      },
+      "negativeTailPerNode": "4906824430826889362584",
+      "weightedNegativeTraceUpper": "64095394127676242298754",
+      "full": {
+        "rowError": "108398761752677",
+        "margin": "1000000",
+        "passed": false,
+        "steps": 85,
+        "leadingDimension": 86,
+        "reason": "reflection coefficient not certified inside unit disk"
+      }
+    },
+    {
+      "mesh": 32,
+      "n": 417,
+      "bits": 1536,
+      "rowError": "1253",
+      "chosen": "0",
+      "attempts": [
+        {
+          "correction": "0",
+          "passed": true,
+          "steps": 416,
+          "reason": null,
+          "strictOutside": null
+        }
+      ],
+      "certificate": {
+        "passed": true,
+        "steps": 416,
+        "updates": 172640,
+        "bits": 1536,
+        "minReflectionGapLower": "147513831980",
+        "minDenominatorLower": "995268555215924",
+        "maxErrorBits": 922,
+        "pivots": []
+      },
+      "negativeTailPerNode": "4906824430826889362584",
+      "weightedNegativeTraceUpper": "63942055864212902006173",
+      "full": {
+        "rowError": "216278869142901",
+        "margin": "1000000",
+        "passed": false,
+        "steps": 43,
+        "leadingDimension": 44,
+        "reason": "reflection coefficient not certified inside unit disk"
+      }
+    },
+    {
+      "mesh": 64,
+      "n": 833,
+      "bits": 2816,
+      "rowError": "2503",
+      "chosen": "0",
+      "attempts": [
+        {
+          "correction": "0",
+          "passed": true,
+          "steps": 832,
+          "reason": null,
+          "strictOutside": null
+        }
+      ],
+      "certificate": {
+        "passed": true,
+        "steps": 832,
+        "updates": 691392,
+        "bits": 2816,
+        "minReflectionGapLower": "39280371987",
+        "minDenominatorLower": "1828193481685",
+        "maxErrorBits": 1654,
+        "pivots": []
+      },
+      "negativeTailPerNode": "4906824430826889362584",
+      "weightedNegativeTraceUpper": "63865386732481231859883",
+      "full": {
+        "rowError": "432039083923349",
+        "margin": "1000000",
+        "passed": false,
+        "steps": 63,
+        "leadingDimension": 64,
+        "reason": "reflection coefficient not certified inside unit disk"
+      }
+    }
+  ],
+  "scope": "Full infinite kernel finite repair bounds. Alias subtraction precedes Schur. The remaining negative Fourier tail is bounded by the prime tail alone."
+}
