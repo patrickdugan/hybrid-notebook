@@ -272,7 +272,7 @@ function main(T0=12,K=8192,prior=null){
   // Signed coefficient including both ±k for k>0.
   const c=k===0?zero:times(mul(h,sub(p,v)),2);
   ck(c[0]<=c[1],'ordered coefficient');maxBgWidth=max(maxBgWidth,p[1]-p[0]);maxCoeffWidth=max(maxCoeffWidth,c[1]-c[0]);
-  if(prior){const q=prior.coeff[k].map(BigInt);ck(c[0]<=q[1]&&q[0]<=c[1],'ATD-18 coefficient overlap '+k);priorOverlap++;}
+  if(prior&&k<prior.coeff.length){const q=prior.coeff[k].map(BigInt);ck(c[0]<=q[1]&&q[0]<=c[1],'ATD-18 coefficient overlap '+k);priorOverlap++;}
   coeff.push(c);
   if(k)used=add(used,times(div(sq(v),sq(w)),2));
   if(k>=512&&(k&(k-1))===0){const rr=sub(energy,used);ck(rr[1]>=0n,'Parseval energy');tails.push({K:k,residualEnergy:[max(0n,rr[0]),rr[1]]});}
@@ -280,4 +280,4 @@ function main(T0=12,K=8192,prior=null){
  return {schema:'ATD-19-coefficients/v1',checks,scale:S,T:T0,R:[16*T0+9,16],period:[16*T0+9,8],K,primePowers:as.length,sieveLimit:limit,energy,variation,maxBgWidth,maxCoeffWidth,priorOverlap,blocked:cs.stats,coeff,tails};
 }
 function serialize(v){return JSON.stringify(v,(_,x)=>typeof x==='bigint'?String(x):x)+'\n';}
-if(typeof module!=='undefined'&&typeof require!=='undefined'&&require.main===module){const fs=require('fs'),T=Number(process.argv[2]||12),K=Number(process.argv[3]||8192),prior=T===12&&K===8192?JSON.parse(fs.readFileSync(__dirname+'/../arith_tensor_dynamics_18/coefficients.json','utf8')):null;process.stdout.write(serialize(main(T,K,prior)));}
+if(typeof module!=='undefined'&&typeof require!=='undefined'&&require.main===module){const fs=require('fs'),T=Number(process.argv[2]||12),K=Number(process.argv[3]||8192),prior=T===12?JSON.parse(fs.readFileSync(__dirname+'/../arith_tensor_dynamics_18/coefficients.json','utf8')):null;process.stdout.write(serialize(main(T,K,prior)));}
