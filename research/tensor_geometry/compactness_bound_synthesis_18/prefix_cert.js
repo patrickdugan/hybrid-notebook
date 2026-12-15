@@ -1,6 +1,8 @@
 "use strict";
 // CBS-18: checked stationary/transport context and independently verified append-only exact support prefixes.
-function main(core,risk,stat,cp,expectationFactory=null){
+function main(core,risk,stat,cp,expectationFactory=null,contextFactory=null){
+ // contextFactory is an optional trusted caller API, never certificate data.
+ // CBS-20 supplies its independently checked composition factory here.
  const {ok,R,add,sub,mul,div,cmp,fmt,parse}=core,Z=R(0),O=R(1),eq=(a,b)=>cmp(a,b)===0;
  function rational(s){
    ok(typeof s==="string"&&s.length<=8192&&/^-?(0|[1-9]\d*)(\/[1-9]\d*)?$/.test(s),"rational syntax");
@@ -98,7 +100,7 @@ function main(core,risk,stat,cp,expectationFactory=null){
    return {extend,work};
  }
  function verifier(raw,data){
-   const ctx=open(raw,data),{g,V}=ctx,n=g.n,t=n-1,tables=new Map(),work={actions:0,terms:0,rows:0,extensions:0,cacheReads:0,queries:0,materializedNodes:0};
+   const ctx=contextFactory?contextFactory(raw,data):open(raw,data),{g,V}=ctx,n=g.n,t=n-1,tables=new Map(),work={actions:0,terms:0,rows:0,extensions:0,cacheReads:0,queries:0,materializedNodes:0};
    const expectation=expectationFactory?expectationFactory(core,g):null;
    const isProb=x=>cmp(x,Z)>=0&&cmp(x,O)<=0;
    function id(kind,price){ok(kind==="max"&&price===null||kind==="face"&&typeof price==="string","table kind");return kind==="max"?"max":price;}
@@ -202,7 +204,7 @@ function main(core,risk,stat,cp,expectationFactory=null){
    return {append,root,query,checkMaterialized,materialize,stats:()=>({...work}),setup:()=>JSON.parse(JSON.stringify(ctx.setup)),...(expectation?{expectationStats:()=>expectation.stats()}:{})};
  }
  function produce(raw,data,deadlines){
-   const ctx=open(raw,data),P=tableProducer(ctx.g,ctx.V),C=verifier(raw,data),stream=[],rows=[];
+   const ctx=contextFactory?contextFactory(raw,data):open(raw,data),P=tableProducer(ctx.g,ctx.V),C=verifier(raw,data),stream=[],rows=[];
    function get(kind,H,lambda=null){
      const key=kind==="max"?null:fmt(lambda),msg=P.extend(kind,lambda,H);
      if(msg){C.append(msg);stream.push(msg);}
