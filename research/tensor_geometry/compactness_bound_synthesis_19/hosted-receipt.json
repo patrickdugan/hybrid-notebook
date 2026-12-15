@@ -1,0 +1,41 @@
+{
+  "code_commit": "04ac60e1c5d7ae154665f405b1478d9a810eaa0d",
+  "workflow_run": 49473794375,
+  "serial_pilot": {
+    "job": 152300354823,
+    "status": "success"
+  },
+  "timing": {
+    "job": 152300354405,
+    "status": "success",
+    "scope": "both stored arms, fresh verification sessions; packed decoding included; original graph construction, file parsing, artifact discovery, production, and post-measurement equality comparison excluded",
+    "node": "v22.23.5",
+    "samples": {
+      "plain": [
+        905.656371,
+        922.951964,
+        888.417028,
+        924.669707,
+        883.33097
+      ],
+      "packed": [
+        455.230323,
+        490.14545,
+        456.586015,
+        452.723463,
+        474.677826
+      ]
+    },
+    "medianMs": {
+      "plain": 905.656371,
+      "packed": 456.586015
+    }
+  },
+  "offline_regression": {
+    "run": 49473794140,
+    "integrity": "success",
+    "quantum_offline": "success"
+  },
+  "parent_cbs18_run": 49399335451,
+  "parent_cbs18_all_nine_jobs": "success"
+}
