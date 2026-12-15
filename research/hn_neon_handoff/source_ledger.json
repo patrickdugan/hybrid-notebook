@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "scope": "generic formal mathematics and public certificate/resource-model audit",
+  "repository": "patrickdugan/hybrid-notebook",
+  "lean": "4.28.0",
+  "mathlib": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+  "allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "accepted_targets": 323,
+  "verified": [
+    {
+      "pr": 134,
+      "commit": "73f3de465e0d39c378d301ce2e3475a0347b030b",
+      "path": "research/ecdsafail02/lean_receipt.json",
+      "declarations": 42,
+      "run": 49207664672,
+      "scope": "coherent record semantics and linear memory obstruction",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 136,
+      "commit": "634dcac1864500d92a2f7d0c04f9a1bd9b488bd3",
+      "path": "research/ecdsafail04/lean_receipt.json",
+      "declarations": 36,
+      "run": 49304521280,
+      "scope": "rank/fidelity and integer-qubit memory bounds",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 185,
+      "commit": "e363254c9e55c663b621ceea5f27c95d0540ed8c",
+      "path": "research/ecdsafail06/lean_receipt.json",
+      "declarations": 12,
+      "run": 49304934923,
+      "scope": "stopped time and integral lower bounds",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 187,
+      "commit": "995309993d4e70bda7492773f0ce83d3c35317cf",
+      "path": "research/ecdsafail07/lean_receipt.json",
+      "declarations": 55,
+      "run": 49329198528,
+      "scope": "abstract cyclic and stopped-time frontier",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 194,
+      "commit": "d1782a89f35321eef7d90c2398dece24276d964f",
+      "path": "research/ecdsafail_astra/hn_astra_01_audit_02/RecordAudit.lean",
+      "declarations": 21,
+      "run": 49319568233,
+      "scope": "rank-one Choi and phase anchors",
+      "kind": "verified_source_and_CI"
+    },
+    {
+      "pr": 196,
+      "commit": "54eeb0628203018c50fc1dd18ab0ad71d4fbdd26",
+      "path": "research/hn_math_01_02/lean_receipt.json",
+      "declarations": 26,
+      "run": 49330157842,
+      "scope": "normalized ensemble stability and signed multiplicity moments",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 197,
+      "commit": "f3b0b33341afd55a60baddce86fdd1e36372b2fe",
+      "path": "research/hn_math_03_04/lean_receipt.json",
+      "declarations": 27,
+      "run": 49330014730,
+      "scope": "word kernels and tensor composition",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 199,
+      "commit": "a6a6626b74a364ea71928d493a08952e0b221782",
+      "path": "research/hn_math_05/lean_receipt.json",
+      "declarations": 12,
+      "run": 49390299912,
+      "scope": "flat one-way transcript bounds",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 200,
+      "commit": "259f216f47a12e134faab3c761d99799bef5c3d7",
+      "path": "research/hn_math_05_weighted/lean_receipt.json",
+      "declarations": 33,
+      "run": 49397135754,
+      "scope": "weighted spectral bounds with supplied top sets",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 203,
+      "commit": "00f940f1cbbc880ef5cb32dbc5fea33e9f0d9995",
+      "path": "research/hn_math_05_composition/lean_receipt.json",
+      "declarations": 9,
+      "run": 49395856351,
+      "scope": "serial two-cut consistency",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 204,
+      "commit": "4b2537c8b762396378e3cac602b95baf0ed5666a",
+      "path": "research/hn_math_05_weighted_cuts/lean_receipt.json",
+      "declarations": 5,
+      "run": 49397700500,
+      "scope": "weighted serial prefix consistency",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 207,
+      "commit": "407da927a0a95061430b78845b4083de1c533ef8",
+      "path": "research/hn_math_06/lean_receipt.json",
+      "declarations": 23,
+      "run": 49400137764,
+      "scope": "classical finite certificate horizons",
+      "kind": "declaration_receipt"
+    },
+    {
+      "pr": 208,
+      "commit": "4dbc98a7fb7bb50e75c8f45c803b39fa518302b2",
+      "path": "research/hn_math_06_constructive/lean_receipt.json",
+      "declarations": 22,
+      "run": 49466858124,
+      "scope": "executable bounded certificates conditional on supplied coverage theorem",
+      "kind": "declaration_receipt"
+    }
+  ],
+  "constructive": {
+    "pr": 208,
+    "commit": "8217fea206982c7edd30ac854a0909f894b119a4",
+    "path": "research/hn_math_06_constructive",
+    "targets": 22,
+    "status": "LEAN_VERIFIED",
+    "run": 49466858124,
+    "exact_regression": "PASS",
+    "initial_run": 49466616979,
+    "initial_failure": "reserved keyword prefix caused parser errors; renamed to prefixGood; strict rerun succeeded",
+    "scope": "bounded Boolean verification under supplied coverage proof",
+    "receipt_commit": "4dbc98a7fb7bb50e75c8f45c803b39fa518302b2",
+    "receipt": "research/hn_math_06_constructive/lean_receipt.json",
+    "verified_declarations": 22,
+    "job": 152277299611,
+    "fixture": {
+      "horizon": 6,
+      "accepted": 1,
+      "sparse": 2
+    }
+  },
+  "public_baseline": {
+    "upstream": "Layr-Labs/ecdsafail-lean",
+    "commit": "5289f893ab3417c5c2c13ac1fe4710528181b444",
+    "packet": {
+      "commit": "626a716ea3e32c1926d874eddc741a3e95f3df7b",
+      "path": "research/ecdsafail_astra/source_pins.json"
+    },
+    "audit": {
+      "commit": "b4136515bb9143ce29771a7a14fddf9a5509f430",
+      "path": "research/ecdsafail_astra/hn_astra_01_audit/REPORT.md"
+    },
+    "official_replay": "NOT_RUN",
+    "status": "DATED_PIN_NOT_LIVE_LEADERBOARD",
+    "blockers": [
+      "Lean/Lake absent in original execution container",
+      "GitHub DNS resolution failure in original execution container",
+      "evaluator-managed dependency and deployment adapter not provisioned"
+    ]
+  },
+  "submission": "NOT_PERFORMED"
+}
