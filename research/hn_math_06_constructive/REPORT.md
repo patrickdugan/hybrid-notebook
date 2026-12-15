@@ -1,6 +1,6 @@
 # HN-MATH-06B: executable bounded certificate completeness
 
-Status: EXACT_REGRESSION_PASS / LEAN_CANDIDATE.
+Status: HN_MATH_06B_LEAN_VERIFIED / EXACT_REGRESSION_PASS.
 
 The previous finite-class compactness proof is verified (23 declarations,
 run 49400137764). Here finite Boolean tests are executable. Universal
@@ -59,10 +59,21 @@ a number of distinct invalid candidates.
 
 The strict gate has 22 declaration targets and a compiled executable
 fixture. Lean 4.28.0, Mathlib fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42,
-axiom allowlist propext, Classical.choice, Quot.sound. The new count
-remains pending until the gate succeeds.
+axiom allowlist propext, Classical.choice, Quot.sound. All 22 declaration targets and the executable fixture passed strict verification.
 
 This is the constructive version of the finite certificate theorem,
 conditional on a supplied coverage proof. It does not derive a
 computable coverage bound from arbitrary program descriptions or
 completeness alone.
+
+## Verified checkpoint
+
+All 22 new declaration targets passed strict Lean compilation and the
+axiom audit at 8217fea206982c7edd30ac854a0909f894b119a4 in
+[workflow 49466858124](https://github.com/patrickdugan/hybrid-notebook/actions/runs/49466858124).
+The exact regression and compiled fixture passed in the same run.
+[lean_receipt.json](lean_receipt.json) records the source blobs and
+individual axiom reports. The initial strict attempt encountered the
+reserved Lean keyword prefix; renaming it corrected the errors.
+The executable functions and the coverage premise are unchanged.
+The cumulative verified target count is now 323.
