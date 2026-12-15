@@ -9,7 +9,7 @@ namespace BoundedCertificates
 
 variable {C : Type*}
 
-def prefix (p : ℕ → Bool) (H : ℕ) : Prop :=
+def prefixGood (p : ℕ → Bool) (H : ℕ) : Prop :=
   ∀ n < H, p n = true
 
 def universal (p : ℕ → Bool) : Prop := ∀ n, p n = true
@@ -21,13 +21,13 @@ theorem mem_failures (p : ℕ → Bool) (B n : ℕ) :
     n ∈ failures p B ↔ n < B ∧ p n = false := by
   simp [failures]
 
-/-- Zero means the bounded prefix passes. Otherwise return the first
+/-- Zero means the bounded prefixGood passes. Otherwise return the first
 failing index plus one. This is an executable finite computation. -/
 def firstLen (p : ℕ → Bool) (B : ℕ) : ℕ :=
   if h : (failures p B).Nonempty then (failures p B).min' h + 1 else 0
 
 theorem first_zero_iff (p : ℕ → Bool) (B : ℕ) :
-    firstLen p B = 0 ↔ prefix p B := by
+    firstLen p B = 0 ↔ prefixGood p B := by
   by_cases he : (failures p B).Nonempty
   · obtain ⟨n,hm⟩ := he
     have hn := (mem_failures p B n).1 hm
@@ -80,7 +80,7 @@ def coverage (P : C → ℕ → Bool) (S : Finset C) (B : ℕ) : Prop :=
 
 theorem bounded_complete (P : C → ℕ → Bool) (S : Finset C) (B : ℕ)
     (hcov : coverage P S B) (c : C) (hc : c ∈ S) :
-    prefix (P c) B ↔ universal (P c) := by
+    prefixGood (P c) B ↔ universal (P c) := by
   constructor
   · intro hp n
     cases h : P c n with
@@ -116,7 +116,7 @@ theorem rejected_witness (P : C → ℕ → Bool) (S : Finset C) (B : ℕ)
   have hs := first_spec (P c) B hn
   refine ⟨hm,firstLen (P c) B - 1,by omega,hs.2.1⟩
 
-/-- Computed least complete prefix length, conditional on coverage. -/
+/-- Computed least complete prefixGood length, conditional on coverage. -/
 def horizon (P : C → ℕ → Bool) (S : Finset C) (B : ℕ) : ℕ :=
   S.sup (fun c => firstLen (P c) B)
 
@@ -126,7 +126,7 @@ theorem horizon_le (P : C → ℕ → Bool) (S : Finset C) (B : ℕ) :
 
 theorem horizon_exact (P : C → ℕ → Bool) (S : Finset C) (B H : ℕ)
     (hcov : coverage P S B) :
-    horizon P S B ≤ H ↔ ∀ c ∈ S, (prefix (P c) H ↔ universal (P c)) := by
+    horizon P S B ≤ H ↔ ∀ c ∈ S, (prefixGood (P c) H ↔ universal (P c)) := by
   constructor
   · intro hh c hc
     constructor
@@ -149,7 +149,7 @@ theorem horizon_exact (P : C → ℕ → Bool) (S : Finset C) (B H : ℕ)
     by_contra! hn
     have hne : firstLen (P c) B ≠ 0 := by omega
     have hs := first_spec (P c) B hne
-    have hp : prefix (P c) H := by
+    have hp : prefixGood (P c) H := by
       intro n ht
       exact hs.2.2 n (by omega)
     have hu := (h c hc).1 hp (firstLen (P c) B - 1)
@@ -197,7 +197,7 @@ def fixture (c n : ℕ) : Bool :=
 
 end BoundedCertificates
 
-#print axioms BoundedCertificates.prefix
+#print axioms BoundedCertificates.prefixGood
 #print axioms BoundedCertificates.universal
 #print axioms BoundedCertificates.failures
 #print axioms BoundedCertificates.mem_failures
