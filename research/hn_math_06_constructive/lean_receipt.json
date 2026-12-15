@@ -1,0 +1,126 @@
+{
+  "status": "HN_MATH_06B_LEAN_VERIFIED",
+  "verified_commit": "8217fea206982c7edd30ac854a0909f894b119a4",
+  "workflow_run": 49466858124,
+  "workflow_job": 152277299611,
+  "job_conclusion": "success",
+  "lean": "4.28.0",
+  "mathlib": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+  "axiom_reports": 22,
+  "reports": {
+    "BoundedCertificates.prefixGood": [],
+    "BoundedCertificates.universal": [],
+    "BoundedCertificates.failures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.mem_failures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.firstLen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.first_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.first_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.first_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.coverage": [
+      "propext",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.bounded_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.accepted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.rejected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.accepted_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.rejected_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.horizon": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.horizon_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.horizon_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.sparse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.sparse_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.sparse_in_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.sparse_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BoundedCertificates.fixture": []
+  },
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "blobs": {
+    "BoundedCertificates.lean": "39648e3b35debefcdd10ec1e3dac8057814ef2fb",
+    "verify.sh": "ac6eaa28a75ba50560f2bfb1cd8991196bdd465c",
+    "receipt.json": "a3e091c16a7f231f93e699496db51ee297c269d2",
+    "exact_regression.mjs": "d84ddbf58bb6e2b1770e9f37674e531d9bff3bfb"
+  },
+  "exact_regression": "PASS",
+  "executable_fixture": {
+    "horizon": 6,
+    "accepted": 1,
+    "sparse": 2
+  },
+  "scope": "abstract bounded Boolean verification conditional on supplied coverage proof"
+}
