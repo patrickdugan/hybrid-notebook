@@ -1,0 +1,156 @@
+\documentclass[11pt]{article}
+\usepackage[OT1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\usepackage[margin=1.03in,headheight=14pt]{geometry}
+\usepackage[breaklinks=true,colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\urlstyle{same}
+\definecolor{navy}{RGB}{19,48,73}
+\definecolor{teal}{RGB}{0,97,99}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cert}[thm]{Computational result}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\nt}{\mathcal N}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Ima}{\operatorname{Im}}
+\newcommand{\e}{\mathrm e}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\op}[2]{|#1\rangle\langle #2|}
+\newcommand{\half}{\tfrac12}
+\newcommand{\bs}{B_S}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\eps}{\varepsilon}
+\input{numbers}
+\pagestyle{myheadings}
+\markright{\normalfont\small\textsc{Arithmetic Tensor Dynamics}\quad / \quad Local prime variance and Toeplitz repair}
+\hypersetup{pdftitle={Local prime variance and certified Toeplitz repair},pdfauthor={Arithmetic Tensor Dynamics research series}}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\color{teal}\textsf{\textbf{ARITHMETIC TENSOR DYNAMICS}\quad / \quad RESEARCH MANUSCRIPT
+\hfill 15 DECEMBER 2026}}\par
+\vspace{5pt}\hrule\vspace{17pt}
+\noindent{\LARGE\bfseries\color{navy}Local prime variance and certified Toeplitz repair\par}
+\vspace{5pt}
+\noindent{\large A short-window criterion for the Riemann hypothesis\par}
+\vspace{12pt}
+\begin{abstract}
+We compare three quantities associated with the Riemann zeta function.
+They are the least trace cost of repairing a convolution operator to
+positivity, its discretization on polynomial-size grids, and the variance
+of the prime number theorem error on a terminal logarithmic interval,
+after removing an arbitrary constant. Their normalized logarithms have a
+common limit, the supremal displacement of a zero from the critical line.
+The interval may shrink to width $1/\log T$ at log height $T$.
+The proof uses a zero-density bound to isolate one fixed frequency
+without a spacing hypothesis on the others. Compact smoothing and
+tilted periodization give a rational test with bit cost polynomial in
+the value of $T$. A horizon-dependent finite convolution needs only
+$O(T/\log T)$ terminal samples at bounded support and allows arbitrarily
+slow growth of the sample count if support may increase. In a separate
+prime-enumerating computation, a padded
+Toeplitz factorization gives a continuum repair upper bound
+$\FinalBound$ at $T=12$. We distinguish these reductions and
+finite certificates from the external proofs of RH. We do not derive
+the required global arithmetic estimate independently.
+\end{abstract}
+
+\section{What must be controlled at large heights?}
+A finite test for positivity can fail by an arbitrarily small amount.
+Counting its negative eigenvalues loses their size, while bounding every
+Fourier coefficient separately can charge for negative directions which
+disappear on restriction. For a self-adjoint trace-class operator $A$
+we therefore use
+\[
+  \nt(A)=\tr A_-=\sum_{\lambda_j(A)<0}|\lambda_j(A)|.
+\]
+In this paper all logarithms are natural unless indicated. Write
+$\rho=\beta+i\gamma$ for a nontrivial zero counted with multiplicity,
+$z=(\rho-1/2)/i=\gamma-id_z$ and
+$\delta=\sup_\rho d_z=\sup_\rho |\beta-1/2|$. We retain $\delta$ in the
+proofs to identify exactly what the reductions detect, without invoking
+a theorem locating all the zeros.
+
+The first result uses only primes in an interval whose endpoint ratio
+can tend to one. Let $\Theta(x)=\sum_{p\le x}\log p$ and
+$\Psi(x)=\sum_{n\le x}\Lambda(n)$, with $\Lambda$ the von Mangoldt function.
+\begin{thm}[Local variance]\label{th:variance}
+Let $0<w=w(T)\le1$ satisfy $\log(1/w)=o(\log T)$.
+For $Z=\Theta$ or $\Psi$, put
+\[
+ V_Z(T,w)=\inf_{c\in\R}\int_{T-w}^{T}
+               |Z(\e^u)-\e^u-c|^2\e^{-u}\dd u .
+\]
+Then $\lim_{T\to\infty}\log(1+V_Z(T,w))/(2T)=\delta$.
+The same holds if $c$ is fixed at zero or at $Z(\e^{T-w})-\e^{T-w}$.
+\end{thm}
+The infimum removes an arbitrary contribution from earlier primes.
+For example, take $T=2^j$ and $w=1/\log T$ for $j\ge2$.
+A bound $V_\Theta(T,w)\le \exp(o(T))$ just along these windows would
+suffice to put all zeros on the line. Proving that bound from local
+prime estimates alone is a separate problem.
+
+Our second result uses the real even functions $B,\bs$ of
+Section~\ref{sec:kernel}. Let $Q_T(F)$ have kernel $F(x-y)$ on
+$L^2[0,T]$, and let $M_{T,m}(F)$ have entries $F((i-j)/m)$ for
+$0\le i,j\le Tm$. In a left-endpoint matrix the last index is omitted.
+\begin{thm}[Repair and terminal samples]\label{th:repair}
+For $F=B,\bs$, the limit of $\log(1+\nt(Q_T(F)))/T$ is $\delta$.
+For integer $T$ put $m=512(T+1)^2$. Both
+\[
+ m^{-1}\nt(M_{T,m}(\bs)),\qquad
+ \max_{(T-1)m\le j\le Tm}|\bs(j/m)|
+\]
+have the same limit $\delta$ after applying $x\mapsto T^{-1}\log(1+x)$.
+The weighted trace assertion also holds on the original left-endpoint
+schedule $m=6144(T+1)^3$.
+\end{thm}
+Thus the full uniform matrix may be reduced from order $T^4$ to order
+$T^3$ for the exponent, or replaced by order $T^2$ scalar lag tests.
+No passage from a few positive matrices to positivity of an integral
+operator is involved.
+
+\begin{thm}[Arithmetic decision]\label{th:cost}
+For $|t|\le T$ rational, $\bs(t)$ can be evaluated to absolute error
+$2^{-b}$ in bit cost polynomial in $T+b$ and the bit length of $t$.
+Approximate the terminal samples in Theorem~\ref{th:repair} and $\bs(0)$
+to error $1/8$ by dyadics. Accept when the largest absolute approximate
+sample is at most the approximate diagonal plus $1/2$.
+RH is equivalent both to acceptance for every positive integer $T$ and
+to unboundedness of the set of accepting $T$.
+\end{thm}
+
+Our numerical work addresses a different problem, the size of a valid
+upper bound at a specified finite horizon when only explicit arithmetic
+data are used. The strongest enclosure comes from retaining a whole
+matrix of correlated modes through the positivity test.
+\begin{cert}\label{th:numeric}
+With the filter below, $\nt(Q_{12}(\bs))<\FinalBound$.
+At each integer $12\le T\le16$ the exact full sample matrices for
+$m=16,32,64,128$ are strictly positive definite.
+\end{cert}
+These certificates include the unevaluated tail. They use neither
+zeta-zero ordinates nor a finite-height RH theorem. Their correctness
+depends on the analytic enclosures and exact integer calculations
+specified in Sections~\ref{sec:arith}--\ref{sec:results}.
+
+\input{related}
+\input{theory}
+\input{evaluation}
+\input{finitefilter}
+\input{certification}
+\input{discussion}
+\appendix
+\input{appendix}
+\bibliographystyle{plain}
+\bibliography{refs,extra}
+\end{document}

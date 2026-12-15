@@ -1,0 +1,191 @@
+\section{Computational results and reproducibility}\label{sec:results}
+The calculations use integer arithmetic in Node.js. We give short
+bounds rounded outward and retain the integer numerators in the
+accompanying receipts. All rows use the same compact smoother.
+The arithmetic horizon $U$ can exceed the requested interval $T$,
+as it does for both continuum runs. This is padding, with the prime
+support and period enlarged before constructing the matrix.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Two reconstructions at $T=12$ using $U=13$.
+The last column compares with the previous smoothed continuum upper
+bound, approximately $4.473\cdot10^{-5}$. Ratios are rounded down.}
+\begin{tabular}{rrrrrr}\toprule
+$K$ & $P_g$ & $2d$ & Nodes & Repair upper & Ratio\\\midrule
+\ContinuumRows
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Contributions to \eqref{eq:budget} in trace units. The
+upper-endpoint calculation separates coefficient uncertainty. The
+midpoint calculation includes it in the sample error.}
+\begin{tabular}{lrr}\toprule
+Contribution & Midpoint & Upper endpoint\\\midrule
+\BudgetRows
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Prime enumeration at the final cutoff for each horizon.
+The tail column bounds the trace norm of all omitted Fourier modes
+on the arithmetic horizon. It excludes the separately treated alias.}
+\begin{tabular}{rrrrrr}\toprule
+$U$ & $K$ & Atoms & Degree & Butterflies & Tail upper\\\midrule
+\CampaignRows
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Lower bounds for $\lambda_{\min}$ of the infinite-kernel
+sample matrices at mesh $1/m$.
+The final column bounds $|\bs|$ everywhere in the last unit interval.}
+\begin{tabular}{rrrrrr}\toprule
+$T$ & $m=16$ & $m=32$ & $m=64$ & $m=128$ & Terminal upper\\\midrule
+\StrictRows
+\bottomrule\end{tabular}
+\end{table}
+
+For the terminal bound use the grid with $m=64$. Bound its maximum
+endpoint modulus by interval evaluation. The error of interpolating the
+finite periodic polynomial linearly is at most
+$\sum_{k\le K}\omega_k^2\max_{x\in I_k}|x|/(8m^2 L)$.
+Add twice the pointwise bounds for the complete alias and the omitted
+Fourier series to cover their values and interpolants. The common
+diagonal is greater than $\DiagonalBound$. Thus a terminal upper
+below that number also certifies every two-point test on that interval.
+This has less content than positivity of an entire sample matrix,
+and neither conclusion implies continuum positivity.
+
+\paragraph{Reproducing the tables.}
+Run \texttt{python verify.py} from the ATD-22 directory with Python
+3.10 or later and Node.js 24. This regenerates the arithmetic data and
+checks the table source. Add \texttt{--lean} for the formal library.
+The sieve stores blocks of $65\,536$ consecutive integers. Each block
+includes exact identifiers and enclosures for the prime powers in it.
+SHA-256 addresses identify the blocks and their ordered list.
+A completed coefficient computation, smoothing step and Schur test
+each have separate checkpoints. For the main series the initial
+decimal precision is the requested number of trace digits plus 16,
+with a floor of 32. The Taylor degree increases until the worst-phase
+error is below the raw-sum budget. If the transform widths are too
+large, the calculation retries at higher precision. The cutoff doubles
+until the Fourier trace-norm target is met. The implementation stops
+outside its supported range. This adaptive choice controls the Fourier
+tail, not every cost in \eqref{eq:budget}.
+
+\paragraph{Measured cost.}
+\TimingText
+The wall times describe the particular runs, including contention
+and checkpoint reuse. They give no comparison with an unmeasured
+recurrence implementation. The displacement test uses $n(n-1)/2$
+pairs of coordinate updates, independently of its bit cost. We store
+the error sums and input digests, so replay reconstructs the factors
+without storing a dense triangular matrix.
+
+\paragraph{Verification boundary.}
+A fresh replay starts with the segmented sieve and compares each
+deterministic result to a pinned digest. The package also includes
+small dense elimination controls and direct DFT comparisons.
+Lean~4 with Mathlib checks finite-dimensional optimality, congruence,
+two-point compression, displacement and rounding inequalities, and
+a summable signed Gram tail. Those results are general implications.
+The transcendental enclosures, the actual numerical inputs, the
+zero-density argument and the asymptotic conclusions are outside
+the Lean development. The independent reviews in the package are
+model reviews. Human mathematical review remains appropriate.
+
+\section{The remaining arithmetic estimate}
+\label{sec:global}
+The conclusions separate three questions. The exponent can be
+identified without placing all zeros on the line. A single test can be
+evaluated to specified accuracy. An independent proof of acceptance on
+an unbounded sequence would require an additional estimate. Here are
+several ways to measure what that estimate must accomplish.
+
+\paragraph{Doubling.}
+In the decomposition of $Q_{2T}$ into two intervals of length $T$,
+write $X_T$ for the cross operator and $A(T)=\nt(Q_T)$. By
+\eqref{eq:dual} and the singular values of the off-diagonal block,
+\[
+ 2A(T)\le A(2T)\le 2A(T)+\|X_T\|_1.
+\]
+The lower bound tests two separate negative projections. The
+rank-one series bounds $\|X_T\|_1$ by $O(T\e^{2\delta T})$.
+If $\delta>0$, the difference $A(2T)-2A(T)$ itself has exponent
+$\delta$ on scale $2T$ by Theorem~\ref{th:repair}.
+For $\delta=0$ the upper bound suffices. Thus a subexponential
+cross-block bound is already as strong as the desired result.
+
+\paragraph{One local inequality.}
+Put $x=\e^T$, $y=x\e^{-w}$ and
+$P_y(v)=\sum_{y<p\le v}\log p-(v-y)$.
+With $\dd\mu(v)=\dd v/v^2$ on $[y,x]$, minimizing over constants yields
+\[
+ V_\Theta(T,w)=
+ \frac{\int_y^x\int_y^x |P_y(u)-P_y(v)|^2\dd\mu(u)\dd\mu(v)}
+ {2\mu([y,x])}.
+\]
+This follows by expanding the square. It requires no prime count
+outside the observed window. The increments involve pairs of primes
+after expansion. Taking absolute values before subtracting the main
+term permits exponential loss. Theorem~\ref{th:variance} shows that
+even a subexponential upper bound on a sparse unbounded sequence of
+these variances would be decisive. We have no independent estimate
+of this strength. The accompanying ledger analyzes majorants, dual
+tests, dyadic differences, extensions and changes of filter.
+
+\paragraph{A finite range of scales.}
+A further equivalent inequality separates the scales on which
+cancellation is required. Split $[y,x]$ into equal ordinary lengths
+dyadically to depth $J=\lceil T/\log 2\rceil$. Write $\bar P_I$
+for the $\mu$-average on $I$. For each level $j<J$ put
+\[
+ D_j=\sum_{\substack{I\text{ at level }j\\ I=I_-\cup I_+}}
+ \frac{\mu(I_-)\mu(I_+)}{\mu(I)}
+       |\bar P_{I_-}-\bar P_{I_+}|^2 ,
+\]
+where the children share the midpoint by a half-open convention.
+The variance identity for a split telescopes to
+$V_\Theta=\sum_{j<J}D_j+E_J$. Each final interval has length below
+one and hence contains at most one prime. Its oscillation is at most
+$1+T$, giving $0\le E_J\le (1+T)^2\mu([y,x])=O(T^2\e^{-T})$.
+Since $J=O(T)$, the log exponent of $\max_{j<J}D_j$ on scale $2T$
+is also $\delta$.
+
+On levels with cell length $H\le\sqrt{x}$ the elementary bound
+$(H+1)T+H$ on the oscillation gives $D_j=O(T^2)$.
+Thus the same exponent is attained using only cells longer than
+$\sqrt{x}$. On these levels the missing estimate is an
+$\exp(o(T))$ upper bound for a sum of squared differences of
+local means. It need only hold uniformly over these levels on
+some unbounded sequence of horizons. Control of a fixed level at
+a time would leave the maximizing level free to move.
+
+\paragraph{What finite information can show.}
+As a separate comparison, use the published verification of the
+critical line through $Y=3\cdot10^{12}$ \cite{PT21}.
+The centered Hadamard product at 2 gives
+$\sum_\rho(4+\gamma^2)^{-1}\le\xi'(2)/\xi(2)<2$,
+since $1<2-\beta<2$ and
+$\xi'(2)/\xi(2)=3/2-(\log\pi+\gamma_E)/2+\zeta'(2)/\zeta(2)$.
+Thus $\sum_{|\gamma|>Y}|\gamma|^{-4}<4/Y^2$.
+For $m=216000$ one has $64m^2\le Y$, hence on this tail
+$|S(z)|\le2(m!)^4/m^{4m}\le2\e^4m^4\e^{-4m}$ by integral
+comparison for $\log(m!)$. Also $|H(z)|\le10\cdot16^4|\gamma|^{-4}$.
+The retained real frequencies give a positive operator. For $T\le16$
+the continuum and weighted grid costs at step at most one are bounded by
+\[
+ 17\e^8\cdot10\cdot16^4(4/Y^2)\cdot2\e^4 m^4\e^{-4m}
+ <10^{-375000}.
+\]
+This external finite-height comparison explains why a small certified
+upper bound alone gives little information about the sign of the
+continuum spectrum. It was not used in any numerical table.
+Using an external proof of RH would instead give zero at all horizons
+by the real positive Gram representation. Our independent arithmetic
+work ends at the reductions and verified finite bounds above.

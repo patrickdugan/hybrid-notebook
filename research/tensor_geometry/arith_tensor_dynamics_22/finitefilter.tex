@@ -1,0 +1,89 @@
+\section{A shorter test with a finite filter}\label{sec:short}
+When the kernel may depend on the horizon, there is a way to avoid
+both interpolation and the infinite product. It is important to
+control the loss at every fixed nonreal frequency as the filter changes.
+
+\begin{cor}\label{cor:short}
+For integer $T\ge1$ put $F_T=B*U_{1/(8T)}^{*2T}$, $m=256T$, and
+$J_T=\lfloor T/(1+\lceil\log_2 T\rceil)\rfloor$. Then
+\[
+ \lim_{T\to\infty}\frac1T\log\left(1+
+    \max_{0\le j\le J_T}|F_T(T-j/m)|\right)=\delta .
+\]
+The same holds for $m^{-1}\nt(M_{T,m}(F_T))$. The rational
+acceptance test of Theorem~\ref{th:cost}, with this diagonal and
+these lags, still characterizes RH on any unbounded sequence of
+successes. It uses $O(T/\log T)$ terminal lags and can share
+$O(T^2)$ frequencies at constant output accuracy.
+\end{cor}
+\begin{proof}
+The multiplier $H(z)\sinc^{2T}(z/(8T))$ is nonnegative on the real
+line and preserves every nonreal location in the strip. The extra
+factor tends to one at each fixed point, is bounded by $\e^{1/8}$
+on the strip and is at most $4^{-2T}$ when $|\Rea z|>64T$.
+This gives the upper bounds, including $F_T(0)=O(1)$.
+
+For a fixed $d_0>0$ from Lemma~\ref{lem:local}, take its polynomial
+with $Y=64T$, $h=1/m$. Now $h(Y+|z_0|+1)<1$ eventually, which
+suffices for the same separation estimate. Its degree is at most
+$T^{\theta+o(1)}\le J_T$ eventually and its coefficient sum in absolute
+value is $\exp(o(T))$. Apply it directly to $F_T(T-j/m)$.
+The unwanted terms are bounded by
+$\exp(o(T))(\e^{T/2}4^{-2T}+\e^{d_0T/2})$ and the target has
+modulus $\exp(d_0T+o(T))$. This proves the lower limit. Two coordinates
+give the matrix assertion, and the diagonal comparison works as
+before. The eventual threshold depends on the chosen zero.
+
+For the arithmetic cost use \eqref{eq:tilt} and the gamma series
+with support radius $3/4$, $M=32(T+5)$ and cutoff $K_0=65536MT$.
+The image bounds still apply with the enlarged radius. On
+$|\Ima z|\le3/2$ the finite product costs at most $\e^{3/8}$.
+Thus the combined tail estimate in Section~\ref{sec:poly} can be
+used with the product decay omitted, giving at most
+$2^{30}\e^{3T/2}M^2/((2\pi)^3K_0^2)$ times
+$(8T/|\omega_{K_0}|)^{2T}$. This is below $2^{-9}$ for every $T\ge1$.
+Take $\Omega=2^{20}T$ for the retained terms. The same polynomial
+precision argument applies with only finite powers of sinc, treating
+zero separately. Evaluate the retained sum to error $2^{-6}$ and
+round to the nearest six-bit fraction. Including both image budgets
+and the tail gives error less than $1/8$.
+\end{proof}
+
+\begin{cor}[Trading support for samples]\label{cor:slow}
+Let $1\le l=l(T)\le T$ be integers tending to infinity at any rate.
+Use $F_{T,l}=B*U_{1/(8l)}^{*2T}$, $m=256l$, and
+$J_l=\lfloor l/(1+\lceil\log_2 l\rceil)\rfloor$. The same two limits
+and decision criterion hold, with $O(Tl)$ shared frequencies for
+constant accuracy given $T,l$. The support radius of the arithmetic
+test kernel is now $\ell=1/2+T/(4l)$.
+\end{cor}
+\begin{proof}
+Use $Y=64l$ and $h=1/(256l)$. For each fixed target, the log modulus
+of the additional multiplier is $O_z(T/l^2)=o(T)$ by Taylor expansion
+at zero. The strip bound is $\e^{T/(8l)}=\exp(o(T))$. Past $Y$ the
+bound $4^{-2T}$ still holds. The eliminating polynomial has degree at most
+$l^{\theta+o(1)}\le J_l$ eventually and log coefficient norm
+$O(l^{\theta+o(1)}\log(2l))=o(T)$. The same target therefore
+survives with exponent $d_0$. The diagonal is at most $\exp(o(T))$
+in modulus, enough for the two-point and rounded comparisons.
+
+Retain $M=32(T+5)$ and put $K_0=65536Ml$. For the prime images the
+bound in Section~\ref{sec:poly} with an extra factor $\e^{5\ell/2}$
+suffices, by $\|\phi\|_\infty\le40\e^{3\ell/2}$ and
+$X=x+jM-\ell$. Use the enlarged $\ell$ directly in the gamma image
+bound. Each is below $2^{-9}$ since $\ell\le1/2+T/4$.
+In the preceding frequency estimate replace $8T$ by $8l$ and insert
+$\e^{3T/(8l)}$ for the enlarged strip bound. This is at most
+\[
+ \frac{2^{30}\e^{15T/8}}{(2\pi)^3(65536l)^2}
+ \left(\frac8{2\pi\cdot65536}\right)^{2T}<2^{-9}.
+\]
+The rational evaluation argument is unchanged. In particular the
+finite power has only $2T$ factors and the smallest nonzero real
+frequency is $2\pi/M$.
+\end{proof}
+For instance $l=1+\lfloor\log_2 T\rfloor$ uses only
+$O(\log T/\log\log T)$ terminal lags. The support then extends over
+a growing interval of log heights. No fixed finite set of lags or
+effective first violation is asserted. The rest of the paper returns
+to the fixed smoother used for the certificates.

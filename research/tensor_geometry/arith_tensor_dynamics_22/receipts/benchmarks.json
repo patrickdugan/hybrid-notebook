@@ -1,0 +1,46 @@
+{
+  "host": "Windows x64",
+  "measurement": "process.hrtime.bigint wall milliseconds, process.resourceUsage CPU microseconds and maximum RSS in KiB. Stage runs share a content cache. 13 and 14 overlapped. 16 started while 15 was running. Timing includes the initial checkpoint creation needed by each invocation. No timing comparison to inherited code.",
+  "runs": [
+    {
+      "T": 13,
+      "first": 16384,
+      "K": 65536,
+      "node": "v24.24.0",
+      "wallMs": 617618,
+      "userCPUTime": 562468000,
+      "systemCPUTime": 46390000,
+      "maxRSS": 862476
+    },
+    {
+      "T": 14,
+      "first": 32768,
+      "K": 65536,
+      "node": "v24.24.0",
+      "wallMs": 644623,
+      "userCPUTime": 577437000,
+      "systemCPUTime": 52093000,
+      "maxRSS": 900868
+    },
+    {
+      "T": 15,
+      "first": 32768,
+      "K": 65536,
+      "node": "v24.24.0",
+      "wallMs": 1085346,
+      "userCPUTime": 934406000,
+      "systemCPUTime": 106390000,
+      "maxRSS": 783924
+    },
+    {
+      "T": 16,
+      "first": 65536,
+      "K": 65536,
+      "node": "v24.24.0",
+      "wallMs": 1144637,
+      "userCPUTime": 980515000,
+      "systemCPUTime": 118781000,
+      "maxRSS": 799372
+    }
+  ]
+}
