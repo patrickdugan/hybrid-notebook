@@ -1,6 +1,6 @@
 "use strict";
 // CBS-18: checked stationary/transport context and independently verified append-only exact support prefixes.
-function main(core,risk,stat,cp){
+function main(core,risk,stat,cp,expectationFactory=null){
  const {ok,R,add,sub,mul,div,cmp,fmt,parse}=core,Z=R(0),O=R(1),eq=(a,b)=>cmp(a,b)===0;
  function rational(s){
    ok(typeof s==="string"&&s.length<=8192&&/^-?(0|[1-9]\d*)(\/[1-9]\d*)?$/.test(s),"rational syntax");
@@ -99,6 +99,7 @@ function main(core,risk,stat,cp){
  }
  function verifier(raw,data){
    const ctx=open(raw,data),{g,V}=ctx,n=g.n,t=n-1,tables=new Map(),work={actions:0,terms:0,rows:0,extensions:0,cacheReads:0,queries:0,materializedNodes:0};
+   const expectation=expectationFactory?expectationFactory(core,g):null;
    const isProb=x=>cmp(x,Z)>=0&&cmp(x,O)<=0;
    function id(kind,price){ok(kind==="max"&&price===null||kind==="face"&&typeof price==="string","table kind");return kind==="max"?"max":price;}
    function append(msg){
@@ -129,7 +130,7 @@ function main(core,risk,stat,cp){
            for(let j=0;j<g.actions[u].length;j++){
              const a=g.actions[u][j];actions++;terms+=a.out.length;
              // Independent from the producer's precompiled probability arrays.
-             function ex(k){let y=Z;for(const [v,w] of a.out)y=add(y,mul(R(w,a.d),prev[v][k]));return y;}
+             function ex(k){if(expectation)return expectation.get(u,j,prev,k);let y=Z;for(const [v,w] of a.out)y=add(y,mul(R(w,a.d),prev[v][k]));return y;}
              if(face){
                const d=add(R(a.c),ex(0));
                ok(cmp(x[0],d)<=0,"scalar lower inequality");
@@ -198,7 +199,7 @@ function main(core,risk,stat,cp){
    }
    // The graph and prefix tables stay private; only immutable serializable
    // summaries leave the verifier.
-   return {append,root,query,checkMaterialized,materialize,stats:()=>({...work}),setup:()=>JSON.parse(JSON.stringify(ctx.setup))};
+   return {append,root,query,checkMaterialized,materialize,stats:()=>({...work}),setup:()=>JSON.parse(JSON.stringify(ctx.setup)),...(expectation?{expectationStats:()=>expectation.stats()}:{})};
  }
  function produce(raw,data,deadlines){
    const ctx=open(raw,data),P=tableProducer(ctx.g,ctx.V),C=verifier(raw,data),stream=[],rows=[];
@@ -265,7 +266,7 @@ function main(core,risk,stat,cp){
      }
      rows.push({H:row.H,max,faces,targets:row.targets,witnesses});
    }
-   return {rows,verification:C.stats(),setup:C.setup()};
+   return {rows,verification:C.stats(),setup:C.setup(),...(C.expectationStats?{expectations:C.expectationStats()}:{})};
  }
  return {open,tableProducer,verifier,produce,replay};
 }
