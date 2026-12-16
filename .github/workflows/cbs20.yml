@@ -1,0 +1,132 @@
+name: CBS-20 certified compositional stochastic compression
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_08/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_10/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_11/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_12/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_13/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_14/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_15/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_16/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_17/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_18/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_19/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_20/**'
+      - '.github/workflows/cbs20.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_08/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_10/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_11/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_12/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_13/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_14/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_15/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_16/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_17/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_18/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_19/**'
+      - 'research/tensor_geometry/compactness_bound_synthesis_20/**'
+      - '.github/workflows/cbs20.yml'
+permissions:
+  contents: read
+jobs:
+  controls-and-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify complete bundle manifest and integrity controls
+        run: |
+          python3 manifest.py
+          python3 integrity-controls.py > /tmp/cbs20-integrity.json
+          diff -u integrity-controls.json /tmp/cbs20-integrity.json
+          python3 gates.py
+      - name: Verify cache, legacy, wide-helper and composition controls
+        run: |
+          node controls.js > /tmp/cbs20-controls.json
+          diff -u controls.json /tmp/cbs20-controls.json
+          node legacy-check.js > /tmp/cbs20-legacy.json
+          diff -u legacy-receipt.json /tmp/cbs20-legacy.json
+          node wide-cache.js compare-controls > /tmp/cbs20-wide-controls.json
+          diff -u wide-controls.json /tmp/cbs20-wide-controls.json
+          node compose-audit.js controls > /tmp/cbs20-composed-controls.json
+          diff -u composed-controls.json /tmp/cbs20-composed-controls.json
+
+  lean-audit:
+    needs: controls-and-integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Audit 43 theorems and axiom allowlist
+        shell: bash
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_20
+        run: |
+          lean --version
+          python3 formal-audit.py > /tmp/cbs20-formal.json
+          diff -u formal-receipt.json /tmp/cbs20-formal.json
+
+  composed-replay:
+    needs: controls-and-integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        case:
+          - cap3-serial
+          - cap3-full
+          - phase-two-slot
+          - cap4-full
+          - cap4-strict-full
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay composed proof artifact (${{ matrix.case }})
+        run: |
+          node compose-audit.js replay ${{ matrix.case }} > /tmp/cbs20-composed.json
+          python3 compare-receipt.py composed-${{ matrix.case }}.json /tmp/cbs20-composed.json
+
+  qualification-replay:
+    needs: controls-and-integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        case:
+          - cap3-serial
+          - cap3-full
+          - phase-two-slot
+          - cap4-full
+          - cap4-strict-full
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay exact arithmetic qualification matrix (${{ matrix.case }})
+        run: |
+          node qualify.js replay ${{ matrix.case }} > /tmp/cbs20-qual.json
+          python3 compare-receipt.py qualification-${{ matrix.case }}.json /tmp/cbs20-qual.json
