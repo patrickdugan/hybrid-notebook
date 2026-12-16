@@ -1,0 +1,768 @@
+{
+  "status": "CHS01_AUDIT_PASS",
+  "version": 1,
+  "domainA_functionFieldVojta": {
+    "synthesis": [
+      {
+        "r": 2,
+        "truncOrder": 1,
+        "sharpOffset": -1,
+        "naiveTrials": 32,
+        "guidedTrials": 4,
+        "trialReductionPct": 87.5,
+        "guidedTrace": [
+          {
+            "step": 0,
+            "loci": [
+              "empty"
+            ],
+            "slope": 0,
+            "offset": -3,
+            "refutation": "constant_escape"
+          },
+          {
+            "step": 1,
+            "loci": [
+              "const"
+            ],
+            "slope": 0,
+            "offset": -3,
+            "refutation": "sharpness_counterexample"
+          },
+          {
+            "step": 2,
+            "loci": [
+              "const"
+            ],
+            "slope": 1,
+            "offset": -3,
+            "refutation": "sharpness_counterexample"
+          }
+        ],
+        "certified": {
+          "theorem": "CHS01.mason_stothers_abc",
+          "r": 2,
+          "truncOrder": 1,
+          "loci": [
+            "const"
+          ],
+          "slope": 1,
+          "offset": -1,
+          "sharpOffset": -1,
+          "propernessWitnessDegs": [
+            2,
+            3,
+            3
+          ],
+          "propernessWitnessWronskianDeg": 4
+        }
+      },
+      {
+        "r": 3,
+        "truncOrder": 2,
+        "sharpOffset": -3,
+        "naiveTrials": 148,
+        "guidedTrials": 6,
+        "trialReductionPct": 95.95,
+        "guidedTrace": [
+          {
+            "step": 0,
+            "loci": [
+              "empty"
+            ],
+            "slope": 0,
+            "offset": -5,
+            "refutation": "constant_escape"
+          },
+          {
+            "step": 1,
+            "loci": [
+              "const"
+            ],
+            "slope": 0,
+            "offset": -5,
+            "refutation": "pair_subsum_escape"
+          },
+          {
+            "step": 2,
+            "loci": [
+              "const",
+              "pair_subsum"
+            ],
+            "slope": 0,
+            "offset": -5,
+            "refutation": "height_bound_counterexample"
+          },
+          {
+            "step": 3,
+            "loci": [
+              "const",
+              "pair_subsum"
+            ],
+            "slope": 1,
+            "offset": -5,
+            "refutation": "uniform_obstruction_gap_join_wronskian"
+          },
+          {
+            "step": 4,
+            "loci": [
+              "const",
+              "pair_subsum",
+              "wronskian"
+            ],
+            "slope": 1,
+            "offset": -5,
+            "refutation": "uniform_obstruction_gap_join_wronskian"
+          }
+        ],
+        "certified": {
+          "theorem": "CHS01.brownawell_masser_truncated_vojta",
+          "r": 3,
+          "truncOrder": 2,
+          "loci": [
+            "const",
+            "pair_subsum",
+            "wronskian"
+          ],
+          "slope": 1,
+          "offset": -3,
+          "sharpOffset": -3,
+          "propernessWitnessDegs": [
+            3,
+            4,
+            5,
+            5
+          ],
+          "propernessWitnessWronskianDeg": 9
+        }
+      },
+      {
+        "r": 4,
+        "truncOrder": 3,
+        "sharpOffset": -6,
+        "naiveTrials": 196,
+        "guidedTrials": 6,
+        "trialReductionPct": 96.94,
+        "guidedTrace": [
+          {
+            "step": 0,
+            "loci": [
+              "empty"
+            ],
+            "slope": 0,
+            "offset": -8,
+            "refutation": "constant_escape"
+          },
+          {
+            "step": 1,
+            "loci": [
+              "const"
+            ],
+            "slope": 0,
+            "offset": -8,
+            "refutation": "pair_subsum_escape"
+          },
+          {
+            "step": 2,
+            "loci": [
+              "const",
+              "pair_subsum"
+            ],
+            "slope": 0,
+            "offset": -8,
+            "refutation": "height_bound_counterexample"
+          },
+          {
+            "step": 3,
+            "loci": [
+              "const",
+              "pair_subsum"
+            ],
+            "slope": 1,
+            "offset": -8,
+            "refutation": "uniform_obstruction_gap_join_wronskian"
+          },
+          {
+            "step": 4,
+            "loci": [
+              "const",
+              "pair_subsum",
+              "wronskian"
+            ],
+            "slope": 1,
+            "offset": -8,
+            "refutation": "uniform_obstruction_gap_join_wronskian"
+          }
+        ],
+        "certified": {
+          "theorem": "CHS01.brownawell_masser_truncated_vojta",
+          "r": 4,
+          "truncOrder": 3,
+          "loci": [
+            "const",
+            "pair_subsum",
+            "wronskian"
+          ],
+          "slope": 1,
+          "offset": -6,
+          "sharpOffset": -6,
+          "propernessWitnessDegs": [
+            4,
+            5,
+            6,
+            7,
+            7
+          ],
+          "propernessWitnessWronskianDeg": 16
+        }
+      },
+      {
+        "r": 5,
+        "truncOrder": 4,
+        "sharpOffset": -10,
+        "naiveTrials": 260,
+        "guidedTrials": 6,
+        "trialReductionPct": 97.69,
+        "guidedTrace": [
+          {
+            "step": 0,
+            "loci": [
+              "empty"
+            ],
+            "slope": 0,
+            "offset": -12,
+            "refutation": "constant_escape"
+          },
+          {
+            "step": 1,
+            "loci": [
+              "const"
+            ],
+            "slope": 0,
+            "offset": -12,
+            "refutation": "pair_subsum_escape"
+          },
+          {
+            "step": 2,
+            "loci": [
+              "const",
+              "pair_subsum"
+            ],
+            "slope": 0,
+            "offset": -12,
+            "refutation": "height_bound_counterexample"
+          },
+          {
+            "step": 3,
+            "loci": [
+              "const",
+              "pair_subsum"
+            ],
+            "slope": 1,
+            "offset": -12,
+            "refutation": "uniform_obstruction_gap_join_wronskian"
+          },
+          {
+            "step": 4,
+            "loci": [
+              "const",
+              "pair_subsum",
+              "wronskian"
+            ],
+            "slope": 1,
+            "offset": -12,
+            "refutation": "uniform_obstruction_gap_join_wronskian"
+          }
+        ],
+        "certified": {
+          "theorem": "CHS01.brownawell_masser_truncated_vojta",
+          "r": 5,
+          "truncOrder": 4,
+          "loci": [
+            "const",
+            "pair_subsum",
+            "wronskian"
+          ],
+          "slope": 1,
+          "offset": -10,
+          "sharpOffset": -10,
+          "propernessWitnessDegs": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            9
+          ],
+          "propernessWitnessWronskianDeg": 25
+        }
+      }
+    ],
+    "chebyshevSharp": [
+      {
+        "d": 1,
+        "maxDeg": 2,
+        "sumRadDeg": 3,
+        "wronskianDeg": 1,
+        "exactEquality": true
+      },
+      {
+        "d": 2,
+        "maxDeg": 4,
+        "sumRadDeg": 5,
+        "wronskianDeg": 3,
+        "exactEquality": true
+      },
+      {
+        "d": 3,
+        "maxDeg": 6,
+        "sumRadDeg": 7,
+        "wronskianDeg": 5,
+        "exactEquality": true
+      },
+      {
+        "d": 4,
+        "maxDeg": 8,
+        "sumRadDeg": 9,
+        "wronskianDeg": 7,
+        "exactEquality": true
+      },
+      {
+        "d": 5,
+        "maxDeg": 10,
+        "sumRadDeg": 11,
+        "wronskianDeg": 9,
+        "exactEquality": true
+      },
+      {
+        "d": 6,
+        "maxDeg": 12,
+        "sumRadDeg": 13,
+        "wronskianDeg": 11,
+        "exactEquality": true
+      },
+      {
+        "d": 7,
+        "maxDeg": 14,
+        "sumRadDeg": 15,
+        "wronskianDeg": 13,
+        "exactEquality": true
+      },
+      {
+        "d": 8,
+        "maxDeg": 16,
+        "sumRadDeg": 17,
+        "wronskianDeg": 15,
+        "exactEquality": true
+      },
+      {
+        "d": 9,
+        "maxDeg": 18,
+        "sumRadDeg": 19,
+        "wronskianDeg": 17,
+        "exactEquality": true
+      },
+      {
+        "d": 10,
+        "maxDeg": 20,
+        "sumRadDeg": 21,
+        "wronskianDeg": 19,
+        "exactEquality": true
+      },
+      {
+        "d": 11,
+        "maxDeg": 22,
+        "sumRadDeg": 23,
+        "wronskianDeg": 21,
+        "exactEquality": true
+      },
+      {
+        "d": 12,
+        "maxDeg": 24,
+        "sumRadDeg": 25,
+        "wronskianDeg": 23,
+        "exactEquality": true
+      }
+    ],
+    "stressChecked": 60,
+    "stressByR": {
+      "2": {
+        "instances": 15,
+        "maxDegSeen": 7,
+        "maxWronskianDeg": 12,
+        "allDivisibilityPassed": true,
+        "allBoundsPassed": true
+      },
+      "3": {
+        "instances": 15,
+        "maxDegSeen": 9,
+        "maxWronskianDeg": 21,
+        "allDivisibilityPassed": true,
+        "allBoundsPassed": true
+      },
+      "4": {
+        "instances": 15,
+        "maxDegSeen": 11,
+        "maxWronskianDeg": 32,
+        "allDivisibilityPassed": true,
+        "allBoundsPassed": true
+      },
+      "5": {
+        "instances": 15,
+        "maxDegSeen": 13,
+        "maxWronskianDeg": 45,
+        "allDivisibilityPassed": true,
+        "allBoundsPassed": true
+      }
+    }
+  },
+  "domainB_cayleyTensorLocus": {
+    "locusSynthesis": {
+      "naive": {
+        "trials": 5,
+        "certified": {
+          "theorem": "CHS01.rank2_hyperdet_formula + CHS01.w_tensor_not_rank2_scaled",
+          "loci": [
+            "cayley_hyperdet"
+          ],
+          "propernessWitness": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "propernessWitnessDet": "1"
+        }
+      },
+      "guided": {
+        "trials": 2,
+        "trace": [
+          {
+            "step": 0,
+            "loci": [
+              "empty"
+            ],
+            "refutation": "refuted by W-state tangent tensor (Det=0, rank=3)",
+            "counterexample": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "certified": {
+          "theorem": "CHS01.rank2_hyperdet_formula + CHS01.w_tensor_not_rank2_scaled",
+          "loci": [
+            "cayley_hyperdet"
+          ],
+          "propernessWitness": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "propernessWitnessDet": "1"
+        }
+      }
+    },
+    "rank2Suite": {
+      "totalDecomposed": 64,
+      "alphaZeroCases": 16,
+      "alphaGammaZeroCases": 5,
+      "allReconstructionAndCayleyIdentitiesVerified": true,
+      "samples": [
+        {
+          "T": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "det": "1",
+          "factorHeight": "1"
+        },
+        {
+          "T": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "det": "1",
+          "factorHeight": "1"
+        },
+        {
+          "T": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "det": "1",
+          "factorHeight": "1"
+        },
+        {
+          "T": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "det": "1",
+          "factorHeight": "1"
+        }
+      ]
+    },
+    "borderRank2Divergence": [
+      {
+        "M": 1,
+        "detTM": "1",
+        "scaledDetDenominator": "1",
+        "rawFactorHeight": "1",
+        "approxErrorLinf": "1/1"
+      },
+      {
+        "M": 2,
+        "detTM": "64",
+        "scaledDetDenominator": "4",
+        "rawFactorHeight": "4",
+        "approxErrorLinf": "1/2"
+      },
+      {
+        "M": 4,
+        "detTM": "4096",
+        "scaledDetDenominator": "16",
+        "rawFactorHeight": "16",
+        "approxErrorLinf": "1/4"
+      },
+      {
+        "M": 8,
+        "detTM": "262144",
+        "scaledDetDenominator": "64",
+        "rawFactorHeight": "64",
+        "approxErrorLinf": "1/8"
+      },
+      {
+        "M": 16,
+        "detTM": "16777216",
+        "scaledDetDenominator": "256",
+        "rawFactorHeight": "256",
+        "approxErrorLinf": "1/16"
+      },
+      {
+        "M": 32,
+        "detTM": "1073741824",
+        "scaledDetDenominator": "1024",
+        "rawFactorHeight": "1024",
+        "approxErrorLinf": "1/32"
+      },
+      {
+        "M": 64,
+        "detTM": "68719476736",
+        "scaledDetDenominator": "4096",
+        "rawFactorHeight": "4096",
+        "approxErrorLinf": "1/64"
+      },
+      {
+        "M": 128,
+        "detTM": "4398046511104",
+        "scaledDetDenominator": "16384",
+        "rawFactorHeight": "16384",
+        "approxErrorLinf": "1/128"
+      },
+      {
+        "M": 256,
+        "detTM": "281474976710656",
+        "scaledDetDenominator": "65536",
+        "rawFactorHeight": "65536",
+        "approxErrorLinf": "1/256"
+      },
+      {
+        "M": 512,
+        "detTM": "18014398509481984",
+        "scaledDetDenominator": "262144",
+        "rawFactorHeight": "262144",
+        "approxErrorLinf": "1/512"
+      },
+      {
+        "M": 1024,
+        "detTM": "1152921504606846976",
+        "scaledDetDenominator": "1048576",
+        "rawFactorHeight": "1048576",
+        "approxErrorLinf": "1/1024"
+      }
+    ],
+    "obstructionsVerified": [
+      {
+        "name": "W_state_tangent",
+        "det": "0",
+        "reason": "on_exceptional_locus_V(Det)"
+      },
+      {
+        "name": "neg_det_real_rank3",
+        "det": "-4",
+        "reason": "negative_hyperdeterminant"
+      },
+      {
+        "name": "nonsquare_det_5_Q_rank3",
+        "det": "5",
+        "reason": "nonsquare_hyperdeterminant_over_Q"
+      },
+      {
+        "name": "nonsquare_det_8_Q_rank3",
+        "det": "8",
+        "reason": "nonsquare_hyperdeterminant_over_Q"
+      }
+    ]
+  },
+  "negativeControls": {
+    "status": "CHS01_NEGATIVE_CONTROLS_PASS",
+    "rejectedCount": 12,
+    "rejected": [
+      "reducible_variety_V(xy)_union_improper",
+      "char_p_frobenius_wronskian_vanishes",
+      "missing_subsum_locus_unbounded_escape",
+      "tightened_mason_stothers_offset_minus_2",
+      "verifier_reject:r=2 empty locus",
+      "verifier_reject:r=3 const-only locus",
+      "verifier_reject:r=3 pair_subsum-only locus",
+      "verifier_reject:r=4 proper_subsum-only locus",
+      "verifier_reject:r=2 slope 0",
+      "verifier_reject:r=2 offset -2",
+      "verifier_reject:r=3 offset -4",
+      "verifier_reject:r=5 offset -11"
+    ],
+    "charPEscapes": [
+      {
+        "p": 2,
+        "k": 1,
+        "degree": 2,
+        "radDeg": 2,
+        "wronskianIdenticallyZero": true
+      },
+      {
+        "p": 2,
+        "k": 2,
+        "degree": 4,
+        "radDeg": 2,
+        "wronskianIdenticallyZero": true
+      },
+      {
+        "p": 3,
+        "k": 1,
+        "degree": 3,
+        "radDeg": 2,
+        "wronskianIdenticallyZero": true
+      },
+      {
+        "p": 3,
+        "k": 2,
+        "degree": 9,
+        "radDeg": 2,
+        "wronskianIdenticallyZero": true
+      },
+      {
+        "p": 5,
+        "k": 1,
+        "degree": 5,
+        "radDeg": 2,
+        "wronskianIdenticallyZero": true
+      },
+      {
+        "p": 5,
+        "k": 2,
+        "degree": 25,
+        "radDeg": 2,
+        "wronskianIdenticallyZero": true
+      },
+      {
+        "p": 7,
+        "k": 1,
+        "degree": 7,
+        "radDeg": 2,
+        "wronskianIdenticallyZero": true
+      },
+      {
+        "p": 7,
+        "k": 2,
+        "degree": 49,
+        "radDeg": 2,
+        "wronskianIdenticallyZero": true
+      }
+    ],
+    "subsumRefutations": [
+      {
+        "r": 3,
+        "n": 26,
+        "maxDeg": 26,
+        "sumN": 4,
+        "bound": 24
+      },
+      {
+        "r": 4,
+        "n": 28,
+        "maxDeg": 28,
+        "sumN": 6,
+        "bound": 26
+      },
+      {
+        "r": 5,
+        "n": 30,
+        "maxDeg": 30,
+        "sumN": 8,
+        "bound": 28
+      }
+    ],
+    "sharpnessRefutation": {
+      "kind": "sharpness_counterexample",
+      "family": "chebyshev_extremal",
+      "d": 1,
+      "maxDeg": 2,
+      "sumN": 3,
+      "bound": 1
+    }
+  },
+  "summary": {
+    "vojtaRanksSynthesized": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "chebyshevSharpEqualities": 12,
+    "vojtaStressInstances": 60,
+    "exactRank2TensorsDecomposed": 64,
+    "borderRank2PointsVerified": 11,
+    "tensorObstructionsVerified": 4,
+    "negativeControlsRejected": 12
+  }
+}

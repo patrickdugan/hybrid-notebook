@@ -1,0 +1,46 @@
+name: CHS-01 compactness-guided height and exceptional-locus synthesis
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'research/compactness_height_synthesis_01/**'
+      - '.github/workflows/chs01.yml'
+  pull_request:
+    paths:
+      - 'research/compactness_height_synthesis_01/**'
+      - '.github/workflows/chs01.yml'
+permissions:
+  contents: read
+jobs:
+  cpu-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/compactness_height_synthesis_01
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify bundle manifest and deterministic exact-arithmetic audit
+        run: |
+          python3 manifest.py
+          node audit.js > /tmp/chs01-receipt.json
+          diff -u receipt.json /tmp/chs01-receipt.json
+
+  lean-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile and audit all 42 Lean 4.34.1 theorems and axioms
+        shell: bash
+        working-directory: research/compactness_height_synthesis_01
+        run: |
+          lean --version
+          python3 formal-audit.py > /tmp/chs01-formal.json
+          diff -u formal-receipt.json /tmp/chs01-formal.json
