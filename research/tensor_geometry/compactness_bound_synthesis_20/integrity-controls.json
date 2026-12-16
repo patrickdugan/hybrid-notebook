@@ -1,0 +1,23 @@
+{
+  "status": "CBS20_INTEGRITY_CONTROLS_PASS",
+  "passed": [
+    "unchanged receipt",
+    "gzip measurement changes alone",
+    "complete manifest"
+  ],
+  "rejected": [
+    "boolean replaced by integer",
+    "integer work count replaced by float",
+    "forged Bellman work count",
+    "boolean gzip measurement",
+    "empty manifest inventory",
+    "omitted scoped file",
+    "duplicate manifest path",
+    "boolean manifest version",
+    "wrong manifest base",
+    "forged manifest byte count",
+    "out-of-scope manifest path",
+    "changed input content",
+    "new scoped file missing from manifest"
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "status": "CBS20_REMOTE_CHECKPOINT_REPLAY_PASS",
+  "commit": "8cbf435ced612894f6f5442b692f40e34b3102ab",
+  "tree": "b19adb81d791a9fb562902e631ef94f40acd8489",
+  "scope": "Fresh git archive of fetched commit; exact receipt-byte comparisons. The final bundle adds arithmetic receipts and reporting; these composition and formal sources are unchanged.",
+  "steps": [
+    {
+      "command": [
+        "node",
+        "controls.js"
+      ],
+      "receipt": "controls.json",
+      "status": "BYTE_IDENTICAL",
+      "sha256": "9646771401747f62226657daa16265ab0f48780f5784c96d58bb54b4049e5d93"
+    },
+    {
+      "command": [
+        "node",
+        "legacy-check.js"
+      ],
+      "receipt": "legacy-receipt.json",
+      "status": "BYTE_IDENTICAL",
+      "sha256": "f5ceb4fefb1e221ffcd5a48c97404ac7acb03a451454132584f507cecf39ba74"
+    },
+    {
+      "command": [
+        "node",
+        "compose-audit.js",
+        "controls"
+      ],
+      "receipt": "composed-controls.json",
+      "status": "BYTE_IDENTICAL",
+      "sha256": "be21bcf7649f6dfc9bf817f6d60f24666df626e5ed4ea7b1e7cbfa28df8b631b"
+    },
+    {
+      "command": [
+        "node",
+        "compose-audit.js",
+        "replay",
+        "cap3-serial"
+      ],
+      "receipt": "composed-cap3-serial.json",
+      "status": "BYTE_IDENTICAL",
+      "sha256": "e70be4b2e5f78f74a6308c885c43196fed9bf9c649918b03e3c010398101d839"
+    },
+    {
+      "command": [
+        "node",
+        "compose-audit.js",
+        "replay",
+        "cap3-full"
+      ],
+      "receipt": "composed-cap3-full.json",
+      "status": "BYTE_IDENTICAL",
+      "sha256": "bd86126cdc5ce67cf662da7f5b47cdb57975da4c7a40b3473070b7c48984f833"
+    },
+    {
+      "command": [
+        "node",
+        "compose-audit.js",
+        "replay",
+        "phase-two-slot"
+      ],
+      "receipt": "composed-phase-two-slot.json",
+      "status": "BYTE_IDENTICAL",
+      "sha256": "1e5a66f18bf1290a71d21a1abe58cd331dca9459cff4139412fe76072b896560"
+    },
+    {
+      "command": [
+        "node",
+        "compose-audit.js",
+        "replay",
+        "cap4-full"
+      ],
+      "receipt": "composed-cap4-full.json",
+      "status": "BYTE_IDENTICAL",
+      "sha256": "bb35d3258fb0a60722dce438b34158027e4702b81de49c80dcb11fc1ded5ca86"
+    },
+    {
+      "command": [
+        "python3",
+        "formal-audit.py"
+      ],
+      "receipt": "formal-receipt.json",
+      "status": "BYTE_IDENTICAL",
+      "sha256": "4acce1a1bd60ba3a0bba020761a046c16154235b4b04b78b982940f2a0cdd85a"
+    },
+    {
+      "command": [
+        "node",
+        "compose-audit.js",
+        "replay",
+        "cap4-strict-full"
+      ],
+      "receipt": "composed-cap4-strict-full.json",
+      "status": "BYTE_IDENTICAL",
+      "sha256": "0e48a63674b6a7fd586ccf2c2b03eb7c68b601b6641becce6ae4794148ec6372"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_08/CyclicRefine.lean",
+      "sha256": "1d59b1e99b82a8626006b4653c5370c4584cbf56431b11d0a07aacc53f4df287"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_08/cegar.js",
+      "sha256": "7dcfc4aa6316139b8f2d352bd21022ab2f23ee3f492414603214a7b21ccd10f4"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_08/rational.js",
+      "sha256": "dd77c0134490c3095a98aa840acb2028de29440eaf42068688c436c28ce21b9f"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_10/Risk.lean",
+      "sha256": "b5e1758f2dcf34eabb9031d56105302cd4d4a22192a7fba680ea4424f7102c33"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_10/benchmark.js",
+      "sha256": "54689c976f4e017ed8a8261292a2dfc123ba2fbf13c3fb95ac571d4cd0143690"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_10/model.js",
+      "sha256": "20d827cd617ffbeb7e13b1fc000e5efcb52cb9771a74143cfcff52ca818d0a35"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_10/risk.js",
+      "sha256": "fa515fa8d627846de708d05b0bc3f1565c55aa909060c75869e10a395e2b445d"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_11/Threshold.lean",
+      "sha256": "eae71e6f8d3d8389f810d0dedcf0a640453869f16bba9d4bc22798cfbad380f5"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_11/audit.js",
+      "sha256": "444c5dc92e42250d932c7519ee909e93a8c8661c1dedfedebff20a791bbfef11"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_11/quality.js",
+      "sha256": "733768a3cd94a488c47a61945f584ea2937e853f50f07dd115d31adf888ed031"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_11/threshold.js",
+      "sha256": "5fda5410ffdee96891f9be42e83eece2ad31ff934af2c5f3597e40b0e0b42bb3"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_12/FaceQuotient.lean",
+      "sha256": "2003f228adbc818693594de23fbd62211f83eaeb0dfc6a7ca76ce61fa9eaa70d"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_12/audit.js",
+      "sha256": "f1b9335e6fb839e9bc9c02f908c935b06c41b8f7100a0946356b80d8f430644a"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_12/face.js",
+      "sha256": "7d302968d3dc60ffcdcc4435067a298eaf1a3ed59189c043520aa72033119ef3"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_12/purify.js",
+      "sha256": "26f8b5221fb947f144fbd2dbe010984656bf66171aeb7548e8e1dac4ff55c556"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_12/quotient.js",
+      "sha256": "778ecddfbe9636418100f6fe5437990562e5c6aca44538e84bce317385566bb0"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_13/ReuseRepair.lean",
+      "sha256": "9a6b2e840a4034992fb8664eb39aaacfa1b4c649319665f1e490e44d89e14f6c"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_13/approx.js",
+      "sha256": "13ca80f54d0061c73d70e06397457b65fe76b6a2775c2ff09f95fd338465f5e9"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_13/audit.js",
+      "sha256": "e4b824262fab42f0b9896c50fbee78057e5bccb333f2e3012de1d3faff231ac7"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_13/recursive.js",
+      "sha256": "428e13ed5b8b327465c5c51ff290ce908c5aa9fed78d028b8a84fc2d06ce6170"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_13/reuse.js",
+      "sha256": "539f129a8b200595bbcb40ac658af2151aec58c5a8939dea30d23e5022648645"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_14/AdaptiveOverlap.lean",
+      "sha256": "4e1943921df7211153a42bfae5a998b0d337f2d3a61af352b76f493fc157194e"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_14/adaptive.js",
+      "sha256": "6d8ec5a312358fe51c797644e3546a663a4e0f9c6d188f88ae919d3db24b9738"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_14/audit.js",
+      "sha256": "6a4d927697df5043ddcb3c52569d2e0b2b581033bf245e132cfa6459bb481991"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_14/overlap.js",
+      "sha256": "efe6b23246a47a623a2f23d3d85d308b2207967ad4488517e5f778dfb491a8ad"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_14/sparse.js",
+      "sha256": "8a1bca646b8fdc918190a2628bab04068fc85c1be449adaf4670971c1b3e0af6"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_15/IndependentReports.lean",
+      "sha256": "923010bb57ac1b5f0e46260744f5fef5d2cea765dd245e04890e16e2b9af476e"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_15/async.js",
+      "sha256": "9b3feb478c626a98fbf0f6ac0d388c5f633277ce09356cfaa7786d979d15704f"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_15/audit.js",
+      "sha256": "b6a49ce43754487d93f3893836ff3a701bc98ddda67ab7f565ceb77609307415"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_15/prefix.js",
+      "sha256": "bd9b696fb85769836511a0bd33c8c3326b283cd0161961d629c41c3fde185bec"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_16/DominanceTimers.lean",
+      "sha256": "1b1f5313ff3f12422ddf6f5ae9ea18510c35277bf7d8cb50d68c445bb0437c11"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_16/audit.js",
+      "sha256": "61a6eb33d8a118964d84605df15723d9f9e52574cd93c832aad9de5e6fa975c6"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_16/bell_order.js",
+      "sha256": "98d2a606aad2a024f93bb3bbd5e332b6a9fa1e6fceb7b127e8fa0a7420a7970f"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_16/stationary.js",
+      "sha256": "e081f8c52fafa0cae3a70f21cacea6b6b59390a09186e723a5c4cf33182db51d"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_16/timers.js",
+      "sha256": "359f0b39ff3e400c4dcc64306c865de69ca7c91e6a378213c8a53919e997c86c"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_17/CoupledOrder.lean",
+      "sha256": "587f2019e4baf7895c9de51d5aaf2a738fbb53fb118765b7ce203cfae0391d0e"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_17/audit.js",
+      "sha256": "276bb7ab36e52f8c8a5a4cdb9b3579c3f9d1ff9a0e7c934b248de06b70e61da0"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_17/coupling.js",
+      "sha256": "0eaa35951620c3540b5af623620daa222a50526591f5ff08ce100a2cf542b624"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_17/fixed_basis.js",
+      "sha256": "4f0789b1bf364636dfabcd08c1d8498bb88381fb120ae9e26b4c4de5bfc9e62b"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_17/pipeline.js",
+      "sha256": "5680c48e2af5154d82050a0b97a67afc6e109855443e584dc59079edbd4b12b6"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_18/PrefixCertificate.lean",
+      "sha256": "43800823402007cfd6fb3e242e85e227ad7ed7f9da829b094f1389c0bed851ed"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_18/audit.js",
+      "sha256": "43823a344fc7d3ab007a5a8ab7249856365410582a37e08e5881f0cc1b512573"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_18/prefix_cert.js",
+      "sha256": "c9561a4e85c8019fcda96c99b6e0fb42f8519e9327fd1bf00efa23f8c88171b4"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_19/audit.js",
+      "sha256": "a703c1979204f7c8428baab189f6074bf7266ee212fcb8c625df9dc8e1b719fc"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_19/bounded-audit.js",
+      "sha256": "a00f64152b9048c7295ce699b74f56d405a4121d43462557f5f492f61d07d1f7"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_19/bounded.js",
+      "sha256": "63d0ed62791f4f337ab1827e0c43fad135309361b0190c39a3271e8fd790a36c"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_19/dag.js",
+      "sha256": "654cf653451d0486339b5f7cd445fd99ad51c3310a77d3e6d963e3b40f58792e"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_19/stored.js",
+      "sha256": "b9b53cbb3adecb7df2e2139e2ce9e70342d1333a9cb01cbc1a9f2b6833426be8"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_20/CompositionalCompression.lean",
+      "sha256": "c72569f7190f128835ca0870dc7f54794fda121bfa7f830b2efa1d371c226c4a"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_20/compose-audit.js",
+      "sha256": "f52b821748979db3a30676575ec634c1c68083f5cec141dbd18abde6ce5566b4"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_20/compose.js",
+      "sha256": "c097234d91d23cd843915b2d729b8bd071d8dbc9767aa1fb1fbd817f83b4baa0"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_20/controls.js",
+      "sha256": "9162b4a5a5d2162a7e2584e018ebfc6fd079b6caa0439041bdd59ebb5947ef93"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_20/deps.js",
+      "sha256": "46e6e9564107b3e0cc0bf9f99d55183dadb62fdd1aef06fe35289626520f8cc7"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_20/formal-audit.py",
+      "sha256": "eba9b1ec8006a016b5a1339e7fcdeb72ab6679ac05b88d8f22fb2b09dd762e76"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_20/legacy-check.js",
+      "sha256": "f0e4ec2446bc09fcbd93d2a16d599f50392b096c7c16eaa3820ca1344dd42e22"
+    },
+    {
+      "path": "research/tensor_geometry/compactness_bound_synthesis_20/session.js",
+      "sha256": "9c218414a1d84b05ed21a463c6804b5d8e89099af63c32f24cea63b997b0b943"
+    }
+  ],
+  "strictAttempts": [
+    {
+      "limitSeconds": 600,
+      "status": "TIMEOUT",
+      "note": "The first sequential replay run passed the four earlier controllers before reaching this subprocess limit."
+    },
+    {
+      "limitSeconds": 1200,
+      "status": "BYTE_IDENTICAL",
+      "elapsedSeconds": 367.262
+    }
+  ]
+}
