@@ -10,7 +10,7 @@ A pruning stage runs `cp.verifyPrune` on its input graph. Every removed action n
 
 After a checker succeeds, diagnostic counters read the validated relation's action matches and transport edges. The implementation avoids a redundant second relation check for these statistics.
 
-Discovery uses the existing conservative candidate limit of 12 and runs anew after every stage. The two principal orders are stationary quotient followed by mutual quotient and fresh pruning, and stationary quotient followed by pruning and a fresh mutual quotient. The discovery heuristic determines which certificate is found; the independent checker determines its validity. No global minimality claim follows from the heuristic's output.
+Discovery uses the existing conservative candidate limit of 12 and runs anew after every stage. The two principal orders are stationary quotient followed by mutual quotient and fresh pruning, and stationary quotient followed by pruning and a fresh mutual quotient. Each discovered relation passes the independent checker before its graph can enter the next stage. Global minimality remains outside the heuristic's guarantee.
 
 ## State maps and action lifts
 
@@ -20,7 +20,7 @@ Let the checked map before a stage be \(P\), with concrete action lift \(L(u,j)\
 P'(u)=M(P(u)),\qquad L'(u,j)=L(u,K(P(u),j)).
 \]
 
-The supplied JSON contains neither the resulting original-state map nor the resulting original-action lift. Their indices come from the checked stages. Every composed action index is checked against the original state's action row.
+The checker derives the resulting original-state map and original-action lift from the checked stages. Every composed action index is checked against the original state's action row.
 
 The CBS-19 simulation argument establishes equality of the scalar value and both probability extrema on each mutual class, along with the maximum probability and least cost among policies attaining that probability. Each stage preserves a selected extremal action's label. Applying this reasoning through the sequence gives a concrete state/time policy on the original graph. At an actual successor, lifting resumes from that concrete state. Execution uses its checked action; the proof permits the simulated action to have a different successor distribution from the representative's action.
 
@@ -72,6 +72,29 @@ For the serial controller, repeating mutual-then-prune makes no further reductio
 
 Additional relations cost proof bytes and verification work. Serial mutual-then-prune reduces Bellman action visits from 32,832 to 20,672, while its packed context plus table grows from 116,924 to 137,943 bytes. For cap4-full the visit reduction is 754,368 to 729,984, and the packed context plus table grows from 1,891,361 to 1,990,684 bytes. These byte counts omit claim rows and the enclosing JSON record, and include the full original continuation and graph-reduction context. The benchmark measures complete operational payloads separately.
 
+## Runtime diagnostics
+
+The saved timing runs use Node v24.24.0 on an AMD EPYC 9V74 host with nine logical CPUs available to the process. One other Node process was performing exact qualification during these observations. External shared-host load was uncontrolled. Each arm starts in a fresh process; the measured replay includes JSON parsing, packed decoding, checked context setup, all Bellman suffixes, claims, and concrete policies. Original-graph construction and file reading are recorded separately. The cache settings are 512 values, 2,048 expression nodes, and 8,192 weak-map insertions.
+
+| Case and samples per arm | Arm | Whole replay wall time, ms | Process CPU time, ms | Complete raw payload, bytes | Gzip payload, bytes |
+|---|---|---:|---:|---:|---:|
+| Serial, median of 3 | Coupled | 1765.081 | 3883.406 | 118460 | 21745 |
+| Serial, median of 3 | Mutual then prune | 1222.505 | 2308.892 | 139484 | 23686 |
+| Serial, median of 3 | Prune then mutual | 1785.963 | 3619.709 | 151720 | 24494 |
+| cap4-full, 1 observation | Coupled | 50750.980 | 53542.122 | 1898461 | 473958 |
+| cap4-full, 1 observation | Mutual then prune | 45698.703 | 49860.566 | 1997789 | 483555 |
+| cap4-full, 1 observation | Prune then mutual | 45823.242 | 49834.529 | 1990398 | 483027 |
+
+The serial samples have wide variation. Coupled wall times span 1.283–2.276 seconds, mutual-then-prune spans 1.043–2.502 seconds, and prune-then-mutual spans 0.913–1.875 seconds. One matched round reverses both comparisons. These observations support keeping the reductions optional while a deployment measures its own workload. A stable speedup or universal break-even point remains unqualified.
+
+Prefix curves accumulate the measured phases and messages inside each original sample before taking medians. Each curve also records the differences between matching repetition indices. Marginal phase medians are retained as diagnostics; adding them would create a synthetic run. The curves exclude final claims and policy evaluation, whose costs remain in the whole-replay measurements. In the one cap4-full pair, the cumulative mutual-first curve stays below the coupled curve from zero-based message 12 onward; the prune-first curve does so from message 14. No serial prefix stays faster across all three paired samples.
+
+The frozen workload includes the intermediate supporting prices visited during threshold search. Consumers that transmit fewer support tables need measurements of that smaller workload before adopting a break-even estimate from this experiment.
+
+The complete payload grows in both measured cases. Peak process RSS for the serial arms is 145,880 KiB, 150,208 KiB, and 153,736 KiB, respectively; for cap4-full it is 288,588 KiB, 329,380 KiB, and 327,540 KiB. These maxima include dependency loading and original-graph construction. The number of runtime cache entries does not describe that full memory cost.
+
+The scripts also time five repetitions of the unchanged query schedule after its table prefixes have been accepted. Those repetitions perform no new Bellman verification. Repeating an already checked threshold query therefore supplies no evidence that additional quotient proof setup has been amortized through fresh table work.
+
 ## Reproduction and scope
 
 The root report records completed cases, timing evidence, compiler results, and final qualification status. From this directory:
@@ -84,7 +107,7 @@ node compose-audit.js build cap3-serial
 node compose-bench.js case cap3-serial 3
 ```
 
-The replay/build commands accept all five registered case names. `build all` regenerates the artifacts and discovery diagnostics. Production is considerably more expensive than replay for the large models because the independent reference producer evaluates their long sequence of exact supporting prices.
+The replay/build commands accept all five registered case names. `build all` regenerates the artifacts and discovery diagnostics. Build also runs the independent reference producer over the large models' sequence of exact supporting prices before their stored proofs can be replayed.
 
 Receipts contain raw and gzip sizes. Gzip bytes can change with the runtime's compression library; mathematical counters, decisions, and witness values must still compare exactly. Timing output stays separate from deterministic receipts.
 
