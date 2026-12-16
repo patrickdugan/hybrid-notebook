@@ -1,0 +1,318 @@
+{
+  "status": "CBS20_FORMAL_CORE_PASS",
+  "compiler": {
+    "version": "4.34.1",
+    "commit": "5045d0056413266e57c625dcd7c365b10e377c52"
+  },
+  "source": "CompositionalCompression.lean",
+  "sourceSha256": "c72569f7190f128835ca0870dc7f54794fda121bfa7f830b2efa1d371c226c4a",
+  "theoremCount": 43,
+  "axiomsUsed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "theorems": [
+    {
+      "name": "CBS20.wsum_congr",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.wsum_mono",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.wsum_eq_support",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.wsum_permute",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.wsum_merge",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.wsum_scale",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.expression_scale_exact",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.memo_exact",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.remember_sound",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.bounded_remember_sound",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.capacity_independent_result",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.face_refines_refl",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.face_refines_antisymm",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.coupled_face_refines",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.face_bellman_simulation",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.face_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.matched_low_attains",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.matched_high_attains",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.reach_refines_refl",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.reach_refines_antisymm",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.coupled_reach_refines",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.reach_bellman_simulation",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.max_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.matched_max_attains",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.coupling_mass_equal",
+      "axioms": []
+    },
+    {
+      "name": "CBS20.matched_face_action",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.matched_reach_action",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.terminal_face_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.continuation_face_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.terminal_reach_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.continuation_reach_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.coupled_face_simulation",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.coupled_reach_simulation",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.wsum_pushforward",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.face_action_push",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.reach_action_push",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.face_rows_push",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.reach_rows_push",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.mutual_star_face_quotient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.mutual_star_reach_quotient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CBS20.policy_lift_composes",
+      "axioms": []
+    },
+    {
+      "name": "CBS20.composed_action_valid",
+      "axioms": []
+    },
+    {
+      "name": "CBS20.finite_witness_replay",
+      "axioms": []
+    }
+  ],
+  "scope": {
+    "finiteIntegerScaledMathematics": true,
+    "coupledBellmanInduction": true,
+    "explicitRepresentativePushforward": true,
+    "javascriptCheckerVerified": false,
+    "rationalScalingBridgeMechanized": false,
+    "concreteGraphArtifactsImportedIntoLean": false,
+    "globalMemoryBound": false
+  }
+}
