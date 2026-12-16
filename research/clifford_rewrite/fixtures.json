@@ -1,0 +1,381 @@
+[
+  {
+    "id": "cancel_h",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "h",
+          0
+        ],
+        [
+          "h",
+          0
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "EQUIVALENT"
+  },
+  {
+    "id": "cancel_cx",
+    "input": {
+      "n": 2,
+      "original": [
+        [
+          "cx",
+          0,
+          1
+        ],
+        [
+          "cx",
+          0,
+          1
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "EQUIVALENT"
+  },
+  {
+    "id": "cancel_s",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "s",
+          0
+        ],
+        [
+          "sdg",
+          0
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "EQUIVALENT"
+  },
+  {
+    "id": "sx_squared",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "sx",
+          0
+        ],
+        [
+          "sx",
+          0
+        ]
+      ],
+      "rewritten": [
+        [
+          "x",
+          0
+        ]
+      ]
+    },
+    "expected": "EQUIVALENT"
+  },
+  {
+    "id": "commute_disjoint",
+    "input": {
+      "n": 2,
+      "original": [
+        [
+          "h",
+          0
+        ],
+        [
+          "z",
+          1
+        ]
+      ],
+      "rewritten": [
+        [
+          "z",
+          1
+        ],
+        [
+          "h",
+          0
+        ]
+      ]
+    },
+    "expected": "EQUIVALENT"
+  },
+  {
+    "id": "commute_control_z",
+    "input": {
+      "n": 2,
+      "original": [
+        [
+          "cx",
+          0,
+          1
+        ],
+        [
+          "z",
+          0
+        ]
+      ],
+      "rewritten": [
+        [
+          "z",
+          0
+        ],
+        [
+          "cx",
+          0,
+          1
+        ]
+      ]
+    },
+    "expected": "EQUIVALENT"
+  },
+  {
+    "id": "cz_via_cx",
+    "input": {
+      "n": 2,
+      "original": [
+        [
+          "h",
+          1
+        ],
+        [
+          "cx",
+          0,
+          1
+        ],
+        [
+          "h",
+          1
+        ]
+      ],
+      "rewritten": [
+        [
+          "cz",
+          0,
+          1
+        ]
+      ]
+    },
+    "expected": "EQUIVALENT"
+  },
+  {
+    "id": "swap_via_cx",
+    "input": {
+      "n": 2,
+      "original": [
+        [
+          "cx",
+          0,
+          1
+        ],
+        [
+          "cx",
+          1,
+          0
+        ],
+        [
+          "cx",
+          0,
+          1
+        ]
+      ],
+      "rewritten": [
+        [
+          "swap",
+          0,
+          1
+        ]
+      ]
+    },
+    "expected": "EQUIVALENT"
+  },
+  {
+    "id": "global_phase_xz",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "x",
+          0
+        ],
+        [
+          "z",
+          0
+        ]
+      ],
+      "rewritten": [
+        [
+          "z",
+          0
+        ],
+        [
+          "x",
+          0
+        ]
+      ]
+    },
+    "expected": "EQUIVALENT"
+  },
+  {
+    "id": "dropped_z",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "z",
+          0
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "DISTINGUISHABLE"
+  },
+  {
+    "id": "dropped_h",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "h",
+          0
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "DISTINGUISHABLE"
+  },
+  {
+    "id": "wrong_s_direction",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "s",
+          0
+        ]
+      ],
+      "rewritten": [
+        [
+          "sdg",
+          0
+        ]
+      ]
+    },
+    "expected": "DISTINGUISHABLE"
+  },
+  {
+    "id": "invalid_commute",
+    "input": {
+      "n": 2,
+      "original": [
+        [
+          "cx",
+          0,
+          1
+        ],
+        [
+          "x",
+          0
+        ]
+      ],
+      "rewritten": [
+        [
+          "x",
+          0
+        ],
+        [
+          "cx",
+          0,
+          1
+        ]
+      ]
+    },
+    "expected": "DISTINGUISHABLE"
+  },
+  {
+    "id": "nonclifford_t",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "t",
+          0
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "UNSUPPORTED"
+  },
+  {
+    "id": "nonclifford_rz",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "rz",
+          0,
+          0.7853981633974483
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "UNSUPPORTED"
+  },
+  {
+    "id": "measurement",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "measure",
+          0
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "UNSUPPORTED"
+  },
+  {
+    "id": "bad_wire",
+    "input": {
+      "n": 1,
+      "original": [
+        [
+          "x",
+          1
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "INVALID"
+  },
+  {
+    "id": "same_wire_cx",
+    "input": {
+      "n": 2,
+      "original": [
+        [
+          "cx",
+          0,
+          0
+        ]
+      ],
+      "rewritten": []
+    },
+    "expected": "INVALID"
+  },
+  {
+    "id": "bounded_kernel",
+    "input": {
+      "n": 5,
+      "original": [],
+      "rewritten": []
+    },
+    "expected": "RESOURCE_LIMIT"
+  }
+]

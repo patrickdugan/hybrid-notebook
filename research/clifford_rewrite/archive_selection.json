@@ -1,0 +1,172 @@
+{
+  "source_commit": "e208b65c4d676e5836b2d84ebba7a02b23ccf989",
+  "sources": {
+    "shor01": {
+      "path": "research/shor_toy_efficiency/shor01/results/frozen/registry.json.gz",
+      "git_blob": "353e13d57a3c7bae5615c477f4a098154a42f3b3",
+      "format": "gzip_json",
+      "row_key": "native"
+    },
+    "tg04": {
+      "path": "research/shor_toy_efficiency/tensor_stage04/live_fez_gate/tg-shor-04-original.zip",
+      "git_blob": "a4ec8453eedd605f12db017e01238979ccf03581",
+      "sha256": "58ff5a1c47cb897f2dfed15d7a2aea2c1f27c325d974b5b17fcc64f3e03c6735",
+      "format": "zip_registry",
+      "row_key": "ordered_native"
+    }
+  },
+  "selection": [
+    {
+      "id": "shor01_generic_sx_commute",
+      "source": "shor01",
+      "pub": "j1_generic_exact",
+      "start": 21,
+      "stop": 23,
+      "expected_ops": [
+        {
+          "op": "sx",
+          "q": [
+            145
+          ],
+          "c": [],
+          "params": []
+        },
+        {
+          "op": "sx",
+          "q": [
+            146
+          ],
+          "c": [],
+          "params": []
+        }
+      ]
+    },
+    {
+      "id": "shor01_structured_sx_commute",
+      "source": "shor01",
+      "pub": "j1_structured_exact",
+      "start": 10,
+      "stop": 12,
+      "expected_ops": [
+        {
+          "op": "sx",
+          "q": [
+            142
+          ],
+          "c": [],
+          "params": []
+        },
+        {
+          "op": "sx",
+          "q": [
+            144
+          ],
+          "c": [],
+          "params": []
+        }
+      ]
+    },
+    {
+      "id": "shor01_structured_sx_cz_commute",
+      "source": "shor01",
+      "pub": "j1_structured_exact",
+      "start": 58,
+      "stop": 60,
+      "expected_ops": [
+        {
+          "op": "sx",
+          "q": [
+            136
+          ],
+          "c": [],
+          "params": []
+        },
+        {
+          "op": "cz",
+          "q": [
+            144,
+            143
+          ],
+          "c": [],
+          "params": []
+        }
+      ]
+    },
+    {
+      "id": "tg04_coherent_sx_commute",
+      "source": "tg04",
+      "pub": "j1_coherent4",
+      "start": 41,
+      "stop": 43,
+      "expected_ops": [
+        {
+          "op": "sx",
+          "q": [
+            136
+          ],
+          "c": [],
+          "params": []
+        },
+        {
+          "op": "sx",
+          "q": [
+            143
+          ],
+          "c": [],
+          "params": []
+        }
+      ]
+    },
+    {
+      "id": "tg04_block2_sx_commute",
+      "source": "tg04",
+      "pub": "j1_block2",
+      "start": 41,
+      "stop": 43,
+      "expected_ops": [
+        {
+          "op": "sx",
+          "q": [
+            136
+          ],
+          "c": [],
+          "params": []
+        },
+        {
+          "op": "sx",
+          "q": [
+            143
+          ],
+          "c": [],
+          "params": []
+        }
+      ]
+    },
+    {
+      "id": "tg04_recycle1_cz_sx_commute",
+      "source": "tg04",
+      "pub": "j1_recycle1",
+      "start": 20,
+      "stop": 22,
+      "expected_ops": [
+        {
+          "op": "cz",
+          "q": [
+            136,
+            123
+          ],
+          "c": [],
+          "params": []
+        },
+        {
+          "op": "sx",
+          "q": [
+            143
+          ],
+          "c": [],
+          "params": []
+        }
+      ]
+    }
+  ]
+}
