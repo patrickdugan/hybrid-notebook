@@ -1,0 +1,1152 @@
+{
+  "status": "CHS02_AUDIT_PASS",
+  "version": 1,
+  "test1_cayleyHyperdetBlindDiscovery": {
+    "numVars": 8,
+    "discoveredDegree": 4,
+    "numMonomialsAtDegree4": 330,
+    "kernelDim": 1,
+    "nonzeroMonomialCount": 12,
+    "l1CoeffWeight": "24",
+    "exactIdentityMatchAll330Monomials": true,
+    "allGeneratorsProper": true,
+    "heldOutVerified": "100/100",
+    "heldOutAllZero": true,
+    "degreeEscalationTrace": [
+      {
+        "degree": 1,
+        "numMonomials": 8,
+        "numWitnesses": 360,
+        "rank": 8,
+        "kernelDim": 0,
+        "method": "certified_bigint_modp_full_rank",
+        "certifiedExact": true
+      },
+      {
+        "degree": 2,
+        "numMonomials": 36,
+        "numWitnesses": 360,
+        "rank": 36,
+        "kernelDim": 0,
+        "method": "certified_bigint_modp_full_rank",
+        "certifiedExact": true
+      },
+      {
+        "degree": 3,
+        "numMonomials": 120,
+        "numWitnesses": 360,
+        "rank": 120,
+        "kernelDim": 0,
+        "method": "certified_bigint_modp_full_rank",
+        "certifiedExact": true
+      },
+      {
+        "degree": 4,
+        "numMonomials": 330,
+        "numWitnesses": 360,
+        "rank": 329,
+        "kernelDim": 1,
+        "method": "certified_bigint_crt_nullspace",
+        "certifiedExact": true,
+        "allGeneratorsProper": true,
+        "properChecks": [
+          {
+            "proper": true,
+            "nonzeroCount": 3,
+            "firstAmbientValue": "1"
+          }
+        ]
+      }
+    ],
+    "ambientEvaluations": [
+      {
+        "label": "GHZ",
+        "discoveredValue": "1",
+        "symbolicCayleyValue": "1"
+      },
+      {
+        "label": "neg_det_real_rank3",
+        "discoveredValue": "-4",
+        "symbolicCayleyValue": "-4"
+      },
+      {
+        "label": "nonsquare_Q_rank3",
+        "discoveredValue": "5",
+        "symbolicCayleyValue": "5"
+      }
+    ],
+    "discoveredPolynomial": "a000^2*a111^2 - 2*a000*a001*a110*a111 - 2*a000*a010*a101*a111 - 2*a000*a011*a100*a111 + 4*a000*a011*a101*a110 + a001^2*a110^2 + 4*a001*a010*a100*a111 - 2*a001*a010*a101*a110 - 2*a001*a011*a100*a110 + a010^2*a101^2 - 2*a010*a011*a100*a101 + a011^2*a100^2",
+    "nonzeroTerms": [
+      {
+        "index": 35,
+        "monomial": "a000^2*a111^2",
+        "exps": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "coeff": "1"
+      },
+      {
+        "index": 62,
+        "monomial": "a000*a001*a110*a111",
+        "exps": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "coeff": "-2"
+      },
+      {
+        "index": 81,
+        "monomial": "a000*a010*a101*a111",
+        "exps": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coeff": "-2"
+      },
+      {
+        "index": 93,
+        "monomial": "a000*a011*a100*a111",
+        "exps": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "coeff": "-2"
+      },
+      {
+        "index": 95,
+        "monomial": "a000*a011*a101*a110",
+        "exps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coeff": "4"
+      },
+      {
+        "index": 145,
+        "monomial": "a001^2*a110^2",
+        "exps": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "coeff": "1"
+      },
+      {
+        "index": 162,
+        "monomial": "a001*a010*a100*a111",
+        "exps": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "coeff": "4"
+      },
+      {
+        "index": 164,
+        "monomial": "a001*a010*a101*a110",
+        "exps": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coeff": "-2"
+      },
+      {
+        "index": 176,
+        "monomial": "a001*a011*a100*a110",
+        "exps": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coeff": "-2"
+      },
+      {
+        "index": 219,
+        "monomial": "a010^2*a101^2",
+        "exps": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "coeff": "1"
+      },
+      {
+        "index": 231,
+        "monomial": "a010*a011*a100*a101",
+        "exps": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coeff": "-2"
+      },
+      {
+        "index": 265,
+        "monomial": "a011^2*a100^2",
+        "exps": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "coeff": "1"
+      }
+    ],
+    "activeUndersamplingDeg4": {
+      "initialWitnesses": 240,
+      "finalWitnesses": 330,
+      "stabilized": true,
+      "matchesCayleyExactly": true,
+      "rounds": [
+        {
+          "round": 1,
+          "activeWitnesses": 240,
+          "rank": 240,
+          "kernelDim": 90,
+          "falsifiedGenerators": 89,
+          "addedFalsifiers": 30,
+          "properGenerators": 90,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": false,
+          "stabilized": false
+        },
+        {
+          "round": 2,
+          "activeWitnesses": 270,
+          "rank": 270,
+          "kernelDim": 60,
+          "falsifiedGenerators": 59,
+          "addedFalsifiers": 30,
+          "properGenerators": 60,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": false,
+          "stabilized": false
+        },
+        {
+          "round": 3,
+          "activeWitnesses": 300,
+          "rank": 300,
+          "kernelDim": 30,
+          "falsifiedGenerators": 29,
+          "addedFalsifiers": 30,
+          "properGenerators": 30,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": false,
+          "stabilized": false
+        },
+        {
+          "round": 4,
+          "activeWitnesses": 330,
+          "rank": 329,
+          "kernelDim": 1,
+          "falsifiedGenerators": 0,
+          "addedFalsifiers": 0,
+          "properGenerators": 1,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": true,
+          "stabilized": true
+        }
+      ]
+    },
+    "activeUndersamplingDeg2FalseLocus": {
+      "initialWitnesses": 20,
+      "initialSpuriousKernelDim": 16,
+      "finalKernelDim": 0,
+      "allSpuriousQuadraticsFalsified": true,
+      "rounds": [
+        {
+          "round": 1,
+          "activeWitnesses": 20,
+          "rank": 20,
+          "kernelDim": 16,
+          "falsifiedGenerators": 16,
+          "addedFalsifiers": 20,
+          "properGenerators": 16,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": true,
+          "stabilized": false
+        },
+        {
+          "round": 2,
+          "activeWitnesses": 40,
+          "rank": 36,
+          "kernelDim": 0,
+          "falsifiedGenerators": 0,
+          "addedFalsifiers": 0,
+          "properGenerators": 0,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": true,
+          "stabilized": true
+        }
+      ]
+    }
+  },
+  "test2A_binaryCubicDiscriminantDiscovery": {
+    "numVars": 4,
+    "discoveredDegree": 4,
+    "numMonomialsAtDegree4": 35,
+    "kernelDim": 1,
+    "solverMethod": "direct_exact_rational_rref",
+    "nonzeroMonomialCount": 5,
+    "exactIdentityMatchAll35Monomials": true,
+    "allGeneratorsProper": true,
+    "heldOutVerified": "60/60",
+    "heldOutAllZero": true,
+    "discoveredPolynomial": "27*a^2*d^2 - 18*a*b*c*d + 4*a*c^3 + 4*b^3*d - b^2*c^2",
+    "degreeEscalationTrace": [
+      {
+        "degree": 1,
+        "numMonomials": 4,
+        "numWitnesses": 48,
+        "rank": 4,
+        "kernelDim": 0,
+        "method": "direct_exact_rational_rref",
+        "certifiedExact": true
+      },
+      {
+        "degree": 2,
+        "numMonomials": 10,
+        "numWitnesses": 48,
+        "rank": 10,
+        "kernelDim": 0,
+        "method": "direct_exact_rational_rref",
+        "certifiedExact": true
+      },
+      {
+        "degree": 3,
+        "numMonomials": 20,
+        "numWitnesses": 48,
+        "rank": 20,
+        "kernelDim": 0,
+        "method": "direct_exact_rational_rref",
+        "certifiedExact": true
+      },
+      {
+        "degree": 4,
+        "numMonomials": 35,
+        "numWitnesses": 48,
+        "rank": 34,
+        "kernelDim": 1,
+        "method": "direct_exact_rational_rref",
+        "certifiedExact": true,
+        "allGeneratorsProper": true,
+        "properChecks": [
+          {
+            "proper": true,
+            "nonzeroCount": 2,
+            "firstAmbientValue": "27"
+          }
+        ]
+      }
+    ],
+    "ambientEvaluations": [
+      {
+        "form": "x^3 + y^3",
+        "delta": "-27",
+        "waringRankQ": 2
+      },
+      {
+        "form": "x^3 - x*y^2",
+        "delta": "4",
+        "waringRankQ": 3,
+        "obstruction": "positive_discriminant_gt_0"
+      },
+      {
+        "form": "x^2*y",
+        "delta": "0",
+        "catalecticantMinor_b2_3ac": "1",
+        "waringRankQ": 3,
+        "obstruction": "tangent_locus_V(Delta)_nonzero_catalecticant"
+      }
+    ],
+    "symmetricHyperdetBridgeChecked": "25/25",
+    "symmetricHyperdetBridgeAllExact": true,
+    "borderWaringRank2Divergence": [
+      {
+        "M": 1,
+        "coeffs": [
+          "0",
+          "3",
+          "3",
+          "1"
+        ],
+        "discriminant": "-27",
+        "expectedFormulaNeg27M6": "-27",
+        "exactMatch": true
+      },
+      {
+        "M": 2,
+        "coeffs": [
+          "0",
+          "12",
+          "6",
+          "1"
+        ],
+        "discriminant": "-1728",
+        "expectedFormulaNeg27M6": "-1728",
+        "exactMatch": true
+      },
+      {
+        "M": 4,
+        "coeffs": [
+          "0",
+          "48",
+          "12",
+          "1"
+        ],
+        "discriminant": "-110592",
+        "expectedFormulaNeg27M6": "-110592",
+        "exactMatch": true
+      },
+      {
+        "M": 8,
+        "coeffs": [
+          "0",
+          "192",
+          "24",
+          "1"
+        ],
+        "discriminant": "-7077888",
+        "expectedFormulaNeg27M6": "-7077888",
+        "exactMatch": true
+      },
+      {
+        "M": 16,
+        "coeffs": [
+          "0",
+          "768",
+          "48",
+          "1"
+        ],
+        "discriminant": "-452984832",
+        "expectedFormulaNeg27M6": "-452984832",
+        "exactMatch": true
+      },
+      {
+        "M": 32,
+        "coeffs": [
+          "0",
+          "3072",
+          "96",
+          "1"
+        ],
+        "discriminant": "-28991029248",
+        "expectedFormulaNeg27M6": "-28991029248",
+        "exactMatch": true
+      },
+      {
+        "M": 64,
+        "coeffs": [
+          "0",
+          "12288",
+          "192",
+          "1"
+        ],
+        "discriminant": "-1855425871872",
+        "expectedFormulaNeg27M6": "-1855425871872",
+        "exactMatch": true
+      },
+      {
+        "M": 128,
+        "coeffs": [
+          "0",
+          "49152",
+          "384",
+          "1"
+        ],
+        "discriminant": "-118747255799808",
+        "expectedFormulaNeg27M6": "-118747255799808",
+        "exactMatch": true
+      },
+      {
+        "M": 256,
+        "coeffs": [
+          "0",
+          "196608",
+          "768",
+          "1"
+        ],
+        "discriminant": "-7599824371187712",
+        "expectedFormulaNeg27M6": "-7599824371187712",
+        "exactMatch": true
+      },
+      {
+        "M": 512,
+        "coeffs": [
+          "0",
+          "786432",
+          "1536",
+          "1"
+        ],
+        "discriminant": "-486388759756013568",
+        "expectedFormulaNeg27M6": "-486388759756013568",
+        "exactMatch": true
+      }
+    ],
+    "activeUndersampling": {
+      "initialWitnesses": 15,
+      "finalWitnesses": 39,
+      "stabilized": true,
+      "matchesDeltaExactly": true,
+      "rounds": [
+        {
+          "round": 1,
+          "activeWitnesses": 15,
+          "rank": 14,
+          "kernelDim": 21,
+          "falsifiedGenerators": 21,
+          "addedFalsifiers": 8,
+          "properGenerators": 21,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": true,
+          "stabilized": false
+        },
+        {
+          "round": 2,
+          "activeWitnesses": 23,
+          "rank": 22,
+          "kernelDim": 13,
+          "falsifiedGenerators": 12,
+          "addedFalsifiers": 8,
+          "properGenerators": 13,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": true,
+          "stabilized": false
+        },
+        {
+          "round": 3,
+          "activeWitnesses": 31,
+          "rank": 29,
+          "kernelDim": 6,
+          "falsifiedGenerators": 5,
+          "addedFalsifiers": 8,
+          "properGenerators": 6,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": true,
+          "stabilized": false
+        },
+        {
+          "round": 4,
+          "activeWitnesses": 39,
+          "rank": 34,
+          "kernelDim": 1,
+          "falsifiedGenerators": 0,
+          "addedFalsifiers": 0,
+          "properGenerators": 1,
+          "heldOutViolations": 0,
+          "exactCertifiedRound": true,
+          "stabilized": true
+        }
+      ]
+    }
+  },
+  "test2B_strassen333CommutatorDiscovery": {
+    "chartNumVars": 18,
+    "discoveredDegree": 2,
+    "numMonomialsAtDegree2": 171,
+    "discoveredIdealDim": 8,
+    "expectedCommutatorIdealDim": 8,
+    "exactSubspaceMatchWithCommutatorIdeal": true,
+    "degreeEscalationTrace": [
+      {
+        "degree": 1,
+        "numMonomials": 18,
+        "rank": 18,
+        "kernelDim": 0,
+        "method": "certified_bigint_modp_full_rank"
+      },
+      {
+        "degree": 2,
+        "numMonomials": 171,
+        "rank": 163,
+        "kernelDim": 8,
+        "method": "certified_bigint_crt_nullspace"
+      }
+    ],
+    "sampleDiscoveredGenerators": [
+      "B1_01*B2_10 + B1_02*B2_20 - B1_10*B2_01 - B1_20*B2_02",
+      "B1_00*B2_10 - B1_10*B2_00 + B1_10*B2_11 - B1_11*B2_10 - B1_12*B2_20 + B1_20*B2_12",
+      "B1_00*B2_01 - B1_01*B2_00 + B1_01*B2_11 + B1_02*B2_21 - B1_11*B2_01 - B1_21*B2_02"
+    ],
+    "homogeneousDegree4Lift": {
+      "rank3GeneralZero": "40/40",
+      "rank3SingularA0Zero": "10/10",
+      "all50Rank3Zero": true,
+      "rank4WitnessT4": {
+        "detA0": "1",
+        "commutatorNonzero": true,
+        "commutatorMatrix": [
+          [
+            "0",
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "2"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "detCommutator": "0",
+        "flatteningRank3Minors": {
+          "mode1": {
+            "cols": [
+              0,
+              1,
+              2
+            ],
+            "det": "1"
+          },
+          "mode2": {
+            "cols": [
+              0,
+              1,
+              2
+            ],
+            "det": "1"
+          },
+          "mode3": {
+            "cols": [
+              0,
+              1,
+              4
+            ],
+            "det": "-1"
+          }
+        },
+        "allFlatteningsRank3": true
+      },
+      "strassenDegree9F9": {
+        "rank4VanishingCount": "25/25",
+        "rank4WithNonzeroCommutator": "24/25",
+        "rank5NonzeroCount": "10/10",
+        "rank5ExactDivisibilityByDetA0": "10/10",
+        "T5DetA0": "2",
+        "T5DetC": "-16",
+        "T5F9Value": "-8"
+      }
+    }
+  },
+  "test2C_aronholdTernaryCubicDiscovery": {
+    "numVars": 10,
+    "discoveredDegree": 4,
+    "numMonomialsAtDegree4": 715,
+    "kernelDim": 1,
+    "nonzeroMonomialCount": 25,
+    "exactIdentityMatchAll715Monomials": true,
+    "allGeneratorsProper": true,
+    "heldOutVerified": "50/50",
+    "heldOutAllZero": true,
+    "degreeEscalationTrace": [
+      {
+        "degree": 1,
+        "numMonomials": 10,
+        "rank": 10,
+        "kernelDim": 0,
+        "method": "certified_bigint_modp_full_rank"
+      },
+      {
+        "degree": 2,
+        "numMonomials": 55,
+        "rank": 55,
+        "kernelDim": 0,
+        "method": "certified_bigint_modp_full_rank"
+      },
+      {
+        "degree": 3,
+        "numMonomials": 220,
+        "rank": 220,
+        "kernelDim": 0,
+        "method": "certified_bigint_modp_full_rank"
+      },
+      {
+        "degree": 4,
+        "numMonomials": 715,
+        "rank": 714,
+        "kernelDim": 1,
+        "method": "certified_bigint_crt_nullspace"
+      }
+    ],
+    "hessePencilChecks": [
+      {
+        "m": -2,
+        "value": "23328",
+        "expected1296_m4_minus_m": "23328",
+        "exactMatch": true,
+        "waringRankLowerBound": ">=4 (certified outside V(S))"
+      },
+      {
+        "m": -1,
+        "value": "2592",
+        "expected1296_m4_minus_m": "2592",
+        "exactMatch": true,
+        "waringRankLowerBound": ">=4 (certified outside V(S))"
+      },
+      {
+        "m": 0,
+        "value": "0",
+        "expected1296_m4_minus_m": "0",
+        "exactMatch": true,
+        "waringRankLowerBound": "<=3 (on V(S))"
+      },
+      {
+        "m": 1,
+        "value": "0",
+        "expected1296_m4_minus_m": "0",
+        "exactMatch": true,
+        "waringRankLowerBound": "<=3 (on V(S))"
+      },
+      {
+        "m": 2,
+        "value": "18144",
+        "expected1296_m4_minus_m": "18144",
+        "exactMatch": true,
+        "waringRankLowerBound": ">=4 (certified outside V(S))"
+      },
+      {
+        "m": 3,
+        "value": "101088",
+        "expected1296_m4_minus_m": "101088",
+        "exactMatch": true,
+        "waringRankLowerBound": ">=4 (certified outside V(S))"
+      }
+    ],
+    "discoveredPolynomial": "144*c300*c120*c021*c003 - 48*c300*c120*c012^2 - 216*c300*c111*c030*c003 + 24*c300*c111*c021*c012 + 144*c300*c102*c030*c012 - 48*c300*c102*c021^2 - 48*c210^2*c021*c003 + 16*c210^2*c012^2 + 144*c210*c201*c030*c003 - 16*c210*c201*c021*c012 + 24*c210*c120*c111*c003 - 16*c210*c120*c102*c012 - 8*c210*c111^2*c012 + 24*c210*c111*c102*c021 - 48*c210*c102^2*c030 - 48*c201^2*c030*c012 + 16*c201^2*c021^2 - 48*c201*c120^2*c003 + 24*c201*c120*c111*c012 - 16*c201*c120*c102*c021 - 8*c201*c111^2*c021 + 24*c201*c111*c102*c030 + 16*c120^2*c102^2 - 8*c120*c111^2*c102 + c111^4"
+  },
+  "test3_vojtaBlindSubsumDiscovery": [
+    {
+      "r": 3,
+      "truncOrder": 2,
+      "sharpOffset": -3,
+      "ambientWitnessVerified": true,
+      "steps": [
+        {
+          "witness": "escape_pair_01",
+          "maxDeg": 14,
+          "sumNTrunc": 4,
+          "sharpBoundLHS": 17,
+          "violatesBound": true,
+          "wronskianZero": true,
+          "alreadyCoveredByPreviousZ": false,
+          "numEvaluationPoints": 16,
+          "evalKernelDim": 2,
+          "newlyDiscoveredRelations": [
+            {
+              "label": "f0 + f1 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": true,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            },
+            {
+              "label": "f2 + f3 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": true,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            }
+          ],
+          "cumulativeLocusSize": 2
+        },
+        {
+          "witness": "escape_pair_02",
+          "maxDeg": 14,
+          "sumNTrunc": 8,
+          "sharpBoundLHS": 17,
+          "violatesBound": true,
+          "wronskianZero": true,
+          "alreadyCoveredByPreviousZ": false,
+          "numEvaluationPoints": 16,
+          "evalKernelDim": 2,
+          "newlyDiscoveredRelations": [
+            {
+              "label": "f0 + f2 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": true,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            },
+            {
+              "label": "f1 + f3 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": true,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            }
+          ],
+          "cumulativeLocusSize": 4
+        },
+        {
+          "witness": "escape_pair_12",
+          "maxDeg": 14,
+          "sumNTrunc": 8,
+          "sharpBoundLHS": 17,
+          "violatesBound": true,
+          "wronskianZero": true,
+          "alreadyCoveredByPreviousZ": false,
+          "numEvaluationPoints": 16,
+          "evalKernelDim": 2,
+          "newlyDiscoveredRelations": [
+            {
+              "label": "f1 + f2 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": true,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            },
+            {
+              "label": "f0 + f3 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": true,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            }
+          ],
+          "cumulativeLocusSize": 6
+        }
+      ],
+      "joinedLocusLabels": [
+        "f0 + f1 = 0",
+        "f2 + f3 = 0",
+        "f0 + f2 = 0",
+        "f1 + f3 = 0",
+        "f1 + f2 = 0",
+        "f0 + f3 = 0"
+      ],
+      "allEscapingWitnessesHaveWronskianZero": true,
+      "nonDegenerateSuitePassed": "15/15",
+      "convergedToExactBound": true
+    },
+    {
+      "r": 4,
+      "truncOrder": 3,
+      "sharpOffset": -6,
+      "ambientWitnessVerified": true,
+      "steps": [
+        {
+          "witness": "escape_pair_01_r4",
+          "maxDeg": 16,
+          "sumNTrunc": 11,
+          "sharpBoundLHS": 22,
+          "violatesBound": true,
+          "wronskianZero": true,
+          "alreadyCoveredByPreviousZ": false,
+          "numEvaluationPoints": 18,
+          "evalKernelDim": 2,
+          "newlyDiscoveredRelations": [
+            {
+              "label": "f0 + f1 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": true,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            }
+          ],
+          "cumulativeLocusSize": 1
+        },
+        {
+          "witness": "escape_triple_subsum_012_r4",
+          "maxDeg": 17,
+          "sumNTrunc": 18,
+          "sharpBoundLHS": 23,
+          "violatesBound": true,
+          "wronskianZero": true,
+          "alreadyCoveredByPreviousZ": false,
+          "numEvaluationPoints": 19,
+          "evalKernelDim": 2,
+          "newlyDiscoveredRelations": [
+            {
+              "label": "f3 + f4 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": true,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            }
+          ],
+          "cumulativeLocusSize": 2
+        },
+        {
+          "witness": "escape_weighted_linear_dep_r4",
+          "maxDeg": 20,
+          "sumNTrunc": 15,
+          "sharpBoundLHS": 26,
+          "violatesBound": true,
+          "wronskianZero": true,
+          "alreadyCoveredByPreviousZ": true,
+          "numEvaluationPoints": 22,
+          "evalKernelDim": 3,
+          "newlyDiscoveredRelations": [
+            {
+              "label": "2*f0 - f1 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": false,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            },
+            {
+              "label": "3*f0 + f2 = 0",
+              "supportSize": 2,
+              "isSubsumRelation": false,
+              "properOnAmbient": true,
+              "symbolicallyVerifiedZeroInQt": true
+            }
+          ],
+          "cumulativeLocusSize": 4
+        }
+      ],
+      "joinedLocusLabels": [
+        "f0 + f1 = 0",
+        "f3 + f4 = 0",
+        "2*f0 - f1 = 0",
+        "3*f0 + f2 = 0"
+      ],
+      "allEscapingWitnessesHaveWronskianZero": true,
+      "nonDegenerateSuitePassed": "15/15",
+      "convergedToExactBound": true
+    }
+  ],
+  "negativeControls": {
+    "status": "CHS02_NEGATIVE_CONTROLS_PASS",
+    "rejectedCount": 10,
+    "rejected": [
+      "undersampling_spurious_quadratic_false_locus_cayley_d2",
+      "undersampling_spurious_high_codim_cayley_d4_falsified",
+      "undersampling_spurious_high_codim_bincubic_d4_falsified",
+      "degree_too_low_zero_kernel:Cayley_2x2x2",
+      "degree_too_low_zero_kernel:BinaryCubic_Delta",
+      "degree_too_low_zero_kernel:Strassen_3x3x3_Chart",
+      "degree_too_low_zero_kernel:Aronhold_S_TernaryCubic",
+      "non_algebraic_exponential_curve_no_vanishing_poly_deg_le_6",
+      "reducible_variety_V(xy)_discovered_branch_join_improper",
+      "char_p_frobenius_escape_wronskian_vanishes"
+    ],
+    "degreeTooLowChecks": [
+      {
+        "variety": "Cayley_2x2x2",
+        "checkedDegrees": [
+          1,
+          2,
+          3
+        ],
+        "allZeroKernel": true
+      },
+      {
+        "variety": "BinaryCubic_Delta",
+        "checkedDegrees": [
+          1,
+          2,
+          3
+        ],
+        "allZeroKernel": true
+      },
+      {
+        "variety": "Strassen_3x3x3_Chart",
+        "checkedDegrees": [
+          1
+        ],
+        "allZeroKernel": true
+      },
+      {
+        "variety": "Aronhold_S_TernaryCubic",
+        "checkedDegrees": [
+          1,
+          2,
+          3
+        ],
+        "allZeroKernel": true
+      }
+    ],
+    "transcendentalExponentialControl": {
+      "sequence": "(n, 2^n) for n = 0..34",
+      "maxDegreeTested": 6,
+      "foundAnyVanishingPoly": false,
+      "trace": [
+        {
+          "degree": 1,
+          "numMonomials": 3,
+          "rank": 3,
+          "kernelDim": 0
+        },
+        {
+          "degree": 2,
+          "numMonomials": 6,
+          "rank": 6,
+          "kernelDim": 0
+        },
+        {
+          "degree": 3,
+          "numMonomials": 10,
+          "rank": 10,
+          "kernelDim": 0
+        },
+        {
+          "degree": 4,
+          "numMonomials": 15,
+          "rank": 15,
+          "kernelDim": 0
+        },
+        {
+          "degree": 5,
+          "numMonomials": 21,
+          "rank": 21,
+          "kernelDim": 0
+        },
+        {
+          "degree": 6,
+          "numMonomials": 28,
+          "rank": 28,
+          "kernelDim": 0
+        }
+      ]
+    },
+    "reducibleVarietyControl": {
+      "ambientVariety": "V(x*y) in Q^2",
+      "discoveredBranch1": "x",
+      "discoveredBranch2": "y",
+      "branch1ProperOnX": true,
+      "branch2ProperOnX": true,
+      "productJoinProperOnX": false
+    },
+    "charPEscapes": [
+      {
+        "p": 2,
+        "k": 1,
+        "degree": 2,
+        "wronskianZero": true
+      },
+      {
+        "p": 2,
+        "k": 2,
+        "degree": 4,
+        "wronskianZero": true
+      },
+      {
+        "p": 3,
+        "k": 1,
+        "degree": 3,
+        "wronskianZero": true
+      },
+      {
+        "p": 3,
+        "k": 2,
+        "degree": 9,
+        "wronskianZero": true
+      },
+      {
+        "p": 5,
+        "k": 1,
+        "degree": 5,
+        "wronskianZero": true
+      },
+      {
+        "p": 5,
+        "k": 2,
+        "degree": 25,
+        "wronskianZero": true
+      },
+      {
+        "p": 7,
+        "k": 1,
+        "degree": 7,
+        "wronskianZero": true
+      },
+      {
+        "p": 7,
+        "k": 2,
+        "degree": 49,
+        "wronskianZero": true
+      }
+    ]
+  },
+  "summary": {
+    "cayleyMonomialsScanned": 330,
+    "cayleyNonzeroTermsExact": 12,
+    "cayleyL1Weight": 24,
+    "binaryCubicMonomialsScanned": 35,
+    "binaryCubicNonzeroTermsExact": 5,
+    "strassenChartMonomialsScanned": 171,
+    "strassenCommutatorIdealDim": 8,
+    "strassenRank3Verified": 50,
+    "strassenRank4F9Vanishing": 25,
+    "strassenRank5F9Nonzero": 10,
+    "aronholdMonomialsScanned": 715,
+    "aronholdNonzeroTermsExact": 25,
+    "vojtaRanksBlindDiscovered": [
+      3,
+      4
+    ],
+    "vojtaDiscoveredRelationsTotal": 10,
+    "negativeControlsRejected": 10
+  }
+}
