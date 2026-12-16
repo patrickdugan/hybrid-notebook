@@ -24,13 +24,14 @@ def inventory():
     if workflow.exists():
         paths.append(workflow)
     result = []
-    for path in sorted(paths):
+    for path in sorted(paths, key=lambda p: p.relative_to(ROOT).as_posix()):
         if not path.resolve().is_relative_to(ROOT):
             raise ValueError('Inventory path escapes repository')
         data = path.read_bytes()
+        rel = path.relative_to(ROOT).as_posix()
         if not data:
-            raise ValueError(f'Empty input: {path.relative_to(ROOT)}')
-        result.append({'path': str(path.relative_to(ROOT)), 'bytes': len(data),
+            raise ValueError(f'Empty input: {rel}')
+        result.append({'path': rel, 'bytes': len(data),
                        'sha256': hashlib.sha256(data).hexdigest()})
     return result
 
@@ -39,11 +40,11 @@ if sys.argv[1:] == ['build']:
     bundle = {'version': 1, 'base_commit': BASE_COMMIT,
               'scope': SCOPE,
               'files': inventory()}
-    MANIFEST.write_text(json.dumps(bundle, indent=2) + '\n')
+    MANIFEST.write_text(json.dumps(bundle, indent=2) + '\n', encoding='utf-8', newline='\n')
 elif sys.argv[1:]:
     raise SystemExit('usage: python3 manifest.py [build]')
 else:
-    expected = json.loads(MANIFEST.read_text())
+    expected = json.loads(MANIFEST.read_text(encoding='utf-8'))
     if (not isinstance(expected, dict) or
             set(expected) != {'version', 'base_commit', 'scope', 'files'} or
             type(expected['version']) is not int or expected['version'] != 1 or

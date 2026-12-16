@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "status": "CBS20_CLOSEOUT_QUALIFIED",
+  "gates": {
+    "EXACT_REPLAY_PASS": {
+      "pass": true,
+      "verdict": "PASS",
+      "controllers": 5,
+      "configurationPairs": 41,
+      "armReplays": 82,
+      "cacheControlComparisons": 27648,
+      "cacheControlRejections": 36,
+      "legacyByteIdenticalReceipts": 6,
+      "integrityControlRejections": 13,
+      "widePlainComparisonPass": true,
+      "controllersSummary": {
+        "cap3-serial": {
+          "configs": 9,
+          "coupledReplaySha256": "48c172e93a72f7c5e885bdc2ae83bd7c76c0d152a9f36a3de77ec9485421a801",
+          "directReplaySha256": "a289f6996531110b8cc518b52c475cd5cb415ecb253db6f9a79190178a640585",
+          "coupledVisits": 32832,
+          "directVisits": 133408,
+          "combinedRawOriginalBytes": 946504,
+          "combinedRawPackedBytes": 178425,
+          "combinedGzipOriginalBytes": 44605,
+          "combinedGzipPackedBytes": 38021
+        },
+        "cap3-full": {
+          "configs": 9,
+          "coupledReplaySha256": "2bbe3fc41cb6c7e46a2d8faea9f6ff77ee68e4ad2231dde3e63a770e0c80da6c",
+          "directReplaySha256": "28c7a68dc0e02172bd09204414f965f8ce36c9802f2454e48757481f7cab5994",
+          "coupledVisits": 38080,
+          "directVisits": 181792,
+          "combinedRawOriginalBytes": 1223798,
+          "combinedRawPackedBytes": 233483,
+          "combinedGzipOriginalBytes": 56416,
+          "combinedGzipPackedBytes": 48739
+        },
+        "phase-two-slot": {
+          "configs": 9,
+          "coupledReplaySha256": "36a2321c47ab57bb8ed1ae81acd0effc651a47052759a88d606479c4dd947a05",
+          "directReplaySha256": "82f4144dc1d6b851f4017929ab86328407c0a3333e81256ebdd7ade7fe8d6be2",
+          "coupledVisits": 19136,
+          "directVisits": 71872,
+          "combinedRawOriginalBytes": 659722,
+          "combinedRawPackedBytes": 149184,
+          "combinedGzipOriginalBytes": 36683,
+          "combinedGzipPackedBytes": 34140
+        },
+        "cap4-full": {
+          "configs": 9,
+          "coupledReplaySha256": "111f35634644571a1e50d21b8d8bd852099b5c4eb5f3593123da8304fdfb747c",
+          "directReplaySha256": "3b76243311f8835025f672c54b385b483ce5e8f7a6d1a929c0ea0646dfd11187",
+          "coupledVisits": 754368,
+          "directVisits": 4961280,
+          "combinedRawOriginalBytes": 22395167,
+          "combinedRawPackedBytes": 4184570,
+          "combinedGzipOriginalBytes": 1381110,
+          "combinedGzipPackedBytes": 996014
+        },
+        "cap4-strict-full": {
+          "configs": 5,
+          "coupledReplaySha256": "1fd5d0dcfe1d22857524dc58a20a158ac4679a0ac780e4094099147d201bda3a",
+          "directReplaySha256": "6d4d5c38d7501a48498723494649539cc8d5bdea1fbb1ec552490352d59c4623",
+          "coupledVisits": 533952,
+          "directVisits": 3693312,
+          "combinedRawOriginalBytes": 18889229,
+          "combinedRawPackedBytes": 3324506,
+          "combinedGzipOriginalBytes": 1003145,
+          "combinedGzipPackedBytes": 758494
+        }
+      }
+    },
+    "BOUNDED_CACHE_PASS": {
+      "pass": true,
+      "verdict": "PASS",
+      "boundedArmReplays": 44,
+      "allEntryCapsRespected": true,
+      "globalMemoryBound": false,
+      "wideCap4PeakRSSKiB": 446836,
+      "wideCap4SavedWeightedTermsPct": {
+        "coupled": 96.23,
+        "direct": 99.26
+      },
+      "note": "Entry caps bound stored rational values, DAG nodes and WeakMap insertions only; rational bit-lengths, graph storage, temporary allocations and total RSS remain outside these caps."
+    },
+    "COMPOSED_QUOTIENT_PASS": {
+      "pass": true,
+      "verdict": "PASS",
+      "controllers": 5,
+      "primaryOrderArms": 10,
+      "originalStateLabelTuples": 613634,
+      "thresholdClaimsMatched": 60,
+      "compositionControlRejections": 11,
+      "remoteArchiveStepsByteIdentical": 9,
+      "payloadIncreasesOnMeasuredComposedBenchmarks": true,
+      "controllersSummary": {
+        "cap3-serial": {
+          "stationaryVisits": 40416,
+          "coupledVisits": 32832,
+          "arms": {
+            "mutual_prune": {
+              "states": 59,
+              "actions": 646,
+              "bellmanActionVisits": 20672,
+              "visitReductionVsCoupledPct": 37.04,
+              "contextPlusTableRawBytes": 137943,
+              "contextPlusTableGzipBytes": 23006,
+              "allOriginalStateLabels": 6426,
+              "concreteSelectedActions": 9024
+            },
+            "prune_mutual": {
+              "states": 61,
+              "actions": 684,
+              "bellmanActionVisits": 21888,
+              "visitReductionVsCoupledPct": 33.33,
+              "contextPlusTableRawBytes": 150179,
+              "contextPlusTableGzipBytes": 23822,
+              "allOriginalStateLabels": 6426,
+              "concreteSelectedActions": 9024
+            }
+          }
+        },
+        "cap3-full": {
+          "stationaryVisits": 46592,
+          "coupledVisits": 38080,
+          "arms": {
+            "mutual_prune": {
+              "states": 71,
+              "actions": 769,
+              "bellmanActionVisits": 24608,
+              "visitReductionVsCoupledPct": 35.38,
+              "contextPlusTableRawBytes": 182473,
+              "contextPlusTableGzipBytes": 30533,
+              "allOriginalStateLabels": 8330,
+              "concreteSelectedActions": 11712
+            },
+            "prune_mutual": {
+              "states": 73,
+              "actions": 815,
+              "bellmanActionVisits": 26080,
+              "visitReductionVsCoupledPct": 31.51,
+              "contextPlusTableRawBytes": 199250,
+              "contextPlusTableGzipBytes": 31409,
+              "allOriginalStateLabels": 8330,
+              "concreteSelectedActions": 11712
+            }
+          }
+        },
+        "phase-two-slot": {
+          "stationaryVisits": 26016,
+          "coupledVisits": 19136,
+          "arms": {
+            "mutual_prune": {
+              "states": 89,
+              "actions": 476,
+              "bellmanActionVisits": 15232,
+              "visitReductionVsCoupledPct": 20.4,
+              "contextPlusTableRawBytes": 110566,
+              "contextPlusTableGzipBytes": 21596,
+              "allOriginalStateLabels": 7106,
+              "concreteSelectedActions": 9984
+            },
+            "prune_mutual": {
+              "states": 97,
+              "actions": 554,
+              "bellmanActionVisits": 17728,
+              "visitReductionVsCoupledPct": 7.36,
+              "contextPlusTableRawBytes": 105683,
+              "contextPlusTableGzipBytes": 20598,
+              "allOriginalStateLabels": 7106,
+              "concreteSelectedActions": 9984
+            }
+          }
+        },
+        "cap4-full": {
+          "stationaryVisits": 904320,
+          "coupledVisits": 754368,
+          "arms": {
+            "mutual_prune": {
+              "states": 215,
+              "actions": 3802,
+              "bellmanActionVisits": 729984,
+              "visitReductionVsCoupledPct": 3.23,
+              "contextPlusTableRawBytes": 1990684,
+              "contextPlusTableGzipBytes": 481050,
+              "allOriginalStateLabels": 164850,
+              "concreteSelectedActions": 288512
+            },
+            "prune_mutual": {
+              "states": 215,
+              "actions": 3804,
+              "bellmanActionVisits": 730368,
+              "visitReductionVsCoupledPct": 3.18,
+              "contextPlusTableRawBytes": 1983293,
+              "contextPlusTableGzipBytes": 480552,
+              "allOriginalStateLabels": 164850,
+              "concreteSelectedActions": 288512
+            }
+          }
+        },
+        "cap4-strict-full": {
+          "stationaryVisits": 666000,
+          "coupledVisits": 533952,
+          "arms": {
+            "mutual_prune": {
+              "states": 179,
+              "actions": 2931,
+              "bellmanActionVisits": 422064,
+              "visitReductionVsCoupledPct": 20.95,
+              "contextPlusTableRawBytes": 1655263,
+              "contextPlusTableGzipBytes": 373149,
+              "allOriginalStateLabels": 120105,
+              "concreteSelectedActions": 213248
+            },
+            "prune_mutual": {
+              "states": 195,
+              "actions": 3351,
+              "bellmanActionVisits": 482544,
+              "visitReductionVsCoupledPct": 9.63,
+              "contextPlusTableRawBytes": 1668352,
+              "contextPlusTableGzipBytes": 379322,
+              "allOriginalStateLabels": 120105,
+              "concreteSelectedActions": 213248
+            }
+          }
+        }
+      },
+      "note": "Both reduction orders are mathematically sound and independently verified on all five controllers; added stage certificates grow transmitted payloads, so composition remains optional."
+    },
+    "CONCRETE_POLICY_LIFT_PASS": {
+      "pass": true,
+      "verdict": "PASS",
+      "selectedConcreteActionsEvaluated": 1064960,
+      "thresholdClaimsMatched": 60,
+      "horizonZeroOriginalContinuationPreserved": true
+    },
+    "FORMAL_CORE_PASS": {
+      "pass": true,
+      "verdict": "PASS",
+      "compilerVersion": "4.34.1",
+      "compilerCommit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "theoremCount": 43,
+      "axiomsUsed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sourceSha256": "c72569f7190f128835ca0870dc7f54794fda121bfa7f830b2efa1d371c226c4a",
+      "scope": {
+        "finiteIntegerScaledMathematics": true,
+        "coupledBellmanInduction": true,
+        "explicitRepresentativePushforward": true,
+        "javascriptCheckerVerified": false,
+        "rationalScalingBridgeMechanized": false,
+        "concreteGraphArtifactsImportedIntoLean": false,
+        "globalMemoryBound": false
+      }
+    },
+    "AMORTIZATION_BENEFIT_PASS": {
+      "pass": false,
+      "verdict": "NEGATIVE_DIAGNOSTIC",
+      "serialCoupledVsDirectBreakEven": {
+        "plain": {
+          "deltaSetupWallMs": 575.568,
+          "deltaBatchWallMs": 915.582,
+          "breakEvenBatches": 0.629,
+          "medianTotalWallMs": 3526.024,
+          "medianTotalCpuMs": 5608.682,
+          "peakProcessRSSKiB": 151132
+        },
+        "packing-only": {
+          "deltaSetupWallMs": 411.776,
+          "deltaBatchWallMs": 1210.086,
+          "breakEvenBatches": 0.34,
+          "medianTotalWallMs": 4008.955,
+          "medianTotalCpuMs": 6591.653,
+          "peakProcessRSSKiB": 155732
+        },
+        "dag-only": {
+          "deltaSetupWallMs": 340.309,
+          "deltaBatchWallMs": 827.183,
+          "breakEvenBatches": 0.411,
+          "medianTotalWallMs": 2473.644,
+          "medianTotalCpuMs": 4903.2,
+          "peakProcessRSSKiB": 153332
+        },
+        "packed-dag": {
+          "deltaSetupWallMs": 347.764,
+          "deltaBatchWallMs": 754.489,
+          "breakEvenBatches": 0.461,
+          "medianTotalWallMs": 3060.852,
+          "medianTotalCpuMs": 5414.702,
+          "peakProcessRSSKiB": 156472
+        },
+        "packed-bounded-512": {
+          "deltaSetupWallMs": 679.12,
+          "deltaBatchWallMs": 412.061,
+          "breakEvenBatches": 1.648,
+          "medianTotalWallMs": 3164.526,
+          "medianTotalCpuMs": 6398.218,
+          "peakProcessRSSKiB": 155740
+        }
+      },
+      "incrementalHorizonReuseCap3Serial": {
+        "coupledColdActions": 73872,
+        "coupledSharedActions": 32832,
+        "coupledSavedPct": 55.56,
+        "directColdActions": 300168,
+        "directSharedActions": 133408,
+        "directSavedPct": 55.56
+      },
+      "composedRuntimeDiagnostics": {
+        "cap3SerialRepetitions": 3,
+        "cap3SerialDirectionReversesAcrossPairedRounds": true,
+        "cap4FullRepetitions": 1,
+        "cap4FullSingleConcurrentSampleOnly": true,
+        "composedPayloadGrowsOnMeasuredCases": true
+      },
+      "reason": "Deterministic Bellman-visit and weighted-term reductions are verified, and single-price coupled-vs-direct setup amortizes within 1-2 batches on cap3-serial. However, universal runtime/storage amortization of the full composed + packed + bounded-cache architecture fails qualification: serial composed trials reverse direction across paired rounds, cap4-full composed timing has only one concurrent sample, composed relation certificates increase raw and gzip payloads on every measured case, packing-only decode overhead slows small-file replay, and 512-value bounded caching saturates heavily on multi-price 8-qubit schedules."
+    }
+  },
+  "summary": {
+    "passed": 5,
+    "negativeDiagnostic": 1,
+    "failedUnexpected": 0
+  }
+}
