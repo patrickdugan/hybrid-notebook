@@ -1,0 +1,30 @@
+name: CBS-01 certified bound synthesis
+on:
+  push:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_01/**'
+      - '.github/workflows/cbs01.yml'
+  pull_request:
+    paths:
+      - 'research/tensor_geometry/compactness_bound_synthesis_01/**'
+      - '.github/workflows/cbs01.yml'
+permissions:
+  contents: read
+jobs:
+  cpu-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/tensor_geometry/compactness_bound_synthesis_01
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node gym.js audit > /tmp/cbs01-receipt.json
+          diff -u receipt.json /tmp/cbs01-receipt.json
+          node gym.js dataset > /tmp/cbs01-dataset.json
+          echo '{"n":2,"s":0,"a":[1],"e":[[0,1,1]]}' | node gym.js solve > /tmp/cbs01-cert.json
+          node -e 'const fs=require("node:fs");console.log(JSON.stringify({graph:{n:2,s:0,a:[1],e:[[0,1,1]]},certificate:JSON.parse(fs.readFileSync("/tmp/cbs01-cert.json","utf8"))}))' | node gym.js verify
