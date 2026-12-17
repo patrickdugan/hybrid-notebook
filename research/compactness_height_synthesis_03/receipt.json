@@ -1,0 +1,1188 @@
+{
+  "status": "CHS03_AUDIT_PASS",
+  "version": 1,
+  "experiment1_fourQubitInvariants": {
+    "experiment1A_luqueThibonH": {
+      "numVars": 16,
+      "discoveredDegree": 2,
+      "numMonomialsAtDegree2": 136,
+      "kernelDim": 1,
+      "nonzeroMonomialCount": 8,
+      "l1CoeffWeight": "8",
+      "exactIdentityMatchAll136Monomials": true,
+      "allGeneratorsProper": true,
+      "discoveredPolynomial": "a0000*a1111 - a0001*a1110 - a0010*a1101 + a0011*a1100 - a0100*a1011 + a0101*a1010 + a0110*a1001 - a0111*a1000",
+      "nonzeroTerms": [
+        {
+          "index": 15,
+          "monomial": "a0000*a1111",
+          "exps": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "coeff": "1"
+        },
+        {
+          "index": 29,
+          "monomial": "a0001*a1110",
+          "exps": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "coeff": "-1"
+        },
+        {
+          "index": 42,
+          "monomial": "a0010*a1101",
+          "exps": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coeff": "-1"
+        },
+        {
+          "index": 54,
+          "monomial": "a0011*a1100",
+          "exps": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coeff": "1"
+        },
+        {
+          "index": 65,
+          "monomial": "a0100*a1011",
+          "exps": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coeff": "-1"
+        },
+        {
+          "index": 75,
+          "monomial": "a0101*a1010",
+          "exps": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coeff": "1"
+        },
+        {
+          "index": 84,
+          "monomial": "a0110*a1001",
+          "exps": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coeff": "1"
+        },
+        {
+          "index": 92,
+          "monomial": "a0111*a1000",
+          "exps": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coeff": "-1"
+        }
+      ],
+      "degreeEscalationTrace": [
+        {
+          "degree": 1,
+          "numMonomials": 16,
+          "numWitnesses": 180,
+          "rank": 16,
+          "kernelDim": 0,
+          "method": "certified_bigint_modp_full_rank",
+          "certifiedExact": true
+        },
+        {
+          "degree": 2,
+          "numMonomials": 136,
+          "numWitnesses": 180,
+          "rank": 135,
+          "kernelDim": 1,
+          "method": "certified_bigint_crt_nullspace",
+          "certifiedExact": true,
+          "allGeneratorsProper": true,
+          "properChecks": [
+            {
+              "proper": true,
+              "nonzeroCount": 3,
+              "firstAmbientValue": "1"
+            }
+          ]
+        }
+      ],
+      "ambientEvaluations": [
+        {
+          "label": "GHZ_4",
+          "discoveredH": "1",
+          "symbolicH": "1"
+        },
+        {
+          "label": "Bell_12_x_Bell_34",
+          "discoveredH": "2",
+          "symbolicH": "2"
+        },
+        {
+          "label": "Rank4_T4",
+          "discoveredH": "-1",
+          "symbolicH": "-1"
+        }
+      ],
+      "heldOutVerification": {
+        "w4OrbitZeros": "100/100",
+        "bisep1vs3All4SplitsZeros": "100/100",
+        "rank1Zeros": "50/50",
+        "allZero": true
+      },
+      "rank2DetIdentityVerified": "50/50",
+      "rank2DetIdentityAllExact": true,
+      "biseparableRepresentationCheck": {
+        "singleSplit1vs234Rank": 108,
+        "singleSplit1vs234KernelDim": 28,
+        "fourSplitUnionRank": 135,
+        "fourSplitUnionKernelDim": 1,
+        "fourSplitUnionMatchesExactH": true
+      },
+      "activeUndersamplingDeg2": {
+        "initialWitnesses": 90,
+        "initialSpuriousKernelDim": 46,
+        "finalWitnesses": 150,
+        "finalKernelDim": 1,
+        "stabilized": true,
+        "matchesExactH": true,
+        "rounds": [
+          {
+            "round": 1,
+            "activeWitnesses": 90,
+            "rank": 90,
+            "kernelDim": 46,
+            "falsifiedGenerators": 45,
+            "addedFalsifiers": 20,
+            "properGenerators": 46,
+            "heldOutViolations": 0,
+            "exactCertifiedRound": false,
+            "stabilized": false
+          },
+          {
+            "round": 2,
+            "activeWitnesses": 110,
+            "rank": 110,
+            "kernelDim": 26,
+            "falsifiedGenerators": 25,
+            "addedFalsifiers": 20,
+            "properGenerators": 26,
+            "heldOutViolations": 0,
+            "exactCertifiedRound": false,
+            "stabilized": false
+          },
+          {
+            "round": 3,
+            "activeWitnesses": 130,
+            "rank": 130,
+            "kernelDim": 6,
+            "falsifiedGenerators": 5,
+            "addedFalsifiers": 20,
+            "properGenerators": 6,
+            "heldOutViolations": 0,
+            "exactCertifiedRound": false,
+            "stabilized": false
+          },
+          {
+            "round": 4,
+            "activeWitnesses": 150,
+            "rank": 135,
+            "kernelDim": 1,
+            "falsifiedGenerators": 0,
+            "addedFalsifiers": 0,
+            "properGenerators": 1,
+            "heldOutViolations": 0,
+            "exactCertifiedRound": true,
+            "stabilized": true
+          }
+        ]
+      }
+    },
+    "experiment1B_secant3AndQuarticRing": {
+      "secant3DegreeEscalation": [
+        {
+          "degree": 1,
+          "space": "full",
+          "numMonomials": 16,
+          "rank": 16,
+          "kernelDim": 0,
+          "method": "certified_bigint_modp_full_rank",
+          "certifiedExact": true
+        },
+        {
+          "degree": 2,
+          "space": "full",
+          "numMonomials": 136,
+          "rank": 136,
+          "kernelDim": 0,
+          "method": "certified_bigint_modp_full_rank",
+          "certifiedExact": true
+        },
+        {
+          "degree": 3,
+          "space": "weight0_torus",
+          "numMonomials": 0,
+          "rank": 0,
+          "kernelDim": 0,
+          "method": "exact_weight_parity_empty",
+          "certifiedExact": true
+        },
+        {
+          "degree": 3,
+          "space": "full",
+          "numMonomials": 816,
+          "rank": 816,
+          "kernelDim": 0,
+          "prime": 32749,
+          "method": "certified_lazy_exact_modp_full_rank",
+          "certifiedExact": true
+        },
+        {
+          "degree": 4,
+          "space": "weight0_torus",
+          "numMonomials": 60,
+          "fullAmbientMonomials": 3876,
+          "rank": 58,
+          "kernelDim": 2,
+          "method": "certified_bigint_crt_nullspace",
+          "certifiedExact": true
+        }
+      ],
+      "secant3QuarticDiscovery": {
+        "weight0Monomials": 60,
+        "fullDeg4Monomials": 3876,
+        "rank": 58,
+        "kernelDim": 2,
+        "generatorTermCounts": [
+          24,
+          24
+        ],
+        "exactSpanMatchWithLM": true,
+        "lTermCount": 24,
+        "mTermCount": 24,
+        "nTermCount": 24,
+        "h2TermCount": 36,
+        "symbolicSyzygyLMinusMPlusNZero": true,
+        "empiricalSyzygy50Generic": "50/50",
+        "heldOutRank3Zeros": "100/100",
+        "heldOutRank3AllZero": true
+      },
+      "activeUndersamplingDeg4Weight0": {
+        "initialWitnesses": 35,
+        "initialSpuriousKernelDim": 26,
+        "finalWitnesses": 65,
+        "finalKernelDim": 2,
+        "stabilized": true,
+        "matchesExactLMSpan": true,
+        "rounds": [
+          {
+            "round": 1,
+            "activeWitnesses": 35,
+            "rank": 34,
+            "kernelDim": 26,
+            "falsifiedGenerators": 26,
+            "addedFalsifiers": 15,
+            "heldOutViolations": 0,
+            "exactCertifiedRound": false,
+            "stabilized": false
+          },
+          {
+            "round": 2,
+            "activeWitnesses": 50,
+            "rank": 49,
+            "kernelDim": 11,
+            "falsifiedGenerators": 11,
+            "addedFalsifiers": 15,
+            "heldOutViolations": 0,
+            "exactCertifiedRound": false,
+            "stabilized": false
+          },
+          {
+            "round": 3,
+            "activeWitnesses": 65,
+            "rank": 58,
+            "kernelDim": 2,
+            "falsifiedGenerators": 0,
+            "addedFalsifiers": 0,
+            "heldOutViolations": 0,
+            "exactCertifiedRound": true,
+            "stabilized": true
+          }
+        ]
+      },
+      "quarticSL2InvariantRingDiscovery": {
+        "weight0Monomials": 60,
+        "groupDiffSamples": 90,
+        "rank": 57,
+        "kernelDim": 3,
+        "exactSpanMatchWithH2LM": true,
+        "ghz4EvalOnRingBasis": [
+          "0",
+          "0",
+          "1"
+        ],
+        "ringIntersectVanishOnGHZ4Dim": 2,
+        "ringIntersectVanishOnGHZ4MatchesLM": true
+      },
+      "explicitRank4WitnessT4": {
+        "factors": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "tensorCoords": [
+          2,
+          0,
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          -1
+        ],
+        "H": "-1",
+        "L": "-1",
+        "M": "1",
+        "N": "2",
+        "allThreeFlatteningsInvertible": true
+      },
+      "canonicalStateFingerprints": [
+        {
+          "label": "W_4",
+          "note": "4-qubit W-state (all 4 invariants 0)",
+          "H": "0",
+          "L": "0",
+          "M": "0",
+          "N": "0",
+          "syzygyResidual": "0",
+          "discoveredSecant3Vals": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "GHZ_4",
+          "note": "rank-2 (H=1 separates from W_4/bisep; L=M=N=0)",
+          "H": "1",
+          "L": "0",
+          "M": "0",
+          "N": "0",
+          "syzygyResidual": "0",
+          "discoveredSecant3Vals": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Bell_12_x_Bell_34",
+          "note": "rank-4 (L=0, M=1, N=1)",
+          "H": "2",
+          "L": "0",
+          "M": "1",
+          "N": "1",
+          "syzygyResidual": "0",
+          "discoveredSecant3Vals": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "label": "Bell_13_x_Bell_24",
+          "note": "rank-4 (L=1, M=0, N=-1)",
+          "H": "2",
+          "L": "1",
+          "M": "0",
+          "N": "-1",
+          "syzygyResidual": "0",
+          "discoveredSecant3Vals": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "label": "Bell_14_x_Bell_23",
+          "note": "rank-4 (L=-1, M=-1, N=0)",
+          "H": "2",
+          "L": "-1",
+          "M": "-1",
+          "N": "0",
+          "syzygyResidual": "0",
+          "discoveredSecant3Vals": [
+            "-1",
+            "-1"
+          ]
+        },
+        {
+          "label": "Rank4_T4",
+          "note": "explicit 4-term {0,1,-1} rank-4 witness with H,L,M,N ALL nonzero",
+          "H": "-1",
+          "L": "-1",
+          "M": "1",
+          "N": "2",
+          "syzygyResidual": "0",
+          "discoveredSecant3Vals": [
+            "-1",
+            "1"
+          ]
+        }
+      ],
+      "secant2SeparationCheck": {
+        "rank2FullDeg2Rank": 136,
+        "rank2FullDeg2KernelDim": 0,
+        "rank2All3x3FlatteningMinorsZero": "50/50",
+        "rank3WitnessBreaks3x3MinorsWhileLMNZero": true
+      }
+    }
+  },
+  "experiment2_noisyAndEmpiricalCPDiscovery": {
+    "experiment2A_controlledNoiseSweep": {
+      "binaryCubicDelta": {
+        "benchmark": "BinaryCubic_Delta_35mon",
+        "numVars": 4,
+        "numMonomials": 35,
+        "numWitnesses": 80,
+        "coordSnapMaxDen": 200,
+        "coeffSnapMaxDen": 50,
+        "fareyWorstCaseHalfGap": 0.0000125,
+        "noiseSweep": [
+          {
+            "epsilon": 0,
+            "trials": 10,
+            "regime1_exactBigInt": {
+              "recoveryRate": "10/10",
+              "exactRecoveries": 10,
+              "meanKernelDim": 1
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "10/10",
+              "exactRecoveries": 10,
+              "meanKernelDim": 1
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 3.427e-17,
+              "meanSigmaSecond": 0.002586,
+              "meanSingularGap": 1.325e-14,
+              "rawRecoveryRate": "10/10",
+              "certifiedRecoveryRate": "10/10",
+              "certifiedRecoveries": 10,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 1e-12,
+            "trials": 10,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/10",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "10/10",
+              "exactRecoveries": 10,
+              "meanKernelDim": 1
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 1.287e-12,
+              "meanSigmaSecond": 0.002586,
+              "meanSingularGap": 4.977e-10,
+              "rawRecoveryRate": "10/10",
+              "certifiedRecoveryRate": "10/10",
+              "certifiedRecoveries": 10,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 1e-8,
+            "trials": 10,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/10",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "10/10",
+              "exactRecoveries": 10,
+              "meanKernelDim": 1
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 1.191e-8,
+              "meanSigmaSecond": 0.002586,
+              "meanSingularGap": 0.000004604,
+              "rawRecoveryRate": "10/10",
+              "certifiedRecoveryRate": "10/10",
+              "certifiedRecoveries": 10,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 0.00001,
+            "trials": 10,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/10",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "10/10",
+              "exactRecoveries": 10,
+              "meanKernelDim": 1
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 0.000009943,
+              "meanSigmaSecond": 0.002586,
+              "meanSingularGap": 0.003845,
+              "rawRecoveryRate": "10/10",
+              "certifiedRecoveryRate": "10/10",
+              "certifiedRecoveries": 10,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 0.001,
+            "trials": 10,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/10",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "0/10",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 0.001375,
+              "meanSigmaSecond": 0.003077,
+              "meanSingularGap": 0.4526,
+              "rawRecoveryRate": "0/10",
+              "certifiedRecoveryRate": "0/10",
+              "certifiedRecoveries": 0,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 0.01,
+            "trials": 10,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/10",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "0/10",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 0.007453,
+              "meanSigmaSecond": 0.01137,
+              "meanSingularGap": 0.6521,
+              "rawRecoveryRate": "0/10",
+              "certifiedRecoveryRate": "0/10",
+              "certifiedRecoveries": 0,
+              "falsePositivesAfterPostCert": 0
+            }
+          }
+        ],
+        "irrationalUnitSphereZeroNoiseControl": {
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 3.862e-17,
+            "sigmaSecond": 0.002586,
+            "singularGap": 1.494e-14,
+            "exactMatch": true,
+            "postCertified": true
+          }
+        }
+      },
+      "cayleyHyperdet": {
+        "benchmark": "Cayley_2x2x2_Det_330mon",
+        "numVars": 8,
+        "numMonomials": 330,
+        "numWitnesses": 360,
+        "coordSnapMaxDen": 200,
+        "coeffSnapMaxDen": 50,
+        "fareyWorstCaseHalfGap": 0.0000125,
+        "noiseSweep": [
+          {
+            "epsilon": 0,
+            "trials": 3,
+            "regime1_exactBigInt": {
+              "recoveryRate": "3/3",
+              "exactRecoveries": 3,
+              "meanKernelDim": 1
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "3/3",
+              "exactRecoveries": 3,
+              "meanKernelDim": 1
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 5.559e-17,
+              "meanSigmaSecond": 0.001633,
+              "meanSingularGap": 3.403e-14,
+              "rawRecoveryRate": "3/3",
+              "certifiedRecoveryRate": "3/3",
+              "certifiedRecoveries": 3,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 1e-12,
+            "trials": 3,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/3",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "3/3",
+              "exactRecoveries": 3,
+              "meanKernelDim": 1
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 5.158e-14,
+              "meanSigmaSecond": 0.001633,
+              "meanSingularGap": 3.158e-11,
+              "rawRecoveryRate": "3/3",
+              "certifiedRecoveryRate": "3/3",
+              "certifiedRecoveries": 3,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 1e-8,
+            "trials": 3,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/3",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "3/3",
+              "exactRecoveries": 3,
+              "meanKernelDim": 1
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 4.305e-10,
+              "meanSigmaSecond": 0.001633,
+              "meanSingularGap": 2.636e-7,
+              "rawRecoveryRate": "3/3",
+              "certifiedRecoveryRate": "3/3",
+              "certifiedRecoveries": 3,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 0.00001,
+            "trials": 3,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/3",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "3/3",
+              "exactRecoveries": 3,
+              "meanKernelDim": 1
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 5.105e-7,
+              "meanSigmaSecond": 0.001633,
+              "meanSingularGap": 0.0003126,
+              "rawRecoveryRate": "3/3",
+              "certifiedRecoveryRate": "3/3",
+              "certifiedRecoveries": 3,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 0.001,
+            "trials": 3,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/3",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "0/3",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 0.00005378,
+              "meanSigmaSecond": 0.001638,
+              "meanSingularGap": 0.0327,
+              "rawRecoveryRate": "1/3",
+              "certifiedRecoveryRate": "1/3",
+              "certifiedRecoveries": 1,
+              "falsePositivesAfterPostCert": 0
+            }
+          },
+          {
+            "epsilon": 0.01,
+            "trials": 3,
+            "regime1_exactBigInt": {
+              "recoveryRate": "0/3",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime2_coordCFSnap_Q200": {
+              "recoveryRate": "0/3",
+              "exactRecoveries": 0,
+              "meanKernelDim": 0
+            },
+            "regime3_svdCoeffSnapPostCert": {
+              "meanSigmaMin": 0.0005872,
+              "meanSigmaSecond": 0.001749,
+              "meanSingularGap": 0.3437,
+              "rawRecoveryRate": "0/3",
+              "certifiedRecoveryRate": "0/3",
+              "certifiedRecoveries": 0,
+              "falsePositivesAfterPostCert": 0
+            }
+          }
+        ],
+        "irrationalUnitSphereZeroNoiseControl": {
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 4.723e-17,
+            "sigmaSecond": 0.001633,
+            "singularGap": 2.892e-14,
+            "exactMatch": true,
+            "postCertified": true
+          }
+        }
+      }
+    },
+    "experiment2B_empiricalCPOptimizationStagnation": {
+      "binaryCubicWaring2Trajectories": [
+        {
+          "optimizer": "Waring2_LevenbergMarquardt",
+          "iterations": 8,
+          "numTrajectories": 70,
+          "medianRelResidual": 0.1518,
+          "medianFactorNormBlowup": 1.012,
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 0.01485,
+            "sigmaSecond": 0.02012,
+            "singularGap": 0.738,
+            "exactMatch": false,
+            "postCertified": false,
+            "falsePositiveAfterPostCert": false
+          }
+        },
+        {
+          "optimizer": "Waring2_LevenbergMarquardt",
+          "iterations": 25,
+          "numTrajectories": 70,
+          "medianRelResidual": 0.004179,
+          "medianFactorNormBlowup": 5.252,
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 0.0007863,
+            "sigmaSecond": 0.004677,
+            "singularGap": 0.1681,
+            "exactMatch": false,
+            "postCertified": false,
+            "falsePositiveAfterPostCert": false
+          }
+        },
+        {
+          "optimizer": "Waring2_LevenbergMarquardt",
+          "iterations": 80,
+          "numTrajectories": 70,
+          "medianRelResidual": 0.0000074,
+          "medianFactorNormBlowup": 46.83,
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 0.0000175,
+            "sigmaSecond": 0.006152,
+            "singularGap": 0.002845,
+            "exactMatch": true,
+            "postCertified": true,
+            "falsePositiveAfterPostCert": false
+          }
+        },
+        {
+          "optimizer": "Waring2_LevenbergMarquardt",
+          "iterations": 220,
+          "numTrajectories": 70,
+          "medianRelResidual": 0.000006669,
+          "medianFactorNormBlowup": 49.76,
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 0.000003328,
+            "sigmaSecond": 0.007847,
+            "singularGap": 0.0004241,
+            "exactMatch": true,
+            "postCertified": true,
+            "falsePositiveAfterPostCert": false
+          }
+        }
+      ],
+      "cayley2x2x2CP2Trajectories": [
+        {
+          "optimizer": "CP2_ALS",
+          "iterations": 40,
+          "numTrajectories": 360,
+          "medianRelResidual": 0.01664,
+          "medianFactorNormBlowup": 1.225,
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 0.0008814,
+            "sigmaSecond": 0.002717,
+            "singularGap": 0.3244,
+            "exactMatch": false,
+            "postCertified": false,
+            "falsePositiveAfterPostCert": false
+          }
+        },
+        {
+          "optimizer": "CP2_ALS",
+          "iterations": 300,
+          "numTrajectories": 360,
+          "medianRelResidual": 0.005632,
+          "medianFactorNormBlowup": 1.622,
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 0.000328,
+            "sigmaSecond": 0.00299,
+            "singularGap": 0.1097,
+            "exactMatch": false,
+            "postCertified": false,
+            "falsePositiveAfterPostCert": false
+          }
+        },
+        {
+          "optimizer": "CP2_LevenbergMarquardt",
+          "iterations": 20,
+          "numTrajectories": 360,
+          "medianRelResidual": 0.006987,
+          "medianFactorNormBlowup": 1.59,
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 0.0002501,
+            "sigmaSecond": 0.002527,
+            "singularGap": 0.09895,
+            "exactMatch": false,
+            "postCertified": false,
+            "falsePositiveAfterPostCert": false
+          }
+        },
+        {
+          "optimizer": "CP2_LevenbergMarquardt",
+          "iterations": 70,
+          "numTrajectories": 360,
+          "medianRelResidual": 0.0007459,
+          "medianFactorNormBlowup": 2.876,
+          "regime1_exactBigInt": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime2_coordCFSnap_Q200": {
+            "kernelDim": 0,
+            "exactMatch": false
+          },
+          "regime3_svdCoeffSnapPostCert": {
+            "sigmaMin": 0.00003245,
+            "sigmaSecond": 0.002321,
+            "singularGap": 0.01398,
+            "exactMatch": true,
+            "postCertified": true,
+            "falsePositiveAfterPostCert": false
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "fourQubitVars": 16,
+    "luqueThibonHMonomialsScanned": 136,
+    "luqueThibonHNonzeroTerms": 8,
+    "fourQubitSecant3FullDeg3CertifiedRank": 816,
+    "fourQubitWeight0Deg4Monomials": 60,
+    "fourQubitAmbientDeg4Monomials": 3876,
+    "fourQubitSecant3KernelDim": 2,
+    "fourQubitQuarticSL2RingDim": 3,
+    "fourQubitSyzygyExact": true,
+    "fourQubitRank4WitnessInvariants": {
+      "H": "-1",
+      "L": "-1",
+      "M": "1",
+      "N": "2"
+    },
+    "noisyBinaryCubicMaxEpsRegime1": 0,
+    "noisyBinaryCubicMaxEpsRegime2": 0.00001,
+    "noisyBinaryCubicMaxEpsRegime3": 0.00001,
+    "noisyCayleyMaxEpsRegime1": 0,
+    "noisyCayleyMaxEpsRegime2": 0.00001,
+    "noisyCayleyMaxEpsRegime3Partial": 0.001,
+    "empiricalCPTrajectoriesRecoveredViaRegime3": {
+      "binaryCubicDeltaAtLMIters": 80,
+      "cayleyDetAtLMIters": 70,
+      "rawCayleyALS300ItersRecovered": false
+    },
+    "totalFalsePositivesAfterPostCert": 0
+  }
+}
