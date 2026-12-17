@@ -1,0 +1,358 @@
+{
+  "status": "CHS02_FORMAL_CORE_PASS",
+  "compiler": {
+    "version": "4.34.1",
+    "commit": "5045d0056413266e57c625dcd7c365b10e377c52"
+  },
+  "source": "IdealDiscovery.lean",
+  "sourceSha256": "a87c8a02e796463a9da8bfc1d63b84c619d7f9a6272f2fb36bc8b12236c30782",
+  "theoremCount": 46,
+  "axiomsUsed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "theorems": [
+    {
+      "name": "CHS02.dotProd_allZero_left",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.dotProd_scale_left",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.dotProd_add_left",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.kernel_sound_on_witnesses",
+      "axioms": []
+    },
+    {
+      "name": "CHS02.kernel_proper_of_ambient_witness",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.kernel_monotone_witness_add",
+      "axioms": []
+    },
+    {
+      "name": "CHS02.false_locus_eliminated_by_counterexample",
+      "axioms": []
+    },
+    {
+      "name": "CHS02.kernel_scale_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.kernel_add_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.discovered_product_join_proper",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mod_full_rank_implies_int_kernel_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.int_sq_nonneg",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.binCubicDisc_scale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.binary_cubic_waring1_disc_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.binary_cubic_tangent_disc_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.binary_cubic_waring2_disc",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.binary_cubic_waring2_disc_nonpos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.binary_cubic_catalecticant_zero_of_deg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.binary_cubic_x2y_not_waring2_scaled",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.binary_cubic_pos_disc_not_waring2_scaled",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.binary_cubic_border_waring2_family",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.symmetric_hyperdet_eq_binary_cubic_disc",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_sub_self",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_mul_assoc",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_mul_id",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_id_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_mul_scale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_scale_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_scale_sub",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_scale_mul_scale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_mul_adj",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_adj_mul_self",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_adj_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_adj_diag",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_diag_comm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.mat3_adj_scale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.strassen_rank3_commutator_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.strassen_comm_homog4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.strassen_rank4_witness_is_rank4",
+      "axioms": []
+    },
+    {
+      "name": "CHS02.strassen_rank4_witness_comm_nonzero",
+      "axioms": []
+    },
+    {
+      "name": "CHS02.strassen_rank4_witness_not_rank3_scaled",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.strassen_rank4_witness_full_flattening_ranks",
+      "axioms": []
+    },
+    {
+      "name": "CHS02.linear_dep_forces_wronskian3_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.pair_subsum_forces_wronskian3_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.aronhold_hesse_pencil_formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS02.aronhold_fermat_zero_and_hesse_proper",
+      "axioms": []
+    }
+  ],
+  "scope": {
+    "macaulayKernelSoundnessAndActiveCEGISRefinement": true,
+    "modularFullRankCertificatePadicDescent": true,
+    "binaryCubicDiscriminantWaringObstructionAndCayleyBridge": true,
+    "strassen3x3x3Rank3CommutatorZeroAndRank4FullFlatteningWitness": true,
+    "vojtaLinearDependenceToWronskianAndAronholdHessePencil": true,
+    "javascriptDiscovererFormallyVerified": false,
+    "generalZariskiNullstellensatzFormalized": false
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "status": "CHS01_FORMAL_CORE_PASS",
+  "compiler": {
+    "version": "4.34.1",
+    "commit": "5045d0056413266e57c625dcd7c365b10e377c52"
+  },
+  "source": "CompactnessHeight.lean",
+  "sourceSha256": "93887e2d51fd00ea9a39942e984b47d8d59f65896c00f3e19605c74b5e96ace3",
+  "theoremCount": 42,
+  "axiomsUsed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "theorems": [
+    {
+      "name": "CHS01.join_common_witness",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.join_list_common_witness",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.domain_proper_join",
+      "axioms": []
+    },
+    {
+      "name": "CHS01.reducible_variety_join_fails",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.compactness_search_terminates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.dovetailed_enumeration_halts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.standard_truth_insufficient",
+      "axioms": []
+    },
+    {
+      "name": "CHS01.mult_split",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.truncated_le_mul_radical",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.nsum_nil",
+      "axioms": []
+    },
+    {
+      "name": "CHS01.nsum_cons",
+      "axioms": []
+    },
+    {
+      "name": "CHS01.nsum_add",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.nsum_le",
+      "axioms": []
+    },
+    {
+      "name": "CHS01.nsum_mul_left",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.nsum_swap",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.nsum_split_at",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.coprime_excess_drop",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.brownawell_masser_truncated_vojta",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.mason_stothers_abc",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.brownawell_masser_radical_bound",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.wronskian_sum_zero_invariant",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.subsum_escape_unbounded",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.char_p_frobenius_deriv_zero",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.hyperdet_swapUV",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.hyperdet_swapUW",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.hyperdet_gl2_u",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.hyperdet_gl2_v",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.hyperdet_gl2_w",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.ghz_hyperdet",
+      "axioms": []
+    },
+    {
+      "name": "CHS01.w_hyperdet",
+      "axioms": []
+    },
+    {
+      "name": "CHS01.rank2_eq_orbit_ghz",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.rank1_hyperdet_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.rank2_hyperdet_formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.int_sq_nonneg",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.rank2_hyperdet_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.rank2_flat_u_minor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.rank2_flat_v_minor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.rank2_flat_w_minor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.w_tensor_not_rank2_scaled",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.border_rank2_tangent_family",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS01.neg_det_value",
+      "axioms": []
+    },
+    {
+      "name": "CHS01.neg_det_not_rank2_scaled",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "scope": {
+    "directedJoinLatticeAndProperness": true,
+    "abstractCompactnessToTerminationMetatheorem": true,
+    "brownawellMasserTruncatedVojtaMultiplicityCore": true,
+    "cayleyHyperdeterminantGL2InvarianceAndWStateObstruction": true,
+    "javascriptSynthesizerFormallyVerified": false,
+    "firstOrderModelTheoryCompactnessBuiltFromScratch": false,
+    "splittingFieldAlgebraicClosureMechanized": false
+  }
+}
