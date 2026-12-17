@@ -1,0 +1,160 @@
+[
+  {
+    "T": 16,
+    "K": 65536,
+    "mesh": 64,
+    "digits": 37,
+    "target": 21,
+    "scale": "10000000000000000000000000000000000000",
+    "primePowers": 1007385,
+    "atomRoot": "44e62990a95bd5e9a3a38ee83290525c4b3f954d1e90faa6074c5007f2538841",
+    "blocked": {
+      "n": 131072,
+      "nbits": 17,
+      "degree": 31,
+      "butterflies": 17825792,
+      "fftCalls": 16,
+      "audits": [
+        0,
+        127,
+        65536
+      ],
+      "momentUpdates": 32236320,
+      "twiddleError": "765425",
+      "maxFFTError": "69484508637",
+      "maxBinError": "172990811832",
+      "maxPhase": "15707960311963549842522425514791757570",
+      "taylorTail": "566293125849",
+      "maxWidth": "2377208233864",
+      "oldChebyshevUpdates": 66019983360
+    },
+    "coefficients": "5deb27634d1e0bf55e9989bbd0aa27d79c3dcd3c0c9b0eaeb228885d5f9cf663",
+    "smoother": "e99fe01b13eb07e157489f2cc30c232a324191102351c641a33c28f3ddcc9b5d",
+    "finite": "cdfe7ff2123e7783c0c86e60992356baac90a1927acd692743b3f5c327560505",
+    "tail": {
+      "K": 65536,
+      "primeUpper": "692600882414",
+      "archUpper": "21255388548",
+      "mP": 14,
+      "mA": 14,
+      "sumUpper": "713856270962",
+      "pointUpper": "21550377992",
+      "traceUpper": "344806047861"
+    },
+    "checks": [
+      9328125,
+      131123,
+      8
+    ],
+    "rows": [
+      {
+        "mesh": 16,
+        "n": 257,
+        "bits": 1536,
+        "rowError": "2575",
+        "chosen": "0",
+        "attempts": [
+          {
+            "correction": "0",
+            "passed": true,
+            "steps": 256,
+            "reason": null,
+            "strictOutside": null
+          }
+        ],
+        "certificate": {
+          "passed": true,
+          "steps": 256,
+          "updates": 65280,
+          "bits": 1536,
+          "minReflectionGapLower": "121413571629",
+          "minDenominatorLower": "126657821964996256673",
+          "maxErrorBits": 531,
+          "pivots": []
+        },
+        "negativeTailPerNode": "20908705885",
+        "weightedNegativeTraceUpper": "0",
+        "full": {
+          "rowError": "2632",
+          "margin": "10000000000",
+          "passed": true,
+          "steps": 256,
+          "leadingDimension": 257,
+          "reason": null
+        }
+      },
+      {
+        "mesh": 32,
+        "n": 513,
+        "bits": 1792,
+        "rowError": "5140",
+        "chosen": "0",
+        "attempts": [
+          {
+            "correction": "0",
+            "passed": true,
+            "steps": 512,
+            "reason": null,
+            "strictOutside": null
+          }
+        ],
+        "certificate": {
+          "passed": true,
+          "steps": 512,
+          "updates": 261632,
+          "bits": 1792,
+          "minReflectionGapLower": "147513831980",
+          "minDenominatorLower": "1398388807544228811",
+          "maxErrorBits": 1124,
+          "pivots": []
+        },
+        "negativeTailPerNode": "20908705885",
+        "weightedNegativeTraceUpper": "335192691219",
+        "full": {
+          "rowError": "5262",
+          "margin": "10000000000",
+          "passed": false,
+          "steps": 315,
+          "leadingDimension": 316,
+          "reason": "reflection coefficient not certified inside unit disk"
+        }
+      },
+      {
+        "mesh": 64,
+        "n": 1025,
+        "bits": 3328,
+        "rowError": "10269",
+        "chosen": "0",
+        "attempts": [
+          {
+            "correction": "0",
+            "passed": true,
+            "steps": 1024,
+            "reason": null,
+            "strictOutside": null
+          }
+        ],
+        "certificate": {
+          "passed": true,
+          "steps": 1024,
+          "updates": 1047552,
+          "bits": 3328,
+          "minReflectionGapLower": "39280371987",
+          "minDenominatorLower": "4683134967766983",
+          "maxErrorBits": 2005,
+          "pivots": []
+        },
+        "negativeTailPerNode": "20908705885",
+        "weightedNegativeTraceUpper": "334865992690",
+        "full": {
+          "rowError": "10506",
+          "margin": "10000000000",
+          "passed": false,
+          "steps": 520,
+          "leadingDimension": 521,
+          "reason": "reflection coefficient not certified inside unit disk"
+        }
+      }
+    ]
+  }
+]

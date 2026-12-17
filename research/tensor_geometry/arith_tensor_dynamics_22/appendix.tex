@@ -1,0 +1,144 @@
+\section{The pointwise prime error}\label{app:upper}
+For completeness the upper estimate in Theorem~\ref{th:variance}
+can be proved without a truncated explicit-formula convention at
+prime powers. Put $W(t)=\sum_{n\le \e^t}\Lambda(n)/\sqrt n$,
+$d(t)=W(t)-2\e^{t/2}+\kappa/2$ for $t>0$ and $E(t)=\int_0^t d(u)\dd u$.
+Writing $\lambda_\rho=\rho-1/2$, one has
+\[
+ E(t)=-\sum_\rho\frac{\e^{\lambda_\rho t}-1}{\lambda_\rho^2}
+       +\int_0^\infty
+        \frac{\e^{-5v/2}}{1-\e^{-2v}}\min(t,v)\dd v .
+\]
+Indeed, for $\Rea s>1/2$ its Laplace transform multiplied by $s^2$
+is
+\[
+ -\frac{\zeta'}{\zeta}(1/2+s)-\frac1{s-1/2}-c_0
+ =-\frac{\xi'}{\xi}(1/2+s)
+   +\frac{\psi(5/4+s/2)-\psi(5/4)}2 ,
+\]
+using $\xi(v)=v(v-1)\pi^{-v/2}\Gamma(v/2)\zeta(v)/2$.
+The order-one Hadamard factorization of the even function
+$\xi(1/2+s)$ pairs $\lambda_\rho$ and $-\lambda_\rho$.
+The linear exponential disappears by evenness. There is no central
+zero by the alternating eta series. Differentiation gives the paired
+logarithmic derivative, which agrees with the transformed zero sum
+since $s/(\lambda(s-\lambda))=1/\lambda+1/(s-\lambda)$.
+The transform of $\min(t,v)$ is $(1-\e^{-sv})/s^2$, giving the
+digamma difference. Absolute summability of $|\lambda_\rho|^{-2}$
+justifies the transform of the original sum. Uniqueness on continuous
+functions of exponential order proves the identity.
+
+For $t\ge2$ take $h=\e^{-t}$. Monotonicity of $W$ sandwiches $d(t)$
+between the left and right difference quotients of $E$, with error
+$O(h\e^{t/2})$ for the main term. The integral term has bounded
+derivative. For either difference quotient, using both the derivative
+and endpoint bounds on the exponential gives
+\[
+ \ll \e^{\delta t}\sum_\rho
+   \min\{|\lambda_\rho|^{-1},h^{-1}|\lambda_\rho|^{-2}\}
+ \ll (1+t^2)\e^{\delta t}.
+\]
+The second inequality follows by dyadic zero counting on either side
+of $1/h$. Finally the defining measure of the primitive gives
+\[
+  \int_{(0,t]}\e^{u/2}\,\mathrm{d}\big[d(u)\big]=\Psi(\e^t)-\e^t+1 .
+\]
+Integration by parts proves the asserted upper estimate.
+For $\Theta$ subtract higher powers, which cost
+$O((1+t^2)\e^{t/2})$ by summing over exponents up to $t/\log 2$.
+
+\section{Enclosures for the arithmetic implementation}\label{app:arith}
+The decimal lattice uses directed integer floors and ceilings.
+Inputs for the Euler constant follow from
+$H_{511}-\log512+1/1024+\sum_{j=1}^7 B_{2j}/(2j\,512^{2j})$,
+where $H_n$ here is a harmonic number. The first omitted term is at
+most $3617/(8160\cdot512^{16})$. The bound follows by the alternating
+geometric expansion in the positive integral remainder for the digamma
+function. Machin's formula uses 40 terms per reciprocal arctangent,
+logarithms use 80 terms of the atanh series at modulus at most $1/2$,
+and exponentials use degree 44 after reduction to modulus $1/2$.
+The corresponding errors before undoing the reductions are bounded by
+$5^{-81}/81$, $2(1/2)^{161}/(161(1-1/4))$ and $2/(2^{45}45!)$.
+On $[-4,4]$ the sine and cosine errors are bounded by $4^{98}/98!$.
+For real or imaginary sinc of modulus at most one the bound is $2/43!$.
+Each allowance fits within one unit at all supported scales
+$10^{32}$ through $10^{40}$. Powers and all interval reductions
+propagate the original uncertainties.
+
+On an event-free interval $(u,v)$ with $c=W+\kappa/2$ constant,
+the integral of the squared primitive is
+\[
+ c^2(v-u)-8c(\e^{v/2}-\e^{u/2})+4(\e^v-\e^u).
+\]
+Square roots at prime powers use integer square root bounds. The sieve
+removes composites by their least prime divisors and restores prime
+powers of order at least two once each. The program checks strict
+ordering and separation from the support endpoint.
+
+For the background sum use $f(x)=1/(x+5/4)-
+\Rea(1/(x+5/4+i\omega/2))$. With $J=32$ and $X=J+5/4$,
+the summation from $J$ has integral $\frac12\log(1+\omega^2/(4X^2))$,
+endpoint $f(J)/2$ and corrections
+\[
+ \frac{B_{2j}}{2j}
+ [X^{-2j}-\Rea(X+i\omega/2)^{-2j}],\quad 1\le j\le12.
+\]
+The integrated absolute derivative of order 24 is at most
+$2\cdot23!/X^{24}$. Thus $8\cdot23!/(6X)^{24}$ bounds the remainder.
+The compact product uses the scaled power-sum bounds of
+Section~\ref{sec:poly}, with 12 logarithmic terms and 12 corrections.
+For $p=4l$ the power sum starts at $J+1$, so its first terms are
+$J/(p-1)-1/2$. The sign of the half is essential.
+
+As a separate finite check we use a Schur recursion on Toeplitz lags.
+For lags $t_j$ let $F=t_0+2\sum_{j\ge1}t_j z^j$ modulo $z^n$,
+$A=(F+t_0)/(2t_0)$, $zg=(F-t_0)/(F+t_0)$.
+The coefficient matrix of $(F(z)+\overline{F(w)})/[2(1-z\bar w)]$
+is the Toeplitz matrix. This kernel equals
+$t_0 A(z)\overline{A(w)}[1+z\bar w K_g(z,w)]$ with
+$K_g=(1-g(z)\overline{g(w)})/(1-z\bar w)$. The factors give triangular
+congruences. At each stage $k=g(0)$ must satisfy $|k|<1$ and
+$g$ is replaced by $(g-k)/(z(1-kg))$. Indeed solving for $g$ and
+substituting in $K_g$ gives the same decomposition with factor
+$1-k^2$ and an invertible triangular multiplier. This proves the
+strict test by induction.
+
+For $g=N/D$ the initial coefficients are $(t_1,\ldots,t_{n-1})$
+and $(t_0,\ldots,t_{n-2})$. On a dyadic scale $F_0$, with common
+coefficient error $E$ and leading integer centers $n_0,d_0$, the
+integer multiplier $\hat k$ has error at most
+\[
+ e_k=\left\lceil
+ \frac{|n_0F_0-\hat k d_0|+E(F_0+|\hat k|)}{d_0-E}\right\rceil .
+\]
+Require $d_0>E$ and $|\hat k|+e_k<F_0$. The new numerator drops
+the constant of $N-kD$, and the denominator truncates $D-kN$.
+If $M$ bounds the old centers, the next common error is at most
+$\lceil(E(F_0+|\hat k|)+(M+E)e_k)/F_0\rceil+1$.
+This accounts for a rounded product as well as both input errors.
+The test subtracts the row uncertainty before testing the center.
+The stronger positive margins in the results use \eqref{eq:gram}
+and \eqref{eq:fold} independently of this recursion.
+
+\section{An independent limit argument}
+The continuum exponent can also be proved without zero density.
+Take $F$ from \eqref{eq:spectral}, including the unit-indicator
+multiplier in its weights. Fix an integer $q\ge2$ and define
+$\lambda_z=\e^{iqz}\sinc(z)/2$. When $\delta>0$,
+$r=\max_z|\lambda_z|>0$ is attained on a finite nonempty set $E$
+since $|\lambda_z|\to0$. The remaining supremum $r'$ is strictly
+smaller. On $0\le s\le1$,
+\[
+ 2^{-n}(F*U_1^{*n})(qn+s)
+   =\sum_{z\in E}c_z\e^{izs}\lambda_z^n+O((r')^n).
+\]
+The Gram matrix of the finitely many distinct exponentials on
+$[0,1]$ is positive definite by Vandermonde independence.
+The leading sum therefore has norm at least $C_q r^n$ for every $n$.
+The original supremum on $[(q-1)n,(q+1)n+1]$ dominates the averaged
+norm. Taking $n=\lfloor(T-2)/(q+1)\rfloor$ gives a lower exponent
+at least $\log r/(q+1)$ whenever $r>1$, by the two-indicator test.
+For every fixed location with $d_z>0$, this is eventually at least
+$(qd_z+\log|\sinc(z)/2|)/(q+1)$. Send $q$ to infinity only after
+taking the lower limit in $T$, and then supremize over such locations.
+This avoids any uniform assumption on $C_q$ or on a rightmost zero.

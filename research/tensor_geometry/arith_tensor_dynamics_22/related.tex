@@ -1,0 +1,119 @@
+\section{Related work and scope of the contribution}
+
+\paragraph{Positivity and growth.}
+Weil related zero sums to prime powers and archimedean terms and expressed a
+zero-location condition through positivity of a distribution \cite{Weil52}.
+For the zeta function, the Mellin formulation in \cite[\S3]{BL99}
+makes the test-function hypotheses particularly transparent.
+For even analytic tests, \cite[Proposition~5]{CG21} gives an
+unconditional Fourier formulation. Li's
+criterion uses nonnegative scalar coefficients \cite{Li97}.
+The corollary to Theorem~1 of \cite{BL99} already allows a one-sided
+loss of $C_\varepsilon e^{\varepsilon n}$ for every $\varepsilon>0$
+in that setting. Here the observable is the sum of negative eigenvalue
+magnitudes of a compressed convolution kernel. The growth parameter
+measures separation in logarithmic coordinates.
+
+There is also a close precedent for testing widely separated supports.
+Danesh \cite[Theorem~4]{Danesh26} derives exponential violations of a
+normalized two-interval inequality along arbitrarily large separations
+from a hypothetical off-line zero. The test pair may vary and its
+support widths may shrink subexponentially. A Laplace pole supplies
+the obstruction. Our question concerns a fixed multiplier, the
+magnitude of the repair on a whole interval, and its recovery by a
+prescribed family of uniform sample matrices. These distinctions
+matter when passing from the existence of test functions to a
+computable sequence.
+
+\paragraph{Local kernels.}
+Bombieri \cite{Bombieri00} studied finite truncations of the Weil form,
+including their negative index under a finite-exception hypothesis.
+The number of negative squares belongs to the classical theory of
+indefinite difference kernels \cite{Langer83}. Its value alone
+cannot control the cost of a positive correction. Even a single
+negative eigenvalue can have arbitrarily large magnitude.
+Kre{\u\i}n's interval extension theorem, discussed and reproved in
+\cite{JN15}, gives existence of a positive definite extension from a
+positive definite interval. It gives no reason for that extension to
+agree with the arithmetic function at larger lags.
+
+Suzuki \cite[Theorems~1.2--1.6]{Suzuki23} obtained kernel positivity
+and boundedness criteria using the zeta screw function, including an
+unconditional trace-class assertion. The connection to a de Branges
+space in \cite[Theorem~1.1]{Suzuki25} assumes RH. Subsequent preprints
+study spectral variation of the restricted Weil form
+\cite[Theorem~1.3]{Suzuki26a} and uniform bounds for diagonal values
+of local reproducing kernels \cite[Theorem~1.3]{Suzuki26b}.
+Conrey and Li \cite{CL00} give counterexamples to particular
+stronger positivity conditions proposed in the de Branges program.
+Mittermeier \cite{Mittermeier26} describes enclosures for continuous
+families of finite Gram tests of the screw function. A uniform bound
+on the negative trace of an integral operator requires a separate
+transfer argument.
+
+\paragraph{Concentration and spectral models.}
+Slepian and Pollak \cite{SP61} identified the eigenfunctions of the
+finite Fourier transform. Landau and Pollak \cite{LP61} used them to
+optimize simultaneous concentration in time and frequency. Connes
+and Consani \cite{CC21} brought prolate functions and Hermitian
+Toeplitz matrices into the analysis of the archimedean Weil term.
+The spectral triples of Connes, Consani and Moscovici \cite{CCM25}
+pursue a Hilbert--P{\'o}lya approach via rank-one perturbations of
+scaling operators. Our operator is a compression of a prescribed
+kernel. Its spectral expansion uses the zeros and supplies no
+independent realization of them as the spectrum of a self-adjoint
+generator.
+
+\paragraph{Discretization and stability.}
+The variational formula for the trace of a positive part is standard
+\cite[eqs.~(6)--(7)]{ANV08}. Applied to the negative of a self-adjoint
+operator it quantifies the cost of repair. Trace-class projection
+methods also underlie numerical Fredholm theory \cite{Bornemann10}.
+A fixed-symbol spectral distribution theorem of the kind studied
+by Parter \cite{Parter86} does not by itself control extremes as
+both mesh and horizon vary. For equispaced approximation the distinction
+between ordinary polynomial least squares and regularized frames is
+important \cite{AS23}. Here one must bound both the approximation
+error and the amplification of a positive correction.
+
+The generalized Schur algorithm propagates displacement generators
+through triangular factorization \cite{KS95}. Bojanczyk and coauthors
+\cite[Corollary~5.5]{BBHS95} analyze backward error for positive
+definite Toeplitz inputs, including the Bareiss algorithm.
+Chandrasekaran and Sayed \cite{CS96} study stability and breakdown
+of generalized Schur recursions. To \emph{prove} definiteness from
+uncertain entries, a test must also account for the original enclosure
+and justify the sign of the resulting lower bound.
+
+\paragraph{Fourier computation.}
+Local Taylor expansion with FFTs goes back at least to Anderson and
+Dahleh \cite{AD96}. The grid moments in
+\cite[eqs.~(7)--(9)]{Colombi09} specialize in one dimension to the
+Fourier--Taylor construction used here. Ruiz-Antol{\'i}n and
+Townsend \cite{RT18} give a low-rank treatment of the nonuniform
+transform. In analytic number theory, Platt
+\cite[Lemma~3.3 and Appendix~B]{Platt17} grouped logarithms and used
+Taylor expansions and discrete convolutions with rigorous errors.
+The contribution here is to carry the bounds from the prime-power
+atoms through the integer transform, the correction for periodization
+and the final trace inequality. A finite-height verification
+\cite{PT21} and a zero-counting bound \cite{HSW22} provide very
+different information from those arithmetic enclosures.
+
+\paragraph{External results and logical dependence.}
+Alp{\"o}ge announced a Lean proof with Claude in November 2026
+\cite{Alpoge26}. The joint Lean FRO and Mathlib Initiative statement
+and Sutherland's verification record describe comparison against
+Mathlib's RH statement and independent replay \cite{Lean26,Sutherland26}.
+OpenAI's December release on Dedekind zeta functions
+\cite{OpenAI26} also includes classical RH as an explicit Lean
+target. Sutherland and Rubinstein report successful independent
+checks of the release \cite{SutherlandERH26,Rubinstein26}. These
+reports concern the formal statements and proofs. We have not
+rebuilt those external libraries. Taking classical RH from either
+source makes every visible spectral location real and gives zero
+repair immediately. We keep this external corollary separate from
+the arithmetic estimates and the proof of the reduction. The
+contribution under study is the quantitative reduction and its
+reproducible finite and continuum bounds. We make no claim of
+priority for a positivity criterion or of an independent proof of RH.

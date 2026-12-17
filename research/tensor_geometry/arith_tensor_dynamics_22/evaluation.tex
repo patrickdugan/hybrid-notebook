@@ -1,0 +1,141 @@
+\section{An arithmetic algorithm without a prime sieve}\label{sec:poly}
+The dimension of a grid does not control the cost of filling it.
+Here we use the same kernel as in the exponent theorem but change the
+periodization. This section proves a complexity bound. The experiments
+in the subsequent sections use the smaller practical constants of an
+explicit prime sieve.
+
+\begin{proof}[Proof of Theorem~\ref{th:cost}]
+Use $K=G*\mu,\ D=HS$ in \eqref{eq:arithmetic}. In this proof $b$
+denotes precision. Put $\lambda=3/2$, let $M>T+3$ be a period, and
+write $\omega_k=2\pi k/M$. Periodize $\phi(y)=\e^{-\lambda y}K(y)$
+and insert its Fourier series in
+$\e^{\lambda x}\sum_{n\ge2}\Lambda(n)n^{-2}
+ \sum_{j\in\Z}\phi(x+jM-\log n)$.
+The $j=0$ image equals $L_K(x)$ exactly. The series becomes
+\begin{equation}\label{eq:tilt}
+ \frac{\e^{\lambda x}}{M}\sum_{k\in\Z}
+ D(\omega_k+i\lambda)
+ \left(-\frac{\zeta'}{\zeta}(2-i\omega_k)\right)
+ \e^{-i\omega_k x}.
+\end{equation}
+Both interchanges are justified by fourth-power strip decay and
+$\sum_{n\ge2}\log(n)n^{-2}<2$. In particular the Dirichlet series is
+used in its half-plane of absolute convergence. For $x=\pm t$ no
+negative image contributes. The $j$th positive image requires
+$\log n\ge X=x+jM-\ell>2$. By comparison with an integral the tail
+of $\sum(\log n)n^{-2}$ is at most $2(X+1)\e^{-X}$.
+Using $\|K\|_\infty\le40$ and summing the geometric first moment,
+the two series together incur error at most
+$10^4(T+M+1)\e^{T/2-M}$.
+
+For the gamma term sample its real symbol directly on the same
+frequency grid with factor $1/M$. Outside the support the gamma term
+is a sum of exponentials starting at $5/2$ as in the proof of
+Theorem~\ref{th:variance}. Its absolute value at $|x|>\ell$ is at most
+$5\e^{-5(|x|-\ell)/2}/(1-\e^{-2(|x|-\ell)})$.
+Thus the periodization converges locally uniformly. Integrating over
+one period identifies its Fourier coefficients, which are absolutely
+summable. The other images cost at most
+\[
+ \frac{10\e^{-5(M-T-\ell)/2}}
+ {(1-\e^{-2(M-T-\ell)})(1-\e^{-5M/2})}.
+\]
+The zero modes in these three series must be retained.
+
+Take $M=d=32(T+b+2)$ and $K_0=32Md^2$. Each image budget is less
+than $2^{-b-6}$. For $|k|>K_0$ we have $|\omega_k|\ge128d^2$.
+For $|y|\le3/2$ the first $d$ sinc pairs and the fixed spline give
+$|D(\omega_k+iy)|\le2^{21}|\omega_k|^{-4}4^{-d}$.
+The gamma symbol is bounded by $16(1+|\omega_k|)$ by subtracting
+$\psi(1/4)$ in its defining series. The logarithmic derivative has
+modulus at most 2. Since
+$M^{-1}\sum_{|k|>K_0}|\omega_k|^{-3}\le M^2/((2\pi)^3K_0^2)$,
+the combined Fourier error is at most $2^{30}\e^{3T/2}4^{-d}<2^{-b-6}$.
+Only $O((T+b)^3)$ frequencies remain.
+
+For clarity we detail why their evaluation, including cancellation
+against large external factors, has polynomial bit cost. Set
+\[
+ \Omega=256d^2,\quad
+ R_*=4M+\lceil\log_2(\Omega+10)\rceil+64,\quad
+ J=64(R_*+\Omega+10).
+\]
+All retained frequencies have modulus at most $\Omega$.
+Use Euler--Maclaurin through order $2R_*$ at $J$. The periodic
+Bernoulli polynomial divided by $(2R_*)!$ is bounded by $4/6^{2R_*}$
+from its Fourier series. On the disk of radius $1/2$ about
+$s=2-i\omega_k$, the remainder for $\zeta(v)$ is bounded by
+\[
+ \frac{4|(v)_{2R_*}|J^{1-\Rea v-2R_*}}
+ {6^{2R_*}(\Rea v+2R_*-1)}\le4\cdot64^{-2R_*}.
+\]
+Here $(v)_j$ is a rising factorial. Differentiate the finite formula
+by the product rule. Cauchy's estimate doubles the error for the
+derivative at the center. The inverse Euler product bounds
+$|1/\zeta(s)|<2$, so the quotient is stable. See also \cite{Johansson13}.
+For $\psi(u)$, $u=1/4+i\omega_k/2$, use the finite recurrence to
+$J+u$ and the expansion of the logarithmically regularized harmonic sum.
+The error is at most
+$4(2R_*-1)!/[6^{2R_*}(J+1/4)^{2R_*}]$.
+
+For $S$, evaluate the first $J$ pairs directly. Put
+$Y=z/(64J^2)$ and $q=|Y|^2/9$. The log of the remaining product is
+\[
+ -\sum_{l=1}^{R_*}\frac{2\zeta(2l)}{l\pi^{2l}}Y^{2l}
+                    \sum_{j>J}(J/j)^{4l}
+ \quad\text{up to}\quad
+ \frac{4Jq^{R_*+1}}{(R_*+1)(4R_*+3)(1-q)}.
+\]
+This follows by the sine product and integral comparison, with the
+logarithm taken only in a disk about one. The coefficients are rational
+by formal expansion of $\log\sinc$. Euler--Maclaurin on the scaled
+inner sum with exponent $p=4l$ has error bounded by
+$4(p)_{2R_*-1}/(6^{2R_*}J^{2R_*-1})$. Here $p+2R_*\le6R_*$
+and $|z|<J$. These estimates give absolute symbol errors below
+$2^{-4R_*}$ after exponentiation and division, hence error below
+$2^{-b-6}$ after multiplying and summing all retained terms.
+
+The resulting finite expressions use polynomially many gates. Factorials,
+rising factorials, rational Bernoulli coefficients and their partial
+products have polynomial bit length or polynomial log magnitude.
+All nonzero sinc arguments have modulus at least $1/(64MJ^2)$,
+and zero is treated by its removable value. The calculation never
+divides by a sine. All divisors have inverse bounded by $2^P$ and
+log arguments lie above $2^{-P}$ for some computable polynomial $P$
+of the input sizes. Enlarge $P$ to bound the log magnitudes of
+intermediates and the \emph{absolute} sizes of exponential and sine
+arguments. Taylor evaluation on $|v|\le P$ with $8(P+p+1)$ terms
+suffices for $p$ bits by the exponential remainder. Power-of-two
+reduction and the atanh series handle logarithms. These rational
+computations have polynomial cost.
+
+Use outward dyadic arithmetic, doubling precision on a failed
+domain check or an exceeded size bound, with slack one for argument
+sizes and a factor two for magnitudes. Near the exact values each gate
+amplifies widths by at most $2^{O(P)}$. Induction over $g$ gates bounds
+widths by $2^{-p+O(gP)}$, so polynomial precision suffices to keep all
+neighborhoods valid and obtain width $2^{-b-3}$. Take the real midpoint
+and round to $b$ bits. Including the four analytic errors leaves total
+error below $2^{-b}$. A detailed implementation-independent derivation
+is in the accompanying complexity appendix.
+
+Finally, under RH every sample modulus is bounded by $\bs(0)$.
+Rounding can cost $1/4$ in the comparison. Conversely acceptance gives
+true maximum at most $\bs(0)+3/4$. The limit in
+Theorem~\ref{th:repair} forces $\delta=0$ if this occurs on any
+unbounded sequence. The lag bit lengths and the number of lags are
+polynomial in $T$, as required.
+\end{proof}
+
+The same algorithm gives a rational decision for the original
+left-endpoint matrix with $n$ rows. Approximate each lag to
+$\epsilon=2^{-\lceil\log_2(2nT)\rceil}$ and call the resulting matrix
+$A$. Its operator error is at most $n\epsilon$. The exact rational
+test $A+n\epsilon I\ge0$ is necessary under RH and implies
+$\nt(M)/m\le2nT\epsilon\le1$ upon acceptance. Exact symmetric
+elimination with reduced fractions has polynomial bit cost by the
+bordered-minor identity and the determinant bound. A zero diagonal with
+a nonzero off-diagonal already witnesses indefiniteness. These are
+decisions with slack. No separation estimate for an exact eigenvalue
+of a transcendental matrix is required.

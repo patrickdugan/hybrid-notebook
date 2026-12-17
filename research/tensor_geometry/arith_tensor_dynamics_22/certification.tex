@@ -1,0 +1,293 @@
+\section{Certified Fourier synthesis from primes}\label{sec:arith}
+For the experiments use $K_*=G*\mu$ and $D=HS$. We now reserve $K$
+for a Fourier cutoff. Let $\pi_{\log}$ put mass
+$\Lambda(n)/\sqrt n$ at both $\pm\log n$. Put
+\[
+ \kappa=\log\pi-\psi(1/4),\quad c_0=2-\kappa/2,\qquad
+ \nu=\pi_{\log}-\e^{|u|/2}\dd u-2c_0\delta_0 .
+\]
+The identity $K_* *(\e^{|\cdot|/2}+\e^{-|\cdot|/2})=0$ follows from
+$D(\pm i/2)=0$. The transform of the decaying exponential is
+$(r^2+1/4)^{-1}$. The digamma recurrence therefore rewrites
+\eqref{eq:arithmetic} as $\bs=P-K_* *\nu$, where
+\begin{align*}
+ \widehat P(r)&=D(r)p(r),\qquad
+ p(r)=\Rea\psi(5/4+ir/2)-\psi(5/4)
+      =\sum_{j\ge0}\frac{2r^2}{r_j(r_j^2+r^2)},\quad r_j=2j+5/2,\\
+ P(t)&=\int_0^\infty
+ \frac{\e^{-5v/2}}{1-\e^{-2v}}\,[2K_*(t)-K_*(t+v)-K_*(t-v)]\dd v.
+\end{align*}
+Integrating $2(1-\cos(rv))$ against the geometric series proves both
+identities. Near zero the bound by $r^2v^2$ and integrability of
+$r^2D(r)$ justify interchange. The unshifted formula uses $1/2$
+instead of $5/2$ and an additional constant multiple of the kernel.
+In particular $P$ is positive definite.
+
+\subsection{Exact compensation and the image correction}
+Let $U$ be the horizon used for arithmetic, $R=U+9/16$, $L=2R$,
+$\omega_k=\pi k/R$. Define the odd primitive by its value for $u>0$,
+\[
+ d(u)=\sum_{\log n\le u}\Lambda(n)/\sqrt n-2\e^{u/2}+\kappa/2 .
+\]
+Its periodic derivative on $(-R,R)$ is precisely $\nu$ restricted
+to that interval plus the jump $-2d(R-)\delta_{[R]}$.
+It has zero total mass. For $|t|\le U$, periodic convolution against
+$K_*$ agrees with the original convolution since each noncentral
+translate and the jump are at distance at least $\ell$.
+The resulting real coefficients before multiplication by $D$ are
+\begin{align*}
+ v_k={}&2\sum_{\log n<R}\frac{\Lambda(n)}{\sqrt n}
+                   \cos(\omega_k\log n)
+ -\frac{(-1)^k\e^{R/2}-1}{1/4+\omega_k^2}
+ -2c_0-2(-1)^kd(R-).
+\end{align*}
+For $t>\ell$, $P(t)=\sum_{j\ge0}c_j^*\e^{-r_j t}$, with
+$0\le c_j^*=-D(ir_j)\le\e^{\ell r_j}$.
+Indeed $2\cosh(br_j)-2\cosh(b/2)\le\e^{br_j}$, and the remaining
+factors are probability transforms. Summing both sets of images now gives
+\begin{align}
+ \bs(t)&=L^{-1}\sum_{k\ge1} b_k\cos(\omega_k t)-A(t),&
+ b_k&=2D(\omega_k)(p(\omega_k)-v_k),\label{eq:period}\\
+ A(t)&=\sum_{j\ge0}\frac{c_j^*}{1-\e^{-r_jL}}
+       \big(\e^{-r_j(L-t)}+\e^{-r_j(L+t)}\big).\nonumber
+\end{align}
+The $k=0$ coefficient vanishes. Absolute summability follows by spline
+decay and $p(r)=O(\log(2+|r|))$. The positive values of $A(t)$
+do not make it a positive kernel. Even a single cosh term on two
+distinct points has negative determinant.
+
+\subsection{Taylor moments and outward transforms}
+Enumerate prime powers by a segmented sieve. Cache intervals for
+$\log p$, $x=\log(p^l)$, $\sqrt{p^l}$ and $w=\log(p)/\sqrt{p^l}$,
+retaining $p,l$ and the integer power. At a power-of-two cutoff $K$,
+use $N=2K$ bins, choosing $j$ near $Nx/L$ and enclosing
+$\phi=2\pi K(x/L-j/N)$. For moments
+$A_m(j)=\sum w\phi^m/m!$ in each bin the unnormalized positive DFT gives
+\[
+ \sum w\e^{i\omega_k x}
+ =\sum_{m=0}^D i^m(k/K)^m\widehat A_m(k)+E_k,\qquad
+ |E_k|\le\frac{\sum w}{(D+1)!}\left(\frac{8k}{5K}\right)^{D+1}.
+\]
+In this display $D$ is degree. The code verifies $|\phi|\le8/5$.
+The remainder follows by the integral Taylor formula along the real
+phase. For a packed transform $Z$ of $A_{2l}+i A_{2l+1}$,
+the half-sum of $\Rea Z(k)$ and $\Rea Z(-k)$ recovers the even
+real part, and half the reverse difference recovers the odd imaginary
+part. The number of interval moment updates is $(D+1)P_0$ for $P_0$
+atoms. The transform takes $O(DK\log K)$ butterflies in addition to
+enumeration, special functions and direct audits. These are operation
+counts, with integer sizes depending on the specified accuracy.
+
+The fixed-point radix-two FFT uses a blockwise Euclidean error in
+integer units. With lattice scale $S_0$, twiddle error $e$, and
+maximum odd input coordinate sum $M$, both butterfly outputs have error
+at most $E_1+E_2+\lceil Me/S_0\rceil+2$. This follows by adding
+and subtracting the exact unit root times the rounded odd input.
+The twiddle recurrence is reanchored every 128 steps, with the same
+argument and input magnitude at most $2S_0$. Input radii sum after
+extraction of the real transforms. Selected frequencies are also
+summed directly. Appendix~\ref{app:arith} gives the elementary and
+special-function enclosures.
+
+\subsection{Tail bounds with and without residue classes}\label{sec:tail}
+By Parseval for the primitive define
+\[
+ E_K=L\int_{-R}^R |d(u)|^2\dd u-
+      2\sum_{k=1}^K v_k^2/\omega_k^2
+     =\sum_{|k|>K}v_k^2/\omega_k^2 .
+\]
+Let $C_4=(2\cosh(1/8)+2)(16R/\pi)^4$ and
+$F_a=\prod_{j=1}^a(64j^2/\omega_K)^2$. Then
+$D(\omega_k)\le C_4 k^{-4} F_a(K/k)^{2a}$ for $k>K$.
+Cauchy--Schwarz and the integral test bound
+$\sum_{|k|>K}D(\omega_k)|v_k|$ by $(\pi/R)U_a$ where
+\[
+ U_a=F_a\sqrt{\frac{2E_K C_4^2}{(5+4a)K^5}} .
+\]
+The code uses $U_a$ alone for the coarser bound since $R>\pi$
+throughout the campaign. For the background take
+$C=4/5+\log(1+\omega_K/(5/2))$. Isolating the first digamma term and
+integrating the remaining decreasing summands gives
+$p(\omega_k)\le C+\log(k/K)$. Integrating this envelope times the
+inverse power gives the two-sided bound
+\[
+ \frac{2 F_a C_4}{K^3}
+ \left(\frac{C}{3+2a}+\frac1{(3+2a)^2}\right).
+\]
+Minimize the two bounds separately over $0\le a\le20$.
+The sum divided by $L$ bounds the pointwise tail.
+Only the prime part can cost negative trace, since all real-frequency
+background coefficients give positive Gram terms.
+
+For a full period sampled at $P_g$ equally spaced points the plane
+waves of distinct residues modulo $P_g$ are orthogonal and have
+squared norm $P_g$. In each residue the sum of $|k|^{-6-4a}$ over
+$|k|>K$ is at most
+\[
+ 2K^{-6-4a}\left(1+\frac{K}{P_g(5+4a)}\right)
+\]
+by keeping the first term on each half-line and integrating with
+spacing $P_g$. Applying Cauchy--Schwarz in that class with the entire
+$E_K$ therefore bounds the operator cost of the negative tail by
+\begin{equation}\label{eq:fold}
+ \beta=\frac{P_g}{L}\frac{\pi}{R} U_a
+              \sqrt{\frac{5+4a}{K}+\frac1{P_g}} .
+\end{equation}
+Compression preserves the bound on any subset of these nodes. This
+saves a factor compared with charging the absolute tail on each row.
+
+For $U=16$ we sharpen \eqref{eq:fold} further. Let
+\[
+ C_*=\sup_{k>K}(K/k)^a\sin^4(\omega_k/16)
+                  \prod_{j=1}^a\sin^2(\omega_k/(64j^2)).
+\]
+Retaining these numerators replaces $(K/k)^{2a}$ in the bound on
+$D$ by $C_*(K/k)^a$. Hence the right side of \eqref{eq:fold} becomes
+\[
+ \frac{P_g}{L}\frac{\pi}{R} U_a C_*
+ \sqrt{(5+4a)\left(\frac1K+\frac1{P_g(5+2a)}\right)} .
+\]
+Beyond $2K$ use $2^{-a}$ for the supremum. In each block
+$[k,k+16]\subset[K,2K]$, use $(K/k)^a$ times the product of
+independent sine bounds. Each $|\sin(jx)|$ for $k\le j\le k+16$
+is bounded by $\min(1,|\sin((k+8)x)|+8|x|)$.
+This refinement uses no information about the signs of the prime sums.
+
+\section{A common Gram factor for the signed modes}\label{sec:gram}
+Let $Z$ be the down shift in dimension $n$ and
+$\mathcal D(X)=X-ZXZ^\top$. The rank-two displacement of a Toeplitz
+matrix permits a certificate with quadratic work and linear storage.
+Take integer lags $t$ representing a matrix at scale $F=2^{160}$,
+including any chosen diagonal shift, with $t_0>0$. If $C$ is their
+integer Toeplitz matrix then
+\[
+ \mathcal D(t_0 C)=u_0u_0^\top-v_0v_0^\top,\qquad
+ u_0=t,\quad v_0=(0,t_1,\ldots,t_{n-1})^\top .
+\]
+Peeling $u_i u_i^\top$ replaces $u_i$ by $Zu_i$ in the signed
+displacement. Rotate $x=Zu_i,\ y=v_i$ to
+$((ax-by)/A,(ay-bx)/A)$, $A=F^2$. With leading active values
+$d,e$, require $d>0,\ d^2>e^2$, and choose $a,b$ by rounding
+$(d,e)A^2/\lfloor A\sqrt{d^2-e^2}\rfloor$ toward zero.
+The signed Gram difference scales by $(a^2-b^2)/A^2$ exactly.
+Floor both output columns, forcing the leading second entry to zero
+after checking $|ae-bd|\le A$. All inactive prefixes are zero.
+If $M,N$ bound the absolute coordinates before and after rounding
+the stage (input and final output respectively), the maximum
+entrywise displacement error is at most
+\[
+ \left\lceil 2M^2|a^2-b^2-A^2|/A^2\right\rceil+4N+2 .
+\]
+Indeed the two rounded products in each signed difference each cost
+at most $2N+1$. Sum the stage bounds to $E$. At the end $Zu_{n-1}$
+and $v_{n-1}$ vanish. The inverse displacement sums at most $n$
+shifted copies. A row bound then gives
+\begin{equation}\label{eq:gram}
+ \left\| C/F-\frac1{t_0 F}\sum_{i=0}^{n-1}u_i u_i^\top\right\|_{\rm op}
+ \le \frac{n^2 E}{t_0 F}.
+\end{equation}
+This backward estimate does not presume definiteness. A failed
+pivot leaves the test undecided.
+
+For the strict tests use the lower endpoint of each $b_k$ in
+\eqref{eq:period}. Every missing increment multiplies a positive
+cosine Gram matrix, so this is a lower bound in the matrix order.
+Subtract the enclosed infinite alias and center the lags. If the
+maximum lag radius is $e_0$, the attempted subtracted diagonal
+margin $s$ yields
+\[
+ \lambda_{\min}\ge s-ne_0-\frac{n^2 E}{t_0F}-\beta.
+\]
+For the nested grids use $P_g=128L$ in \eqref{eq:fold}.
+An independent control centers intervals for the entire matrix
+including both Fourier tails. Its more conservative row test need
+not pass at the same margin.
+
+\section{Reconstruction on a padded grid}\label{sec:padded}
+We approximate the operator on $[0,T]$, $T=12$, using the period
+for $U=13$. Write $h=L/P_g$ and choose
+$n=\lceil T/h\rceil+2d+1$, with $W=(n-1)h\le U$.
+Use the nodes $(i-d)h$, $0\le i<n$. Every cell meeting $[0,T]$
+has the same centered interpolation rule, including the two boundary
+cells. All needed lags are in the certified interval.
+
+\begin{lemma}[All-order contraction]\label{lem:stencil}
+For $0\le v\le1$ let $w_j(v)$ be Lagrange weights on
+$j=1-d,\ldots,d$ and $g(\theta)=\sum_j w_j(v)\e^{ij\theta}$.
+Then $|g|\le1$ on $\R$ and for $0\le\theta\le\pi$,
+\[
+ |g(\theta)-\e^{iv\theta}|\le4d\sin^{2d-1}(\theta/2).
+\]
+\end{lemma}
+\begin{proof}
+Set $H_0=\e^{-i\theta/2}g$ and $a=v-1/2$. Expanding the binomial
+$(\e^{i\theta}-1)^{2d-1}$ in the derivative of $g$ after subtracting
+$ivg$ gives
+\[
+ H_0'=iaH_0-f,\qquad
+ f(\theta)=\frac{|\prod_j(v-j)|}{(2d-1)!}
+               (2\sin(\theta/2))^{2d-1}\ge0 .
+\]
+The initial value is one and $H_0(\pi)$ is purely imaginary.
+For $0<a<1/2$, variation of constants gives
+$\cos(a\pi)=\int_0^\pi f(s)\cos(a(\pi-s))\dd s$.
+Multiply by $\tan(a\pi)$ and use monotonicity of the tangent to see
+that $\Ima H_0(\pi)\ge0$. Reflection treats $a<0$, symmetry treats
+$a=0$, and the endpoints interpolate exactly. Solving backwards,
+\[
+ \Rea H_0(t)=\Ima H_0(\pi)\sin(a(\pi-t))
+       +\int_t^\pi f(s)\cos(a(s-t))\dd s\ge0 .
+\]
+Thus $(|H_0|^2)'=-2f\Rea H_0\le0$ on $[0,\pi]$. Conjugation
+and periodicity suffice elsewhere. Pairing the nodes about $1/2$
+shows the product is maximal there, with value
+$((2d)!/(4^d d!))^2\le(2d)!/4^d$. Integrating $f$ forward now
+gives the error bound.
+\end{proof}
+
+Let $\Phi$ map samples to this interpolant on $[0,T]$.
+Parseval gives $\sum w_j(v)^2\le1$, hence
+$\tr(\Phi\Phi^*)\le T$. More strongly, for zero-extended samples
+$b$, the convolution for each $v$ is contractive on $\ell^2(\Z)$
+by the same symbol estimate. Integration gives
+$\|\Phi b\|_2^2\le h\sum|b_j|^2$. A diagonal correction $\alpha I$
+therefore costs at most $T\alpha$ after reconstruction.
+
+For each real wave $e$, write $g=\Phi(e|_{\rm grid})$.
+Both norms are at most $\sqrt T$. The negative part of either sign of
+$\op{e}{e}-\op{g}{g}$ costs at most $T$ by dropping the positive
+term, or $2\sqrt T\|e-g\|_2$ by splitting the difference.
+For $2k<P_g$ use the conservative cost factor
+$q_k=\min(1,16d\sin^{2d-1}(\pi k/P_g))$ relative to $T$.
+Otherwise use $q_k=1$. The alias terms require a separate argument.
+For $r\ge5/2$, the true and reconstructed exponentials have norms
+at most $\sqrt T$ times their padded maxima since
+$h/(1-\e^{-2rh})\le h+1/(2r)<T$. The opposite maxima multiply
+to $\e^{rW}$. At the first three rates, interpolation error is at most
+$(7h)^{2d}$ times each maximum by the divided-difference bound.
+Multiplying by the image coefficients cancels $\e^{rW}$ since
+$\e^{-r(L-W-\ell)}/(1-\e^{-rL})<1$. The six rank-one terms thus
+cost at most $18T(7h)^{2d}$. For the remaining rates set
+\[
+ a_{\rm rem}=\frac{2\e^{-r_3(L-U-\ell)}}
+ {(1-\e^{-r_3 L})(1-\e^{-2(L-U-\ell)})}.
+\]
+Summing the products of norms for both true and reconstructed
+terms costs at most $2Ta_{\rm rem}$.
+
+With $I_k$ the intervals for $b_k$ and $u_k=\sup I_k$, synthesize
+the upper-coefficient polynomial by an enclosed FFT. Subtract the
+alias and certify its sample matrix with diagonal correction $\alpha$
+including all grid and displacement allowances. Replacing the upper
+coefficients by exact values costs at most $T\sum |I_k|/L$ directly
+in the continuum, with $|I_k|$ denoting interval length. Consequently
+\begin{equation}\label{eq:budget}
+ \boxed{\displaystyle
+ \nt(Q_T(\bs))\le T\alpha+
+ \frac{T}{L}\left(\sum_{k=1}^K(q_k|u_k|+|I_k|)+U_a\right)
+ +18T(7h)^{2d}+2Ta_{\rm rem}.}
+\end{equation}
+One may use $\max_{x\in I_k}|x|$ for $|u_k|$. The midpoint control
+instead encloses the exact coefficients in the grid error and omits
+the separate width charge. The distinction is important because a
+row budget amplifies a common coefficient error by $n$.

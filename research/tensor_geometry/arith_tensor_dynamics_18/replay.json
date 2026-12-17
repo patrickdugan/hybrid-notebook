@@ -1,0 +1,58 @@
+{
+  "schema": "ATD-18-remote-replay/v1",
+  "source_commit": "b16517497246cbb9fae372835aa39ad7b17c3483",
+  "execution": "V8 entry functions on fetched pinned inputs",
+  "receipts": [
+    {
+      "name": "coefficients",
+      "source_blob": "4e21aecb512b9ad4b6be6af8026d4e1ace187be7",
+      "receipt_blob": "9abc0c6b626558939128c60d1a77f98abca56261",
+      "checks": 151038,
+      "byte_identical": true
+    },
+    {
+      "name": "smoother",
+      "source_blob": "ae4fc6e3db4fd9ba5d2cc8d29666525c7af02a59",
+      "receipt_blob": "88741e2e759998b1820e3f49ec618fe49c709c92",
+      "checks": 16436,
+      "byte_identical": true
+    },
+    {
+      "name": "padding",
+      "source_blob": "c5069980f6e6e57150c5fdfe129b2e416b9bc0ff",
+      "receipt_blob": "cbc18b1743168918439f3ee622b63dc53034c90e",
+      "checks": 9,
+      "byte_identical": true
+    },
+    {
+      "name": "positivity",
+      "source_blob": "a7c2229ca314f6b8f06b31b907b2c900b3988aa6",
+      "receipt_blob": "0dabdcb3a0b610cc7730143dbe9d31e881d1c018",
+      "checks": 9,
+      "byte_identical": true
+    },
+    {
+      "name": "repair",
+      "source_blob": "5f9f08e8d955cc49d4706bf9f0cadef127691e73",
+      "receipt_blob": "18677f16d945d81bb90742b2236ec9132cebf9c3",
+      "checks": 393234,
+      "byte_identical": true
+    },
+    {
+      "name": "boundary",
+      "source_blob": "642353945f8faad1e19b0d5926d34bf964e9b8c7",
+      "receipt_blob": "26da5ad64663726c64f965910be212c0671b11b3",
+      "checks": 42656,
+      "byte_identical": true
+    },
+    {
+      "name": "finite",
+      "source_blob": "0c71c30efdf0043730b31f85aa9a96f7b89c4e49",
+      "receipt_blob": "fde9cb11e3e51e7a45e7f5b2df9b6e89f7418997",
+      "checks": 6,
+      "byte_identical": true
+    }
+  ],
+  "new_checks": 603388,
+  "cumulative_checks": 1895650
+}

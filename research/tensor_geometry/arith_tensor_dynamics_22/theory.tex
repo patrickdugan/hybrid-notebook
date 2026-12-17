@@ -1,0 +1,212 @@
+\section{From the explicit formula to positive repair}\label{sec:kernel}
+Let $U_a$ be uniform probability on $[-a,a]$, interpreted also as
+its density. For now $a=1/16,\ b=1/4$ and $g=U_a^{*4}$. We use the
+positive exponential in the forward Fourier transform. Set
+\begin{align*}
+ G(u)&=2\cosh(b/2)g(u)-g(u-b)-g(u+b),\\
+ H(z)&=\widehat G(z)=\sinc^4(az)\,[2\cosh(b/2)-2\cos(bz)],\\
+ \mu&=\mathop{*}_{j\ge1}(U_{\alpha_j}*U_{\alpha_j}),\qquad
+ S(z)=\widehat\mu(z)=\prod_{j\ge1}\sinc^2(\alpha_j z),\quad
+ \alpha_j=(64j^2)^{-1}.
+\end{align*}
+Here $\sinc(v)=\sin(v)/v$ with value one at zero. The random series of
+independent summands defining $\mu$ converges absolutely since the sum
+of the radii is $\pi^2/192<1/16$. On compact subsets of $\C$ the
+deviations of the factors from one are $O(j^{-4})$. The product is
+entire and, by taking logarithms in its tail, has only the zeros of
+its factors. Its real values are nonnegative. The extra zeros introduced
+by the difference in $H$ lie at $2\pi k/b\pm i/2$. Thus $H$ and $HS$
+retain every nonreal point of the open strip $|\Ima z|<1/2$. We use
+the classical zero-free boundary of the zeta strip.
+
+For $(K,D)=(G,H)$ or $(G*\mu,HS)$ define $F=B$ or $F=\bs$,
+respectively, by the following arithmetic formula. In both cases $K$
+has support in $[-\ell,\ell]$ with $\ell=9/16$.
+\begin{align}
+ L_K(t)&=\sum_{n\ge2}\frac{\Lambda(n)}{\sqrt n}K(t-\log n),\nonumber\\
+ F(t)&=\frac1{2\pi}\int_{\R}D(r)
+    [\Rea\psi(1/4+ir/2)-\log\pi]\,\e^{-irt}\dd r
+    - L_K(t)-L_K(-t).\label{eq:arithmetic}
+\end{align}
+Here $\psi=\Gamma'/\Gamma$. The sum ends by $n=\exp(|t|+\ell)$.
+The explicit formula \cite[Prop.~5]{CG21} applied to $D(z)\cos(tz)$
+gives
+\begin{equation}\label{eq:spectral}
+ F(t)=\sum_\rho D(z_\rho)\e^{iz_\rho t}=\sum_z c_z\e^{izt}.
+\end{equation}
+Indeed the transform in that source at $u/(2\pi)$ is
+$\pi[K(u-t)+K(u+t)]$, the pole terms vanish since $D(i/2)=0$,
+and symmetry replaces the cosine by the exponential. The test is
+even and entire with decay $O_t((1+|\Rea z|)^{-4})$ on bounded
+horizontal strips. Reality and evenness follow by symmetry. We collect
+multiplicities at identical points in $c_z$ and omit zero coefficients.
+The zero count $N(Y)=O(Y\log(2+Y))$ \cite{HSW22} gives
+$\sum_z(1+|z|^2)|c_z|<\infty$, hence normal convergence on compact
+real intervals. Under RH the retained weights are all positive.
+
+For $e_z(x)=\e^{izx}$, the rank-one term is
+$c_z\op{e_z}{e_{\bar z}}$. The opposite growth directions matter.
+The product of the two norms is at most $T\e^{|d_z|T}$ on $[0,T]$,
+or $n\e^{|d_z|T}$ on $n$ sample points. Consequently the operator
+series converges in trace norm, its trace is $TF(0)$ and
+\begin{equation}\label{eq:mass}
+ \norm{Q_T(F)}_1\le T\e^{\delta T}\sum_z|c_z|,\qquad
+ \norm{M_{T,m}(F)}_1\le n\e^{\delta T}\sum_z|c_z|.
+\end{equation}
+The subscript 1 on operators denotes trace norm. For self-adjoint $A$,
+\begin{equation}\label{eq:dual}
+ \nt(A)=\sup_{0\le X\le I}-\tr(XA)
+       =\min_{R\ge0,\ A+R\ge0}\tr R .
+\end{equation}
+The negative spectral projection attains the supremum, and $A_-$
+attains the minimum. Bounding $\tr(XR)$ by $\tr R$ proves equality,
+with repairs restricted to trace class. In particular $\nt$ is
+subadditive, monotone under compression in the direction of smaller
+cost, and 1-Lipschitz in trace norm. A two-point section with diagonal
+$d$ and cross term $c$ costs at least $(|c|-d)_+$.
+
+\section{Why a short terminal interval suffices}\label{sec:local}
+An isolated zero need not be rightmost, and many other terms may have
+larger growth rates. The next lemma eliminates only those large terms
+which could interfere with a chosen frequency. It is the step that
+upgrades a subsequential obstruction to a limit on every terminal window.
+
+\begin{lemma}[Local isolation]\label{lem:local}
+With $w$ as in Theorem~\ref{th:variance} and $F$ given by
+\eqref{eq:spectral},
+\[
+ \lim_{T\to\infty}\frac{\log(1+\|F\|_{L^2[T-w,T]}^2)}{2T}=\delta.
+\]
+The conclusion holds also after multiplication of the weights by
+$\sinc^2(z/2)$, or for $B$ with $a=w/16,\ b=w/4$.
+\end{lemma}
+\begin{proof}
+In the variable-scale case the sum of absolute weights is $O(w^{-4})$
+by the fixed-strip estimate. At a fixed nonreal $z_0$ the difference
+factor times the spline is
+$(w/4)^2(z_0^2+1/4)+O_{z_0}(w^4)$ as $w\to0$.
+The leading coefficient cannot vanish in the open strip.
+Continuity and nonvanishing on the remaining compact range give a
+lower bound $c(z_0)w^2$ with $c(z_0)>0$. All three cases therefore have
+total mass $\exp(o(T))$ as an upper bound, and each fixed nonreal
+coefficient has modulus at least $\exp(-o(T))$. This proves the
+upper exponent and settles $\delta=0$.
+
+Fix one location $z_0$ with $d_0=d_{z_0}>0$. Use Ingham's
+density bound \cite{Ingham40,Chourasiya25}, for fixed $1/2<\sigma<1$,
+\[
+ N(\sigma,Y)\ll_\sigma Y^{3(1-\sigma)/(2-\sigma)}\log^5(2Y).
+\]
+Here $N(\sigma,Y)$ counts zeros with $\beta\ge\sigma$ and
+$0<\gamma\le Y$. Negative ordinates follow by conjugation.
+Let $N=\lceil T\rceil,\ r=w/(8N),\ Y=64N/w$.
+Average $F$ with $U_r^{*2N}$ to get $A$. The support radius is $w/4$
+and the multiplier $\sinc^{2N}(rz)$ tends to one at $z_0$.
+Throughout the strip its modulus is at most $\e^{Nr}$, and for
+$|\Rea z|>Y$ it is at most $4^{-2N}$, since $rY=8$.
+
+Let $h=w/(8N^2)$ and $x_z=\e^{-ihz}$. Over distinct locations
+$z\ne z_0$ with $d_z\ge d_0/2$ and $|\Rea z|\le Y$ form
+\[
+ P(X)=\prod_z\frac{X-x_z}{x_{z_0}-x_z}=\sum_{j=0}^D p_jX^j .
+\]
+With $\sigma=1/2+d_0/2$, the density exponent $\theta$ is strictly
+less than one. Since $Y=T^{1+o(1)}$, $D\le T^{\theta+o(1)}
+=o(T/\log T)$. Discreteness gives a positive separation of $z_0$
+from all other zeros. Also $h(Y+|z_0|+1)\to0$, so the quotient
+$(\e^v-1)/v$ is uniformly bounded away from zero on the required disk.
+Hence $|x_{z_0}-x_z|\ge c_{z_0}h$ and
+$\sum_j|p_j|\le(C_{z_0}/h)^D=\exp(o(T))$. No separation among
+the eliminated points is used.
+
+For $0\le s\le w/8$ set $t_j=T-w/2-jh$. All averaging arguments
+of $A(t_j-s)$ lie in $[T-w,T]$ for sufficiently large $T$.
+The linear combination $\sum p_j A(t_j-s)$ retains the target
+term of modulus $\exp(d_0T+o(T))$ uniformly in $s$. Before the
+coefficient norm factor, the remaining terms cost at most
+\[
+ \exp(o(T))\big(\e^{T/2}4^{-2N}+\e^{d_0 T/2}\big).
+\]
+The factor $\exp(o(T))$ from the polynomial leaves both negligible.
+Taking the $L^2$ norm in $s$ loses at most $\exp(o(T))$.
+Minkowski's inequality bounds every translated average in this norm
+by $\|F\|_{L^2[T-w,T]}$. Divide by $\sum|p_j|$ and take the supremum
+over fixed $d_0>0$ after taking the lower limit. This proves the lemma.
+\end{proof}
+
+\subsection{Removing the smoothing and the offset}
+\begin{proof}[Proof of Theorem~\ref{th:variance}]
+Write $I=[T-w,T]$ and use Lemma~\ref{lem:local} on the middle half
+$J$ with width $w/2$, horizon $T-w/4$, and the correspondingly scaled
+$G$ of support radius $w/4$. No regularity of $w$ is needed since the
+proof works along any sequence of horizon-width pairs. For $x\in J$,
+the integral term of \eqref{eq:arithmetic} is exponentially small.
+Indeed outside the support the gamma term is
+\[
+ -\sum_{j\ge0} H(i r_j)\e^{-r_j x},\qquad r_j=2j+1/2 .
+\]
+This follows from the digamma integral in Section~\ref{sec:arith}
+before shifting the symbol. The first term vanishes and
+$|H(ir_j)|\le5\e^{r_jw/4}$. The reflected prime sum vanishes as well.
+Removing higher powers costs $O((1+T^2)/w)$ uniformly, since
+$\|G\|_\infty=O(1/w)$, $\sum_{p\le \e^{T/2}}\log(p)/p=O(1+T^2)$
+and $\sum_p\sum_{j\ge3}\log(p)p^{-j/2}$ converges.
+If $\delta>0$ these losses do not affect the lower exponent.
+
+For either $Z$, its local filtered sum equals
+\[
+ \int_I G(x-u)\e^{-u/2}\dd(Z(\e^u)-\e^u-c).
+\]
+The main term integrates to zero by $H(i/2)=0$.
+There are no endpoint terms because $G$ vanishes there. Integrating
+by parts replaces the measure by
+$(Z(\e^u)-\e^u-c)\e^{-u/2}\dd u$ and the kernel by
+$G'(x-u)+G(x-u)/2$. Its $L^1$ norm is $O(1/w)$, so Young's inequality
+gives the lower bound for $V_Z$, uniformly over $c$.
+The case $\delta=0$ needs only the upper estimate.
+
+For the reverse bound we give the pointwise calculation in
+Appendix~\ref{app:upper}. It gives
+$Z(\e^u)-\e^u=O((1+u^2)\e^{(1/2+\delta)u})$.
+This handles both specified offsets, hence also the infimum.
+\end{proof}
+
+The statistic uses weight $dx/x^2$ after $x=\e^u$. It differs from
+the dyadic mean square studied in \cite{BPT22} by the window, the
+normalization and removal of the constant component. The limit here
+is a logarithmic growth exponent, insensitive to bounded oscillations.
+
+\subsection{Compression and scalar interpolation}
+\begin{proof}[Proof of Theorem~\ref{th:repair}]
+The upper estimates are \eqref{eq:mass}. For $1<t\le T-1$ compress
+$Q_T(F)$ to the unit indicators of $[0,1]$ and $[t,t+1]$.
+The diagonal is $L(0)$ and the cross term
+\mbox{$L(t)=\int_0^1\int_0^1F(t+v-u)\dd u\dd v$} has weights
+$c_z\sinc^2(z/2)$. Apply Lemma~\ref{lem:local} to $L$ on
+$[T-2,T-1]$. Its supremum in absolute value dominates its $L^2$ norm.
+The two-point bound proves the lower limit for the continuum.
+
+On $[T-3/4,T-1/4]$ interpolate $\bs(t)$ from the $2T+2$ nodes with
+indices $\lfloor mt\rfloor+j$, $-T\le j\le T+1$. For either mesh all
+these nodes lie in $[T-1,T)$ for large $T$. The centered cardinal
+symbol is contractive at every real frequency by
+Lemma~\ref{lem:stencil} below. Parseval and Cauchy--Schwarz thus bound
+the absolute sum of the weights by $\sqrt{2T+2}$.
+For $|z|\le128(T+1)^2$, the integral divided difference on a real
+simplex gives plane-wave error at most
+\[
+ \e^{T/2}(|z|/m)^{2T+2}
+       \frac{((T+1)!)^2}{(2T+2)!}
+ \le \e^{T/2}4^{-2T-2}.
+\]
+The factorial quotient bounds the nodal product divided by the
+factorial of the order. For larger $|z|$, the first $T+1$ sinc pairs
+give $|S(z)|\le2\cdot4^{-T-1}$, by
+$|\sinc(\alpha z)|\le\e^{\alpha|\Ima z|}\min(1,1/|\alpha z|)$.
+The two errors sum to $o(1)$ against the absolutely summable original
+weights. The local lemma on that middle half now transfers the lower
+exponent to the maximum sampled modulus. Two-coordinate compression
+with the origin and a maximizing sample proves the weighted trace
+claim, since $\log m=o(T)$. This also proves the assertion on the
+left-endpoint schedule without using a high-dimensional inverse.
+\end{proof}
