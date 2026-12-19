@@ -1,0 +1,92 @@
+{
+  "python": "3.12.14",
+  "machine": "x86_64",
+  "shots": 0,
+  "qpu_seconds": 0,
+  "seed": 41007,
+  "warmups_per_head": 64,
+  "calls_per_head": 9216,
+  "units": "microseconds",
+  "times": {
+    "phase": {
+      "p50": {
+        "recurrence": 2.454,
+        "encoding": 4.066,
+        "scoring": 37.2855,
+        "choice": 0.42,
+        "total": 44.316
+      },
+      "p95": {
+        "recurrence": 3.345,
+        "encoding": 6.75,
+        "scoring": 63.6975,
+        "choice": 0.751,
+        "total": 77.35325
+      }
+    },
+    "local": {
+      "p50": {
+        "recurrence": 2.453,
+        "encoding": 4.066,
+        "scoring": 37.276,
+        "choice": 0.42,
+        "total": 44.316
+      },
+      "p95": {
+        "recurrence": 3.315,
+        "encoding": 6.54,
+        "scoring": 63.28675,
+        "choice": 0.751,
+        "total": 75.532
+      }
+    },
+    "sine": {
+      "p50": {
+        "recurrence": 2.454,
+        "encoding": 4.086,
+        "scoring": 11.6075,
+        "choice": 0.461,
+        "total": 18.738
+      },
+      "p95": {
+        "recurrence": 3.405,
+        "encoding": 6.54,
+        "scoring": 21.5045,
+        "choice": 0.701,
+        "total": 36.74725
+      }
+    },
+    "drop": {
+      "p50": {
+        "recurrence": 2.454,
+        "encoding": 4.096,
+        "scoring": 37.245,
+        "choice": 0.431,
+        "total": 44.326
+      },
+      "p95": {
+        "recurrence": 3.305,
+        "encoding": 6.6025,
+        "scoring": 64.451,
+        "choice": 0.751,
+        "total": 77.0515
+      }
+    },
+    "teacher": {
+      "p50": {
+        "recurrence": 2.483,
+        "encoding": 0.0,
+        "scoring": 0.431,
+        "choice": 0.351,
+        "total": 3.295
+      },
+      "p95": {
+        "recurrence": 3.375,
+        "encoding": 0.0,
+        "scoring": 0.651,
+        "choice": 0.691,
+        "total": 4.607
+      }
+    }
+  }
+}
