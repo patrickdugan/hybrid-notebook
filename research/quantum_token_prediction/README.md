@@ -4,6 +4,8 @@
 
 The follow-up [QTP-02 experiment](phase_mixer/REPORT.md) tests a two-qubit phase readout on four synthetic direction tokens. It includes a [frozen protocol](phase_mixer/PROTOCOL.md), matched classical controls, simulation results and a hardware budget check. The search proposal below remains open.
 
+[QTP-03](phase_mixer/qtp03/QTP-03.md) repeats the CPU comparison over 32 paired starts and three fresh confirmation splits. Phase beat the tanh mixer. Its estimated lead over the matched sine mixer was 0.44 percentage points with a 95% interval spanning zero.
+
 ## Hypothesis
 
 A compact executable recurrent state might support candidate-by-candidate next-token scoring without first materializing a full logit vector. Test whether quantum search can reduce the cost of **greedy token selection** from that state. This is not a proposal to accelerate the full forward pass, replace sampling, or claim an advantage from qubit count or oracle-query count alone.
