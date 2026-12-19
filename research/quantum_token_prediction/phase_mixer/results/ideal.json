@@ -1,0 +1,568 @@
+{
+  "fixture_sha256": "544d8b1c9485351bde2c329983991103b18f5df698feecff7444d68743e62f64",
+  "selection": {
+    "phase": 23,
+    "mixer": 53,
+    "cheap": 41,
+    "refit": 79,
+    "removed": 23
+  },
+  "metrics": {
+    "train": {
+      "n": 2048,
+      "hits": {
+        "phase": 1837,
+        "mixer": 1761,
+        "cheap": 1690,
+        "refit": 1655,
+        "removed": 1470
+      },
+      "accuracy": {
+        "phase": 0.89697265625,
+        "mixer": 0.85986328125,
+        "cheap": 0.8251953125,
+        "refit": 0.80810546875,
+        "removed": 0.7177734375
+      },
+      "slices": {
+        "tie": {
+          "n": 10,
+          "hits": {
+            "phase": 7,
+            "mixer": 7,
+            "cheap": 7,
+            "refit": 7,
+            "removed": 4
+          }
+        },
+        "low": {
+          "n": 222,
+          "hits": {
+            "phase": 131,
+            "mixer": 133,
+            "cheap": 138,
+            "refit": 134,
+            "removed": 123
+          }
+        },
+        "high": {
+          "n": 1816,
+          "hits": {
+            "phase": 1699,
+            "mixer": 1621,
+            "cheap": 1545,
+            "refit": 1514,
+            "removed": 1343
+          }
+        }
+      },
+      "comparisons": {
+        "mixer": {
+          "delta": 0.037109375,
+          "disagreements": {
+            "n": 212,
+            "phase_wins": 137,
+            "other_wins": 61,
+            "both_wrong": 14,
+            "phase_margin": 0.05289875265113557,
+            "other_margin": -0.12152318814779188,
+            "phase_top_gap": 0.13922432767536344,
+            "other_top_gap": 0.35034217590980143,
+            "teacher_gap": 17.471698113207548,
+            "teacher_ties": 0
+          }
+        },
+        "cheap": {
+          "delta": 0.07177734375,
+          "disagreements": {
+            "n": 294,
+            "phase_wins": 212,
+            "other_wins": 65,
+            "both_wrong": 17,
+            "phase_margin": 0.07503818465286005,
+            "other_margin": -0.07653824161063127,
+            "phase_top_gap": 0.15478161837906423,
+            "other_top_gap": 0.18221322727654435,
+            "teacher_gap": 20.068027210884352,
+            "teacher_ties": 0
+          }
+        },
+        "refit": {
+          "delta": 0.0888671875,
+          "disagreements": {
+            "n": 328,
+            "phase_wins": 242,
+            "other_wins": 60,
+            "both_wrong": 26,
+            "phase_margin": 0.11633690113284607,
+            "other_margin": -0.0567251773425007,
+            "phase_top_gap": 0.1981368686162086,
+            "other_top_gap": 0.12500339292293683,
+            "teacher_gap": 26.716463414634145,
+            "teacher_ties": 0
+          }
+        },
+        "removed": {
+          "delta": 0.17919921875,
+          "disagreements": {
+            "n": 483,
+            "phase_wins": 406,
+            "other_wins": 39,
+            "both_wrong": 38,
+            "phase_margin": 0.3873461703219751,
+            "other_margin": -0.06818336688535435,
+            "phase_top_gap": 0.42516770730425024,
+            "other_top_gap": 0.07500839227708088,
+            "teacher_gap": 33.8592132505176,
+            "teacher_ties": 4
+          }
+        }
+      }
+    },
+    "dev": {
+      "n": 512,
+      "hits": {
+        "phase": 466,
+        "mixer": 451,
+        "cheap": 421,
+        "refit": 407,
+        "removed": 369
+      },
+      "accuracy": {
+        "phase": 0.91015625,
+        "mixer": 0.880859375,
+        "cheap": 0.822265625,
+        "refit": 0.794921875,
+        "removed": 0.720703125
+      },
+      "slices": {
+        "tie": {
+          "n": 4,
+          "hits": {
+            "phase": 3,
+            "mixer": 3,
+            "cheap": 2,
+            "refit": 2,
+            "removed": 0
+          }
+        },
+        "low": {
+          "n": 61,
+          "hits": {
+            "phase": 40,
+            "mixer": 38,
+            "cheap": 36,
+            "refit": 34,
+            "removed": 33
+          }
+        },
+        "high": {
+          "n": 447,
+          "hits": {
+            "phase": 423,
+            "mixer": 410,
+            "cheap": 383,
+            "refit": 371,
+            "removed": 336
+          }
+        }
+      },
+      "comparisons": {
+        "mixer": {
+          "delta": 0.029296875,
+          "disagreements": {
+            "n": 40,
+            "phase_wins": 27,
+            "other_wins": 12,
+            "both_wrong": 1,
+            "phase_margin": 0.07038720660887667,
+            "other_margin": -0.16045678571051109,
+            "phase_top_gap": 0.1380076329364152,
+            "other_top_gap": 0.395428065834559,
+            "teacher_gap": 29.725,
+            "teacher_ties": 0
+          }
+        },
+        "cheap": {
+          "delta": 0.087890625,
+          "disagreements": {
+            "n": 80,
+            "phase_wins": 62,
+            "other_wins": 17,
+            "both_wrong": 1,
+            "phase_margin": 0.09159693531289592,
+            "other_margin": -0.08962203287383129,
+            "phase_top_gap": 0.14802040265894764,
+            "other_top_gap": 0.1847446920229233,
+            "teacher_gap": 27.5875,
+            "teacher_ties": 1
+          }
+        },
+        "refit": {
+          "delta": 0.115234375,
+          "disagreements": {
+            "n": 88,
+            "phase_wins": 72,
+            "other_wins": 13,
+            "both_wrong": 3,
+            "phase_margin": 0.13968984619937624,
+            "other_margin": -0.059327995737209906,
+            "phase_top_gap": 0.1976292235739786,
+            "other_top_gap": 0.12414175797135844,
+            "teacher_gap": 33.31818181818182,
+            "teacher_ties": 1
+          }
+        },
+        "removed": {
+          "delta": 0.189453125,
+          "disagreements": {
+            "n": 127,
+            "phase_wins": 109,
+            "other_wins": 12,
+            "both_wrong": 6,
+            "phase_margin": 0.34210574782542696,
+            "other_margin": -0.06586773171501879,
+            "phase_top_gap": 0.3760179840246799,
+            "other_top_gap": 0.08721884879163043,
+            "teacher_gap": 33.173228346456696,
+            "teacher_ties": 3
+          }
+        }
+      }
+    },
+    "confirmation": {
+      "n": 1024,
+      "hits": {
+        "phase": 911,
+        "mixer": 884,
+        "cheap": 852,
+        "refit": 846,
+        "removed": 730
+      },
+      "accuracy": {
+        "phase": 0.8896484375,
+        "mixer": 0.86328125,
+        "cheap": 0.83203125,
+        "refit": 0.826171875,
+        "removed": 0.712890625
+      },
+      "slices": {
+        "tie": {
+          "n": 4,
+          "hits": {
+            "phase": 0,
+            "mixer": 1,
+            "cheap": 1,
+            "refit": 1,
+            "removed": 2
+          }
+        },
+        "low": {
+          "n": 114,
+          "hits": {
+            "phase": 70,
+            "mixer": 70,
+            "cheap": 70,
+            "refit": 67,
+            "removed": 56
+          }
+        },
+        "high": {
+          "n": 906,
+          "hits": {
+            "phase": 841,
+            "mixer": 813,
+            "cheap": 781,
+            "refit": 778,
+            "removed": 672
+          }
+        }
+      },
+      "comparisons": {
+        "mixer": {
+          "delta": 0.0263671875,
+          "disagreements": {
+            "n": 105,
+            "phase_wins": 62,
+            "other_wins": 35,
+            "both_wrong": 8,
+            "phase_margin": 0.026908682706927277,
+            "other_margin": -0.10885503393762039,
+            "phase_top_gap": 0.12208712731331733,
+            "other_top_gap": 0.34933779925164316,
+            "teacher_gap": 18.076190476190476,
+            "teacher_ties": 1
+          },
+          "ci": [
+            0.0078125,
+            0.044921875
+          ]
+        },
+        "cheap": {
+          "delta": 0.0576171875,
+          "disagreements": {
+            "n": 151,
+            "phase_wins": 100,
+            "other_wins": 41,
+            "both_wrong": 10,
+            "phase_margin": 0.050840151428455355,
+            "other_margin": -0.06641856751275978,
+            "phase_top_gap": 0.1353953297559278,
+            "other_top_gap": 0.1869317495691884,
+            "teacher_gap": 19.29801324503311,
+            "teacher_ties": 1
+          },
+          "ci": [
+            0.03515625,
+            0.0810546875
+          ]
+        },
+        "refit": {
+          "delta": 0.0634765625,
+          "disagreements": {
+            "n": 149,
+            "phase_wins": 100,
+            "other_wins": 35,
+            "both_wrong": 14,
+            "phase_margin": 0.07038149786854654,
+            "other_margin": -0.05492736741157353,
+            "phase_top_gap": 0.16035296767375484,
+            "other_top_gap": 0.1430029502268349,
+            "teacher_gap": 23.25503355704698,
+            "teacher_ties": 1
+          },
+          "ci": [
+            0.0419921875,
+            0.0859375
+          ]
+        },
+        "removed": {
+          "delta": 0.1767578125,
+          "disagreements": {
+            "n": 243,
+            "phase_wins": 205,
+            "other_wins": 24,
+            "both_wrong": 14,
+            "phase_margin": 0.3899475800813812,
+            "other_margin": -0.05844317521583648,
+            "phase_top_gap": 0.4239830245175575,
+            "other_top_gap": 0.08039737479337829,
+            "teacher_gap": 31.275720164609055,
+            "teacher_ties": 2
+          },
+          "ci": [
+            0.1494140625,
+            0.2041015625
+          ]
+        }
+      },
+      "accuracy_ci": {
+        "phase": [
+          0.8701171875,
+          0.9091796875
+        ],
+        "mixer": [
+          0.841796875,
+          0.8837890625
+        ],
+        "cheap": [
+          0.80859375,
+          0.8544921875
+        ],
+        "refit": [
+          0.802734375,
+          0.8486572265624996
+        ],
+        "removed": [
+          0.685546875,
+          0.740234375
+        ]
+      }
+    },
+    "long": {
+      "n": 512,
+      "hits": {
+        "phase": 447,
+        "mixer": 438,
+        "cheap": 418,
+        "refit": 403,
+        "removed": 345
+      },
+      "accuracy": {
+        "phase": 0.873046875,
+        "mixer": 0.85546875,
+        "cheap": 0.81640625,
+        "refit": 0.787109375,
+        "removed": 0.673828125
+      },
+      "slices": {
+        "tie": {
+          "n": 1,
+          "hits": {
+            "phase": 0,
+            "mixer": 1,
+            "cheap": 1,
+            "refit": 1,
+            "removed": 1
+          }
+        },
+        "low": {
+          "n": 64,
+          "hits": {
+            "phase": 40,
+            "mixer": 38,
+            "cheap": 37,
+            "refit": 35,
+            "removed": 34
+          }
+        },
+        "high": {
+          "n": 447,
+          "hits": {
+            "phase": 407,
+            "mixer": 399,
+            "cheap": 380,
+            "refit": 367,
+            "removed": 310
+          }
+        }
+      },
+      "comparisons": {
+        "mixer": {
+          "delta": 0.017578125,
+          "disagreements": {
+            "n": 46,
+            "phase_wins": 25,
+            "other_wins": 16,
+            "both_wrong": 5,
+            "phase_margin": 0.003974837459007972,
+            "other_margin": -0.09538440418052517,
+            "phase_top_gap": 0.12226373193233409,
+            "other_top_gap": 0.37799389239112263,
+            "teacher_gap": 34.69565217391305,
+            "teacher_ties": 1
+          }
+        },
+        "cheap": {
+          "delta": 0.056640625,
+          "disagreements": {
+            "n": 71,
+            "phase_wins": 48,
+            "other_wins": 19,
+            "both_wrong": 4,
+            "phase_margin": 0.060891551198991895,
+            "other_margin": -0.06152087462504367,
+            "phase_top_gap": 0.13764478766183386,
+            "other_top_gap": 0.22218467639118755,
+            "teacher_gap": 29.943661971830984,
+            "teacher_ties": 1
+          }
+        },
+        "refit": {
+          "delta": 0.0859375,
+          "disagreements": {
+            "n": 85,
+            "phase_wins": 61,
+            "other_wins": 17,
+            "both_wrong": 7,
+            "phase_margin": 0.11972503122686882,
+            "other_margin": -0.0821144409817021,
+            "phase_top_gap": 0.1868372597472205,
+            "other_top_gap": 0.14431410317954757,
+            "teacher_gap": 35.43529411764706,
+            "teacher_ties": 1
+          }
+        },
+        "removed": {
+          "delta": 0.19921875,
+          "disagreements": {
+            "n": 143,
+            "phase_wins": 117,
+            "other_wins": 15,
+            "both_wrong": 11,
+            "phase_margin": 0.3417464190274521,
+            "other_margin": -0.07324966728988588,
+            "phase_top_gap": 0.39860622347433766,
+            "other_top_gap": 0.08841651137278464,
+            "teacher_gap": 38.34265734265734,
+            "teacher_ties": 1
+          }
+        }
+      }
+    }
+  },
+  "confirmation_hits_by_seed": {
+    "11": {
+      "phase": 881,
+      "mixer": 884,
+      "cheap": 852,
+      "refit": 846,
+      "removed": 855
+    },
+    "23": {
+      "phase": 911,
+      "mixer": 880,
+      "cheap": 852,
+      "refit": 846,
+      "removed": 730
+    },
+    "37": {
+      "phase": 856,
+      "mixer": 884,
+      "cheap": 852,
+      "refit": 846,
+      "removed": 844
+    },
+    "41": {
+      "phase": 915,
+      "mixer": 884,
+      "cheap": 852,
+      "refit": 846,
+      "removed": 851
+    },
+    "53": {
+      "phase": 918,
+      "mixer": 884,
+      "cheap": 852,
+      "refit": 846,
+      "removed": 852
+    },
+    "67": {
+      "phase": 855,
+      "mixer": 880,
+      "cheap": 852,
+      "refit": 846,
+      "removed": 852
+    },
+    "79": {
+      "phase": 882,
+      "mixer": 884,
+      "cheap": 852,
+      "refit": 846,
+      "removed": 723
+    },
+    "97": {
+      "phase": 855,
+      "mixer": 884,
+      "cheap": 852,
+      "refit": 846,
+      "removed": 851
+    }
+  },
+  "decision": {
+    "predictive_win": true,
+    "controls": {
+      "removed": {
+        "direction": 1,
+        "seeds_in_direction": 8,
+        "passed": true
+      },
+      "refit": {
+        "direction": 1,
+        "seeds_in_direction": 8,
+        "passed": true
+      }
+    },
+    "hardware_trigger": "removed"
+  }
+}
