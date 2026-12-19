@@ -1,0 +1,749 @@
+{
+  "assertions": 5,
+  "scenarios": {
+    "ideal": {
+      "scope": "Fixed eight-contrast Hoeffding family for equally weighted replicate-average circuit means, independent bounded shots; no temporal or pulse-level attribution. Per-replicate estimates descriptive.",
+      "total_shots": 7168,
+      "alpha": 0.05,
+      "primary_linear_family": 8,
+      "halfwidth": 0.10614260193206924,
+      "difference_halfwidth": 0.15010830719790103,
+      "anchors": [
+        {
+          "x": 1,
+          "y": 0,
+          "visibility": 1,
+          "angle_deg": 0
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "visibility": 1,
+          "angle_deg": 0
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "visibility": 1,
+          "angle_deg": 0
+        }
+      ],
+      "per_replicate": [
+        [
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          }
+        ],
+        [
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          }
+        ]
+      ],
+      "readout": [
+        {
+          "offset": 0,
+          "gain": 1
+        },
+        {
+          "offset": 0,
+          "gain": 1
+        }
+      ],
+      "coordinate_bounds": [
+        {
+          "x": [
+            0.8938573980679307,
+            1.1061426019320693
+          ],
+          "y": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ]
+        },
+        {
+          "x": [
+            0.8938573980679307,
+            1.1061426019320693
+          ],
+          "y": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ]
+        },
+        {
+          "x": [
+            0.8938573980679307,
+            1.1061426019320693
+          ],
+          "y": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ]
+        }
+      ],
+      "difference_bounds": {
+        "x": [
+          -0.15010830719790103,
+          0.15010830719790103
+        ],
+        "y": [
+          -0.15010830719790103,
+          0.15010830719790103
+        ]
+      },
+      "visibility_12": {
+        "estimate": 0,
+        "interval": [
+          -0.15641034819977764,
+          0.15641034819977764
+        ],
+        "decrease": false
+      },
+      "phase_01": {
+        "estimate": 0,
+        "interval": [
+          -13.543945223099819,
+          13.543945223099819
+        ]
+      },
+      "phase_12": {
+        "estimate": 0,
+        "interval": [
+          -13.543945223099819,
+          13.543945223099819
+        ],
+        "cross_interval": [
+          -0.1819740797931082,
+          0.1819740797931082
+        ],
+        "clockwise": false,
+        "counterclockwise": false
+      }
+    },
+    "historical_repeated": {
+      "scope": "Fixed eight-contrast Hoeffding family for equally weighted replicate-average circuit means, independent bounded shots; no temporal or pulse-level attribution. Per-replicate estimates descriptive.",
+      "total_shots": 7168,
+      "alpha": 0.05,
+      "primary_linear_family": 8,
+      "halfwidth": 0.10614260193206924,
+      "difference_halfwidth": 0.15010830719790103,
+      "anchors": [
+        {
+          "x": 0.984375,
+          "y": 0,
+          "visibility": 0.984375,
+          "angle_deg": 0
+        },
+        {
+          "x": 0.7578125,
+          "y": -0.203125,
+          "visibility": 0.784563286664148,
+          "angle_deg": -15.004920382860224
+        },
+        {
+          "x": 0.5390625,
+          "y": -0.3125,
+          "visibility": 0.6230927931747005,
+          "angle_deg": -30.1013045655997
+        }
+      ],
+      "per_replicate": [
+        [
+          {
+            "x": 0.984375,
+            "y": 0,
+            "visibility": 0.984375,
+            "angle_deg": 0
+          },
+          {
+            "x": 0.7578125,
+            "y": -0.203125,
+            "visibility": 0.784563286664148,
+            "angle_deg": -15.004920382860224
+          },
+          {
+            "x": 0.5390625,
+            "y": -0.3125,
+            "visibility": 0.6230927931747005,
+            "angle_deg": -30.1013045655997
+          }
+        ],
+        [
+          {
+            "x": 0.984375,
+            "y": 0,
+            "visibility": 0.984375,
+            "angle_deg": 0
+          },
+          {
+            "x": 0.7578125,
+            "y": -0.203125,
+            "visibility": 0.784563286664148,
+            "angle_deg": -15.004920382860224
+          },
+          {
+            "x": 0.5390625,
+            "y": -0.3125,
+            "visibility": 0.6230927931747005,
+            "angle_deg": -30.1013045655997
+          }
+        ]
+      ],
+      "readout": [
+        {
+          "offset": 0,
+          "gain": 1
+        },
+        {
+          "offset": 0,
+          "gain": 1
+        }
+      ],
+      "coordinate_bounds": [
+        {
+          "x": [
+            0.8782323980679307,
+            1.0905176019320693
+          ],
+          "y": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ]
+        },
+        {
+          "x": [
+            0.6516698980679307,
+            0.8639551019320693
+          ],
+          "y": [
+            -0.30926760193206926,
+            -0.09698239806793076
+          ]
+        },
+        {
+          "x": [
+            0.43291989806793074,
+            0.6452051019320693
+          ],
+          "y": [
+            -0.41864260193206926,
+            -0.20635739806793074
+          ]
+        }
+      ],
+      "difference_bounds": {
+        "x": [
+          -0.368858307197901,
+          -0.06864169280209897
+        ],
+        "y": [
+          -0.259483307197901,
+          0.040733307197901025
+        ]
+      },
+      "visibility_12": {
+        "estimate": -0.16147049348944753,
+        "interval": [
+          -0.4380546307771125,
+          0.11027678778262417
+        ],
+        "decrease": false
+      },
+      "phase_01": {
+        "estimate": -15.004920382860224,
+        "interval": [
+          -32.27925141986967,
+          0.4864404064273433
+        ]
+      },
+      "phase_12": {
+        "estimate": -15.096384182739477,
+        "interval": [
+          -37.634602434544945,
+          7.651991938760311
+        ],
+        "cross_interval": [
+          -0.33825785123965035,
+          0.02853471259680309
+        ],
+        "clockwise": false,
+        "counterclockwise": false
+      }
+    },
+    "recent_attenuation": {
+      "scope": "Fixed eight-contrast Hoeffding family for equally weighted replicate-average circuit means, independent bounded shots; no temporal or pulse-level attribution. Per-replicate estimates descriptive.",
+      "total_shots": 7168,
+      "alpha": 0.05,
+      "primary_linear_family": 8,
+      "halfwidth": 0.10614260193206924,
+      "difference_halfwidth": 0.15010830719790103,
+      "anchors": [
+        {
+          "x": 1,
+          "y": 0,
+          "visibility": 1,
+          "angle_deg": 0
+        },
+        {
+          "x": 0.8515625,
+          "y": 0.0703125,
+          "visibility": 0.8544603788722447,
+          "angle_deg": 4.72013693104356
+        },
+        {
+          "x": 0.6796875,
+          "y": 0.0390625,
+          "visibility": 0.6808090602823231,
+          "angle_deg": 3.289242678491826
+        }
+      ],
+      "per_replicate": [
+        [
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          },
+          {
+            "x": 0.8515625,
+            "y": 0.0703125,
+            "visibility": 0.8544603788722447,
+            "angle_deg": 4.72013693104356
+          },
+          {
+            "x": 0.6796875,
+            "y": 0.0390625,
+            "visibility": 0.6808090602823231,
+            "angle_deg": 3.289242678491826
+          }
+        ],
+        [
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          },
+          {
+            "x": 0.8515625,
+            "y": 0.0703125,
+            "visibility": 0.8544603788722447,
+            "angle_deg": 4.72013693104356
+          },
+          {
+            "x": 0.6796875,
+            "y": 0.0390625,
+            "visibility": 0.6808090602823231,
+            "angle_deg": 3.289242678491826
+          }
+        ]
+      ],
+      "readout": [
+        {
+          "offset": 0,
+          "gain": 1
+        },
+        {
+          "offset": 0,
+          "gain": 1
+        }
+      ],
+      "coordinate_bounds": [
+        {
+          "x": [
+            0.8938573980679307,
+            1.1061426019320693
+          ],
+          "y": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ]
+        },
+        {
+          "x": [
+            0.7454198980679307,
+            0.9577051019320693
+          ],
+          "y": [
+            -0.035830101932069244,
+            0.17645510193206926
+          ]
+        },
+        {
+          "x": [
+            0.5735448980679307,
+            0.7858301019320693
+          ],
+          "y": [
+            -0.06708010193206924,
+            0.14520510193206926
+          ]
+        }
+      ],
+      "difference_bounds": {
+        "x": [
+          -0.321983307197901,
+          -0.021766692802098975
+        ],
+        "y": [
+          -0.18135830719790103,
+          0.11885830719790103
+        ]
+      },
+      "visibility_12": {
+        "estimate": -0.17365131858992156,
+        "interval": [
+          -0.3428684506442727,
+          -0.003385811289484276
+        ],
+        "decrease": true
+      },
+      "phase_01": {
+        "estimate": 4.72013693104356,
+        "interval": [
+          -9.523891055331845,
+          20.08982848970239
+        ]
+      },
+      "phase_12": {
+        "estimate": -1.4308942525517336,
+        "interval": [
+          -19.98869298375695,
+          16.95904711989463
+        ],
+        "cross_interval": [
+          -0.18522447079851886,
+          0.17064680450246938
+        ],
+        "clockwise": false,
+        "counterclockwise": false
+      }
+    },
+    "strong_effect": {
+      "scope": "Fixed eight-contrast Hoeffding family for equally weighted replicate-average circuit means, independent bounded shots; no temporal or pulse-level attribution. Per-replicate estimates descriptive.",
+      "total_shots": 7168,
+      "alpha": 0.05,
+      "primary_linear_family": 8,
+      "halfwidth": 0.10614260193206924,
+      "difference_halfwidth": 0.15010830719790103,
+      "anchors": [
+        {
+          "x": 0.9921875,
+          "y": 0,
+          "visibility": 0.9921875,
+          "angle_deg": 0
+        },
+        {
+          "x": 0.8671875,
+          "y": 0.15625,
+          "visibility": 0.8811516456639288,
+          "angle_deg": 10.213972985070496
+        },
+        {
+          "x": 0.3515625,
+          "y": -0.3515625,
+          "visibility": 0.49718445552179125,
+          "angle_deg": -45
+        }
+      ],
+      "per_replicate": [
+        [
+          {
+            "x": 0.9921875,
+            "y": 0,
+            "visibility": 0.9921875,
+            "angle_deg": 0
+          },
+          {
+            "x": 0.8671875,
+            "y": 0.15625,
+            "visibility": 0.8811516456639288,
+            "angle_deg": 10.213972985070496
+          },
+          {
+            "x": 0.3515625,
+            "y": -0.3515625,
+            "visibility": 0.49718445552179125,
+            "angle_deg": -45
+          }
+        ],
+        [
+          {
+            "x": 0.9921875,
+            "y": 0,
+            "visibility": 0.9921875,
+            "angle_deg": 0
+          },
+          {
+            "x": 0.8671875,
+            "y": 0.15625,
+            "visibility": 0.8811516456639288,
+            "angle_deg": 10.213972985070496
+          },
+          {
+            "x": 0.3515625,
+            "y": -0.3515625,
+            "visibility": 0.49718445552179125,
+            "angle_deg": -45
+          }
+        ]
+      ],
+      "readout": [
+        {
+          "offset": 0,
+          "gain": 1
+        },
+        {
+          "offset": 0,
+          "gain": 1
+        }
+      ],
+      "coordinate_bounds": [
+        {
+          "x": [
+            0.8860448980679307,
+            1.0983301019320693
+          ],
+          "y": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ]
+        },
+        {
+          "x": [
+            0.7610448980679307,
+            0.9733301019320693
+          ],
+          "y": [
+            0.050107398067930756,
+            0.26239260193206926
+          ]
+        },
+        {
+          "x": [
+            0.24541989806793074,
+            0.45770510193206926
+          ],
+          "y": [
+            -0.45770510193206926,
+            -0.24541989806793074
+          ]
+        }
+      ],
+      "difference_bounds": {
+        "x": [
+          -0.665733307197901,
+          -0.365516692802099
+        ],
+        "y": [
+          -0.657920807197901,
+          -0.357704192802099
+        ]
+      },
+      "visibility_12": {
+        "estimate": -0.38396719014213754,
+        "interval": [
+          -0.661001906628093,
+          -0.11539989373922843
+        ],
+        "decrease": true
+      },
+      "phase_01": {
+        "estimate": 10.213972985070496,
+        "interval": [
+          -3.884114531283525,
+          25.85425957348027
+        ]
+      },
+      "phase_12": {
+        "estimate": -55.2139729850705,
+        "interval": [
+          -80.82308246360716,
+          -31.147062578589576
+        ],
+        "cross_interval": [
+          -0.622059035906454,
+          -0.09754545628104602
+        ],
+        "clockwise": true,
+        "counterclockwise": false
+      }
+    },
+    "near_zero": {
+      "scope": "Fixed eight-contrast Hoeffding family for equally weighted replicate-average circuit means, independent bounded shots; no temporal or pulse-level attribution. Per-replicate estimates descriptive.",
+      "total_shots": 7168,
+      "alpha": 0.05,
+      "primary_linear_family": 8,
+      "halfwidth": 0.10614260193206924,
+      "difference_halfwidth": 0.15010830719790103,
+      "anchors": [
+        {
+          "x": 1,
+          "y": 0,
+          "visibility": 1,
+          "angle_deg": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "visibility": 0,
+          "angle_deg": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "visibility": 0,
+          "angle_deg": 0
+        }
+      ],
+      "per_replicate": [
+        [
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "visibility": 0,
+            "angle_deg": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "visibility": 0,
+            "angle_deg": 0
+          }
+        ],
+        [
+          {
+            "x": 1,
+            "y": 0,
+            "visibility": 1,
+            "angle_deg": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "visibility": 0,
+            "angle_deg": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "visibility": 0,
+            "angle_deg": 0
+          }
+        ]
+      ],
+      "readout": [
+        {
+          "offset": 0,
+          "gain": 1
+        },
+        {
+          "offset": 0,
+          "gain": 1
+        }
+      ],
+      "coordinate_bounds": [
+        {
+          "x": [
+            0.8938573980679307,
+            1.1061426019320693
+          ],
+          "y": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ]
+        },
+        {
+          "x": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ],
+          "y": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ]
+        },
+        {
+          "x": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ],
+          "y": [
+            -0.10614260193206924,
+            0.10614260193206924
+          ]
+        }
+      ],
+      "difference_bounds": {
+        "x": [
+          -0.15010830719790103,
+          0.15010830719790103
+        ],
+        "y": [
+          -0.15010830719790103,
+          0.15010830719790103
+        ]
+      },
+      "visibility_12": {
+        "estimate": 0,
+        "interval": [
+          -0.150108307197901,
+          0.150108307197901
+        ],
+        "decrease": false
+      },
+      "phase_01": {
+        "estimate": null,
+        "interval": null
+      },
+      "phase_12": {
+        "estimate": null,
+        "interval": null,
+        "cross_interval": [
+          -0.03186577259520715,
+          0.03186577259520715
+        ],
+        "clockwise": false,
+        "counterclockwise": false
+      }
+    }
+  }
+}

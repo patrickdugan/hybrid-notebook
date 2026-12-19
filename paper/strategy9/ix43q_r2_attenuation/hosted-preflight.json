@@ -1,0 +1,52 @@
+{
+  "tested_commit": "623ab7ee732e9826ccb7d5af230ee837d287b9bb",
+  "workflow_runs": [
+    {
+      "name": "IX-43q-R2 CPU-only frozen payload verification",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 47799322683
+    },
+    {
+      "name": "Hybrid notebook offline replay",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 47799322588
+    },
+    {
+      "name": "Hybrid notebook stopping-risk replay",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 47799322695
+    }
+  ],
+  "artifact": {
+    "run_id": 47799322683,
+    "id": 16049233052,
+    "name": "ix43q-r2-frozen-cpu",
+    "bytes": 23305,
+    "sha256": "e5495ff1ecd296ee18b0bf17b8169da0aa2d99ea8ee5218312223a08a8a44a54",
+    "download_verified": true,
+    "expires_at": "2027-03-07T10:21:32Z"
+  },
+  "qiskit": "2.6.2",
+  "manifest_sha256": "583e3322d0c289fd8448c0344bce68c7e103cba50be967ceede099e101a2ebe1",
+  "statevector_checks": 28,
+  "native_sequence_checks": 28,
+  "qpy_roundtrip_checks": 28,
+  "zero_angle_rz_count": 304,
+  "groups": [
+    {
+      "job": 1,
+      "file": "job1.qpy",
+      "sha256": "3754de0a2bcd2376f5dd895636b702a72b7942b0045acfec66ccf4dc06d89bd8"
+    },
+    {
+      "job": 2,
+      "file": "job2.qpy",
+      "sha256": "93ba4885473f07c01f89ec65db4add1a59b38f2753562400817b2513d113f646"
+    }
+  ],
+  "qpu_seconds": 0,
+  "live_preflight": "pending hardware agent"
+}

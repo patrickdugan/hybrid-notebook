@@ -1,0 +1,111 @@
+{
+  "source_commit": "fc11222d6d3c555db73edbaa2932024ff3e98844",
+  "counts_blob": "629b948bca79cffae8dabfdd36a9eb78b6a7a337",
+  "registered_replay": {
+    "visibility_interval": [
+      -0.30011768849811254,
+      0.030188158818274427
+    ],
+    "phase_interval": [
+      -19.812710741034813,
+      15.203949780397043
+    ],
+    "attenuation": false,
+    "clockwise": false,
+    "counterclockwise": false,
+    "phase_equivalent_10deg": false,
+    "radius": 0.10614260193206924
+  },
+  "anchors": {
+    "per": [
+      [
+        {
+          "x": 0.984375,
+          "y": -0.10546875
+        },
+        {
+          "x": 0.87109375,
+          "y": -0.03515625
+        },
+        {
+          "x": 0.73828125,
+          "y": -0.05859375
+        }
+      ],
+      [
+        {
+          "x": 0.99609375,
+          "y": -0.09375
+        },
+        {
+          "x": 0.8671875,
+          "y": -0.015625
+        },
+        {
+          "x": 0.72265625,
+          "y": -0.03515625
+        }
+      ]
+    ],
+    "pooled": [
+      {
+        "x": 0.990234375,
+        "y": -0.099609375
+      },
+      {
+        "x": 0.869140625,
+        "y": -0.025390625
+      },
+      {
+        "x": 0.73046875,
+        "y": -0.046875
+      }
+    ]
+  },
+  "visibility_ratios": [
+    0.8736773723591924,
+    0.8418189784676695
+  ],
+  "power": {
+    "r1": {
+      "trials": 2500,
+      "attenuation": 1,
+      "clockwise": 0.0016,
+      "counterclockwise": 0,
+      "descriptive_phase_interval_within_10deg": 0.4168
+    },
+    "ix43q": {
+      "trials": 2500,
+      "attenuation": 1,
+      "clockwise": 0,
+      "counterclockwise": 0,
+      "descriptive_phase_interval_within_10deg": 0.376
+    },
+    "historical_rotation": {
+      "trials": 2500,
+      "attenuation": 0.9256,
+      "clockwise": 0.9996,
+      "counterclockwise": 0,
+      "descriptive_phase_interval_within_10deg": 0
+    },
+    "weak_attenuation": {
+      "trials": 2500,
+      "attenuation": 0.9236,
+      "clockwise": 0.0012,
+      "counterclockwise": 0,
+      "descriptive_phase_interval_within_10deg": 0.4856
+    },
+    "null_increment": {
+      "trials": 2500,
+      "attenuation": 0,
+      "clockwise": 0,
+      "counterclockwise": 0.0004,
+      "descriptive_phase_interval_within_10deg": 0.9128
+    }
+  },
+  "seed": 431209,
+  "shots_per_pub": 1024,
+  "simulated_trials": 12500,
+  "checks": "exact anchor coordinates and both registered intervals reproduced within 1e-12",
+  "hardware": false
+}

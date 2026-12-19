@@ -1,0 +1,803 @@
+{
+  "source_commit": "7195e886481ff7d8ea5a844f287933f2c7425da9",
+  "read_utc": "2026-12-07T09:43:20.064139+00:00",
+  "remaining_qpu_seconds": 126,
+  "software": {
+    "python": "3.12.10",
+    "qiskit": "2.6.2",
+    "node": "v24.22.3",
+    "qiskit_ibm_runtime": "0.52.0",
+    "numpy": "2.5.4"
+  },
+  "hashes": {
+    "build.py": "33b6f868c31951947740edd0fd5d3b3aa84db327565c543b2f1a4442f18684c8",
+    "analyze.mjs": "898ad571466f25ea751133c5cc56a448fd8deddd80763a7fa187cfcc0a17f79d",
+    "manifest.json": "65356f3d86cf5fa9c4f217e53b6399ea5a0580bab174126b6f32ccd2dfa03329",
+    "receipt.json": "59890e4872ced26814975a21c22358adff08b7698da3b25a8e681696b4006892",
+    "selected.qpy": "304c47e014f6ee732bb1533f681dada80e9f9bb342ad5e9ce4955384c3b49845",
+    "registry.json": "092f8de2c948f5f88d3ec7e421a77394c6e1be091cb0ed4ba85a64c18b311b73"
+  },
+  "parent_sources": [
+    {
+      "path": "paper/strategy9/ix42q_matched_phase/manifest.json",
+      "git_blob": "a57df59a317c4d04fb2aa45c2e55f441e518b9e6"
+    },
+    {
+      "path": "paper/strategy9/ix43q_phase_depth/manifest.json",
+      "git_blob": "36373c5c180e043942897517529d7e3c4799f7cf"
+    }
+  ],
+  "submission_order": [
+    "r1_depth0_p4_Y",
+    "r1_depth2_p4_Y",
+    "r1_depth2_p0_Y",
+    "r1_readout_z1",
+    "r1_depth1_p0_Y",
+    "r1_depth2_p4_X",
+    "r1_depth2_p0_X",
+    "r1_depth0_p4_X",
+    "r1_depth1_p4_X",
+    "r1_depth1_p0_X",
+    "r1_depth0_p0_Y",
+    "r1_depth0_p0_X",
+    "r1_readout_z0",
+    "r1_depth1_p4_Y",
+    "r2_depth1_p0_X",
+    "r2_readout_z1",
+    "r2_depth2_p4_Y",
+    "r2_depth1_p4_X",
+    "r2_depth1_p0_Y",
+    "r2_depth0_p4_Y",
+    "r2_depth2_p4_X",
+    "r2_depth2_p0_X",
+    "r2_depth2_p0_Y",
+    "r2_depth0_p0_X",
+    "r2_depth0_p4_X",
+    "r2_depth0_p0_Y",
+    "r2_readout_z0",
+    "r2_depth1_p4_Y"
+  ],
+  "hardware_jobs_authorized": 1,
+  "shots_per_circuit": 256,
+  "total_shots": 7168,
+  "max_execution_time_seconds": 6,
+  "circuit_details_in_submission_order": [
+    {
+      "name": "r1_depth0_p4_Y",
+      "template": "depth0_p4_Y",
+      "ideal_mean": 0.0,
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 9,
+      "ordered_native_sha256": "3e5ab58a6983386fa2e509eb3f6ca9dee95424431a801c7d78b0dc9765f9ea9a",
+      "active_wires": [
+        136,
+        143
+      ],
+      "individual_qpy_sha256": "84c97d44fe8598897e5c64788a5781fca3508d4c63972e235b31747786c62fb2",
+      "zero_angle_rz": 0,
+      "dependency_schedule_seconds": 1.708e-06,
+      "serial_instruction_and_alignment_seconds": 1.748e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253432
+    },
+    {
+      "name": "r1_depth2_p4_Y",
+      "template": "depth2_p4_Y",
+      "ideal_mean": 6.661338147750939e-16,
+      "native_counts": {
+        "rz": 281,
+        "sx": 122,
+        "cz": 60,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 285,
+      "ordered_native_sha256": "773d739ae3c887930caa08468faf00ab3e15d973d65e57feafb9f5cf049cbd1f",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "08c17a134d913edc53688f20d4e67188d0b23f51a67d37ecccb7e08e962c8b30",
+      "zero_angle_rz": 18,
+      "dependency_schedule_seconds": 7.348000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 9.428000000000032e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00026111200000000003
+    },
+    {
+      "name": "r1_depth2_p0_Y",
+      "template": "depth2_p0_Y",
+      "ideal_mean": 0.0,
+      "native_counts": {
+        "rz": 281,
+        "sx": 122,
+        "cz": 60,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 285,
+      "ordered_native_sha256": "b3812710b1caef46a4cd0114f6d5e0baad6eed426255d8442718910fbc1684a6",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "78bfdba7b0ac15681af93d19a4337d58d8d793ee12536adb1a261157ba38ae14",
+      "zero_angle_rz": 36,
+      "dependency_schedule_seconds": 7.348000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 9.428000000000032e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00026111200000000003
+    },
+    {
+      "name": "r1_readout_z1",
+      "template": "readout_z1",
+      "ideal_mean": -1.0,
+      "native_counts": {
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 2,
+      "ordered_native_sha256": "05b4b37248979f581adeb51ac74acb01b175b72b3514217716db2574c0144b30",
+      "active_wires": [
+        143
+      ],
+      "individual_qpy_sha256": "455aba60725497edc37664388e8190f374cf36f94722ec800588ebc4898ff592",
+      "zero_angle_rz": 0,
+      "dependency_schedule_seconds": 1.6839999999999999e-06,
+      "serial_instruction_and_alignment_seconds": 1.692e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253376
+    },
+    {
+      "name": "r1_depth1_p0_Y",
+      "template": "depth1_p0_Y",
+      "ideal_mean": 0.0,
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ordered_native_sha256": "714e37eea7a724b85b82cc6aa5819012b61b21d068f1d2c3973036c35dfc9f86",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "a8ecd9f6a7619adb945fab2de64213b1a78701530f8d42f71108648d0d890ace",
+      "zero_angle_rz": 18,
+      "dependency_schedule_seconds": 4.540000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 5.587999999999998e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000257272
+    },
+    {
+      "name": "r1_depth2_p4_X",
+      "template": "depth2_p4_X",
+      "ideal_mean": -1.0,
+      "native_counts": {
+        "rz": 281,
+        "sx": 122,
+        "cz": 60,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 285,
+      "ordered_native_sha256": "87bf78c92c5aacb633a734695db0114469cb46c11a0e0a5b1e7bf40bda7adacc",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "c8ad8526248804e55d7c32cd4fd3b98b780ed4d116159b984987abbe13846ad1",
+      "zero_angle_rz": 19,
+      "dependency_schedule_seconds": 7.348000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 9.428000000000032e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00026111200000000003
+    },
+    {
+      "name": "r1_depth2_p0_X",
+      "template": "depth2_p0_X",
+      "ideal_mean": 1.0,
+      "native_counts": {
+        "rz": 281,
+        "sx": 122,
+        "cz": 60,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 285,
+      "ordered_native_sha256": "788dfea31c01b6a618b2b762432461993be64c227c83e87a3d11e3aee0028282",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "e0d24a499d01730d753177020bcc7d01cc3e3d0ffcfe0863daaf62448b225ea4",
+      "zero_angle_rz": 37,
+      "dependency_schedule_seconds": 7.348000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 9.428000000000032e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00026111200000000003
+    },
+    {
+      "name": "r1_depth0_p4_X",
+      "template": "depth0_p4_X",
+      "ideal_mean": -1.0,
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 9,
+      "ordered_native_sha256": "5dc4522ac35db14715a770eb467dd8652b40a636c1ba1318c776126d2342788d",
+      "active_wires": [
+        136,
+        143
+      ],
+      "individual_qpy_sha256": "5b0122e398d49fc638a3d387c771d314bf604f7344adce0d1aa2253e270c9885",
+      "zero_angle_rz": 1,
+      "dependency_schedule_seconds": 1.708e-06,
+      "serial_instruction_and_alignment_seconds": 1.748e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253432
+    },
+    {
+      "name": "r1_depth1_p4_X",
+      "template": "depth1_p4_X",
+      "ideal_mean": -1.0,
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ordered_native_sha256": "b616075986d9a99fbdc41411bd74b55bca7c8c76f735ee45827d19a0d387e9eb",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "6ce577b253e7fc4eae32b9c4c03c4ac074b49f9e92fa757855f5f3b46b5f0211",
+      "zero_angle_rz": 1,
+      "dependency_schedule_seconds": 4.540000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 5.587999999999998e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000257272
+    },
+    {
+      "name": "r1_depth1_p0_X",
+      "template": "depth1_p0_X",
+      "ideal_mean": 1.0,
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ordered_native_sha256": "c2d3ede5ddf6a3ca976c38b49295325cbef928aedfb8378ac26ffebd3bc50ad8",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "cc272b581843e532594dcd31b3557742cb58261c5b525c01ca6bc204687e16d0",
+      "zero_angle_rz": 19,
+      "dependency_schedule_seconds": 4.540000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 5.587999999999998e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000257272
+    },
+    {
+      "name": "r1_depth0_p0_Y",
+      "template": "depth0_p0_Y",
+      "ideal_mean": 0.0,
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 9,
+      "ordered_native_sha256": "f3326ef7496b6aada26c948e868663a2b80cdc3fc2210293c3aa78ae951ad4f7",
+      "active_wires": [
+        136,
+        143
+      ],
+      "individual_qpy_sha256": "d77fb7da4a4736d28632a2d077bb8cf49654a9edefafddfb11e87de015e54a58",
+      "zero_angle_rz": 1,
+      "dependency_schedule_seconds": 1.708e-06,
+      "serial_instruction_and_alignment_seconds": 1.748e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253432
+    },
+    {
+      "name": "r1_depth0_p0_X",
+      "template": "depth0_p0_X",
+      "ideal_mean": 1.0,
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 9,
+      "ordered_native_sha256": "38275207c245379cc965ba3b2b05f2463712751ff22ba7e6f6282480142a3fb8",
+      "active_wires": [
+        136,
+        143
+      ],
+      "individual_qpy_sha256": "509c1e9cad1a0f169e008bfbcdbd73cb8efe35c9f059015e1b087de554b26570",
+      "zero_angle_rz": 2,
+      "dependency_schedule_seconds": 1.708e-06,
+      "serial_instruction_and_alignment_seconds": 1.748e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253432
+    },
+    {
+      "name": "r1_readout_z0",
+      "template": "readout_z0",
+      "ideal_mean": 1.0,
+      "native_counts": {
+        "measure": 1
+      },
+      "depth": 1,
+      "ordered_native_sha256": "d5acab7b181c758ddbff04aea44f0a3f7d307e33352bd63691b1211065e499e2",
+      "active_wires": [
+        143
+      ],
+      "individual_qpy_sha256": "ca9b522fdd5fd144faae63b28742304940544a7571c3ba9dd9b6b61e7f0b5da6",
+      "zero_angle_rz": 0,
+      "dependency_schedule_seconds": 1.66e-06,
+      "serial_instruction_and_alignment_seconds": 1.664e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00025334800000000003
+    },
+    {
+      "name": "r1_depth1_p4_Y",
+      "template": "depth1_p4_Y",
+      "ideal_mean": 6.661338147750939e-16,
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ordered_native_sha256": "eff7da61ed312334b3c3983555e00dc3c159ce12838ad1b7bb9a894b2d642820",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "3b182cb81cd0b7b43f8a1264c79e42376860a785ff628ed26ea9eabe05ba591a",
+      "zero_angle_rz": 0,
+      "dependency_schedule_seconds": 4.540000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 5.587999999999998e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000257272
+    },
+    {
+      "name": "r2_depth1_p0_X",
+      "template": "depth1_p0_X",
+      "ideal_mean": 1.0,
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ordered_native_sha256": "c2d3ede5ddf6a3ca976c38b49295325cbef928aedfb8378ac26ffebd3bc50ad8",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "07893aac0445465a12d8938d08576f6178b851b11ee2c1fb678143cd8a690bdf",
+      "zero_angle_rz": 19,
+      "dependency_schedule_seconds": 4.540000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 5.587999999999998e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000257272
+    },
+    {
+      "name": "r2_readout_z1",
+      "template": "readout_z1",
+      "ideal_mean": -1.0,
+      "native_counts": {
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 2,
+      "ordered_native_sha256": "05b4b37248979f581adeb51ac74acb01b175b72b3514217716db2574c0144b30",
+      "active_wires": [
+        143
+      ],
+      "individual_qpy_sha256": "1d856b75a9c20b91bd37bab58316bd96f7358358504d230f292a318abbdd31d2",
+      "zero_angle_rz": 0,
+      "dependency_schedule_seconds": 1.6839999999999999e-06,
+      "serial_instruction_and_alignment_seconds": 1.692e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253376
+    },
+    {
+      "name": "r2_depth2_p4_Y",
+      "template": "depth2_p4_Y",
+      "ideal_mean": 6.661338147750939e-16,
+      "native_counts": {
+        "rz": 281,
+        "sx": 122,
+        "cz": 60,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 285,
+      "ordered_native_sha256": "773d739ae3c887930caa08468faf00ab3e15d973d65e57feafb9f5cf049cbd1f",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "7f30e6b3742ee8f89f9d975c95ea227a4a59e067abe034122baf0b01c674fd27",
+      "zero_angle_rz": 18,
+      "dependency_schedule_seconds": 7.348000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 9.428000000000032e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00026111200000000003
+    },
+    {
+      "name": "r2_depth1_p4_X",
+      "template": "depth1_p4_X",
+      "ideal_mean": -1.0,
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ordered_native_sha256": "b616075986d9a99fbdc41411bd74b55bca7c8c76f735ee45827d19a0d387e9eb",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "f42f706dc3fa52d0a89c839269871c51d260f78433c7b930893eee9a6cecf1b1",
+      "zero_angle_rz": 1,
+      "dependency_schedule_seconds": 4.540000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 5.587999999999998e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000257272
+    },
+    {
+      "name": "r2_depth1_p0_Y",
+      "template": "depth1_p0_Y",
+      "ideal_mean": 0.0,
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ordered_native_sha256": "714e37eea7a724b85b82cc6aa5819012b61b21d068f1d2c3973036c35dfc9f86",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "a53db1942dfaa557578f848b3b225ee1fde921d63b5348a20bf780c1a16d4a4f",
+      "zero_angle_rz": 18,
+      "dependency_schedule_seconds": 4.540000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 5.587999999999998e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000257272
+    },
+    {
+      "name": "r2_depth0_p4_Y",
+      "template": "depth0_p4_Y",
+      "ideal_mean": 0.0,
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 9,
+      "ordered_native_sha256": "3e5ab58a6983386fa2e509eb3f6ca9dee95424431a801c7d78b0dc9765f9ea9a",
+      "active_wires": [
+        136,
+        143
+      ],
+      "individual_qpy_sha256": "61b98df50b211c751746bcce77cd4a7632d85c0b26430cb73302c12cf0fad75e",
+      "zero_angle_rz": 0,
+      "dependency_schedule_seconds": 1.708e-06,
+      "serial_instruction_and_alignment_seconds": 1.748e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253432
+    },
+    {
+      "name": "r2_depth2_p4_X",
+      "template": "depth2_p4_X",
+      "ideal_mean": -1.0,
+      "native_counts": {
+        "rz": 281,
+        "sx": 122,
+        "cz": 60,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 285,
+      "ordered_native_sha256": "87bf78c92c5aacb633a734695db0114469cb46c11a0e0a5b1e7bf40bda7adacc",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "a1fb8e542a26e4c88ce29a020e7c1cefcce459758655e98c0abd1e92e14816d6",
+      "zero_angle_rz": 19,
+      "dependency_schedule_seconds": 7.348000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 9.428000000000032e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00026111200000000003
+    },
+    {
+      "name": "r2_depth2_p0_X",
+      "template": "depth2_p0_X",
+      "ideal_mean": 1.0,
+      "native_counts": {
+        "rz": 281,
+        "sx": 122,
+        "cz": 60,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 285,
+      "ordered_native_sha256": "788dfea31c01b6a618b2b762432461993be64c227c83e87a3d11e3aee0028282",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "f95f983d8dc3b53b23876c5dc7629119348492dce87441bedefddc2d649372c9",
+      "zero_angle_rz": 37,
+      "dependency_schedule_seconds": 7.348000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 9.428000000000032e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00026111200000000003
+    },
+    {
+      "name": "r2_depth2_p0_Y",
+      "template": "depth2_p0_Y",
+      "ideal_mean": 0.0,
+      "native_counts": {
+        "rz": 281,
+        "sx": 122,
+        "cz": 60,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 285,
+      "ordered_native_sha256": "b3812710b1caef46a4cd0114f6d5e0baad6eed426255d8442718910fbc1684a6",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "f2f83f2f873a8d81c2e5b332db0b5398942609aecde04cbfd1e475b41a07f9d7",
+      "zero_angle_rz": 36,
+      "dependency_schedule_seconds": 7.348000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 9.428000000000032e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00026111200000000003
+    },
+    {
+      "name": "r2_depth0_p0_X",
+      "template": "depth0_p0_X",
+      "ideal_mean": 1.0,
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 9,
+      "ordered_native_sha256": "38275207c245379cc965ba3b2b05f2463712751ff22ba7e6f6282480142a3fb8",
+      "active_wires": [
+        136,
+        143
+      ],
+      "individual_qpy_sha256": "752002ea43aaabbbb35cec9067be69f7d39d0ad0b553b4b541e7605e84d98fc5",
+      "zero_angle_rz": 2,
+      "dependency_schedule_seconds": 1.708e-06,
+      "serial_instruction_and_alignment_seconds": 1.748e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253432
+    },
+    {
+      "name": "r2_depth0_p4_X",
+      "template": "depth0_p4_X",
+      "ideal_mean": -1.0,
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 9,
+      "ordered_native_sha256": "5dc4522ac35db14715a770eb467dd8652b40a636c1ba1318c776126d2342788d",
+      "active_wires": [
+        136,
+        143
+      ],
+      "individual_qpy_sha256": "a6cb7271b367900dc518c46fa024a95955551c48422204aec318be4fa9eeb78f",
+      "zero_angle_rz": 1,
+      "dependency_schedule_seconds": 1.708e-06,
+      "serial_instruction_and_alignment_seconds": 1.748e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253432
+    },
+    {
+      "name": "r2_depth0_p0_Y",
+      "template": "depth0_p0_Y",
+      "ideal_mean": 0.0,
+      "native_counts": {
+        "rz": 6,
+        "sx": 2,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 9,
+      "ordered_native_sha256": "f3326ef7496b6aada26c948e868663a2b80cdc3fc2210293c3aa78ae951ad4f7",
+      "active_wires": [
+        136,
+        143
+      ],
+      "individual_qpy_sha256": "0edcd731a14042c1011585bcb38029a20ceeccba525c3d4b4f368e0de217dea2",
+      "zero_angle_rz": 1,
+      "dependency_schedule_seconds": 1.708e-06,
+      "serial_instruction_and_alignment_seconds": 1.748e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000253432
+    },
+    {
+      "name": "r2_readout_z0",
+      "template": "readout_z0",
+      "ideal_mean": 1.0,
+      "native_counts": {
+        "measure": 1
+      },
+      "depth": 1,
+      "ordered_native_sha256": "d5acab7b181c758ddbff04aea44f0a3f7d307e33352bd63691b1211065e499e2",
+      "active_wires": [
+        143
+      ],
+      "individual_qpy_sha256": "b87a4edd70f57cd325eb3b13d3d7d40efb0659f63bf4f52288fe206b412b3ac9",
+      "zero_angle_rz": 0,
+      "dependency_schedule_seconds": 1.66e-06,
+      "serial_instruction_and_alignment_seconds": 1.664e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.00025334800000000003
+    },
+    {
+      "name": "r2_depth1_p4_Y",
+      "template": "depth1_p4_Y",
+      "ideal_mean": 6.661338147750939e-16,
+      "native_counts": {
+        "rz": 143,
+        "sx": 62,
+        "cz": 30,
+        "x": 1,
+        "measure": 1
+      },
+      "depth": 147,
+      "ordered_native_sha256": "eff7da61ed312334b3c3983555e00dc3c159ce12838ad1b7bb9a894b2d642820",
+      "active_wires": [
+        123,
+        136,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "individual_qpy_sha256": "7a015d8c5d0fe5125db8c429b9b87d75a970c76c25db29d4abe5feaf015bb5db",
+      "zero_angle_rz": 0,
+      "dependency_schedule_seconds": 4.540000000000001e-06,
+      "serial_instruction_and_alignment_seconds": 5.587999999999998e-06,
+      "max_active_reset_seconds": 1.684e-06,
+      "conservative_shot_seconds_before_floor": 0.000257272
+    }
+  ],
+  "estimate": {
+    "dependency_schedule_plus_overhead_seconds": 3.833627648,
+    "serial_schedule_plus_overhead_seconds": 3.840121856,
+    "conservative_seconds": 5.0088,
+    "modeled_subjobs": 1,
+    "overhead_seconds": 2,
+    "contingency_seconds": 0.5,
+    "shot_floor_seconds": 0.00035,
+    "maximum_serial_shot_seconds_before_floor": 0.00026111200000000003,
+    "source": "https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute/estimate-job-run-time"
+  }
+}
