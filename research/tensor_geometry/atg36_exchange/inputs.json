@@ -1,0 +1,215 @@
+{
+ "sources": {
+  "chsd": {
+   "ref": "c8ae5197ef5802b3af43424bed598f63ab76b24e",
+   "path": "research/compactness_height_synthesis_03/receipt.json",
+   "blob": "86e9beb9b767c27d50a28ed335d6872a451fbc68"
+  },
+  "ate": {
+   "ref": "15330ec61dd8266b36007565f831970da68e8049",
+   "path": "research/tensor_geometry/arith_tensor_09/EVIDENCE.json",
+   "blob": "ea6354135fae404d7dd5fb0c4f36aaa8f4d6476d"
+  },
+  "cbgate": {
+   "ref": "abf7e0398fc7955ccff300cf0dbfb496155410bd",
+   "path": "research/tensor_geometry/compactness_bound_synthesis_20/GATES.json",
+   "blob": "419bedbb9a0d7e9c4e579d489ba9c172a6350f3c"
+  }
+ },
+ "quadratic": [
+  [
+   0,
+   15,
+   1
+  ],
+  [
+   1,
+   14,
+   -1
+  ],
+  [
+   2,
+   13,
+   -1
+  ],
+  [
+   3,
+   12,
+   1
+  ],
+  [
+   4,
+   11,
+   -1
+  ],
+  [
+   5,
+   10,
+   1
+  ],
+  [
+   6,
+   9,
+   1
+  ],
+  [
+   7,
+   8,
+   -1
+  ]
+ ],
+ "private": {
+  "alice": [
+   "50915749/64000000",
+   "50921999/64000000"
+  ],
+  "both": [
+   "789078517/1024000000",
+   "789178517/1024000000"
+  ],
+  "choice": [
+   "13136525089/16384000000",
+   "13138125089/16384000000"
+  ],
+  "remote": [
+   "91840049/128000000",
+   "91852549/128000000"
+  ],
+  "report": [
+   "13136525089/16384000000",
+   "13138125089/16384000000"
+  ]
+ },
+ "controllers": {
+  "cap3-serial": {
+   "stationaryVisits": 40416,
+   "coupledVisits": 32832,
+   "arms": {
+    "mutual_prune": {
+     "states": 59,
+     "actions": 646,
+     "bellmanActionVisits": 20672,
+     "visitReductionVsCoupledPct": 37.04,
+     "contextPlusTableRawBytes": 137943,
+     "contextPlusTableGzipBytes": 23006,
+     "allOriginalStateLabels": 6426,
+     "concreteSelectedActions": 9024
+    },
+    "prune_mutual": {
+     "states": 61,
+     "actions": 684,
+     "bellmanActionVisits": 21888,
+     "visitReductionVsCoupledPct": 33.33,
+     "contextPlusTableRawBytes": 150179,
+     "contextPlusTableGzipBytes": 23822,
+     "allOriginalStateLabels": 6426,
+     "concreteSelectedActions": 9024
+    }
+   }
+  },
+  "cap3-full": {
+   "stationaryVisits": 46592,
+   "coupledVisits": 38080,
+   "arms": {
+    "mutual_prune": {
+     "states": 71,
+     "actions": 769,
+     "bellmanActionVisits": 24608,
+     "visitReductionVsCoupledPct": 35.38,
+     "contextPlusTableRawBytes": 182473,
+     "contextPlusTableGzipBytes": 30533,
+     "allOriginalStateLabels": 8330,
+     "concreteSelectedActions": 11712
+    },
+    "prune_mutual": {
+     "states": 73,
+     "actions": 815,
+     "bellmanActionVisits": 26080,
+     "visitReductionVsCoupledPct": 31.51,
+     "contextPlusTableRawBytes": 199250,
+     "contextPlusTableGzipBytes": 31409,
+     "allOriginalStateLabels": 8330,
+     "concreteSelectedActions": 11712
+    }
+   }
+  },
+  "phase-two-slot": {
+   "stationaryVisits": 26016,
+   "coupledVisits": 19136,
+   "arms": {
+    "mutual_prune": {
+     "states": 89,
+     "actions": 476,
+     "bellmanActionVisits": 15232,
+     "visitReductionVsCoupledPct": 20.4,
+     "contextPlusTableRawBytes": 110566,
+     "contextPlusTableGzipBytes": 21596,
+     "allOriginalStateLabels": 7106,
+     "concreteSelectedActions": 9984
+    },
+    "prune_mutual": {
+     "states": 97,
+     "actions": 554,
+     "bellmanActionVisits": 17728,
+     "visitReductionVsCoupledPct": 7.36,
+     "contextPlusTableRawBytes": 105683,
+     "contextPlusTableGzipBytes": 20598,
+     "allOriginalStateLabels": 7106,
+     "concreteSelectedActions": 9984
+    }
+   }
+  },
+  "cap4-full": {
+   "stationaryVisits": 904320,
+   "coupledVisits": 754368,
+   "arms": {
+    "mutual_prune": {
+     "states": 215,
+     "actions": 3802,
+     "bellmanActionVisits": 729984,
+     "visitReductionVsCoupledPct": 3.23,
+     "contextPlusTableRawBytes": 1990684,
+     "contextPlusTableGzipBytes": 481050,
+     "allOriginalStateLabels": 164850,
+     "concreteSelectedActions": 288512
+    },
+    "prune_mutual": {
+     "states": 215,
+     "actions": 3804,
+     "bellmanActionVisits": 730368,
+     "visitReductionVsCoupledPct": 3.18,
+     "contextPlusTableRawBytes": 1983293,
+     "contextPlusTableGzipBytes": 480552,
+     "allOriginalStateLabels": 164850,
+     "concreteSelectedActions": 288512
+    }
+   }
+  },
+  "cap4-strict-full": {
+   "stationaryVisits": 666000,
+   "coupledVisits": 533952,
+   "arms": {
+    "mutual_prune": {
+     "states": 179,
+     "actions": 2931,
+     "bellmanActionVisits": 422064,
+     "visitReductionVsCoupledPct": 20.95,
+     "contextPlusTableRawBytes": 1655263,
+     "contextPlusTableGzipBytes": 373149,
+     "allOriginalStateLabels": 120105,
+     "concreteSelectedActions": 213248
+    },
+    "prune_mutual": {
+     "states": 195,
+     "actions": 3351,
+     "bellmanActionVisits": 482544,
+     "visitReductionVsCoupledPct": 9.63,
+     "contextPlusTableRawBytes": 1668352,
+     "contextPlusTableGzipBytes": 379322,
+     "allOriginalStateLabels": 120105,
+     "concreteSelectedActions": 213248
+    }
+   }
+  }
+ }
+}
