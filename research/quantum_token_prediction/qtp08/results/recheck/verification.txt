@@ -1,0 +1,9 @@
+Fixed-step replay with rebuilt BPE and priors.
+All 12 checkpoints, training traces and calibrations matched exactly.
+Dev and test summary matched byte for byte.
+blocks.npz matched all 136 arrays exactly.
+curve_blocks.npz matched all 42 arrays exactly.
+pooled_blocks.npz matched all 12 arrays exactly.
+gate_blocks.npz matched all 6 arrays exactly.
+All 12 tests passed. Timings are measured independently.
+The pooled script was added after initial staging. The final checks resumed in the same scratch directory from that control with the pooled code and CLI copied in.
