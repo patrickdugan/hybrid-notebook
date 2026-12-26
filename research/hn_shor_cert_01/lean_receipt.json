@@ -1,0 +1,636 @@
+{
+  "status": "HN_SHOR_CERT_01_LEAN_PASS",
+  "compiler": {
+    "version": "4.34.1",
+    "commit": "5045d0056413266e57c625dcd7c365b10e377c52"
+  },
+  "source": "ShorCertTransfer.lean",
+  "sourceSha256": "83b33108a62f263a7a6345094edebd5fc7bf23929801c8bf8f49a86c31dc220d",
+  "leancheckerReplayPassed": true,
+  "leancheckerReplayedModules": [
+    "ShorCertTransfer"
+  ],
+  "theoremCount": 92,
+  "axiomsAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomsUsed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sorryCount": 0,
+  "warningCount": 0,
+  "theorems": [
+    {
+      "name": "HNSHOR01.Q.add_comm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.add_assoc",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.zero_add",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.add_neg_cancel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.mul_comm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.mul_assoc",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.one_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.left_distrib",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.mul_inv_cancel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.one_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.le_refl",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.zero_le_mul_self",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.mul_self_eq_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.add_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.add_eq_zero_of_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.mul_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.zero_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.neg_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.mul_neg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.neg_neg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.right_distrib",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.add_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.mul_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.neg_add",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.Q.neg_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.QGauss.nsq_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.QGauss.nsq_eq_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.QGauss.conj_mul_self",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.QGauss.mul_inv_cancel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fAdd_zero",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fMul_one",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fRight_distrib",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fMul_zero",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fZero_mul",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fMul_neg",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fNeg_mul",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fNeg_add",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fNeg_zero",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fSub_eq_zero_iff",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.rAdd_zero",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.fMul_cancel_right",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumF_congr",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumR_congr",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumF_add",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumF_neg",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumF_mul_left",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumF_mul_right",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumF_conj",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumF_zero_const",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumR_zero_const",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumF_comm",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.embed_sumR",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumR_nonneg",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.sumR_eq_zero_of_nonneg",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.embed_vecNormSq",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.vecNormSq_eq_zero_iff",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.ip_conj_symm",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.PosStarField.ip_sub_right",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.ip_smul_right",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.choi_quadForm",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.rankOneChoi_quadForm",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.choi_eq_rankOne_orth",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.rankOne_choi_iff_collinear",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.PosStarField.isometry_vecNormSq_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.rankOne_choi_iff_collinear_QGauss",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.rankOne_choi_iff_collinear_Q",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.rankOne_choi_isometry_QGauss",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.pyth_3_4_5",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.vecId2_normSq_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.counterexample_IZ_gram_and_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.counterexample_IZ_fails_channel_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.counterexample_InegI_channel_eq_not_strict",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.counterexample_IiI_channel_eq_complex_phase",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.int_equiprobable_counterexamples",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.signedSum_dup",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.length_dup",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.signedSum_zero_hides_dup",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.witness_symm_and_asymm_duplication",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.staticSupport_invariant_of_intervals",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.interval_peak_and_area_separated",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.toy_toffoli_mul_seven_le_tModel",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.toy_nonClifford_le_gateSlots",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.qt_invariant_under_unpriced_inflation",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.qt_blind_to_rotation_synthesis",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.cap_one_vacuous",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.cap_two_requires_one_qubit",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.fixed_input_zero_memory_cut_achieves_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.scalar_projection_nonidentifiable",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.published_qt_scores_exact",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.naive_record_pareto_incomparable",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "HNSHOR01.budget48_flips_admissibility",
+      "axioms": []
+    },
+    {
+      "name": "HNSHOR01.verifier_ceiling_blocks_lower_qt",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "scope": {
+    "rankOneChoiCriterionAnyPosStarField": true,
+    "rankOneChoiInstantiatedOnQAndQGauss": true,
+    "exact2DSignRestorationAndBranchGramCounterexamples": true,
+    "signedWitnessAndTranscriptMultiplicityObstructions": true,
+    "staticSupportVsLivePeakAndAreaSeparation": true,
+    "toyStraightLineAdaptiveCostInvarianceAndSynthesisBlindness": true,
+    "fixedInputD1VsUnknownCodeD2MemoryCutObstruction": true,
+    "mamNonidentifiability5DParetoIncomparabilityAndVerifierCeiling": true,
+    "targetSpecificKeyRecoveryCircuitDeveloped": false,
+    "shorEcdlpUpstreamEntrantReplayed": false
+  }
+}
