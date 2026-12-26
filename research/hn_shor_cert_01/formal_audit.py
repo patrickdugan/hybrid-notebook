@@ -117,6 +117,7 @@ THEOREMS = [
     "HNSHOR01.published_qt_scores_exact",
     "HNSHOR01.naive_record_pareto_incomparable",
     "HNSHOR01.budget48_flips_admissibility",
+    "HNSHOR01.budget_dependent_winner_reversal",
     "HNSHOR01.verifier_ceiling_blocks_lower_qt",
 ]
 

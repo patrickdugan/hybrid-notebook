@@ -150,6 +150,29 @@
       "admissibleUnderBudget48": false
     }
   },
+  "threeLimitTaxonomy": {
+    "summary": "Distinguishes three non-interchangeable boundaries separating formal contest acceptance from physical datacenter feasibility, without extrapolating speculative hardware break estimates.",
+    "limits": [
+      {
+        "id": "L1_FORMAL_ADMISSIBILITY",
+        "name": "Formal admissibility",
+        "mechanism": "Fixed StraightEntry syntax, protected DecodeLayout menu (nearestPair / wrappedShift), >= 99% ideal Born mass from ket zeroBasisState, and four hard organizer ceilings in Official.lean.",
+        "implication": "Alternative Hybrid Notebook constructions (e.g., TGB-02 compression or TGB-07 allocation schedules) can fall outside the contract even when mathematically valid, while in-contract entrants are rewarded for shifting costs onto zero-priced capped axes. Admissibility is budget-dependent: changing the single candidateChecks cap from budget55 to Contract.lean's budget48 reverses the accepted ordering between Naive and Record @7d85a52 (HNSHOR01.budget_dependent_winner_reversal)."
+      },
+      {
+        "id": "L2_PROOF_FEASIBILITY",
+        "name": "Proof feasibility",
+        "mechanism": "120-minute GitHub Actions timeout (blacksmith-32vcpu-ubuntu-2404), 600 s per-prefix leanchecker replay cap, runner RAM (sequential heavy-module builds in setup.sh), and Lean elaboration limits.",
+        "implication": "Constrains which certificates can be accepted regardless of how much offline or datacenter compute was spent discovering them (HNSHOR01.verifier_ceiling_blocks_lower_qt)."
+      },
+      {
+        "id": "L3_PHYSICAL_FEASIBILITY",
+        "name": "Physical feasibility",
+        "mechanism": "Fault-tolerant QEC overhead, Clifford+T rotation synthesis and error budgets, physical noise and routing, live qubit-time area, real-time feed-forward control across 7.9*10^9 measurements, and datacenter-scale classical search/memory/communication across 3.15*10^16 candidate checks.",
+        "implication": "Unaccounted for by both Q*T and Lean verification. HN-SHOR-CERT-01 establishes this boundary formally and deliberately makes no claim about what is or is not feasible on a real datacenter-scale quantum/classical system."
+      }
+    ]
+  },
   "paretoAnalysis": {
     "certifiedFiveAxisVector": [
       "qubits",

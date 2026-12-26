@@ -7,7 +7,7 @@ Runs:
   2. Cross-checks against SOURCE_PINS.json, RESOURCE_LEDGER.json, and
      TRANSFER_MATRIX.md.
   3. Full Lean 4.34.1 compilation, leanchecker .olean kernel replay, and
-     92-theorem axiom hygiene audit via formal_audit.py (unless --skip-lean).
+     93-theorem axiom hygiene audit via formal_audit.py (unless --skip-lean).
   4. Measured CPU time and peak RSS RAM telemetry for both Python controls
      and Lean elaboration/replay.
 

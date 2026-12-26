@@ -2,26 +2,39 @@
 
 **Date:** 2026-12-26  
 **Branch:** `research/hn-shor-cert-01` (isolated from `patrickdugan/hybrid-notebook` `main`)  
-**Status:** `HN_SHOR_CERT_01_COMPLETE_VERIFIED` — 92 standalone Lean 4.34.1 theorems (`leanchecker`-replayed, zero `sorry`, zero warnings, standard axioms only), 8 exact synthetic negative controls byte-replayed with measured CPU/RAM.  
+**Status:** `HN_SHOR_CERT_01_COMPLETE_VERIFIED` — 93 standalone Lean 4.34.1 theorems (`leanchecker`-replayed, zero `sorry`, zero warnings, standard axioms only), 8 exact synthetic negative controls byte-replayed with measured CPU/RAM.  
 **Scope boundary:** Defensive mathematical verification and contract audit only. No modification to any frozen judge or upstream file, no weakening of assumptions, no target-specific key-recovery circuit development, no execution against actual keys, no paid compute, and no challenge submission.
 
 ---
 
-## 1. Executive Verdict: What the ShorECDLP Leaderboard Actually Establishes
+## 1. Executive Verdict: Three Separate Limits and Budget-Dependent Admissibility
 
 The Yukon **ShorECDLP** leaderboard (`https://www.yukon.org/shorecdlp`, pinned to `Layr-Labs/shor-ecdlp-lean@7d85a524c6054b1f89f8dcff41a95cfce51cd339`) establishes a **strong, genuinely machine-checked mathematical certificate within a specific abstract ideal-quantum model**:
 
 - For the same `Q`-independent straight-line program term `entry : StraightEntry`, the Lean 4.28.0 kernel (`leanchecker` + Expr-level `scripts/challenge/judge.lean` with `loadExts := false`, restricted to `{propext, Classical.choice, Quot.sound}`) proves that for every nonzero secp256k1 point `Q = d • G`, running the ideal noiseless adaptive quantum instrument `e.instantiate Q` from the single all-zero computational basis state `ket zeroBasisState` produces measurement histories whose protected candidate generator `verifiedCandidate layout Q history` recovers `(d : ZMod order)` with Born mass `≥ 99/100`, while respecting uniform upper bounds `bounds.qubits`, `bounds.tModel`, `bounds.measurements`, and four hard organizer limits `officialLimits` (`gateSlots`, `measurements`, `coefficientRows`, `candidateChecks`).
 
-**What the public `Q×T` score (`182,056,142,079` at `@7d85a52`, a `1.012×10¹⁰×` reduction over the `Naive` baseline `1,842,680,969,632,432,996,352`) does NOT establish:**
+### Three Separate Limits
 
-1. **It is NOT a physical fault-tolerant spacetime volume or attack cost.** `bounds.qubits` is the static distinct wire-label union (`wires.dedup.length`), not live peak width or time-integrated qubit-time area `∫ m(t) dt`; `bounds.tModel` charges `CCX = 7`, every dyadic phase gate `P(dir, k) = 1` regardless of precision `k` (omitting Clifford+T synthesis gates and synthesis approximation error), and `{X, H, CX, xMeasureReset} = 0`; quantum error correction, surface-code distance, magic-state distillation, routing, physical noise, and wall-clock time are completely unmodelled.
-2. **It hides massive shifts onto unpriced, limit-gated classical and measurement axes.** Compared to certified `Naive`, the certified `@7d85a52` record entrant (`a6675ce5-7d54-4cb9-8a6f-0383e1c33054`) reduces `Q×T` by `1.012×10¹⁰×`, while simultaneously **increasing**:
-   - mid-circuit X-basis measurements by **1,467×** (`5,385,536 → 7,900,000,000`, which is **57.4×** its `tModel` and **401.9×** its derived Toffoli upper bound),
-   - classical candidate checks by **1.21×10¹⁵×** (`26 → 31,525,197,391,593,528`, saturating **99.99999999999982%** of `officialLimits.candidateChecks = budget55`, only `56` candidates below the ceiling, using **1** quantum run paired with **28** virtual readout offsets), and
-   - `Q`-dependent classical precomputation rows by **1,920×** (`512 → 983,040`, hitting **100.0%** of `officialLimits.coefficientRows`, while compiling an additional `1,048,576` `G`-only rows into `Straight` literals).
-3. **Record `@7d85a52` does NOT Pareto-dominate `Naive` on the certified 5D resource vector.** On `(qubits, tModel, measurements, candidateChecks, coefficientRows)`, `Naive` and `Record @7d85a52` are **Pareto-incomparable** (formally proved in `ShorCertTransfer.lean: naive_record_pareto_incomparable`). Tightening `candidateChecks` from `budget55` to `Contract.lean`'s alternate named policy `budget48 = 2^48` **flips admissibility** from `{Naive, Record}` to `{Naive}` alone (`budget48_flips_admissibility`).
-4. **The 2-hour (`120 min`) GitHub Actions verifier ceiling (`blacksmith-32vcpu-ubuntu-2404`) and runner RAM are separate hard feasibility boundaries**, unrecorded in `scripts/score.json` and non-compensatory with `Q×T` (`verifier_ceiling_blocks_lower_qt`).
+Reading the leaderboard rigorously requires separating **three distinct limits** that neither collapse into `Q×T` nor imply one another:
+
+1. **Formal admissibility:** The contest fixes the protocol syntax (`StraightEntry`), protected decoder menu (`nearestPair` / `wrappedShift`), success guarantee (`≥ 99%` ideal Born mass from `ket zeroBasisState`), and four hard resource ceilings (`officialLimits`). An alternative Hybrid Notebook construction (e.g., `TGB-02` noncommuting-subspace compression or `TGB-07` budgeted allocation-state schedules) may fall outside that contract even when mathematically valid, while in-contract constructions are rewarded for shifting real costs onto zero-priced capped axes.
+2. **Proof feasibility:** The `120-minute` (`7,200 s`) GitHub Actions Lean verifier ceiling (`blacksmith-32vcpu-ubuntu-2404`), `600 s` per-prefix `leanchecker` replay timeout, and runner RAM constrain what certificates can be accepted, regardless of how much offline or datacenter compute was used to discover them (`HNSHOR01.verifier_ceiling_blocks_lower_qt`).
+3. **Physical feasibility:** Neither `Q×T` nor Lean verification accounts for fault-tolerant quantum execution (QEC distance, magic-state distillation, routing, physical noise, Clifford+T synthesis of `P(dir, k)`), classical search (`3.15×10¹⁶` candidate checks), live memory/area, or real-time communication across `7.9×10⁹` mid-circuit measurements.
+
+Consequently, the contest can **exclude useful research approaches while rewarding constructions that shift costs outside the headline metric**. This audit establishes precisely that structural distinction; it does **not** claim—and deliberately avoids speculative extrapolation about—what would or would not be feasible on a real datacenter-scale quantum/classical system.
+
+### Budget-Dependent Admissibility: A Concrete EvalMath Anti-Goodharting Result
+
+The sharpest mathematical result of this audit is that **admissibility—and therefore the accepted winner—is budget-dependent**: changing a single independently capped resource reverses the accepted ordering without altering `Q×T` or any quantum gate count.
+
+- Compared to certified `Naive` (`1,842,680,969,632,432,996,352 Q×T`), certified `Record @7d85a52` (`182,056,142,079 Q×T`, submission `a6675ce5-7d54-4cb9-8a6f-0383e1c33054`) reduces `Q×T` by **1.012×10¹⁰×**, while simultaneously **increasing**:
+  - mid-circuit X-basis measurements by **1,467×** (`5,385,536 → 7,900,000,000`, which is **57.4×** its `tModel` and **401.9×** its derived Toffoli upper bound),
+  - classical candidate checks by **1.21×10¹⁵×** (`26 → 31,525,197,391,593,528`, saturating **99.99999999999982%** of `officialLimits.candidateChecks = budget55`, only `56` candidates below the ceiling, using **1** quantum run paired with **28** virtual readout offsets), and
+  - `Q`-dependent classical precomputation rows by **1,920×** (`512 → 983,040`, hitting **100.0%** of `officialLimits.coefficientRows`, while compiling an additional `1,048,576` `G`-only rows into `Straight` literals).
+- On the certified 5-axis vector `(qubits, tModel, measurements, candidateChecks, coefficientRows)`, `Naive` and `Record @7d85a52` are **Pareto-incomparable** (`HNSHOR01.naive_record_pareto_incomparable`).
+- Under `officialLimits` (`candidateChecks ≤ budget55 = 56·(2⁴⁹ + 2)`), both `Naive` and `Record @7d85a52` are admissible and `Record` wins strictly on `Q×T`. Under `ShorECDLP/Challenge/Contract.lean`'s alternate named policy `budget48 = 2⁴⁸`—changing **only** that single independently capped classical axis—`Record @7d85a52` becomes **inadmissible** (`31,525,197,391,593,528 > 281,474,976,710,656`) while `Naive` (`26 ≤ 2⁴⁸`) remains admissible, **reversing the accepted ordering** (`HNSHOR01.budget_dependent_winner_reversal`, proved with **zero axioms**).
+
+This provides a concrete, machine-checked **EvalMath MAM-01/MAM-02 anti-Goodharting** witness on a live formal-verification benchmark, not merely a philosophical objection to scalar leaderboards.
 
 ---
 
@@ -88,7 +101,7 @@ Full machine-readable accounting across all 14 resource dimensions (`R01`–`R14
 
 All generic mathematical obligations are formalized from scratch in pure Lean `4.34.1` (zero Mathlib dependency, zero `sorry`, zero warnings, zero custom axioms) in [ShorCertTransfer.lean](ShorCertTransfer.lean) and verified via [formal_audit.py](formal_audit.py):
 
-- **92 public theorems**, **0 `sorry`**, **0 warnings**, **independent `leanchecker --verbose ShorCertTransfer` kernel replay passed**, axioms strictly within `{propext, Quot.sound, Classical.choice}` (see [lean_receipt.json](lean_receipt.json) and [formal_axioms.txt](formal_axioms.txt)).
+- **93 public theorems**, **0 `sorry`**, **0 warnings**, **independent `leanchecker --verbose ShorCertTransfer` kernel replay passed**, axioms strictly within `{propext, Quot.sound, Classical.choice}` (see [lean_receipt.json](lean_receipt.json) and [formal_axioms.txt](formal_axioms.txt)).
 - Key verified results include:
   - `HNSHOR01.PosStarField.rankOne_choi_iff_collinear` (axioms: `propext`, `Quot.sound` only — constructive over any `PosStarField`), `isometry_vecNormSq_ne_zero`, and concrete instantiations `rankOne_choi_iff_collinear_Q`, `rankOne_choi_iff_collinear_QGauss`, `rankOne_choi_isometry_QGauss`.
   - Exact 2D `Q[i]` and integer sign-restoration / branch-Gram counterexamples: `counterexample_IZ_gram_and_tp`, `counterexample_IZ_fails_channel_eq`, `counterexample_InegI_channel_eq_not_strict`, `counterexample_IiI_channel_eq_complex_phase`, `int_equiprobable_counterexamples`.
@@ -96,20 +109,20 @@ All generic mathematical obligations are formalized from scratch in pure Lean `4
   - Static support vs live peak/area: `staticSupport_invariant_of_intervals`, `interval_peak_and_area_separated`.
   - Toy adaptive cost model: `toy_toffoli_mul_seven_le_tModel`, `toy_nonClifford_le_gateSlots`, `qt_invariant_under_unpriced_inflation`, `qt_blind_to_rotation_synthesis`.
   - Fixed-input `D = 1` vs unknown-code `D = 2` cut obstruction: `cap_one_vacuous`, `cap_two_requires_one_qubit`, `fixed_input_zero_memory_cut_achieves_one`.
-  - EvalMath MAM-01/MAM-02 ShorECDLP frontier theorems: `scalar_projection_nonidentifiable`, `published_qt_scores_exact`, `naive_record_pareto_incomparable`, `budget48_flips_admissibility`, `verifier_ceiling_blocks_lower_qt`.
+  - EvalMath MAM-01/MAM-02 ShorECDLP frontier theorems: `scalar_projection_nonidentifiable`, `published_qt_scores_exact`, `naive_record_pareto_incomparable`, `budget48_flips_admissibility`, `budget_dependent_winner_reversal`, `verifier_ceiling_blocks_lower_qt`.
 
 ### Independent Replay, Synthetic Negative Controls, and Measured CPU/RAM
 
-[replay.py](replay.py) independently verifies all 8 exact synthetic negative controls (`NC-01`–`NC-08`, zero floating point), cross-checks `SOURCE_PINS.json`, `RESOURCE_LEDGER.json`, and `TRANSFER_MATRIX.md`, executes `formal_audit.py`, and compares its deterministic JSON output byte-for-byte against [replay_receipt.json](replay_receipt.json) (`SHA-256: 2c0d4a561f6e183eb568247b2342d0563182c8231df77c643a8a0198aa57c8d8`).
+[replay.py](replay.py) independently verifies all 8 exact synthetic negative controls (`NC-01`–`NC-08`, zero floating point), cross-checks `SOURCE_PINS.json`, `RESOURCE_LEDGER.json`, and `TRANSFER_MATRIX.md`, executes `formal_audit.py`, and compares its deterministic JSON output byte-for-byte against [replay_receipt.json](replay_receipt.json) (`SHA-256: a695b9dc8605bb6d1e9d8007d7a2608539ebe28bff605aba13a2c243673dff3f`).
 
 Measured local replay telemetry ([telemetry_receipt.json](telemetry_receipt.json), Windows AMD64, Python 3.12.10, Lean 4.34.1):
 
 | Replay Stage | Wall Time | CPU Time (User / Sys) | Peak RSS RAM | Status |
 |---|---:|---:|---:|---|
-| Python 8 exact negative controls (`NC-01`–`NC-08`) | `38.61 ms` | `0.047 s` (process) | `19.64 MiB` | PASS (byte-identical) |
-| Lean 4.34.1 `.olean` compile (`ShorCertTransfer.lean`, 92 theorems) | `25.38 s` | `15.67 s` / `7.63 s` | `405.31 MiB` | PASS (0 warnings, 0 `sorry`) |
-| `leanchecker --verbose ShorCertTransfer` kernel replay | `7.42 s` | `2.55 s` / `3.13 s` | `231.22 MiB` | PASS |
-| `#print axioms` 92-theorem audit | `5.02 s` | `0.98 s` / `1.77 s` | `261.67 MiB` | PASS (allowlist only) |
+| Python 8 exact negative controls (`NC-01`–`NC-08`) | `37.71 ms` | `0.031 s` (process) | `19.55 MiB` | PASS (byte-identical) |
+| Lean 4.34.1 `.olean` compile (`ShorCertTransfer.lean`, 93 theorems) | `14.35 s` | `14.66 s` / `3.39 s` | `407.97 MiB` | PASS (0 warnings, 0 `sorry`) |
+| `leanchecker --verbose ShorCertTransfer` kernel replay | `11.48 s` | `2.59 s` / `3.70 s` | `231.22 MiB` | PASS |
+| `#print axioms` 93-theorem audit | `3.21 s` | `0.75 s` / `1.55 s` | `261.71 MiB` | PASS (allowlist only) |
 
 ### Reproduction
 

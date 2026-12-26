@@ -1863,6 +1863,26 @@ theorem budget48_flips_admissibility :
     ¬ (recordVec.candidateChecks ≤ budget48) := by
   decide
 
+/-- Parametric admissibility under a declared classical candidate-check cap `candCap`
+(holding all other `officialLimits` fixed, which both `naiveVec` and `recordVec` satisfy). -/
+def candidateAdmissible (candCap : Nat) (v : CertVec) : Prop :=
+  v.candidateChecks ≤ candCap
+
+/-- **Budget-Dependent Ordering Reversal (Concrete EvalMath Anti-Goodharting Theorem):**
+Changing a single independently capped resource (`candidateChecks` from `budget55` to
+`Contract.lean`'s `budget48 = 2^48`, with `Q×T` and all other coordinates unchanged)
+reverses the accepted ordering between certified `Naive` and certified `Record @7d85a52`:
+under `budget55` both are admissible and `Record` wins strictly on `Q×T`; under `budget48`
+only `Naive` remains admissible while `Record` is rejected. -/
+theorem budget_dependent_winner_reversal :
+    (candidateAdmissible budget55 naiveVec ∧
+     candidateAdmissible budget55 recordVec ∧
+     qtScore recordVec < qtScore naiveVec) ∧
+    (candidateAdmissible budget48 naiveVec ∧
+     ¬ candidateAdmissible budget48 recordVec) := by
+  unfold candidateAdmissible
+  decide
+
 /-- MAM-01 hard-feasibility gate incorporating the 2-hour (`7,200 s`) CI timeout
 and a runner RAM cap `maxRamMiB`. -/
 def verifierFeasible (maxRamMiB : Nat) (p : FullProfile) : Prop :=
