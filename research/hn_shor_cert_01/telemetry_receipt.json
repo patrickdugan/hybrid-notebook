@@ -1,0 +1,42 @@
+{
+  "study": "HN-SHOR-CERT-01",
+  "platform": {
+    "system": "Windows",
+    "machine": "AMD64",
+    "python": "3.12.10",
+    "cpuCount": 20
+  },
+  "pythonNegativeControls": {
+    "wallMs": 37.712,
+    "cpuProcessSec": 0.03125,
+    "peakRssMiB": 19.547
+  },
+  "leanFormalAudit": {
+    "study": "HN-SHOR-CERT-01",
+    "platform": {
+      "system": "Windows",
+      "machine": "AMD64",
+      "python": "3.12.10",
+      "cpuCount": 20
+    },
+    "leanVersion": "4.34.1",
+    "compileOlean": {
+      "wallMs": 14351.341,
+      "cpuUserSec": 14.65625,
+      "cpuSysSec": 3.390625,
+      "peakRssMiB": 407.965
+    },
+    "leancheckerReplay": {
+      "wallMs": 11475.862,
+      "cpuUserSec": 2.59375,
+      "cpuSysSec": 3.703125,
+      "peakRssMiB": 231.223
+    },
+    "axiomAudit": {
+      "wallMs": 3210.349,
+      "cpuUserSec": 0.75,
+      "cpuSysSec": 1.546875,
+      "peakRssMiB": 261.711
+    }
+  }
+}

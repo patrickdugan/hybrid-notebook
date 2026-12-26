@@ -1,0 +1,386 @@
+{
+  "study": "HN-SHOR-CERT-01",
+  "schemaVersion": 1,
+  "frozenUtc": "2026-12-26T06:24:47Z",
+  "pinnedSpecification": {
+    "yukonUrl": "https://www.yukon.org/shorecdlp",
+    "upstreamRepo": "https://github.com/Layr-Labs/shor-ecdlp-lean",
+    "upstreamCommit": "7d85a524c6054b1f89f8dcff41a95cfce51cd339",
+    "leanToolchain": "leanprover/lean4:v4.28.0",
+    "mathlibRev": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+    "secp256k1OrderHex": "0xfffffffffffffffffffffffffffffffebaaedce6af48a03bbfd25e8cd0364141",
+    "secp256k1OrderDec": "115792089237316195423570985008687907852837564279074904382605163141518161494337",
+    "allowedAxioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "editableBoundary": "ShorECDLP/Submission/Entrant",
+    "scoreFormulaDivergenceNote": "ShorECDLP/Challenge/Contract.lean defines declaredScore(bounds) := bounds.tModel, whereas benchmark.sh and the Yukon leaderboard compute and rank primary score := bounds.qubits * bounds.tModel (exact decimal string scoreExact)."
+  },
+  "officialLimits": {
+    "sourceFile": "ShorECDLP/Challenge/Official.lean",
+    "gateSlots": 4000000000000000,
+    "measurements": 47471340504,
+    "coefficientRows": 983040,
+    "candidateChecks": 31525197391593584,
+    "candidateChecksFormula": "budget55 = 56 * (2^49 + 2)",
+    "alternateNamedPolicyBudget48": 281474976710656,
+    "alternateNamedPolicyBudget48Formula": "budget48 = 2^48 (defined in Contract.lean, not selected in Official.lean)",
+    "recoveryProbabilityFloor": {
+      "exactRational": "99/100",
+      "decimal": 0.99,
+      "quantifier": "forall (Q : Point) (d : Nat), Q != 0 -> Q = d • G, from ket zeroBasisState"
+    }
+  },
+  "verifierHardFeasibilityBoundary": {
+    "classification": "HARD_FEASIBILITY_CONSTRAINT_OUTSIDE_QT",
+    "ciRunner": "blacksmith-32vcpu-ubuntu-2404",
+    "ciWorkflowFile": ".github/workflows/benchmark.yml",
+    "wallClockCeilingMinutes": 120,
+    "wallClockCeilingSeconds": 7200,
+    "leancheckerPerPrefixTimeoutSeconds": 600,
+    "leancheckerPrefixes": [
+      "ShorECDLP.Challenge",
+      "ShorECDLP.Judge",
+      "ShorECDLP.Submission.Entrant"
+    ],
+    "judgeImportMode": "loadExts := false (scripts/challenge/judge.lean)",
+    "elaborationLimitsObservedInEntrant": {
+      "maxHeartbeats": 4000000,
+      "maxRecDepth": 30000,
+      "elabAsync": false
+    },
+    "verifierRamRecordedInScoreJson": false,
+    "verifierWallTimeRecordedInScoreJson": false,
+    "coldBuildMemoryPressureEvidence": "setup.sh compiles 6 heavy 2607_13816 modules sequentially because concurrent cold builds can exceed runner memory.",
+    "mamClassification": "Per EvalMath MAM-01/MAM-02, verifier wall time (<= 7200 s) and runner RAM are non-compensatory hard feasibility constraints I(hard feasibility), not exchangeable with Q*T."
+  },
+  "publishedEntries": {
+    "naiveBaseline": {
+      "label": "Naive (certified baseline)",
+      "sourceRef": "ShorECDLP/Submission/Naive/Challenge/NumericCertificate.lean",
+      "challengeCertified": true,
+      "decoderKind": "nearestPair",
+      "decoderParams": {
+        "leftBits": 256,
+        "rightBits": 256
+      },
+      "quantumTrials": 26,
+      "layoutTrials": 26,
+      "certifiedMetrics": {
+        "qubits": 206624,
+        "tModel": 8918039383771648,
+        "qtScoreExact": "1842680969632432996352",
+        "measurements": 5385536,
+        "gateSlotsBound": 3620864829523968,
+        "coefficientRows": 512,
+        "candidateChecksBound": 26,
+        "toffoliDerivedUpperBound": 1274005626253092,
+        "nonCliffordDerivedUpperBoundFromExtend": 4000000000000000,
+        "nonCliffordNaiveNumericExtendedBound": 3620864829523968
+      },
+      "admissibleUnderBudget55": true,
+      "admissibleUnderBudget48": true
+    },
+    "streamingReference2607_13816": {
+      "label": "Streaming arXiv:2607.13816v2 (legacy reference, uncertified in Challenge.Certificate)",
+      "sourceRef": "ShorECDLP/Submission/2607_13816/INTEGRATION.md",
+      "challengeCertified": false,
+      "decoderKind": "wrappedShift",
+      "decoderParams": {
+        "leftBits": 256,
+        "rightBits": 208
+      },
+      "quantumTrials": 56,
+      "layoutTrials": 56,
+      "legacyReferenceMetrics": {
+        "qubits": 854,
+        "tModel": 800005504760,
+        "qtScoreExact": "683204701065040",
+        "measurements": 47471340504,
+        "coefficientRows": 983040,
+        "candidateChecksBound": 31525197391593584,
+        "toffoliLegacyCount": 114286067336
+      },
+      "admissibleUnderBudget55": true,
+      "admissibleUnderBudget48": false,
+      "statusNote": "Yukon page explicitly labels Streaming as reference only (legacy proved bounds, not yet challenge-certified)."
+    },
+    "recordEntrant7d85a52": {
+      "label": "Record entrant @7d85a52 (submission a6675ce5-7d54-4cb9-8a6f-0383e1c33054)",
+      "sourceRef": "ShorECDLP/Submission/Entrant/Main.lean",
+      "challengeCertified": true,
+      "decoderKind": "wrappedShift",
+      "decoderParams": {
+        "leftBits": 256,
+        "rightBits": 207
+      },
+      "quantumTrials": 1,
+      "layoutTrials": 28,
+      "layoutMechanism": "Single quantum run with 28 virtual offset pairs (offsets28: [-2,2]^2 plus (-3,0),(3,0),(0,3)) applied to readout bits.",
+      "certifiedMetrics": {
+        "qubits": 1323,
+        "tModel": 137608573,
+        "qtScoreExact": "182056142079",
+        "measurements": 7900000000,
+        "gateSlotsBoundProvedInEntrant": 1000000000000,
+        "gateSlotsLimitReportedByJudge": 4000000000000000,
+        "coefficientRowsRetained": 983040,
+        "coefficientRowsCompiledAwayGeneratorOnly": 1048576,
+        "coefficientRowsPreSpecializationTotal": 2031616,
+        "candidateChecksBound": 31525197391593528,
+        "candidateChecksFractionOfBudget55": 0.9999999999999982,
+        "candidateChecksSlackBelowBudget55": 56,
+        "toffoliDerivedUpperBound": 19658367,
+        "nonCliffordDerivedUpperBoundFromExtend": 4000000000000000,
+        "optionalExtendedCertificateExported": false,
+        "phaseTrimCutoffK": 26,
+        "phaseTrimAmplitudeCostBound": "19159/1000000000"
+      },
+      "derivedRatios": {
+        "naiveToRecordQtRatio": 10121498503.647488,
+        "recordMeasurementsToTModelRatio": 57.40921388669585,
+        "recordMeasurementsToDerivedToffoliRatio": 401.864508888251,
+        "recordToNaiveMeasurementsRatio": 1466.8920605117113,
+        "recordToNaiveCandidateChecksRatio": 1212507591984366.5,
+        "recordToNaiveCoefficientRowsRatio": 1920.0
+      },
+      "admissibleUnderBudget55": true,
+      "admissibleUnderBudget48": false
+    }
+  },
+  "threeLimitTaxonomy": {
+    "summary": "Distinguishes three non-interchangeable boundaries separating formal contest acceptance from physical datacenter feasibility, without extrapolating speculative hardware break estimates.",
+    "limits": [
+      {
+        "id": "L1_FORMAL_ADMISSIBILITY",
+        "name": "Formal admissibility",
+        "mechanism": "Fixed StraightEntry syntax, protected DecodeLayout menu (nearestPair / wrappedShift), >= 99% ideal Born mass from ket zeroBasisState, and four hard organizer ceilings in Official.lean.",
+        "implication": "Alternative Hybrid Notebook constructions (e.g., TGB-02 compression or TGB-07 allocation schedules) can fall outside the contract even when mathematically valid, while in-contract entrants are rewarded for shifting costs onto zero-priced capped axes. Admissibility is budget-dependent: changing the single candidateChecks cap from budget55 to Contract.lean's budget48 reverses the accepted ordering between Naive and Record @7d85a52 (HNSHOR01.budget_dependent_winner_reversal)."
+      },
+      {
+        "id": "L2_PROOF_FEASIBILITY",
+        "name": "Proof feasibility",
+        "mechanism": "120-minute GitHub Actions timeout (blacksmith-32vcpu-ubuntu-2404), 600 s per-prefix leanchecker replay cap, runner RAM (sequential heavy-module builds in setup.sh), and Lean elaboration limits.",
+        "implication": "Constrains which certificates can be accepted regardless of how much offline or datacenter compute was spent discovering them (HNSHOR01.verifier_ceiling_blocks_lower_qt)."
+      },
+      {
+        "id": "L3_PHYSICAL_FEASIBILITY",
+        "name": "Physical feasibility",
+        "mechanism": "Fault-tolerant QEC overhead, Clifford+T rotation synthesis and error budgets, physical noise and routing, live qubit-time area, real-time feed-forward control across 7.9*10^9 measurements, and datacenter-scale classical search/memory/communication across 3.15*10^16 candidate checks.",
+        "implication": "Unaccounted for by both Q*T and Lean verification. HN-SHOR-CERT-01 establishes this boundary formally and deliberately makes no claim about what is or is not feasible on a real datacenter-scale quantum/classical system."
+      }
+    ]
+  },
+  "paretoAnalysis": {
+    "certifiedFiveAxisVector": [
+      "qubits",
+      "tModel",
+      "measurements",
+      "candidateChecksBound",
+      "coefficientRows"
+    ],
+    "orientation": "lower_is_better",
+    "naiveVsRecord5D": "INCOMPARABLE",
+    "naiveBetterThanRecordOn": [
+      "measurements (5,385,536 vs 7,900,000,000)",
+      "candidateChecksBound (26 vs 31,525,197,391,593,528)",
+      "coefficientRows (512 vs 983,040)"
+    ],
+    "recordBetterThanNaiveOn": [
+      "qubits (1,323 vs 206,624)",
+      "tModel (137,608,573 vs 8,918,039,383,771,648)"
+    ],
+    "streamingRefVsRecord2D_QT": "INCOMPARABLE (Streaming has fewer qubits 854 < 1,323; Record has smaller tModel 137,608,573 < 800,005,504,760)",
+    "admissibilityFlipBudget55ToBudget48": {
+      "underBudget55": [
+        "naiveBaseline",
+        "recordEntrant7d85a52"
+      ],
+      "underBudget48": [
+        "naiveBaseline"
+      ],
+      "excludedUnderBudget48": [
+        "recordEntrant7d85a52",
+        "streamingReference2607_13816"
+      ]
+    }
+  },
+  "resourceDimensions": [
+    {
+      "id": "R01",
+      "quantity": "bounds.qubits (Q)",
+      "category": "CERTIFIED_AND_RANKED_IN_QT",
+      "formalDefinition": "Uniform upper bound over Q : Point on (e.instantiate Q).wires.dedup.length (distinct static wire labels anywhere in the adaptive tree).",
+      "costInQt": "Multiplicative factor Q in Q*T",
+      "naiveValue": 206624,
+      "record7d85a52Value": 1323,
+      "streamingRefValue": 854,
+      "limitations": "Static distinct-label union only; does not distinguish live peak width, idle wires, wire reuse intervals, physical fault-tolerant qubits, or magic-state factory qubits."
+    },
+    {
+      "id": "R02",
+      "quantity": "bounds.tModel (T)",
+      "category": "CERTIFIED_AND_RANKED_IN_QT",
+      "formalDefinition": "Uniform upper bound over Q : Point on worst-path AdaptiveCircuit.tCount with CCX = 7, P(dir, k) = 1 for all k, and {X, H, CX, xMeasureReset} = 0.",
+      "costInQt": "Multiplicative factor T in Q*T",
+      "naiveValue": 8918039383771648,
+      "record7d85a52Value": 137608573,
+      "streamingRefValue": 800005504760,
+      "limitations": "Abstract weighted primitive tally only; charges arbitrary precision P(dir, k) (e.g., k up to 26) as 1 instead of Clifford+T synthesis cost; charges Cliffords and measurements 0; not circuit depth or runtime."
+    },
+    {
+      "id": "R03",
+      "quantity": "score = bounds.qubits * bounds.tModel (Q*T)",
+      "category": "CERTIFIED_AND_RANKED_IN_QT",
+      "formalDefinition": "Product of uniform worst-case static wire bound and worst-path T-model bound, computed in benchmark.sh and ranked by Yukon.",
+      "costInQt": "Primary scalar ranking metric",
+      "naiveValue": "1842680969632432996352",
+      "record7d85a52Value": "182056142079",
+      "streamingRefValue": "683204701065040",
+      "limitations": "Product of two static upper bounds, not time-integrated live spacetime volume integral m(t) dt and not fault-tolerant physical spacetime volume."
+    },
+    {
+      "id": "R04",
+      "quantity": "bounds.measurements (M)",
+      "category": "CERTIFIED_LIMIT_GATED_UNPRICED_IN_QT",
+      "formalDefinition": "Uniform upper bound on AdaptiveCircuit.measurementCount (= e.finalCursor, static across branches), gated by officialLimits.measurements = 47,471,340,504.",
+      "costInQt": "ZERO marginal cost in Q*T",
+      "naiveValue": 5385536,
+      "record7d85a52Value": 7900000000,
+      "streamingRefValue": 47471340504,
+      "limitations": "Record entrant performs 7.9 billion mid-circuit X-measure-and-reset events (57.4x its tModel) with zero impact on Q*T; real-time readout error, reset latency, and classical feed-forward reaction time are unmodelled."
+    },
+    {
+      "id": "R05",
+      "quantity": "e.program.gateSlots",
+      "category": "CERTIFIED_LIMIT_GATED_UNPRICED_IN_QT",
+      "formalDefinition": "Static count of all Straight.gate and Straight.recordGate slots (including Cliffords X/H/CX and untriggered optional slots), gated by officialLimits.gateSlots = 4*10^15.",
+      "costInQt": "ZERO marginal cost in Q*T",
+      "naiveValue": 3620864829523968,
+      "record7d85a52Value": "proved <= 1,000,000,000,000 in Entrant/Main.lean (judge reports officialLimits.gateSlots = 4*10^15)",
+      "streamingRefValue": "UNRECORDED",
+      "limitations": "Arbitrary Clifford overhead (X, H, CX, pauliZ, controlledZ) and feed-forward recordGate switching count 0 in Q*T as long as total slots <= 4*10^15."
+    },
+    {
+      "id": "R06",
+      "quantity": "candidateChecks (classical postprocessing)",
+      "category": "CERTIFIED_LIMIT_GATED_UNPRICED_IN_QT",
+      "formalDefinition": "layout.trials.length * decoderCandidateLimit(kind, params) <= officialLimits.candidateChecks = 56*(2^49 + 2) = 31,525,197,391,593,584.",
+      "costInQt": "ZERO marginal cost in Q*T",
+      "naiveValue": 26,
+      "record7d85a52Value": 31525197391593528,
+      "streamingRefValue": 31525197391593584,
+      "limitations": "Record entrant saturates 99.99999999999982% of budget55 (~3.15*10^16 EC scalar multiplications c•G = Q) using 28 virtual offsets from 1 quantum run; docs/CHALLENGE_DECODER.md explicitly warns this is not efficient practical classical execution."
+    },
+    {
+      "id": "R07",
+      "quantity": "e.coefficients.length (classical table precomputation)",
+      "category": "CERTIFIED_LIMIT_GATED_UNPRICED_IN_QT",
+      "formalDefinition": "Number of (a_i, b_i) rows evaluated by judge to P_i = a_i•G + b_i•Q across 16 PointField coordinates (incl. doublings and exceptionalImage field inversions), gated by officialLimits.coefficientRows = 983,040.",
+      "costInQt": "ZERO marginal cost in Q*T",
+      "naiveValue": 512,
+      "record7d85a52Value": 983040,
+      "streamingRefValue": 983040,
+      "limitations": "Record entrant hits 100.0% of coefficientRows (983,040 Q-dependent rows) AND compiles away an additional 1,048,576 G-only rows statically into Straight literals; classical precomputation and ROM compilation cost 0 in Q*T."
+    },
+    {
+      "id": "R08",
+      "quantity": "toffoli_derived_upper_bound & nonClifford_derived_upper_bound",
+      "category": "CERTIFIED_DIAGNOSTIC_UPPER_BOUND_UNPRICED",
+      "formalDefinition": "Either optional ExtendedBounds proved by entrant or conservative Certificate.extend bounds: toffoli <= floor(tModel / 7), nonClifford <= officialLimits.gateSlots.",
+      "costInQt": "Diagnostic only; not ranked",
+      "naiveValue": {
+        "toffoli": 1274005626253092,
+        "nonClifford": 4000000000000000
+      },
+      "record7d85a52Value": {
+        "toffoli": 19658367,
+        "nonClifford": 4000000000000000
+      },
+      "streamingRefValue": {
+        "toffoli": 114286067336,
+        "nonClifford": "UNRECORDED"
+      },
+      "limitations": "When optional extendedCertificate is omitted (as in @7d85a52), nonClifford defaults to 4*10^15 (29 million x tModel); neither bound is an exact gate count or Clifford+T synthesis count."
+    },
+    {
+      "id": "R09",
+      "quantity": "Verifier wall-clock time & RAM",
+      "category": "HARD_FEASIBILITY_BOUNDARY_UNRECORDED_IN_SCORE",
+      "formalDefinition": "End-to-end GitHub Actions build + leanchecker replay + judge.lean check on blacksmith-32vcpu-ubuntu-2404 within 120-minute job timeout (600 s per leanchecker prefix) and runner RAM.",
+      "costInQt": "ZERO cost in Q*T; hard binary admission gate",
+      "naiveValue": "UNMEASURED_IN_SCORE_JSON",
+      "record7d85a52Value": "UNMEASURED_IN_SCORE_JSON (passed CI within 120 min; not exported in scripts/score.json)",
+      "streamingRefValue": "NOT_APPLICABLE",
+      "limitations": "Two-hour ceiling and runner RAM constrain proof-engineering feasibility independently of circuit Q*T; cannot be traded off against Q*T."
+    },
+    {
+      "id": "R10",
+      "quantity": "Clifford+T rotation synthesis cost & synthesis error",
+      "category": "UNMEASURED_UNMODELLED",
+      "formalDefinition": "Additional T gates and diamond/L2 error required to compile arbitrary dyadic phase rotations P(dir, k) (for k >= 4, up to k = 26 after trim 26) into fault-tolerant Clifford+T.",
+      "costInQt": "UNMODELLED (every P costs 1 regardless of k)",
+      "naiveValue": "UNMEASURED",
+      "record7d85a52Value": "UNMEASURED",
+      "streamingRefValue": "UNMEASURED",
+      "limitations": "Explicitly disclaimed in CostModel.lean, docs/CHALLENGE.md, and docs/EXTENDED_RESOURCE_BOUNDS.md."
+    },
+    {
+      "id": "R11",
+      "quantity": "Exact Clifford gate count & circuit depth",
+      "category": "UNMEASURED_UNMODELLED",
+      "formalDefinition": "Actual executed counts of X, H, CX gates and parallel layer depth across measurement branches.",
+      "costInQt": "UNMODELLED (0 in tModel; only pooled in gateSlots <= 4*10^15)",
+      "naiveValue": "UNMEASURED",
+      "record7d85a52Value": "UNMEASURED",
+      "streamingRefValue": "UNMEASURED",
+      "limitations": "Circuit depth and Clifford volume are absent from Certificate and score.json."
+    },
+    {
+      "id": "R12",
+      "quantity": "Live qubit peak width & discrete/continuous qubit-time area",
+      "category": "UNMEASURED_UNMODELLED",
+      "formalDefinition": "max_t live(t) and integral_0^tau m(t) dt along an explicit allocation/timing schedule.",
+      "costInQt": "UNMODELLED (only static distinct wire union is certified)",
+      "naiveValue": "UNMEASURED",
+      "record7d85a52Value": "UNMEASURED",
+      "streamingRefValue": "UNMEASURED",
+      "limitations": "Static wire union qubitCount cannot identify live peak width or time-integrated qubit area (proven formally in ShorCertTransfer.lean)."
+    },
+    {
+      "id": "R13",
+      "quantity": "Quantum error correction, physical qubits, routing & noise",
+      "category": "UNMEASURED_UNMODELLED",
+      "formalDefinition": "Surface-code (or other QEC) code distance d_sc, O(d_sc^2) physical qubits per logical qubit, magic-state distillation factories, 2D routing/layout, physical gate error rates, and logical failure budget.",
+      "costInQt": "UNMODELLED (ideal noiseless State := BasisState ->0 C semantics)",
+      "naiveValue": "UNMEASURED",
+      "record7d85a52Value": "UNMEASURED",
+      "streamingRefValue": "UNMEASURED",
+      "limitations": "AdaptiveCircuit.run has zero physical noise; no real-world cryptographic break time or hardware feasibility follows from Q*T."
+    },
+    {
+      "id": "R14",
+      "quantity": "Classical real-time control, decoding runtime, energy & hardware wall time",
+      "category": "UNMEASURED_UNMODELLED",
+      "formalDefinition": "Physical seconds, classical ASIC/CPU/GPU cycles, memory bandwidth, and energy for real-time feed-forward across 7.9*10^9 measurements plus 3.15*10^16 candidate verifications.",
+      "costInQt": "UNMODELLED",
+      "naiveValue": "UNMEASURED",
+      "record7d85a52Value": "UNMEASURED",
+      "streamingRefValue": "UNMEASURED",
+      "limitations": "verifiedCandidate is defined noncomputably via classical choice in Contract.lean; no executable classical decoder complexity or QPU wall-clock time is certified."
+    }
+  ],
+  "claimsThatCannotFollowFromPublicCertificate": [
+    "C1: Real-world hardware attack feasibility, physical qubit count, or QPU wall-clock break time for secp256k1 (ideal noiseless semantics; QEC, routing, magic-state distillation, and physical gate times are unmodelled).",
+    "C2: Practical end-to-end classical postprocessing efficiency (officialLimits.candidateChecks allows 3.15*10^16 EC scalar multiplications and @7d85a52 uses 99.99999999999982% of that ceiling; verifiedCandidate is noncomputable).",
+    "C3: Fault-tolerant Clifford+T T-count (tModel charges arbitrary dyadic rotations P(dir, k) as 1 regardless of precision k and omits synthesis gates and synthesis approximation error).",
+    "C4: True quantum spacetime volume integral m(t) dt or live qubit peak width (Q*T multiplies two worst-case static bounds, not live allocation area or parallel circuit depth).",
+    "C5: Low total measurement/feed-forward or Clifford workload (@7d85a52 uses 7.9*10^9 measurements—57.4x its tModel and 1,467x Naive's measurements—and 983,040 Q-dependent coefficient rows plus 1,048,576 compiled G-rows, all priced at 0 in Q*T).",
+    "C6: Global multi-objective dominance over the Naive baseline (Naive and @7d85a52 are Pareto-incomparable on the 5D certified resource vector, and @7d85a52 fails Contract.lean's named budget48 policy while Naive passes).",
+    "C7: Internal ~257-qubit coherent memory lower bounds inferred solely from ShorECDLP.Challenge.Certificate (Certificate.success only constrains the 1D fixed initial state |0>, not an unknown D-dimensional coherent code; ECDSAFAIL-02/04/06 lower bounds require separate internal cut/no-bypass proofs).",
+    "C8: Formal Lean achievability of the stopped-time memory frontier (ECDSAFAIL-07's 55-target gate failed CI; zero declarations from ECDSAFAIL-07 are qualified).",
+    "C9: Unbounded verifier scalability or zero verification overhead (the 120-minute GitHub Actions timeout and runner RAM are separate hard feasibility boundaries unrecorded in score.json)."
+  ]
+}
