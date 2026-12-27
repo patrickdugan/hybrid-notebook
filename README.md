@@ -1,5 +1,7 @@
 # Hybrid notebook
 
+[HN-TAG-QSIM-01 · Matched Fez replication](research/hn_tag_qsim_01/replication/README.md) reproduced the four-spin X failure on the original path. A disjoint path passed all 12 checks. Physical qubit 1 reported a one in 45.2% of all-zero control shots.
+
 [HN-TAG-QSIM-01 · Fez hardware results](research/hn_tag_qsim_01/hardware/README.md) report 16,384 shots in 7 charged QPU seconds. The frozen bias screen failed on four-spin mean X after two kicks. The other 11 estimates were unresolved.
 
 The [original HN-TAG-QSIM-01 study](research/hn_tag_qsim_01/README.md) contains the cut bounds, separating examples, 55 matched CPU cases and the offline design frozen before hardware execution.
