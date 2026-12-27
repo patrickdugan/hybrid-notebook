@@ -1,5 +1,7 @@
 # Hybrid notebook
 
+[HN-TAG-QSIM-01 · Fez D1 diagnostic](research/hn_tag_qsim_01/diagnostic/README.md) found a 23.05% zero-input error on qubit 1 in isolation, a separate repeated-CZ effect on both tested paths, and unresolved spectator contrasts. Includes 143,360 shots and a CPU replay.
+
 [HN-TAG-QSIM-01 · Matched Fez replication](research/hn_tag_qsim_01/replication/README.md) reproduced the four-spin X failure on the original path. A disjoint path passed all 12 checks. Physical qubit 1 reported a one in 45.2% of all-zero control shots.
 
 [HN-TAG-QSIM-01 · Fez hardware results](research/hn_tag_qsim_01/hardware/README.md) report 16,384 shots in 7 charged QPU seconds. The frozen bias screen failed on four-spin mean X after two kicks. The other 11 estimates were unresolved.
