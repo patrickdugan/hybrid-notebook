@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "scope": "generic finite signed maps and abstract resource-label intervals; no cryptographic operations",
+  "phase": [
+    {
+      "dimension": 2,
+      "signedPermutations": 8,
+      "pairs": 64,
+      "gramPass": 64,
+      "channelPass": 4,
+      "strictPass": 1,
+      "channelButNotStrict": 3,
+      "labelPass": 16,
+      "labelGramButNotChannel": 12
+    },
+    {
+      "dimension": 3,
+      "signedPermutations": 48,
+      "pairs": 2304,
+      "gramPass": 2304,
+      "channelPass": 4,
+      "strictPass": 1,
+      "channelButNotStrict": 3,
+      "labelPass": 64,
+      "labelGramButNotChannel": 60
+    }
+  ],
+  "witness": {
+    "lists": 126,
+    "zeroSums": 28,
+    "duplicateUndetected": 28,
+    "original": [
+      1,
+      -1
+    ],
+    "symmetricDuplicate": [
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "asymmetricDuplicate": [
+      1,
+      1,
+      -1
+    ]
+  },
+  "intervals": {
+    "schedules": 36,
+    "staticSupport": 5,
+    "slots": 3,
+    "temporaryLivePeak": [
+      1,
+      3
+    ],
+    "temporaryLiveArea": [
+      3,
+      9
+    ]
+  },
+  "newLeanKernelReplay": "NOT_RUN",
+  "officialEvaluation": "NOT_RUN",
+  "candidate": "NONE"
+}

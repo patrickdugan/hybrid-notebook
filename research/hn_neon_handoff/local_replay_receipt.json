@@ -1,0 +1,665 @@
+{
+  "schema": 1,
+  "date": "2026-12-27",
+  "scope": "HN-NEON-01 defensive formal-assurance local replay and negative transfer audit only; no circuit optimization or challenge submission",
+  "statuses": {
+    "baseline_replay": "BASELINE_REPLAY_PARTIAL",
+    "math_replay": "MATH_REPLAY_PASS",
+    "coverage_extension": "COVERAGE_EXTENSION_DEFERRED",
+    "official_submission": "OFFICIAL_SUBMISSION_NONE"
+  },
+  "environment": {
+    "os": "Ubuntu 24.04 (WSL2) + Windows host Node.js",
+    "lean_toolchain": "leanprover/lean4:v4.28.0",
+    "mathlib_rev": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+    "node_version": "v22.24.0",
+    "protected_setup_build": {
+      "targets_built": 4022,
+      "protected_olean_digests_recorded": 889,
+      "targets": [
+        "ECDSAAdd.Challenge.Contract",
+        "ECDSAAdd.Judge.Main",
+        "ECDSAAdd.Baselines.SkywalkCertificate",
+        "ECDSAAdd.Baselines.ValueWalkCertificate"
+      ],
+      "note": "Protected baseline tree compiled cleanly and trusted .olean SHA-256 manifest recorded; official entrant replay and submission were not performed."
+    }
+  },
+  "upstream_audit": {
+    "repository": "Layr-Labs/ecdsafail-lean",
+    "pinned_baseline_commit": "5289f893ab3417c5c2c13ac1fe4710528181b444",
+    "observed_public_snapshots": [
+      {
+        "ref": "HEAD",
+        "commit": "eeb8bc56fe3fe57bbcb8913b4e70d035f27df974",
+        "ancestor_5289f89": true,
+        "ancestor_7040f80": true,
+        "commits_ahead_of_5289f89": 27,
+        "changed_files_count": 11,
+        "changed_files": [
+          "ECDSAAdd/Submission/Entrant/CRT.lean",
+          "ECDSAAdd/Submission/Entrant/Fold98.lean",
+          "ECDSAAdd/Submission/Entrant/Main.lean",
+          "ECDSAAdd/Submission/Entrant/MainA.lean",
+          "ECDSAAdd/Submission/Entrant/MainM0.lean",
+          "ECDSAAdd/Submission/Entrant/MainP1.lean",
+          "ECDSAAdd/Submission/Entrant/MainT4.lean",
+          "ECDSAAdd/Submission/Entrant/MainW3.lean",
+          "ECDSAAdd/Submission/Entrant/Mixed20D.lean",
+          "ECDSAAdd/Submission/Entrant/StairSideA.lean",
+          "ECDSAAdd/Submission/Entrant/Wave3Initial.lean"
+        ],
+        "outside_editable_prefix": [],
+        "frozen_blobs_matched": 9,
+        "frozen_blobs_total": 9,
+        "frozen_blobs": {
+          "lean-toolchain": {
+            "expected": "ea6ca7fff3a830e0da25a6e2084636933696ab7d",
+            "actual": "ea6ca7fff3a830e0da25a6e2084636933696ab7d",
+            "match": true
+          },
+          "lake-manifest.json": {
+            "expected": "f4e9ad3b10c5cd784676935c9d979893706a4fa4",
+            "actual": "f4e9ad3b10c5cd784676935c9d979893706a4fa4",
+            "match": true
+          },
+          "ECDSAAdd/Challenge/Contract.lean": {
+            "expected": "2bea1956fff77d24434217c043edb10c2f8ea936",
+            "actual": "2bea1956fff77d24434217c043edb10c2f8ea936",
+            "match": true
+          },
+          "scripts/challenge/judge.lean": {
+            "expected": "943bc20eb0fae939f9ef50a7abda81eb7629a423",
+            "actual": "943bc20eb0fae939f9ef50a7abda81eb7629a423",
+            "match": true
+          },
+          "scripts/challenge/gate.py": {
+            "expected": "cb34e1f50c478e8114b7f18093fef37bcfa759c4",
+            "actual": "cb34e1f50c478e8114b7f18093fef37bcfa759c4",
+            "match": true
+          },
+          "scripts/challenge/stage-entrant.py": {
+            "expected": "9ffafb62713e522a61b3fdf68322feac6469c779",
+            "actual": "9ffafb62713e522a61b3fdf68322feac6469c779",
+            "match": true
+          },
+          "ECDSAAdd/Framework/RecordedPaths.lean": {
+            "expected": "5e5ddf7837481c1ac09dc18dce0a18518e291a9b",
+            "actual": "5e5ddf7837481c1ac09dc18dce0a18518e291a9b",
+            "match": true
+          },
+          "ECDSAAdd/Framework/EncodedBudget.lean": {
+            "expected": "e2ea91f8501d88d5943d03be7bff1147ff06f59f",
+            "actual": "e2ea91f8501d88d5943d03be7bff1147ff06f59f",
+            "match": true
+          },
+          "docs/CHALLENGE_RUNNER.md": {
+            "expected": "864068f8036e0828f9f2fd64422bf43c3e7d01a1",
+            "actual": "864068f8036e0828f9f2fd64422bf43c3e7d01a1",
+            "match": true
+          }
+        },
+        "published_bounds": {
+          "qubits": 1518,
+          "toffoli": 2020125,
+          "measurements": 1512600,
+          "gateSlots": 72000000,
+          "score": 3066549750
+        }
+      },
+      {
+        "ref": "origin/master",
+        "commit": "97592d241ca74f8146422be35d440463db9f7ed5",
+        "ancestor_5289f89": true,
+        "ancestor_7040f80": true,
+        "commits_ahead_of_5289f89": 30,
+        "changed_files_count": 12,
+        "changed_files": [
+          "ECDSAAdd/Submission/Entrant/CRT.lean",
+          "ECDSAAdd/Submission/Entrant/Fold98.lean",
+          "ECDSAAdd/Submission/Entrant/Main.lean",
+          "ECDSAAdd/Submission/Entrant/MainA.lean",
+          "ECDSAAdd/Submission/Entrant/MainM0.lean",
+          "ECDSAAdd/Submission/Entrant/MainP1.lean",
+          "ECDSAAdd/Submission/Entrant/MainT4.lean",
+          "ECDSAAdd/Submission/Entrant/MainW3.lean",
+          "ECDSAAdd/Submission/Entrant/Mixed20D.lean",
+          "ECDSAAdd/Submission/Entrant/OptSquareR34.lean",
+          "ECDSAAdd/Submission/Entrant/StairSideA.lean",
+          "ECDSAAdd/Submission/Entrant/Wave3Initial.lean"
+        ],
+        "outside_editable_prefix": [],
+        "frozen_blobs_matched": 9,
+        "frozen_blobs_total": 9,
+        "frozen_blobs": {
+          "lean-toolchain": {
+            "expected": "ea6ca7fff3a830e0da25a6e2084636933696ab7d",
+            "actual": "ea6ca7fff3a830e0da25a6e2084636933696ab7d",
+            "match": true
+          },
+          "lake-manifest.json": {
+            "expected": "f4e9ad3b10c5cd784676935c9d979893706a4fa4",
+            "actual": "f4e9ad3b10c5cd784676935c9d979893706a4fa4",
+            "match": true
+          },
+          "ECDSAAdd/Challenge/Contract.lean": {
+            "expected": "2bea1956fff77d24434217c043edb10c2f8ea936",
+            "actual": "2bea1956fff77d24434217c043edb10c2f8ea936",
+            "match": true
+          },
+          "scripts/challenge/judge.lean": {
+            "expected": "943bc20eb0fae939f9ef50a7abda81eb7629a423",
+            "actual": "943bc20eb0fae939f9ef50a7abda81eb7629a423",
+            "match": true
+          },
+          "scripts/challenge/gate.py": {
+            "expected": "cb34e1f50c478e8114b7f18093fef37bcfa759c4",
+            "actual": "cb34e1f50c478e8114b7f18093fef37bcfa759c4",
+            "match": true
+          },
+          "scripts/challenge/stage-entrant.py": {
+            "expected": "9ffafb62713e522a61b3fdf68322feac6469c779",
+            "actual": "9ffafb62713e522a61b3fdf68322feac6469c779",
+            "match": true
+          },
+          "ECDSAAdd/Framework/RecordedPaths.lean": {
+            "expected": "5e5ddf7837481c1ac09dc18dce0a18518e291a9b",
+            "actual": "5e5ddf7837481c1ac09dc18dce0a18518e291a9b",
+            "match": true
+          },
+          "ECDSAAdd/Framework/EncodedBudget.lean": {
+            "expected": "e2ea91f8501d88d5943d03be7bff1147ff06f59f",
+            "actual": "e2ea91f8501d88d5943d03be7bff1147ff06f59f",
+            "match": true
+          },
+          "docs/CHALLENGE_RUNNER.md": {
+            "expected": "864068f8036e0828f9f2fd64422bf43c3e7d01a1",
+            "actual": "864068f8036e0828f9f2fd64422bf43c3e7d01a1",
+            "match": true
+          }
+        },
+        "published_bounds": {
+          "qubits": 1518,
+          "toffoli": 2018424,
+          "measurements": 1509772,
+          "gateSlots": 72000000,
+          "score": 3063967632
+        }
+      }
+    ]
+  },
+  "js_replays": {
+    "preflight_self_test": {
+      "elapsed_seconds": 0.344,
+      "result": {
+        "status": "PASS",
+        "syntheticControls": 10,
+        "strictScoreControl": "PASS",
+        "baselineScore": "3071685144",
+        "localCheckoutInspection": "NOT_RUN",
+        "officialEvaluation": "NOT_RUN"
+      }
+    },
+    "hn_astra_01_audit": {
+      "exact_match": true,
+      "bytes": 1185,
+      "sha256": "b98b2fac529f0c0aedc1abbca138dd399cbc9dfb1644783ef9c4e5670b0b4d0f",
+      "elapsed_seconds": 0.172
+    },
+    "hn_astra_01_audit_02": {
+      "exact_match": true,
+      "bytes": 344,
+      "sha256": "bc23b066ab92cad84803b3c8c31abfd1f91b7655bef03f62ac23717a956215b7",
+      "elapsed_seconds": 0.578
+    },
+    "hn_math_06_constructive": {
+      "exact_match": true,
+      "bytes": 458,
+      "sha256": "0ee074c4b4c059f55aa45236fb2795aae5036ef782ca68fe2caf38181ffd3a9f",
+      "elapsed_seconds": 3.281
+    },
+    "ecdsafail02_encoding_memory": {
+      "exact_match": true,
+      "bytes": 325,
+      "sha256": "7782538c07bafb62afac682265c51507b8b61f093533199a37c29b5b42690089",
+      "elapsed_seconds": 0.766
+    }
+  },
+  "lean_replays": {
+    "total_declarations": 85,
+    "allowlist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "modules": {
+      "RecordAudit": {
+        "declarations": 21,
+        "allowlist_pass": true,
+        "elapsed_seconds": 36.58,
+        "eval_output": [],
+        "axioms": {
+          "RecordAudit.branch_collinear": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.choi": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.choi_scaled": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.choi_zero_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.global_gram": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.global_not_strict": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.global_same_channel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.gram": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.idVec": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.normalized_coefficients": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.outer": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.pairChoi": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.rank_one_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.record_anchor_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.relative_gram": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.relative_labels": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.relative_not_channel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.residual": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.residual_sum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.residual_vanishes": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "RecordAudit.zVec": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "BoundedCertificates": {
+        "declarations": 22,
+        "allowlist_pass": true,
+        "elapsed_seconds": 5.46,
+        "eval_output": [
+          "\"HN_MATH_06B_EXEC horizon=6 accepted=1 sparse=2\""
+        ],
+        "axioms": {
+          "BoundedCertificates.accepted": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.accepted_correct": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.bounded_complete": [
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.coverage": [
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.failures": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.firstLen": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.first_le": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.first_spec": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.first_zero_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.fixture": [],
+          "BoundedCertificates.horizon": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.horizon_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.horizon_le": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.mem_failures": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.prefixGood": [],
+          "BoundedCertificates.rejected": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.rejected_witness": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.sparse": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.sparse_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.sparse_complete": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.sparse_in_range": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BoundedCertificates.universal": []
+        }
+      },
+      "CertificateBridge": {
+        "declarations": 42,
+        "allowlist_pass": true,
+        "elapsed_seconds": 23.61,
+        "eval_output": [],
+        "axioms": {
+          "ECDSAFail02.agreement_of_certificate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.branchLinear": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.canonicalBasis": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.canonicalBasis_injective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.canonicalEncoding": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.canonicalEncoding_encodes": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.canonical_certificate_code_vector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.canonical_certificate_prefix_linear_memory": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.canonical_encodes": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.canonical_extend": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.certificate_basis": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.certificate_code_vector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.certificate_prefix_injective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.certificate_record_factor": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.certificate_record_mass": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.certificate_reference": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.codeVector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.coordinates_injective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.encodes_unique": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.gram_decode_apply": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.gram_injective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.holds_datum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.layoutBits": [
+            "propext"
+          ],
+          "ECDSAFail02.layout_clean": [
+            "propext"
+          ],
+          "ECDSAFail02.layout_x_read": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.layout_y_read": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.linear_factor_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.pointDatum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.pointDatum_bounds": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.pointDatum_injective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.prefix_branch_gram": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.prefix_label_injective": [
+            "propext"
+          ],
+          "ECDSAFail02.prefix_linear_memory_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.prefix_memory_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.prefix_result_injective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.protectedPointFintype": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.realize_certificate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.regValue_of_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.run_basis_congr": [
+            "propext"
+          ],
+          "ECDSAFail02.scale_ne_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ECDSAFail02.shifted_getD": [
+            "propext"
+          ],
+          "ECDSAFail02.translation": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    }
+  }
+}

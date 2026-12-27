@@ -1,0 +1,121 @@
+{
+  "status": "HN_MATH_06_LEAN_VERIFIED",
+  "verified_commit": "3534e2ea0b61289e8c066c4967382d0b5695866c",
+  "workflow_run": 49400137764,
+  "workflow_job": 152047399888,
+  "job_conclusion": "success",
+  "lean": "4.28.0",
+  "mathlib": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+  "axiom_reports": 23,
+  "reports": {
+    "FiniteCertificates.allGood": [],
+    "FiniteCertificates.prefixGood": [],
+    "FiniteCertificates.testGood": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.all_implies_prefix": [],
+    "FiniteCertificates.prefix_antitone": [],
+    "FiniteCertificates.badSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.mem_badSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.firstFailure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.first_failure_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.exactHorizon": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.horizon_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.finite_horizon_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.sparseTests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.sparse_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.sparse_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.sparse_within_horizon": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.bad_card_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.sparse_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.delayed_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.singleton_unbounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.sparse_sharp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.infinite_no_horizon": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FiniteCertificates.strict_drops_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "blobs": {
+    "FiniteCertificates.lean": "61a29478608fd3e32e2f536acaa2782eb13279aa",
+    "verify.sh": "5b25f260b4cacd15a24f83e54746651ef2e1015f",
+    "receipt.json": "ce192441ee49d83b370d85f8ab2beb6225c01bda",
+    "exact_regression.mjs": "80b54bdf371c1bf17b679d174e9689fad3147a86"
+  },
+  "exact_regression": "PASS",
+  "scope": "abstract finite predicate horizons and sparse witness sets",
+  "halting_reduction": "ANALYTIC"
+}

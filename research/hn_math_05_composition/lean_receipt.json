@@ -1,0 +1,71 @@
+{
+  "status": "HN_MATH_05C_LEAN_VERIFIED",
+  "verified_commit": "cd46518a82b7943fe1cf5c97910bde77e2f20477",
+  "workflow_run": 49395856351,
+  "workflow_job": 152032119964,
+  "job_conclusion": "success",
+  "mathlib": "fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42",
+  "lean": "4.28.0",
+  "blobs": {
+    "TwoCutAudit.lean": "d240c69661f484daea46b6d9b2736c75209aa32d",
+    "verify.sh": "87011fc2312848e0f22674b3fbc25bdfa33347f7",
+    "receipt.json": "a10c424c3d2ad96648f1353dbd3350ed899a8337",
+    "exact_regression.mjs": "85d69ffe8587afa5ed74ae7d2fe01967024ba708"
+  },
+  "axiom_reports": 9,
+  "reports": {
+    "TwoCutAudit.earlyDecoder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwoCutAudit.lateEncoder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwoCutAudit.lateDecoder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwoCutAudit.early_decoder_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwoCutAudit.late_encoder_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwoCutAudit.numerator_same": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwoCutAudit.fidelity_same": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwoCutAudit.cutCap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwoCutAudit.two_cut_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "recompiled_parent_declarations": 24,
+  "exact_regression": "PASS",
+  "scope": "abstract serial linear-map normalization and two-cut consistency; flat source"
+}

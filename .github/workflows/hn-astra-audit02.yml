@@ -1,0 +1,46 @@
+name: HN-ASTRA audit02 generic Choi Lean
+on:
+  pull_request:
+    paths:
+      - 'research/ecdsafail_astra/hn_astra_01_audit_02/**'
+      - '.github/workflows/hn-astra-audit02.yml'
+  push:
+    branches:
+      - research/hn-astra-01-audit-02
+    paths:
+      - 'research/ecdsafail_astra/hn_astra_01_audit_02/**'
+      - '.github/workflows/hn-astra-audit02.yml'
+permissions:
+  contents: read
+concurrency:
+  group: hn-astra-audit02-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact parent and new regression receipts
+        run: |
+          node research/ecdsafail_astra/hn_astra_01_audit/audit.mjs > /tmp/parent.json
+          cmp /tmp/parent.json research/ecdsafail_astra/hn_astra_01_audit/receipt.json
+          node research/ecdsafail_astra/hn_astra_01_audit_02/complex_audit.mjs > /tmp/complex.json
+          cmp /tmp/complex.json research/ecdsafail_astra/hn_astra_01_audit_02/receipt.json
+          node research/ecdsafail_astra/preflight.mjs --self-test
+      - name: Fetch standalone pinned Mathlib
+        run: |
+          git init "$RUNNER_TEMP/mathlib"
+          git -C "$RUNNER_TEMP/mathlib" remote add origin https://github.com/leanprover-community/mathlib4.git
+          git -C "$RUNNER_TEMP/mathlib" fetch --depth=1 origin fadcf92bfcfe7575bbdf04c6f83ab3ada53e3d42
+          git -C "$RUNNER_TEMP/mathlib" checkout --detach FETCH_HEAD
+      - name: Install pinned Lean
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Mathlib cache
+        working-directory: ${{ runner.temp }}/mathlib
+        run: lake exe cache get
+      - name: Strict Lean and axiom gate
+        run: bash research/ecdsafail_astra/hn_astra_01_audit_02/verify.sh "$RUNNER_TEMP/mathlib"
