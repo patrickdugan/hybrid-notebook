@@ -137,3 +137,5 @@ diff -u replay_receipt.json /tmp/hn-shor-cert-01-replay.json
 ```
 
 Automated CI verification is configured in [.github/workflows/hn-shor-cert-01.yml](../../.github/workflows/hn-shor-cert-01.yml) (read-only permissions, no secrets).
+
+For empirical Lean 4 kernel proof-feasibility patterns (checker separation, sliced `decide +kernel` composition, wall-time vs. RAM asymmetry) and the nine-gate defensive verification protocol supporting Limit #2 above, see [VERIFIER_FEASIBILITY_ADDENDUM.md](VERIFIER_FEASIBILITY_ADDENDUM.md).
