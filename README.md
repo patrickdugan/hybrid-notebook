@@ -1,6 +1,8 @@
 # Hybrid notebook
 
-[HN-TAG-QSIM-01 · When does tensor compactness predict quantum resources?](research/hn_tag_qsim_01/README.md) gives cut bounds, separating examples, 55 matched CPU cases and an offline IBM Quantum pilot.
+[HN-TAG-QSIM-01 · Fez hardware results](research/hn_tag_qsim_01/hardware/README.md) report 16,384 shots in 7 charged QPU seconds. The frozen bias screen failed on four-spin mean X after two kicks. The other 11 estimates were unresolved.
+
+The [original HN-TAG-QSIM-01 study](research/hn_tag_qsim_01/README.md) contains the cut bounds, separating examples, 55 matched CPU cases and the offline design frozen before hardware execution.
 
 Finite generic dyadic-grid observables, certified spectral contraction, persistent spatial fields, and a CPU-gated hardware experiment.
 
