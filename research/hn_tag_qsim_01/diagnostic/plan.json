@@ -1,0 +1,2415 @@
+{
+  "backend": "ibm_fez",
+  "plan": "open",
+  "max_jobs": 1,
+  "cap_s": 75,
+  "seed": 73109,
+  "x_ticks": 6,
+  "cz_ticks": 17,
+  "dt_ns": 4,
+  "shots": 143360,
+  "quick_estimate_s": 52.176,
+  "schedule": [
+    {
+      "key": "0-wide-0-1",
+      "mode": "wide",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "shots": 1024,
+      "isa_sha256": "2d027c0cffc2704fbedfba6f9c7beabbdb6cb0414c6bd88e4c66963c66701e08"
+    },
+    {
+      "key": "0-far1-1-1",
+      "mode": "far1",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "878c6494a09f6207c9c3e2af8cd689006019fd7529372de108e1dc232c97077f"
+    },
+    {
+      "key": "0-far1-1-7",
+      "mode": "far1",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "ee59fae952e45a6845b2323f8a6e49855b0d0bce75c4b54124474bd46d0809a6"
+    },
+    {
+      "key": "0-czR-1-7",
+      "mode": "czR",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "883e26edbaf29f6e404748a099c268ebcd89fb4a9b47cd7b8d8c154797903297"
+    },
+    {
+      "key": "0-czR-1-1",
+      "mode": "czR",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "f0bc112a1af0b56f15ffc7f331ccb0778ff3f5db5bc4161dd93b06ebf90fb37d"
+    },
+    {
+      "key": "0-four-1-1",
+      "mode": "four",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shots": 1024,
+      "isa_sha256": "76b59a4d869dadf8f09b11b0a901a870d9a42f8bd85d22227c75015373ab4295"
+    },
+    {
+      "key": "0-four-1-7",
+      "mode": "four",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sites": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "shots": 1024,
+      "isa_sha256": "9650f46fa451ab69f18fcba275ed826a3ac085b32aaa14acebb5821fb393dcc5"
+    },
+    {
+      "key": "0-solo-1-7",
+      "mode": "solo",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "5248b09a3b3690614187c209b08324d4f2aa3c3a422cd225b72726829c4c8135"
+    },
+    {
+      "key": "0-solo-1-1",
+      "mode": "solo",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "056f63e0cfea3d57e5af62ebbf8ae026d9e08d0a5f65773123745236ac08b819"
+    },
+    {
+      "key": "0-nearX-0-1",
+      "mode": "nearX",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "abafa1afe9edad426a7dcf59369a3d9827105a5a3b69d5c896c5754da009fe91"
+    },
+    {
+      "key": "0-nearX-0-7",
+      "mode": "nearX",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "9c67a50582d0570fe1866b08d58da83ba6304b3831fbe0d28a173eed2b29f1ee"
+    },
+    {
+      "key": "0-copyR-1-7",
+      "mode": "copyR",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        8
+      ],
+      "sites": [
+        7,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "abde678f55ba22e24ab3b9ba05e327d345395e83b221a14608eebb565350f87f"
+    },
+    {
+      "key": "0-copyR-1-1",
+      "mode": "copyR",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        2
+      ],
+      "sites": [
+        1,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "a7480203161b4dd02cd26f7b7316dfc7aab84e32ad1fae6a520f6b781f7f1f9c"
+    },
+    {
+      "key": "0-farX-1-1",
+      "mode": "farX",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "06fe4e708d867ab9f6d080526b816458f42ad2fa7a544478cd0f16c6ee01eb03"
+    },
+    {
+      "key": "0-farX-1-7",
+      "mode": "farX",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "eb759344174cc581f5bb0d04222d0bfa58076b9882d88fd7adc581c3955b9ee2"
+    },
+    {
+      "key": "0-near0-1-7",
+      "mode": "near0",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "1f59edf9cc1c4f677e2d2df8ef960545b749013f4177cec94bd956b56274afe5"
+    },
+    {
+      "key": "0-near0-1-1",
+      "mode": "near0",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "758ebbc9e1eaba2c8652be4174ea77a09216dffac2e8b7b840b5d1f8613f676e"
+    },
+    {
+      "key": "0-near1-1-1",
+      "mode": "near1",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "55931529da6c96d88a6cf779d1eb315d8a92f9142af861a8377e72edcac7c6e1"
+    },
+    {
+      "key": "0-near1-1-7",
+      "mode": "near1",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "8f0061d7a955051cf04ffb4ba6444b8830511393b2b094992fb42e6673e82cd6"
+    },
+    {
+      "key": "0-czL-1-7",
+      "mode": "czL",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "eb1707c3a839d956b9255005036b43621cb1fc65e68482aca1b2be262aed5f9d"
+    },
+    {
+      "key": "0-czL-1-1",
+      "mode": "czL",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "6aa2e806d8e8e4e02c700f54dd1278df0cbfd05e7c21b4e1052f5261616d2d93"
+    },
+    {
+      "key": "0-waitCZ-1-1",
+      "mode": "waitCZ",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "3e01490d20bce8d7dbcfc6138f691834e0bdb7ca65b15e1c6c8302cdac6e933c"
+    },
+    {
+      "key": "0-waitCZ-1-7",
+      "mode": "waitCZ",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "d90393b037d67d0c79cb5c7e05a0b10892cb0dd3d35c1a59da099e9f2970cdb5"
+    },
+    {
+      "key": "0-nearX-1-7",
+      "mode": "nearX",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "6a7fb7f1cc836d89739ad9f782753c679c94ca03decc73dcd7cdd85c32a67b71"
+    },
+    {
+      "key": "0-nearX-1-1",
+      "mode": "nearX",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "626e247d090ab603f249838a1c6255c3b36d07c2b3b41c9dfa1fb7c9bffe2635"
+    },
+    {
+      "key": "0-waitX-0-1",
+      "mode": "waitX",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "7e1dc24e07e9195fa648d02a61b303c7a20d4a7f57311775e90be20dfb5022f6"
+    },
+    {
+      "key": "0-waitX-0-7",
+      "mode": "waitX",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "06fe2354db0c9b73b55911f70e77b9f0df1f248a65cab007b2d1141587d07878"
+    },
+    {
+      "key": "0-waitX-1-7",
+      "mode": "waitX",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "da4bb3254af4257d8ccca9aaff4af4d74d8e718966a372a7f215baf5d1e3212e"
+    },
+    {
+      "key": "0-waitX-1-1",
+      "mode": "waitX",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "b0503ca43a76896e79fe4e26e9f6a48807a57147bc792e6c0633211bf3e1d84c"
+    },
+    {
+      "key": "0-far0-0-1",
+      "mode": "far0",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "ee34d9e7bf9c8176c66b600a92b40eb8887e10428cf1d474a4e7abbc7138df07"
+    },
+    {
+      "key": "0-far0-0-7",
+      "mode": "far0",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "0d3f3459a92ed984918196caae11b30b70a82a331328682dca80cc4268e40fa1"
+    },
+    {
+      "key": "0-copyL-1-7",
+      "mode": "copyL",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6
+      ],
+      "sites": [
+        7,
+        6
+      ],
+      "shots": 1024,
+      "isa_sha256": "05036da0854624cf64184556c5ae7c4d1f22432a1104ef1e82eed3cf99b20dcd"
+    },
+    {
+      "key": "0-copyL-1-1",
+      "mode": "copyL",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0
+      ],
+      "sites": [
+        1,
+        0
+      ],
+      "shots": 1024,
+      "isa_sha256": "483e4af35eb9c94bd08ba2fe805b59bae7828de5661ce11c7c4eafeae7f295cd"
+    },
+    {
+      "key": "0-farX-0-1",
+      "mode": "farX",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "e28768712ebfebf18e99f357daac562432cd7c5965a51023d139988f44330699"
+    },
+    {
+      "key": "0-farX-0-7",
+      "mode": "farX",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "acb722be7587c468966fa8a44b234714c63ecb4dc6f3f4f56bace54eb33fe4ce"
+    },
+    {
+      "key": "0-selfX-1-7",
+      "mode": "selfX",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "5820a4c002573aa1eeb7db746043fc368fd58932f3902a5e963b4b394d7d3b88"
+    },
+    {
+      "key": "0-selfX-1-1",
+      "mode": "selfX",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "457cc2ba1db8027dfced051834cd4af21883dfa95626d81f5236a763d30a7e8b"
+    },
+    {
+      "key": "0-far0-1-1",
+      "mode": "far0",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "fa59f3c5f0c9cdfba3fd820a5f73a539033197a28afd02589574026a6f200560"
+    },
+    {
+      "key": "0-far0-1-7",
+      "mode": "far0",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "6758c111ef096dd4034678396e2b722d0ffc56fffd87dfaf6bdc57da05eb3e3d"
+    },
+    {
+      "key": "0-near0-0-7",
+      "mode": "near0",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "fa5c9fb857966c726c2a82c40e1f4a77585f5b775f9d083ff764cc51be120a95"
+    },
+    {
+      "key": "0-near0-0-1",
+      "mode": "near0",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "77f623854c285175fa0ef1f3fb709b4ae6701378c8738c7b23b5f8fc8fc76a06"
+    },
+    {
+      "key": "0-spin-0-1",
+      "mode": "spin",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shots": 1024,
+      "isa_sha256": "c925b85b6e515d6097564714fd21514eb05694d177dcfa72046a9c1db7105a29"
+    },
+    {
+      "key": "0-spin-0-7",
+      "mode": "spin",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sites": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "shots": 1024,
+      "isa_sha256": "fa0bbe32237f078b25342fa1165c9938bb4f0e14c721e167e878c0105d07713f"
+    },
+    {
+      "key": "0-waitCZ-0-7",
+      "mode": "waitCZ",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "439c33c13c8c8e7b70cc68cee5b46d408fde0acb1371e3d247cb5927f9c50842"
+    },
+    {
+      "key": "0-waitCZ-0-1",
+      "mode": "waitCZ",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "961cfc89581d4227e118f6b95c64c2ace999e9df0c11163453dba40561f0d57c"
+    },
+    {
+      "key": "0-copyR-0-1",
+      "mode": "copyR",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        2
+      ],
+      "sites": [
+        1,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "158b19586956edc4c36d1268b937620e0c3a7bafbb77a1a7333c9f6a62e4cbd6"
+    },
+    {
+      "key": "0-copyR-0-7",
+      "mode": "copyR",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        8
+      ],
+      "sites": [
+        7,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "8aed2dc498a6a07103292604f5d82f9dc54ff522c1fa21184d9d56d98dd3a639"
+    },
+    {
+      "key": "0-four-0-7",
+      "mode": "four",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sites": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "shots": 1024,
+      "isa_sha256": "037b973494e538e147e0d2a6bf064c5f7a2bbc44aaf9f8099e9983d40b048a7f"
+    },
+    {
+      "key": "0-four-0-1",
+      "mode": "four",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shots": 1024,
+      "isa_sha256": "f7ef812b38f6d587f1fed1a527702647a9ef5bef94755fca7e02d8916b549aa3"
+    },
+    {
+      "key": "0-copyL-0-1",
+      "mode": "copyL",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0
+      ],
+      "sites": [
+        1,
+        0
+      ],
+      "shots": 1024,
+      "isa_sha256": "e0857c117d571fcd464595d26a15b6ac5dd22f00ec1302fc707ea0dcd1eb5ac2"
+    },
+    {
+      "key": "0-copyL-0-7",
+      "mode": "copyL",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6
+      ],
+      "sites": [
+        7,
+        6
+      ],
+      "shots": 1024,
+      "isa_sha256": "46a6f3e67e3b8868258d85a4766416593b4927f3dca7eb55977512b5bb18c98a"
+    },
+    {
+      "key": "0-quiet1-1-7",
+      "mode": "quiet1",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "ba4dd7290b6bc924d8020f5770e663860156d49b7907782503fb3fe67848b6cf"
+    },
+    {
+      "key": "0-quiet1-1-1",
+      "mode": "quiet1",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "bbe271b891c61419daa8b3b40ea189467e0bb7c0910618a35377785d85c2a6c4"
+    },
+    {
+      "key": "0-czR-0-1",
+      "mode": "czR",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "b0187d42022edf25c894038aebbdf0227f56e191d21dfd3ce24affa880bd2daf"
+    },
+    {
+      "key": "0-czR-0-7",
+      "mode": "czR",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "eaa3f8164f63bcbadaab1f90070129120093360623a10efc694d01235c4a63f2"
+    },
+    {
+      "key": "0-near1-0-7",
+      "mode": "near1",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "b5ff349fab23751d7caac5c54b20b59c01e45cb61f80978f9d6e8dcae49ce6e8"
+    },
+    {
+      "key": "0-near1-0-1",
+      "mode": "near1",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "4921be471a6ad2c5791375100cec388051c0f1ee37382ec9172a12e9f826c4bb"
+    },
+    {
+      "key": "0-spin-1-1",
+      "mode": "spin",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shots": 1024,
+      "isa_sha256": "9f9665b832342d31d36864bce105d14c11eeaacd7cfd1d68757c94187f600e0a"
+    },
+    {
+      "key": "0-spin-1-7",
+      "mode": "spin",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sites": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "shots": 1024,
+      "isa_sha256": "11bd93e1c9e1d53ddfa5254c5d4cd08709d0da489d071ab89171e65f234fc710"
+    },
+    {
+      "key": "0-selfX-0-7",
+      "mode": "selfX",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "b0647006be7a590da3cce4610607ca98caf1c88be0e58a4fd1e692dbca682fb6"
+    },
+    {
+      "key": "0-selfX-0-1",
+      "mode": "selfX",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "e1f80df6d043e6da57b6cf53af26f499e94296ab323d472d9c697f058e9f3588"
+    },
+    {
+      "key": "0-solo-0-1",
+      "mode": "solo",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "beaeee001589dc21f8f17976505ff54ef06a07d4449f60b6871b2e4cd1dbcab7"
+    },
+    {
+      "key": "0-solo-0-7",
+      "mode": "solo",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "037a38e303bf8b684a1cd1b8ac718ab36f103cab02a150c0859981447f05f025"
+    },
+    {
+      "key": "0-far1-0-7",
+      "mode": "far1",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "6b5b2224fcc1d3144a1b31d928ac84fe7bb6b74d0dbb8ea4aab020ae8991dea9"
+    },
+    {
+      "key": "0-far1-0-1",
+      "mode": "far1",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "150647de74371c74a8a0c2c6d1b96251410690e143af2ac2694081b53b8bd9aa"
+    },
+    {
+      "key": "0-quiet1-0-1",
+      "mode": "quiet1",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "442139969d689d47ef9a2abfc729674931894e344130781477cbb510c1914c4a"
+    },
+    {
+      "key": "0-quiet1-0-7",
+      "mode": "quiet1",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "6a629cc494c49efcb61c9e9f4a059ef5e42f06d7cf41a2075fb6b7f23f4c92df"
+    },
+    {
+      "key": "0-czL-0-7",
+      "mode": "czL",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "63fc07e556d816462bc2d5b23aeaf1df3eaed806e4fea368ab45ed1888921526"
+    },
+    {
+      "key": "0-czL-0-1",
+      "mode": "czL",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "3b99868ac4335358c6db0ffdc9f7010683e6c8fda73da89c02d52aed10076677"
+    },
+    {
+      "key": "0-wide-1-1",
+      "mode": "wide",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "shots": 1024,
+      "isa_sha256": "6fc3a66bdf630fe94578131176ce305c29e11b6d3625774afc76b1a9e68749d9"
+    },
+    {
+      "key": "1-wide-1-1",
+      "mode": "wide",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "shots": 1024,
+      "isa_sha256": "6fc3a66bdf630fe94578131176ce305c29e11b6d3625774afc76b1a9e68749d9"
+    },
+    {
+      "key": "1-czL-0-1",
+      "mode": "czL",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "3b99868ac4335358c6db0ffdc9f7010683e6c8fda73da89c02d52aed10076677"
+    },
+    {
+      "key": "1-czL-0-7",
+      "mode": "czL",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "63fc07e556d816462bc2d5b23aeaf1df3eaed806e4fea368ab45ed1888921526"
+    },
+    {
+      "key": "1-quiet1-0-7",
+      "mode": "quiet1",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "6a629cc494c49efcb61c9e9f4a059ef5e42f06d7cf41a2075fb6b7f23f4c92df"
+    },
+    {
+      "key": "1-quiet1-0-1",
+      "mode": "quiet1",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "442139969d689d47ef9a2abfc729674931894e344130781477cbb510c1914c4a"
+    },
+    {
+      "key": "1-far1-0-1",
+      "mode": "far1",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "150647de74371c74a8a0c2c6d1b96251410690e143af2ac2694081b53b8bd9aa"
+    },
+    {
+      "key": "1-far1-0-7",
+      "mode": "far1",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "6b5b2224fcc1d3144a1b31d928ac84fe7bb6b74d0dbb8ea4aab020ae8991dea9"
+    },
+    {
+      "key": "1-solo-0-7",
+      "mode": "solo",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "037a38e303bf8b684a1cd1b8ac718ab36f103cab02a150c0859981447f05f025"
+    },
+    {
+      "key": "1-solo-0-1",
+      "mode": "solo",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "beaeee001589dc21f8f17976505ff54ef06a07d4449f60b6871b2e4cd1dbcab7"
+    },
+    {
+      "key": "1-selfX-0-1",
+      "mode": "selfX",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "e1f80df6d043e6da57b6cf53af26f499e94296ab323d472d9c697f058e9f3588"
+    },
+    {
+      "key": "1-selfX-0-7",
+      "mode": "selfX",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "b0647006be7a590da3cce4610607ca98caf1c88be0e58a4fd1e692dbca682fb6"
+    },
+    {
+      "key": "1-spin-1-7",
+      "mode": "spin",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sites": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "shots": 1024,
+      "isa_sha256": "11bd93e1c9e1d53ddfa5254c5d4cd08709d0da489d071ab89171e65f234fc710"
+    },
+    {
+      "key": "1-spin-1-1",
+      "mode": "spin",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shots": 1024,
+      "isa_sha256": "9f9665b832342d31d36864bce105d14c11eeaacd7cfd1d68757c94187f600e0a"
+    },
+    {
+      "key": "1-near1-0-1",
+      "mode": "near1",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "4921be471a6ad2c5791375100cec388051c0f1ee37382ec9172a12e9f826c4bb"
+    },
+    {
+      "key": "1-near1-0-7",
+      "mode": "near1",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "b5ff349fab23751d7caac5c54b20b59c01e45cb61f80978f9d6e8dcae49ce6e8"
+    },
+    {
+      "key": "1-czR-0-7",
+      "mode": "czR",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "eaa3f8164f63bcbadaab1f90070129120093360623a10efc694d01235c4a63f2"
+    },
+    {
+      "key": "1-czR-0-1",
+      "mode": "czR",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "b0187d42022edf25c894038aebbdf0227f56e191d21dfd3ce24affa880bd2daf"
+    },
+    {
+      "key": "1-quiet1-1-1",
+      "mode": "quiet1",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "bbe271b891c61419daa8b3b40ea189467e0bb7c0910618a35377785d85c2a6c4"
+    },
+    {
+      "key": "1-quiet1-1-7",
+      "mode": "quiet1",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "ba4dd7290b6bc924d8020f5770e663860156d49b7907782503fb3fe67848b6cf"
+    },
+    {
+      "key": "1-copyL-0-7",
+      "mode": "copyL",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6
+      ],
+      "sites": [
+        7,
+        6
+      ],
+      "shots": 1024,
+      "isa_sha256": "46a6f3e67e3b8868258d85a4766416593b4927f3dca7eb55977512b5bb18c98a"
+    },
+    {
+      "key": "1-copyL-0-1",
+      "mode": "copyL",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0
+      ],
+      "sites": [
+        1,
+        0
+      ],
+      "shots": 1024,
+      "isa_sha256": "e0857c117d571fcd464595d26a15b6ac5dd22f00ec1302fc707ea0dcd1eb5ac2"
+    },
+    {
+      "key": "1-four-0-1",
+      "mode": "four",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shots": 1024,
+      "isa_sha256": "f7ef812b38f6d587f1fed1a527702647a9ef5bef94755fca7e02d8916b549aa3"
+    },
+    {
+      "key": "1-four-0-7",
+      "mode": "four",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sites": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "shots": 1024,
+      "isa_sha256": "037b973494e538e147e0d2a6bf064c5f7a2bbc44aaf9f8099e9983d40b048a7f"
+    },
+    {
+      "key": "1-copyR-0-7",
+      "mode": "copyR",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        8
+      ],
+      "sites": [
+        7,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "8aed2dc498a6a07103292604f5d82f9dc54ff522c1fa21184d9d56d98dd3a639"
+    },
+    {
+      "key": "1-copyR-0-1",
+      "mode": "copyR",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        2
+      ],
+      "sites": [
+        1,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "158b19586956edc4c36d1268b937620e0c3a7bafbb77a1a7333c9f6a62e4cbd6"
+    },
+    {
+      "key": "1-waitCZ-0-1",
+      "mode": "waitCZ",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "961cfc89581d4227e118f6b95c64c2ace999e9df0c11163453dba40561f0d57c"
+    },
+    {
+      "key": "1-waitCZ-0-7",
+      "mode": "waitCZ",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "439c33c13c8c8e7b70cc68cee5b46d408fde0acb1371e3d247cb5927f9c50842"
+    },
+    {
+      "key": "1-spin-0-7",
+      "mode": "spin",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sites": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "shots": 1024,
+      "isa_sha256": "fa0bbe32237f078b25342fa1165c9938bb4f0e14c721e167e878c0105d07713f"
+    },
+    {
+      "key": "1-spin-0-1",
+      "mode": "spin",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shots": 1024,
+      "isa_sha256": "c925b85b6e515d6097564714fd21514eb05694d177dcfa72046a9c1db7105a29"
+    },
+    {
+      "key": "1-near0-0-1",
+      "mode": "near0",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "77f623854c285175fa0ef1f3fb709b4ae6701378c8738c7b23b5f8fc8fc76a06"
+    },
+    {
+      "key": "1-near0-0-7",
+      "mode": "near0",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "fa5c9fb857966c726c2a82c40e1f4a77585f5b775f9d083ff764cc51be120a95"
+    },
+    {
+      "key": "1-far0-1-7",
+      "mode": "far0",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "6758c111ef096dd4034678396e2b722d0ffc56fffd87dfaf6bdc57da05eb3e3d"
+    },
+    {
+      "key": "1-far0-1-1",
+      "mode": "far0",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "fa59f3c5f0c9cdfba3fd820a5f73a539033197a28afd02589574026a6f200560"
+    },
+    {
+      "key": "1-selfX-1-1",
+      "mode": "selfX",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "457cc2ba1db8027dfced051834cd4af21883dfa95626d81f5236a763d30a7e8b"
+    },
+    {
+      "key": "1-selfX-1-7",
+      "mode": "selfX",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "5820a4c002573aa1eeb7db746043fc368fd58932f3902a5e963b4b394d7d3b88"
+    },
+    {
+      "key": "1-farX-0-7",
+      "mode": "farX",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "acb722be7587c468966fa8a44b234714c63ecb4dc6f3f4f56bace54eb33fe4ce"
+    },
+    {
+      "key": "1-farX-0-1",
+      "mode": "farX",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "e28768712ebfebf18e99f357daac562432cd7c5965a51023d139988f44330699"
+    },
+    {
+      "key": "1-copyL-1-1",
+      "mode": "copyL",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0
+      ],
+      "sites": [
+        1,
+        0
+      ],
+      "shots": 1024,
+      "isa_sha256": "483e4af35eb9c94bd08ba2fe805b59bae7828de5661ce11c7c4eafeae7f295cd"
+    },
+    {
+      "key": "1-copyL-1-7",
+      "mode": "copyL",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6
+      ],
+      "sites": [
+        7,
+        6
+      ],
+      "shots": 1024,
+      "isa_sha256": "05036da0854624cf64184556c5ae7c4d1f22432a1104ef1e82eed3cf99b20dcd"
+    },
+    {
+      "key": "1-far0-0-7",
+      "mode": "far0",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "0d3f3459a92ed984918196caae11b30b70a82a331328682dca80cc4268e40fa1"
+    },
+    {
+      "key": "1-far0-0-1",
+      "mode": "far0",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "ee34d9e7bf9c8176c66b600a92b40eb8887e10428cf1d474a4e7abbc7138df07"
+    },
+    {
+      "key": "1-waitX-1-1",
+      "mode": "waitX",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "b0503ca43a76896e79fe4e26e9f6a48807a57147bc792e6c0633211bf3e1d84c"
+    },
+    {
+      "key": "1-waitX-1-7",
+      "mode": "waitX",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "da4bb3254af4257d8ccca9aaff4af4d74d8e718966a372a7f215baf5d1e3212e"
+    },
+    {
+      "key": "1-waitX-0-7",
+      "mode": "waitX",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "06fe2354db0c9b73b55911f70e77b9f0df1f248a65cab007b2d1141587d07878"
+    },
+    {
+      "key": "1-waitX-0-1",
+      "mode": "waitX",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "7e1dc24e07e9195fa648d02a61b303c7a20d4a7f57311775e90be20dfb5022f6"
+    },
+    {
+      "key": "1-nearX-1-1",
+      "mode": "nearX",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "626e247d090ab603f249838a1c6255c3b36d07c2b3b41c9dfa1fb7c9bffe2635"
+    },
+    {
+      "key": "1-nearX-1-7",
+      "mode": "nearX",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "6a7fb7f1cc836d89739ad9f782753c679c94ca03decc73dcd7cdd85c32a67b71"
+    },
+    {
+      "key": "1-waitCZ-1-7",
+      "mode": "waitCZ",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "d90393b037d67d0c79cb5c7e05a0b10892cb0dd3d35c1a59da099e9f2970cdb5"
+    },
+    {
+      "key": "1-waitCZ-1-1",
+      "mode": "waitCZ",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "3e01490d20bce8d7dbcfc6138f691834e0bdb7ca65b15e1c6c8302cdac6e933c"
+    },
+    {
+      "key": "1-czL-1-1",
+      "mode": "czL",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "6aa2e806d8e8e4e02c700f54dd1278df0cbfd05e7c21b4e1052f5261616d2d93"
+    },
+    {
+      "key": "1-czL-1-7",
+      "mode": "czL",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "eb1707c3a839d956b9255005036b43621cb1fc65e68482aca1b2be262aed5f9d"
+    },
+    {
+      "key": "1-near1-1-7",
+      "mode": "near1",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "8f0061d7a955051cf04ffb4ba6444b8830511393b2b094992fb42e6673e82cd6"
+    },
+    {
+      "key": "1-near1-1-1",
+      "mode": "near1",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "55931529da6c96d88a6cf779d1eb315d8a92f9142af861a8377e72edcac7c6e1"
+    },
+    {
+      "key": "1-near0-1-1",
+      "mode": "near0",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "758ebbc9e1eaba2c8652be4174ea77a09216dffac2e8b7b840b5d1f8613f676e"
+    },
+    {
+      "key": "1-near0-1-7",
+      "mode": "near0",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "1f59edf9cc1c4f677e2d2df8ef960545b749013f4177cec94bd956b56274afe5"
+    },
+    {
+      "key": "1-farX-1-7",
+      "mode": "farX",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "eb759344174cc581f5bb0d04222d0bfa58076b9882d88fd7adc581c3955b9ee2"
+    },
+    {
+      "key": "1-farX-1-1",
+      "mode": "farX",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "06fe4e708d867ab9f6d080526b816458f42ad2fa7a544478cd0f16c6ee01eb03"
+    },
+    {
+      "key": "1-copyR-1-1",
+      "mode": "copyR",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        2
+      ],
+      "sites": [
+        1,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "a7480203161b4dd02cd26f7b7316dfc7aab84e32ad1fae6a520f6b781f7f1f9c"
+    },
+    {
+      "key": "1-copyR-1-7",
+      "mode": "copyR",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        8
+      ],
+      "sites": [
+        7,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "abde678f55ba22e24ab3b9ba05e327d345395e83b221a14608eebb565350f87f"
+    },
+    {
+      "key": "1-nearX-0-7",
+      "mode": "nearX",
+      "bit": 0,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "9c67a50582d0570fe1866b08d58da83ba6304b3831fbe0d28a173eed2b29f1ee"
+    },
+    {
+      "key": "1-nearX-0-1",
+      "mode": "nearX",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "abafa1afe9edad426a7dcf59369a3d9827105a5a3b69d5c896c5754da009fe91"
+    },
+    {
+      "key": "1-solo-1-1",
+      "mode": "solo",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "056f63e0cfea3d57e5af62ebbf8ae026d9e08d0a5f65773123745236ac08b819"
+    },
+    {
+      "key": "1-solo-1-7",
+      "mode": "solo",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "5248b09a3b3690614187c209b08324d4f2aa3c3a422cd225b72726829c4c8135"
+    },
+    {
+      "key": "1-four-1-7",
+      "mode": "four",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sites": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "shots": 1024,
+      "isa_sha256": "9650f46fa451ab69f18fcba275ed826a3ac085b32aaa14acebb5821fb393dcc5"
+    },
+    {
+      "key": "1-four-1-1",
+      "mode": "four",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shots": 1024,
+      "isa_sha256": "76b59a4d869dadf8f09b11b0a901a870d9a42f8bd85d22227c75015373ab4295"
+    },
+    {
+      "key": "1-czR-1-1",
+      "mode": "czR",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        0,
+        2
+      ],
+      "sites": [
+        1
+      ],
+      "shots": 1024,
+      "isa_sha256": "f0bc112a1af0b56f15ffc7f331ccb0778ff3f5db5bc4161dd93b06ebf90fb37d"
+    },
+    {
+      "key": "1-czR-1-7",
+      "mode": "czR",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        6,
+        8
+      ],
+      "sites": [
+        7
+      ],
+      "shots": 1024,
+      "isa_sha256": "883e26edbaf29f6e404748a099c268ebcd89fb4a9b47cd7b8d8c154797903297"
+    },
+    {
+      "key": "1-far1-1-7",
+      "mode": "far1",
+      "bit": 1,
+      "target": 7,
+      "active": [
+        7,
+        0,
+        2
+      ],
+      "sites": [
+        7,
+        0,
+        2
+      ],
+      "shots": 1024,
+      "isa_sha256": "ee59fae952e45a6845b2323f8a6e49855b0d0bce75c4b54124474bd46d0809a6"
+    },
+    {
+      "key": "1-far1-1-1",
+      "mode": "far1",
+      "bit": 1,
+      "target": 1,
+      "active": [
+        1,
+        6,
+        8
+      ],
+      "sites": [
+        1,
+        6,
+        8
+      ],
+      "shots": 1024,
+      "isa_sha256": "878c6494a09f6207c9c3e2af8cd689006019fd7529372de108e1dc232c97077f"
+    },
+    {
+      "key": "1-wide-0-1",
+      "mode": "wide",
+      "bit": 0,
+      "target": 1,
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "shots": 1024,
+      "isa_sha256": "2d027c0cffc2704fbedfba6f9c7beabbdb6cb0414c6bd88e4c66963c66701e08"
+    }
+  ],
+  "spin_sha256": "ce9dbda7ac52df158515e325c9faf9ba79a02d1013bd204983fc55300985f926"
+}
