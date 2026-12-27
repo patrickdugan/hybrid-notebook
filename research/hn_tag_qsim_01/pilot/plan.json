@@ -1,0 +1,227 @@
+{
+  "status": "OFFLINE_ONLY",
+  "hardware_jobs": 0,
+  "authorized_by_this_plan_s": 0,
+  "target": "fake_fez",
+  "snapshot": "2025-02-26T15:16:25-05:00",
+  "shots": 16384,
+  "quick_estimate_one_subjob_s": 7.7344,
+  "future_job_screen_s": 15,
+  "max_jobs_if_separately_authorized": 1,
+  "mps_in_reference": false,
+  "trotter_error": 0,
+  "compiler_l2_limit": 1e-10,
+  "family_alpha": 0.05,
+  "simultaneous_tests": 12,
+  "sampling_radius": 0.07764720208798083,
+  "bias_limit": 0.12,
+  "seed_start_offline": 73001,
+  "references": {
+    "strong-4-1": {
+      "Z": {
+        "numerator": "6835937500",
+        "denominator": "24414062500",
+        "value": 0.28
+      },
+      "ZZ": {
+        "numerator": "1435546875",
+        "denominator": "18310546875",
+        "value": 0.0784
+      },
+      "X": {
+        "numerator": "4914000000",
+        "denominator": "24414062500",
+        "value": 0.20127744
+      }
+    },
+    "strong-4-2": {
+      "Z": {
+        "numerator": "-7965614624023437500",
+        "denominator": "149011611938476562500",
+        "value": -0.053456334848
+      },
+      "ZZ": {
+        "numerator": "28457380828857421875",
+        "denominator": "111758708953857421875",
+        "value": 0.254632333312
+      },
+      "X": {
+        "numerator": "39408360468750000000",
+        "denominator": "149011611938476562500",
+        "value": 0.264465030316032
+      }
+    },
+    "strong-6-1": {
+      "Z": {
+        "numerator": "4005432128906250",
+        "denominator": "14305114746093750",
+        "value": 0.28
+      },
+      "ZZ": {
+        "numerator": "934600830078125",
+        "denominator": "11920928955078125",
+        "value": 0.0784
+      },
+      "X": {
+        "numerator": "2608593750000000",
+        "denominator": "14305114746093750",
+        "value": 0.18235392
+      }
+    },
+    "strong-6-2": {
+      "Z": {
+        "numerator": "-388551363721489906311035156250",
+        "denominator": "34106051316484808921813964843750",
+        "value": -0.011392446464
+      },
+      "ZZ": {
+        "numerator": "6554410350508987903594970703125",
+        "denominator": "28421709430404007434844970703125",
+        "value": 0.2306128125952
+      },
+      "X": {
+        "numerator": "8596831841468811035156250000000",
+        "denominator": "34106051316484808921813964843750",
+        "value": 0.2520617752461312
+      }
+    }
+  },
+  "pubs": [
+    {
+      "key": "strong-4-1-Z",
+      "qasm": "strong-4-1-Z.qasm",
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "basis": "Z",
+      "shots": 2048,
+      "cz": 6,
+      "cz_depth": 4,
+      "isa_depth": 33,
+      "target_us": 2.112
+    },
+    {
+      "key": "strong-4-1-X",
+      "qasm": "strong-4-1-X.qasm",
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "basis": "X",
+      "shots": 2048,
+      "cz": 6,
+      "cz_depth": 4,
+      "isa_depth": 36,
+      "target_us": 2.136
+    },
+    {
+      "key": "strong-4-2-Z",
+      "qasm": "strong-4-2-Z.qasm",
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "basis": "Z",
+      "shots": 2048,
+      "cz": 12,
+      "cz_depth": 8,
+      "isa_depth": 62,
+      "target_us": 2.64
+    },
+    {
+      "key": "strong-4-2-X",
+      "qasm": "strong-4-2-X.qasm",
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "basis": "X",
+      "shots": 2048,
+      "cz": 12,
+      "cz_depth": 8,
+      "isa_depth": 65,
+      "target_us": 2.664
+    },
+    {
+      "key": "strong-6-1-Z",
+      "qasm": "strong-6-1-Z.qasm",
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "basis": "Z",
+      "shots": 2048,
+      "cz": 10,
+      "cz_depth": 4,
+      "isa_depth": 33,
+      "target_us": 2.112
+    },
+    {
+      "key": "strong-6-1-X",
+      "qasm": "strong-6-1-X.qasm",
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "basis": "X",
+      "shots": 2048,
+      "cz": 10,
+      "cz_depth": 4,
+      "isa_depth": 36,
+      "target_us": 2.136
+    },
+    {
+      "key": "strong-6-2-Z",
+      "qasm": "strong-6-2-Z.qasm",
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "basis": "Z",
+      "shots": 2048,
+      "cz": 20,
+      "cz_depth": 8,
+      "isa_depth": 62,
+      "target_us": 2.64
+    },
+    {
+      "key": "strong-6-2-X",
+      "qasm": "strong-6-2-X.qasm",
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "basis": "X",
+      "shots": 2048,
+      "cz": 20,
+      "cz_depth": 8,
+      "isa_depth": 65,
+      "target_us": 2.664
+    }
+  ]
+}

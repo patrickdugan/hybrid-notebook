@@ -1,5 +1,7 @@
 # Hybrid notebook
 
+[HN-TAG-QSIM-01 · When does tensor compactness predict quantum resources?](research/hn_tag_qsim_01/README.md) gives cut bounds, separating examples, 55 matched CPU cases and an offline IBM Quantum pilot.
+
 Finite generic dyadic-grid observables, certified spectral contraction, persistent spatial fields, and a CPU-gated hardware experiment.
 
 Start with the [research guide](research/dyadic_observables/README.md) and [executable notebook](research/dyadic_observables/observable_results.ipynb). The generic CPU source and selected historical verification receipts are included. The corrected IX-43b replay supersedes the original IX-42 and IX-43 process-wall timings.
