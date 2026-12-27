@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "date": "2026-12-27",
+  "scope": "Defensive negative-transfer and resource-model obstruction ledger against ECDSAAdd.Challenge.Contract",
+  "target_contract": {
+    "repository": "Layr-Labs/ecdsafail-lean",
+    "path": "ECDSAAdd/Challenge/Contract.lean",
+    "blob": "2bea1956fff77d24434217c043edb10c2f8ea936",
+    "score_metric": "bounds.qubits * bounds.toffoli (uniform upper bounds over all classical secp256k1 addends C : Point)",
+    "fixed_io_wires": 514,
+    "semantics": "Exact signed-basis Triple with full workspace cleanup and per-record phase restoration for all C, b, R, m; static distinct wire support (ioWires union wires p).card"
+  },
+  "entries": [
+    {
+      "asset": "ECDSAFAIL-02/03 (CertificateBridge.lean, 42 decls)",
+      "verified_status": "LOCAL_LEAN_4_28_0_PASS",
+      "transfer_verdict": "OUTER_ASSURANCE_ONLY_NO_QT_TRANSFER",
+      "finding": "Lifts an already-proved Challenge.Certificate outward to RecordedQuantum/EncodedBudget isometries, Born mass, prefix Gram, and linear no-bypass memory lower bounds. Does not construct or lower internal circuit Q or T."
+    },
+    {
+      "asset": "HN-ASTRA-01-AUDIT-02 (RecordAudit.lean, 21 decls)",
+      "verified_status": "LOCAL_LEAN_4_28_0_PASS",
+      "transfer_verdict": "OBSTRUCTION_ONLY_NO_QT_TRANSFER",
+      "finding": "Proves abstract rank-one Choi collinearity and 2x2 phase-anchor separation (I, Z, -I). Confirms branch Gram and averaged-channel equality cannot discharge strict per-record phase restoration."
+    },
+    {
+      "asset": "ECDSAFAIL-04/06/07 (MemoryFidelity, StoppingMemory, CyclicInstrument, 103 decls)",
+      "verified_status": "PINNED_CI_VERIFIED",
+      "transfer_verdict": "MODEL_MISMATCH_NO_QT_TRANSFER",
+      "finding": "Proves approximate fidelity, stopped-time, and storage-only memory-area lower bounds. Approximate or expected-duration statements cannot discharge exact all-record Challenge.Certificate obligations."
+    },
+    {
+      "asset": "HN-MATH-06B (BoundedCertificates.lean, 22 decls)",
+      "verified_status": "LOCAL_LEAN_4_28_0_PASS",
+      "transfer_verdict": "NO_KERNEL_REDUCTION_TRANSFER",
+      "finding": "Finite-family compactness wrapper requires an externally supplied coverage theorem and scans Finset.range B. Does not accelerate kernel reduction of exact dyadic convex-hull certificates (e.g., ECDSAAdd/Math/Divsteps/Defs.lean certEmpty Mstar 590, which expands to 151,369 surviving rows, 19,735,790 surviving hull vertices, and 39,364,557 pre-hull vertices)."
+    },
+    {
+      "asset": "TGB-04 / TGB-07 (tg04_qpeak, tg07_budgeted_cfs)",
+      "verified_status": "PINNED_CPU_STUDY",
+      "transfer_verdict": "INTERFACE_AND_METRIC_MISMATCH",
+      "finding": "Optimizes live-peak pebbling over an outer multi-step scalar-multiplication checkpoint chain on small toy fixtures. Challenge.Contract scores a single affine controlled point-addition by static distinct wire cardinality."
+    },
+    {
+      "asset": "TGB-24..36 (Affine pebbling, radical-space synthesis, projection matroid)",
+      "verified_status": "PINNED_CPU_STUDY",
+      "transfer_verdict": "DOMAIN_MISMATCH_NO_QT_TRANSFER",
+      "finding": "Optimizes classical stabilizer/Pauli label-code contraction DAGs and aggregate-row buffers, not reversible ECDSAAdd.Instr circuits."
+    },
+    {
+      "asset": "CARRY_OBSTRUCTION (paper/coherent_width/CARRY_OBSTRUCTION.md)",
+      "verified_status": "PINNED_PROOF_NOTE",
+      "transfer_verdict": "NEGATIVE_CONTRACTION_OBSERVATION_ONLY",
+      "finding": "Exhibits a common right kernel for a fixed-Hadamard all-addition carry tensor (L >= 11). As established in HN-ASTRA-01, a tensor contraction kernel does not certify reversible static wire counts."
+    },
+    {
+      "asset": "CL-TENSOR-01..24 / ATD-20..22",
+      "verified_status": "PINNED_RESEARCH_NOTES",
+      "transfer_verdict": "UNRELATED_DOMAIN",
+      "finding": "Analytic number theory on imaginary quadratic 7-torsion ideal-exponent geometry and padded Toeplitz operators; no interface to ECDSAAdd.Challenge.Contract."
+    },
+    {
+      "asset": "ATG-36 (atg36_exchange)",
+      "verified_status": "PINNED_CPU_STUDY",
+      "transfer_verdict": "UNRELATED_RESOURCE_MODEL",
+      "finding": "Bounds two-party quantum communication (Bell pairs + transmitted qubits) for approximate SWAP under diamond norm; unrelated to intra-circuit static qubits."
+    },
+    {
+      "asset": "Non-bijective redundant-range parity-halving (negative control)",
+      "verified_status": "EXACT_COUNTEREXAMPLE",
+      "transfer_verdict": "REVERSIBILITY_OBSTRUCTION",
+      "finding": "On signed redundant range (-p, p), the map Z -> (Z +- A + odd*p)/2 fails local bijection: at A = 0, Z1 = 1 (odd = 1) and Z2 = 1 - p (odd = 0) both map to (1 - p)/2, leaving unerasable parity garbage that violates Challenge.Contract.clean."
+    },
+    {
+      "asset": "ECDSAAdd/Math/Divsteps certEmpty Mstar 590 (kernel replay feasibility audit)",
+      "verified_status": "EXACT_PYTHON_MIRROR_MEASURED",
+      "transfer_verdict": "KERNEL_TIMEOUT_OBSTRUCTION",
+      "finding": "Exact mirror of Defs.lean processDivstep reaches empty hull at N = 590 after 151,369 surviving rows, 19,735,790 surviving hull vertices, and 39,364,557 pre-hull vertices (max 334-bit odd mantissa), incompatible with kernel reduction without native_decide under the 600s leanchecker replay limit."
+    }
+  ]
+}
