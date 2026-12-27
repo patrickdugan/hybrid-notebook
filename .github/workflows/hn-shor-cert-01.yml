@@ -1,0 +1,32 @@
+name: HN-SHOR-CERT-01 ShorECDLP Certificate Transfer & Resource Audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'research/hn_shor_cert_01/**'
+      - '.github/workflows/hn-shor-cert-01.yml'
+  pull_request:
+    paths:
+      - 'research/hn_shor_cert_01/**'
+      - '.github/workflows/hn-shor-cert-01.yml'
+permissions:
+  contents: read
+jobs:
+  verify-hn-shor-cert-01:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.34.1 via elan
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.34.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Run full Lean 4.34.1 + leanchecker + exact negative-control replay
+        shell: bash
+        working-directory: research/hn_shor_cert_01
+        run: |
+          lean --version
+          python3 formal_audit.py > /tmp/hn-shor-cert-01-lean.json
+          diff -u lean_receipt.json /tmp/hn-shor-cert-01-lean.json
+          python3 replay.py > /tmp/hn-shor-cert-01-replay.json
+          diff -u replay_receipt.json /tmp/hn-shor-cert-01-replay.json
