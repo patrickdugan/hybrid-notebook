@@ -1,5 +1,7 @@
 # Hybrid notebook
 
+[HN-TAG-QSIM-01 · Fez D4 combined recovery test](research/hn_tag_qsim_01/d4/README.md) brought four-spin mean X inside tolerance on the original path. Readout symmetrization with phase compensation beat all five controls there and reduced accuracy on the alternate path. Includes 344,064 shots and an offline replay.
+
 [HN-TAG-QSIM-01 · Fez D3 four-spin recovery test](research/hn_tag_qsim_01/d3/README.md) reproduced the original X failure. Phase compensation beat the opposite sign but remained unresolved against the original circuit. Echo failed the tolerance check. Includes 294,912 shots and an offline replay.
 
 [HN-TAG-QSIM-01 · Fez D2 phase diagnostic](research/hn_tag_qsim_01/d2/README.md) found a refocusable phase rotation on three of four edges. It compares 301,056 shots against equal-duration waits, echo sequences and predictions at held-out depths.
