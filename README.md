@@ -1,5 +1,7 @@
 # Hybrid notebook
 
+[HN-TAG-QSIM-01 · Fez D3 four-spin recovery test](research/hn_tag_qsim_01/d3/README.md) reproduced the original X failure. Phase compensation beat the opposite sign but remained unresolved against the original circuit. Echo failed the tolerance check. Includes 294,912 shots and an offline replay.
+
 [HN-TAG-QSIM-01 · Fez D2 phase diagnostic](research/hn_tag_qsim_01/d2/README.md) found a refocusable phase rotation on three of four edges. It compares 301,056 shots against equal-duration waits, echo sequences and predictions at held-out depths.
 
 [HN-TAG-QSIM-01 · Fez D1 diagnostic](research/hn_tag_qsim_01/diagnostic/README.md) found a 23.05% zero-input error on qubit 1 in isolation, a separate repeated-CZ effect on both tested paths, and unresolved spectator contrasts. Includes 143,360 shots and a CPU replay.
