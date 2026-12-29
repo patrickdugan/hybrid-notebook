@@ -1,0 +1,638 @@
+{
+  "status": "CHS04_FORMAL_CORE_PASS",
+  "compiler": {
+    "version": "4.34.1",
+    "commit": "5045d0056413266e57c625dcd7c365b10e377c52"
+  },
+  "source": "AsymptoticTensorBridge.lean",
+  "sourceSha256": "c0a200de2515a3c0adf3616a664c9fcb504866c38d5266f0a4baf7de99133660",
+  "theoremCount": 81,
+  "axiomsUsed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "theorems": [
+    {
+      "name": "CHS04.Partitions.push_apply",
+      "axioms": []
+    },
+    {
+      "name": "CHS04.Partitions.prod_apply",
+      "axioms": []
+    },
+    {
+      "name": "CHS04.Partitions.ext",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.Partitions.push_id",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.Partitions.push_push",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.Partitions.isBox_preimage",
+      "axioms": []
+    },
+    {
+      "name": "CHS04.Partitions.isBox_hull",
+      "axioms": []
+    },
+    {
+      "name": "CHS04.images_push",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.images_prod",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_refl",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_trans",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_of_sum_fiber",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_of_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_of_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_of_equiv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_graph",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_push",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_prod_left",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_kron_comm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.isSimulatedBy_kron_mono",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.sim_refl",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.sim_trans",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.sim_kron_mono",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.sim_push_mono",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.push_edgeWire_eq",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.ghz_kron_sim",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.ghz_sim_kron",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.push_ghz_le_of_inj",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.wire_le_wire_add_wire",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.wire_symm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.wire_chain_3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.edgeWire_le_ghz4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.ghz4_le_bell_tree",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.ghz4_le_bell_star",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.push_relocate_one_bit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.totalMass_kron",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.massBound_one",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.massBound_scale",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.massBound_kron",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.massBound_push",
+      "axioms": []
+    },
+    {
+      "name": "CHS04.massBound_kron_sample",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.massBound_kronPow",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.massBound_height_dotProduct_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.massBound_image_entry_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.box_bit4_factorization",
+      "axioms": []
+    },
+    {
+      "name": "CHS04.h4_gl2_local4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.h4_w4_orbit_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.h4_bisep_mode3_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.h4_bisep12_34_formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.l4_bisep12_34_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.l4_m4_n4_syzygy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.l4_rank3_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.m4_rank3_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.n4_rank3_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.tensor_in_own_images",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.ghzSample_equiv_tensorSample_GHZ4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.bell12_34_wires_equiv_tensorSample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.w4Sample_equiv_tensorSample_W4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.image_edgeWire12_h4_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.image_w4Sample_h4_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.image_ghz4_fin3_quartics_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.image_ghz4_quartics_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.image_bell12_34_bisep_obstructions",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_ghz4_sim_edgeWire12",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_ghz4_sim_w4Sample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_bell12_34_sim_w4Sample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_bell12_34_sim_ghz4_fin3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_bell12_34_sim_ghz4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_ghz4_sim_bell12_34",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_bell13_24_sim_bell12_34",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_witnessT4_sim_ghz4_fin3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_witnessT4_sim_bell12_34",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.not_witnessT4_sim_w4Sample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.canonical_states_totalMass",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.h4_height_le_mass_sq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.l4_height_le_mass_pow4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.m4_height_le_mass_pow4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.n4_height_le_mass_pow4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.farey_distinct_gap",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.farey_unique_snap_within_half_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "CHS04.mass_kronPow_farey_snap_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "scope": {
+    "partitionSystemsBoxClosurePushProdAndIsSimulatedBy": true,
+    "weightedSamplesGhzEdgeWireAndWireTriangleInequality": true,
+    "bellTreeAndStarSynthesisOfGHZ4AndOneBitRelocation": true,
+    "exactIntegerLogMassLEKronPushPowAndDotProductHeightBound": true,
+    "universalBit4BoxFactorizationAndMutualSampleTensorEquivalences": true,
+    "strictNonSimulationObstructionsViaCHS03InvariantsH4L4M4N4": true,
+    "tightMassToInvariantBoundsAndKroneckerPowerFareySoundness": true,
+    "continuousRealExponentialLogMassAndNonArchimedeanValuedPoints": false,
+    "pythonBridgeScriptFormallyVerifiedInLean": false
+  }
+}
